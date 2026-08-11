@@ -24,6 +24,10 @@ to route attention, and to show our reasoning when we do.
 Demo target: **2024 Hungarian GP · Lando Norris · 32 clips · 70 laps.**
 Findings so far: [docs/part0-findings.md](docs/part0-findings.md)
 
+### Taking over / continuing the build? → **[docs/HANDOVER.md](docs/HANDOVER.md)**
+Contains a paste-ready prompt for a coding agent, the current blocking problem, and every trap
+already paid for.
+
 ### New to the team? Start here → **[docs/getting-started.md](docs/getting-started.md)**
 
 Zero to your first commit in 20 minutes. Two commands:
