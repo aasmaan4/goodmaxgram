@@ -382,8 +382,14 @@ covariates, any r you do get is confounded by tyres, fuel, weather, and safety c
       they're coming apart."* Both are high arousal; only one is a welfare signal. No categorical
       SER model can make this distinction, and neither can any team using lap time alone.
 - [ ] **Independent physical cross-check — the strongest validity argument you have.**
-      `car_data` gives throttle, brake, DRS, gear, rpm, speed at ~3.7 Hz. Aggregate per lap into
-      `brake_variance` and `throttle_variance` (proxies for erratic vs smooth inputs).
+      `car_data` gives throttle, brake, DRS, gear, rpm, speed at 3.75 Hz (measured).
+      **Use the count-based metrics: `throttle_reversals` and `brake_applications`.**
+      ⚠️ Measured on the real ingest: std-based `brake_variance`/`throttle_variance` have a
+      coefficient of variation of only 1.7% / 1.3%, because the std of a 0–100 duty-cycle signal
+      over a lap is dominated by circuit layout (identical every lap), not driver state. The
+      count-based metrics vary ~5× more (CV 8.0% / 7.0%). Full table in docs/schema.md.
+      Even so, 8% CV is modest — **if the cross-check returns near zero, report it.** A null result
+      on an independent channel is an honest finding and beats quietly dropping the analysis.
       Then test: does voice-derived arousal track **driver input smoothness**, not just lap time?
       If it does, you have converging evidence from two fully independent channels — voice and
       hands. That is a genuine research finding, not a dashboard readout, and it is the answer to

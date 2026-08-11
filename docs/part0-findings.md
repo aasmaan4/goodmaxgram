@@ -150,6 +150,49 @@ Recorded as issue **C14** in PLAN.md.
 
 ---
 
+## 5b. Telemetry metric choice — measured, not assumed
+
+The full ingest (`scripts/04_ingest_context.py`) pulled 3.75 Hz car telemetry for all 70 laps and
+aggregated it per lap. Coefficient of variation across green, non-out laps:
+
+| metric | CV | range |
+|---|---|---|
+| `throttle_reversals` | **8.0%** | 23–33 |
+| `brake_applications` | **7.0%** | 10–14 |
+| `throttle_mean` | 2.9% | 49.3–58.4 |
+| `speed_mean` | 1.8% | 173.8–192.2 |
+| `brake_variance` (std) | 1.7% | 40.9–44.7 |
+| `throttle_variance` (std) | 1.3% | 40.4–44.3 |
+
+**The std-based metrics are nearly useless here.** The standard deviation of a 0–100 duty-cycle
+signal over a full lap is dominated by the circuit layout — the same corners in the same order every
+lap — not by how the driver is coping. The count-based metrics vary about 5× more, because they
+capture discrete input decisions.
+
+**Decision: the voice↔telemetry cross-check uses `throttle_reversals` and `brake_applications`.**
+
+Caught before building the analysis on it, which is the point of doing the ingest early. Note that
+even 8% CV is modest: if the cross-check comes back near zero, we report that. A null result on a
+genuinely independent channel is an honest finding, and much better than silently dropping the
+analysis and keeping the claim.
+
+### Ingest results, same run
+
+| | |
+|---|---|
+| Laps with a usable `lap_delta` | 65/70 |
+| Laps excluded | 5 — pit, out-lap, non-green |
+| Laps with telemetry | 70 |
+| Clips assigned to a lap | 29/32 |
+| Compilation clips to exclude (C14) | 1 |
+| Real stints | MEDIUM → HARD → MEDIUM |
+| **n for correlation** (laps with radio *and* a clean delta) | **22** |
+
+n = 22 is the honest number the correlation engine has to work with. Plan accordingly: permutation
+test, report n, no significance claims.
+
+---
+
 ## 6. Environment finding: Python 3.14 will not work
 
 The machine's default `python3` is **3.14.6**. PyTorch has no wheels for 3.14, so

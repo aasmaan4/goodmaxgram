@@ -125,8 +125,32 @@ All from OpenF1, all pre-cached. This block is what makes the correlation defens
 | `gap_ahead` | float \| null | `intervals` |
 | `gap_behind` | float \| null | derived from `intervals` |
 | `under_pressure` | bool \| null | derived: `gap_ahead < 1.0` |
-| `brake_variance` | float \| null | derived from `car_data` over the lap |
-| `throttle_variance` | float \| null | derived from `car_data` over the lap |
+| `brake_applications` | int \| null | **primary** smoothness metric — discrete off→on brake events per lap |
+| `throttle_reversals` | int \| null | **primary** smoothness metric — throttle direction changes per lap |
+| `brake_variance` | float \| null | std of brake over the lap. **Weak — see note.** Kept for completeness |
+| `throttle_variance` | float \| null | std of throttle over the lap. **Weak — see note.** Kept for completeness |
+| `throttle_mean` | float \| null | mean throttle over the lap |
+| `speed_mean` / `speed_max` | float \| null | from `car_data` |
+
+> **Which telemetry metric to use for the voice cross-check.** Measured on 2024 Hungarian /
+> Norris, 70 laps:
+>
+> | metric | coefficient of variation | range |
+> |---|---|---|
+> | `throttle_reversals` | **8.0%** | 23–33 |
+> | `brake_applications` | **7.0%** | 10–14 |
+> | `throttle_mean` | 2.9% | 49.3–58.4 |
+> | `brake_variance` | 1.7% | 40.9–44.7 |
+> | `throttle_variance` | 1.3% | 40.4–44.3 |
+>
+> The std-based "variance" metrics barely move, because the standard deviation of a 0–100
+> duty-cycle signal over a full lap is dominated by **circuit layout** — which is identical every
+> lap — rather than by driver state. The count-based metrics vary ~5× more and are the ones that
+> can actually carry a signal. **Use `throttle_reversals` and `brake_applications` for the
+> cross-check in PLAN.md 5B.**
+>
+> Even 8% CV is modest. If the cross-check comes back near zero, report that honestly — a null
+> result on an independent channel is a real finding and far better than quietly dropping it.
 
 ### `flags`
 All booleans, all default `false`.

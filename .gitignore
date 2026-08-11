@@ -36,7 +36,11 @@ data/raw/
 # Cached OpenF1 responses ARE committed on purpose: they are tiny (~80K per session),
 # and the API is rate-limited (3 req/s) and unofficial. Committing them means nobody
 # re-fetches, and the demo never depends on the network. See docs/TEAM.md rule 5.4.
-# Only car_data is excluded — it is ~3.7 Hz telemetry and far too large.
+#
+# EXCEPT car_data: 3.75 Hz telemetry is ~4.3 MB of raw JSON per driver-session. The
+# per-lap aggregates in lap_context__*.json are committed instead (PLAN.md C10).
+# Re-fetch with `python scripts/04_ingest_context.py` — 11 requests, ~15s.
+data/context/raw/car_data__*
 data/context/car_data_raw/
 
 # fastf1
