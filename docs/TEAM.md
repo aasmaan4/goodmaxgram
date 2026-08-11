@@ -27,8 +27,26 @@ min", use the repo for everything that has consequences.
 
 ## 2. Claim work before you start it
 
-One GitHub Issue per part of `PLAN.md`. Assign yourself before you write a line. If an Issue is
-already assigned, pick a different one or comment on it.
+**The Issues already exist — one per part of `PLAN.md`.** Assign yourself before you write a line.
+If an Issue is already assigned, pick a different one or comment on it.
+
+| # | Issue | Lane |
+|---|---|---|
+| [#1](../../issues/1) | D1 — confirm the time budget | decision, **blocks scoping** |
+| [#2](../../issues/2) | D3 — SER model bake-off | ml |
+| [#3](../../issues/3) | D4 — serve audio or peaks only | decision |
+| [#4](../../issues/4) | Part 1 — skeleton, mock JSON, deploy hello-world | backend |
+| [#5](../../issues/5) | Part 2 — ingest, curation, hand-labelling | data + story |
+| [#6](../../issues/6) | Part 3 — inference core | ml |
+| [#7](../../issues/7) | Part 4 — fusion + eval | ml |
+| [#8](../../issues/8) | Part 5 — correlation + confound control | data |
+| [#9](../../issues/9) | Part 6 — FastAPI, fixtures, Docker | backend |
+| [#10](../../issues/10) | Part 7 — frontend dashboard | frontend |
+| [#11](../../issues/11) | Part 8 — Replay Mode | frontend |
+| [#12](../../issues/12) | Part 10 — video, deck, rehearsal | story |
+
+**Start here:** #4 (`data/mock_response.json`) unblocks the entire frontend lane, so it is the highest
+priority item in the repo right now. #1 changes how much we attempt, so answer it early.
 
 Suggested ownership split — the parts are deliberately low-overlap:
 
