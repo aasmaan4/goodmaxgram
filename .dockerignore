@@ -1,0 +1,28 @@
+# Keep the image small and the build fast. There is no Docker on the dev machine to
+# check this against, so the rule is: exclude anything the running backend does not read.
+
+.git
+.gitignore
+.venv
+**/__pycache__
+**/*.pyc
+.DS_Store
+.env
+
+# Frontend deploys to Vercel, not into this image.
+frontend/
+
+# Raw OpenF1 response cache — hundreds of files, already reduced into the per-lap and
+# per-clip context tables that the fixtures were built from. Never read at request time.
+data/context/raw/
+
+# Clip audio is licence-sensitive and gitignored anyway. The backend serves precomputed
+# analysis, not audio; whether the deployed app serves audio at all is decision D4
+# (issue #3) and is still open.
+data/clips/
+
+# Planning docs are not read at runtime — the schema validator is a Python module in
+# scripts/, not a parser of schema.md.
+PLAN.md
+docs/
+README.md

@@ -18,7 +18,8 @@ duckdb==1.5.5          # reads the HF parquet remotely, column-pruned — no 2.5
 #   noisereduce
 
 # --- backend (Part 6) -------------------------------------------------------
-# Added by whoever picks up issue #9:
-#   fastapi
-#   uvicorn[standard]
-#   python-multipart    <- required for file upload on /analyze
+# LOCAL DEV ONLY. The Space installs backend/requirements.txt instead, and the two are
+# supposed to DIFFER — see C19. Do not unify them.
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+# python-multipart   <- add when /analyze accepts a real upload (issue #6)

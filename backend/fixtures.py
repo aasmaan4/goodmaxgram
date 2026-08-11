@@ -1,0 +1,104 @@
+"""Fixture loading and self-validation.
+
+Every demo path reads from disk. Nothing is computed at request time, nothing calls
+OpenF1, nothing loads a model. That is a deliberate constraint from PLAN.md Part 6: the
+demo must not be able to fail because a rate-limited unofficial API had a bad minute.
+
+Fixtures are validated against docs/schema.md AT STARTUP, not lazily. A contract
+violation should crash the container on boot, where we see it, rather than surface as a
+broken panel in front of a judge.
+
+Until the fusion layer (issue #7) produces real per-clip output, the fixture set falls
+back to data/mock_response.json and data/mock_session.json. `/version` reports which
+source is live, so "is this real?" is answerable from the API rather than by reading the
+deploy log.
+"""
+
+from __future__ import annotations
+
+import json
+import pathlib
+import sys
+
+REPO = pathlib.Path(__file__).resolve().parent.parent
+FIXTURES_DIR = REPO / "data" / "fixtures"
+MOCK_CLIP = REPO / "data" / "mock_response.json"
+MOCK_SESSION = REPO / "data" / "mock_session.json"
+
+sys.path.insert(0, str(REPO / "scripts"))
+from importlib import import_module
+
+_validator = import_module("03_validate_schema")
+validate_clip = _validator.validate_clip
+validate_session = _validator.validate_session
+SchemaError = _validator.SchemaError
+
+
+class FixtureStore:
+    def __init__(self) -> None:
+        self.clips: dict[str, dict] = {}
+        self.sessions: dict[str, dict] = {}
+        self.source: str = "none"
+        self.warnings: list[str] = []
+
+    # -- loading ------------------------------------------------------------
+
+    def load(self) -> "FixtureStore":
+        real = sorted(FIXTURES_DIR.glob("clip__*.json")) if FIXTURES_DIR.exists() else []
+        if real:
+            self.source = "precomputed"
+            for path in real:
+                self._add_clip(json.loads(path.read_text()), path.name)
+            for path in sorted(FIXTURES_DIR.glob("session__*.json")):
+                self._add_session(json.loads(path.read_text()), path.name)
+        else:
+            # No real fixtures yet — serve the mocks so the frontend has a live,
+            # schema-valid endpoint to build against. Flagged, not disguised.
+            self.source = "mock"
+            if MOCK_CLIP.exists():
+                self._add_clip(json.loads(MOCK_CLIP.read_text()), MOCK_CLIP.name)
+            if MOCK_SESSION.exists():
+                self._add_session(json.loads(MOCK_SESSION.read_text()), MOCK_SESSION.name)
+        return self
+
+    def _add_clip(self, payload: dict, origin: str) -> None:
+        try:
+            self.warnings += [f"{origin}: {w}" for w in validate_clip(payload, origin)]
+        except SchemaError as exc:
+            raise RuntimeError(f"fixture {origin} violates docs/schema.md: {exc}") from exc
+        self.clips[payload["identity"]["clip_id"]] = payload
+
+    def _add_session(self, payload: dict, origin: str) -> None:
+        try:
+            self.warnings += [f"{origin}: {w}" for w in validate_session(payload, origin)]
+        except SchemaError as exc:
+            raise RuntimeError(f"fixture {origin} violates docs/schema.md: {exc}") from exc
+        ident = payload["identity"]
+        self.sessions[self._key(ident["session_key"], ident["driver_number"])] = payload
+
+    @staticmethod
+    def _key(session_key: int, driver_number: int) -> str:
+        return f"{session_key}/{driver_number}"
+
+    # -- reads --------------------------------------------------------------
+
+    def clip(self, clip_id: str) -> dict | None:
+        return self.clips.get(clip_id)
+
+    def session(self, session_key: int, driver_number: int) -> dict | None:
+        return self.sessions.get(self._key(session_key, driver_number))
+
+    def index(self) -> list[dict]:
+        """The /clips listing. Deliberately thin — the UI paginates on this."""
+        rows = []
+        for payload in self.clips.values():
+            ident, fusion = payload["identity"], payload["fusion"]
+            rows.append({
+                "clip_id": ident["clip_id"],
+                "driver_id": ident["driver_id"],
+                "lap_number": ident["lap_number"],
+                "label": fusion["label"],
+                "confidence": fusion["confidence"],
+                "duration_s": ident["duration_s"],
+            })
+        return sorted(rows, key=lambda r: (r["lap_number"] is None, r["lap_number"]))

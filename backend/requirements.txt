@@ -1,0 +1,22 @@
+# SPACE ONLY — do not merge this with the repo-root requirements.txt.
+#
+# C19: the dev machine is an Intel Mac (x86_64), where PyTorch stops at 2.2.2 and drags
+# numpy<2 and transformers<5 along with it. The Space is Linux and has none of those
+# limits. Unifying the two files silently downgrades the Space to an ancient stack, and
+# the `download.pytorch.org/whl/cpu` index that is correct here resolves to something
+# useless on the Mac. They are supposed to differ. Keep them apart.
+
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+
+# The demo path is precomputed fixtures + schema validation, which needs nothing else.
+# Everything below this line is only reachable when PREFETCH_MODELS=1 at build time and
+# ENABLE_LIVE=1 at run time. Keeping them out of the default build is what takes the
+# image from ~25 minutes to ~2.
+#
+# torch==2.5.1
+# transformers==4.47.1
+# praat-parselmouth==0.4.5
+# soundfile==0.12.1
+# scipy==1.14.1
+# numpy==2.2.1

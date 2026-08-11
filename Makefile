@@ -6,11 +6,13 @@
 
 PY := .venv/bin/python
 
-.PHONY: help setup verify survey join mock validate clean-cache
+.PHONY: help setup verify survey join mock validate clean-cache serve warm
 
 help:
 	@echo "make setup     create .venv on Python 3.11 and install requirements.txt"
 	@echo "make verify    survey + join + validate — proves your setup works"
+	@echo "make serve     run the backend locally on :7860, same port as the Space"
+	@echo "make warm URL=https://...hf.space   keep the Space awake + check the contract"
 	@echo "make survey    re-run the dataset survey (cached; delete the parquet to refetch)"
 	@echo "make join      re-run the dataset<->OpenF1 join verification"
 	@echo "make join RACE=2023_Monaco_Grand_Prix DRIVER=CARSAI01"
@@ -38,6 +40,17 @@ mock:
 #   python scripts/03_validate_schema.py backend/fixtures/*.json
 validate:
 	$(PY) scripts/03_validate_schema.py
+
+# Port 7860 matches the Space, so the frontend's VITE_API_BASE is the only thing that
+# differs between local and deployed.
+serve:
+	$(PY) -m uvicorn backend.app:app --reload --port 7860
+
+# Free Spaces sleep on inactivity. Run this before a demo — it also re-validates a
+# served payload against the frozen schema each cycle.
+warm:
+	@test -n "$(URL)" || { echo "usage: make warm URL=https://<user>-<space>.hf.space"; exit 1; }
+	$(PY) scripts/11_warm_ping.py $(URL)
 
 survey:
 	$(PY) scripts/00_survey_dataset.py
