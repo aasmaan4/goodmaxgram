@@ -13,10 +13,16 @@ to route attention, and to show our reasoning when we do.
 
 | | |
 |---|---|
-| Phase | **Part 0 — foundations** (see [PLAN.md](PLAN.md)) |
-| Frontend | not deployed yet |
-| Backend | not deployed yet |
-| Schema | see [docs/schema.md](docs/schema.md) — **frozen, do not change without a version bump** |
+| Phase | **A — vertical slice** ([timeline](PLAN.md#timeline--two-deadlines-not-one)) |
+| Data foundation | ✅ join verified, context ingested, `n=22` for correlation |
+| Mock payloads | ✅ `data/mock_response.json` + `mock_session.json` — frontend unblocked |
+| Schema | ✅ frozen at `1.0.0`, machine-validated ([docs/schema.md](docs/schema.md)) |
+| Inference | not started — [#6](../../issues/6) |
+| Frontend | not deployed yet — [#10](../../issues/10) |
+| Backend | not deployed yet — [#9](../../issues/9) |
+
+Demo target: **2024 Hungarian GP · Lando Norris · 32 clips · 70 laps.**
+Findings so far: [docs/part0-findings.md](docs/part0-findings.md)
 
 ### New to the team? Start here → **[docs/getting-started.md](docs/getting-started.md)**
 
