@@ -13,8 +13,8 @@
         "f0_range": 59.2223,
         "voiced_fraction": 0.3008,
         "rms_mean": 0.0798,
-        "intensity_mean": 12.9502,
-        "intensity_std": 130.1489,
+        "intensity_mean": 67.5872,
+        "intensity_std": 9.6693,
         "pause_ratio": 0.2064,
         "articulation_rate": 4.7015,
         "jitter": 3.162,
@@ -28,9 +28,9 @@
         {
           "model_name": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
           "kind": "dimensional",
-          "arousal": -0.0075,
-          "dominance": 0.0056,
-          "valence": -0.0084,
+          "arousal": 0.6024,
+          "dominance": 0.6528,
+          "valence": 0.6438,
           "class_probs": null
         }
       ]
@@ -48,8 +48,8 @@
         "f0_range": 87.7906,
         "voiced_fraction": 0.2809,
         "rms_mean": 0.0378,
-        "intensity_mean": -21.2129,
-        "intensity_std": 152.5456,
+        "intensity_mean": 63.1951,
+        "intensity_std": 6.6424,
         "pause_ratio": 0.2529,
         "articulation_rate": 2.8608,
         "jitter": 1.7566,
@@ -63,9 +63,9 @@
         {
           "model_name": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
           "kind": "dimensional",
-          "arousal": -0.0072,
-          "dominance": 0.0056,
-          "valence": -0.0076,
+          "arousal": 0.5398,
+          "dominance": 0.5512,
+          "valence": 0.5634,
           "class_probs": null
         }
       ]
@@ -83,8 +83,8 @@
         "f0_range": 42.8391,
         "voiced_fraction": 0.2413,
         "rms_mean": 0.0604,
-        "intensity_mean": -55.4245,
-        "intensity_std": 171.7254,
+        "intensity_mean": 65.6341,
+        "intensity_std": 9.765,
         "pause_ratio": 0.4589,
         "articulation_rate": 3.5928,
         "jitter": 2.0793,
@@ -98,9 +98,9 @@
         {
           "model_name": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
           "kind": "dimensional",
-          "arousal": -0.0073,
-          "dominance": 0.0057,
-          "valence": -0.0075,
+          "arousal": 0.4026,
+          "dominance": 0.452,
+          "valence": 0.4303,
           "class_probs": null
         }
       ]
@@ -118,8 +118,8 @@
         "f0_range": 65.3,
         "voiced_fraction": 0.1064,
         "rms_mean": 0.0552,
-        "intensity_mean": -129.1652,
-        "intensity_std": 180.5835,
+        "intensity_mean": 66.8226,
+        "intensity_std": 12.4467,
         "pause_ratio": 0.6254,
         "articulation_rate": 3.3416,
         "jitter": 1.3743,
@@ -133,9 +133,79 @@
         {
           "model_name": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
           "kind": "dimensional",
-          "arousal": -0.0073,
-          "dominance": 0.0067,
-          "valence": -0.0071,
+          "arousal": 0.7586,
+          "dominance": 0.757,
+          "valence": 0.4683,
+          "class_probs": null
+        }
+      ]
+    },
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_150439",
+      "lap_number": 2,
+      "is_compilation": false,
+      "transcription": "Yeah, he committed to the outside, so he knew he would run off. You can't do that.",
+      "prosody": {
+        "duration_s": 8.112,
+        "voiced_s": 4.413,
+        "f0_mean": 141.011,
+        "f0_std": 23.2581,
+        "f0_range": 83.883,
+        "voiced_fraction": 0.2186,
+        "rms_mean": 0.0769,
+        "intensity_mean": 71.7172,
+        "intensity_std": 5.7223,
+        "pause_ratio": 0.4438,
+        "articulation_rate": 3.852,
+        "jitter": 1.7201,
+        "shimmer": 11.4331,
+        "hnr": 3.3353,
+        "word_count": 17,
+        "insufficient_speech": false,
+        "low_snr": false
+      },
+      "ser": [
+        {
+          "model_name": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
+          "kind": "dimensional",
+          "arousal": 0.6781,
+          "dominance": 0.698,
+          "valence": 0.5712,
+          "class_probs": null
+        }
+      ]
+    },
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_150625",
+      "lap_number": 3,
+      "is_compilation": false,
+      "transcription": "We've informed Rose Control Bugger the regulation they should give the petition back or face a more severe penalty. Yeah, he was only ahead because he brakes made since he committed to the exit.",
+      "prosody": {
+        "duration_s": 13.896,
+        "voiced_s": 10.427,
+        "f0_mean": 151.9594,
+        "f0_std": 22.7658,
+        "f0_range": 52.8713,
+        "voiced_fraction": 0.3655,
+        "rms_mean": 0.0877,
+        "intensity_mean": 71.5115,
+        "intensity_std": 6.4316,
+        "pause_ratio": 0.2428,
+        "articulation_rate": 3.2609,
+        "jitter": 2.054,
+        "shimmer": 10.1723,
+        "hnr": 4.7101,
+        "word_count": 34,
+        "insufficient_speech": false,
+        "low_snr": false
+      },
+      "ser": [
+        {
+          "model_name": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
+          "kind": "dimensional",
+          "arousal": 0.7815,
+          "dominance": 0.7966,
+          "valence": 0.6163,
           "class_probs": null
         }
       ]

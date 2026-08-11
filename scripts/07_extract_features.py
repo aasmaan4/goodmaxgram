@@ -155,15 +155,61 @@ def prosody_features(audio: np.ndarray, sr: int, word_count: int) -> dict:
 # --- SER -----------------------------------------------------------------------
 
 
+def _build_audeering_model(model_name: str):
+    """audeering's model needs its own head — AutoModel silently gives you the wrong thing.
+
+    The checkpoint is a wav2vec2 encoder plus a small regression head producing
+    arousal / dominance / valence. `AutoModel` loads only the encoder, so you end up
+    averaging hidden states and every clip returns nearly the same tiny number
+    (measured: every clip came back at about -0.007 before this was fixed). The head
+    has to be declared explicitly, matching the architecture in the model card.
+    """
+    import torch
+    import torch.nn as nn
+    from transformers.models.wav2vec2.modeling_wav2vec2 import (
+        Wav2Vec2Model,
+        Wav2Vec2PreTrainedModel,
+    )
+
+    class RegressionHead(nn.Module):
+        def __init__(self, config):
+            super().__init__()
+            self.dense = nn.Linear(config.hidden_size, config.hidden_size)
+            self.dropout = nn.Dropout(config.final_dropout)
+            self.out_proj = nn.Linear(config.hidden_size, config.num_labels)
+
+        def forward(self, features):
+            x = self.dropout(features)
+            x = torch.tanh(self.dense(x))
+            x = self.dropout(x)
+            return self.out_proj(x)
+
+    class EmotionModel(Wav2Vec2PreTrainedModel):
+        def __init__(self, config):
+            super().__init__(config)
+            self.config = config
+            self.wav2vec2 = Wav2Vec2Model(config)
+            self.classifier = RegressionHead(config)
+            self.init_weights()
+
+        def forward(self, input_values, **kwargs):
+            hidden = self.wav2vec2(input_values)[0].mean(dim=1)
+            return hidden, self.classifier(hidden)
+
+    return EmotionModel.from_pretrained(model_name)
+
+
 def load_ser(model_name: str, kind: str):
-    from transformers import AutoFeatureExtractor, AutoModel, AutoModelForAudioClassification
+    from transformers import AutoFeatureExtractor, AutoModelForAudioClassification
 
     extractor = AutoFeatureExtractor.from_pretrained(model_name)
     if kind == "dimensional":
-        # audeering's model is a regression head over wav2vec2 producing
-        # arousal / dominance / valence in [0, 1].
-        model = AutoModel.from_pretrained(model_name, trust_remote_code=True)
+        model = _build_audeering_model(model_name)
     else:
+        # NOTE (C21): checkpoints that ship only pytorch_model.bin cannot be loaded by
+        # transformers >= 4.56 unless torch >= 2.6. This machine is an Intel Mac capped
+        # at torch 2.2.2 (C19), so superb/hubert-large-superb-er fails locally. It will
+        # load fine on the Linux Space. Prefer models with safetensors weights.
         model = AutoModelForAudioClassification.from_pretrained(model_name)
     model.eval()
     return extractor, model

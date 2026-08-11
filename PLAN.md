@@ -1,7 +1,7 @@
 # PS1 — The Silent Co-Driver — BUILD PLAN
 
-> Operator: solo + Claude Code. The source guide's 4-person split does not apply; this plan is
-> resequenced for one person driving an agent, which makes the **cut list** (Part 12) load-bearing.
+> Team of several + Claude Code. Lanes and issue ownership are in docs/TEAM.md.
+> New here? Start with **docs/getting-started.md**, then this file.
 
 **One-line thesis:** this is a signal-routing problem, not a prediction problem. Deliverable is an
 attention-routing dashboard that surfaces the handful of moments in a race where someone should
@@ -12,7 +12,8 @@ have listened — not an emotion classifier claiming accuracy it cannot defend.
 1. Arousal × Valence instead of a flat label → detects **fatigue**, which categorical SER models have no class for.
 2. **Personal baselines** — z-scored against that driver's own session, not a global scale.
 3. **Real telemetry + real radio timestamps** — 14.7k CC BY radio clips joined on UTC to OpenF1 laps,
-   stints, weather, race control and car telemetry. Cross-validated across two independent sources.
+   stints, weather, race control and car telemetry. Alignment **verified** at 0.0s across 32/32
+   clips. (Not "independent corroboration" — both share the F1 livetiming feed. See findings §1.)
 4. **Lead/lag analysis, properly controlled** — does elevated arousal precede lap degradation, after
    removing tyre age, safety cars, and weather?
 5. **Interpretability** — linear fusion means exact per-feature attribution, not a softmax.
@@ -595,6 +596,15 @@ age + gaps + flags advancing in step with the voice state.
   corrupt both SER output and the personal baseline.
   **Handling: exclude by length/duration threshold; do not attempt diarisation.** Apply a duration
   floor (~2s) as well. 3% is a cheap loss.
+- **C21. `superb/hubert-large-superb-er` cannot load locally.** It ships only
+  `pytorch_model.bin`, and transformers >= 4.56 refuses `.bin` checkpoints unless torch >= 2.6 —
+  we are capped at 2.2.2 by C19. It will load on the Linux Space. Prefer safetensors checkpoints
+  for any second SER model.
+- **C22. `audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim` needs its own head class.**
+  `AutoModel` loads only the wav2vec2 encoder, so you silently average hidden states and every
+  clip returns roughly the same tiny value (measured: ~-0.007 for all clips). Declare the
+  `RegressionHead` + `EmotionModel` classes explicitly as in the model card. After the fix the
+  outputs are sane and discriminating (arousal 0.40-0.78, valence 0.43-0.64 across 6 clips).
 - **C16. TEAM RADIO CONTAINS THE ENGINEER, NOT JUST THE DRIVER — project-threatening, mitigated.**
   Most clips are the race engineer; some contain both voices. Unseparated SER measures the wrong
   person and poisons the personal baseline. Detectable because the channels differ physically:
