@@ -1,0 +1,24 @@
+# Pinned on purpose. An unpinned dep that resolves differently on the HF Space than
+# on your laptop costs a 20-minute rebuild to discover. See docs/TEAM.md rule 6.
+#
+# Python 3.11 or 3.12 ONLY. Not 3.14 — torch publishes no wheels for it and the
+# install fails confusingly. The machine default on at least one of our laptops is
+# 3.14, so check with `python --version` inside the venv.
+
+# --- data layer (Parts 0, 2, 5) ---------------------------------------------
+duckdb==1.5.5          # reads the HF parquet remotely, column-pruned — no 2.5GB download
+
+# --- inference (Part 3) -----------------------------------------------------
+# Added by whoever picks up issue #6. Expected set, do not install blind:
+#   torch --index-url https://download.pytorch.org/whl/cpu   <- CPU wheel, much smaller
+#   transformers
+#   librosa
+#   praat-parselmouth   <- jitter/shimmer; librosa CANNOT compute these
+#   soundfile
+#   noisereduce
+
+# --- backend (Part 6) -------------------------------------------------------
+# Added by whoever picks up issue #9:
+#   fastapi
+#   uvicorn[standard]
+#   python-multipart    <- required for file upload on /analyze

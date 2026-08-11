@@ -18,8 +18,23 @@ to route attention, and to show our reasoning when we do.
 | Backend | not deployed yet |
 | Schema | see [docs/schema.md](docs/schema.md) — **frozen, do not change without a version bump** |
 
-Read **[PLAN.md](PLAN.md)** for the full 15-part build plan, and
-**[docs/TEAM.md](docs/TEAM.md)** before your first commit.
+### New to the team? Start here → **[docs/getting-started.md](docs/getting-started.md)**
+
+Zero to your first commit in 20 minutes. Two commands:
+
+```bash
+make setup
+```
+
+```bash
+make verify
+```
+
+Then read [PLAN.md](PLAN.md) for the full build plan and claim an
+[issue](../../issues). Coordination rules are in [docs/TEAM.md](docs/TEAM.md).
+
+> **Do Step 1 first.** Every team member needs a Hugging Face account — it is a submission
+> requirement, and one missing account invalidates the entry.
 
 ---
 
