@@ -616,10 +616,42 @@ age + gaps + flags advancing in step with the voice state.
   Implemented in `scripts/08_speaker_channel.py` (acoustic + text cues → driver/engineer/mixed).
   **Consequence: only 5 of 32 clips are driver speech, 4 with a lap number.** Honest driver-only
   n is ~4, not 22, and the baseline needs 8.
-  **Fix: (a) segment-level HNR separation inside clips to recover driver speech from `mixed` and
+  **Fix: (a) segment-level separation inside clips to recover driver speech from `mixed` and
   `engineer` clips — that is where the lost signal is; (b) pool multiple races for the baseline,
   which doubles as the Phase D cross-event baseline experiment.** Disclosed fallback: score the
   exchange rather than the driver.
+  **Status: (a) is implemented in `scripts/09_segment_speakers.py` and moved driver-attributable
+  clips from 5 to 8 — see C23. That meets the baseline minimum of 8 exactly, with no margin, so
+  (b) is still needed.**
+- **C23. Segment-level separation must NOT use HNR — use spectral centroid.** HNR is the right
+  discriminator at clip level (C16) and collapses at segment level. Measured within-clip HNR
+  spread is a median of **3.76 dB** against a between-cluster gap of **4.27 dB**: within-speaker
+  variation is as large as the between-speaker difference, so a global HNR threshold splits loud
+  clean moments from quiet noisy ones *inside one speaker*. Proof it fails — of speech inside
+  clips that C16's classifier confidently called `engineer`, an HNR threshold labelled **54%** of
+  it `driver`, and the resulting driver/engineer prosody distributions were identical
+  (articulation_rate 3.660 vs 3.666, pause_ratio 0.004 vs 0.004).
+  **Spectral centroid works** because it is a property of the transmission path, not of the
+  moment: the helmet mic carries broadband engine and wind noise, the pit-wall headset does not.
+  Note the direction is the **opposite** of the naive codec story — the driver has *more*
+  high-frequency energy, because noise is broadband. Validated on text-only labels (acoustically
+  independent, so not circular): engineer clips fall in a tight **1014–1697 Hz** band across 11
+  clips, the one unambiguous driver-text clip sits at **2383 Hz**.
+  After the swap, agreement with clip-level labels is coherent — 08-`driver` clips are 65% driver
+  speech, 08-`mixed` 39%, 08-`engineer` **3%**. HNR is not used for the assignment and therefore
+  serves as an independent check: it separates the two resulting populations at **2.62 vs 7.15**.
+  **Honest weakness: pitch does NOT separate them (141.0 vs 142.6 Hz).** For two different
+  speakers that is weaker evidence than we would like, and it is why the final validation of this
+  still needs a human ear, not another metric.
+- **C24. `articulation_rate` is not recoverable at segment level — it is degenerate, not null.**
+  No per-segment transcript exists, so words must be apportioned by share of speech time. That
+  makes the rate algebraically identical for both channels: `(words × share) / (share × total)`
+  cancels to `words / total` regardless of channel. The first run duly reported driver 3.588 vs
+  engineer 3.592, which looks like a null result and is actually arithmetic. `pause_ratio` fails
+  differently — splicing segments deletes the silence between them, so it is ~0 by construction.
+  **Both are nulled in segment prosody.** `pause_ratio` is replaced by `pause_ratio_timeline`,
+  measured on the original timeline as gaps between consecutive same-channel segments. Recovering
+  a real articulation rate needs forced alignment or windowed Whisper.
 - **C17. Dataset audio is 48 kHz, not the 16 kHz the dataset card states.** Every speech model
   expects 16 kHz. Resample (`scripts/07_extract_features.py` does).
 - **C18. librosa is unnecessary and unbuildable here.** `librosa` → `numba` → `llvmlite` fails to
