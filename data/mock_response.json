@@ -1,0 +1,312 @@
+{
+  "identity": {
+    "clip_id": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_162509",
+    "driver_id": "LANNOR01",
+    "driver_number": 4,
+    "driver_acronym": "NOR",
+    "driver_full_name": "Lando Norris",
+    "team_name": "McLaren",
+    "headshot_url": null,
+    "grand_prix": "2024 Hungarian Grand Prix",
+    "race_id": "2024_Hungarian_Grand_Prix",
+    "session_key": 9566,
+    "meeting_key": 1241,
+    "session_date": "2024-07-21",
+    "message_timestamp_utc": "2024-07-21T14:25:32.173000+00:00",
+    "duration_s": 4.6,
+    "lap_number": 59,
+    "lap_assignment_confidence": "high"
+  },
+  "transcript": {
+    "text": "Turn four, turn eleven. It's gonna get boring.",
+    "source_model": "openai/whisper-small",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 2.1,
+        "text": "Turn four, turn eleven.",
+        "no_speech_prob": 0.04
+      },
+      {
+        "start": 2.4,
+        "end": 4.6,
+        "text": " It's gonna get boring.",
+        "no_speech_prob": 0.07
+      }
+    ],
+    "dataset_transcription": "Turn four, turn eleven. It's gonna get boring.",
+    "asr_agreement": 0.94
+  },
+  "prosody": {
+    "f0_mean": {
+      "raw": 114.6,
+      "z": -1.22
+    },
+    "f0_std": {
+      "raw": 17.8,
+      "z": -0.9
+    },
+    "articulation_rate": {
+      "raw": 3.05,
+      "z": -1.4
+    },
+    "pause_ratio": {
+      "raw": 0.42,
+      "z": 1.6
+    },
+    "rms_mean": {
+      "raw": 0.031,
+      "z": -1.1
+    },
+    "jitter": {
+      "raw": 1.94,
+      "z": 0.41
+    },
+    "shimmer": {
+      "raw": 7.21,
+      "z": 0.53
+    }
+  },
+  "ser": [
+    {
+      "model_name": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
+      "kind": "dimensional",
+      "class_probs": null,
+      "arousal": 0.31,
+      "valence": 0.42,
+      "dominance": 0.38
+    },
+    {
+      "model_name": "superb/hubert-large-superb-er",
+      "kind": "categorical",
+      "class_probs": {
+        "ang": 0.11,
+        "hap": 0.06,
+        "neu": 0.55,
+        "sad": 0.28
+      },
+      "arousal": null,
+      "valence": null,
+      "dominance": null
+    }
+  ],
+  "text_sentiment": {
+    "score": -0.46,
+    "model_name": "cardiffnlp/twitter-roberta-base-sentiment-latest"
+  },
+  "fusion": {
+    "arousal": -1.25,
+    "valence": -0.42,
+    "label": "FATIGUED",
+    "confidence": 0.68,
+    "contributions": [
+      {
+        "feature": "ser_activation",
+        "weight": 0.4,
+        "z": -1.05,
+        "signed_contribution": -0.42
+      },
+      {
+        "feature": "f0_std",
+        "weight": 0.25,
+        "z": -0.9,
+        "signed_contribution": -0.225
+      },
+      {
+        "feature": "articulation_rate",
+        "weight": 0.2,
+        "z": -1.4,
+        "signed_contribution": -0.28
+      },
+      {
+        "feature": "rms_mean",
+        "weight": 0.15,
+        "z": -1.1,
+        "signed_contribution": -0.165
+      },
+      {
+        "feature": "pause_ratio",
+        "weight": -0.1,
+        "z": 1.6,
+        "signed_contribution": -0.16
+      }
+    ]
+  },
+  "context": {
+    "lap_duration": 82.219,
+    "lap_delta": 0.38,
+    "sector_durations": [
+      29.598,
+      29.282,
+      23.339
+    ],
+    "is_pit_out_lap": false,
+    "pit_duration": null,
+    "compound": "HARD",
+    "tyre_age": 13,
+    "stint_number": 3,
+    "active_flag": "GREEN",
+    "race_control_nearby": [
+      {
+        "lap_number": 57,
+        "category": "Flag",
+        "flag": "BLUE",
+        "scope": "Driver",
+        "message": "WAVED BLUE FLAG FOR CAR 77 (BOT) TIMED AT 16:21:48"
+      },
+      {
+        "lap_number": 57,
+        "category": "Flag",
+        "flag": "BLUE",
+        "scope": "Driver",
+        "message": "WAVED BLUE FLAG FOR CAR 23 (ALB) TIMED AT 16:22:05"
+      },
+      {
+        "lap_number": 57,
+        "category": "Flag",
+        "flag": "BLUE",
+        "scope": "Driver",
+        "message": "WAVED BLUE FLAG FOR CAR 2 (SAR) TIMED AT 16:22:18"
+      },
+      {
+        "lap_number": 57,
+        "category": "Flag",
+        "flag": "BLUE",
+        "scope": "Driver",
+        "message": "WAVED BLUE FLAG FOR CAR 2 (SAR) TIMED AT 16:22:45"
+      },
+      {
+        "lap_number": 58,
+        "category": "Flag",
+        "flag": "BLUE",
+        "scope": "Driver",
+        "message": "WAVED BLUE FLAG FOR CAR 2 (SAR) TIMED AT 16:23:04"
+      },
+      {
+        "lap_number": 58,
+        "category": "Flag",
+        "flag": "BLUE",
+        "scope": "Driver",
+        "message": "WAVED BLUE FLAG FOR CAR 31 (OCO) TIMED AT 16:23:16"
+      },
+      {
+        "lap_number": 58,
+        "category": "Flag",
+        "flag": "BLUE",
+        "scope": "Driver",
+        "message": "WAVED BLUE FLAG FOR CAR 23 (ALB) TIMED AT 16:23:34"
+      },
+      {
+        "lap_number": 58,
+        "category": "Flag",
+        "flag": "BLUE",
+        "scope": "Driver",
+        "message": "WAVED BLUE FLAG FOR CAR 31 (OCO) TIMED AT 16:23:37"
+      },
+      {
+        "lap_number": 58,
+        "category": "Flag",
+        "flag": "BLUE",
+        "scope": "Driver",
+        "message": "WAVED BLUE FLAG FOR CAR 31 (OCO) TIMED AT 16:23:53"
+      },
+      {
+        "lap_number": 58,
+        "category": "Flag",
+        "flag": "BLUE",
+        "scope": "Driver",
+        "message": "WAVED BLUE FLAG FOR CAR 77 (BOT) TIMED AT 16:23:56"
+      },
+      {
+        "lap_number": 59,
+        "category": "Flag",
+        "flag": "BLUE",
+        "scope": "Driver",
+        "message": "WAVED BLUE FLAG FOR CAR 2 (SAR) TIMED AT 16:24:30"
+      },
+      {
+        "lap_number": 59,
+        "category": "Flag",
+        "flag": "BLUE",
+        "scope": "Driver",
+        "message": "WAVED BLUE FLAG FOR CAR 31 (OCO) TIMED AT 16:24:53"
+      },
+      {
+        "lap_number": 59,
+        "category": "Flag",
+        "flag": "BLUE",
+        "scope": "Driver",
+        "message": "WAVED BLUE FLAG FOR CAR 27 (HUL) TIMED AT 16:25:14"
+      },
+      {
+        "lap_number": 60,
+        "category": "Flag",
+        "flag": "BLUE",
+        "scope": "Driver",
+        "message": "WAVED BLUE FLAG FOR CAR 27 (HUL) TIMED AT 16:26:41"
+      },
+      {
+        "lap_number": 60,
+        "category": "Flag",
+        "flag": "BLUE",
+        "scope": "Driver",
+        "message": "WAVED BLUE FLAG FOR CAR 24 (ZHO) TIMED AT 16:26:59"
+      },
+      {
+        "lap_number": 61,
+        "category": "Flag",
+        "flag": "BLUE",
+        "scope": "Driver",
+        "message": "WAVED BLUE FLAG FOR CAR 20 (MAG) TIMED AT 16:27:20"
+      }
+    ],
+    "track_temp": 48.2,
+    "air_temp": 31.4,
+    "rainfall": false,
+    "position": 1,
+    "gap_ahead": null,
+    "gap_behind": 2.41,
+    "under_pressure": false,
+    "brake_variance": 0.084,
+    "throttle_variance": 0.121
+  },
+  "flags": {
+    "whisper_hallucination_suspected": false,
+    "low_snr": false,
+    "baseline_unstable": false,
+    "insufficient_speech": false,
+    "confounded": false
+  },
+  "meta": {
+    "schema_version": "1.0.0",
+    "is_mock": true,
+    "illustrative_fields": [
+      "prosody.*",
+      "ser[*]",
+      "text_sentiment",
+      "fusion.*",
+      "transcript.asr_agreement",
+      "transcript.segments[*].no_speech_prob",
+      "context.lap_delta",
+      "context.brake_variance",
+      "context.throttle_variance",
+      "correlation.*",
+      "cross_check.*",
+      "alerts[*].evidence"
+    ],
+    "warning": "MOCK DATA. Identity, transcript, lap and race-control values are real; all model outputs are illustrative placeholders. Do not quote these numbers.",
+    "model_versions": {
+      "asr": "openai/whisper-small",
+      "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
+      "ser_categorical": "superb/hubert-large-superb-er",
+      "text_sentiment": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+      "vad": "snakers4/silero-vad"
+    },
+    "weights_hash": "mock-0000000",
+    "data_sources": {
+      "audio": "MikCil/f1-team-radio (CC BY 4.0)",
+      "context": "OpenF1 api.openf1.org/v1 (unofficial)"
+    },
+    "computed_at": "2024-07-21T14:25:40+00:00"
+  }
+}

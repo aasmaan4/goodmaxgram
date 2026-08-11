@@ -22,6 +22,97 @@ have listened — not an emotion classifier claiming accuracy it cannot defend.
 
 ---
 
+# TIMELINE — two deadlines, not one
+
+**D1 resolved: ~12h to a progress submission, then until Aug 15 (~3 more days) for the final.**
+
+This is a fundamentally better position than the single-24h-sprint the source guide assumes, and it
+changes what we should build. Two rules follow from it:
+
+1. **The 12h checkpoint is judged on *visible progress*, not completeness.** Optimise for a repo and
+   two live URLs that read as serious work — not for five half-finished parts.
+2. **The extra days should buy depth that raises the ceiling, not just slack.** See Phase D.
+
+## Phase A — next 12h: ship a vertical slice
+
+**Goal: one clip goes in, a real label comes out, both URLs are live.** One complete thin path beats
+five partial ones. A judge glancing at the repo at hour 12 should see a working system, not scaffolding.
+
+| Priority | Item | Issue |
+|---|---|---|
+| 1 | `data/mock_response.json` — unblocks the frontend lane entirely | [#4](../../issues/4) |
+| 2 | HF Space live with `/health`, `/version`, `/clips` serving fixtures | [#4](../../issues/4), [#9](../../issues/9) |
+| 3 | Vercel frontend live, rendering one clip from the mock | [#10](../../issues/10) |
+| 4 | SER bake-off decided (D3) | [#2](../../issues/2) |
+| 5 | Inference core running locally on the 2024 Hungarian clips | [#6](../../issues/6) |
+| 6 | Fusion v1 + quadrant labels on ~20 hand-labelled clips | [#5](../../issues/5), [#7](../../issues/7) |
+
+**Phase A done when:** both URLs return 200, the dashboard renders a real fused result for at least
+one clip, and `README` status table says so. Everything after this is depth.
+
+> Do not attempt the correlation engine, Replay Mode, or car telemetry in Phase A. They are Phase B/C.
+
+## Phase B — day 2: the differentiators
+
+| Item | Issue |
+|---|---|
+| Full OpenF1 ingest (stints, weather, race_control, intervals, pit, position) | [#5](../../issues/5) |
+| Correlation engine 5A — tyre-age residuals, lead/lag, permutation test | [#8](../../issues/8) |
+| Confound control + `confounded` badges surfaced in the UI | [#8](../../issues/8), [#10](../../issues/10) |
+| Contribution bars in the frontend | [#10](../../issues/10) |
+| Eval harness: agreement, confusion matrix, 3-row ablation | [#7](../../issues/7) |
+
+## Phase C — day 3: what makes it look like a product
+
+| Item | Issue |
+|---|---|
+| **Replay Mode — now CORE, not stretch** | [#11](../../issues/11) |
+| `car_data` cross-validation (voice vs braking/throttle variance) | [#8](../../issues/8) |
+| Stress-vs-pressure disambiguation via `intervals` | [#8](../../issues/8) |
+| Two-driver baseline proof (2023 Monaco, Sainz + Russell) | [#5](../../issues/5) |
+| Hardening: all clips, junk handling, latency, error states | [#9](../../issues/9), [#10](../../issues/10) |
+
+## Phase D — extra-time investments the 24h plan could never afford
+
+These exist *only* because we have 3 days. Each directly attacks a question a judge will ask, and
+each is the kind of thing almost no hackathon team ever has time for.
+
+- [ ] **Scale the labelled set from ~30 to ~100 clips.** This is the highest-value use of extra time
+      in the whole project. Our accuracy claim is currently limited by n=30. We have 6,144 clips
+      indexed and labelling is ~1 min each, so ~100 clips is roughly 2 hours of focused work.
+      "Agreement on 100 hand-labelled clips" is a categorically stronger claim than on 30, and it
+      makes the confusion matrix and ablation table actually meaningful.
+- [ ] **Second-race generalisation test.** Tune on 2024 Hungarian, then evaluate **unchanged** on
+      2023 Monaco. Report both numbers. This is the direct answer to *"did you just overfit your
+      weights to one race?"* — and being able to say "held up on a race we didn't tune on" is worth
+      more than any single accuracy figure.
+- [ ] **Per-driver baseline across multiple races.** Does a driver's baseline hold between events, or
+      is it session-specific? Either answer is a genuine finding and strengthens differentiator #2.
+- [ ] **Inter-rater check on labels.** Have a second person label 20 of the same clips blind, report
+      agreement between labellers. If humans only agree 80% of the time, that is the real ceiling on
+      any model — and stating that ceiling is a sophisticated, honest move that reframes the whole
+      accuracy conversation in our favour.
+- [ ] **Optional light fine-tune.** Only with 100+ labels and only if Phases A–C are complete. A
+      small classification head on frozen SER embeddings. Report it as an experiment with honest
+      numbers, not as the headline.
+
+## Phase E — final half-day: submission
+
+Non-negotiable, and it does **not** get compressed just because there is more total time.
+
+- [ ] **Record the demo video.** Hard gate — mp4 exists or we are not finished.
+- [ ] Three slides: architecture · ablation + generalisation · limitations + ethics
+- [ ] Rehearse twice, out loud, with a timer
+- [ ] Buffer. Everything above will overrun.
+
+## Scoping guardrail
+
+More time invites scope creep, which is the main risk of a 3-day window. The cut list (Part 12) still
+applies, and **Phase D items are cut before Phases A–C items**, no matter how interesting they are.
+A polished vertical slice with honest numbers beats a sprawling half-built system.
+
+---
+
 ## PART 0 — Decisions before hour 0
 
 Four decisions gate everything downstream. ~45 min total.
