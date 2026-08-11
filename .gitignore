@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Env / secrets — NEVER commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Node
+node_modules/
+dist/
+.vite/
+frontend/.vercel/
+
+# Model + HF caches
+.cache/
+hf_cache/
+*.onnx
+*.pt
+*.bin
+*.safetensors
+
+# Raw audio — large, and licence-sensitive (see docs/DATA.md)
+data/clips/**/*.mp3
+data/clips/**/*.wav
+data/raw/
+
+# Cached OpenF1 responses ARE committed on purpose: they are tiny (~80K per session),
+# and the API is rate-limited (3 req/s) and unofficial. Committing them means nobody
+# re-fetches, and the demo never depends on the network. See docs/TEAM.md rule 5.4.
+# Only car_data is excluded — it is ~3.7 Hz telemetry and far too large.
+data/context/car_data_raw/
+
+# fastf1
+cache/
+fastf1_cache/
+
+# OS
+.DS_Store

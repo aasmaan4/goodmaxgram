@@ -1,0 +1,127 @@
+# The Silent Co-Driver
+
+**Attention routing for F1 race radio.** Engineers watch numbers during a race, so nobody is
+listening to *how* the driver sounds. This surfaces the handful of moments in a session where
+someone should have listened.
+
+It is a **triage tool, not a diagnostic.** We do not claim to classify emotion accurately. We claim
+to route attention, and to show our reasoning when we do.
+
+---
+
+## Status
+
+| | |
+|---|---|
+| Phase | **Part 0 — foundations** (see [PLAN.md](PLAN.md)) |
+| Frontend | not deployed yet |
+| Backend | not deployed yet |
+| Schema | see [docs/schema.md](docs/schema.md) — **frozen, do not change without a version bump** |
+
+Read **[PLAN.md](PLAN.md)** for the full 15-part build plan, and
+**[docs/TEAM.md](docs/TEAM.md)** before your first commit.
+
+---
+
+## What it does
+
+1. Takes a real F1 team-radio clip with its true UTC timestamp.
+2. Runs three things over it: ASR (words), speech emotion recognition (tone), prosodic DSP (pitch,
+   rate, energy, pauses, jitter/shimmer).
+3. Fuses them into **arousal × valence** — a two-axis model of affect, rather than one flat label.
+   This is what lets us detect **fatigue**, which categorical emotion models have no class for and
+   which is arguably the more dangerous state.
+4. Z-scores against **that driver's own session baseline**, so a naturally loud driver is not
+   mistaken for a stressed one.
+5. Joins to official lap timing, tyre stints, weather, race control and car telemetry — then asks
+   whether elevated arousal *precedes* lap degradation, while controlling for tyre age, safety cars
+   and rain.
+
+## Why it should be believed
+
+- **Two independent channels.** Voice-derived arousal is cross-checked against the driver's physical
+  inputs (braking and throttle variance) from car telemetry — data the audio models never see. This
+  is the one genuinely independent comparison in the project, which is why it carries the weight.
+- **Exact interpretability.** The fusion layer is linear, so each feature's contribution is
+  `weight × z` — an exact attribution, not an approximation.
+- **Confounds are shown, not hidden.** Every alert carries tyre age, track status and weather, and
+  is flagged when the lap is not attributable.
+- **Honest statistics.** Small n is stated everywhere. Permutation tests, not bare p-values.
+
+---
+
+## Data sources
+
+### Team radio audio
+[**`MikCil/f1-team-radio`**](https://huggingface.co/datasets/MikCil/f1-team-radio) — 14,681 clips,
+149 Grands Prix, 43 drivers, 2018–2025. Includes real UTC `message_timestamp`, which is what makes
+honest lap alignment possible.
+
+> **Provenance note.** Verified in Part 0: dataset `message_timestamp` matches OpenF1
+> `team_radio.date` to **0.0s across 32/32 clips** tested. That confirms our lap join is correct,
+> but it also means the two are **not independent sources** — both derive from the same F1
+> livetiming feed. We claim "verified alignment", not "cross-validated against an independent
+> source". See [docs/part0-findings.md](docs/part0-findings.md).
+
+> Licensed **CC BY 4.0**. Created by **Michele Ciletti**. Transcriptions by **Cohere Labs**
+> (Cohere Transcribe 03-2026). Source audio from **Formula 1 broadcasts**.
+
+### Lap timing, telemetry and race context
+[**OpenF1**](https://openf1.org) (`api.openf1.org/v1`) — laps, stints, pit stops, race control,
+weather, intervals, positions, car telemetry, driver metadata.
+
+> OpenF1 is an **unofficial community API** and is **not affiliated with Formula 1** or any F1
+> company. Coverage begins with the 2023 season. Free tier: 3 requests/second, 30 requests/minute.
+
+**Note on the two audio sources:** dataset clips are CC BY 4.0 and safe to redistribute with
+attribution. OpenF1's `team_radio.recording_url` points at FOM-hosted audio which is **not** CC BY —
+those URLs are used for live inference only and are never redistributed here.
+
+---
+
+## Models
+
+All from the Hugging Face Hub. None trained by us; the fusion layer and correlation engine are ours.
+
+| Job | Model |
+|---|---|
+| ASR | `openai/whisper-small` *(candidate; may swap for `distil-small.en` on CPU)* |
+| SER (categorical) | `superb/hubert-large-superb-er` |
+| SER (dimensional) | `audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim` — **CC-BY-NC-SA, non-commercial** |
+| Text sentiment | `cardiffnlp/twitter-roberta-base-sentiment-latest` |
+| Voice activity | `snakers4/silero-vad` |
+
+Final selection is recorded in the decision log at the bottom of [PLAN.md](PLAN.md).
+
+---
+
+## Limitations
+
+Stated up front, because they matter more than a headline number.
+
+- SER models are trained largely on **acted** emotion in studios. Real, spontaneous, radio-compressed
+  speech is out of distribution. We compensate with prosody and personal baselines; we do not pretend
+  the problem is solved.
+- Dataset transcriptions are **ASR-generated**, not human gold labels.
+- Our validation set is ~30 hand-labelled clips. That is enough to be honest about, not enough to
+  claim accuracy.
+- Correlation is **co-occurrence, never causation**, and n is small. Every figure is reported with n.
+- Radio timestamps are joined to lap boundaries; messages near a boundary carry lower confidence.
+
+## Ethics
+
+This is decision support for driver welfare, not performance management. It infers affect from the
+voices of identifiable people, which is why the output is framed as "someone should listen to this",
+never as a score, and never as grounds for a disciplinary or contractual decision.
+
+---
+
+## Quickstart
+
+Requires **Python 3.11 or 3.12** — not 3.14 (no torch wheels).
+
+```bash
+uv venv --python 3.11 && source .venv/bin/activate
+```
+
+Then see [docs/TEAM.md](docs/TEAM.md) for the branch and review workflow.
