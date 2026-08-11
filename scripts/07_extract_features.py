@@ -1,0 +1,282 @@
+"""Part 3 / issue #6 — prosody + SER feature extraction, and the D3 SER bake-off.
+
+Prosody comes from Praat via parselmouth, not librosa. Two reasons:
+  1. librosa cannot compute jitter or shimmer at all — the original build guide was wrong.
+  2. librosa pulls numba -> llvmlite, which fails to build on this toolchain. Praat gives
+     us f0, intensity, jitter, shimmer AND harmonicity from one analysis, and it is the
+     reference implementation for voice quality.
+
+Articulation rate uses the dataset's shipped transcript rather than running Whisper here,
+so feature extraction stays fast. Whisper is added separately for the ASR-agreement
+confidence signal (issue #6).
+
+    python scripts/07_extract_features.py                 # prosody only, fast
+    python scripts/07_extract_features.py --ser           # + both SER models (slow)
+    python scripts/07_extract_features.py --ser --limit 6  # bake-off on a subset
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import pathlib
+import time
+import warnings
+
+import numpy as np
+import parselmouth
+import soundfile as sf
+from parselmouth.praat import call
+from scipy.signal import resample_poly
+
+warnings.filterwarnings("ignore")
+
+REPO = pathlib.Path(__file__).resolve().parent.parent
+CLIPS_DIR = REPO / "data" / "clips"
+CONTEXT_DIR = REPO / "data" / "context"
+OUT_DIR = REPO / "data" / "features"
+
+TARGET_SR = 16_000  # what every speech model expects
+
+# Praat pitch floor/ceiling. Race radio is heavily band-limited and compressed, so a
+# generous range avoids octave errors on clipped speech.
+PITCH_FLOOR = 60.0
+PITCH_CEILING = 400.0
+
+# Silence threshold relative to peak intensity, for pause detection. Engine noise raises
+# the noise floor, so a fixed dB gate would call the whole clip "speech".
+SILENCE_REL_DB = 25.0
+MIN_PAUSE_S = 0.18
+
+SER_MODELS = [
+    ("audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim", "dimensional"),
+    ("superb/hubert-large-superb-er", "categorical"),
+]
+
+
+# --- audio loading -------------------------------------------------------------
+
+
+def load_16k_mono(path: pathlib.Path) -> tuple[np.ndarray, int]:
+    audio, sr = sf.read(str(path), dtype="float64", always_2d=True)
+    audio = audio.mean(axis=1)  # dataset is mono, but be defensive
+    if sr != TARGET_SR:
+        # The dataset card says 16 kHz; the actual mp3s decode at 48 kHz. Resample.
+        from math import gcd
+
+        g = gcd(sr, TARGET_SR)
+        audio = resample_poly(audio, TARGET_SR // g, sr // g)
+        sr = TARGET_SR
+    peak = np.max(np.abs(audio)) or 1.0
+    return audio / peak, sr
+
+
+# --- prosody -------------------------------------------------------------------
+
+
+def prosody_features(audio: np.ndarray, sr: int, word_count: int) -> dict:
+    sound = parselmouth.Sound(audio, sampling_frequency=sr)
+    duration = sound.get_total_duration()
+
+    pitch = sound.to_pitch(pitch_floor=PITCH_FLOOR, pitch_ceiling=PITCH_CEILING)
+    f0 = pitch.selected_array["frequency"]
+    voiced = f0[f0 > 0]
+
+    intensity = sound.to_intensity(minimum_pitch=PITCH_FLOOR)
+    values = intensity.values[0]
+    # Praat emits large negative dB for near-silent frames (log of ~0), not inf, so
+    # isfinite() alone lets them through and wrecks the mean — measured range was
+    # -145..+59 dB with a 158% CV before this floor was added. Keep only frames within
+    # 60 dB of this clip's peak, which is the usable dynamic range of race radio.
+    finite = values[np.isfinite(values)]
+    if finite.size:
+        finite = finite[finite > (np.max(finite) - 60.0)]
+
+    # Pause detection: gate relative to this clip's own peak intensity, so it adapts to
+    # each clip's noise floor instead of assuming a fixed level.
+    if finite.size:
+        threshold = np.max(finite) - SILENCE_REL_DB
+        speech_mask = values > threshold
+        frame_s = intensity.get_time_step()
+        voiced_time = float(np.sum(speech_mask) * frame_s)
+        # Count only pauses long enough to be real, not inter-syllabic gaps.
+        pause_time, run = 0.0, 0
+        for is_speech in np.append(speech_mask, True):
+            if not is_speech:
+                run += 1
+                continue
+            gap = run * frame_s
+            if gap >= MIN_PAUSE_S:
+                pause_time += gap
+            run = 0
+    else:
+        voiced_time, pause_time = 0.0, 0.0
+
+    point_process = call(sound, "To PointProcess (periodic, cc)", PITCH_FLOOR, PITCH_CEILING)
+    try:
+        jitter = call(point_process, "Get jitter (local)", 0, 0, 0.0001, 0.02, 1.3) * 100
+        shimmer = call(
+            [sound, point_process], "Get shimmer (local)", 0, 0, 0.0001, 0.02, 1.3, 1.6
+        ) * 100
+    except Exception:  # noqa: BLE001 — voice-quality measures fail on unvoiced clips
+        jitter = shimmer = float("nan")
+
+    harmonicity = sound.to_harmonicity_cc(minimum_pitch=PITCH_FLOOR)
+    hnr_values = harmonicity.values[harmonicity.values > -200]
+
+    def clean(value):
+        value = float(value)
+        return None if not np.isfinite(value) else round(value, 4)
+
+    return {
+        "duration_s": round(duration, 3),
+        "voiced_s": round(voiced_time, 3),
+        "f0_mean": clean(np.mean(voiced)) if voiced.size else None,
+        "f0_std": clean(np.std(voiced)) if voiced.size else None,
+        "f0_range": clean(np.percentile(voiced, 95) - np.percentile(voiced, 5)) if voiced.size > 4 else None,
+        "voiced_fraction": clean(voiced.size / len(f0)) if len(f0) else None,
+        "rms_mean": clean(np.sqrt(np.mean(audio**2))),
+        "intensity_mean": clean(np.mean(finite)) if finite.size else None,
+        "intensity_std": clean(np.std(finite)) if finite.size else None,
+        "pause_ratio": clean(pause_time / duration) if duration else None,
+        # words per second of VOICED time, not wall-clock. Keeping this separate from
+        # pause_ratio is what preserves the fatigue signature (slow AND gappy).
+        "articulation_rate": clean(word_count / voiced_time) if voiced_time > 0.3 else None,
+        "jitter": clean(jitter),
+        "shimmer": clean(shimmer),
+        "hnr": clean(np.mean(hnr_values)) if hnr_values.size else None,
+        "word_count": word_count,
+        # Flags the schema needs.
+        "insufficient_speech": bool(voiced_time < 1.5),
+        "low_snr": bool(hnr_values.size and float(np.mean(hnr_values)) < 2.0),
+    }
+
+
+# --- SER -----------------------------------------------------------------------
+
+
+def load_ser(model_name: str, kind: str):
+    from transformers import AutoFeatureExtractor, AutoModel, AutoModelForAudioClassification
+
+    extractor = AutoFeatureExtractor.from_pretrained(model_name)
+    if kind == "dimensional":
+        # audeering's model is a regression head over wav2vec2 producing
+        # arousal / dominance / valence in [0, 1].
+        model = AutoModel.from_pretrained(model_name, trust_remote_code=True)
+    else:
+        model = AutoModelForAudioClassification.from_pretrained(model_name)
+    model.eval()
+    return extractor, model
+
+
+def run_ser(extractor, model, kind: str, audio: np.ndarray, sr: int) -> dict:
+    import torch
+
+    inputs = extractor(audio, sampling_rate=sr, return_tensors="pt", padding=True)
+    with torch.no_grad():
+        outputs = model(**inputs)
+
+    if kind == "dimensional":
+        logits = outputs[1] if isinstance(outputs, tuple) else getattr(outputs, "logits", None)
+        if logits is None:
+            hidden = outputs[0] if isinstance(outputs, tuple) else outputs.last_hidden_state
+            logits = hidden.mean(dim=1)
+        vector = logits[0].tolist()
+        arousal, dominance, valence = (vector + [None, None, None])[:3]
+        return {
+            "kind": kind,
+            "arousal": round(float(arousal), 4) if arousal is not None else None,
+            "dominance": round(float(dominance), 4) if dominance is not None else None,
+            "valence": round(float(valence), 4) if valence is not None else None,
+            "class_probs": None,
+        }
+
+    probs = torch.softmax(outputs.logits[0], dim=-1).tolist()
+    labels = [model.config.id2label[i].lower() for i in range(len(probs))]
+    return {
+        "kind": kind,
+        "class_probs": {label: round(float(p), 4) for label, p in zip(labels, probs)},
+        "arousal": None,
+        "valence": None,
+        "dominance": None,
+    }
+
+
+# --- main ----------------------------------------------------------------------
+
+
+def load_clip_context(race_id: str, driver_id: str) -> list[dict]:
+    path = CONTEXT_DIR / f"clip_context__{race_id}__{driver_id}.json"
+    if not path.exists():
+        raise SystemExit(f"missing {path.name} — run scripts/04_ingest_context.py first")
+    return json.loads(path.read_text())["clips"]
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--race", default="2024_Hungarian_Grand_Prix")
+    ap.add_argument("--driver", default="LANNOR01")
+    ap.add_argument("--ser", action="store_true", help="also run the SER models (slow on CPU)")
+    ap.add_argument("--limit", type=int, default=0)
+    args = ap.parse_args()
+
+    clips = load_clip_context(args.race, args.driver)
+    if args.limit:
+        clips = clips[: args.limit]
+
+    ser_models = {}
+    if args.ser:
+        for name, kind in SER_MODELS:
+            print(f"loading {name} ...")
+            started = time.time()
+            try:
+                ser_models[name] = (*load_ser(name, kind), kind)
+                print(f"  loaded in {time.time() - started:.1f}s")
+            except Exception as exc:  # noqa: BLE001
+                print(f"  FAILED: {type(exc).__name__}: {str(exc)[:160]}")
+
+    results, timings = [], []
+    for i, clip in enumerate(clips, 1):
+        path = CLIPS_DIR / f"{clip['clip_id']}.mp3"
+        if not path.exists():
+            continue
+        started = time.time()
+        audio, sr = load_16k_mono(path)
+        words = len((clip.get("transcription") or "").split())
+        record = {
+            "clip_id": clip["clip_id"],
+            "lap_number": clip["lap_number"],
+            "is_compilation": clip["is_compilation"],
+            "transcription": clip.get("transcription", ""),
+            "prosody": prosody_features(audio, sr, words),
+            "ser": [],
+        }
+
+        for name, (extractor, model, kind) in ser_models.items():
+            try:
+                record["ser"].append({"model_name": name, **run_ser(extractor, model, kind, audio, sr)})
+            except Exception as exc:  # noqa: BLE001
+                record["ser"].append({"model_name": name, "kind": kind, "error": str(exc)[:200]})
+
+        elapsed = time.time() - started
+        timings.append((record["prosody"]["duration_s"], elapsed))
+        results.append(record)
+        print(f"[{i}/{len(clips)}] lap {str(clip['lap_number']):>3}  "
+              f"{record['prosody']['duration_s']:>5.1f}s audio  {elapsed:>5.1f}s compute")
+
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    suffix = "prosody_ser" if args.ser else "prosody"
+    out = OUT_DIR / f"features__{args.race}__{args.driver}__{suffix}.json"
+    out.write_text(json.dumps({"clips": results}, indent=2) + "\n")
+    print(f"\nwrote {out.relative_to(REPO)}  ({len(results)} clips)")
+
+    if timings:
+        audio_total = sum(d for d, _ in timings)
+        compute_total = sum(t for _, t in timings)
+        print(f"\nlatency: {compute_total:.1f}s compute for {audio_total:.1f}s audio "
+              f"-> {compute_total / audio_total:.2f}x realtime")
+        print(f"  per clip: {compute_total / len(timings):.2f}s average")
+
+
+if __name__ == "__main__":
+    main()

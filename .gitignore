@@ -49,3 +49,7 @@ fastf1_cache/
 
 # OS
 .DS_Store
+
+# Audio is licence-sensitive and large; each labeller downloads their own.
+data/clips/
+data/labels/*.local.json

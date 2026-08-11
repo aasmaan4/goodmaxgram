@@ -1,0 +1,144 @@
+{
+  "clips": [
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_142226",
+      "lap_number": null,
+      "is_compilation": false,
+      "transcription": "Launch feedback: You were on target, initial throttle was good, and a reminder to leave a gap to the car ahead.",
+      "prosody": {
+        "duration_s": 6.072,
+        "voiced_s": 4.467,
+        "f0_mean": 101.8884,
+        "f0_std": 24.789,
+        "f0_range": 59.2223,
+        "voiced_fraction": 0.3008,
+        "rms_mean": 0.0798,
+        "intensity_mean": 12.9502,
+        "intensity_std": 130.1489,
+        "pause_ratio": 0.2064,
+        "articulation_rate": 4.7015,
+        "jitter": 3.162,
+        "shimmer": 10.8323,
+        "hnr": 4.5624,
+        "word_count": 21,
+        "insufficient_speech": false,
+        "low_snr": false
+      },
+      "ser": [
+        {
+          "model_name": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
+          "kind": "dimensional",
+          "arousal": -0.0075,
+          "dominance": 0.0056,
+          "valence": -0.0084,
+          "class_probs": null
+        }
+      ]
+    },
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_142806",
+      "lap_number": null,
+      "is_compilation": false,
+      "transcription": "Just worth a check, but my throttle pedal potentially seems a little bit lighter than what I think it should be. It might just be me, but please double check, it would be lovely. Copy, we'll check.",
+      "prosody": {
+        "duration_s": 18.24,
+        "voiced_s": 12.933,
+        "f0_mean": 127.0678,
+        "f0_std": 26.9609,
+        "f0_range": 87.7906,
+        "voiced_fraction": 0.2809,
+        "rms_mean": 0.0378,
+        "intensity_mean": -21.2129,
+        "intensity_std": 152.5456,
+        "pause_ratio": 0.2529,
+        "articulation_rate": 2.8608,
+        "jitter": 1.7566,
+        "shimmer": 10.2432,
+        "hnr": 5.8227,
+        "word_count": 37,
+        "insufficient_speech": false,
+        "low_snr": false
+      },
+      "ser": [
+        {
+          "model_name": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
+          "kind": "dimensional",
+          "arousal": -0.0072,
+          "dominance": 0.0056,
+          "valence": -0.0076,
+          "class_probs": null
+        }
+      ]
+    },
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_143049",
+      "lap_number": null,
+      "is_compilation": false,
+      "transcription": "Yeah, just confirming something's definitely not right with the throttle. It's not how it should be.",
+      "prosody": {
+        "duration_s": 8.688,
+        "voiced_s": 4.453,
+        "f0_mean": 116.922,
+        "f0_std": 21.6661,
+        "f0_range": 42.8391,
+        "voiced_fraction": 0.2413,
+        "rms_mean": 0.0604,
+        "intensity_mean": -55.4245,
+        "intensity_std": 171.7254,
+        "pause_ratio": 0.4589,
+        "articulation_rate": 3.5928,
+        "jitter": 2.0793,
+        "shimmer": 11.4433,
+        "hnr": 4.8894,
+        "word_count": 16,
+        "insufficient_speech": false,
+        "low_snr": false
+      },
+      "ser": [
+        {
+          "model_name": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
+          "kind": "dimensional",
+          "arousal": -0.0073,
+          "dominance": 0.0057,
+          "valence": -0.0075,
+          "class_probs": null
+        }
+      ]
+    },
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_150346",
+      "lap_number": 1,
+      "is_compilation": false,
+      "transcription": "Max has to give the position. We're on it.",
+      "prosody": {
+        "duration_s": 7.44,
+        "voiced_s": 2.693,
+        "f0_mean": 164.0946,
+        "f0_std": 19.3274,
+        "f0_range": 65.3,
+        "voiced_fraction": 0.1064,
+        "rms_mean": 0.0552,
+        "intensity_mean": -129.1652,
+        "intensity_std": 180.5835,
+        "pause_ratio": 0.6254,
+        "articulation_rate": 3.3416,
+        "jitter": 1.3743,
+        "shimmer": 8.0517,
+        "hnr": 2.3561,
+        "word_count": 9,
+        "insufficient_speech": false,
+        "low_snr": false
+      },
+      "ser": [
+        {
+          "model_name": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
+          "kind": "dimensional",
+          "arousal": -0.0073,
+          "dominance": 0.0067,
+          "valence": -0.0071,
+          "class_probs": null
+        }
+      ]
+    }
+  ]
+}

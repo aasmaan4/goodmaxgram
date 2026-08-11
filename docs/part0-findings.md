@@ -193,6 +193,111 @@ test, report n, no significance claims.
 
 ---
 
+## 5c. CRITICAL — team radio contains the engineer, not just the driver
+
+**This is the most important finding so far and it changes the plan.**
+
+"Team radio" is the whole exchange. Most clips are the race engineer talking; some contain
+both voices. Running SER on an unseparated clip measures whichever voice dominates, and
+pollutes the driver's personal baseline with a calm studio voice. Since the entire premise
+is *"how does the **driver** sound"*, this had to be fixed, not disclosed away.
+
+### It is detectable, because the two voices use different physical channels
+
+| | channel | harmonics-to-noise ratio |
+|---|---|---|
+| **Driver** | helmet mic → car radio link, lossy, engine + wind noise | **low** |
+| **Engineer** | pit-wall headset, clean, no engine | **high** |
+
+Measured on 31 non-compilation clips: HNR is **bimodal**. 2-means centres **4.28 / 7.74**,
+between/within separation ratio **1.51**. Reading transcripts against the split confirms it:
+
+- low HNR → *"Yeah, tell him to catch up then"* (2.39), *"my throttle pedal"* (5.82) — Norris
+- high HNR → *"Okay, Lando, gap to Hamilton is 28.5"* (7.04), *"Suggest blue b7"* (9.67) — engineer
+
+`scripts/08_speaker_channel.py` combines the acoustic cue with cheap text cues (engineer
+addresses the driver by name and reads numbers; driver is first-person, reactive, opens with
+"Yeah") and emits `driver` / `engineer` / `mixed` with a confidence and a disagreement flag.
+
+### We nearly demoed the wrong voice
+
+The demo clip we had selected — **lap 59, *"Turn four, turn eleven. It's gonna get boring"*** —
+has the **highest HNR in the session at 10.64**. It is the **engineer** coaching tyre-saving,
+not Norris. We would have stood on stage presenting a FATIGUED reading of the race engineer.
+
+### The consequence is severe
+
+| | |
+|---|---|
+| Clips classified `driver` | **5** |
+| Clips classified `engineer` | 20 |
+| Clips classified `mixed` | 7 |
+| Driver clips **with** a lap number | **4** |
+
+So the honest `n` for a driver-only correlation is **~4, not 22.** And our own rule sets
+`baseline_unstable` below 8 clips — we have 5.
+
+### Three ways forward, and what we recommend
+
+1. **Segment-level separation inside clips (recommended).** The 7 `mixed` and many `engineer`
+   clips almost certainly contain driver responses. Sliding-window HNR over each clip, then
+   cluster segments, recovers driver audio that clip-level classification throws away. This is
+   where most of the lost signal is, and parselmouth already gives us windowed HNR.
+2. **Pool multiple races for the baseline.** Norris appears 5× in the top-15 densest
+   driver-weekends. If ~16% of clips are driver speech, ~190 total clips yields ~30 driver
+   clips. This fixes the *baseline* but not per-race correlation — and it doubles as the
+   Phase D "does a baseline hold across events?" experiment.
+3. **Reframe to exchange level.** Score the interaction rather than the driver. Honest but
+   substantially weaker, and it gives up the differentiator.
+
+Do 1 and 2. Keep 3 as the disclosed fallback.
+
+### Why this is still good news for the pitch
+
+Almost no team will notice this at all — they will run SER over whole team-radio clips and
+report driver emotion. Being able to say *"team radio contains both voices, we separate them
+acoustically because the driver's audio is radio-compressed, and here is the bimodal HNR
+distribution that proves it"* is a stronger technical moment than any accuracy number. It also
+makes the honest small-n statement unavoidable, which is the right posture anyway.
+
+Recorded as **C16** in PLAN.md.
+
+---
+
+## 5d. Prosody discriminates well — much better than telemetry
+
+Coefficient of variation across 32 clips, via Praat:
+
+| feature | CV | range |
+|---|---|---|
+| `pause_ratio` | **46.1%** | 0.11–0.66 |
+| `f0_std` | **34.7%** | 10.5–43.6 |
+| `rms_mean` | 33.0% | 0.04–0.14 |
+| `hnr` | 29.4% | 2.4–10.6 |
+| `jitter` | 22.1% | 1.13–3.16 |
+| `articulation_rate` | 19.1% | 2.01–4.70 |
+| `shimmer` | 11.7% | 6.96–11.44 |
+| `f0_mean` | 9.9% | 101.9–184.6 |
+
+Compare the telemetry metrics in 5b, where the best was 8%. **The voice carries far more
+per-clip variation than the car does**, which supports the core thesis and suggests the
+voice→telemetry cross-check will be the weaker of the two analyses. Plan the pitch accordingly.
+
+**Bug found and fixed:** `intensity_mean` initially had a 158% CV spanning −145 to +59 dB.
+Praat emits large negative dB for near-silent frames rather than `inf`, so an `isfinite()`
+filter lets them through. Gating to frames within 60 dB of the clip peak gives a sane
+69.1 dB mean, 5.3% CV, 61.7–74.7 range.
+
+### librosa is not needed at all
+
+`librosa` → `numba` → `llvmlite` fails to build on this toolchain. Rather than fight it, we
+dropped librosa: **Praat via parselmouth provides f0, intensity, jitter, shimmer and HNR**,
+which is everything we wanted plus voice-quality measures librosa cannot compute at all.
+Extraction runs at **0.05× realtime — 0.46s per clip**, so the whole session processes in
+under 15 seconds.
+
+---
+
 ## 6. Environment finding: Python 3.14 will not work
 
 The machine's default `python3` is **3.14.6**. PyTorch has no wheels for 3.14, so

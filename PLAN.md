@@ -595,6 +595,36 @@ age + gaps + flags advancing in step with the voice state.
   corrupt both SER output and the personal baseline.
   **Handling: exclude by length/duration threshold; do not attempt diarisation.** Apply a duration
   floor (~2s) as well. 3% is a cheap loss.
+- **C16. TEAM RADIO CONTAINS THE ENGINEER, NOT JUST THE DRIVER — project-threatening, mitigated.**
+  Most clips are the race engineer; some contain both voices. Unseparated SER measures the wrong
+  person and poisons the personal baseline. Detectable because the channels differ physically:
+  driver = helmet mic over a lossy car radio link with engine noise (**low HNR**), engineer =
+  clean pit-wall headset (**high HNR**). Measured: HNR is bimodal, 2-means centres 4.28/7.74,
+  separation ratio 1.51, and transcripts confirm the split.
+  **We nearly demoed the engineer** — the originally chosen clip (lap 59, "Turn four, turn
+  eleven") has the highest HNR in the session at 10.64.
+  Implemented in `scripts/08_speaker_channel.py` (acoustic + text cues → driver/engineer/mixed).
+  **Consequence: only 5 of 32 clips are driver speech, 4 with a lap number.** Honest driver-only
+  n is ~4, not 22, and the baseline needs 8.
+  **Fix: (a) segment-level HNR separation inside clips to recover driver speech from `mixed` and
+  `engineer` clips — that is where the lost signal is; (b) pool multiple races for the baseline,
+  which doubles as the Phase D cross-event baseline experiment.** Disclosed fallback: score the
+  exchange rather than the driver.
+- **C17. Dataset audio is 48 kHz, not the 16 kHz the dataset card states.** Every speech model
+  expects 16 kHz. Resample (`scripts/07_extract_features.py` does).
+- **C18. librosa is unnecessary and unbuildable here.** `librosa` → `numba` → `llvmlite` fails to
+  compile. Praat via parselmouth gives f0, intensity, jitter, shimmer **and** HNR — a superset of
+  what we needed, and jitter/shimmer are things librosa cannot do at all. Extraction runs at
+  0.05x realtime.
+- **C19. This dev machine is an Intel Mac (x86_64, i5-8279U).** PyTorch dropped macOS x86_64 after
+  **2.2.2**, which caps the whole stack: torch 2.2.2 needs `numpy<2`, and transformers 5.x needs
+  torch>=2.5, so `transformers<5` too. No MPS, 4 threads. The HF Space is Linux and has none of
+  these limits, so **requirements for local dev and for the Space differ** — do not unify them.
+  Also: the `download.pytorch.org/whl/cpu` index is for the Linux Space; on macOS it silently
+  resolves an ancient build. Plain PyPI torch is already CPU-only on Mac.
+- **C20. HF `datasets-server` is flaky.** It returned 500/502 for this dataset mid-session while
+  the parquet kept working. Do not depend on it: `scripts/06_fetch_audio.py` pulls audio straight
+  out of the parquet with DuckDB (audio is `STRUCT(bytes BLOB, path VARCHAR)`).
 - **C15. OpenF1 session lookup cannot be done by name.** The dataset says
   `2024_Hungarian_Grand_Prix`; OpenF1 has `country_name='Hungary'`, `location='Budapest'`,
   `circuit_short_name='Hungaroring'` and **no meeting name**. Match on the clock instead — nearest
