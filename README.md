@@ -14,7 +14,10 @@ to route attention, and to show our reasoning when we do.
 | | |
 |---|---|
 | Phase | **A — vertical slice** ([timeline](PLAN.md#timeline--two-deadlines-not-one)) |
-| Data foundation | ✅ join verified, context ingested, `n=22` for correlation |
+| Data foundation | ✅ join verified, context ingested. `n=22` laps with radio — but see below |
+| ⚠️ Open blocker | **Team radio contains the engineer, not just the driver.** Only 5/32 clips are the driver, so driver-only `n≈4`. [Details](docs/part0-findings.md) · [handover](docs/HANDOVER.md) |
+| Prosody | ✅ Praat/parselmouth, 0.46s/clip |
+| SER | ✅ `audeering` dimensional model working (D3 decided) |
 | Mock payloads | ✅ `data/mock_response.json` + `mock_session.json` — frontend unblocked |
 | Schema | ✅ frozen at `1.0.0`, machine-validated ([docs/schema.md](docs/schema.md)) |
 | Inference | not started — [#6](../../issues/6) |
@@ -111,10 +114,10 @@ All from the Hugging Face Hub. None trained by us; the fusion layer and correlat
 | Job | Model |
 |---|---|
 | ASR | `openai/whisper-small` *(candidate; may swap for `distil-small.en` on CPU)* |
-| SER (categorical) | `superb/hubert-large-superb-er` |
-| SER (dimensional) | `audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim` — **CC-BY-NC-SA, non-commercial** |
+| **SER (dimensional) — primary** | `audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim` — regresses arousal/valence/dominance directly, trained on MSP-Podcast (**spontaneous, not acted**). **CC-BY-NC-SA, non-commercial.** Needs its own regression head; `AutoModel` silently returns the wrong thing |
+| SER (categorical) | `superb/hubert-large-superb-er` — loads on the Linux Space only; ships `.bin` weights which transformers ≥4.56 refuses under torch <2.6 |
 | Text sentiment | `cardiffnlp/twitter-roberta-base-sentiment-latest` |
-| Voice activity | `snakers4/silero-vad` |
+| Voice activity + voice quality | **Praat** via `praat-parselmouth` — f0, intensity, jitter, shimmer, HNR. Replaces `librosa`, which cannot compute jitter/shimmer at all |
 
 Final selection is recorded in the decision log at the bottom of [PLAN.md](PLAN.md).
 
@@ -128,8 +131,13 @@ Stated up front, because they matter more than a headline number.
   speech is out of distribution. We compensate with prosody and personal baselines; we do not pretend
   the problem is solved.
 - Dataset transcriptions are **ASR-generated**, not human gold labels.
-- Our validation set is ~30 hand-labelled clips. That is enough to be honest about, not enough to
-  claim accuracy.
+- **We have no hand labels yet.** The blind labelling tool exists
+  (`scripts/05_label_clips.py`); the validation set is still to be produced. No accuracy figure
+  should be quoted until it is, and when it is, it gets quoted with its n.
+- **Team radio is the whole exchange, not the driver alone.** Only 5 of 32 clips in our demo
+  session are the driver; the rest are the race engineer or mixed. We separate the channels
+  acoustically (driver audio is radio-compressed, so it has markedly lower harmonics-to-noise
+  ratio), which is a real correction but leaves driver-only `n` small. Stated, not hidden.
 - Correlation is **co-occurrence, never causation**, and n is small. Every figure is reported with n.
 - Radio timestamps are joined to lap boundaries; messages near a boundary carry lower confidence.
 
