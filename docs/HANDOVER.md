@@ -50,7 +50,9 @@ half-built parts.
 | **Frontend scaffold + Vercel** | ✅ live at [goodmaxgram.vercel.app](https://goodmaxgram.vercel.app), auto-deploys on push |
 | Schema | ✅ frozen at `1.0.0`, machine-validated, negative-tested |
 | Hand labels | ❌ **needs a human** — [labelling.md](labelling.md) |
-| Frontend dashboard | ❌ [#10](../../issues/10) — scaffold only, no real UI |
+| **Frontend dashboard** | ✅ live at [goodmaxgram.vercel.app](https://goodmaxgram.vercel.app) — waveform with speaker overlay, A×V scatter, contribution bars, lap chart, demo mode |
+| Design system | ✅ [PRODUCT.md](../PRODUCT.md) + [DESIGN.md](../DESIGN.md), contrast verified |
+| Agent guidelines | ✅ [AGENTS.md](../AGENTS.md) — auto-loaded by most coding agents |
 | Correlation engine | ❌ [#8](../../issues/8) — `lead_lag` deliberately ships empty |
 | ASR + VAD | ❌ [#6](../../issues/6) remainder — transcripts are the dataset's, not ours |
 | Replay Mode | ❌ [#11](../../issues/11) |
@@ -102,12 +104,16 @@ separation needs a human ear, not another metric.
 
 | # | Task | Issue | Blocked by |
 |---|---|---|---|
-| 1 | **Frontend dashboard** — the thing judges see | [#10](../../issues/10) | nothing |
-| 2 | Correlation engine + confound control | [#8](../../issues/8) | nothing |
+| 1 | **Correlation engine + confound control** | [#8](../../issues/8) | nothing |
+| 2 | **Replay Mode** — core, not stretch | [#11](../../issues/11) | nothing (the dashboard is built) |
 | 3 | ASR (Whisper) + VAD — remainder of Part 3 | [#6](../../issues/6) | nothing |
-| 4 | Replay Mode — core, not stretch | [#11](../../issues/11) | #10 |
-| 5 | Threshold tuning against hand labels | [#7](../../issues/7) | **hand labels** |
-| 6 | Multi-race baseline pooling | — | a scope decision |
+| 4 | Threshold tuning against hand labels | [#7](../../issues/7) | **hand labels** |
+| 5 | Multi-race baseline pooling | — | a scope decision — ask first |
+| 6 | Serve audio, or waveform peaks only? | [#3](../../issues/3) | a decision (D4) |
+
+**Recommended order:** #8 then #11. The correlation engine is the last unbuilt piece of the
+core argument, and Replay Mode is the highest wow-per-hour item now that the dashboard
+exists to replay into.
 
 **Needs a human, not an agent:** hand-labelling ([labelling.md](labelling.md)), HF token +
 Space creation ([deploy.md](deploy.md)), the demo video, and the pitch.
@@ -182,19 +188,22 @@ Formula 1 broadcasts); `audeering` SER is **CC-BY-NC-SA**, non-commercial.
 
 ```
 You are picking up a live hackathon project mid-build. Repo:
-https://github.com/himanshufound/goodmaxgram  (public, clean, in sync with main)
+https://github.com/himanshufound/goodmaxgram  (PUBLIC, clean, in sync with main)
 
 Final submission deadline: Aug 15.
 
-FIRST, ORIENT — do this before writing any code:
-1. Read docs/HANDOVER.md in full. It is written for you.
-2. Read docs/getting-started.md, then PLAN.md, then docs/part0-findings.md.
-3. Read docs/schema.md before touching anything that emits API payloads.
-4. Run:  make setup && make verify
-   Expect "matched within 90s: 32/32", "median offset: +0.0s", "all valid".
+FIRST, ORIENT — before writing any code:
+1. Read AGENTS.md at the repo root. It is the rules file and is short.
+2. Read docs/HANDOVER.md in full. It is written for you.
+3. Read PLAN.md, then docs/part0-findings.md.
+4. Read docs/schema.md before touching anything that emits API payloads.
+5. Read PRODUCT.md and DESIGN.md before touching any UI.
+6. Run:  make setup && make verify && make test
+   Expect "matched within 90s: 32/32", "median offset: +0.0s", "all valid",
+   and "28 passed, 0 failed".
    Python must be 3.11 or 3.12 — NOT 3.14 (no torch wheels).
-5. Run:  python scripts/06_fetch_audio.py     (audio is gitignored, ~5 MB)
-6. Run:  make test && make eval               (28 tests must pass)
+7. Run:  python scripts/06_fetch_audio.py     (audio is gitignored, ~5 MB)
+8. Run:  make score && make eval
 
 WHAT THIS PROJECT IS
 An attention-routing dashboard over real F1 team radio: it surfaces the few
@@ -205,36 +214,42 @@ state categorical emotion models have no class for. Z-scored against each
 driver's OWN baseline. Joined to real lap telemetry from OpenF1.
 Demo target: 2024 Hungarian GP, Lando Norris, session_key=9566.
 
-WHAT ALREADY WORKS — do not rebuild these
+WHAT ALREADY WORKS — DO NOT REBUILD ANY OF THIS
 - Data join dataset<->OpenF1, verified at 0.0s across 32/32 clips
 - OpenF1 context fully ingested and cached to data/context/
 - Prosody via Praat/parselmouth (NOT librosa — see C18)
-- Speaker separation, clip-level (08) AND segment-level (09)
-- Fusion layer + eval harness, 28/28 unit tests passing (backend/fusion.py)
-- FastAPI backend serving precomputed fixtures (backend/), Dockerfile
-- Vercel frontend scaffold, live and auto-deploying from main
+- Speaker separation, clip-level (08) AND segment-level (09, spectral centroid)
+- Fusion layer + eval harness, 28/28 unit tests (backend/fusion.py)
+- FastAPI backend over precomputed fixtures (backend/), Dockerfile written
+- React dashboard, LIVE at https://goodmaxgram.vercel.app, auto-deploys from main
+- Design system committed in PRODUCT.md + DESIGN.md
 
 YOUR TASK QUEUE, in order
-1. Frontend dashboard (issue #10) — the thing judges actually see. A scaffold
-   is deployed but there is no real UI. Build against data/mock_response.json
-   or the live backend. wavesurfer.js is ALREADY PINNED to v7 — do not mix in
-   v6 regions API code. Layout, design rules and the contribution-bars panel
-   are specified in PLAN.md Part 7.
-2. Correlation engine + confound control (issue #8). correlation.lead_lag
-   currently ships EMPTY on purpose — never invent an r to fill it.
+1. Correlation engine + confound control (issue #8). The last unbuilt piece of
+   the core argument. correlation.lead_lag currently ships EMPTY on purpose —
+   NEVER invent an r to fill it. Requirements are in PLAN.md Part 5:
+   lap_delta as residual after tyre-age adjustment (not a rolling median),
+   lead/lag scatter across offsets -3..+3, PERMUTATION TEST rather than a raw
+   Pearson p, and for every alert report whether it was raining / SC / VSC /
+   a pit lap. Use throttle_reversals and brake_applications for the
+   independent physical cross-check — NOT brake_variance/throttle_variance,
+   which barely move (CV 1.3-1.7% vs 7-8%) because a full-lap std is
+   dominated by circuit layout.
+2. Replay Mode (issue #11) — core, not stretch, and the highest wow-per-hour
+   item now that the dashboard exists. Pure frontend state over precomputed
+   data: no extra inference. Pause-on-alert so the demo can stop exactly on
+   the fatigue moment.
 3. ASR (Whisper) + VAD (issue #6 remainder). Transcripts today are the
-   dataset's shipped Cohere text, not ours. Whisper hallucinates on static:
-   VAD-gate, condition_on_previous_text=False, threshold no_speech_prob, cap
-   output length against duration.
-4. Replay Mode (issue #11) — core, not stretch. Pure frontend state over
-   precomputed data, no extra inference.
+   dataset's shipped Cohere text, not ours, and the UI says so. Whisper
+   hallucinates on static: VAD-gate, condition_on_previous_text=False,
+   threshold no_speech_prob, cap output length against duration.
 
 THE STANDING LIMITATION — read before quoting any number
 Driver-attributable clips: 8. Our own minimum for a stable baseline: 8. Zero
 margin, and leave-one-out means each clip is scored against n=7, below the
 threshold. Every fixture correctly carries baseline_unstable: true. The
-fallback is pooling multiple races for the baseline (Norris appears 5x in the
-top-15 densest driver-weekends) — that is a SCOPE DECISION, ask first.
+fallback is pooling multiple races (Norris appears 5x in the top-15 densest
+driver-weekends) — that is a SCOPE DECISION, ask first.
 
 RULES
 - Never commit to main. Branch, PR, self-merge is fine at this pace.
@@ -254,54 +269,65 @@ DO NOT DO THE HAND-LABELLING. See docs/labelling.md. Those labels are the
 validation set; a model-generated label makes every accuracy number
 downstream circular and undetectably fake. If asked, decline and explain.
 
-TRAPS ALREADY PAID FOR — section 7 of docs/HANDOVER.md has the full table
+TRAPS ALREADY PAID FOR — docs/HANDOVER.md section 7 has the full table
 (C13-C26). The ones that will bite you fastest:
 - Clip `id` embeds LOCAL time; message_timestamp is UTC (11h gap in a real
-  row). Never parse the id for time. Dataset has 7 fractional digits.
-- Audio is 48 kHz despite the card saying 16 kHz. Resample.
-- Do NOT add librosa. It fails to build here and Praat via parselmouth is a
-  strict superset — it also does jitter/shimmer, which librosa cannot.
+  row). Never parse the id for time. Dataset ships 7 fractional digits, which
+  fromisoformat rejects.
+- Audio is 48 kHz despite the dataset card saying 16 kHz. Resample.
+- Do NOT add librosa. It fails to build here (numba/llvmlite) and Praat via
+  parselmouth is a strict superset — it also does jitter/shimmer, which
+  librosa cannot do at all.
 - This Mac is Intel x86_64: torch caps at 2.2.2, forcing numpy<2 and
   transformers<5. The Linux Space has no such limit, so requirements.txt and
   backend/requirements.txt MUST DIFFER. Do not unify them.
 - audeering SER needs its own RegressionHead/EmotionModel class. AutoModel
   loads only the encoder and SILENTLY returns ~-0.007 for every clip.
-- audeering SER outputs [0,1] with 0.5 neutral, NOT signed [-1,1]. This
-  breaks VALENCE ONLY, because arousal is z-scored and z-scores are
-  shift-invariant while valence deliberately is not. Unmapped, every clip
-  reads positive and FATIGUED becomes unreachable. Use fusion.ser_to_signed().
-- Segment-level speaker separation must use SPECTRAL CENTROID, not HNR.
-  Within-clip HNR spread is as large as the between-speaker gap.
+- audeering SER outputs [0,1] with 0.5 neutral, NOT signed [-1,1]. Breaks
+  VALENCE ONLY, because arousal is z-scored and z-scores are shift-invariant
+  while valence deliberately is not. Unmapped, every clip reads positive and
+  FATIGUED becomes unreachable. Use fusion.ser_to_signed().
+- Segment-level speaker separation uses SPECTRAL CENTROID, not HNR. Within-clip
+  HNR spread is as large as the between-speaker gap.
+- baseline_n must be the leave-one-out size (n-1), not the population size.
 - No Docker on this machine — the Dockerfile has NEVER been built. Space
-  rebuilds cost 15-25 min each. Port 7860, ENV HF_HOME=/app/.cache BEFORE the
+  rebuilds cost 15-25 min. Port 7860, ENV HF_HOME=/app/.cache BEFORE the
   model-prefetch RUN.
 
 NEVER CLAIM
-- any accuracy percentage — there are NO hand labels yet, and the eval
-  harness prints a refusal instead of a number on purpose
-- that stress CAUSES slow laps (co-occurrence only)
+- any accuracy percentage — there are NO hand labels yet, and make eval prints
+  a refusal instead of a number on purpose
+- that stress CAUSES slow laps (co-occurrence only, never the word "causes")
 - "statistically significant" (n = 8 driver clips)
 - "cross-validated against two independent sources" — the dataset and OpenF1
   share the F1 livetiming feed. Say "verified alignment".
 - "parallel inference" (sequential on 2 vCPU)
 - "official F1 data" (OpenF1 is unofficial)
-- that we transcribe the audio — transcripts are currently the dataset's
-  shipped Cohere text; our own ASR is issue #6 and is not built
+- that we transcribe the audio — transcripts are the dataset's shipped Cohere
+  text; our own ASR is issue #6 and is not built
 
 Attribution is a licence obligation: dataset CC BY 4.0 (Michele Ciletti /
 Cohere Labs / Formula 1 broadcasts); audeering SER is CC-BY-NC-SA,
-non-commercial.
+non-commercial. It is in the UI footer and must stay there.
+
+IF YOU TOUCH THE UI
+Read PRODUCT.md and DESIGN.md first. Colour is protocol, never decoration —
+one hue means one thing everywhere, and colour is never the only channel
+(quadrant carries hue AND text AND position on the plane). Null renders as
+"—", never 0. Never show a label without its confidence and flags. Verify
+contrast rather than assuming it: FATIGUED shipped at 4.15:1 before it was
+measured, and it is the one label this project exists to surface.
 
 WORKING STYLE
 Prefer honest, verifiable results over impressive-sounding ones. If an
 analysis returns a null or weak result, report it plainly — a null result on
 an independent channel is a real finding and is worth more than a quiet drop.
-When you find a problem with the plan, write it into PLAN.md as a numbered
-issue (we are at C26) and keep building. Three of the most valuable findings
-so far (C23, C24, C25) were defects found in our OWN approach mid-build.
+Distrust a result that looks too clean: C23's separation ratio of 2.47 looked
+excellent and was circular. Validate against something the method did not
+use. When you find a problem with the plan, write it into PLAN.md as a
+numbered issue (we are at C26) and keep building — three of the most valuable
+findings so far (C23, C24, C25) were defects in our OWN approach.
 ```
-
----
 
 ## 10. Quick command reference
 

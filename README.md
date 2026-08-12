@@ -20,7 +20,7 @@ to route attention, and to show our reasoning when we do.
 | Speaker separation | ✅ clip-level **and** segment-level — driver-attributable clips 5 → 8 |
 | Fusion + eval | ✅ all four known defects fixed, 28/28 unit tests, ablation table |
 | Backend | ✅ FastAPI over precomputed fixtures, Dockerfile written — [#9](../../issues/9) |
-| Frontend | scaffold live → **[goodmaxgram.vercel.app](https://goodmaxgram.vercel.app)**. Dashboard not built — [#10](../../issues/10) |
+| **Frontend** | ✅ **[goodmaxgram.vercel.app](https://goodmaxgram.vercel.app)** — waveform with speaker overlay, arousal×valence plane, exact contribution bars, lap chart, demo mode |
 | Schema | ✅ frozen at `1.0.0`, machine-validated ([docs/schema.md](docs/schema.md)) |
 | ⚠️ Standing limit | **Driver clips: 8. Our own baseline minimum: 8.** Zero margin, and leave-one-out scores each against n=7. Every fixture carries `baseline_unstable`. [Details](docs/HANDOVER.md#4-the-standing-limitation--read-before-quoting-any-number) |
 | ❌ Hand labels | **needs a human** — [docs/labelling.md](docs/labelling.md). No accuracy figure may be quoted until they exist |
@@ -38,6 +38,10 @@ for (C13–C26).
 ### Doing the hand-labelling? → **[docs/labelling.md](docs/labelling.md)**
 The one task no model may do. That document explains why, and says so directly to any AI
 assistant that reads it.
+
+### Writing code here — human or agent? → **[AGENTS.md](AGENTS.md)**
+The rules, the traps, and how we handle being wrong. Loaded automatically by most coding
+agents.
 
 ### New to the team? Start here → **[docs/getting-started.md](docs/getting-started.md)**
 
