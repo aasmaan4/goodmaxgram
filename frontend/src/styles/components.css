@@ -755,3 +755,200 @@
 .attribution a {
   color: var(--ink-2);
 }
+
+/* --- replay transport (#11) -------------------------------------------------
+   A broadcast director's bar, not a video player's: the scrub track carries a tick
+   per radio call, because on a 70-lap race with 8 driver clips a featureless
+   progress bar would be almost entirely empty and tell a viewer nothing about
+   where the session's few moments actually are. */
+
+.replay {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  padding: var(--s-2) var(--s-3);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.replay--off {
+  gap: var(--s-4);
+}
+
+.replay__enter,
+.replay__exit {
+  padding: var(--s-1) var(--s-3);
+  border: 1px solid var(--line-bright);
+  border-radius: var(--radius);
+  font-size: var(--t-3xs);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+  white-space: nowrap;
+  transition: border-color var(--d-fast) var(--ease-out-expo),
+    color var(--d-fast) var(--ease-out-expo);
+}
+
+.replay__enter:hover,
+.replay__exit:hover {
+  border-color: var(--papaya);
+  color: var(--ink);
+}
+
+.replay__hint {
+  font-size: var(--t-3xs);
+}
+
+.replay__play {
+  width: 2.25rem;
+  height: 2.25rem;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--line-bright);
+  border-radius: var(--radius);
+  background: var(--surface-2);
+  color: var(--ink);
+  font-size: var(--t-3xs);
+  flex: none;
+}
+
+.replay__play:hover {
+  border-color: var(--papaya);
+}
+
+.replay__clock {
+  font-size: var(--t-sm);
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+  flex: none;
+}
+
+.replay__lap {
+  font-size: var(--t-3xs);
+  letter-spacing: 0.10em;
+  color: var(--ink-3);
+  min-width: 4.5rem;
+  flex: none;
+}
+
+.replay__track {
+  position: relative;
+  flex: 1 1 auto;
+  height: 2rem;
+  display: flex;
+  align-items: center;
+  min-width: 12rem;
+}
+
+.replay__track input[type='range'] {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 2rem;
+  margin: 0;
+  background: transparent;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.replay__track input[type='range']::-webkit-slider-runnable-track {
+  height: 2px;
+  background: var(--line-bright);
+}
+
+.replay__track input[type='range']::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 0.75rem;
+  height: 0.75rem;
+  margin-top: -0.3125rem;
+  border-radius: 50%;
+  background: var(--papaya);
+}
+
+.replay__track input[type='range']::-moz-range-thumb {
+  width: 0.75rem;
+  height: 0.75rem;
+  border: none;
+  border-radius: 50%;
+  background: var(--papaya);
+}
+
+.replay__fill {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  height: 2px;
+  margin-top: -1px;
+  background: var(--papaya);
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Ticks sit BELOW the track so a dense cluster of radio calls never swallows the
+   thumb — the control must stay grabbable at any zoom. */
+.replay__tick {
+  position: absolute;
+  top: calc(50% + 4px);
+  width: 2px;
+  height: 8px;
+  margin-left: -1px;
+  background: var(--line-bright);
+  pointer-events: none;
+  z-index: 3;
+  transition: background var(--d-fast) var(--ease-out-expo), height var(--d-fast) var(--ease-out-expo);
+}
+
+.replay__tick.is-arrived {
+  background: var(--ink-2);
+}
+
+/* The clip that stopped the replay. Pause-on-alert is the feature; this is where it
+   shows. */
+.replay__tick.is-fired {
+  background: var(--q-stressed);
+  height: 12px;
+  top: calc(50% + 2px);
+}
+
+.replay__speeds {
+  display: flex;
+  gap: 2px;
+  flex: none;
+}
+
+.replay__speed {
+  padding: var(--s-1) var(--s-2);
+  border: 1px solid var(--line);
+  font-size: var(--t-3xs);
+  color: var(--ink-3);
+  font-variant-numeric: tabular-nums;
+}
+
+.replay__speed.is-on {
+  border-color: var(--papaya);
+  color: var(--ink);
+}
+
+.replay__toggle {
+  display: flex;
+  align-items: center;
+  gap: var(--s-1);
+  font-size: var(--t-3xs);
+  color: var(--ink-2);
+  white-space: nowrap;
+  flex: none;
+}
+
+@media (max-width: 900px) {
+  .replay {
+    flex-wrap: wrap;
+  }
+
+  .replay__track {
+    order: 10;
+    flex-basis: 100%;
+  }
+}

@@ -395,6 +395,10 @@ def main() -> None:
         "clips": session_clips,
         "laps": [{
             "lap_number": l["lap_number"],
+            # Replay Mode (#11) needs one UTC clock for laps, radio and context alike.
+            # Deriving lap boundaries from durations instead would accumulate drift
+            # across 70 laps and desynchronise from the clip timestamps.
+            "date_start": l.get("date_start"),
             "lap_duration": l.get("lap_duration"),
             "lap_delta": l.get("lap_delta"),
             "compound": l.get("compound"),

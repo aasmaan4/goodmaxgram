@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { loadSession, SOURCE, API_BASE } from './api'
 import { QUADRANT, clockUTC, num } from './lib/format'
 import Panel from './components/Panel'
@@ -9,6 +9,8 @@ import Scatter from './components/Scatter'
 import LapChart from './components/LapChart'
 import ClipTower from './components/ClipTower'
 import ContextStrip from './components/ContextStrip'
+import ReplayBar from './components/ReplayBar'
+import { useReplay } from './lib/useReplay'
 
 export default function App() {
   const [data, setData] = useState({ status: 'loading' })
@@ -64,6 +66,28 @@ export default function App() {
 
   const select = useCallback((id) => setSelectedId(id), [])
 
+  // Replay Mode (#11). It owns a clock and nothing else: every panel below keeps
+  // rendering exactly what it already rendered, from a list that is now filtered to
+  // "what had arrived by this instant".
+  const allLaps = data.session?.laps ?? []
+  const replay = useReplay(allLaps, summaries, { onSelect: select })
+  const visibleSummaries = replay.active ? replay.visibleClips : summaries
+  const visibleLaps = replay.active ? replay.visibleLaps : allLaps
+
+  // The key handler is registered once and must not re-register on every clock tick, so
+  // it reads the live replay controls through a ref rather than closing over them.
+  const replayRef = useRef(replay)
+  useEffect(() => { replayRef.current = replay })
+
+  // Scrubbing backwards can leave the selection pointing at a clip that has not happened
+  // yet. Snap to the most recent arrival instead — showing a panel of data from the
+  // future would undo the entire point of a replay.
+  useEffect(() => {
+    if (!replay.active || !visibleSummaries.length) return
+    if (visibleSummaries.some((c) => c.clip_id === selectedId)) return
+    select(visibleSummaries[visibleSummaries.length - 1].clip_id)
+  }, [replay.active, visibleSummaries, selectedId, select])
+
   // Keyboard navigation through the tower — j/k and arrows, the vocabulary an engineer
   // already has. Skipped while typing in a field.
   useEffect(() => {
@@ -71,6 +95,18 @@ export default function App() {
       if (event.target.matches?.('input, textarea, select')) return
       if (event.key === 'd' && !event.metaKey && !event.ctrlKey) {
         setDemo((value) => !value)
+        return
+      }
+      // Space is the transport control everyone already knows. It only binds once
+      // Replay Mode is on, so it does not steal the key from ordinary scrolling.
+      if (event.key === ' ' && replayRef.current?.active) {
+        event.preventDefault()
+        replayRef.current.toggle()
+        return
+      }
+      if (event.key === 'r' && !event.metaKey && !event.ctrlKey) {
+        event.preventDefault()
+        replayRef.current?.active ? replayRef.current.exit() : replayRef.current?.enter()
         return
       }
       const order = [...summaries].sort((a, b) => Math.abs(b.arousal) - Math.abs(a.arousal))
@@ -94,6 +130,8 @@ export default function App() {
 
   const identity = selected.identity
   const quadrant = QUADRANT[selected.fusion.label] ?? QUADRANT.UNCERTAIN
+  // Replay has started but no radio has arrived yet.
+  const awaiting = replay.active && !visibleSummaries.length
 
   return (
     <>
@@ -108,6 +146,31 @@ export default function App() {
       />
 
       <main className="shell" style={{ '--q': quadrant.color }}>
+        <div className="span-12">
+          <ReplayBar replay={replay} clips={summaries} />
+        </div>
+
+        {/* Before the first radio call there is genuinely nothing to show. Saying so beats
+            leaving the previous clip on screen, which would read as live data from a lap
+            that has not happened. */}
+        {awaiting ? (
+          <div className="span-12 panel">
+            <div className="panel__head">
+              <span className="panel__title">Radio</span>
+              <span className="panel__meta muted">
+                {replay.currentLap ? `Lap ${replay.currentLap.lap_number}` : 'Grid'} · no radio yet
+              </span>
+            </div>
+            <div className="panel__body">
+              <p className="muted">
+                Waiting for the first radio call. The session runs for{' '}
+                {summaries.length} driver-attributable clips over {allLaps.length} laps — most of
+                a race is silence, which is the reason this tool exists.
+              </p>
+            </div>
+          </div>
+        ) : (
+        <>
         <div className="span-7">
           <Panel title="Radio" meta={`${clockUTC(identity.message_timestamp_utc)} · ${num(selected.meta?.waveform?.duration_s, 1, 's')} clip`} sweepKey={selectedId}>
             <Waveform
@@ -138,9 +201,9 @@ export default function App() {
         <div className="span-7 stack">
           <Panel
             title="Alerts"
-            meta={`${summaries.filter((c) => c.label !== 'CALM' && c.label !== 'UNCERTAIN').length} flagged of ${summaries.length} · ↑↓ to move`}
+            meta={`${visibleSummaries.filter((c) => c.label !== 'CALM' && c.label !== 'UNCERTAIN').length} flagged of ${visibleSummaries.length} · ↑↓ to move`}
           >
-            <ClipTower clips={summaries} selectedId={selectedId} onSelect={select} />
+            <ClipTower clips={visibleSummaries} selectedId={selectedId} onSelect={select} />
           </Panel>
 
           <Panel title="Race context" meta={`Lap ${identity.lap_number ?? '—'}`} sweepKey={selectedId}>
@@ -153,19 +216,22 @@ export default function App() {
         </div>
 
         <div className="span-5">
-          <Panel title="Arousal × Valence" meta={`n=${summaries.length}`}>
-            <Scatter clips={summaries} selectedId={selectedId} onSelect={select} />
+          <Panel title="Arousal × Valence" meta={`n=${visibleSummaries.length}`}>
+            <Scatter clips={visibleSummaries} selectedId={selectedId} onSelect={select} />
           </Panel>
         </div>
+
+        </>
+        )}
 
         <div className="span-12">
           <Panel
             title="Session"
-            meta={`${data.session?.laps?.length ?? 0} laps · radio marked on the same axis`}
+            meta={`${visibleLaps.length} laps · radio marked on the same axis`}
           >
             <LapChart
-              laps={data.session?.laps ?? []}
-              clips={summaries}
+              laps={visibleLaps}
+              clips={visibleSummaries}
               selectedId={selectedId}
               onSelect={select}
             />

@@ -310,6 +310,10 @@ def main() -> None:
         lap_rows.append(
             {
                 "lap_number": lap["lap_number"],
+                # Replay Mode (#11) advances laps, radio and context off ONE UTC clock.
+                # Without a lap timestamp the frontend would have to guess lap boundaries
+                # from durations, and drift against the clip timestamps as it went.
+                "date_start": lap.get("date_start"),
                 "lap_duration": lap.get("lap_duration"),
                 "lap_delta": round(((k * 29) % 19 - 9) / 10.0, 2),
                 "compound": "SOFT" if lap["lap_number"] <= 18 else ("MEDIUM" if lap["lap_number"] <= 45 else "HARD"),

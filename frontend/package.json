@@ -8,7 +8,8 @@
     "dev": "vite",
     "prebuild": "node scripts/sync-fixtures.mjs",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test": "node scripts/test-replay.mjs"
   },
   "dependencies": {
     "react": "^18.3.1",

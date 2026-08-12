@@ -178,7 +178,7 @@ All booleans, all default `false`.
 |---|---|---|
 | `identity` | object | driver + session metadata, as above |
 | `clips` | array | `AnalysisResult` summaries, ordered by `message_timestamp_utc` |
-| `laps` | array | `{lap_number, lap_duration, lap_delta, compound, tyre_age, active_flag, position, gap_ahead}` |
+| `laps` | array | `{lap_number, date_start, lap_duration, lap_delta, compound, tyre_age, active_flag, position, gap_ahead}` |
 | `correlation.lead_lag` | array | `{offset_laps, r, n, permutation_p}` for offsets −3…+3 |
 | `correlation.method` | string | human-readable, e.g. `"Pearson r on tyre-age-adjusted lap residuals; permutation test, 10k shuffles"` |
 | `correlation.caveat` | string | rendered verbatim in the UI. Small n is stated, not hidden. |
