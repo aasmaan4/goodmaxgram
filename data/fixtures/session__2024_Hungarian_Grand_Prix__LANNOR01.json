@@ -1,0 +1,821 @@
+{
+  "identity": {
+    "clip_id": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_142806",
+    "driver_id": "LANNOR01",
+    "driver_number": 4,
+    "driver_acronym": "NOR",
+    "driver_full_name": "Lando NORRIS",
+    "team_name": "McLaren",
+    "headshot_url": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/L/LANNOR01_Lando_Norris/lannor01.png.transform/1col/image.png",
+    "grand_prix": "2024 Hungarian Grand Prix",
+    "race_id": "2024_Hungarian_Grand_Prix",
+    "session_key": 9566,
+    "meeting_key": 1241,
+    "session_date": null,
+    "message_timestamp_utc": "2024-07-21T12:28:53.739158+00:00",
+    "duration_s": 10.174,
+    "lap_number": null,
+    "lap_assignment_confidence": "low"
+  },
+  "clips": [
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_142806",
+      "message_timestamp_utc": "2024-07-21T12:28:53.739158+00:00",
+      "lap_number": null,
+      "label": "CALM",
+      "arousal": -0.6181,
+      "valence": 0.0434,
+      "confidence": 0.946
+    },
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_143049",
+      "message_timestamp_utc": "2024-07-21T12:31:08.653000+00:00",
+      "lap_number": null,
+      "label": "UNCERTAIN",
+      "arousal": -1.3206,
+      "valence": 0.08,
+      "confidence": 0.0
+    },
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_150346",
+      "message_timestamp_utc": "2024-07-21T13:04:09.420000+00:00",
+      "lap_number": 1,
+      "label": "STRESSED",
+      "arousal": 1.2477,
+      "valence": -0.0465,
+      "confidence": 0.658
+    },
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_150439",
+      "message_timestamp_utc": "2024-07-21T13:05:17.578000+00:00",
+      "lap_number": 2,
+      "label": "ENERGISED",
+      "arousal": 0.5475,
+      "valence": 0.088,
+      "confidence": 0.99
+    },
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_150625",
+      "message_timestamp_utc": "2024-07-21T13:06:57.752000+00:00",
+      "lap_number": 3,
+      "label": "ENERGISED",
+      "arousal": 1.0336,
+      "valence": 0.4089,
+      "confidence": 0.825
+    },
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_161953",
+      "message_timestamp_utc": "2024-07-21T14:20:31.581000+00:00",
+      "lap_number": 56,
+      "label": "UNCERTAIN",
+      "arousal": -1.176,
+      "valence": -0.2442,
+      "confidence": 0.0
+    },
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_162801",
+      "message_timestamp_utc": "2024-07-21T14:28:17.451000+00:00",
+      "lap_number": 61,
+      "label": "ENERGISED",
+      "arousal": 1.6899,
+      "valence": 0.2177,
+      "confidence": 0.667
+    },
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_164251",
+      "message_timestamp_utc": "2024-07-21T14:43:14.178000+00:00",
+      "lap_number": 70,
+      "label": "FATIGUED",
+      "arousal": -1.3573,
+      "valence": -0.2598,
+      "confidence": 0.595
+    }
+  ],
+  "laps": [
+    {
+      "lap_number": 1,
+      "lap_duration": 89.812,
+      "lap_delta": 5.419,
+      "compound": "MEDIUM",
+      "tyre_age": 0,
+      "active_flag": "GREEN",
+      "position": 2,
+      "gap_ahead": 0.436
+    },
+    {
+      "lap_number": 2,
+      "lap_duration": 84.24,
+      "lap_delta": -0.076,
+      "compound": "MEDIUM",
+      "tyre_age": 1,
+      "active_flag": "GREEN",
+      "position": 3,
+      "gap_ahead": 1.053
+    },
+    {
+      "lap_number": 3,
+      "lap_duration": 84.393,
+      "lap_delta": 0.153,
+      "compound": "MEDIUM",
+      "tyre_age": 2,
+      "active_flag": "GREEN",
+      "position": 2,
+      "gap_ahead": 1.267
+    },
+    {
+      "lap_number": 4,
+      "lap_duration": 83.627,
+      "lap_delta": -0.418,
+      "compound": "MEDIUM",
+      "tyre_age": 3,
+      "active_flag": "GREEN",
+      "position": 2,
+      "gap_ahead": 1.585
+    },
+    {
+      "lap_number": 5,
+      "lap_duration": 83.804,
+      "lap_delta": -0.241,
+      "compound": "MEDIUM",
+      "tyre_age": 4,
+      "active_flag": "GREEN",
+      "position": 2,
+      "gap_ahead": 2.349
+    },
+    {
+      "lap_number": 6,
+      "lap_duration": 84.045,
+      "lap_delta": 0.018,
+      "compound": "MEDIUM",
+      "tyre_age": 5,
+      "active_flag": "GREEN",
+      "position": 2,
+      "gap_ahead": 2.357
+    },
+    {
+      "lap_number": 7,
+      "lap_duration": 84.085,
+      "lap_delta": 0.04,
+      "compound": "MEDIUM",
+      "tyre_age": 6,
+      "active_flag": "GREEN",
+      "position": 2,
+      "gap_ahead": 2.556
+    },
+    {
+      "lap_number": 8,
+      "lap_duration": 84.027,
+      "lap_delta": -0.058,
+      "compound": "MEDIUM",
+      "tyre_age": 7,
+      "active_flag": "GREEN",
+      "position": 2,
+      "gap_ahead": 2.531
+    },
+    {
+      "lap_number": 9,
+      "lap_duration": 84.225,
+      "lap_delta": 0.0,
+      "compound": "MEDIUM",
+      "tyre_age": 8,
+      "active_flag": "GREEN",
+      "position": 2,
+      "gap_ahead": 2.666
+    },
+    {
+      "lap_number": 10,
+      "lap_duration": 84.508,
+      "lap_delta": 0.283,
+      "compound": "MEDIUM",
+      "tyre_age": 9,
+      "active_flag": "GREEN",
+      "position": 2,
+      "gap_ahead": 2.685
+    },
+    {
+      "lap_number": 11,
+      "lap_duration": 84.245,
+      "lap_delta": 0.0,
+      "compound": "MEDIUM",
+      "tyre_age": 10,
+      "active_flag": "GREEN",
+      "position": 2,
+      "gap_ahead": 2.936
+    },
+    {
+      "lap_number": 12,
+      "lap_duration": 84.042,
+      "lap_delta": -0.301,
+      "compound": "MEDIUM",
+      "tyre_age": 11,
+      "active_flag": "GREEN",
+      "position": 3,
+      "gap_ahead": 3.119
+    },
+    {
+      "lap_number": 13,
+      "lap_duration": 84.343,
+      "lap_delta": 0.009,
+      "compound": "MEDIUM",
+      "tyre_age": 12,
+      "active_flag": "GREEN",
+      "position": 3,
+      "gap_ahead": 3.268
+    },
+    {
+      "lap_number": 14,
+      "lap_duration": 84.367,
+      "lap_delta": 0.033,
+      "compound": "MEDIUM",
+      "tyre_age": 13,
+      "active_flag": "GREEN",
+      "position": 3,
+      "gap_ahead": 3.724
+    },
+    {
+      "lap_number": 15,
+      "lap_duration": 84.334,
+      "lap_delta": -0.005,
+      "compound": "MEDIUM",
+      "tyre_age": 14,
+      "active_flag": "GREEN",
+      "position": 3,
+      "gap_ahead": 3.408
+    },
+    {
+      "lap_number": 16,
+      "lap_duration": 84.296,
+      "lap_delta": -0.038,
+      "compound": "MEDIUM",
+      "tyre_age": 15,
+      "active_flag": "GREEN",
+      "position": 3,
+      "gap_ahead": 3.443
+    },
+    {
+      "lap_number": 17,
+      "lap_duration": 86.485,
+      "lap_delta": null,
+      "compound": "MEDIUM",
+      "tyre_age": 16,
+      "active_flag": "GREEN",
+      "position": 3,
+      "gap_ahead": 3.502
+    },
+    {
+      "lap_number": 18,
+      "lap_duration": 101.807,
+      "lap_delta": null,
+      "compound": "HARD",
+      "tyre_age": 1,
+      "active_flag": "GREEN",
+      "position": 3,
+      "gap_ahead": 3.527
+    },
+    {
+      "lap_number": 19,
+      "lap_duration": 83.779,
+      "lap_delta": 0.116,
+      "compound": "HARD",
+      "tyre_age": 2,
+      "active_flag": "GREEN",
+      "position": 5,
+      "gap_ahead": 6.841
+    },
+    {
+      "lap_number": 20,
+      "lap_duration": 83.455,
+      "lap_delta": -0.133,
+      "compound": "HARD",
+      "tyre_age": 3,
+      "active_flag": "GREEN",
+      "position": 3,
+      "gap_ahead": 2.35
+    },
+    {
+      "lap_number": 21,
+      "lap_duration": 83.663,
+      "lap_delta": 0.149,
+      "compound": "HARD",
+      "tyre_age": 4,
+      "active_flag": "GREEN",
+      "position": 3,
+      "gap_ahead": 2.202
+    },
+    {
+      "lap_number": 22,
+      "lap_duration": 83.514,
+      "lap_delta": 0.059,
+      "compound": "HARD",
+      "tyre_age": 5,
+      "active_flag": "GREEN",
+      "position": 3,
+      "gap_ahead": 0.854
+    },
+    {
+      "lap_number": 23,
+      "lap_duration": 83.419,
+      "lap_delta": 0.0,
+      "compound": "HARD",
+      "tyre_age": 6,
+      "active_flag": "GREEN",
+      "position": 3,
+      "gap_ahead": 2.638
+    },
+    {
+      "lap_number": 24,
+      "lap_duration": 83.354,
+      "lap_delta": 0.0,
+      "compound": "HARD",
+      "tyre_age": 7,
+      "active_flag": "GREEN",
+      "position": 2,
+      "gap_ahead": 2.955
+    },
+    {
+      "lap_number": 25,
+      "lap_duration": 83.064,
+      "lap_delta": 0.0,
+      "compound": "HARD",
+      "tyre_age": 8,
+      "active_flag": "GREEN",
+      "position": 2,
+      "gap_ahead": 3.214
+    },
+    {
+      "lap_number": 26,
+      "lap_duration": 83.013,
+      "lap_delta": 0.0,
+      "compound": "HARD",
+      "tyre_age": 9,
+      "active_flag": "GREEN",
+      "position": 2,
+      "gap_ahead": 3.316
+    },
+    {
+      "lap_number": 27,
+      "lap_duration": 82.872,
+      "lap_delta": 0.0,
+      "compound": "HARD",
+      "tyre_age": 10,
+      "active_flag": "GREEN",
+      "position": 2,
+      "gap_ahead": 3.675
+    },
+    {
+      "lap_number": 28,
+      "lap_duration": 82.861,
+      "lap_delta": -0.011,
+      "compound": "HARD",
+      "tyre_age": 11,
+      "active_flag": "GREEN",
+      "position": 2,
+      "gap_ahead": 3.8
+    },
+    {
+      "lap_number": 29,
+      "lap_duration": 82.82,
+      "lap_delta": -0.052,
+      "compound": "HARD",
+      "tyre_age": 12,
+      "active_flag": "GREEN",
+      "position": 2,
+      "gap_ahead": 3.871
+    },
+    {
+      "lap_number": 30,
+      "lap_duration": 83.323,
+      "lap_delta": 0.076,
+      "compound": "HARD",
+      "tyre_age": 13,
+      "active_flag": "GREEN",
+      "position": 2,
+      "gap_ahead": 3.987
+    },
+    {
+      "lap_number": 31,
+      "lap_duration": 83.247,
+      "lap_delta": -0.076,
+      "compound": "HARD",
+      "tyre_age": 14,
+      "active_flag": "GREEN",
+      "position": 2,
+      "gap_ahead": 4.269
+    },
+    {
+      "lap_number": 32,
+      "lap_duration": 83.456,
+      "lap_delta": 0.0,
+      "compound": "HARD",
+      "tyre_age": 15,
+      "active_flag": "GREEN",
+      "position": 2,
+      "gap_ahead": 4.344
+    },
+    {
+      "lap_number": 33,
+      "lap_duration": 83.992,
+      "lap_delta": 0.0,
+      "compound": "HARD",
+      "tyre_age": 16,
+      "active_flag": "GREEN",
+      "position": 2,
+      "gap_ahead": 4.403
+    },
+    {
+      "lap_number": 34,
+      "lap_duration": 84.154,
+      "lap_delta": 0.058,
+      "compound": "HARD",
+      "tyre_age": 17,
+      "active_flag": "GREEN",
+      "position": 2,
+      "gap_ahead": 2.532
+    },
+    {
+      "lap_number": 35,
+      "lap_duration": 84.2,
+      "lap_delta": 0.046,
+      "compound": "HARD",
+      "tyre_age": 18,
+      "active_flag": "GREEN",
+      "position": 2,
+      "gap_ahead": 1.957
+    },
+    {
+      "lap_number": 36,
+      "lap_duration": 84.096,
+      "lap_delta": -0.058,
+      "compound": "HARD",
+      "tyre_age": 19,
+      "active_flag": "GREEN",
+      "position": 3,
+      "gap_ahead": 1.6
+    },
+    {
+      "lap_number": 37,
+      "lap_duration": 84.254,
+      "lap_delta": 0.068,
+      "compound": "HARD",
+      "tyre_age": 20,
+      "active_flag": "GREEN",
+      "position": 3,
+      "gap_ahead": 1.503
+    },
+    {
+      "lap_number": 38,
+      "lap_duration": 84.154,
+      "lap_delta": 0.0,
+      "compound": "HARD",
+      "tyre_age": 21,
+      "active_flag": "GREEN",
+      "position": 3,
+      "gap_ahead": 1.373
+    },
+    {
+      "lap_number": 39,
+      "lap_duration": 84.186,
+      "lap_delta": 0.0,
+      "compound": "HARD",
+      "tyre_age": 22,
+      "active_flag": "GREEN",
+      "position": 3,
+      "gap_ahead": 1.356
+    },
+    {
+      "lap_number": 40,
+      "lap_duration": 84.08,
+      "lap_delta": -0.074,
+      "compound": "HARD",
+      "tyre_age": 23,
+      "active_flag": "GREEN",
+      "position": 3,
+      "gap_ahead": 1.302
+    },
+    {
+      "lap_number": 41,
+      "lap_duration": 84.189,
+      "lap_delta": 0.109,
+      "compound": "HARD",
+      "tyre_age": 24,
+      "active_flag": "GREEN",
+      "position": 3,
+      "gap_ahead": 1.622
+    },
+    {
+      "lap_number": 42,
+      "lap_duration": 84.001,
+      "lap_delta": -0.079,
+      "compound": "HARD",
+      "tyre_age": 25,
+      "active_flag": "GREEN",
+      "position": 3,
+      "gap_ahead": 1.861
+    },
+    {
+      "lap_number": 43,
+      "lap_duration": 84.063,
+      "lap_delta": -0.063,
+      "compound": "HARD",
+      "tyre_age": 26,
+      "active_flag": "GREEN",
+      "position": 3,
+      "gap_ahead": 1.791
+    },
+    {
+      "lap_number": 44,
+      "lap_duration": 84.43,
+      "lap_delta": 0.367,
+      "compound": "HARD",
+      "tyre_age": 27,
+      "active_flag": "GREEN",
+      "position": 3,
+      "gap_ahead": 1.654
+    },
+    {
+      "lap_number": 45,
+      "lap_duration": 86.328,
+      "lap_delta": null,
+      "compound": "HARD",
+      "tyre_age": 28,
+      "active_flag": "GREEN",
+      "position": 3,
+      "gap_ahead": 2.051
+    },
+    {
+      "lap_number": 46,
+      "lap_duration": 98.951,
+      "lap_delta": null,
+      "compound": "MEDIUM",
+      "tyre_age": 1,
+      "active_flag": "GREEN",
+      "position": 3,
+      "gap_ahead": 2.097
+    },
+    {
+      "lap_number": 47,
+      "lap_duration": 83.29,
+      "lap_delta": 1.181,
+      "compound": "MEDIUM",
+      "tyre_age": 2,
+      "active_flag": "GREEN",
+      "position": 4,
+      "gap_ahead": 1.11
+    },
+    {
+      "lap_number": 48,
+      "lap_duration": 81.954,
+      "lap_delta": -0.078,
+      "compound": "MEDIUM",
+      "tyre_age": 3,
+      "active_flag": "GREEN",
+      "position": 3,
+      "gap_ahead": 9.073
+    },
+    {
+      "lap_number": 49,
+      "lap_duration": 82.109,
+      "lap_delta": 0.133,
+      "compound": "MEDIUM",
+      "tyre_age": 4,
+      "active_flag": "GREEN",
+      "position": 2,
+      "gap_ahead": 6.774
+    },
+    {
+      "lap_number": 50,
+      "lap_duration": 81.712,
+      "lap_delta": -0.264,
+      "compound": "MEDIUM",
+      "tyre_age": 5,
+      "active_flag": "GREEN",
+      "position": 1,
+      "gap_ahead": 2.415
+    },
+    {
+      "lap_number": 51,
+      "lap_duration": 81.976,
+      "lap_delta": 0.0,
+      "compound": "MEDIUM",
+      "tyre_age": 6,
+      "active_flag": "GREEN",
+      "position": 1,
+      "gap_ahead": 0.0
+    },
+    {
+      "lap_number": 52,
+      "lap_duration": 82.429,
+      "lap_delta": 0.539,
+      "compound": "MEDIUM",
+      "tyre_age": 7,
+      "active_flag": "GREEN",
+      "position": 1,
+      "gap_ahead": 0.0
+    },
+    {
+      "lap_number": 53,
+      "lap_duration": 81.89,
+      "lap_delta": -0.086,
+      "compound": "MEDIUM",
+      "tyre_age": 8,
+      "active_flag": "GREEN",
+      "position": 1,
+      "gap_ahead": 0.0
+    },
+    {
+      "lap_number": 54,
+      "lap_duration": 81.819,
+      "lap_delta": -0.352,
+      "compound": "MEDIUM",
+      "tyre_age": 9,
+      "active_flag": "GREEN",
+      "position": 1,
+      "gap_ahead": 0.0
+    },
+    {
+      "lap_number": 55,
+      "lap_duration": 82.171,
+      "lap_delta": 0.0,
+      "compound": "MEDIUM",
+      "tyre_age": 10,
+      "active_flag": "GREEN",
+      "position": 1,
+      "gap_ahead": 0.0
+    },
+    {
+      "lap_number": 56,
+      "lap_duration": 82.171,
+      "lap_delta": 0.0,
+      "compound": "MEDIUM",
+      "tyre_age": 11,
+      "active_flag": "GREEN",
+      "position": 1,
+      "gap_ahead": 0.0
+    },
+    {
+      "lap_number": 57,
+      "lap_duration": 82.222,
+      "lap_delta": 0.051,
+      "compound": "MEDIUM",
+      "tyre_age": 12,
+      "active_flag": "GREEN",
+      "position": 1,
+      "gap_ahead": 0.0
+    },
+    {
+      "lap_number": 58,
+      "lap_duration": 81.931,
+      "lap_delta": -0.24,
+      "compound": "MEDIUM",
+      "tyre_age": 13,
+      "active_flag": "GREEN",
+      "position": 1,
+      "gap_ahead": 0.0
+    },
+    {
+      "lap_number": 59,
+      "lap_duration": 82.219,
+      "lap_delta": 0.288,
+      "compound": "MEDIUM",
+      "tyre_age": 14,
+      "active_flag": "GREEN",
+      "position": 1,
+      "gap_ahead": 0.0
+    },
+    {
+      "lap_number": 60,
+      "lap_duration": 81.798,
+      "lap_delta": -0.088,
+      "compound": "MEDIUM",
+      "tyre_age": 15,
+      "active_flag": "GREEN",
+      "position": 2,
+      "gap_ahead": 0.0
+    },
+    {
+      "lap_number": 61,
+      "lap_duration": 81.886,
+      "lap_delta": 0.0,
+      "compound": "MEDIUM",
+      "tyre_age": 16,
+      "active_flag": "GREEN",
+      "position": 2,
+      "gap_ahead": 0.0
+    },
+    {
+      "lap_number": 62,
+      "lap_duration": 81.883,
+      "lap_delta": -0.003,
+      "compound": "MEDIUM",
+      "tyre_age": 17,
+      "active_flag": "GREEN",
+      "position": 2,
+      "gap_ahead": 0.0
+    },
+    {
+      "lap_number": 63,
+      "lap_duration": 82.602,
+      "lap_delta": 0.133,
+      "compound": "MEDIUM",
+      "tyre_age": 18,
+      "active_flag": "GREEN",
+      "position": 2,
+      "gap_ahead": 0.0
+    },
+    {
+      "lap_number": 64,
+      "lap_duration": 82.469,
+      "lap_delta": -0.012,
+      "compound": "MEDIUM",
+      "tyre_age": 19,
+      "active_flag": "GREEN",
+      "position": 2,
+      "gap_ahead": 0.0
+    },
+    {
+      "lap_number": 65,
+      "lap_duration": 82.481,
+      "lap_delta": -0.121,
+      "compound": "MEDIUM",
+      "tyre_age": 20,
+      "active_flag": "GREEN",
+      "position": 2,
+      "gap_ahead": 0.0
+    },
+    {
+      "lap_number": 66,
+      "lap_duration": 82.62,
+      "lap_delta": 0.0,
+      "compound": "MEDIUM",
+      "tyre_age": 21,
+      "active_flag": "GREEN",
+      "position": 2,
+      "gap_ahead": 0.0
+    },
+    {
+      "lap_number": 67,
+      "lap_duration": 85.666,
+      "lap_delta": 2.804,
+      "compound": "MEDIUM",
+      "tyre_age": 22,
+      "active_flag": "GREEN",
+      "position": 2,
+      "gap_ahead": 0.0
+    },
+    {
+      "lap_number": 68,
+      "lap_duration": 86.787,
+      "lap_delta": 2.523,
+      "compound": "MEDIUM",
+      "tyre_age": 23,
+      "active_flag": "GREEN",
+      "position": 2,
+      "gap_ahead": 0.0
+    },
+    {
+      "lap_number": 69,
+      "lap_duration": 82.862,
+      "lap_delta": -2.804,
+      "compound": "MEDIUM",
+      "tyre_age": 24,
+      "active_flag": "GREEN",
+      "position": 2,
+      "gap_ahead": 0.8
+    },
+    {
+      "lap_number": 70,
+      "lap_duration": 84.003,
+      "lap_delta": null,
+      "compound": "MEDIUM",
+      "tyre_age": 25,
+      "active_flag": "DISRUPTED",
+      "position": 2,
+      "gap_ahead": 1.065
+    }
+  ],
+  "correlation": {
+    "lead_lag": [],
+    "method": "not computed \u2014 correlation engine is issue #8",
+    "caveat": "No correlation has been computed yet. When it is, n will be at most 8 driver-attributable clips across 70 laps, which is far too small for significance. It will be reported as co-occurrence with a permutation test and an explicit n, never as causation."
+  },
+  "cross_check": null,
+  "alerts": [],
+  "meta": {
+    "schema_version": "1.0.0",
+    "model_versions": {
+      "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
+      "prosody": "praat-parselmouth"
+    },
+    "weights_hash": "131084473031338795",
+    "data_sources": {
+      "audio": "MikCil/f1-team-radio (CC BY 4.0)",
+      "context": "OpenF1 (unofficial community API)"
+    },
+    "computed_at": "2026-08-11T17:46:20+00:00",
+    "speaker_separation": {
+      "method": "global 2-means over per-segment spectral centroid",
+      "driver_speech_s": 10.174,
+      "separation_ratio": 3.2
+    }
+  }
+}

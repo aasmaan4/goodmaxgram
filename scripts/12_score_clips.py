@@ -1,0 +1,379 @@
+"""Score driver clips through the fusion layer and emit schema-valid fixtures. Issue #7.
+
+This is the pipeline that turns raw features into what the API serves:
+
+    driver-only segments (09)  ->  SER on the SPLICED driver audio
+                               ->  leave-one-out robust baselines
+                               ->  fusion (backend/fusion.py)
+                               ->  data/fixtures/clip__*.json + session__*.json
+
+SER runs on the DRIVER-SPLICED audio, not the whole clip. That is the entire point of
+segment separation — running it on an unseparated clip measures whichever voice
+dominates, which for this session is usually the race engineer.
+
+Two features are unavailable at segment level and drop out of the fusion rather than
+being faked (C24): `articulation_rate`, because apportioning words by speech-time share
+makes it algebraically identical across channels, and `pause_ratio`, because splicing
+deletes the silence it measures. `pause_ratio_timeline` from 09 — measured on the
+original timeline — is used in its place. The fusion renormalises around what is missing,
+so contributions still reconcile exactly.
+
+    python scripts/12_score_clips.py
+    python scripts/12_score_clips.py --no-ser    # reuse cached SER, skip model load
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import pathlib
+import sys
+import time
+import warnings
+
+import numpy as np
+import parselmouth
+
+warnings.filterwarnings("ignore")
+
+REPO = pathlib.Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(REPO))
+sys.path.insert(0, str(REPO / "scripts"))
+from importlib import import_module
+
+_features = import_module("07_extract_features")
+_segments = import_module("09_segment_speakers")
+from backend import fusion  # noqa: E402
+
+CLIPS_DIR = REPO / "data" / "clips"
+CONTEXT_DIR = REPO / "data" / "context"
+FEATURES_DIR = REPO / "data" / "features"
+FIXTURES_DIR = REPO / "data" / "fixtures"
+
+SER_MODEL = "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim"
+SCHEMA_VERSION = "1.0.0"
+
+# The prosody features that feed arousal, mapped to where they live in segment prosody.
+# pause_ratio comes from the timeline measure, not the spliced one — see C24.
+FEATURE_SOURCE = {
+    "f0_mean": "f0_mean",
+    "f0_std": "f0_std",
+    "rms_mean": "rms_mean",
+    "pause_ratio": "pause_ratio_timeline",
+    "articulation_rate": "articulation_rate",  # None at segment level; drops out
+}
+
+
+def parse_utc(value: str):
+    """Reuse the dataset's 7-fractional-digit handling. Never build a naive datetime."""
+    return import_module("01_verify_join").parse_utc(value)
+
+
+# --- SER on driver-spliced audio ------------------------------------------------
+
+
+def run_ser_on_driver_audio(records: list[dict]) -> dict[str, dict]:
+    """Load the model ONCE, score every driver clip's spliced audio."""
+    print(f"loading {SER_MODEL} ...")
+    started = time.time()
+    extractor, model = _features.load_ser(SER_MODEL, "dimensional")
+    print(f"  loaded in {time.time() - started:.1f}s")
+
+    out: dict[str, dict] = {}
+    targets = [r for r in records if r["has_driver_speech"]]
+    for i, record in enumerate(targets, 1):
+        path = CLIPS_DIR / f"{record['clip_id']}.mp3"
+        if not path.exists():
+            continue
+        audio, sr = _features.load_16k_mono(path)
+        driver_segments = [s for s in record["segments"] if s["channel"] == "driver"]
+        spliced = _segments.concat_segments(audio, sr, driver_segments)
+        if spliced.size < sr * 0.5:
+            continue
+        started = time.time()
+        out[record["clip_id"]] = _features.run_ser(extractor, model, "dimensional", spliced, sr)
+        print(f"  [{i}/{len(targets)}] {spliced.size / sr:.1f}s driver audio  "
+              f"{time.time() - started:.1f}s")
+    return out
+
+
+# --- assembly -------------------------------------------------------------------
+
+
+def prosody_block(driver_prosody: dict | None, z_by_feature: dict[str, float | None]) -> dict:
+    """The schema's prosody block: every feature as {raw, z}, either may be null."""
+    block = {}
+    for name in ("f0_mean", "f0_std", "articulation_rate", "pause_ratio",
+                 "rms_mean", "jitter", "shimmer"):
+        source = FEATURE_SOURCE.get(name, name)
+        raw = (driver_prosody or {}).get(source)
+        block[name] = {"raw": raw, "z": z_by_feature.get(name)}
+    return block
+
+
+def context_block(lap: dict | None) -> dict:
+    """Only the fields the frozen schema names. Extra OpenF1 columns stay out."""
+    lap = lap or {}
+    return {
+        "lap_duration": lap.get("lap_duration"),
+        "lap_delta": lap.get("lap_delta"),
+        "sector_durations": lap.get("sector_durations"),
+        "is_pit_out_lap": bool(lap.get("is_pit_out_lap", False)),
+        "pit_duration": lap.get("pit_duration"),
+        "compound": lap.get("compound"),
+        "tyre_age": lap.get("tyre_age"),
+        "stint_number": lap.get("stint_number"),
+        "active_flag": lap.get("active_flag"),
+        "race_control_nearby": lap.get("race_control_nearby") or [],
+        "track_temp": lap.get("track_temp"),
+        "air_temp": lap.get("air_temp"),
+        "rainfall": lap.get("rainfall"),
+        "position": lap.get("position"),
+        "gap_ahead": lap.get("gap_ahead"),
+        "gap_behind": lap.get("gap_behind"),
+        "under_pressure": lap.get("under_pressure"),
+        "brake_variance": lap.get("brake_variance"),
+        "throttle_variance": lap.get("throttle_variance"),
+    }
+
+
+def is_confounded(lap: dict | None) -> bool:
+    """Safety car, red flag, rain or a pit stop means the lap delta is not attributable."""
+    if not lap:
+        return False
+    flag = (lap.get("active_flag") or "").upper()
+    return bool(
+        flag in {"SC", "VSC", "RED", "YELLOW"}
+        or lap.get("rainfall")
+        or lap.get("pit_duration")
+        or lap.get("is_pit_out_lap")
+    )
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--race", default="2024_Hungarian_Grand_Prix")
+    ap.add_argument("--driver", default="LANNOR01")
+    ap.add_argument("--no-ser", action="store_true", help="skip the model load; SER is then null")
+    args = ap.parse_args()
+
+    seg_path = FEATURES_DIR / f"segments__{args.race}__{args.driver}.json"
+    if not seg_path.exists():
+        raise SystemExit(f"missing {seg_path.name} — run scripts/09_segment_speakers.py first")
+    segments = json.loads(seg_path.read_text())
+    records = segments["clips"]
+
+    context = json.loads((CONTEXT_DIR / f"clip_context__{args.race}__{args.driver}.json").read_text())
+    clip_ctx = {c["clip_id"]: c for c in context["clips"]}
+    laps_doc = json.loads((CONTEXT_DIR / f"lap_context__{args.race}__{args.driver}.json").read_text())
+    laps_by_number = {l["lap_number"]: l for l in laps_doc["laps"]}
+
+    driver_records = [r for r in records if r["has_driver_speech"]]
+    print(f"{len(driver_records)} clips with driver speech, out of {len(records)}")
+    if len(driver_records) < fusion.MIN_BASELINE_N:
+        print(f"  NOTE: below the {fusion.MIN_BASELINE_N}-clip baseline minimum — "
+              f"every clip will carry baseline_unstable")
+
+    ser_by_clip = {} if args.no_ser else run_ser_on_driver_audio(records)
+
+    # --- Fix 1 + Fix 3: a SEPARATE baseline per feature, leave-one-out --------
+    #
+    # One shared mean/std object across both axes was defect 1 in the source guide.
+    # Each feature gets its own population here, and each clip is excluded from the
+    # baseline it is scored against.
+    populations: dict[str, list[float | None]] = {}
+    for feature, source in FEATURE_SOURCE.items():
+        populations[feature] = [(r["driver_prosody"] or {}).get(source) for r in driver_records]
+    populations["ser_arousal"] = [
+        (ser_by_clip.get(r["clip_id"]) or {}).get("arousal") for r in driver_records
+    ]
+
+    # Valence's own baseline — separate from every arousal baseline, and used only as a
+    # mild offset rather than a z-score (Fix 2).
+    # C25: map [0,1] SER output onto signed [-1,1] BEFORE any comparison against zero.
+    # The baseline and the per-clip value must be mapped consistently or the offset in
+    # Fix 2 is applied on the wrong scale.
+    valences = [v for v in (fusion.ser_to_signed((ser_by_clip.get(r["clip_id"]) or {}).get("valence"))
+                            for r in driver_records) if v is not None]
+    valence_baseline = float(np.median(valences)) if valences else None
+
+    fixtures = []
+    for index, record in enumerate(driver_records):
+        clip_id = record["clip_id"]
+        ctx = clip_ctx.get(clip_id, {})
+        lap = laps_by_number.get(record["lap_number"])
+        prosody = record["driver_prosody"] or {}
+        ser = ser_by_clip.get(clip_id) or {}
+
+        feature_z = {
+            name: fusion.leave_one_out_z(values, index)
+            for name, values in populations.items()
+        }
+
+        flags = {
+            "whisper_hallucination_suspected": False,  # our own ASR is issue #6, not run yet
+            "low_snr": bool(prosody.get("low_snr", False)),
+            "baseline_unstable": len(driver_records) < fusion.MIN_BASELINE_N,
+            "insufficient_speech": bool(prosody.get("insufficient_speech", False)),
+            "confounded": is_confounded(lap),
+        }
+
+        fused = fusion.fuse(
+            feature_z=feature_z,
+            ser_valence=fusion.ser_to_signed(ser.get("valence")),
+            valence_baseline=valence_baseline,
+            text_score=None,          # text sentiment is issue #6
+            ser_max_prob=None,        # dimensional model has no class probabilities
+            flags=flags,
+            asr_agreement=None,
+            # The EFFECTIVE baseline size, not the population size. Leave-one-out means
+            # this clip is scored against every OTHER clip, so it is n-1. Passing the
+            # full n here reported baseline_unstable=false for all 8 clips while each
+            # was actually being scored against 7 — the flag would have been reassuring
+            # about exactly the thing it exists to warn us about.
+            baseline_n=len(driver_records) - 1,
+        )
+        flags["baseline_unstable"] = fused.pop("baseline_unstable")
+        fused.pop("baseline_n")
+
+        payload = {
+            "identity": {
+                "clip_id": clip_id,
+                "driver_id": ctx.get("driver_id", args.driver),
+                "driver_number": ctx.get("driver_number"),
+                "driver_acronym": context["meta"].get("driver_acronym", "NOR"),
+                "driver_full_name": context["meta"].get("driver_full_name"),
+                "team_name": context["meta"].get("team_name"),
+                "headshot_url": context["meta"].get("headshot_url"),
+                "grand_prix": args.race.replace("_", " "),
+                "race_id": args.race,
+                "session_key": context["meta"].get("session_key"),
+                "meeting_key": context["meta"].get("meeting_key"),
+                "session_date": context["meta"].get("session_date"),
+                "message_timestamp_utc": ctx.get("message_timestamp_utc"),
+                "duration_s": prosody.get("duration_s"),
+                "lap_number": record["lap_number"],
+                "lap_assignment_confidence": ctx.get("lap_assignment_confidence", "medium"),
+            },
+            "transcript": {
+                "text": record["transcription"],
+                # Honest: this is the dataset's shipped Cohere transcription, not our own
+                # ASR. Whisper is issue #6. Claiming otherwise would be a free lie.
+                "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
+                "segments": [],
+                "dataset_transcription": record["transcription"],
+                "asr_agreement": None,
+            },
+            "prosody": prosody_block(prosody, feature_z),
+            "ser": [{
+                "model_name": SER_MODEL,
+                "kind": "dimensional",
+                "class_probs": None,
+                "arousal": ser.get("arousal"),
+                "valence": ser.get("valence"),
+                "dominance": ser.get("dominance"),
+            }],
+            "text_sentiment": {"score": None, "model_name": "not-run"},
+            "fusion": fused,
+            "context": context_block(lap),
+            "flags": flags,
+            "meta": {
+                "schema_version": SCHEMA_VERSION,
+                "model_versions": {"ser_dimensional": SER_MODEL, "prosody": "praat-parselmouth"},
+                "weights_hash": str(hash(tuple(sorted(fusion.AROUSAL_WEIGHTS.items())))),
+                "data_sources": {
+                    "audio": "MikCil/f1-team-radio (CC BY 4.0)",
+                    "context": "OpenF1 (unofficial community API)",
+                },
+                "computed_at": time.strftime("%Y-%m-%dT%H:%M:%S+00:00", time.gmtime()),
+                "speaker_separation": {
+                    "method": segments["method"],
+                    "driver_speech_s": record["driver_speech_s"],
+                    "separation_ratio": segments["separation_ratio"],
+                },
+            },
+        }
+        fixtures.append(payload)
+
+    # --- validate before writing -------------------------------------------------
+    validator = import_module("03_validate_schema")
+    FIXTURES_DIR.mkdir(parents=True, exist_ok=True)
+    written, warnings_seen = 0, []
+    for payload in fixtures:
+        try:
+            warnings_seen += validator.validate_clip(payload, payload["identity"]["clip_id"][:40])
+        except validator.SchemaError as exc:
+            print(f"  SCHEMA FAIL {payload['identity']['clip_id'][:50]}: {exc}")
+            continue
+        out = FIXTURES_DIR / f"clip__{payload['identity']['clip_id']}.json"
+        out.write_text(json.dumps(payload, indent=2) + "\n")
+        written += 1
+
+    print(f"\n=== scored ===")
+    print(f"{'lap':>5} {'label':<11} {'arousal':>8} {'valence':>8} {'conf':>6}  transcript")
+    for payload in sorted(fixtures, key=lambda p: (p["identity"]["lap_number"] is None,
+                                                   p["identity"]["lap_number"] or 0)):
+        f, i = payload["fusion"], payload["identity"]
+        print(f"{str(i['lap_number']):>5} {f['label']:<11} {f['arousal']:>8.3f} "
+              f"{f['valence']:>8.3f} {f['confidence']:>6.2f}  "
+              f"\"{payload['transcript']['text'][:40]}\"")
+
+    # --- session fixture ---------------------------------------------------------
+    #
+    # The correlation engine is issue #8 and has not been built. `lead_lag` is therefore
+    # EMPTY, not populated with invented numbers — the schema permits an empty list, and
+    # the caveat says plainly why. Shipping a fabricated r here would be the single
+    # worst thing in the repo.
+    ordered = sorted(fixtures, key=lambda p: p["identity"]["message_timestamp_utc"] or "")
+    session = {
+        "identity": dict(ordered[0]["identity"]) if ordered else {},
+        "clips": [{
+            "clip_id": p["identity"]["clip_id"],
+            "message_timestamp_utc": p["identity"]["message_timestamp_utc"],
+            "lap_number": p["identity"]["lap_number"],
+            "label": p["fusion"]["label"],
+            "arousal": p["fusion"]["arousal"],
+            "valence": p["fusion"]["valence"],
+            "confidence": p["fusion"]["confidence"],
+        } for p in ordered],
+        "laps": [{
+            "lap_number": l["lap_number"],
+            "lap_duration": l.get("lap_duration"),
+            "lap_delta": l.get("lap_delta"),
+            "compound": l.get("compound"),
+            "tyre_age": l.get("tyre_age"),
+            "active_flag": l.get("active_flag"),
+            "position": l.get("position"),
+            "gap_ahead": l.get("gap_ahead"),
+        } for l in laps_doc["laps"]],
+        "correlation": {
+            "lead_lag": [],
+            "method": "not computed — correlation engine is issue #8",
+            "caveat": (
+                f"No correlation has been computed yet. When it is, n will be at most "
+                f"{len(driver_records)} driver-attributable clips across "
+                f"{len(laps_doc['laps'])} laps, which is far too small for significance. "
+                f"It will be reported as co-occurrence with a permutation test and an "
+                f"explicit n, never as causation."
+            ),
+        },
+        "cross_check": None,
+        "alerts": [],
+        "meta": fixtures[0]["meta"] if fixtures else {"schema_version": SCHEMA_VERSION},
+    }
+    try:
+        warnings_seen += validator.validate_session(session, "session")
+        (FIXTURES_DIR / f"session__{args.race}__{args.driver}.json").write_text(
+            json.dumps(session, indent=2) + "\n")
+        print(f"\nwrote session fixture: {len(session['clips'])} clips, "
+              f"{len(session['laps'])} laps, 0 correlations (issue #8)")
+    except validator.SchemaError as exc:
+        print(f"\n  SESSION SCHEMA FAIL: {exc}")
+
+    print(f"\nwrote {written}/{len(fixtures)} clip fixtures to {FIXTURES_DIR.relative_to(REPO)}")
+    for w in warnings_seen:
+        print(f"  warning: {w}")
+
+
+if __name__ == "__main__":
+    main()

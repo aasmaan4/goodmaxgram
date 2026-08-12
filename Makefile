@@ -6,13 +6,16 @@
 
 PY := .venv/bin/python
 
-.PHONY: help setup verify survey join mock validate clean-cache serve warm
+.PHONY: help setup verify survey join mock validate clean-cache serve warm score eval test
 
 help:
 	@echo "make setup     create .venv on Python 3.11 and install requirements.txt"
 	@echo "make verify    survey + join + validate — proves your setup works"
 	@echo "make serve     run the backend locally on :7860, same port as the Space"
 	@echo "make warm URL=https://...hf.space   keep the Space awake + check the contract"
+	@echo "make score     re-score driver clips into data/fixtures/ (loads the SER model)"
+	@echo "make eval      agreement + confusion matrix + ablation table"
+	@echo "make test      fusion unit tests — the four fixes must stay fixed"
 	@echo "make survey    re-run the dataset survey (cached; delete the parquet to refetch)"
 	@echo "make join      re-run the dataset<->OpenF1 join verification"
 	@echo "make join RACE=2023_Monaco_Grand_Prix DRIVER=CARSAI01"
@@ -51,6 +54,17 @@ serve:
 warm:
 	@test -n "$(URL)" || { echo "usage: make warm URL=https://<user>-<space>.hf.space"; exit 1; }
 	$(PY) scripts/11_warm_ping.py $(URL)
+
+# Full inference pipeline: segments -> SER on driver audio -> fusion -> fixtures.
+score:
+	$(PY) scripts/09_segment_speakers.py
+	$(PY) scripts/12_score_clips.py
+
+eval:
+	$(PY) eval/run_eval.py
+
+test:
+	$(PY) eval/test_fusion.py
 
 survey:
 	$(PY) scripts/00_survey_dataset.py

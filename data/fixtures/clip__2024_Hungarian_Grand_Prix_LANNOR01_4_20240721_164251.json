@@ -1,0 +1,153 @@
+{
+  "identity": {
+    "clip_id": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_164251",
+    "driver_id": "LANNOR01",
+    "driver_number": 4,
+    "driver_acronym": "NOR",
+    "driver_full_name": "Lando NORRIS",
+    "team_name": "McLaren",
+    "headshot_url": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/L/LANNOR01_Lando_Norris/lannor01.png.transform/1col/image.png",
+    "grand_prix": "2024 Hungarian Grand Prix",
+    "race_id": "2024_Hungarian_Grand_Prix",
+    "session_key": 9566,
+    "meeting_key": 1241,
+    "session_date": null,
+    "message_timestamp_utc": "2024-07-21T14:43:14.178000+00:00",
+    "duration_s": 1.614,
+    "lap_number": 70,
+    "lap_assignment_confidence": "high"
+  },
+  "transcript": {
+    "text": "Well done, good one, two, good load of points. Congrats, T. Well deserved. As we said this morning, mate, many more opportunities.",
+    "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
+    "segments": [],
+    "dataset_transcription": "Well done, good one, two, good load of points. Congrats, T. Well deserved. As we said this morning, mate, many more opportunities.",
+    "asr_agreement": null
+  },
+  "prosody": {
+    "f0_mean": {
+      "raw": 128.2752,
+      "z": -0.3953444597884884
+    },
+    "f0_std": {
+      "raw": 4.0629,
+      "z": -1.587901368647283
+    },
+    "articulation_rate": {
+      "raw": null,
+      "z": null
+    },
+    "pause_ratio": {
+      "raw": null,
+      "z": null
+    },
+    "rms_mean": {
+      "raw": 0.045,
+      "z": -1.848328269062936
+    },
+    "jitter": {
+      "raw": 2.9893,
+      "z": null
+    },
+    "shimmer": {
+      "raw": 20.9784,
+      "z": null
+    }
+  },
+  "ser": [
+    {
+      "model_name": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
+      "kind": "dimensional",
+      "class_probs": null,
+      "arousal": 0.3058,
+      "valence": 0.3667,
+      "dominance": 0.3777
+    }
+  ],
+  "text_sentiment": {
+    "score": null,
+    "model_name": "not-run"
+  },
+  "fusion": {
+    "arousal": -1.3573,
+    "valence": -0.2598,
+    "label": "FATIGUED",
+    "confidence": 0.595,
+    "contributions": [
+      {
+        "feature": "ser_arousal",
+        "weight": 0.4667,
+        "z": -1.5303,
+        "signed_contribution": -0.7142
+      },
+      {
+        "feature": "f0_mean",
+        "weight": 0.2,
+        "z": -0.3953,
+        "signed_contribution": -0.0791
+      },
+      {
+        "feature": "f0_std",
+        "weight": 0.2,
+        "z": -1.5879,
+        "signed_contribution": -0.3176
+      },
+      {
+        "feature": "rms_mean",
+        "weight": 0.1333,
+        "z": -1.8483,
+        "signed_contribution": -0.2464
+      }
+    ]
+  },
+  "context": {
+    "lap_duration": 84.003,
+    "lap_delta": null,
+    "sector_durations": [
+      30.063,
+      29.8,
+      24.14
+    ],
+    "is_pit_out_lap": false,
+    "pit_duration": null,
+    "compound": "MEDIUM",
+    "tyre_age": 25,
+    "stint_number": 3,
+    "active_flag": "DISRUPTED",
+    "race_control_nearby": [],
+    "track_temp": 48.1,
+    "air_temp": 30.3,
+    "rainfall": false,
+    "position": 2,
+    "gap_ahead": 1.065,
+    "gap_behind": null,
+    "under_pressure": false,
+    "brake_variance": 36.0308,
+    "throttle_variance": 35.5925
+  },
+  "flags": {
+    "whisper_hallucination_suspected": false,
+    "low_snr": true,
+    "baseline_unstable": true,
+    "insufficient_speech": false,
+    "confounded": false
+  },
+  "meta": {
+    "schema_version": "1.0.0",
+    "model_versions": {
+      "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
+      "prosody": "praat-parselmouth"
+    },
+    "weights_hash": "131084473031338795",
+    "data_sources": {
+      "audio": "MikCil/f1-team-radio (CC BY 4.0)",
+      "context": "OpenF1 (unofficial community API)"
+    },
+    "computed_at": "2026-08-11T17:46:20+00:00",
+    "speaker_separation": {
+      "method": "global 2-means over per-segment spectral centroid",
+      "driver_speech_s": 1.614,
+      "separation_ratio": 3.2
+    }
+  }
+}

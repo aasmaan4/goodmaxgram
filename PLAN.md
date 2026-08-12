@@ -605,6 +605,22 @@ age + gaps + flags advancing in step with the voice state.
   clip returns roughly the same tiny value (measured: ~-0.007 for all clips). Declare the
   `RegressionHead` + `EmotionModel` classes explicitly as in the model card. After the fix the
   outputs are sane and discriminating (arousal 0.40-0.78, valence 0.43-0.64 across 6 clips).
+- **C25. audeering SER outputs `[0,1]`, not signed `[-1,1]` — and this breaks VALENCE ONLY.**
+  The model emits arousal / valence / dominance in `[0,1]` with **0.5 as neutral**. Measured on
+  this session: valence spans 0.367–0.760, arousal 0.306–0.762, nothing ever negative.
+  The subtle part is *why only valence breaks*. Arousal is z-scored, and a z-score is invariant to
+  a linear shift, so the raw scale washes out harmlessly there. Valence is deliberately **not**
+  z-scored (Fix 2) — so an unmapped valence gets compared against a threshold of 0 while sitting on
+  a scale whose floor is 0. Every clip then reads positive, and **FATIGUED and STRESSED, which both
+  require negative valence, become unreachable outcomes.** The first run of
+  `scripts/12_score_clips.py` did exactly this: 8 of 8 clips positive, zero FATIGUED, on a session
+  that plainly contains complaints. Fixed by `fusion.ser_to_signed()`; map before any comparison
+  against zero, and map the baseline and the per-clip value consistently.
+- **C26. `baseline_n` must be the LEAVE-ONE-OUT size, not the population size.** With 8 driver
+  clips and leave-one-out scoring, each clip is measured against 7 — below the 8-clip minimum. The
+  scorer originally passed the full population size, so `baseline_unstable` came back **false for
+  all 8 clips** while every one of them was in fact scored against an under-strength baseline. The
+  flag was reassuring us about precisely the thing it exists to warn about. Pass `n - 1`.
 - **C16. TEAM RADIO CONTAINS THE ENGINEER, NOT JUST THE DRIVER — project-threatening, mitigated.**
   Most clips are the race engineer; some contain both voices. Unseparated SER measures the wrong
   person and poisons the personal baseline. Detectable because the channels differ physically:

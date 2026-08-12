@@ -1,0 +1,149 @@
+{
+  "identity": {
+    "clip_id": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_142806",
+    "driver_id": "LANNOR01",
+    "driver_number": 4,
+    "driver_acronym": "NOR",
+    "driver_full_name": "Lando NORRIS",
+    "team_name": "McLaren",
+    "headshot_url": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/L/LANNOR01_Lando_Norris/lannor01.png.transform/1col/image.png",
+    "grand_prix": "2024 Hungarian Grand Prix",
+    "race_id": "2024_Hungarian_Grand_Prix",
+    "session_key": 9566,
+    "meeting_key": 1241,
+    "session_date": null,
+    "message_timestamp_utc": "2024-07-21T12:28:53.739158+00:00",
+    "duration_s": 10.174,
+    "lap_number": null,
+    "lap_assignment_confidence": "low"
+  },
+  "transcript": {
+    "text": "Just worth a check, but my throttle pedal potentially seems a little bit lighter than what I think it should be. It might just be me, but please double check, it would be lovely. Copy, we'll check.",
+    "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
+    "segments": [],
+    "dataset_transcription": "Just worth a check, but my throttle pedal potentially seems a little bit lighter than what I think it should be. It might just be me, but please double check, it would be lovely. Copy, we'll check.",
+    "asr_agreement": null
+  },
+  "prosody": {
+    "f0_mean": {
+      "raw": 120.4052,
+      "z": -0.6489790513818896
+    },
+    "f0_std": {
+      "raw": 25.91,
+      "z": 0.49643776199894807
+    },
+    "articulation_rate": {
+      "raw": null,
+      "z": null
+    },
+    "pause_ratio": {
+      "raw": 0.1813,
+      "z": null
+    },
+    "rms_mean": {
+      "raw": 0.04,
+      "z": -2.03465168328299
+    },
+    "jitter": {
+      "raw": 1.4823,
+      "z": null
+    },
+    "shimmer": {
+      "raw": 10.3526,
+      "z": null
+    }
+  },
+  "ser": [
+    {
+      "model_name": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
+      "kind": "dimensional",
+      "class_probs": null,
+      "arousal": 0.4821,
+      "valence": 0.5451,
+      "dominance": 0.5021
+    }
+  ],
+  "text_sentiment": {
+    "score": null,
+    "model_name": "not-run"
+  },
+  "fusion": {
+    "arousal": -0.6181,
+    "valence": 0.0434,
+    "label": "CALM",
+    "confidence": 0.946,
+    "contributions": [
+      {
+        "feature": "ser_arousal",
+        "weight": 0.4667,
+        "z": -0.6779,
+        "signed_contribution": -0.3164
+      },
+      {
+        "feature": "f0_mean",
+        "weight": 0.2,
+        "z": -0.649,
+        "signed_contribution": -0.1298
+      },
+      {
+        "feature": "f0_std",
+        "weight": 0.2,
+        "z": 0.4964,
+        "signed_contribution": 0.0993
+      },
+      {
+        "feature": "rms_mean",
+        "weight": 0.1333,
+        "z": -2.0347,
+        "signed_contribution": -0.2712
+      }
+    ]
+  },
+  "context": {
+    "lap_duration": null,
+    "lap_delta": null,
+    "sector_durations": null,
+    "is_pit_out_lap": false,
+    "pit_duration": null,
+    "compound": null,
+    "tyre_age": null,
+    "stint_number": null,
+    "active_flag": null,
+    "race_control_nearby": [],
+    "track_temp": null,
+    "air_temp": null,
+    "rainfall": null,
+    "position": null,
+    "gap_ahead": null,
+    "gap_behind": null,
+    "under_pressure": null,
+    "brake_variance": null,
+    "throttle_variance": null
+  },
+  "flags": {
+    "whisper_hallucination_suspected": false,
+    "low_snr": false,
+    "baseline_unstable": true,
+    "insufficient_speech": false,
+    "confounded": false
+  },
+  "meta": {
+    "schema_version": "1.0.0",
+    "model_versions": {
+      "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
+      "prosody": "praat-parselmouth"
+    },
+    "weights_hash": "131084473031338795",
+    "data_sources": {
+      "audio": "MikCil/f1-team-radio (CC BY 4.0)",
+      "context": "OpenF1 (unofficial community API)"
+    },
+    "computed_at": "2026-08-11T17:46:20+00:00",
+    "speaker_separation": {
+      "method": "global 2-means over per-segment spectral centroid",
+      "driver_speech_s": 10.174,
+      "separation_ratio": 3.2
+    }
+  }
+}
