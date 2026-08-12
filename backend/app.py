@@ -41,12 +41,17 @@ MODEL_VERSIONS = {
 
 
 def git_sha() -> str:
-    """Build-time SHA if the image set it, else ask git, else unknown.
+    """Build-time SHA if the host set one, else ask git, else unknown.
 
-    The Docker build sets GIT_SHA because the image has no .git directory.
+    The Docker build sets GIT_SHA because the image has no .git directory. Vercel sets
+    VERCEL_GIT_COMMIT_SHA for the same reason and does it automatically, so `/version`
+    still answers "which commit is running" there — the question a deploy log answers
+    slowly and this answers in one request.
     """
     if sha := os.environ.get("GIT_SHA"):
         return sha
+    if sha := os.environ.get("VERCEL_GIT_COMMIT_SHA"):
+        return sha[:7]
     try:
         root = pathlib.Path(__file__).resolve().parent.parent
         out = subprocess.run(

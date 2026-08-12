@@ -1,70 +1,83 @@
 # Deploying
 
-Two targets, deployed separately: the **frontend** on Vercel and the **API** on a Hugging
-Face Space.
+**One target.** Frontend and API both deploy to the same Vercel project, from `main`.
 
 | | where | status |
 |---|---|---|
 | Frontend | [goodmaxgram.vercel.app](https://goodmaxgram.vercel.app) | live, git-linked to `main`, auto-deploys on push |
-| API | HF Space, Docker SDK | **needs a human to create it** — see below |
+| API | same origin, under `/api` | Python function, `api/index.py` |
+
+## Why not the Hugging Face Space
+
+The original plan was a Docker Space, and most of this repo was built against it —
+`Dockerfile`, `backend/requirements.txt`, `docs/space-README.md`, `scripts/11_warm_ping.py`.
+**Hugging Face now requires PRO for Docker and Gradio Spaces**; the free tier is Static
+only, which cannot run FastAPI. Discovered 2026-08-12, after the Space was created and
+pushed to.
+
+Nothing was wasted and nothing was deleted. The backend was already a pure
+read-JSON-from-disk service, so it moved hosts in three files. The Dockerfile still
+describes a correct image for any host that builds Dockerfiles — Render and Fly both do,
+and HF PRO would work unchanged.
+
+What the move bought us, beyond the $9:
+
+* **No cold start.** The free Space slept on inactivity and needed warming before a demo.
+  Same origin, no sleep, no ritual.
+* **No CORS.** `VITE_API_BASE=/api` is a path, not a host.
+* **One deploy.** Frontend and API ship in the same commit, so they cannot drift.
+
+`scripts/11_warm_ping.py` and `make warm` still work against any URL and still re-validate
+a served payload against [`schema.md`](schema.md) — useful as a contract check even
+without a Space to keep awake.
 
 ---
 
-## The Space — needs your account
+## How it fits together
 
-An agent cannot create this. It needs your Hugging Face login.
-
-**1.** [huggingface.co/new-space](https://huggingface.co/new-space)
-
-| field | value |
+| file | job |
 |---|---|
-| Owner | your account |
-| Space name | `silent-co-driver` (anything; it becomes the URL) |
-| License | `cc-by-4.0` |
-| SDK | **Docker** → **Blank** |
-| Hardware | CPU basic (free) |
-| Visibility | Public |
+| [`api/index.py`](../api/index.py) | mounts `backend.app` at `/api`. Vercel serves it as an ASGI function |
+| [`api/requirements.txt`](../api/requirements.txt) | `fastapi` only — the served paths need nothing else |
+| [`vercel.json`](../vercel.json) | builds `frontend/`, bundles `backend/ scripts/ data/` into the function |
 
-**2.** The Space is its own git repo. Push this repo into it:
+The `includeFiles` glob in `vercel.json` is load-bearing. `backend/fixtures.py` resolves
+paths relative to its own location and imports the schema validator out of `scripts/`, so
+dropping either from the bundle breaks boot. Fixture validation still runs at import —
+a schema violation fails the deploy instead of reaching a client.
 
-```bash
-git remote add space https://huggingface.co/spaces/<user>/silent-co-driver
-```
+## First-time project setup
 
-```bash
-git push space main
-```
+Both are one-time, and both need the account owner.
 
-**3.** The Space needs a `README.md` with YAML frontmatter at its root, which is
-different from this repo's README. [`docs/space-README.md`](space-README.md) is that file,
-ready to use — copy it to `README.md` in the Space repo before pushing, or push and then
-edit it in the Space's web UI.
+**1.** Vercel project → Settings → Build & Deployment → **Root Directory** must be the
+repo root, not `frontend/`. `vercel.json` handles the frontend build from there. If it is
+set to `frontend`, the `api/` directory and `data/` sit outside the root and never get
+deployed.
 
-Without that frontmatter the Space will not know to use Docker or port 7860.
-
-**4.** Wait for the build. **15–25 minutes.** There is no Docker on the dev machine, so
-the Dockerfile has never been built locally — the first build is the first real test.
-
-**5.** Verify:
-
-```bash
-python scripts/11_warm_ping.py https://<user>-silent-co-driver.hf.space --once
-```
-
-Expect `health ok`, `schema 1.0.0`, and `served payload validates against docs/schema.md`.
-
-**6.** Wire the frontend to it — Vercel project → Settings → Environment Variables:
+**2.** Settings → Environment Variables, Production **and** Preview:
 
 | name | value |
 |---|---|
-| `VITE_API_BASE` | `https://<user>-silent-co-driver.hf.space` |
+| `VITE_API_BASE` | `/api` |
 
-Then redeploy. The scaffold page will flip from "VITE_API_BASE is not set" to
-"reachable".
+Vite inlines env vars at build time, so an existing deployment will not pick this up —
+redeploy after adding it.
+
+## Verify a deploy
+
+```bash
+curl -s https://goodmaxgram.vercel.app/api/version
+```
+
+Want `schema_version 1.0.0`, `fixture_source precomputed`, and an empty `schema_warnings`.
+Then load the page: the banner should say it is reading live data, not bundled fixtures.
 
 ---
 
-## Build flags
+## Docker build flags — for a non-Vercel host
+
+Unused by the Vercel deploy. Kept working for Render, Fly, or a PRO Space.
 
 The default image is **fixtures-only**: no torch, no model weights, builds in minutes.
 That is deliberate — every demo path reads precomputed JSON from disk, so the demo does
@@ -80,23 +93,22 @@ To enable the live `/analyze` path (adds ~1.2 GB and most of the build time):
 docker build --build-arg PREFETCH_MODELS=1 --build-arg GIT_SHA=$(git rev-parse --short HEAD) -t scd .
 ```
 
-and set `ENABLE_LIVE=1` in the Space's variables. `/analyze` returns a clear `503` until
+and set `ENABLE_LIVE=1` in that host's environment. `/analyze` returns a clear `503` until
 both are done, and `501` until issue #6's ASR work lands.
 
 ---
 
 ## Before a demo
 
-Free Spaces sleep on inactivity, and a cold start is a full container boot. Start this
-about ten minutes before:
+Vercel functions do not sleep, so there is no warming ritual any more. What is still
+worth doing, once, an hour before:
 
 ```bash
-make warm URL=https://<user>-silent-co-driver.hf.space
+make warm URL=https://goodmaxgram.vercel.app/api
 ```
 
-It pings every four minutes *and* re-validates a served payload against
-[`schema.md`](schema.md) each cycle, so contract drift surfaces there rather than on
-stage.
+Ctrl-C after the first cycle. It re-validates a served payload against
+[`schema.md`](schema.md), so contract drift surfaces there rather than on stage.
 
 ---
 
@@ -119,5 +131,6 @@ stage.
 and every response we need is already cached in `data/context/`. The backend has no
 network path to it by design.
 
-**A fixture that violates the schema kills the container on boot.** That is intentional. A
-dead container is a visible problem; one quietly serving a malformed payload is not.
+**A fixture that violates the schema kills boot.** That is intentional. On Vercel it fails
+the deploy; in Docker it kills the container. Either way it is a visible problem, which a
+process quietly serving a malformed payload is not.

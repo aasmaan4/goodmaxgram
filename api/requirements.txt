@@ -1,0 +1,8 @@
+# VERCEL FUNCTION ONLY. Third requirements file in the repo, and the three are supposed
+# to differ — see C19 and the header of backend/requirements.txt.
+#
+# Nothing here but the web layer: every served path reads a precomputed JSON fixture off
+# disk. No torch, no duckdb, no model download. That is what keeps the function inside
+# Vercel's bundle size limit and the deploy under a minute.
+
+fastapi==0.115.6
