@@ -13,19 +13,19 @@ to route attention, and to show our reasoning when we do.
 
 | | |
 |---|---|
-| Phase | **B — the slice runs end to end** ([timeline](PLAN.md#timeline--two-deadlines-not-one)) |
+| Phase | **Production slice live; final validation and story remain** ([handover](docs/HANDOVER.md)) |
 | Data foundation | ✅ join verified at 0.0s across 32/32 clips, full OpenF1 context cached |
 | Prosody | ✅ Praat/parselmouth, 0.46s/clip |
 | SER | ✅ `audeering` dimensional model, run on driver-separated audio |
 | Speaker separation | ✅ clip-level **and** segment-level — driver-attributable clips 5 → 8 |
 | Fusion + eval | ✅ all four known defects fixed, 28/28 unit tests, ablation table |
-| Backend | ✅ FastAPI over precomputed fixtures, Dockerfile written — [#9](../../issues/9) |
+| Backend/API | ✅ FastAPI over precomputed fixtures, served by Vercel under `/api` — [#9](../../issues/9) |
 | **Frontend** | ✅ **[goodmaxgram.vercel.app](https://goodmaxgram.vercel.app)** — waveform with speaker overlay, arousal×valence plane, exact contribution bars, lap chart, demo mode |
 | Schema | ✅ frozen at `1.0.0`, machine-validated ([docs/schema.md](docs/schema.md)) |
 | ⚠️ Standing limit | **Driver clips: 8. Our own baseline minimum: 8.** Zero margin, and leave-one-out scores each against n=7. Every fixture carries `baseline_unstable`. [Details](docs/HANDOVER.md#4-the-standing-limitation--read-before-quoting-any-number) |
 | ❌ Hand labels | **needs a human** — [docs/labelling.md](docs/labelling.md). No accuracy figure may be quoted until they exist |
-| ❌ HF Space | needs an account — [docs/deploy.md](docs/deploy.md) |
-| ❌ Correlation | [#8](../../issues/8) — `lead_lag` ships empty on purpose |
+| ✅ Correlation | [#8](../../issues/8) — tyre-age residuals, lead/lag, permutation test, alerts |
+| ✅ Replay Mode | [#11](../../issues/11) — accelerated session transport with pause-on-alert |
 | ❌ Our own ASR | [#6](../../issues/6) — transcripts are currently the dataset's shipped text |
 
 Demo target: **2024 Hungarian GP · Lando Norris · 32 clips · 70 laps.**
@@ -58,8 +58,9 @@ make verify
 Then read [PLAN.md](PLAN.md) for the full build plan and claim an
 [issue](../../issues). Coordination rules are in [docs/TEAM.md](docs/TEAM.md).
 
-> **Do Step 1 first.** Every team member needs a Hugging Face account — it is a submission
-> requirement, and one missing account invalidates the entry.
+> **Do the handover first.** The current repo state and paste-ready teammate prompt live in
+> [docs/HANDOVER.md](docs/HANDOVER.md). Older phase notes in [PLAN.md](PLAN.md) are useful context,
+> not the source of truth for what remains.
 
 ---
 
@@ -127,7 +128,7 @@ All from the Hugging Face Hub. None trained by us; the fusion layer and correlat
 |---|---|
 | ASR | `openai/whisper-small` *(candidate; may swap for `distil-small.en` on CPU)* |
 | **SER (dimensional) — primary** | `audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim` — regresses arousal/valence/dominance directly, trained on MSP-Podcast (**spontaneous, not acted**). **CC-BY-NC-SA, non-commercial.** Needs its own regression head; `AutoModel` silently returns the wrong thing |
-| SER (categorical) | `superb/hubert-large-superb-er` — loads on the Linux Space only; ships `.bin` weights which transformers ≥4.56 refuses under torch <2.6 |
+| SER (categorical) | `superb/hubert-large-superb-er` — requires a newer Linux/Docker torch stack than this Intel Mac supports; ships `.bin` weights which transformers ≥4.56 refuses under torch <2.6 |
 | Text sentiment | `cardiffnlp/twitter-roberta-base-sentiment-latest` |
 | Voice activity + voice quality | **Praat** via `praat-parselmouth` — f0, intensity, jitter, shimmer, HNR. Replaces `librosa`, which cannot compute jitter/shimmer at all |
 

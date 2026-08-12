@@ -4,7 +4,9 @@
 at the bottom ([§9](#9-paste-this-into-your-agent)). Everything above it is the
 human-readable version.
 
-Repo state: **clean, pushed, in sync with `origin/main`.** No open PRs.
+Repo state before this handover refresh: **clean, pushed, in sync with `origin/main`**.
+Production was confirmed live at `2dfeda1` on 2026-08-12. Pull latest `main` before
+continuing.
 
 > **Doing the hand-labelling?** That has its own document — **[labelling.md](labelling.md)**.
 > Read that instead. It is the one task no model may do, and the reason is explained there.
@@ -46,17 +48,18 @@ half-built parts.
 | **Segment-level speaker separation** | ✅ `scripts/09_segment_speakers.py` — driver clips **5 → 8** |
 | SER model choice (D3) | ✅ audeering, working, verified sane |
 | **Fusion layer + eval harness** | ✅ all four defects fixed, 28/28 unit tests |
-| **Backend + Dockerfile** | ✅ `backend/`, fixtures-only image, never built (no Docker here) |
+| **Backend + Vercel API** | ✅ FastAPI mounted under `/api`, fixtures validated at boot |
+| **Dockerfile** | ✅ kept for Render/Fly/HF PRO, unused by production Vercel |
 | **Frontend scaffold + Vercel** | ✅ live at [goodmaxgram.vercel.app](https://goodmaxgram.vercel.app), auto-deploys on push |
 | Schema | ✅ frozen at `1.0.0`, machine-validated, negative-tested |
 | Hand labels | ❌ **needs a human** — [labelling.md](labelling.md) |
 | **Frontend dashboard** | ✅ live at [goodmaxgram.vercel.app](https://goodmaxgram.vercel.app) — waveform with speaker overlay, A×V scatter, contribution bars, lap chart, demo mode |
 | Design system | ✅ [PRODUCT.md](../PRODUCT.md) + [DESIGN.md](../DESIGN.md), contrast verified |
 | Agent guidelines | ✅ [AGENTS.md](../AGENTS.md) — auto-loaded by most coding agents |
-| Correlation engine | ❌ [#8](../../issues/8) — `lead_lag` deliberately ships empty |
+| Correlation engine | ✅ [#8](../../issues/8) — tyre-age residuals, lead/lag, permutation test, alerts |
 | ASR + VAD | ❌ [#6](../../issues/6) remainder — transcripts are the dataset's, not ours |
-| Replay Mode | ❌ [#11](../../issues/11) |
-| HF Space | ❌ **needs a human account** — [deploy.md](deploy.md) |
+| Replay Mode | ✅ [#11](../../issues/11) — accelerated session transport, scrubber, pause-on-alert |
+| HF Space | 🚫 not the production path — see [deploy.md](deploy.md); Vercel serves UI + API |
 
 **Demo target:** 2024 Hungarian GP · Lando Norris · `session_key=9566` · 32 clips · 70 laps.
 
@@ -104,19 +107,19 @@ separation needs a human ear, not another metric.
 
 | # | Task | Issue | Blocked by |
 |---|---|---|---|
-| 1 | **Correlation engine + confound control** | [#8](../../issues/8) | nothing |
-| 2 | **Replay Mode** — core, not stretch | [#11](../../issues/11) | nothing (the dashboard is built) |
+| 1 | **Hand labels** — human-only validation set | — | teammate's ears |
+| 2 | Threshold tuning against hand labels | [#7](../../issues/7) | **hand labels** |
 | 3 | ASR (Whisper) + VAD — remainder of Part 3 | [#6](../../issues/6) | nothing |
-| 4 | Threshold tuning against hand labels | [#7](../../issues/7) | **hand labels** |
-| 5 | Multi-race baseline pooling | — | a scope decision — ask first |
-| 6 | Serve audio, or waveform peaks only? | [#3](../../issues/3) | a decision (D4) |
+| 4 | Multi-race baseline pooling | — | a scope decision — ask first |
+| 5 | Serve audio, or waveform peaks only? | [#3](../../issues/3) | a decision (D4) |
+| 6 | Demo video, deck, pitch | — | human account/content work |
 
-**Recommended order:** #8 then #11. The correlation engine is the last unbuilt piece of the
-core argument, and Replay Mode is the highest wow-per-hour item now that the dashboard
-exists to replay into.
+**Recommended order:** get hand labels first, because they gate threshold tuning and any
+accuracy claim. In parallel, a coding agent can pick up ASR/VAD (#6) or prepare the
+multi-race baseline experiment, but pooling is a scope decision before implementation.
 
-**Needs a human, not an agent:** hand-labelling ([labelling.md](labelling.md)), HF token +
-Space creation ([deploy.md](deploy.md)), the demo video, and the pitch.
+**Needs a human, not an agent:** hand-labelling ([labelling.md](labelling.md)), the demo
+video, the pitch, and any Vercel account setting changes.
 
 ---
 
@@ -152,9 +155,9 @@ Space creation ([deploy.md](deploy.md)), the demo video, and the pitch.
 | **C16** | **Team radio contains the engineer.** See §4. |
 | **C17** | Dataset audio is **48 kHz**, not the 16 kHz the card claims. Resample. |
 | **C18** | **librosa is unnecessary and unbuildable here** (`numba`→`llvmlite` fails). Praat/parselmouth is a strict superset — librosa cannot compute jitter/shimmer at all. |
-| **C19** | This dev Mac is **Intel x86_64**. PyTorch stops at **2.2.2**, forcing `numpy<2` and `transformers<5`. **The Linux Space has none of these limits — `requirements.txt` and `backend/requirements.txt` must DIFFER. Do not unify them.** |
+| **C19** | This dev Mac is **Intel x86_64**. PyTorch stops at **2.2.2**, forcing `numpy<2` and `transformers<5`. Linux/Docker hosts do not share that local constraint. `requirements.txt`, `backend/requirements.txt`, and `api/requirements.txt` may differ — do not unify them casually. |
 | **C20** | HF `datasets-server` is **flaky**. Read the parquet with DuckDB instead. |
-| **C21** | `superb/hubert-large-superb-er` ships only `pytorch_model.bin`; needs torch ≥2.6. Fails locally, works on the Space. Prefer safetensors. |
+| **C21** | `superb/hubert-large-superb-er` ships only `pytorch_model.bin`; needs torch ≥2.6. Fails locally on this Intel Mac; use a newer Linux/Docker stack if you revisit it. Prefer safetensors. |
 | **C22** | `audeering/...-msp-dim` needs its **own** `RegressionHead`/`EmotionModel`. `AutoModel` **silently** returns ~-0.007 for every clip. |
 | **C23** | **Segment-level separation must NOT use HNR.** Within-clip HNR spread (median 3.76 dB) is as large as the between-speaker gap (4.27 dB), so it splits loud moments from quiet ones *inside one speaker*. Use **spectral centroid** — and note the driver has *more* HF energy, not less, because engine noise is broadband. |
 | **C24** | **`articulation_rate` is degenerate at segment level**, not merely noisy — apportioning words by time share makes it algebraically identical across channels. `pause_ratio` dies to splicing. Both nulled; use `pause_ratio_timeline`. |
@@ -163,7 +166,7 @@ Space creation ([deploy.md](deploy.md)), the demo video, and the pitch.
 | — | Praat emits large **negative dB** for silent frames, not `inf`. Gate to 60 dB below peak. |
 | — | Pin **wavesurfer.js** to **v7** explicitly (already pinned in `frontend/package.json`; the v6 regions API differs a lot and agents mix them). |
 | — | Whisper **hallucinates on static**. VAD-gate, `condition_on_previous_text=False`, threshold `no_speech_prob`, cap output length vs duration. |
-| — | HF Space rebuilds take **15–25 min**, and there is **no Docker on the dev machine** — the Dockerfile has never been built. Port **7860**, `ENV HF_HOME=/app/.cache` **before** the model-prefetch `RUN`. |
+| — | Production is **Vercel**, same-origin UI + API under `/api`. The old HF Space path is not active because HF now requires PRO for Docker/Gradio Spaces. The Dockerfile remains useful for Render, Fly, or HF PRO, but is unused by Vercel. |
 
 ---
 
@@ -188,7 +191,7 @@ Formula 1 broadcasts); `audeering` SER is **CC-BY-NC-SA**, non-commercial.
 
 ```
 You are picking up a live hackathon project mid-build. Repo:
-https://github.com/himanshufound/goodmaxgram  (PUBLIC, clean, in sync with main)
+https://github.com/himanshufound/goodmaxgram  (PUBLIC; production confirmed live at 2dfeda1 on 2026-08-12)
 
 Final submission deadline: Aug 15.
 
@@ -220,29 +223,31 @@ WHAT ALREADY WORKS — DO NOT REBUILD ANY OF THIS
 - Prosody via Praat/parselmouth (NOT librosa — see C18)
 - Speaker separation, clip-level (08) AND segment-level (09, spectral centroid)
 - Fusion layer + eval harness, 28/28 unit tests (backend/fusion.py)
-- FastAPI backend over precomputed fixtures (backend/), Dockerfile written
+- FastAPI backend over precomputed fixtures (backend/), served by Vercel under /api
 - React dashboard, LIVE at https://goodmaxgram.vercel.app, auto-deploys from main
+- Correlation engine (#8): tyre-age residuals, lead/lag, permutation test,
+  pressure/confound alerts, and car-input cross-check metrics
+- Replay Mode (#11): accelerated session transport, scrubber, speed controls,
+  visible-arrival timeline, and pause-on-alert
 - Design system committed in PRODUCT.md + DESIGN.md
 
 YOUR TASK QUEUE, in order
-1. Correlation engine + confound control (issue #8). The last unbuilt piece of
-   the core argument. correlation.lead_lag currently ships EMPTY on purpose —
-   NEVER invent an r to fill it. Requirements are in PLAN.md Part 5:
-   lap_delta as residual after tyre-age adjustment (not a rolling median),
-   lead/lag scatter across offsets -3..+3, PERMUTATION TEST rather than a raw
-   Pearson p, and for every alert report whether it was raining / SC / VSC /
-   a pit lap. Use throttle_reversals and brake_applications for the
-   independent physical cross-check — NOT brake_variance/throttle_variance,
-   which barely move (CV 1.3-1.7% vs 7-8%) because a full-lap std is
-   dominated by circuit layout.
-2. Replay Mode (issue #11) — core, not stretch, and the highest wow-per-hour
-   item now that the dashboard exists. Pure frontend state over precomputed
-   data: no extra inference. Pause-on-alert so the demo can stop exactly on
-   the fatigue moment.
+1. If you are the human doing labels: read docs/labelling.md in full. Do not
+   ask the coding agent to infer, draft, or generate labels. Run
+   python scripts/06_fetch_audio.py, then python scripts/05_label_clips.py.
+2. Threshold tuning (issue #7) once labels exist. Until then, do not quote an
+   accuracy number; make eval refuses to print one on purpose.
 3. ASR (Whisper) + VAD (issue #6 remainder). Transcripts today are the
    dataset's shipped Cohere text, not ours, and the UI says so. Whisper
    hallucinates on static: VAD-gate, condition_on_previous_text=False,
    threshold no_speech_prob, cap output length against duration.
+4. Multi-race baseline pooling. This fixes the n=7 leave-one-out baseline
+   weakness and doubles as the cross-event experiment, but it is a scope
+   decision: ask before starting.
+5. Decide D4: serve the demo audio in the app, or keep waveform peaks only.
+   Current production remains peaks/transcript/fixtures, which keeps the
+   licence surface smaller.
+6. Demo video, deck, and pitch. These are human tasks, not agent work.
 
 THE STANDING LIMITATION — read before quoting any number
 Driver-attributable clips: 8. Our own minimum for a stable baseline: 8. Zero
@@ -263,7 +268,8 @@ RULES
   unofficial, and must NEVER be called during the demo.
 - Reuse parse_utc() from scripts/01_verify_join.py. Never build a naive
   datetime.
-- Tick the PLAN.md checkboxes as you go. That is the status report.
+- Use issues/PRs as the live status report. Update PLAN.md only when you
+  intentionally change scope; docs/HANDOVER.md is the current pickup point.
 
 DO NOT DO THE HAND-LABELLING. See docs/labelling.md. Those labels are the
 validation set; a model-generated label makes every accuracy number
@@ -279,8 +285,9 @@ TRAPS ALREADY PAID FOR — docs/HANDOVER.md section 7 has the full table
   parselmouth is a strict superset — it also does jitter/shimmer, which
   librosa cannot do at all.
 - This Mac is Intel x86_64: torch caps at 2.2.2, forcing numpy<2 and
-  transformers<5. The Linux Space has no such limit, so requirements.txt and
-  backend/requirements.txt MUST DIFFER. Do not unify them.
+  transformers<5. Linux/Docker hosts do not share that local constraint, so
+  requirements.txt and backend/requirements.txt may differ. Do not unify them
+  casually.
 - audeering SER needs its own RegressionHead/EmotionModel class. AutoModel
   loads only the encoder and SILENTLY returns ~-0.007 for every clip.
 - audeering SER outputs [0,1] with 0.5 neutral, NOT signed [-1,1]. Breaks
@@ -290,9 +297,9 @@ TRAPS ALREADY PAID FOR — docs/HANDOVER.md section 7 has the full table
 - Segment-level speaker separation uses SPECTRAL CENTROID, not HNR. Within-clip
   HNR spread is as large as the between-speaker gap.
 - baseline_n must be the leave-one-out size (n-1), not the population size.
-- No Docker on this machine — the Dockerfile has NEVER been built. Space
-  rebuilds cost 15-25 min. Port 7860, ENV HF_HOME=/app/.cache BEFORE the
-  model-prefetch RUN.
+- Production is Vercel, not HF Space. Frontend and API deploy together from
+  main; API paths live under /api. The Dockerfile is kept for non-Vercel hosts
+  such as Render, Fly, or HF PRO.
 
 NEVER CLAIM
 - any accuracy percentage — there are NO hand labels yet, and make eval prints
@@ -337,8 +344,8 @@ make verify                                 # survey + join + schema validation
 make test                                   # fusion unit tests — 28 must pass
 make score                                  # segments → SER → fusion → fixtures
 make eval                                   # agreement + confusion + ablation
-make serve                                  # backend on :7860, same port as the Space
-make warm URL=https://...hf.space           # keep the Space awake before a demo
+make serve                                  # local backend on :7860
+make warm URL=https://goodmaxgram.vercel.app/api # served payload contract check
 make mock                                   # regenerate + validate the mocks
 python scripts/06_fetch_audio.py            # clip audio (gitignored, ~5 MB)
 python scripts/05_label_clips.py            # blind labelling — HUMAN ONLY

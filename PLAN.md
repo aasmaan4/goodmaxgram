@@ -42,14 +42,15 @@ five partial ones. A judge glancing at the repo at hour 12 should see a working 
 | Priority | Item | Issue |
 |---|---|---|
 | 1 | `data/mock_response.json` — unblocks the frontend lane entirely | [#4](../../issues/4) |
-| 2 | HF Space live with `/health`, `/version`, `/clips` serving fixtures | [#4](../../issues/4), [#9](../../issues/9) |
-| 3 | Vercel frontend live, rendering one clip from the mock | [#10](../../issues/10) |
+| 2 | Vercel API live under `/api`, serving validated fixtures | [#4](../../issues/4), [#9](../../issues/9) |
+| 3 | Vercel frontend live, rendering one clip from the mock or API | [#10](../../issues/10) |
 | 4 | SER bake-off decided (D3) | [#2](../../issues/2) |
 | 5 | Inference core running locally on the 2024 Hungarian clips | [#6](../../issues/6) |
 | 6 | Fusion v1 + quadrant labels on ~20 hand-labelled clips | [#5](../../issues/5), [#7](../../issues/7) |
 
-**Phase A done when:** both URLs return 200, the dashboard renders a real fused result for at least
-one clip, and `README` status table says so. Everything after this is depth.
+**Phase A done when:** Vercel returns 200 for both the frontend and `/api`, the dashboard renders a
+real fused result for at least one clip, and `README` status table says so. Everything after this is
+depth.
 
 > Do not attempt the correlation engine, Replay Mode, or car telemetry in Phase A. They are Phase B/C.
 
@@ -183,7 +184,7 @@ Order matters. Do not reorder.
 
 - [ ] Monorepo created: `backend/`, `frontend/`, `data/`, `eval/`, `notebooks/`, `docs/`.
       Public GitHub repo, README stub from minute one.
-- [ ] **HF account + token.** Screenshot for submission. Token in `.env`, `.env` in `.gitignore`.
+- [ ] **Deployment target resolved.** Production is Vercel, same-origin frontend + API under `/api`.
 - [ ] **FREEZE THE RESPONSE SCHEMA.** Highest-leverage act of the entire build. Fields:
 
   **identity** — `clip_id`, `driver_id`, `racing_number`, `grand_prix`, `race_id`,
@@ -218,11 +219,10 @@ Order matters. Do not reorder.
 
 - [ ] `data/mock_response.json` committed, schema-valid, realistic values. Frontend builds against
       this from hour 1 and never waits on the backend.
-- [ ] Empty HF Space (Docker SDK) deployed. `/health` and `/version` return 200. Verified by curl.
-      **Do this now, not at hour 20.**
-- [ ] Vercel project connected to repo, dummy page live, `VITE_API_BASE` env var wired.
+- [ ] Vercel project connected to repo, frontend live, `/api/health` and `/api/version` return 200.
+- [ ] `VITE_API_BASE=/api` wired for Production and Preview.
 
-**Part 1 done when:** two live URLs exist, schema is frozen in `docs/schema.md`, mock JSON committed.
+**Part 1 done when:** Vercel frontend + `/api` work, schema is frozen in `docs/schema.md`, mock JSON committed.
 
 ---
 
@@ -420,17 +420,14 @@ one `race_control` corroboration case identified.
 - [ ] **Ship precomputed fixtures.** All 30 clip results baked in as JSON. Every demo path reads
       fixtures → instant, zero risk. Live `/analyze` exists and gets demoed exactly once, never
       load-bearing. **This is the single biggest de-risking move in the build.**
-- [ ] Dockerfile specifics:
+- [ ] Optional Dockerfile specifics for non-Vercel hosts:
       port **7860** · `ENV HF_HOME=/app/.cache` set **before** the model-prefetch `RUN` ·
       CPU-only torch wheel index to cut image size and build time · non-root uid 1000 ·
       CORS allowlist for the exact Vercel domain.
-- [ ] Get the image right with a local `docker build` before pushing. Space rebuilds run **15–25
-      min each**; budget ~6 total.
-- [ ] Warm-ping script written and tested. Free Spaces sleep on inactivity; cold start is container
-      boot + model load.
+- [ ] Served payload contract check works with `make warm URL=https://goodmaxgram.vercel.app/api`.
 
-**Part 6 done when:** deployed Space returns full payloads for all 30 fixtures, and `/analyze`
-succeeds on one live upload.
+**Part 6 done when:** deployed Vercel `/api` returns full payloads for all fixtures, and `/analyze`
+returns a clear unavailable response until live ASR/VAD lands.
 
 ---
 
@@ -509,7 +506,7 @@ age + gaps + flags advancing in step with the voice state.
       **Do not put "parallel inference" on the architecture slide if it isn't.** Getting caught on
       that is expensive.
 - [ ] Local fallback: the whole stack runs on your laptop if venue wifi dies.
-- [ ] Space pinged warm.
+- [ ] Served payload contract checked with `make warm URL=https://goodmaxgram.vercel.app/api`.
 
 **Part 9 done when:** 30/30 on deployed, junk handled, latency number written on the slide.
 
@@ -546,7 +543,7 @@ age + gaps + flags advancing in step with the voice state.
 | A1 | Clip→lap alignment fabricated | **RESOLVED** — dataset's real UTC `message_timestamp` joins to OpenF1 `laps.date_start`, same timebase, cross-validated against OpenF1 `team_radio.date`. Verify in D2c spike. | mitigated |
 | A2 | Whisper hallucinates text on static/silence — looks like fraud on stage | VAD gate + `no_speech_prob` threshold + length cap + `whisper_hallucination_suspected` flag surfaced in UI | Part 3 |
 | A3 | Correlation statistics don't compute at n≈15, and are confounded by tyres/weather/SC | Lead/lag scatter + permutation test + tyre-age residuals + OpenF1 confound controls; report n everywhere; never say "significant" | Part 5 |
-| A4 | Wifi dies / Space cold-starts mid-pitch | Precomputed fixtures + warm ping + recorded video + local fallback | Parts 6, 9 |
+| A4 | Wifi dies / deploy unavailable mid-pitch | Precomputed fixtures + contract check + recorded video + local fallback | Parts 6, 9 |
 
 ### B. Correctness bugs already in the source guide
 
@@ -564,7 +561,8 @@ age + gaps + flags advancing in step with the voice state.
 
 ### C. Practical friction
 
-- **C1.** Space rebuilds 15–25 min. Validate the Dockerfile locally first.
+- **C1.** Vercel is the production path. Docker remains optional for Render, Fly, or HF PRO; validate
+  the Dockerfile locally before using one of those hosts.
 - **C2.** wavesurfer v6-vs-v7 API drift; pin the version in every prompt.
 - **C3.** Text sentiment near-useless on race radio; low weight, first to cut.
 - **C4.** Dataset transcriptions are ASR-generated (Cohere), not gold. Cross-check, don't trust blindly.
@@ -598,8 +596,8 @@ age + gaps + flags advancing in step with the voice state.
   floor (~2s) as well. 3% is a cheap loss.
 - **C21. `superb/hubert-large-superb-er` cannot load locally.** It ships only
   `pytorch_model.bin`, and transformers >= 4.56 refuses `.bin` checkpoints unless torch >= 2.6 —
-  we are capped at 2.2.2 by C19. It will load on the Linux Space. Prefer safetensors checkpoints
-  for any second SER model.
+  we are capped at 2.2.2 by C19. Use a newer Linux/Docker stack if you revisit it. Prefer
+  safetensors checkpoints for any second SER model.
 - **C22. `audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim` needs its own head class.**
   `AutoModel` loads only the wav2vec2 encoder, so you silently average hidden states and every
   clip returns roughly the same tiny value (measured: ~-0.007 for all clips). Declare the
@@ -676,9 +674,9 @@ age + gaps + flags advancing in step with the voice state.
   0.05x realtime.
 - **C19. This dev machine is an Intel Mac (x86_64, i5-8279U).** PyTorch dropped macOS x86_64 after
   **2.2.2**, which caps the whole stack: torch 2.2.2 needs `numpy<2`, and transformers 5.x needs
-  torch>=2.5, so `transformers<5` too. No MPS, 4 threads. The HF Space is Linux and has none of
-  these limits, so **requirements for local dev and for the Space differ** — do not unify them.
-  Also: the `download.pytorch.org/whl/cpu` index is for the Linux Space; on macOS it silently
+  torch>=2.5, so `transformers<5` too. No MPS, 4 threads. Linux/Docker hosts do not share these
+  limits, so **requirements for local dev, Docker hosts, and Vercel functions may differ** — do not
+  unify them casually. Also: the `download.pytorch.org/whl/cpu` index is for Linux; on macOS it silently
   resolves an ancient build. Plain PyPI torch is already CPU-only on Mac.
 - **C20. HF `datasets-server` is flaky.** It returned 500/502 for this dataset mid-session while
   the parquet kept working. Do not depend on it: `scripts/06_fetch_audio.py` pulls audio straight
@@ -776,14 +774,13 @@ demo video.
 ## PART 15 — Submission checklist
 
 - [ ] Frontend URL (Vercel), live
-- [ ] Backend URL (HF Space), live, warm
+- [ ] Backend API (`https://goodmaxgram.vercel.app/api`), live, schema-valid
 - [ ] Public repo, README naming every HF model, the dataset with CC BY 4.0 attribution, and OpenF1
       (flagged as unofficial / not F1-affiliated)
 - [ ] 90s demo video (mp4)
 - [ ] Architecture slide (honest about sequential inference)
 - [ ] Ablation table slide
 - [ ] Limitations + ethics slide
-- [ ] HF account screenshot(s)
 - [ ] `eval/` output committed — agreement, confusion matrix, ablation
 
 ---

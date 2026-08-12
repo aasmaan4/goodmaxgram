@@ -116,8 +116,8 @@ make verify    # survey + join + schema validation
 make test      # fusion unit tests — 28 must pass
 make score     # segments → SER on driver audio → fusion → fixtures
 make eval      # agreement + confusion matrix + ablation
-make serve     # backend on :7860, same port as the Space
-make warm URL=https://...hf.space   # keep the Space awake before a demo
+make serve     # local backend on :7860
+make warm URL=https://goodmaxgram.vercel.app/api   # served payload contract check
 cd frontend && npm run dev          # dashboard on :5173
 ```
 
@@ -153,10 +153,10 @@ bite you fastest:
 | | |
 |---|---|
 | **C13** | Clip `id` embeds **local** time; `message_timestamp` is **UTC** — an 11-hour gap in a real row. Never parse the id for time. The dataset ships **7** fractional digits, which `fromisoformat` rejects. |
-| **C19** | This dev Mac is Intel x86_64: torch caps at 2.2.2, forcing `numpy<2` and `transformers<5`. The Linux Space has no such limit. **`requirements.txt` and `backend/requirements.txt` must DIFFER — do not unify them.** |
+| **C19** | This dev Mac is Intel x86_64: torch caps at 2.2.2, forcing `numpy<2` and `transformers<5`. Linux/Docker hosts do not share that local constraint. **`requirements.txt`, `backend/requirements.txt`, and `api/requirements.txt` may differ — do not unify them casually.** |
 | **C22** | `audeering/…-msp-dim` needs its **own** `RegressionHead`/`EmotionModel`. `AutoModel` loads only the encoder and **silently** returns ~-0.007 for every clip. |
 | **C25** | That same model emits `[0,1]` with 0.5 neutral, **not** signed `[-1,1]`. Breaks valence only, because arousal is z-scored and z-scores are shift-invariant. Use `fusion.ser_to_signed()`. |
-| **—** | **No Docker on the dev machine** — the Dockerfile has never been built. Space rebuilds cost 15–25 min each. Port **7860**, `ENV HF_HOME=/app/.cache` **before** the model-prefetch `RUN`. |
+| **—** | Production is **Vercel**, same-origin UI + API under `/api`. HF Space is not the active path because HF now requires PRO for Docker/Gradio Spaces. The Dockerfile remains useful for Render, Fly, or HF PRO, but Vercel does not use it. |
 
 ---
 
@@ -183,7 +183,6 @@ Design system is committed: [PRODUCT.md](PRODUCT.md) (strategy, users, anti-refe
 ## Needs a human — do not attempt
 
 - **Hand-labelling** — [docs/labelling.md](docs/labelling.md)
-- **HF token, Space creation** — [docs/deploy.md](docs/deploy.md)
 - **Vercel account settings**
 - **The demo video and the pitch**
 

@@ -2,35 +2,33 @@
 
 You have just joined. This gets you from zero to your first commit. **Budget 20 minutes.**
 
-If you only read one thing: **Step 1 is mandatory and has a hard deadline.** Do it now, before
-anything else.
+If you only read one thing: **read [HANDOVER.md](HANDOVER.md)**. It is the current pickup point and
+has the paste-ready agent prompt.
 
 ---
 
-## Step 1 — Hugging Face account (5 min, do it NOW)
+## Step 1 — Sync to the current repo state (2 min)
 
-**Every team member must have a Hugging Face account. This is a submission requirement — if one
-person is missing an account, the whole entry is invalid.**
+Production is Vercel now: frontend and API deploy together from `main`, and the API is under `/api`.
+Hugging Face Space setup was the original plan, but it is not the active deployment path.
 
-1. Create an account at [huggingface.co/join](https://huggingface.co/join)
-2. **Screenshot your logged-in profile page.** Put it in `docs/submission/hf-<yourname>.png`
-3. Create an access token: Settings → Access Tokens → New token, **read** scope is enough
-4. Do **not** commit the token. It goes in `.env` (gitignored):
-
-```bash
-cp .env.example .env
-```
-
-Then edit `.env` and paste your token in. If you ever commit a token by accident, say so
-immediately and rotate it — rewriting history does not un-leak a live token.
-
----
-
-## Step 2 — Clone and set up (5 min)
+Start from `main`:
 
 ```bash
 git clone https://github.com/himanshufound/goodmaxgram.git && cd goodmaxgram
 ```
+
+If you already have the repo:
+
+```bash
+git checkout main && git pull origin main
+```
+
+Then read [HANDOVER.md](HANDOVER.md) before picking work.
+
+---
+
+## Step 2 — Set up (5 min)
 
 Then:
 
@@ -100,18 +98,17 @@ you write a line of code.** If it is already assigned, pick another or comment o
 
 | If you are on… | Start with | Then |
 |---|---|---|
-| **ML** | [#2](../../issues/2) SER bake-off (45 min, unblocks Part 3) | [#6](../../issues/6) inference core → [#7](../../issues/7) fusion + eval |
-| **Data** | [#5](../../issues/5) OpenF1 ingest | [#8](../../issues/8) correlation engine |
-| **Backend** | [#4](../../issues/4) **`data/mock_response.json` — highest priority in the repo** | [#9](../../issues/9) FastAPI + Docker |
-| **Frontend** | [#10](../../issues/10) dashboard (build against the mock, do not wait for a backend) | [#11](../../issues/11) Replay Mode |
-| **Story** | [#5](../../issues/5) clip curation + hand-labelling | [#12](../../issues/12) video, deck, rehearsal |
+| **ML** | [#6](../../issues/6) ASR + VAD remainder | [#7](../../issues/7) threshold tuning once hand labels land |
+| **Data** | Multi-race baseline pooling, only after a scope decision | Second-race generalisation if time allows |
+| **Backend** | Vercel/API hardening only if a deploy issue appears | Keep `/api` fixture serving schema-valid |
+| **Frontend** | Dashboard polish or replay hardening | Do not rebuild Replay Mode; #11 is merged |
+| **Story** | Hand-labelling, human only | [#12](../../issues/12) video, deck, rehearsal |
 
 **Two things gate other people, so they come first:**
 
-- **[#4](../../issues/4) `mock_response.json`** — the entire frontend lane is blocked until this
-  exists. Whoever is on backend, do this before anything else.
-- **[#1](../../issues/1) time budget** — decides whether Replay Mode is core or a stretch goal.
-  Answer it early.
+- **Hand labels** — no accuracy claim, threshold tuning, or real confusion matrix until these exist.
+- **Scope decisions** — multi-race baseline pooling and D4 audio-serving stance need the project
+  owner to choose before implementation.
 
 ---
 
@@ -182,8 +179,9 @@ Every one of these is already confirmed. They will cost you an hour each if you 
 - **Whisper hallucinates on static.** It invents plausible text on noise and silence, which looks
   like fraud on stage. VAD-gate the input, set `condition_on_previous_text=False`, threshold
   `no_speech_prob`, cap output length against duration.
-- **Inference on the free HF Space is effectively sequential** — 2 vCPU, and torch already saturates
-  both. Do not put "parallel inference" on the architecture slide.
+- **Live inference is effectively sequential** on the small CPU target, and torch already saturates
+  both cores. Production demo paths use precomputed fixtures; do not put "parallel inference" on the
+  architecture slide.
 
 ### Frontend
 
@@ -194,9 +192,10 @@ Every one of these is already confirmed. They will cost you an hour each if you 
 
 ### Deployment
 
-- **HF Space rebuilds take 15–25 minutes.** Validate the Dockerfile with a local `docker build`
-  first. Budget about six rebuilds total for the whole event.
-- Port **7860**. `ENV HF_HOME=/app/.cache` must come **before** the model-prefetch `RUN`.
+- **Production is Vercel.** Frontend and API deploy together from `main`; the API is same-origin
+  under `/api`.
+- The Dockerfile is kept for Render, Fly, or HF PRO, but Vercel does not use it. If you do deploy a
+  Docker host, keep port **7860** and put `ENV HF_HOME=/app/.cache` before the model-prefetch `RUN`.
 
 ---
 
