@@ -13,23 +13,31 @@ to route attention, and to show our reasoning when we do.
 
 | | |
 |---|---|
-| Phase | **A — vertical slice** ([timeline](PLAN.md#timeline--two-deadlines-not-one)) |
-| Data foundation | ✅ join verified, context ingested. `n=22` laps with radio — but see below |
-| ⚠️ Open blocker | **Team radio contains the engineer, not just the driver.** Only 5/32 clips are the driver, so driver-only `n≈4`. [Details](docs/part0-findings.md) · [handover](docs/HANDOVER.md) |
+| Phase | **B — the slice runs end to end** ([timeline](PLAN.md#timeline--two-deadlines-not-one)) |
+| Data foundation | ✅ join verified at 0.0s across 32/32 clips, full OpenF1 context cached |
 | Prosody | ✅ Praat/parselmouth, 0.46s/clip |
-| SER | ✅ `audeering` dimensional model working (D3 decided) |
-| Mock payloads | ✅ `data/mock_response.json` + `mock_session.json` — frontend unblocked |
+| SER | ✅ `audeering` dimensional model, run on driver-separated audio |
+| Speaker separation | ✅ clip-level **and** segment-level — driver-attributable clips 5 → 8 |
+| Fusion + eval | ✅ all four known defects fixed, 28/28 unit tests, ablation table |
+| Backend | ✅ FastAPI over precomputed fixtures, Dockerfile written — [#9](../../issues/9) |
+| Frontend | scaffold live → **[goodmaxgram.vercel.app](https://goodmaxgram.vercel.app)**. Dashboard not built — [#10](../../issues/10) |
 | Schema | ✅ frozen at `1.0.0`, machine-validated ([docs/schema.md](docs/schema.md)) |
-| Inference | not started — [#6](../../issues/6) |
-| Frontend | scaffold deployed → **[goodmaxgram.vercel.app](https://goodmaxgram.vercel.app)**. Dashboard itself not built — [#10](../../issues/10) |
-| Backend | not deployed yet — [#9](../../issues/9) |
+| ⚠️ Standing limit | **Driver clips: 8. Our own baseline minimum: 8.** Zero margin, and leave-one-out scores each against n=7. Every fixture carries `baseline_unstable`. [Details](docs/HANDOVER.md#4-the-standing-limitation--read-before-quoting-any-number) |
+| ❌ Hand labels | **needs a human** — [docs/labelling.md](docs/labelling.md). No accuracy figure may be quoted until they exist |
+| ❌ HF Space | needs an account — [docs/deploy.md](docs/deploy.md) |
+| ❌ Correlation | [#8](../../issues/8) — `lead_lag` ships empty on purpose |
+| ❌ Our own ASR | [#6](../../issues/6) — transcripts are currently the dataset's shipped text |
 
 Demo target: **2024 Hungarian GP · Lando Norris · 32 clips · 70 laps.**
 Findings so far: [docs/part0-findings.md](docs/part0-findings.md)
 
 ### Taking over / continuing the build? → **[docs/HANDOVER.md](docs/HANDOVER.md)**
-Contains a paste-ready prompt for a coding agent, the current blocking problem, and every trap
-already paid for.
+Contains a paste-ready prompt for a coding agent, the task queue, and every trap already paid
+for (C13–C26).
+
+### Doing the hand-labelling? → **[docs/labelling.md](docs/labelling.md)**
+The one task no model may do. That document explains why, and says so directly to any AI
+assistant that reads it.
 
 ### New to the team? Start here → **[docs/getting-started.md](docs/getting-started.md)**
 
@@ -133,11 +141,21 @@ Stated up front, because they matter more than a headline number.
 - Dataset transcriptions are **ASR-generated**, not human gold labels.
 - **We have no hand labels yet.** The blind labelling tool exists
   (`scripts/05_label_clips.py`); the validation set is still to be produced. No accuracy figure
-  should be quoted until it is, and when it is, it gets quoted with its n.
-- **Team radio is the whole exchange, not the driver alone.** Only 5 of 32 clips in our demo
-  session are the driver; the rest are the race engineer or mixed. We separate the channels
-  acoustically (driver audio is radio-compressed, so it has markedly lower harmonics-to-noise
-  ratio), which is a real correction but leaves driver-only `n` small. Stated, not hidden.
+  should be quoted until it is, and when it is, it gets quoted with its n. The eval harness
+  enforces this — it prints a refusal rather than a number.
+- **Team radio is the whole exchange, not the driver alone.** Most clips in our demo session are
+  the race engineer or both voices. We separate the channels acoustically at segment level, which
+  recovered driver speech buried inside mixed clips and moved driver-attributable clips from 5 to
+  8. That is our own baseline minimum, with **zero margin** — and leave-one-out scoring means each
+  clip is measured against n=7, below it. Every result carries `baseline_unstable`. Stated, not
+  hidden.
+- **Separation is by transmission channel, not by identity.** It distinguishes a helmet mic on a
+  lossy radio link from a clean pit-wall headset. Two people on the same link would be
+  indistinguishable to it. Pitch does not separate the two populations (141.0 vs 142.6 Hz), which
+  is weaker evidence than we would like; harmonics-to-noise ratio does (2.62 vs 7.15) and is an
+  independent check, since it is not what the assignment uses.
+- **We do not transcribe the audio yet.** Transcripts shown are the dataset's shipped Cohere text.
+  Our own ASR is [#6](../../issues/6).
 - Correlation is **co-occurrence, never causation**, and n is small. Every figure is reported with n.
 - Radio timestamps are joined to lap boundaries; messages near a boundary carry lower confidence.
 
