@@ -1,91 +1,310 @@
-import { useEffect, useState } from 'react'
+import { useCallback, useEffect, useMemo, useState } from 'react'
+import { loadSession, SOURCE, API_BASE } from './api'
+import { QUADRANT, clockUTC, num } from './lib/format'
+import Panel from './components/Panel'
+import Waveform from './components/Waveform'
+import StatePanel from './components/StatePanel'
+import Contributions from './components/Contributions'
+import Scatter from './components/Scatter'
+import LapChart from './components/LapChart'
+import ClipTower from './components/ClipTower'
+import ContextStrip from './components/ContextStrip'
 
-const API_BASE = import.meta.env.VITE_API_BASE ?? ''
-
-// Scaffold only. The real dashboard is issue #10 and builds against
-// data/mock_response.json (schema 1.0.0). This page exists so the deploy
-// pipeline is proven end-to-end before there is anything to break.
 export default function App() {
-  const [health, setHealth] = useState({ state: 'checking' })
+  const [data, setData] = useState({ status: 'loading' })
+  const [selectedId, setSelectedId] = useState(null)
+  const [demo, setDemo] = useState(false)
 
   useEffect(() => {
-    if (!API_BASE) {
-      setHealth({ state: 'unset' })
-      return
-    }
     let cancelled = false
-    fetch(`${API_BASE}/health`)
-      .then((r) => (r.ok ? r.json() : Promise.reject(new Error(`HTTP ${r.status}`))))
-      .then((body) => !cancelled && setHealth({ state: 'up', body }))
-      .catch((err) => !cancelled && setHealth({ state: 'down', error: String(err.message) }))
+    loadSession()
+      .then((result) => {
+        if (cancelled) return
+        setData({ status: 'ready', ...result })
+        // Open on the moment most worth listening to — rank 1 in the tower — rather
+        // than whichever clip happened to sort first. The product exists to route
+        // attention; landing on an arbitrary clip undercuts that on first paint.
+        const ranked = [...result.clips].sort(
+          (x, y) => Math.abs(y.fusion.arousal) - Math.abs(x.fusion.arousal)
+        )
+        setSelectedId(ranked[0]?.identity?.clip_id ?? null)
+      })
+      .catch((error) => {
+        if (!cancelled) setData({ status: 'error', message: String(error.message ?? error) })
+      })
     return () => {
       cancelled = true
     }
   }, [])
 
+  useEffect(() => {
+    document.documentElement.dataset.demo = demo ? 'on' : 'off'
+  }, [demo])
+
+  const clips = data.clips ?? []
+  const selected = useMemo(
+    () => clips.find((c) => c.identity.clip_id === selectedId) ?? clips[0] ?? null,
+    [clips, selectedId]
+  )
+
+  // Summaries for the plots: prefer the session fixture, fall back to deriving them from
+  // the clips so the scatter and tower still work when /session is unavailable.
+  const summaries = useMemo(() => {
+    if (data.session?.clips?.length) return data.session.clips
+    return clips.map((c) => ({
+      clip_id: c.identity.clip_id,
+      message_timestamp_utc: c.identity.message_timestamp_utc,
+      lap_number: c.identity.lap_number,
+      label: c.fusion.label,
+      arousal: c.fusion.arousal,
+      valence: c.fusion.valence,
+      confidence: c.fusion.confidence,
+    }))
+  }, [data.session, clips])
+
+  const select = useCallback((id) => setSelectedId(id), [])
+
+  // Keyboard navigation through the tower — j/k and arrows, the vocabulary an engineer
+  // already has. Skipped while typing in a field.
+  useEffect(() => {
+    const onKey = (event) => {
+      if (event.target.matches?.('input, textarea, select')) return
+      if (event.key === 'd' && !event.metaKey && !event.ctrlKey) {
+        setDemo((value) => !value)
+        return
+      }
+      const order = [...summaries].sort((a, b) => Math.abs(b.arousal) - Math.abs(a.arousal))
+      const index = order.findIndex((c) => c.clip_id === selectedId)
+      if (['ArrowDown', 'j'].includes(event.key) && index < order.length - 1) {
+        event.preventDefault()
+        select(order[index + 1].clip_id)
+      }
+      if (['ArrowUp', 'k'].includes(event.key) && index > 0) {
+        event.preventDefault()
+        select(order[index - 1].clip_id)
+      }
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [summaries, selectedId, select])
+
+  if (data.status === 'loading') return <LoadingShell />
+  if (data.status === 'error') return <ErrorShell message={data.message} />
+  if (!clips.length) return <EmptyShell />
+
+  const identity = selected.identity
+  const quadrant = QUADRANT[selected.fusion.label] ?? QUADRANT.UNCERTAIN
+
   return (
-    <div className="wrap">
-      <header>
-        <h1>
-          The Silent <span>Co-Driver</span>
-        </h1>
-        <p className="sub">Attention routing for F1 race radio — deploy scaffold</p>
-      </header>
+    <>
+      <SessionBar
+        identity={identity}
+        source={data.source}
+        degradedFrom={data.degradedFrom}
+        reason={data.reason}
+        clipCount={clips.length}
+        demo={demo}
+        onToggleDemo={() => setDemo((v) => !v)}
+      />
 
-      <div className="panel">
-        <div className="label">Backend</div>
-        <div className="status">
-          <span
-            className={`dot ${health.state === 'up' ? 'ok' : health.state === 'down' ? 'err' : ''}`}
-          />
-          {health.state === 'checking' && <span>contacting {API_BASE}…</span>}
-          {health.state === 'unset' && <span>VITE_API_BASE is not set</span>}
-          {health.state === 'up' && <span>reachable — {API_BASE}</span>}
-          {health.state === 'down' && (
-            <span>
-              unreachable — {API_BASE} ({health.error})
-            </span>
-          )}
+      <main className="shell" style={{ '--q': quadrant.color }}>
+        <div className="span-7">
+          <Panel title="Radio" meta={`${clockUTC(identity.message_timestamp_utc)} · ${num(selected.meta?.waveform?.duration_s, 1, 's')} clip`} sweepKey={selectedId}>
+            <Waveform
+              waveform={selected.meta?.waveform}
+              segments={selected.meta?.speaker_separation?.segments ?? []}
+              separationRatio={selected.meta?.speaker_separation?.separation_ratio}
+            />
+            <blockquote className="transcript">
+              <p>{selected.transcript.text || <span className="muted">No transcript.</span>}</p>
+              <footer className="transcript__src muted">{selected.transcript.source_model}</footer>
+            </blockquote>
+          </Panel>
         </div>
+
+        <div className="span-5 stack">
+          <Panel title="Driver state" meta={`Lap ${identity.lap_number ?? '—'}`} sweepKey={selectedId}>
+            <StatePanel clip={selected} />
+          </Panel>
+          <Panel title="Why" meta="exact attribution">
+            <Contributions
+              contributions={selected.fusion.contributions}
+              arousal={selected.fusion.arousal}
+            />
+          </Panel>
+        </div>
+
+        {/* Alerts + the context strip together, so this row balances the tall scatter. */}
+        <div className="span-7 stack">
+          <Panel
+            title="Alerts"
+            meta={`${summaries.filter((c) => c.label !== 'CALM' && c.label !== 'UNCERTAIN').length} flagged of ${summaries.length} · ↑↓ to move`}
+          >
+            <ClipTower clips={summaries} selectedId={selectedId} onSelect={select} />
+          </Panel>
+
+          <Panel title="Race context" meta={`Lap ${identity.lap_number ?? '—'}`} sweepKey={selectedId}>
+            <ContextStrip
+              context={selected.context}
+              confounded={selected.flags?.confounded}
+              lapNumber={identity.lap_number}
+            />
+          </Panel>
+        </div>
+
+        <div className="span-5">
+          <Panel title="Arousal × Valence" meta={`n=${summaries.length}`}>
+            <Scatter clips={summaries} selectedId={selectedId} onSelect={select} />
+          </Panel>
+        </div>
+
+        <div className="span-12">
+          <Panel
+            title="Session"
+            meta={`${data.session?.laps?.length ?? 0} laps · radio marked on the same axis`}
+          >
+            <LapChart
+              laps={data.session?.laps ?? []}
+              clips={summaries}
+              selectedId={selectedId}
+              onSelect={select}
+            />
+            <p className="caveat">
+              {data.session?.correlation?.caveat ??
+                'No correlation has been computed. Co-occurrence only — never causation.'}
+            </p>
+          </Panel>
+        </div>
+
+        <Attribution />
+      </main>
+    </>
+  )
+}
+
+function SessionBar({ identity, source, degradedFrom, reason, clipCount, demo, onToggleDemo }) {
+  return (
+    <header className="sessionbar">
+      <div className="sessionbar__id">
+        <span className="sessionbar__driver">
+          <i className="sessionbar__num num">{identity.driver_number}</i>
+          {identity.driver_acronym}
+        </span>
+        <span className="sessionbar__name">{identity.driver_full_name ?? identity.driver_id}</span>
+        <span className="sessionbar__team muted">{identity.team_name ?? '—'}</span>
       </div>
 
-      <div className="panel">
-        <div className="label">Demo target</div>
-        <div className="row">
-          <div>
-            <div className="label">Session</div>
-            <div className="val">2024 Hungarian GP</div>
-          </div>
-          <div>
-            <div className="label">Driver</div>
-            <div className="val">Lando Norris</div>
-          </div>
-          <div>
-            <div className="label">Session key</div>
-            <div className="val">9566</div>
-          </div>
-          <div>
-            <div className="label">Clips</div>
-            <div className="val">32</div>
-          </div>
-        </div>
+      <div className="sessionbar__race">
+        <strong>{identity.grand_prix}</strong>
+        <span className="muted">
+          {identity.session_date} · {clipCount} driver clips scored
+        </span>
       </div>
 
-      <div className="panel">
-        <div className="label">Not yet built</div>
-        <p className="quote">
-          Waveform, transcript, arousal × valence scatter, contribution bars, lap chart and replay
-          mode. This page proves the deploy path only.
+      <div className="sessionbar__right">
+        <span className={`srcpill srcpill--${source}`}>
+          <i className="srcpill__dot" />
+          {source === SOURCE.LIVE ? 'Live API' : 'Bundled fixtures'}
+        </span>
+        <button type="button" className={`demobtn${demo ? ' is-on' : ''}`}
+                onClick={onToggleDemo} aria-pressed={demo}>
+          Demo mode <kbd>D</kbd>
+        </button>
+      </div>
+
+      {degradedFrom && (
+        <p className="sessionbar__degraded">
+          Backend at <code>{degradedFrom}</code> did not respond ({reason}). Showing bundled
+          precomputed fixtures — identical data, served statically.
         </p>
-      </div>
+      )}
+      {!degradedFrom && source === SOURCE.BUNDLED && !API_BASE && (
+        <p className="sessionbar__degraded">
+          <code>VITE_API_BASE</code> is not set, so this is reading bundled fixtures. Same data
+          the API serves.
+        </p>
+      )}
+    </header>
+  )
+}
 
-      <footer>
-        Audio: <a href="https://huggingface.co/datasets/MikCil/f1-team-radio">MikCil/f1-team-radio</a>,
-        CC BY 4.0 — Michele Ciletti · transcriptions by Cohere Labs · source audio from Formula 1
-        broadcasts. Context data from <a href="https://openf1.org">OpenF1</a>, an unofficial
-        community API not affiliated with Formula 1. Decision support for driver welfare, not
-        performance management.
-      </footer>
-    </div>
+function Attribution() {
+  return (
+    <footer className="span-12 attribution">
+      <p>
+        Audio:{' '}
+        <a href="https://huggingface.co/datasets/MikCil/f1-team-radio">MikCil/f1-team-radio</a>,
+        CC BY 4.0 — Michele Ciletti. Transcriptions by Cohere Labs. Source audio from Formula 1
+        broadcasts. Context from <a href="https://openf1.org">OpenF1</a>, an unofficial community
+        API not affiliated with Formula 1. SER model{' '}
+        <code>audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim</code>, CC-BY-NC-SA,
+        non-commercial.
+      </p>
+      <p>
+        Decision support for driver welfare, not performance management. This is a triage tool,
+        not an emotion classifier — it routes attention and shows its reasoning. No accuracy
+        figure is quoted because the hand-labelled validation set does not exist yet.
+      </p>
+    </footer>
+  )
+}
+
+function LoadingShell() {
+  return (
+    <main className="shell" aria-busy="true">
+      <div className="span-7 stack">
+        <div className="skel" style={{ height: 260 }} />
+        <div className="skel" style={{ height: 200 }} />
+      </div>
+      <div className="span-5 stack">
+        <div className="skel" style={{ height: 220 }} />
+        <div className="skel" style={{ height: 240 }} />
+      </div>
+      <span className="sr-only">Loading session</span>
+    </main>
+  )
+}
+
+function ErrorShell({ message }) {
+  return (
+    <main className="shell">
+      <div className="span-12 panel">
+        <div className="panel__head">
+          <span className="panel__title">Could not load</span>
+        </div>
+        <div className="panel__body stack">
+          <p>Neither the backend nor the bundled fixtures could be read.</p>
+          <p className="muted num">{message}</p>
+          <p className="muted">
+            Bundled fixtures are generated by <code>make score</code>, which writes{' '}
+            <code>data/fixtures/</code>. The frontend copies them into <code>public/</code> on
+            build.
+          </p>
+        </div>
+      </div>
+    </main>
+  )
+}
+
+function EmptyShell() {
+  return (
+    <main className="shell">
+      <div className="span-12 panel">
+        <div className="panel__head">
+          <span className="panel__title">Nothing scored yet</span>
+        </div>
+        <div className="panel__body stack">
+          <p>
+            The pipeline has not produced any driver clips. That is expected on a fresh clone —
+            audio is gitignored and fixtures are generated locally.
+          </p>
+          <ol className="muted">
+            <li><code>python scripts/06_fetch_audio.py</code> — fetch clip audio (~5 MB)</li>
+            <li><code>make score</code> — segments → SER → fusion → fixtures</li>
+            <li><code>npm run dev</code> — fixtures are copied into <code>public/</code></li>
+          </ol>
+        </div>
+      </div>
+    </main>
   )
 }

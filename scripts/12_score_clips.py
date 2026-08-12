@@ -100,6 +100,39 @@ def run_ser_on_driver_audio(records: list[dict]) -> dict[str, dict]:
 # --- assembly -------------------------------------------------------------------
 
 
+PEAK_BUCKETS = 420  # enough resolution for a 900px waveform at 2x
+
+
+def waveform_peaks(clip_id: str, buckets: int = PEAK_BUCKETS) -> dict | None:
+    """Downsampled amplitude envelope for the UI's waveform.
+
+    We ship PEAKS, not audio. The peaks are derived data — a few hundred floats — so they
+    carry none of the licence weight of the source mp3 (which stays gitignored, and whose
+    redistribution is decision D4 / issue #3). wavesurfer.js v7 renders from a peaks array
+    plus a duration with no audio file at all, so the waveform works in the deployed app
+    without us serving a single byte of Formula 1 broadcast audio.
+
+    This also makes the speaker separation *visible*: the UI draws driver and engineer
+    segments over these peaks, which is the clearest possible demonstration of what
+    scripts/09_segment_speakers.py actually does.
+    """
+    path = CLIPS_DIR / f"{clip_id}.mp3"
+    if not path.exists():
+        return None
+    audio, sr = _features.load_16k_mono(path)
+    if audio.size == 0:
+        return None
+    edges = np.linspace(0, audio.size, buckets + 1, dtype=int)
+    peaks = [float(np.max(np.abs(audio[a:b]))) if b > a else 0.0
+             for a, b in zip(edges[:-1], edges[1:])]
+    top = max(peaks) or 1.0
+    return {
+        "peaks": [round(p / top, 4) for p in peaks],
+        "duration_s": round(audio.size / sr, 3),
+        "sample_rate": sr,
+    }
+
+
 def prosody_block(driver_prosody: dict | None, z_by_feature: dict[str, float | None]) -> dict:
     """The schema's prosody block: every feature as {raw, z}, either may be null."""
     block = {}
@@ -289,8 +322,16 @@ def main() -> None:
                 "speaker_separation": {
                     "method": segments["method"],
                     "driver_speech_s": record["driver_speech_s"],
+                    "engineer_speech_s": record["engineer_speech_s"],
                     "separation_ratio": segments["separation_ratio"],
+                    # Segment spans drive the waveform overlay in the UI — this is what
+                    # makes the separation visible rather than merely asserted.
+                    "segments": [
+                        {"start": s["start"], "end": s["end"], "channel": s["channel"]}
+                        for s in record["segments"]
+                    ],
                 },
+                "waveform": waveform_peaks(clip_id),
             },
         }
         fixtures.append(payload)
