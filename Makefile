@@ -65,6 +65,7 @@ eval:
 
 test:
 	$(PY) eval/test_fusion.py
+	$(PY) eval/test_correlate.py
 
 survey:
 	$(PY) scripts/00_survey_dataset.py

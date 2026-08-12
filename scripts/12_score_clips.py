@@ -25,6 +25,7 @@ so contributions still reconcile exactly.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import pathlib
 import sys
@@ -43,7 +44,7 @@ from importlib import import_module
 
 _features = import_module("07_extract_features")
 _segments = import_module("09_segment_speakers")
-from backend import fusion  # noqa: E402
+from backend import correlate, fusion  # noqa: E402
 
 CLIPS_DIR = REPO / "data" / "clips"
 CONTEXT_DIR = REPO / "data" / "context"
@@ -142,6 +143,21 @@ def prosody_block(driver_prosody: dict | None, z_by_feature: dict[str, float | N
         raw = (driver_prosody or {}).get(source)
         block[name] = {"raw": raw, "z": z_by_feature.get(name)}
     return block
+
+
+def weights_hash() -> str:
+    """A stable fingerprint of the arousal weights.
+
+    This used to be `hash(tuple(sorted(...)))`. Python salts the hash of a str per
+    process, so it produced a DIFFERENT value on every run — every fixture's
+    `weights_hash` churned even when nothing changed, and two payloads from the same
+    weights never matched. The field's entire purpose is to answer "were these scored
+    with the same weights?", so it was answering it wrongly in both directions.
+
+    SHA-256 of the sorted weights, truncated. Deterministic across runs and machines.
+    """
+    payload = json.dumps(sorted(fusion.AROUSAL_WEIGHTS.items()), separators=(",", ":"))
+    return hashlib.sha256(payload.encode()).hexdigest()[:12]
 
 
 def context_block(lap: dict | None) -> dict:
@@ -313,7 +329,7 @@ def main() -> None:
             "meta": {
                 "schema_version": SCHEMA_VERSION,
                 "model_versions": {"ser_dimensional": SER_MODEL, "prosody": "praat-parselmouth"},
-                "weights_hash": str(hash(tuple(sorted(fusion.AROUSAL_WEIGHTS.items())))),
+                "weights_hash": weights_hash(),
                 "data_sources": {
                     "audio": "MikCil/f1-team-radio (CC BY 4.0)",
                     "context": "OpenF1 (unofficial community API)",
@@ -361,22 +377,22 @@ def main() -> None:
 
     # --- session fixture ---------------------------------------------------------
     #
-    # The correlation engine is issue #8 and has not been built. `lead_lag` is therefore
-    # EMPTY, not populated with invented numbers — the schema permits an empty list, and
-    # the caveat says plainly why. Shipping a fabricated r here would be the single
-    # worst thing in the repo.
+    # The correlation engine (issue #8) fills `lead_lag` from real pairs or leaves it
+    # empty. It never invents a row: offsets with fewer than backend.correlate.MIN_PAIRS
+    # paired laps are omitted, and `caveat` states what was and was not measurable.
     ordered = sorted(fixtures, key=lambda p: p["identity"]["message_timestamp_utc"] or "")
+    session_clips = [{
+        "clip_id": p["identity"]["clip_id"],
+        "message_timestamp_utc": p["identity"]["message_timestamp_utc"],
+        "lap_number": p["identity"]["lap_number"],
+        "label": p["fusion"]["label"],
+        "arousal": p["fusion"]["arousal"],
+        "valence": p["fusion"]["valence"],
+        "confidence": p["fusion"]["confidence"],
+    } for p in ordered]
     session = {
         "identity": dict(ordered[0]["identity"]) if ordered else {},
-        "clips": [{
-            "clip_id": p["identity"]["clip_id"],
-            "message_timestamp_utc": p["identity"]["message_timestamp_utc"],
-            "lap_number": p["identity"]["lap_number"],
-            "label": p["fusion"]["label"],
-            "arousal": p["fusion"]["arousal"],
-            "valence": p["fusion"]["valence"],
-            "confidence": p["fusion"]["confidence"],
-        } for p in ordered],
+        "clips": session_clips,
         "laps": [{
             "lap_number": l["lap_number"],
             "lap_duration": l.get("lap_duration"),
@@ -387,19 +403,9 @@ def main() -> None:
             "position": l.get("position"),
             "gap_ahead": l.get("gap_ahead"),
         } for l in laps_doc["laps"]],
-        "correlation": {
-            "lead_lag": [],
-            "method": "not computed — correlation engine is issue #8",
-            "caveat": (
-                f"No correlation has been computed yet. When it is, n will be at most "
-                f"{len(driver_records)} driver-attributable clips across "
-                f"{len(laps_doc['laps'])} laps, which is far too small for significance. "
-                f"It will be reported as co-occurrence with a permutation test and an "
-                f"explicit n, never as causation."
-            ),
-        },
-        "cross_check": None,
-        "alerts": [],
+        "correlation": correlate.correlation_block(session_clips, laps_doc["laps"]),
+        "cross_check": correlate.cross_check(session_clips, laps_doc["laps"]),
+        "alerts": correlate.build_alerts(session_clips, laps_doc["laps"]),
         "meta": fixtures[0]["meta"] if fixtures else {"schema_version": SCHEMA_VERSION},
     }
     try:
@@ -407,7 +413,12 @@ def main() -> None:
         (FIXTURES_DIR / f"session__{args.race}__{args.driver}.json").write_text(
             json.dumps(session, indent=2) + "\n")
         print(f"\nwrote session fixture: {len(session['clips'])} clips, "
-              f"{len(session['laps'])} laps, 0 correlations (issue #8)")
+              f"{len(session['laps'])} laps, "
+              f"{len(session['correlation']['lead_lag'])} lead/lag offsets, "
+              f"{len(session['alerts'])} alerts")
+        print(f"  {session['correlation']['caveat']}")
+        if session["cross_check"]:
+            print(f"  cross-check r={session['cross_check']['r']} n={session['cross_check']['n']}")
     except validator.SchemaError as exc:
         print(f"\n  SESSION SCHEMA FAIL: {exc}")
 
