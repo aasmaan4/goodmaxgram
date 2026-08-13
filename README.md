@@ -1,5 +1,7 @@
 # The Silent Co-Driver
 
+[![CI](https://github.com/himanshufound/goodmaxgram/actions/workflows/ci.yml/badge.svg)](https://github.com/himanshufound/goodmaxgram/actions/workflows/ci.yml)
+
 ### Hear the moment the dashboard missed.
 
 **The Silent Co-Driver** turns real F1 team radio into a focused attention queue: the few

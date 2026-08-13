@@ -48,6 +48,22 @@ PITCH_CEILING = 400.0
 SILENCE_REL_DB = 25.0
 MIN_PAUSE_S = 0.18
 
+# C27. Minimum share of frames carrying a detectable pitch before a clip counts as speech.
+#
+# `voiced_time` alone is an INTENSITY measure, and intensity cannot tell speech from noise:
+# the pause gate above is deliberately relative to each clip's own peak, so broadband static
+# sits within 25 dB of its own peak everywhere and reads as one continuous utterance.
+# Measured on pure Gaussian noise: voiced_time 4.9s out of 5.0s, insufficient_speech False.
+# The refusal path — the thing that stops the product labelling static as a driver state —
+# was therefore open, and eval/perturbation.py caught it: 2 of 8 noise clips came back with
+# a confident quadrant label instead of UNCERTAIN.
+#
+# voiced_fraction is the right discriminator because it counts frames where Praat found an
+# actual F0. Noise has no periodicity, so it scores 0.0. Measured on the eight real driver
+# clips in this session: 0.095 .. 0.469. The floor sits below the weakest real clip with
+# roughly a 2x margin, so it rejects static without rejecting a quiet, gruff radio call.
+MIN_VOICED_FRACTION = 0.05
+
 SER_MODELS = [
     ("audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim", "dimensional"),
     ("superb/hubert-large-superb-er", "categorical"),
@@ -147,7 +163,14 @@ def prosody_features(audio: np.ndarray, sr: int, word_count: int) -> dict:
         "hnr": clean(np.mean(hnr_values)) if hnr_values.size else None,
         "word_count": word_count,
         # Flags the schema needs.
-        "insufficient_speech": bool(voiced_time < 1.5),
+        # Two independent ways to be unreadable, and both must be checked (C27): too little
+        # speech, OR energy that is not speech at all. The second is the one that keeps the
+        # UNCERTAIN path honest when a judge uploads static on purpose.
+        "insufficient_speech": bool(
+            voiced_time < 1.5
+            or not voiced.size
+            or (voiced.size / len(f0) if len(f0) else 0.0) < MIN_VOICED_FRACTION
+        ),
         "low_snr": bool(hnr_values.size and float(np.mean(hnr_values)) < 2.0),
     }
 

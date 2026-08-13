@@ -1,0 +1,62 @@
+# CI — the repo rule "main always runs" enforced by a machine rather than by discipline.
+#
+# Deliberately does NOT run inference. Every job here reads committed fixtures and pure-Python
+# modules, so it needs no torch, no model weights, no audio, and no OpenF1 call. That keeps it
+# under a minute and means it can never be broken by a rate limit or a flaky download.
+name: CI
+
+on:
+  push:
+    branches: ['**']
+  pull_request:
+
+jobs:
+  python:
+    name: fusion + correlation tests, schema validation
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # 3.11 matches the local venv. NOT 3.14 — no torch wheels, and while these jobs do not
+      # import torch, keeping one version across CI and dev avoids a class of "works on CI only"
+      # surprises later.
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      # The tests import backend.fusion and backend.correlate, which are dependency-free by
+      # design. Only the schema validator needs anything, and it needs nothing beyond stdlib.
+      - name: fusion unit tests
+        run: python eval/test_fusion.py
+
+      - name: correlation unit tests
+        run: python eval/test_correlate.py
+
+      - name: schema validation (mocks)
+        run: python scripts/03_validate_schema.py
+
+      # Every committed fixture must satisfy the frozen 1.0.0 contract, not just the mocks.
+      # This is the check that catches a scoring run that silently changed the payload shape.
+      - name: schema validation (all committed fixtures)
+        run: python scripts/03_validate_schema.py data/fixtures/*.json
+
+  frontend:
+    name: frontend build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: install
+        run: npm --prefix frontend install
+
+      # Builds exactly the way Vercel does, so a broken build is caught here rather than on
+      # the deploy that a judge is about to open.
+      - name: build
+        run: npm --prefix frontend run build
+
+      - name: replay transport tests
+        run: npm --prefix frontend test
