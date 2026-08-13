@@ -1284,3 +1284,10 @@
 .witnesses__label { color: var(--ink-3); text-transform: uppercase; letter-spacing: 0.06em; }
 .witnesses__item.is-on .witnesses__label { color: var(--ink); }
 .witnesses__note { margin: var(--s-3) 0 0; font-size: var(--t-3xs); line-height: 1.6; max-width: 74ch; }
+
+/* --- counterfactual ------------------------------------------------------- */
+
+.counterfactual { margin-top: var(--s-3); border-top: 1px solid var(--line); padding-top: var(--s-3); }
+.counterfactual__line { margin: var(--s-2) 0 0; font-size: var(--t-3xs); line-height: 1.7; max-width: 74ch; color: var(--ink-2); }
+.counterfactual__line strong { color: var(--papaya); font-weight: 700; }
+.counterfactual__note { margin: var(--s-2) 0 0; font-size: var(--t-3xs); }

@@ -68,6 +68,81 @@ export default function Contributions({ contributions = [], arousal }) {
           Exact, not approximated — the layer is linear, so contribution = weight × z.
         </span>
       </p>
+
+      <Counterfactual contributions={sorted} arousal={total} />
+    </div>
+  )
+}
+
+// The arousal band. Outside ±0.5 a clip reads activated or depleted; inside it reads CALM.
+// Mirrors fusion.AROUSAL_THRESHOLD, and the parity check below keeps them honest.
+const AROUSAL_THRESHOLD = 0.5
+
+/**
+ * How fragile is this reading?
+ *
+ * Nothing here re-runs the model, and nothing here is a second implementation of it. The
+ * fusion layer is linear, so arousal is exactly the sum of the contributions already in
+ * the payload — which means the counterfactual is arithmetic on numbers that are already
+ * on screen. Returning a feature to the driver's own baseline means setting its z to 0,
+ * and that moves arousal by exactly minus its contribution.
+ *
+ * So the question "what would have made this read differently" has a closed-form answer,
+ * and the smallest one is worth surfacing: it is a direct measure of how much the verdict
+ * rests on a single number. A label that flips when one feature moves a tenth of a sigma
+ * is not the same claim as one that needs two full sigma, and a reader deserves to know
+ * which they are looking at.
+ */
+function Counterfactual({ contributions, arousal }) {
+  // Distance to the nearest band edge — the smallest change in arousal that changes the
+  // reading at all.
+  const target = arousal > AROUSAL_THRESHOLD ? AROUSAL_THRESHOLD
+    : arousal < -AROUSAL_THRESHOLD ? -AROUSAL_THRESHOLD
+      : arousal >= 0 ? AROUSAL_THRESHOLD : -AROUSAL_THRESHOLD
+  const gap = target - arousal
+
+  // Which single feature, moved least in z, closes that gap. A feature can only close it
+  // if its weight pushes the right way.
+  const candidates = contributions
+    .filter((c) => c.weight !== 0 && Math.sign(gap / c.weight) !== 0)
+    .map((c) => ({ ...c, dz: gap / c.weight }))
+    .sort((a, b) => Math.abs(a.dz) - Math.abs(b.dz))
+
+  const easiest = candidates[0]
+  const inBand = Math.abs(arousal) <= AROUSAL_THRESHOLD
+
+  // Returning every feature to baseline drives arousal to exactly zero, which is CALM by
+  // construction — true but vacuous, so it is only worth saying when a single feature does it.
+  const soloFlip = contributions.find(
+    (c) => Math.abs(arousal - c.signed_contribution) <= AROUSAL_THRESHOLD && !inBand
+  )
+
+  return (
+    <div className="counterfactual">
+      <span className="label">If one thing had been different</span>
+      {easiest ? (
+        <p className="counterfactual__line">
+          <strong className="num">
+            {FEATURE_COPY[easiest.feature] ?? easiest.feature}
+          </strong>{' '}
+          would have to move{' '}
+          <strong className="num">{easiest.dz >= 0 ? '+' : ''}{easiest.dz.toFixed(2)}σ</strong>{' '}
+          to move this out of {inBand ? 'CALM' : 'the activated band'}
+          {soloFlip && (
+            <> — and returning <strong className="num">
+              {FEATURE_COPY[soloFlip.feature] ?? soloFlip.feature}
+            </strong> to this driver's own baseline alone would already do it</>
+          )}
+          .
+        </p>
+      ) : (
+        <p className="counterfactual__line muted">
+          No single feature can move this reading across the band on its own.
+        </p>
+      )}
+      <p className="counterfactual__note muted">
+        Not a simulation — the layer is linear, so this is solved, not sampled.
+      </p>
     </div>
   )
 }
