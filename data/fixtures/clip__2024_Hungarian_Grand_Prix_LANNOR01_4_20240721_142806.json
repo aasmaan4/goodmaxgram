@@ -119,7 +119,9 @@
     "gap_behind": null,
     "under_pressure": null,
     "brake_variance": null,
-    "throttle_variance": null
+    "throttle_variance": null,
+    "overtake_nearby": null,
+    "track_position": null
   },
   "flags": {
     "whisper_hallucination_suspected": false,
@@ -139,7 +141,7 @@
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T19:04:42+00:00",
+    "computed_at": "2026-08-13T22:35:37+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 10.174,

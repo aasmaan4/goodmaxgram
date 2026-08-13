@@ -131,6 +131,8 @@ All from OpenF1, all pre-cached. This block is what makes the correlation defens
 | `throttle_variance` | float \| null | std of throttle over the lap. **Weak — see note.** Kept for completeness |
 | `throttle_mean` | float \| null | mean throttle over the lap |
 | `speed_mean` / `speed_max` | float \| null | from `car_data` |
+| `overtake_nearby` | object \| null | **added 1.0.0+, additive.** Closest on-track position change involving this driver within **±45s of the clip timestamp**: `{seconds_after_radio, direction, other_driver_number, position}`. `direction` is `made` or `lost`; `seconds_after_radio` is signed, and negative means the pass happened *before* the driver spoke, which is the ordering that makes it a candidate trigger. From `overtakes` — timing, not audio, so it corroborates a voice reading rather than restating it |
+| `track_position` | object \| null | **added 1.0.0+, additive.** `{x, y}` from `location` at the moment of the call, in OpenF1 units (tenths of a metre). Null for clips outside the timed session |
 
 > **Which telemetry metric to use for the voice cross-check.** Measured on 2024 Hungarian /
 > Norris, 70 laps:

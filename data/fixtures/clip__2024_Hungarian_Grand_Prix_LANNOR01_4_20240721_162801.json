@@ -132,7 +132,12 @@
     "gap_behind": null,
     "under_pressure": true,
     "brake_variance": 42.5727,
-    "throttle_variance": 43.5417
+    "throttle_variance": 43.5417,
+    "overtake_nearby": null,
+    "track_position": {
+      "x": 245,
+      "y": 1083
+    }
   },
   "flags": {
     "whisper_hallucination_suspected": false,
@@ -152,7 +157,7 @@
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T19:04:42+00:00",
+    "computed_at": "2026-08-13T22:35:37+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 2.654,

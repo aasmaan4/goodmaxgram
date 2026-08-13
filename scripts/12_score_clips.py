@@ -193,6 +193,14 @@ def context_block(lap: dict | None, clip_ctx: dict | None = None) -> dict:
         "under_pressure": lap.get("under_pressure"),
         "brake_variance": lap.get("brake_variance"),
         "throttle_variance": lap.get("throttle_variance"),
+        # Additive since 1.0.0. Both are per-CLIP, not per-lap: an overtake and a track
+        # position are moments, and a lap is 84 seconds long.
+        #
+        # `overtake_nearby` is the same kind of evidence as brake_variance — it comes from
+        # timing, not from the microphone, so it corroborates a voice reading instead of
+        # restating it. `gap_ahead` says someone was close; this says something happened.
+        "overtake_nearby": (clip_ctx or {}).get("overtake_nearby"),
+        "track_position": (clip_ctx or {}).get("track_position"),
     }
 
 
@@ -399,9 +407,14 @@ def main() -> None:
         "arousal": p["fusion"]["arousal"],
         "valence": p["fusion"]["valence"],
         "confidence": p["fusion"]["confidence"],
+        # The map plots every call, so the summary carries the position too.
+        "track_position": p["context"].get("track_position"),
     } for p in ordered]
     session = {
         "identity": dict(ordered[0]["identity"]) if ordered else {},
+        # Circuit outline for the minimap, pooled during ingest from the position windows
+        # the clips already required — so it costs no requests of its own.
+        "track_outline": (context.get("meta") or {}).get("track_outline") or [],
         "clips": session_clips,
         "laps": [{
             "lap_number": l["lap_number"],

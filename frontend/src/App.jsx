@@ -9,6 +9,7 @@ import Scatter from './components/Scatter'
 import LapChart from './components/LapChart'
 import ClipTower from './components/ClipTower'
 import ContextStrip from './components/ContextStrip'
+import TrackMap from './components/TrackMap'
 import ReplayBar from './components/ReplayBar'
 import StoryBar from './components/StoryBar'
 import { useReplay } from './lib/useReplay'
@@ -114,6 +115,7 @@ export default function App() {
       arousal: c.fusion.arousal,
       valence: c.fusion.valence,
       confidence: c.fusion.confidence,
+      track_position: c.context?.track_position ?? null,
     }))
   }, [session, clips])
 
@@ -306,7 +308,15 @@ export default function App() {
           </Panel>
         </div>
 
-        <div className="span-5">
+        <div className="span-5 stack">
+          <Panel title="Where on track" meta={`${visibleSummaries.filter((c) => c.track_position).length} located`}>
+            <TrackMap
+              outline={session?.track_outline ?? []}
+              clips={visibleSummaries}
+              selectedId={selectedId}
+              onSelect={select}
+            />
+          </Panel>
           <Panel title="Arousal × Valence" meta={`n=${visibleSummaries.length}`}>
             <Scatter clips={visibleSummaries} selectedId={selectedId} onSelect={select} />
           </Panel>
