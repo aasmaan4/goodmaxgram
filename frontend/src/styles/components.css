@@ -1303,3 +1303,56 @@
 
 /* Whiskers are information, not decoration, so they do not animate in. */
 .scatter__ci { pointer-events: none; }
+
+/* --- session brief -------------------------------------------------------- */
+
+.brief {
+  grid-column: 1 / -1;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  padding: var(--s-3) var(--s-4);
+}
+
+.brief__summary {
+  cursor: pointer;
+  font-size: var(--t-2xs);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink);
+}
+
+.brief__summary::marker { color: var(--papaya); }
+.brief__summary:focus-visible { outline: 2px solid var(--papaya); outline-offset: 2px; }
+
+.brief__body { margin-top: var(--s-4); max-width: 74ch; }
+.brief__head h2 { font-size: var(--t-lg); margin: 0; }
+.brief__meta { font-size: var(--t-2xs); color: var(--ink-3); margin: var(--s-1) 0 0; }
+.brief__body h3 {
+  font-size: var(--t-2xs);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-3);
+  margin: var(--s-5) 0 var(--s-2);
+}
+.brief__body p { font-size: var(--t-xs); line-height: 1.7; color: var(--ink-2); margin: 0 0 var(--s-2); }
+.brief__list { margin: 0; padding-left: var(--s-5); display: grid; gap: var(--s-4); }
+.brief__moment strong { color: var(--ink); }
+.brief__quote {
+  border-left: 1px solid var(--line-bright);
+  padding-left: var(--s-3);
+  color: var(--ink);
+}
+.brief__support, .brief__caveat { font-size: var(--t-3xs) !important; }
+.brief__foot { margin-top: var(--s-5); border-top: 1px solid var(--line); padding-top: var(--s-3); }
+
+/* Printing yields the brief alone — the instrument around it is not the document. */
+@media print {
+  body { background: #fff; color: #000; }
+  .sessionbar, .shell > .span-12:not(:has(.brief)), .shell > div:not(:has(.brief)),
+  .attribution, .replaybar, .story { display: none !important; }
+  .brief { border: 0; background: #fff; padding: 0; }
+  .brief__body { max-width: none; }
+  .brief__body p, .brief__moment strong, .brief__quote { color: #000; }
+  .brief__summary { display: none; }
+  .brief[open] .brief__body, .brief .brief__body { display: block !important; }
+}

@@ -10,6 +10,7 @@ import LapChart from './components/LapChart'
 import ClipTower from './components/ClipTower'
 import ContextStrip from './components/ContextStrip'
 import TrackMap from './components/TrackMap'
+import Brief from './components/Brief'
 import ReplayBar from './components/ReplayBar'
 import StoryBar from './components/StoryBar'
 import { useReplay } from './lib/useReplay'
@@ -347,6 +348,15 @@ export default function App() {
               </p>
             )}
           </Panel>
+        </div>
+
+        <div className="span-12">
+          <Brief
+            identity={identity}
+            clips={summaries}
+            session={session}
+            clipsById={Object.fromEntries(clips.map((c) => [c.identity.clip_id, c]))}
+          />
         </div>
 
         <Attribution />
