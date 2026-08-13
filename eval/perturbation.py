@@ -141,11 +141,24 @@ def scale_f0_contour(amount: float):
     test cannot attribute the arousal change to variability rather than to level.
     """
 
-    def run(audio: np.ndarray, sr: int) -> np.ndarray:
+    def run(audio: np.ndarray, sr: int) -> np.ndarray | None:
         snd = parselmouth.Sound(audio, sampling_frequency=sr)
+        # A clip with no voiced frames has an empty pitch tier, and Praat answers
+        # "Get mean (points)" with nan. Interpolated into the formula that becomes the
+        # literal string "nan + (0.3) * (self - nan)", which Praat rejects as an unknown
+        # variable — it took down a whole cross-session run on one Verstappen clip.
+        #
+        # Returning None rather than a no-op on purpose. A no-op would leave the audio
+        # unchanged, the measured direction would come back "same", and the row would score
+        # as a failed prediction. But the prediction was never tested: there was no contour
+        # to scale. That is an inapplicable test, not a miss, and the two must not be summed
+        # into the same rate.
+        probe = call(snd, "To Manipulation", MANIP_STEP, PITCH_FLOOR, PITCH_CEILING)
+        mean = call(call(probe, "Extract pitch tier"), "Get mean (points)", snd.xmin, snd.xmax)
+        if mean is None or not np.isfinite(mean):
+            return None
 
         def transform(tier, s):
-            mean = call(tier, "Get mean (points)", s.xmin, s.xmax)
             call(tier, "Formula", f"{mean} + ({amount}) * (self - {mean})")
 
         return _manipulate_pitch(snd, transform)
@@ -439,6 +452,7 @@ def run_session(race: str, driver: str, args) -> tuple[dict, dict, int]:
     print(f"\nperturbing {len(targets)} clip(s) x {len(PERTURBATIONS)} manipulations\n")
 
     results = {p["name"]: [] for p in PERTURBATIONS}
+    skipped = 0
     started = time.time()
 
     for index, record in enumerate(records):
@@ -474,6 +488,12 @@ def run_session(race: str, driver: str, args) -> tuple[dict, dict, int]:
                 variant_audio, variant_segments = refetched[0], driver_segments
             else:
                 variant_audio, variant_segments = spec["fn"](audio, sr), driver_segments
+                # None means the manipulation does not apply to this clip at all (no pitch
+                # contour to scale). Skipped rather than scored, so an inapplicable test
+                # never counts against the agreement rate.
+                if variant_audio is None:
+                    skipped += 1
+                    continue
             variant = score_variant(variant_audio, sr, words, populations, index, ser_runner,
                                     valence_baseline, baseline_n, variant_segments)
 
@@ -500,6 +520,8 @@ def run_session(race: str, driver: str, args) -> tuple[dict, dict, int]:
         print(f"  [{len([r for r in targets if records.index(r) <= index])}/{len(targets)}] "
               f"{record['clip_id'][-15:]}  {time.time() - started:.0f}s elapsed")
 
+    if skipped:
+        print(f"  {skipped} manipulation(s) inapplicable (no pitch contour) — skipped, not scored")
     return results, populations, len(targets)
 
 

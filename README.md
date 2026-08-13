@@ -78,8 +78,14 @@ channel the audio models never see.
   correct effect is known in advance, and the output must move as predicted. Raise the speaker's
   pitch and `f0_mean` must rise; flatten their intonation and `f0_std` must fall; halve the gain
   and *nothing* may change; hand it pure static and it must refuse to answer. **46 of 56
-  predictions hold** across the 8 driver clips — and the misses were more useful than the hits
+  predictions hold** on the demo weekend — and the misses were more useful than the hits
   (see [the report](eval/report.md)). Run it yourself with `make perturb`.
+- **It holds on races we never tuned on.** The same frozen weights, run over all five
+  weekends: **82% on the weekend the project was developed against, 84% across the four it
+  was not** (39 clips). Gain invariance and the refusal path held on every single one. The
+  held-out rate being level with the tuned rate is the evidence that the thresholds are not
+  fitted to the demo session — [the comparison](eval/generalisation.md), via `make generalise`.
+  Per-weekend it ranges 71% to 92%, and that spread is reported rather than averaged away.
 - **Corroborated by things that never heard the audio.** Three channels, none of them a
   microphone: brake and throttle variance from car telemetry, the nearest race-control message in
   time, and **on-track overtakes**. The lap-2 call lands **9.6s after** race control logged

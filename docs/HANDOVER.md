@@ -42,10 +42,10 @@ half-built parts.
 | | |
 |---|---|
 | Data join dataset↔OpenF1 | ✅ verified, 32/32 timestamps at +0.0s offset |
-| Full OpenF1 context ingest | ✅ 10 endpoints → per-lap + per-clip tables, cached |
+| Full OpenF1 context ingest | ✅ 13 endpoints → per-lap + per-clip tables, cached. Adds `overtakes` and `location` |
 | Prosody extraction | ✅ Praat/parselmouth, 0.46s/clip |
 | Clip-level speaker separation | ✅ `scripts/08_speaker_channel.py` |
-| **Segment-level speaker separation** | ✅ `scripts/09_segment_speakers.py` — driver clips **5 → 8** |
+| **Segment-level speaker separation** | ✅ `scripts/09_segment_speakers.py` — driver clips **5 → 8** per session. Degenerate cases now refuse (C30) rather than emitting 0 clips as success |
 | SER model choice (D3) | ✅ audeering, working, verified sane |
 | **Fusion layer + eval harness** | ✅ all four defects fixed, 28/28 unit tests |
 | **Backend + Vercel API** | ✅ FastAPI mounted under `/api`, fixtures validated at boot |
@@ -53,8 +53,15 @@ half-built parts.
 | **Frontend scaffold + Vercel** | ✅ live at [goodmaxgram.vercel.app](https://goodmaxgram.vercel.app), auto-deploys on push |
 | Schema | ✅ frozen at `1.0.0`, machine-validated, negative-tested |
 | Hand labels | ❌ **needs a human** — [labelling.md](labelling.md) |
-| **Known-answer validation** | ✅ `make perturb` — 46/56 predictions hold, [eval/report.md](../eval/report.md). Label-free; found C27 and the inert `pause_ratio` |
-| **Audio playback (D4 resolved)** | ✅ `make audio` — 8 clips, mono 16 kHz 32 kbps, 366 KB, served from `frontend/public/audio/` |
+| **Known-answer validation** | ✅ `make perturb` — label-free, [eval/report.md](../eval/report.md). Found C27 and the inert `pause_ratio` |
+| **Generalisation across weekends** | ✅ `make generalise` — same frozen weights on every session, tuned vs held-out, [eval/generalisation.md](../eval/generalisation.md) |
+| **Corpus sweep** | ✅ `make sweep` — **47 driver clips across 5 weekends** (was 8 across 1). `baseline_unstable` now clears on 3 of 5 |
+| **Overtakes + circuit map** | ✅ on-track position changes within ±45s of each call, and a map traced from real `location` samples rather than a stored graphic |
+| **Bootstrap intervals** | ✅ `fusion.arousal_ci` — 90% interval from resampling the baseline centre; drawn as whiskers on the scatter |
+| **Corroboration strip** | ✅ voice / car / timing, counted per clip; 1-witness and 0-witness said out loud |
+| **Counterfactual** | ✅ closed-form "how far would one feature have to move to flip this" — solved, not sampled |
+| **Session brief** | ✅ printable deliverable with scope boundary and attribution |
+| **Audio playback (D4 resolved)** | ✅ `make audio` — 47 clips, mono 16 kHz 32 kbps, 1.9 MB, served from `frontend/public/audio/` |
 | **Blind Pit Wall** | ✅ `B` — voice channel off; 2 of 5 flagged moments not visible in lap time |
 | **Story Mode** | ✅ `S` — five-beat guided tour, closes on the lap-70 FATIGUED call |
 | **CI** | ✅ `.github/workflows/ci.yml` — tests, schema on every fixture, frontend build |
@@ -86,20 +93,25 @@ Current end-to-end output, from `make score`:
 
 ## 4. The standing limitation — read before quoting any number
 
-**Driver-attributable clips: 8. Our own minimum for a stable baseline: 8.**
+**Partly retired.** The corpus is now **47 driver-attributable clips across 5 driver-
+weekends**, and `baseline_unstable` clears on three of them: 2023 United States / Norris
+(n=14), 2023 Miami / Verstappen (n=10), 2023 Monaco / Russell (n=10). The multi-race
+fallback that used to live in this section has been done — `make sweep`.
 
-Zero margin. And because the baseline is leave-one-out, each clip is actually scored
-against **n=7** — below the threshold. Every fixture correctly carries
-`baseline_unstable: true`.
+**What still stands.** The demo session itself is the weak one: 2024 Hungarian has n=8, and
+leave-one-out scores each clip against 7, so its fixtures still carry
+`baseline_unstable: true` and are right to. 2023 Mexico City / Piastri has n=5.
 
 Team radio contains the race engineer, not just the driver. Segment-level separation
-recovered driver speech buried inside `mixed` and `engineer` clips and moved the count
-from 5 to 8, but not to the 15–20 originally hoped for.
+recovers driver speech buried inside `mixed` and `engineer` clips, but it recovers 8 of 31
+on the demo weekend, not the 15–20 originally hoped for.
 
-**The fallback, still needed:** pool multiple races for the baseline. Norris appears 5× in
-the top-15 densest driver-weekends. This fixes the baseline (not per-race correlation) and
-doubles as the Phase D cross-event experiment. It is a scope decision — ask before
-starting it.
+**Two of seven swept weekends produced nothing usable and are excluded, not patched.** On
+2023 Monaco / Sainz and 2024 Australian / Norris the separation degenerated to a single
+cluster — every segment labelled `engineer`, zero driver clips. Before C30 the pipeline
+reported those as successes and shipped session fixtures with `clips=0`. Forcing a split
+by re-seeding or cutting at the median would have manufactured a boundary the audio does
+not contain, so they fail loudly instead.
 
 **Honest weakness in the separation itself:** pitch does *not* separate the driver and
 engineer populations (141.0 vs 142.6 Hz). HNR does (2.62 vs 7.15) and is an independent
@@ -171,6 +183,10 @@ video, the pitch, and any Vercel account setting changes.
 | **C26** | **`baseline_n` must be the leave-one-out size (`n-1`), not the population size.** Otherwise `baseline_unstable` reports "stable" while every clip is scored against an under-strength baseline. |
 | **C27** | **`insufficient_speech` cannot be an intensity test.** `voiced_time` comes from an intensity gate that is relative to each clip's own peak, so broadband static sits within 25 dB of its own peak everywhere and reads as one continuous utterance — measured 4.9s of "speech" in 5.0s of pure noise. The refusal path was open and 2 of 8 noise clips got a confident label. Gate on **`voiced_fraction`** (frames with a detectable F0): 0.0 for noise, 0.095–0.469 on real driver clips, floor at 0.05. |
 | **C28** | **`laps.segments` (mini-sectors) are unusable in a race.** OpenF1's docs say "segments are not available during races" and the data agrees: code 2048 ("yellow sector") appears on **69 of 70 laps** while race control logged one yellow, and only 9 of 19 "purple" laps beat the median. Only 2064 (pitlane) is trustworthy — and it duplicates `is_pit_out_lap`. Do not build a local-flag signal on this. |
+| **C29** | **OpenF1 answers a filter that matches nothing with a 404, not an empty array.** One 404 on `pit` aborted a whole weekend and cost 3 of 7 in the first corpus sweep, including both halves of the two-driver baseline proof. Endpoints that can legitimately be empty pass `optional=True` to `openf1()`, which caches `[]`. **`laps` must stay non-optional** — without it there is no context and a real outage has to fail loudly. |
+| **C30** | **Speaker separation can degenerate silently, and used to report success.** `two_means` breaks out when a cluster empties and returns its seeds untouched, so the tell is exact: centres equal to the seeds (1240/2380 Hz) and `separation_ratio == 0.00`. Every segment then labels `engineer`, the session yields 0 driver clips, and `12_score_clips` wrote a `clips=0` session fixture while the sweep logged "ok". Now a hard stop. **Do not fix by re-seeding or splitting at the median** — that manufactures a boundary the audio does not contain. |
+| **C31** | **`12_score_clips.py --no-ser` drops the SER channel entirely; it does not reuse a cached one.** The docstring said "reuse cached SER" and it cost a set of fixtures that silently lost their largest term (weight 0.35), moving STRESSED and FATIGUED to UNCERTAIN. Never produce fixtures with it. |
+| **C32** | **Praat's `Get mean (points)` returns `nan` on an empty pitch tier**, and f-string interpolation turns that into the literal `nan + (0.3) * (self - nan)`, which Praat rejects as an unknown variable. It killed a whole cross-session run on one unvoiced clip. Probe the mean before building the formula, and treat the manipulation as **inapplicable** rather than as a failed prediction — an untested row must not be summed into an agreement rate. |
 | — | Praat emits large **negative dB** for silent frames, not `inf`. Gate to 60 dB below peak. |
 | — | Pin **wavesurfer.js** to **v7** explicitly (already pinned in `frontend/package.json`; the v6 regions API differs a lot and agents mix them). |
 | — | Whisper **hallucinates on static**. VAD-gate, `condition_on_previous_text=False`, threshold `no_speech_prob`, cap output length vs duration. |
