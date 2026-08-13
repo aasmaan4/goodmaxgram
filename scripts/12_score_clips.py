@@ -19,7 +19,13 @@ original timeline — is used in its place. The fusion renormalises around what 
 so contributions still reconcile exactly.
 
     python scripts/12_score_clips.py
-    python scripts/12_score_clips.py --no-ser    # reuse cached SER, skip model load
+    python scripts/12_score_clips.py --no-ser    # skip the model load AND the SER channel
+
+--no-ser does NOT reuse a cached SER result: it drops the channel entirely, so every clip
+is scored on prosody alone with ser_arousal absent and valence at 0. That changes labels,
+not just runtime. It is a fast path for iterating on plumbing, never for producing
+fixtures — the docstring used to say "reuse cached SER" and it cost a set of fixtures
+that had silently lost their largest term.
 """
 
 from __future__ import annotations
@@ -303,6 +309,14 @@ def main() -> None:
         flags["baseline_unstable"] = fused.pop("baseline_unstable")
         fused.pop("baseline_n")
 
+        # Additive. The interval comes from resampling the BASELINE, not the clip: this
+        # driver's pitch on this call is not a sample of anything, but "normal for this
+        # driver" is estimated from a handful of other clips and that estimate is loose.
+        # Printing arousal to four decimals off a baseline of seven without showing the
+        # spread is false precision, and this project says out loud that an instrument
+        # hiding its error bars is a toy.
+        fused["arousal_ci"] = fusion.bootstrap_arousal_ci(populations, index)
+
         payload = {
             "identity": {
                 "clip_id": clip_id,
@@ -407,6 +421,9 @@ def main() -> None:
         "arousal": p["fusion"]["arousal"],
         "valence": p["fusion"]["valence"],
         "confidence": p["fusion"]["confidence"],
+        # Error bars are drawn on the scatter, which reads the summary rather than the
+        # full clip payloads.
+        "arousal_ci": p["fusion"].get("arousal_ci"),
         # The map plots every call, so the summary carries the position too.
         "track_position": p["context"].get("track_position"),
     } for p in ordered]

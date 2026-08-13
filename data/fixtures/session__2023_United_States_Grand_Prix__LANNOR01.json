@@ -3648,6 +3648,11 @@
       "arousal": 1.7682,
       "valence": 0.455,
       "confidence": 0.67,
+      "arousal_ci": {
+        "low": 1.1824,
+        "high": 1.9806,
+        "draws": 1000
+      },
       "track_position": {
         "x": 11752,
         "y": 2838
@@ -3661,6 +3666,11 @@
       "arousal": 0.1798,
       "valence": 0.3695,
       "confidence": 0.341,
+      "arousal_ci": {
+        "low": -0.7559,
+        "high": 0.3714,
+        "draws": 1000
+      },
       "track_position": {
         "x": 4809,
         "y": 2816
@@ -3674,6 +3684,11 @@
       "arousal": 3.4529,
       "valence": 0.1322,
       "confidence": 0.019,
+      "arousal_ci": {
+        "low": 2.5603,
+        "high": 3.6801,
+        "draws": 1000
+      },
       "track_position": {
         "x": -562,
         "y": -981
@@ -3687,6 +3702,11 @@
       "arousal": 2.6578,
       "valence": 0.1836,
       "confidence": 0.039,
+      "arousal_ci": {
+        "low": 2.0006,
+        "high": 2.9712,
+        "draws": 1000
+      },
       "track_position": {
         "x": 3569,
         "y": -3000
@@ -3700,6 +3720,11 @@
       "arousal": -0.0154,
       "valence": 0.1822,
       "confidence": 0.563,
+      "arousal_ci": {
+        "low": -0.9149,
+        "high": 0.2117,
+        "draws": 1000
+      },
       "track_position": {
         "x": 1612,
         "y": 157
@@ -3713,6 +3738,11 @@
       "arousal": 0.1796,
       "valence": 0.1371,
       "confidence": 0.488,
+      "arousal_ci": {
+        "low": -0.7622,
+        "high": 0.4637,
+        "draws": 1000
+      },
       "track_position": {
         "x": 5500,
         "y": 111
@@ -3726,6 +3756,11 @@
       "arousal": -1.4326,
       "valence": -0.1224,
       "confidence": 0.311,
+      "arousal_ci": {
+        "low": -2.3135,
+        "high": -1.163,
+        "draws": 1000
+      },
       "track_position": {
         "x": 5464,
         "y": 45
@@ -3739,6 +3774,11 @@
       "arousal": 0.8696,
       "valence": 0.0246,
       "confidence": 0.597,
+      "arousal_ci": {
+        "low": 0.2032,
+        "high": 0.9684,
+        "draws": 1000
+      },
       "track_position": {
         "x": 6706,
         "y": 1490
@@ -3752,6 +3792,11 @@
       "arousal": 0.2576,
       "valence": 0.1439,
       "confidence": 0.467,
+      "arousal_ci": {
+        "low": -0.6285,
+        "high": 0.5171,
+        "draws": 1000
+      },
       "track_position": {
         "x": 9985,
         "y": 4939
@@ -3765,6 +3810,11 @@
       "arousal": 1.7649,
       "valence": 0.5463,
       "confidence": 0.869,
+      "arousal_ci": {
+        "low": 0.6221,
+        "high": 1.9299,
+        "draws": 1000
+      },
       "track_position": {
         "x": 1542,
         "y": -2415
@@ -3778,6 +3828,11 @@
       "arousal": 3.7518,
       "valence": 0.0255,
       "confidence": 0.0,
+      "arousal_ci": {
+        "low": 3.1515,
+        "high": 4.02,
+        "draws": 1000
+      },
       "track_position": {
         "x": 2883,
         "y": 2738
@@ -3791,6 +3846,11 @@
       "arousal": 0.0136,
       "valence": 0.4131,
       "confidence": 0.87,
+      "arousal_ci": {
+        "low": -0.8755,
+        "high": 0.1344,
+        "draws": 1000
+      },
       "track_position": {
         "x": 12984,
         "y": 5700
@@ -3804,6 +3864,11 @@
       "arousal": 0.3783,
       "valence": 0.2376,
       "confidence": 0.253,
+      "arousal_ci": {
+        "low": -0.5678,
+        "high": 0.5558,
+        "draws": 1000
+      },
       "track_position": {
         "x": -633,
         "y": -749
@@ -3817,6 +3882,11 @@
       "arousal": -1.9654,
       "valence": 0.2536,
       "confidence": 0.0,
+      "arousal_ci": {
+        "low": -2.8109,
+        "high": -1.6932,
+        "draws": 1000
+      },
       "track_position": null
     }
   ],
@@ -4613,7 +4683,7 @@
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T22:46:56+00:00",
+    "computed_at": "2026-08-13T22:57:15+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 3.587,

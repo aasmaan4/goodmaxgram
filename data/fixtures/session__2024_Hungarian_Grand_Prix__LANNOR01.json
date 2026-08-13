@@ -5344,6 +5344,11 @@
       "arousal": -0.6181,
       "valence": 0.0434,
       "confidence": 0.946,
+      "arousal_ci": {
+        "low": -1.0498,
+        "high": 0.2121,
+        "draws": 1000
+      },
       "track_position": null
     },
     {
@@ -5354,6 +5359,11 @@
       "arousal": -1.3206,
       "valence": 0.08,
       "confidence": 0.0,
+      "arousal_ci": {
+        "low": -1.715,
+        "high": -0.5963,
+        "draws": 1000
+      },
       "track_position": null
     },
     {
@@ -5364,6 +5374,11 @@
       "arousal": 1.2477,
       "valence": -0.0465,
       "confidence": 0.658,
+      "arousal_ci": {
+        "low": 0.6454,
+        "high": 1.6488,
+        "draws": 1000
+      },
       "track_position": {
         "x": 1687,
         "y": -272
@@ -5377,6 +5392,11 @@
       "arousal": 0.5475,
       "valence": 0.088,
       "confidence": 0.99,
+      "arousal_ci": {
+        "low": -0.2069,
+        "high": 0.8908,
+        "draws": 1000
+      },
       "track_position": {
         "x": 3224,
         "y": 6583
@@ -5390,6 +5410,11 @@
       "arousal": 1.0336,
       "valence": 0.4089,
       "confidence": 0.825,
+      "arousal_ci": {
+        "low": 0.2855,
+        "high": 1.436,
+        "draws": 1000
+      },
       "track_position": {
         "x": 1799,
         "y": -301
@@ -5403,6 +5428,11 @@
       "arousal": -1.176,
       "valence": -0.2442,
       "confidence": 0.0,
+      "arousal_ci": {
+        "low": -1.5292,
+        "high": -0.4276,
+        "draws": 1000
+      },
       "track_position": {
         "x": -5136,
         "y": 4101
@@ -5416,6 +5446,11 @@
       "arousal": 1.6899,
       "valence": 0.2177,
       "confidence": 0.667,
+      "arousal_ci": {
+        "low": 1.0738,
+        "high": 2.0924,
+        "draws": 1000
+      },
       "track_position": {
         "x": 245,
         "y": 1083
@@ -5429,6 +5464,11 @@
       "arousal": -1.3573,
       "valence": -0.2598,
       "confidence": 0.595,
+      "arousal_ci": {
+        "low": -1.7351,
+        "high": -0.667,
+        "draws": 1000
+      },
       "track_position": {
         "x": 832,
         "y": -1199
@@ -6434,7 +6474,7 @@
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T22:41:45+00:00",
+    "computed_at": "2026-08-13T22:56:30+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 10.174,

@@ -98,7 +98,12 @@
         "z": 2.6691,
         "signed_contribution": 0.3558
       }
-    ]
+    ],
+    "arousal_ci": {
+      "low": 1.3699,
+      "high": 1.9879,
+      "draws": 1000
+    }
   },
   "context": {
     "lap_duration": 92.267,
@@ -123,7 +128,12 @@
     "gap_behind": null,
     "under_pressure": true,
     "brake_variance": 38.5047,
-    "throttle_variance": 44.1423
+    "throttle_variance": 44.1423,
+    "overtake_nearby": null,
+    "track_position": {
+      "x": -4415,
+      "y": -3293
+    }
   },
   "flags": {
     "whisper_hallucination_suspected": false,
@@ -143,7 +153,7 @@
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T19:18:38+00:00",
+    "computed_at": "2026-08-13T22:57:39+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 2.294,

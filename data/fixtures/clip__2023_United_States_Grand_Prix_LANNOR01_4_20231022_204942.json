@@ -104,7 +104,12 @@
         "z": -3.8128,
         "signed_contribution": 0.4484
       }
-    ]
+    ],
+    "arousal_ci": {
+      "low": -0.7622,
+      "high": 0.4637,
+      "draws": 1000
+    }
   },
   "context": {
     "lap_duration": 103.15,
@@ -163,7 +168,7 @@
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T22:46:56+00:00",
+    "computed_at": "2026-08-13T22:57:15+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 2.121,

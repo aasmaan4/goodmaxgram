@@ -1291,3 +1291,15 @@
 .counterfactual__line { margin: var(--s-2) 0 0; font-size: var(--t-3xs); line-height: 1.7; max-width: 74ch; color: var(--ink-2); }
 .counterfactual__line strong { color: var(--papaya); font-weight: 700; }
 .counterfactual__note { margin: var(--s-2) 0 0; font-size: var(--t-3xs); }
+
+/* Interval readout beside the arousal point estimate. */
+.state__ci {
+  display: block;
+  margin-top: var(--s-1);
+  font-size: var(--t-3xs);
+  font-style: normal;
+  color: var(--ink-3);
+}
+
+/* Whiskers are information, not decoration, so they do not animate in. */
+.scatter__ci { pointer-events: none; }

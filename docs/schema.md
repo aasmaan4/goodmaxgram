@@ -93,6 +93,7 @@ Weighted low. Race radio is short, profane, jargon-dense and ASR-corrupted.
 | `valence` | float | **near-absolute scale, NOT z-scored the same way** — see note below |
 | `label` | `"CALM"` \| `"STRESSED"` \| `"FATIGUED"` \| `"ENERGISED"` \| `"UNCERTAIN"` | |
 | `confidence` | float | 0–1 |
+| `arousal_ci` | object \| null | **added 1.0.0+, additive.** `{low, high, draws}` — a 5th–95th percentile interval on `arousal`, from 1,000 bootstrap resamples of the leave-one-out baseline at a fixed seed. **Only the baseline CENTRE is resampled; the scale is held at its point estimate.** Resampling both explodes at n=7 (a resample of near-identical values collapses the MAD, and z divides by almost nothing), which produced intervals of width 13–41 on arousals of ~1.7. So this is a FLOOR on the uncertainty, not the whole of it, and must not be quoted as a full confidence interval |
 | `contributions` | array | `{feature, weight, z, signed_contribution}` |
 
 > **Why valence is treated differently.** Z-scoring *arousal* against the driver's own session is the

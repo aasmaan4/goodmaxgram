@@ -204,26 +204,17 @@ def quadrant(arousal: float, valence: float, confidence: float, insufficient_spe
     return "CALM"
 
 
-# --- the fusion itself ----------------------------------------------------------
+# --- arousal, extracted so the bootstrap can reuse it exactly --------------------
 
 
-def fuse(
-    feature_z: dict[str, float | None],
-    ser_valence: float | None,
-    valence_baseline: float | None,
-    text_score: float | None,
-    ser_max_prob: float | None,
-    flags: dict[str, bool],
-    asr_agreement: float | None,
-    baseline_n: int,
-) -> dict:
-    """Combine one clip's z-scored features into arousal, valence, label, confidence.
+def arousal_from_z(feature_z: dict[str, float | None]) -> tuple[float, list[dict]]:
+    """The linear combination, and the contributions that make it up.
 
-    `feature_z` holds leave-one-out z-scores keyed by the names in AROUSAL_WEIGHTS.
-    `valence_baseline` is the driver's median SER valence — a SEPARATE baseline from the
-    arousal ones (Fix 1), used only as a mild offset (Fix 2).
+    Lifted out of `fuse()` so that `bootstrap_arousal_ci()` recomputes arousal through
+    THIS function rather than through a second copy of the same arithmetic. An interval
+    produced by a slightly different formula than the point estimate would be worse than
+    no interval at all.
     """
-    # --- arousal: linear, so contributions are exact -----------------------------
     contributions = []
     for feature, weight in AROUSAL_WEIGHTS.items():
         z = feature_z.get(feature)
@@ -251,6 +242,108 @@ def fuse(
             c["weight"] = round(c["weight"] * scale, 4)
             c["signed_contribution"] = round(c["weight"] * c["z"], 4)
         arousal = sum(c["signed_contribution"] for c in contributions)
+
+    return arousal, contributions
+
+
+# Fixed so two runs of `make score` produce byte-identical fixtures. Same seed as the
+# permutation test in correlate.py, for the same reason.
+BOOTSTRAP_SEED = 20240721
+BOOTSTRAP_DRAWS = 1000
+
+
+def bootstrap_arousal_ci(
+    populations: dict[str, list[float | None]],
+    index: int,
+    draws: int = BOOTSTRAP_DRAWS,
+    seed: int = BOOTSTRAP_SEED,
+) -> dict | None:
+    """A 5th-95th percentile interval on this clip's arousal.
+
+    WHAT IS BEING RESAMPLED, and why it is the baseline rather than the clip. The clip's
+    own measurements are what they are: this driver's pitch on this call is not a sample
+    of anything. The uncertainty lives in the BASELINE — "normal for this driver" is
+    estimated from seven other clips, and with seven clips that estimate is loose.
+
+    ONLY THE CENTRE IS RESAMPLED. The scale is held at its leave-one-out point estimate,
+    and that is a deliberate restriction rather than an oversight. Resampling both was the
+    first implementation and it produced intervals of width 13 to 41 on arousals of about
+    1.7 — useless, and misleading rather than conservative. The cause is structural: at
+    n=7, a resample drawn with replacement frequently lands on near-identical values, the
+    MAD collapses toward zero, and z = (x - centre) / scale explodes. Those draws are not
+    plausible baselines. They are the arithmetic of dividing by almost nothing, and they
+    dominated the percentiles.
+
+    So this interval answers a narrower question than the general one, and the narrower
+    question is the answerable one: HOW MUCH DOES THIS READING MOVE IF THE DRIVER'S NORMAL
+    SITS SOMEWHERE ELSE? It does not carry the additional uncertainty in the spread of
+    that normal, so it is a floor on the true uncertainty, not the whole of it. The UI and
+    the schema both say so; quoting it as a full confidence interval would overclaim in
+    the one direction this project cannot afford.
+
+    Returns None when the interval cannot be estimated at all, which renders as "—"
+    rather than as a confident zero.
+    """
+    import random
+
+    rng = random.Random(seed)
+    others = {
+        feature: [v for i, v in enumerate(values) if i != index and v is not None
+                  and math.isfinite(v)]
+        for feature, values in populations.items()
+    }
+    target = {feature: values[index] for feature, values in populations.items()}
+
+    # The scale each feature is measured against, fixed for every draw.
+    fixed = {}
+    for feature, pool in others.items():
+        stats = robust_centre_scale(pool)
+        if stats is not None:
+            fixed[feature] = stats[1]
+
+    samples = []
+    for _ in range(draws):
+        feature_z = {}
+        for feature, pool in others.items():
+            value = target.get(feature)
+            scale = fixed.get(feature)
+            if value is None or not math.isfinite(value) or scale is None or len(pool) < 3:
+                continue
+            drawn = [pool[rng.randrange(len(pool))] for _ in range(len(pool))]
+            centre = statistics.median(drawn)
+            feature_z[feature] = (value - centre) / scale
+        if not feature_z:
+            continue
+        samples.append(arousal_from_z(feature_z)[0])
+
+    if len(samples) < draws // 10:
+        return None
+    samples.sort()
+    low = samples[int(0.05 * (len(samples) - 1))]
+    high = samples[int(0.95 * (len(samples) - 1))]
+    return {"low": round(low, 4), "high": round(high, 4), "draws": len(samples)}
+
+
+# --- the fusion itself ----------------------------------------------------------
+
+
+def fuse(
+    feature_z: dict[str, float | None],
+    ser_valence: float | None,
+    valence_baseline: float | None,
+    text_score: float | None,
+    ser_max_prob: float | None,
+    flags: dict[str, bool],
+    asr_agreement: float | None,
+    baseline_n: int,
+) -> dict:
+    """Combine one clip's z-scored features into arousal, valence, label, confidence.
+
+    `feature_z` holds leave-one-out z-scores keyed by the names in AROUSAL_WEIGHTS.
+    `valence_baseline` is the driver's median SER valence — a SEPARATE baseline from the
+    arousal ones (Fix 1), used only as a mild offset (Fix 2).
+    """
+    arousal, contributions = arousal_from_z(feature_z)
 
     # --- Fix 2: valence is near-absolute -----------------------------------------
     #

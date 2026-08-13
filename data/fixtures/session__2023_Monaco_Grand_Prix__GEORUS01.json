@@ -3428,6 +3428,11 @@
       "arousal": 1.0153,
       "valence": 0.4303,
       "confidence": 0.636,
+      "arousal_ci": {
+        "low": 0.3724,
+        "high": 1.4714,
+        "draws": 1000
+      },
       "track_position": {
         "x": -271,
         "y": -1461
@@ -3441,6 +3446,11 @@
       "arousal": -0.7013,
       "valence": 0.0609,
       "confidence": 0.0,
+      "arousal_ci": {
+        "low": -1.7547,
+        "high": -0.1893,
+        "draws": 1000
+      },
       "track_position": {
         "x": -1011,
         "y": -462
@@ -3454,6 +3464,11 @@
       "arousal": 0.9794,
       "valence": 0.4619,
       "confidence": 0.467,
+      "arousal_ci": {
+        "low": 0.2744,
+        "high": 1.4196,
+        "draws": 1000
+      },
       "track_position": {
         "x": -7218,
         "y": -6121
@@ -3467,6 +3482,11 @@
       "arousal": 1.2774,
       "valence": 0.261,
       "confidence": 0.347,
+      "arousal_ci": {
+        "low": 0.58,
+        "high": 1.7386,
+        "draws": 1000
+      },
       "track_position": {
         "x": -7641,
         "y": -5686
@@ -3480,6 +3500,11 @@
       "arousal": 1.3576,
       "valence": 0.2946,
       "confidence": 0.791,
+      "arousal_ci": {
+        "low": 1.047,
+        "high": 1.9461,
+        "draws": 1000
+      },
       "track_position": {
         "x": -5523,
         "y": -4311
@@ -3493,6 +3518,11 @@
       "arousal": -0.5767,
       "valence": 0.0544,
       "confidence": 0.0,
+      "arousal_ci": {
+        "low": -0.9307,
+        "high": -0.1869,
+        "draws": 1000
+      },
       "track_position": {
         "x": -7166,
         "y": -6333
@@ -3506,6 +3536,11 @@
       "arousal": 0.1334,
       "valence": -0.0207,
       "confidence": 0.542,
+      "arousal_ci": {
+        "low": -0.2901,
+        "high": 0.5943,
+        "draws": 1000
+      },
       "track_position": {
         "x": -1027,
         "y": -533
@@ -3519,6 +3554,11 @@
       "arousal": -0.325,
       "valence": 0.2499,
       "confidence": 0.0,
+      "arousal_ci": {
+        "low": -0.7155,
+        "high": 0.091,
+        "draws": 1000
+      },
       "track_position": {
         "x": -6789,
         "y": -7303
@@ -3532,6 +3572,11 @@
       "arousal": -0.5494,
       "valence": 0.2463,
       "confidence": 0.0,
+      "arousal_ci": {
+        "low": -1.0412,
+        "high": 0.0642,
+        "draws": 1000
+      },
       "track_position": {
         "x": -7604,
         "y": -7283
@@ -3545,6 +3590,11 @@
       "arousal": 0.4948,
       "valence": -0.0114,
       "confidence": 0.576,
+      "arousal_ci": {
+        "low": 0.1653,
+        "high": 1.0851,
+        "draws": 1000
+      },
       "track_position": {
         "x": -6246,
         "y": -9764
@@ -4586,7 +4636,7 @@
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T22:45:32+00:00",
+    "computed_at": "2026-08-13T22:56:48+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 3.36,
