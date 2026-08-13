@@ -734,7 +734,7 @@
   font-size: var(--t-3xs);
   line-height: 1.6;
   color: var(--ink-2);
-  max-width: 88ch;
+  max-width: 74ch;
 }
 
 /* --- attribution ----------------------------------------------------------- */
@@ -1119,6 +1119,13 @@
 
 .story__spacer { flex: 1 1 auto; }
 
+.story__controls {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  flex-wrap: wrap;
+}
+
 .story__enter,
 .story__nav {
   display: inline-flex;
@@ -1143,14 +1150,18 @@
 }
 
 .story__nav:disabled {
-  opacity: 0.4;
+  /* Not 0.4: PRODUCT.md's scene is a projector across a room, and a disabled arrow at
+     0.4 simply vanishes there. WCAG exempts disabled controls from the contrast floor,
+     but "exempt" is not the same as "legible", and a presenter needs to see that the
+     control exists before they press it. */
+  opacity: 0.55;
   cursor: not-allowed;
 }
 
 .story__caption {
   font-size: var(--t-xs);
   color: var(--ink-2);
-  max-width: 88ch;
+  max-width: 74ch;
 }
 
 .story__hint {

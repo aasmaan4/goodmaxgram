@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="The Silent Co-Driver">
+  <!--
+    Authored, not generated: a favicon is read at 16px, where a raster of a waveform turns
+    to mud. These are the design tokens themselves — --bg oklch(0.145 0.012 250) and
+    --papaya oklch(0.76 0.19 62) — so the tab matches the instrument.
+
+    The mark is the product in one glyph: a radio envelope where the loud middle is the
+    driver (papaya) and the quiet flanks are the engineer (muted). Speaker separation is
+    the thing this project actually does, so it is the thing the icon shows.
+  -->
+  <rect width="32" height="32" fill="oklch(0.145 0.012 250)"/>
+  <g fill="oklch(0.64 0.010 250)">
+    <rect x="3"  y="14" width="2" height="4"  rx="1"/>
+    <rect x="7"  y="12" width="2" height="8"  rx="1"/>
+  </g>
+  <g fill="oklch(0.76 0.19 62)">
+    <rect x="11" y="8"  width="2" height="16" rx="1"/>
+    <rect x="15" y="4"  width="2" height="24" rx="1"/>
+    <rect x="19" y="9"  width="2" height="14" rx="1"/>
+  </g>
+  <g fill="oklch(0.64 0.010 250)">
+    <rect x="23" y="12" width="2" height="8"  rx="1"/>
+    <rect x="27" y="14" width="2" height="4"  rx="1"/>
+  </g>
+</svg>

@@ -93,16 +93,24 @@ export default function StoryBar({ clips, onSelect, active, onEnter, onExit }) {
         </span>
         <strong className="story__title">{beat.title}</strong>
         <span className="story__lap num">Lap {beat.lap}</span>
-        <span className="story__spacer" />
+      </div>
+
+      {/* Caption before controls, at every width. When the nav sat on the heading row it
+          wrapped below the title on narrow screens, so the reading order became
+          heading -> buttons -> explanation: you were offered "next" before you were told
+          what you were looking at. */}
+      <p className="story__caption">{beat.caption}</p>
+
+      <div className="story__controls">
         <button type="button" className="story__nav" onClick={() => step(-1)}
                 disabled={index === 0} aria-label="Previous moment">←</button>
         <button type="button" className="story__nav" onClick={() => step(1)}
                 disabled={index === beats.length - 1} aria-label="Next moment">→</button>
+        <span className="story__spacer" />
         <button type="button" className="story__nav story__nav--exit" onClick={onExit}>
           Exit <kbd>S</kbd>
         </button>
       </div>
-      <p className="story__caption">{beat.caption}</p>
     </div>
   )
 }
