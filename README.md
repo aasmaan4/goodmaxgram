@@ -49,7 +49,7 @@ rate-limited motorsport API.
 | Instead of | The Silent Co-Driver does |
 |---|---|
 | A black-box “emotion score” | Uses an **arousal × valence** map, with confidence and flags beside every state. |
-| Treating every loud driver alike | Normalises against that driver's own session baseline. |
+| Treating every loud driver alike | Normalises against that driver's own session baseline — and **shows it**: two clips 0.1 Hz apart on raw pitch, from different drivers, read CALM and ENERGISED. |
 | A mysterious alert | Displays the linear model's exact `weight × z` contribution for each signal. |
 | Ignoring race conditions | Places each alert beside tyre age, lap timing, weather, and track-status context. |
 | Hiding uncertainty | Marks insufficient speech, mixed channels, boundary joins, and provisional baselines explicitly. |

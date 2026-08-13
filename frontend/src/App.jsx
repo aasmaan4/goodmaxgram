@@ -11,6 +11,7 @@ import ClipTower from './components/ClipTower'
 import ContextStrip from './components/ContextStrip'
 import TrackMap from './components/TrackMap'
 import Brief from './components/Brief'
+import SameVoice from './components/SameVoice'
 import ReplayBar from './components/ReplayBar'
 import StoryBar from './components/StoryBar'
 import { useReplay } from './lib/useReplay'
@@ -349,6 +350,16 @@ export default function App() {
             )}
           </Panel>
         </div>
+
+        {/* Reads the WHOLE corpus, not the selected session: the comparison only exists
+            across drivers, so it is deliberately outside the session filter. */}
+        {allClips.length > clips.length && (
+          <div className="span-12">
+            <Panel title="Same voice, different normal" meta="differentiator #2, shown not claimed">
+              <SameVoice clips={allClips} />
+            </Panel>
+          </div>
+        )}
 
         <div className="span-12">
           <Brief

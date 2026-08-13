@@ -1356,3 +1356,45 @@
   .brief__summary { display: none; }
   .brief[open] .brief__body, .brief .brief__body { display: block !important; }
 }
+
+/* --- same voice, different normal ----------------------------------------- */
+
+.samevoice__pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--s-4);
+}
+
+.samevoice__side {
+  display: grid;
+  gap: var(--s-2);
+  padding: var(--s-3);
+  background: oklch(0.165 0.012 250);
+  border: 1px solid var(--line);
+}
+
+.samevoice__driver { font-size: var(--t-3xs); color: var(--ink-3); }
+.samevoice__rows { margin: 0; display: grid; gap: var(--s-2); }
+.samevoice__rows dt { margin-bottom: 2px; }
+.samevoice__rows dd { margin: 0; }
+.samevoice__raw { font-size: var(--t-md); color: var(--ink); }
+.samevoice__z { font-size: var(--t-md); color: var(--papaya); }
+
+.samevoice__label {
+  font-family: var(--display);
+  font-size: var(--t-lg);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.samevoice__note, .samevoice__empty {
+  margin: var(--s-3) 0 0;
+  font-size: var(--t-3xs);
+  line-height: 1.7;
+  max-width: 74ch;
+}
+.samevoice__note strong { color: var(--ink); }
+
+@media (max-width: 700px) {
+  .samevoice__pair { grid-template-columns: 1fr; }
+}
