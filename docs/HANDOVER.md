@@ -120,6 +120,29 @@ separation needs a human ear, not another metric.
 
 ---
 
+## 4b. Investigated and rejected — do not rebuild these
+
+Both were plausible, both were measured, and both failed on the data. Recorded so the
+next person spends the twenty minutes reading this instead of the afternoon building it.
+
+**Response latency / "Dead Air" — the driver's reply time as a fatigue signal.** The idea:
+time from the engineer's last segment to the driver's first, z-scored per driver, on the
+theory that an overloaded driver answers slower. The data does not support it. Across all
+47 driver clips there are 34 measurable engineer→driver handovers, and **15 of them (44%)
+are under 0.15 seconds**, which is not a human turn-taking latency. The cause is
+structural: `MERGE_GAP_S = 0.25` in `09_segment_speakers.py` merges adjacent runs that are
+closer than 0.25s *when they share a channel*, so a sub-0.15s "handover" exists precisely
+and only where the clusterer split one continuous utterance across two channels. It
+measures the segmenter, not the driver. After discarding those, ~14 usable latencies remain
+across 4 drivers — 3 or 4 each, against a per-driver baseline threshold of 8. Revisit only
+if segment boundaries are ever validated by ear (see §4), because that is the assumption
+the whole measure rests on.
+
+**Mini-sector flags — see C28.** Same shape of failure: a plausible signal that turned out
+to be measuring the data source rather than the race.
+
+---
+
 ## 5. Task queue
 
 | # | Task | Issue | Blocked by |
