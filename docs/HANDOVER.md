@@ -53,6 +53,11 @@ half-built parts.
 | **Frontend scaffold + Vercel** | ✅ live at [goodmaxgram.vercel.app](https://goodmaxgram.vercel.app), auto-deploys on push |
 | Schema | ✅ frozen at `1.0.0`, machine-validated, negative-tested |
 | Hand labels | ❌ **needs a human** — [labelling.md](labelling.md) |
+| **Known-answer validation** | ✅ `make perturb` — 46/56 predictions hold, [eval/report.md](../eval/report.md). Label-free; found C27 and the inert `pause_ratio` |
+| **Audio playback (D4 resolved)** | ✅ `make audio` — 8 clips, mono 16 kHz 32 kbps, 366 KB, served from `frontend/public/audio/` |
+| **Blind Pit Wall** | ✅ `B` — voice channel off; 2 of 5 flagged moments not visible in lap time |
+| **Story Mode** | ✅ `S` — five-beat guided tour, closes on the lap-70 FATIGUED call |
+| **CI** | ✅ `.github/workflows/ci.yml` — tests, schema on every fixture, frontend build |
 | **Frontend dashboard** | ✅ live at [goodmaxgram.vercel.app](https://goodmaxgram.vercel.app) — waveform with speaker overlay, A×V scatter, contribution bars, lap chart, demo mode |
 | Design system | ✅ [PRODUCT.md](../PRODUCT.md) + [DESIGN.md](../DESIGN.md), contrast verified |
 | Agent guidelines | ✅ [AGENTS.md](../AGENTS.md) — auto-loaded by most coding agents |
@@ -107,6 +112,7 @@ separation needs a human ear, not another metric.
 
 | # | Task | Issue | Blocked by |
 |---|---|---|---|
+| 0 | **Demo video** — Story Mode (`S`) is built to be recorded straight through | — | a human |
 | 1 | **Hand labels** — human-only validation set | — | teammate's ears |
 | 2 | Threshold tuning against hand labels | [#7](../../issues/7) | **hand labels** |
 | 3 | ASR (Whisper) + VAD — remainder of Part 3 | [#6](../../issues/6) | nothing |
@@ -163,6 +169,8 @@ video, the pitch, and any Vercel account setting changes.
 | **C24** | **`articulation_rate` is degenerate at segment level**, not merely noisy — apportioning words by time share makes it algebraically identical across channels. `pause_ratio` dies to splicing. Both nulled; use `pause_ratio_timeline`. |
 | **C25** | **audeering SER emits `[0,1]`, 0.5 = neutral, not signed `[-1,1]`.** Breaks **valence only** — arousal is z-scored and a z-score is shift-invariant, but valence deliberately is not (Fix 2), so unmapped it read positive for every clip and **FATIGUED became unreachable**. Use `fusion.ser_to_signed()`. |
 | **C26** | **`baseline_n` must be the leave-one-out size (`n-1`), not the population size.** Otherwise `baseline_unstable` reports "stable" while every clip is scored against an under-strength baseline. |
+| **C27** | **`insufficient_speech` cannot be an intensity test.** `voiced_time` comes from an intensity gate that is relative to each clip's own peak, so broadband static sits within 25 dB of its own peak everywhere and reads as one continuous utterance — measured 4.9s of "speech" in 5.0s of pure noise. The refusal path was open and 2 of 8 noise clips got a confident label. Gate on **`voiced_fraction`** (frames with a detectable F0): 0.0 for noise, 0.095–0.469 on real driver clips, floor at 0.05. |
+| **C28** | **`laps.segments` (mini-sectors) are unusable in a race.** OpenF1's docs say "segments are not available during races" and the data agrees: code 2048 ("yellow sector") appears on **69 of 70 laps** while race control logged one yellow, and only 9 of 19 "purple" laps beat the median. Only 2064 (pitlane) is trustworthy — and it duplicates `is_pit_out_lap`. Do not build a local-flag signal on this. |
 | — | Praat emits large **negative dB** for silent frames, not `inf`. Gate to 60 dB below peak. |
 | — | Pin **wavesurfer.js** to **v7** explicitly (already pinned in `frontend/package.json`; the v6 regions API differs a lot and agents mix them). |
 | — | Whisper **hallucinates on static**. VAD-gate, `condition_on_previous_text=False`, threshold `no_speech_prob`, cap output length vs duration. |
@@ -175,6 +183,8 @@ video, the pitch, and any Vercel account setting changes.
 | Don't say | Why |
 |---|---|
 | any accuracy percentage | **There are no hand labels yet.** The eval harness prints a refusal instead of a number, on purpose. |
+| "46/56 accuracy" | That is the **known-answer** result: the instrument responds correctly to known inputs. It is not agreement with a human judgement and must never be presented as one. Say "46 of 56 known-answer predictions held". |
+| that pause structure feeds the current output | `pause_ratio` reaches the fused output on **zero** of 8 clips — only 2 carry `pause_ratio_timeline` and the robust baseline needs 3. The weight exists; the term is inert. |
 | "Stress **causes** slow laps" | Co-occurrence only. |
 | "Statistically significant" | n=8 driver clips. Permutation test, state n. |
 | "Cross-validated against two independent sources" | Dataset and OpenF1 share the F1 livetiming feed. Say **"verified alignment"**. |

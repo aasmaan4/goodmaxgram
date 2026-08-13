@@ -24,12 +24,19 @@ signal reviewable without pretending it is certain.
 
 For the demo, follow **2024 Hungarian GP · Lando Norris · 32 radio clips · 70 laps**:
 
-1. **Start in Replay Mode.** The session moves at presentation speed and pauses at a noteworthy
-   radio moment.
-2. **Inspect the evidence.** A waveform and transcript sit next to an arousal × valence position,
-   confidence, exact feature contributions, and lap context.
-3. **Listen and decide.** The system routes attention; the human makes the call. Confounds and
-   uncertainty stay visible rather than being polished away.
+1. **Press `S` for the guided tour.** Five moments in the order that makes the argument, ending
+   on a driver being congratulated while his voice reads FATIGUED.
+2. **Press `B` for the blind pit wall.** Every voice-derived panel switches off, leaving what a
+   conventional timing screen shows. **2 of 5** flagged moments are not visible there.
+3. **Press `P` to hear it.** The clip plays with the playhead tracking the waveform, and the
+   driver/engineer band lights up as each speaker talks — so the speaker separation is something
+   you check rather than something we assert.
+4. **Inspect the evidence.** Waveform and transcript sit next to an arousal × valence position,
+   confidence, exact feature contributions, and lap context. Confounds and uncertainty stay
+   visible rather than being polished away.
+
+`R` runs Replay Mode, which plays the session in accelerated time; `D` scales the interface up
+for a projector.
 
 The demo is precomputed and bundled, so it remains reliable without a live inference call or a
 rate-limited motorsport API.
@@ -63,9 +70,20 @@ channel the audio models never see.
 
 ## Built for a skeptical judge
 
+- **Validated without hand labels.** There are no hand labels, so no accuracy figure is quoted.
+  Instead the pipeline is put through **known-answer tests**: audio is manipulated in ways whose
+  correct effect is known in advance, and the output must move as predicted. Raise the speaker's
+  pitch and `f0_mean` must rise; flatten their intonation and `f0_std` must fall; halve the gain
+  and *nothing* may change; hand it pure static and it must refuse to answer. **46 of 56
+  predictions hold** across the 8 driver clips — and the misses were more useful than the hits
+  (see [the report](eval/report.md)). Run it yourself with `make perturb`.
 - **Real, aligned data.** The radio dataset's timestamps were verified against OpenF1 team-radio
   timestamps at **0.0s across 32/32 tested clips**. This is *verified alignment*, not a claim of
   independent cross-validation.
+- **Corroborated by things that never heard the audio.** Voice arousal is compared against brake
+  and throttle variance from car telemetry, and each clip is paired with the nearest race-control
+  message in time. The lap-2 call lands **9.6s after** race control logged
+  `TURN 1 INCIDENT INVOLVING CAR 1 (VER)`.
 - **A demo that cannot depend on luck.** Fixtures are validated and served from disk; the frontend
   also carries an offline fallback. No OpenF1 call happens during a demo.
 - **A product, not a chart.** The interface is designed for a three-minute projector demo as well
@@ -78,6 +96,23 @@ channel the audio models never see.
 There are **no hand labels yet**, so this project reports **no accuracy percentage**. The current
 demo has only **8 driver-attributable clips**; leave-one-out baseline scoring uses `n=7`, below the
 project's own stability threshold. Every fixture therefore declares `baseline_unstable: true`.
+
+**The 46/56 above is not an accuracy figure and must not be quoted as one.** It says the
+*instrument* responds correctly to known inputs — the equivalent of checking a pressure gauge
+against a known pressure. It says nothing about whether the arousal axis matches what a human
+would call stress. That is a question about the construct, and it needs the hand-labelled set in
+[labelling.md](docs/labelling.md).
+
+Two of the misses are worth more than the passes, and both are recorded rather than buried:
+
+- **`pause_ratio` is inert.** It carries the only negative weight in the model and is the term
+  the fatigue signature is meant to lean on — and it reaches the output on **zero** of 8 clips,
+  because only 2 carry the measure and the robust baseline needs 3. The numbers are not wrong
+  (the fusion renormalises correctly), but any description crediting pause structure with a role
+  in the current output would be overclaiming.
+- **The refusal path was open.** `insufficient_speech` tested an intensity measure, which cannot
+  tell speech from static, so 2 of 8 pure-noise clips came back with a confident label. Fixed
+  (C27), and the test now holds 8/8.
 
 We also do not claim that a vocal state **causes** lap degradation, that small-sample results are
 statistically significant, or that the dataset and OpenF1 are independent sources. This is a
@@ -118,6 +153,8 @@ Useful checks:
 ```bash
 make test       # fusion and correlation tests
 make validate   # frozen payload-schema validation
+make perturb    # known-answer validation — writes eval/report.md
+make audio      # build the playable clips into frontend/public/audio/
 ```
 
 ## Project guide

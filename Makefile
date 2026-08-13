@@ -6,7 +6,7 @@
 
 PY := .venv/bin/python
 
-.PHONY: help setup verify survey join mock validate clean-cache serve warm score eval test
+.PHONY: help setup verify survey join mock validate clean-cache serve warm score eval test perturb audio
 
 help:
 	@echo "make setup     create .venv on Python 3.11 and install requirements.txt"
@@ -15,6 +15,8 @@ help:
 	@echo "make warm URL=https://...hf.space   keep the Space awake + check the contract"
 	@echo "make score     re-score driver clips into data/fixtures/ (loads the SER model)"
 	@echo "make eval      agreement + confusion matrix + ablation table"
+	@echo "make perturb   known-answer validation — no hand labels needed"
+	@echo "make audio     transcode the scored clips for in-app playback"
 	@echo "make test      fusion unit tests — the four fixes must stay fixed"
 	@echo "make survey    re-run the dataset survey (cached; delete the parquet to refetch)"
 	@echo "make join      re-run the dataset<->OpenF1 join verification"
@@ -62,6 +64,14 @@ score:
 
 eval:
 	$(PY) eval/run_eval.py
+
+# Known-answer tests. Loads the SER model; add --no-ser for the fast prosody-only pass.
+perturb:
+	$(PY) eval/perturbation.py
+
+# Needs ffmpeg. Writes frontend/public/audio/ — the app degrades to peaks without it.
+audio:
+	$(PY) scripts/14_build_audio_assets.py
 
 test:
 	$(PY) eval/test_fusion.py
