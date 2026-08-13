@@ -2,7 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { loadSession, SOURCE, API_BASE } from './api'
 import { QUADRANT, clockUTC, num } from './lib/format'
 import Panel from './components/Panel'
-import Waveform from './components/Waveform'
+import Playback from './components/Playback'
 import StatePanel from './components/StatePanel'
 import Contributions from './components/Contributions'
 import Scatter from './components/Scatter'
@@ -173,7 +173,8 @@ export default function App() {
         <>
         <div className="span-7">
           <Panel title="Radio" meta={`${clockUTC(identity.message_timestamp_utc)} · ${num(selected.meta?.waveform?.duration_s, 1, 's')} clip`} sweepKey={selectedId}>
-            <Waveform
+            <Playback
+              clipId={selectedId}
               waveform={selected.meta?.waveform}
               segments={selected.meta?.speaker_separation?.segments ?? []}
               separationRatio={selected.meta?.speaker_separation?.separation_ratio}

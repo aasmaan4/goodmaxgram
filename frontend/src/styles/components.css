@@ -952,3 +952,67 @@
     flex-basis: 100%;
   }
 }
+
+/* --- playback ------------------------------------------------------------
+   Audio over the waveform. The playhead itself is already styled above
+   (.wave__playhead, --f1-red) — this is only the transport row beneath it. */
+
+.playback__bar {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  margin-top: var(--s-2);
+  flex-wrap: wrap;
+}
+
+.playback__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-2);
+  padding: var(--s-1) var(--s-3);
+  border: 1px solid var(--line-bright);
+  border-radius: var(--radius);
+  font-size: var(--t-3xs);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+  flex: none;
+  transition: background var(--d-fast) var(--ease-out-expo),
+    color var(--d-fast) var(--ease-out-expo), border-color var(--d-fast) var(--ease-out-expo);
+}
+
+.playback__btn:hover {
+  border-color: var(--papaya);
+  color: var(--ink);
+}
+
+/* Playing is a state worth reading at projector distance, so it takes the driver
+   identity colour rather than a subtle border change. */
+.playback__btn.is-playing {
+  background: var(--papaya);
+  border-color: var(--papaya);
+  color: oklch(0.16 0.01 250);
+}
+
+.playback__time {
+  font-size: var(--t-3xs);
+  color: var(--ink-2);
+  flex: none;
+}
+
+.playback__hint,
+.playback__none {
+  font-size: var(--t-3xs);
+  flex: 1 1 12rem;
+  min-width: 0;
+}
+
+.playback__none {
+  margin-top: var(--s-2);
+}
+
+@media (max-width: 900px) {
+  .playback__hint {
+    flex-basis: 100%;
+  }
+}
