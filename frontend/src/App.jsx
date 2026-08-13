@@ -10,6 +10,7 @@ import LapChart from './components/LapChart'
 import ClipTower from './components/ClipTower'
 import ContextStrip from './components/ContextStrip'
 import ReplayBar from './components/ReplayBar'
+import StoryBar from './components/StoryBar'
 import { useReplay } from './lib/useReplay'
 
 export default function App() {
@@ -21,6 +22,7 @@ export default function App() {
   // visible in lap time; asserting that in a README is weak, and letting someone watch the
   // session with the voice channel switched off is not.
   const [blind, setBlind] = useState(false)
+  const [story, setStory] = useState(false)
 
   useEffect(() => {
     let cancelled = false
@@ -157,6 +159,16 @@ export default function App() {
       />
 
       <main className="shell" style={{ '--q': quadrant.color }}>
+        <div className="span-12">
+          <StoryBar
+            clips={summaries}
+            onSelect={select}
+            active={story}
+            onEnter={() => { setStory(true); setBlind(false) }}
+            onExit={() => setStory(false)}
+          />
+        </div>
+
         <div className="span-12">
           <ReplayBar replay={replay} clips={summaries} />
         </div>
