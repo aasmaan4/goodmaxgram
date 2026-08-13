@@ -1057,6 +1057,28 @@
       "confounded": true
     }
   ],
+  "invisible_to_pace": {
+    "total_alerts": 5,
+    "invisible": 1,
+    "no_pace_data": 1,
+    "comparable": 4,
+    "band_s": 0.623,
+    "laps": [
+      {
+        "lap_number": 3,
+        "kind": "UNEXPLAINED_AROUSAL",
+        "severity": "attention",
+        "pace_residual_s": -0.708
+      },
+      {
+        "lap_number": 70,
+        "kind": "FATIGUE_SIGNATURE",
+        "severity": "watch",
+        "pace_residual_s": null
+      }
+    ],
+    "note": "Of 5 flagged moments, lap time could only be compared on 4: the other 1 fell on out-laps, pit laps or non-green laps that pace analysis excludes. Of those 4, 1 sat within 0.62s of this session's median tyre-age-adjusted pace \u2014 inside its own noise band, so the timing screen gave no reason to look. This says what lap time did not surface; it does not say the voice reading was right."
+  },
   "meta": {
     "schema_version": "1.0.0",
     "model_versions": {
@@ -1068,7 +1090,7 @@
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T18:21:14+00:00",
+    "computed_at": "2026-08-13T18:27:21+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 10.174,

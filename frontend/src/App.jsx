@@ -16,6 +16,11 @@ export default function App() {
   const [data, setData] = useState({ status: 'loading' })
   const [selectedId, setSelectedId] = useState(null)
   const [demo, setDemo] = useState(false)
+  // Blind Pit Wall. Hides every voice-derived panel, leaving exactly what a conventional
+  // timing screen shows. The product's thesis is that some moments worth attention are not
+  // visible in lap time; asserting that in a README is weak, and letting someone watch the
+  // session with the voice channel switched off is not.
+  const [blind, setBlind] = useState(false)
 
   useEffect(() => {
     let cancelled = false
@@ -97,6 +102,10 @@ export default function App() {
         setDemo((value) => !value)
         return
       }
+      if (event.key === 'b' && !event.metaKey && !event.ctrlKey) {
+        setBlind((value) => !value)
+        return
+      }
       // Space is the transport control everyone already knows. It only binds once
       // Replay Mode is on, so it does not steal the key from ordinary scrolling.
       if (event.key === ' ' && replayRef.current?.active) {
@@ -143,6 +152,8 @@ export default function App() {
         clipCount={clips.length}
         demo={demo}
         onToggleDemo={() => setDemo((v) => !v)}
+        blind={blind}
+        onToggleBlind={() => setBlind((v) => !v)}
       />
 
       <main className="shell" style={{ '--q': quadrant.color }}>
@@ -169,6 +180,11 @@ export default function App() {
               </p>
             </div>
           </div>
+        ) : blind ? (
+          <BlindPitWall
+            invisible={data.session?.invisible_to_pace}
+            onReveal={() => setBlind(false)}
+          />
         ) : (
         <>
         <div className="span-7">
@@ -228,18 +244,24 @@ export default function App() {
         <div className="span-12">
           <Panel
             title="Session"
-            meta={`${visibleLaps.length} laps · radio marked on the same axis`}
+            meta={blind
+              ? `${visibleLaps.length} laps · lap time only`
+              : `${visibleLaps.length} laps · radio marked on the same axis`}
           >
+            {/* The lap chart survives Blind mode because lap time is exactly what a pit wall
+                already has. Only the radio markers go — that is the whole demonstration. */}
             <LapChart
               laps={visibleLaps}
-              clips={visibleSummaries}
-              selectedId={selectedId}
+              clips={blind ? [] : visibleSummaries}
+              selectedId={blind ? null : selectedId}
               onSelect={select}
             />
-            <p className="caveat">
-              {data.session?.correlation?.caveat ??
-                'No correlation has been computed. Co-occurrence only — never causation.'}
-            </p>
+            {!blind && (
+              <p className="caveat">
+                {data.session?.correlation?.caveat ??
+                  'No correlation has been computed. Co-occurrence only — never causation.'}
+              </p>
+            )}
           </Panel>
         </div>
 
@@ -249,7 +271,59 @@ export default function App() {
   )
 }
 
-function SessionBar({ identity, source, degradedFrom, reason, clipCount, demo, onToggleDemo }) {
+function BlindPitWall({ invisible, onReveal }) {
+  const total = invisible?.total_alerts
+  const hidden = (invisible?.invisible ?? 0) + (invisible?.no_pace_data ?? 0)
+
+  return (
+    <div className="span-12 panel blind">
+      <div className="panel__head">
+        <span className="panel__title">Blind pit wall</span>
+        <span className="panel__meta muted">voice channel off · lap time only</span>
+      </div>
+      <div className="panel__body stack">
+        <p className="blind__lead">
+          This is the session as a conventional pit wall sees it: lap time, tyre, position,
+          gaps, flags. Every voice-derived panel is switched off.
+        </p>
+
+        {invisible ? (
+          <>
+            <p className="blind__stat num">
+              <b>{hidden}</b> of <b>{total}</b>
+              <span className="blind__stat-label"> flagged moments are not visible here</span>
+            </p>
+            <p className="muted">{invisible.note}</p>
+            {invisible.laps?.length > 0 && (
+              <ul className="blind__laps">
+                {invisible.laps.map((lap) => (
+                  <li key={`${lap.lap_number}-${lap.kind}`}>
+                    <span className="num">Lap {lap.lap_number}</span> — {lap.kind.replace(/_/g, ' ').toLowerCase()},{' '}
+                    {lap.pace_residual_s == null
+                      ? 'no comparable lap time at all'
+                      : `${lap.pace_residual_s > 0 ? '+' : ''}${lap.pace_residual_s}s vs the tyre model`}
+                  </li>
+                ))}
+              </ul>
+            )}
+          </>
+        ) : (
+          <p className="muted">
+            No session fixture is loaded, so the comparison cannot be computed. It is derived
+            from tyre-age-adjusted pace residuals, not from anything the interface decides.
+          </p>
+        )}
+
+        <button type="button" className="blind__reveal" onClick={onReveal}>
+          Turn the voice channel back on <kbd>B</kbd>
+        </button>
+      </div>
+    </div>
+  )
+}
+
+function SessionBar({ identity, source, degradedFrom, reason, clipCount, demo, onToggleDemo,
+                     blind, onToggleBlind }) {
   return (
     <header className="sessionbar">
       <div className="sessionbar__id">
@@ -273,6 +347,10 @@ function SessionBar({ identity, source, degradedFrom, reason, clipCount, demo, o
           <i className="srcpill__dot" />
           {source === SOURCE.LIVE ? 'Live API' : 'Bundled fixtures'}
         </span>
+        <button type="button" className={`demobtn${blind ? ' is-on' : ''}`}
+                onClick={onToggleBlind} aria-pressed={blind}>
+          Blind <kbd>B</kbd>
+        </button>
         <button type="button" className={`demobtn${demo ? ' is-on' : ''}`}
                 onClick={onToggleDemo} aria-pressed={demo}>
           Demo mode <kbd>D</kbd>

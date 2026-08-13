@@ -1016,3 +1016,58 @@
     flex-basis: 100%;
   }
 }
+
+/* --- blind pit wall ------------------------------------------------------
+   The reveal. Deliberately plain: this panel is meant to feel like an absence,
+   so it borrows no accent colour until the number itself. */
+
+.blind__lead {
+  max-width: 68ch;
+}
+
+.blind__stat {
+  font-size: var(--t-2xl);
+  color: var(--ink);
+  line-height: 1.1;
+}
+
+.blind__stat b {
+  color: var(--f1-red);
+}
+
+.blind__stat-label {
+  font-size: var(--t-xs);
+  color: var(--ink-2);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.blind__laps {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-1);
+  font-size: var(--t-2xs);
+  color: var(--ink-2);
+  max-width: 68ch;
+}
+
+.blind__reveal {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-2);
+  padding: var(--s-2) var(--s-3);
+  border: 1px solid var(--papaya);
+  border-radius: var(--radius);
+  font-size: var(--t-3xs);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink);
+  transition: background var(--d-fast) var(--ease-out-expo),
+    color var(--d-fast) var(--ease-out-expo);
+}
+
+.blind__reveal:hover {
+  background: var(--papaya);
+  color: oklch(0.16 0.01 250);
+}

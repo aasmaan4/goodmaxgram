@@ -420,6 +420,10 @@ def main() -> None:
         "correlation": correlate.correlation_block(session_clips, laps_doc["laps"]),
         "cross_check": correlate.cross_check(session_clips, laps_doc["laps"]),
         "alerts": correlate.build_alerts(session_clips, laps_doc["laps"]),
+        # Additive against the frozen 1.0.0 schema. Drives the Blind Pit Wall reveal, which
+        # needs this computed server-side so the UI cannot be accused of deriving a
+        # flattering number in the browser.
+        "invisible_to_pace": correlate.invisible_to_pace(session_clips, laps_doc["laps"]),
         "meta": fixtures[0]["meta"] if fixtures else {"schema_version": SCHEMA_VERSION},
     }
     try:

@@ -33,6 +33,11 @@ in a footnote nobody reads.
 from __future__ import annotations
 
 import math
+import statistics
+
+# One definition of the MAD->sigma constant, imported rather than repeated. fusion imports
+# nothing from this module, so the dependency runs one way only.
+from .fusion import MAD_TO_SIGMA
 
 # Deterministic shuffling. A fixture that changes its p-value between runs is a fixture
 # nobody can review, and `make score` is expected to be reproducible.
@@ -533,6 +538,90 @@ def build_alerts(clips: list[dict], laps: list[dict]) -> list[dict]:
         })
 
     return sorted(alerts, key=lambda a: a["lap_range"][0])
+
+
+def invisible_to_pace(clips: list[dict], laps: list[dict]) -> dict:
+    """How many flagged moments sat on laps that looked ordinary in the timing screen.
+
+    This is the project's thesis expressed as a number rather than a sentence. A pit wall
+    already watches lap time; the claim is that some moments worth attention do not show up
+    there. So: take the alerts, and ask which of them landed on a lap whose tyre-age-adjusted
+    pace residual is inside the session's OWN noise band.
+
+    The band is a robust one — median absolute deviation, not standard deviation — for the
+    same reason the fusion baseline is (Fix 3): one safety-car lap or one traffic lap would
+    inflate a standard deviation enough to make almost everything look "normal", which would
+    flatter this metric considerably. MAD does not move.
+
+    Deliberately conservative in two ways, because this number is a claim about our own
+    usefulness and should be hard on itself:
+
+      * a lap with NO residual at all (out-lap, pit lap, non-green, or a stint too short to
+        fit) is NOT counted as invisible. Those laps are excluded from pace analysis for
+        good reasons, and counting them would let the metric harvest laps that pace was
+        never asked about.
+      * the comparison is against this session's own spread, not a fixed threshold in
+        seconds, so it cannot be tuned by choosing a flattering constant.
+
+    The honest reading of the output is "these moments were not visible in lap time", which
+    is a statement about lap time. It is NOT evidence that the voice reading was correct —
+    that needs the labels this project does not have.
+    """
+    residuals = pace_residuals(laps)
+    alerts = build_alerts(clips, laps)
+
+    usable = [abs(v) for v in residuals.values()]
+    if not usable or not alerts:
+        return {
+            "total_alerts": len(alerts),
+            "invisible": 0,
+            "band_s": None,
+            "laps": [],
+            "note": "No pace residuals available, so no moment can be called invisible.",
+        }
+
+    centre = statistics.median(list(residuals.values()))
+    band = statistics.median([abs(v - centre) for v in residuals.values()]) * MAD_TO_SIGMA
+    if band <= 1e-9:
+        band = statistics.pstdev(list(residuals.values()))
+
+    hidden, no_data = [], []
+    for alert in alerts:
+        lap_number = alert["lap_range"][0]
+        residual = residuals.get(lap_number)
+        entry = {
+            "lap_number": lap_number,
+            "kind": alert["kind"],
+            "severity": alert["severity"],
+            "pace_residual_s": None if residual is None else round(residual, 3),
+        }
+        # Two distinct ways lap time fails to surface a moment, and conflating them would
+        # overstate the case. "Inside the noise band" means pace was measured and looked
+        # ordinary. "No residual" means pace could not be measured at all — an out-lap, a
+        # pit lap, a non-green lap, or a stint too short to fit a tyre-age trend. The second
+        # is the weaker claim and is reported separately rather than folded into the first.
+        if residual is None:
+            no_data.append(entry)
+        elif abs(residual - centre) < band:
+            hidden.append(entry)
+
+    comparable = len(alerts) - len(no_data)
+    return {
+        "total_alerts": len(alerts),
+        "invisible": len(hidden),
+        "no_pace_data": len(no_data),
+        "comparable": comparable,
+        "band_s": round(band, 3),
+        "laps": hidden + no_data,
+        "note": (
+            f"Of {len(alerts)} flagged moments, lap time could only be compared on "
+            f"{comparable}: the other {len(no_data)} fell on out-laps, pit laps or non-green "
+            f"laps that pace analysis excludes. Of those {comparable}, {len(hidden)} sat "
+            f"within {round(band, 2)}s of this session's median tyre-age-adjusted pace — "
+            f"inside its own noise band, so the timing screen gave no reason to look. This "
+            f"says what lap time did not surface; it does not say the voice reading was right."
+        ),
+    }
 
 
 def correlation_block(clips: list[dict], laps: list[dict],
