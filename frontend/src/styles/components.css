@@ -1243,3 +1243,44 @@
 
 .ctx__note--overtake { color: var(--ink-2); }
 .ctx__note--overtake strong { color: var(--papaya); font-weight: 700; }
+
+/* --- witnesses ------------------------------------------------------------
+   Colour is protocol: an active channel uses the same papaya that means
+   "this is live/selected" everywhere else, and an absent one sits at the
+   muted floor. Presence is never carried by colour alone — the row also
+   states what it found, or that it found nothing. */
+
+.witnesses { margin-top: var(--s-4); border-top: 1px solid var(--line); padding-top: var(--s-3); }
+
+.witnesses__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--s-2);
+}
+
+.witnesses__count { color: var(--ink); font-weight: 700; font-size: var(--t-sm); }
+
+.witnesses__list { list-style: none; margin: var(--s-2) 0 0; padding: 0; display: grid; gap: var(--s-1); }
+
+.witnesses__item {
+  display: grid;
+  grid-template-columns: 10px 4.5rem 1fr;
+  align-items: baseline;
+  gap: var(--s-2);
+  font-size: var(--t-3xs);
+  line-height: 1.5;
+}
+
+.witnesses__dot {
+  width: 7px; height: 7px;
+  border-radius: 50%;
+  background: transparent;
+  border: 1px solid var(--line-bright);
+  align-self: center;
+}
+
+.witnesses__item.is-on .witnesses__dot { background: var(--papaya); border-color: var(--papaya); }
+.witnesses__label { color: var(--ink-3); text-transform: uppercase; letter-spacing: 0.06em; }
+.witnesses__item.is-on .witnesses__label { color: var(--ink); }
+.witnesses__note { margin: var(--s-3) 0 0; font-size: var(--t-3xs); line-height: 1.6; max-width: 74ch; }

@@ -34,6 +34,8 @@ function ConfidenceRing({ value }) {
   )
 }
 
+import Witnesses from './Witnesses'
+
 export default function StatePanel({ clip }) {
   const fusion = clip?.fusion
   if (!fusion) return null
@@ -83,6 +85,7 @@ export default function StatePanel({ clip }) {
           ))}
         </ul>
       )}
+          <Witnesses clip={clip} />
     </div>
   )
 }

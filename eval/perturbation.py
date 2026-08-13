@@ -395,17 +395,9 @@ def score_variant(audio: np.ndarray, sr: int, word_count: int, populations: dict
     return {"prosody": prosody, "ser": ser, "fused": fused}
 
 
-def main() -> None:
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--race", default="2024_Hungarian_Grand_Prix")
-    ap.add_argument("--driver", default="LANNOR01")
-    ap.add_argument("--no-ser", action="store_true",
-                    help="prosody only — fast, but drops the 0.35-weight SER channel")
-    ap.add_argument("--clips", type=int, default=0, help="limit the number of clips (0 = all)")
-    ap.add_argument("--no-report", action="store_true", help="print only, do not write report.md")
-    args = ap.parse_args()
-
-    seg_path = FEATURES_DIR / f"segments__{args.race}__{args.driver}.json"
+def run_session(race: str, driver: str, args) -> tuple[dict, dict, int]:
+    """Run the whole matrix over one driver-weekend. Returns (results, populations, n)."""
+    seg_path = FEATURES_DIR / f"segments__{race}__{driver}.json"
     if not seg_path.exists():
         raise SystemExit(f"missing {seg_path.name} — run scripts/09_segment_speakers.py first")
     records = [r for r in json.loads(seg_path.read_text())["clips"] if r["has_driver_speech"]]
@@ -508,21 +500,149 @@ def main() -> None:
         print(f"  [{len([r for r in targets if records.index(r) <= index])}/{len(targets)}] "
               f"{record['clip_id'][-15:]}  {time.time() - started:.0f}s elapsed")
 
-    report = render(results, args, len(targets), populations)
+    return results, populations, len(targets)
+
+
+def hard_failures(results: dict) -> list[str]:
+    """Rows that must never regress: the invariance probe and the refusal path.
+
+    A directional row can miss on a clip whose pitch track is weak. These two cannot: gain
+    invariance is exact arithmetic, and labelling static is the failure a judge will try
+    on stage.
+    """
+    hard = [p["name"] for p in PERTURBATIONS if p["expect_arousal"] in ("same", "uncertain")]
+    return [
+        name for name in hard
+        if (results.get(name) or []) and not all(_passes(name, r) for r in results[name])
+    ]
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--race", default="2024_Hungarian_Grand_Prix")
+    ap.add_argument("--driver", default="LANNOR01")
+    ap.add_argument("--no-ser", action="store_true",
+                    help="prosody only — fast, but drops the 0.35-weight SER channel")
+    ap.add_argument("--clips", type=int, default=0, help="limit the number of clips (0 = all)")
+    ap.add_argument("--no-report", action="store_true", help="print only, do not write report.md")
+    ap.add_argument("--all", action="store_true",
+                    help="every scored driver-weekend, with a cross-session comparison")
+    args = ap.parse_args()
+
+    if not args.all:
+        results, populations, n = run_session(args.race, args.driver, args)
+        report = render(results, args, n, populations)
+        print(report)
+        if not args.no_report:
+            REPORT.parent.mkdir(parents=True, exist_ok=True)
+            REPORT.write_text(report)
+            print(f"\nwritten to {REPORT.relative_to(REPO)}")
+        if hard_failures(results):
+            print(f"\nFAIL: {', '.join(hard_failures(results))} did not hold on every clip")
+            sys.exit(1)
+        return
+
+    # --- generalisation across driver-weekends -------------------------------
+    #
+    # The label-free version of "did you overfit to one race". The weights are frozen and
+    # identical everywhere — `meta.weights_hash` in every fixture proves it — so if the
+    # instrument still responds correctly on a weekend nobody tuned against, that is
+    # evidence the response is a property of the method rather than of the demo session.
+    sessions = []
+    for path in sorted(FEATURES_DIR.glob("segments__*.json")):
+        stem = path.stem.replace("segments__", "")
+        race, _, driver = stem.rpartition("__")
+        sessions.append((race, driver))
+    if not sessions:
+        raise SystemExit("no segments files — run scripts/13_sweep.py first")
+
+    rows, failures = [], []
+    for race, driver in sessions:
+        print(f"\n=== {race} / {driver} ===")
+        try:
+            results, _pop, n = run_session(race, driver, args)
+        except SystemExit as exc:
+            print(f"  skipped: {exc}")
+            continue
+        passed = total = 0
+        for spec in PERTURBATIONS:
+            got = results.get(spec["name"]) or []
+            passed += sum(1 for r in got if _passes(spec["name"], r))
+            total += len(got)
+        rows.append({"race": race, "driver": driver, "clips": n,
+                     "passed": passed, "total": total,
+                     "hard": hard_failures(results)})
+        failures.extend(f"{race}/{driver}: {name}" for name in hard_failures(results))
+
+    report = render_generalisation(rows, args)
     print(report)
     if not args.no_report:
-        REPORT.parent.mkdir(parents=True, exist_ok=True)
-        REPORT.write_text(report)
-        print(f"\nwritten to {REPORT.relative_to(REPO)}")
+        out = REPORT.parent / "generalisation.md"
+        out.write_text(report)
+        print(f"\nwritten to {out.relative_to(REPO)}")
+    if failures:
+        print(f"\nFAIL: {len(failures)} hard row(s) regressed: {failures}")
+        sys.exit(1)
 
-    # A failing known-answer test is a real failure, so it exits non-zero and CI can gate on
-    # it. The invariance and refusal rows are the ones that must never regress.
-    hard = [p["name"] for p in PERTURBATIONS if p["expect_arousal"] in ("same", "uncertain")]
-    for name in hard:
-        rows = results.get(name) or []
-        if rows and not all(_passes(name, r) for r in rows):
-            print(f"\nFAIL: {name} did not hold on every clip")
-            sys.exit(1)
+
+def render_generalisation(rows: list[dict], args) -> str:
+    tuned = "2024_Hungarian_Grand_Prix"
+    lines = [
+        "# Generalisation across driver-weekends",
+        "",
+        "The label-free answer to *\"did you tune the weights to one race?\"*",
+        "",
+        "`fusion.AROUSAL_WEIGHTS` and every threshold are frozen and identical for all rows "
+        "below — the `meta.weights_hash` in each fixture is the receipt. The 2024 Hungarian "
+        "weekend is the one the project was developed against; every other row is a weekend "
+        "the thresholds have never seen. If the known-answer response holds on those, the "
+        "behaviour is a property of the method rather than of the demo session.",
+        "",
+        "| Driver-weekend | Tuned on | Clips | Predictions held | Rate |",
+        "|---|---|---|---|---|",
+    ]
+    for row in rows:
+        rate = f"{100 * row['passed'] / row['total']:.0f}%" if row["total"] else "—"
+        lines.append(
+            f"| {row['race'].replace('_', ' ')} / {row['driver']} | "
+            f"{'yes' if row['race'] == tuned else '**no**'} | {row['clips']} | "
+            f"{row['passed']}/{row['total']} | {rate} |"
+        )
+
+    held = [r for r in rows if r["race"] != tuned and r["total"]]
+    tuned_rows = [r for r in rows if r["race"] == tuned and r["total"]]
+    if held and tuned_rows:
+        t = 100 * sum(r["passed"] for r in tuned_rows) / sum(r["total"] for r in tuned_rows)
+        h = 100 * sum(r["passed"] for r in held) / sum(r["total"] for r in held)
+        lines += [
+            "",
+            f"**Tuned weekend: {t:.0f}%. Held-out weekends: {h:.0f}%** "
+            f"across {len(held)} weekend(s) and {sum(r['clips'] for r in held)} clips.",
+            "",
+            ("The held-out rate is the number worth quoting. It is lower, which is the "
+             "expected direction and the reason to report both."
+             if h < t else
+             "The held-out rate is at or above the tuned one, which at this n says the "
+             "thresholds are not finely tuned to the demo session rather than that the "
+             "method is strong."),
+        ]
+
+    bad = [r for r in rows if r["hard"]]
+    lines += [
+        "",
+        "### Rows that must never regress",
+        "",
+        ("Gain invariance and the refusal path held on every weekend."
+         if not bad else
+         "**Regressed:** " + "; ".join(f"{r['race']}/{r['driver']}: {', '.join(r['hard'])}" for r in bad)),
+        "",
+        "Same caveat as everywhere else in this repo: this validates the instrument, not "
+        "the construct. It says the pipeline responds correctly to known inputs on races it "
+        "was not tuned against. It does not say the arousal axis measures stress.",
+    ]
+    if args.no_ser:
+        lines += ["", "> Run with `--no-ser`: the 0.35-weight SER channel was not evaluated."]
+    return "\n".join(lines) + "\n"
 
 
 def _spec(name: str) -> dict:

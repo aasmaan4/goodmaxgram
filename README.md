@@ -22,7 +22,9 @@ Race engineers are already watching lap deltas, tyres, weather, and strategy. Ra
 second signal—tone—but it is easy to miss in a busy session. The Silent Co-Driver makes that
 signal reviewable without pretending it is certain.
 
-For the demo, follow **2024 Hungarian GP · Lando Norris · 32 radio clips · 70 laps**:
+The corpus is **47 driver-attributable clips across 5 driver-weekends** — Norris, Verstappen,
+Russell and Piastri — switchable from the session picker. The demo follows the densest of them,
+**2024 Hungarian GP · Lando Norris · 32 radio clips · 70 laps**:
 
 1. **Press `S` for the guided tour.** Five moments in the order that makes the argument, ending
    on a driver being congratulated while his voice reads FATIGUED.
@@ -32,8 +34,9 @@ For the demo, follow **2024 Hungarian GP · Lando Norris · 32 radio clips · 70
    driver/engineer band lights up as each speaker talks — so the speaker separation is something
    you check rather than something we assert.
 4. **Inspect the evidence.** Waveform and transcript sit next to an arousal × valence position,
-   confidence, exact feature contributions, and lap context. Confounds and uncertainty stay
-   visible rather than being polished away.
+   confidence, exact feature contributions, lap context, and **where on the circuit the call
+   happened** — a map traced from real position samples, not a stored graphic. Confounds and
+   uncertainty stay visible rather than being polished away.
 
 `R` runs Replay Mode, which plays the session in accelerated time; `D` scales the interface up
 for a projector.
@@ -77,13 +80,16 @@ channel the audio models never see.
   and *nothing* may change; hand it pure static and it must refuse to answer. **46 of 56
   predictions hold** across the 8 driver clips — and the misses were more useful than the hits
   (see [the report](eval/report.md)). Run it yourself with `make perturb`.
+- **Corroborated by things that never heard the audio.** Three channels, none of them a
+  microphone: brake and throttle variance from car telemetry, the nearest race-control message in
+  time, and **on-track overtakes**. The lap-2 call lands **9.6s after** race control logged
+  `TURN 1 INCIDENT INVOLVING CAR 1 (VER)`. Lap 17's *"100% pace, please"* sits **eleven seconds
+  before** he loses the position; lap 68's *"you don't need to say anything"* sits **forty-five
+  seconds after** his own teammate comes past. Agreement between a microphone and a timing feed is
+  not circular the way agreement between two audio features would be.
 - **Real, aligned data.** The radio dataset's timestamps were verified against OpenF1 team-radio
   timestamps at **0.0s across 32/32 tested clips**. This is *verified alignment*, not a claim of
   independent cross-validation.
-- **Corroborated by things that never heard the audio.** Voice arousal is compared against brake
-  and throttle variance from car telemetry, and each clip is paired with the nearest race-control
-  message in time. The lap-2 call lands **9.6s after** race control logged
-  `TURN 1 INCIDENT INVOLVING CAR 1 (VER)`.
 - **A demo that cannot depend on luck.** Fixtures are validated and served from disk; the frontend
   also carries an offline fallback. No OpenF1 call happens during a demo.
 - **A product, not a chart.** The interface is designed for a three-minute projector demo as well
@@ -93,9 +99,17 @@ channel the audio models never see.
 
 ## What we won't claim
 
-There are **no hand labels yet**, so this project reports **no accuracy percentage**. The current
-demo has only **8 driver-attributable clips**; leave-one-out baseline scoring uses `n=7`, below the
-project's own stability threshold. Every fixture therefore declares `baseline_unstable: true`.
+There are **no hand labels yet**, so this project reports **no accuracy percentage**.
+
+The corpus is **47 driver-attributable clips across 5 driver-weekends**. Three of those weekends
+now clear the project's own baseline threshold — 2023 United States / Norris (n=14), 2023 Miami /
+Verstappen (n=10), 2023 Monaco / Russell (n=10) — and their fixtures no longer carry
+`baseline_unstable`. The demo session itself still does: 2024 Hungarian has n=8, and leave-one-out
+scores each clip against 7.
+
+Two of the seven weekends we swept produced **no usable output at all** and are excluded rather
+than patched: the speaker separation degenerated into a single cluster there, and forcing a split
+would have invented driver speech. `scripts/13_sweep.py` reports them as failures.
 
 **The 46/56 above is not an accuracy figure and must not be quoted as one.** It says the
 *instrument* responds correctly to known inputs — the equivalent of checking a pressure gauge
