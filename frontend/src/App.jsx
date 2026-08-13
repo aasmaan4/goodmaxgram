@@ -352,6 +352,10 @@ export default function App() {
           </Panel>
         </div>
 
+        {/* Both of these read voice labels, so both belong behind the Blind Pit Wall.
+            Leaving a strip coloured by quadrant on screen while claiming the voice channel
+            is switched off would give the whole demonstration away. */}
+        {!blind && (
         <div className="span-12">
           <Panel title="Every driver in this race" meta="routing attention between people, not moments">
             <Garage
@@ -362,10 +366,11 @@ export default function App() {
             />
           </Panel>
         </div>
+        )}
 
         {/* Reads the WHOLE corpus, not the selected session: the comparison only exists
             across drivers, so it is deliberately outside the session filter. */}
-        {allClips.length > clips.length && (
+        {!blind && allClips.length > clips.length && (
           <div className="span-12">
             <Panel title="Same voice, different normal" meta="differentiator #2, shown not claimed">
               <SameVoice clips={allClips} />
