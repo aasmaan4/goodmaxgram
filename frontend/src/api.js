@@ -30,15 +30,35 @@ async function fetchJson(url, { timeout = TIMEOUT_MS } = {}) {
   }
 }
 
+/**
+ * A clip and a session fixture belong together when they name the same race AND the same
+ * driver. Both halves matter: 2023 Monaco appears twice in the corpus, once for Russell
+ * and once for Sainz, so keying on race alone would merge two drivers into one session.
+ */
+export function sessionKeyOf(identity) {
+  return `${identity.race_id}__${identity.driver_id}`
+}
+
+function sessionKeyOfFilename(name) {
+  return name.replace(/^session__/, '').replace(/\.json$/, '')
+}
+
 async function fromBundle() {
   const index = await fetchJson('/fixtures/index.json')
   const clips = await Promise.all(
     index.clips.map((name) => fetchJson(`/fixtures/${name}`))
   )
-  const session = index.sessions.length
-    ? await fetchJson(`/fixtures/${index.sessions[0]}`)
-    : null
-  return { clips, session, source: SOURCE.BUNDLED }
+  // Every session, not just the first. The corpus sweep took this from one session to
+  // five, and loading `sessions[0]` while showing every clip put three different races on
+  // one screen: a Norris header, a 47-clip list spanning five drivers, and a lap chart
+  // belonging to Piastri at Mexico City.
+  const sessions = await Promise.all(
+    (index.sessions ?? []).map(async (name) => ({
+      key: sessionKeyOfFilename(name),
+      payload: await fetchJson(`/fixtures/${name}`),
+    }))
+  )
+  return { clips, sessions, source: SOURCE.BUNDLED }
 }
 
 async function fromBackend() {
@@ -48,18 +68,33 @@ async function fromBackend() {
     index.map((row) => fetchJson(`${BASE}/clips/${encodeURIComponent(row.clip_id)}`))
   )
 
-  let session = null
-  const first = clips[0]?.identity
-  if (first?.session_key != null && first?.driver_number != null) {
-    try {
-      session = await fetchJson(`${BASE}/session/${first.session_key}/${first.driver_number}`)
-    } catch {
-      // A missing session fixture is survivable — every panel except the lap chart
-      // reads from the clips. Degrade, don't fail.
-      session = null
-    }
+  // One request per distinct (session_key, driver_number) the clips actually reference,
+  // deduped — the backend serves a session per driver, and the corpus now spans several.
+  const pairs = new Map()
+  for (const clip of clips) {
+    const { session_key, driver_number } = clip.identity ?? {}
+    if (session_key == null || driver_number == null) continue
+    pairs.set(`${session_key}/${driver_number}`, { session_key, driver_number, identity: clip.identity })
   }
-  return { clips, session, version, source: SOURCE.LIVE }
+
+  const sessions = (
+    await Promise.all(
+      [...pairs.values()].map(async ({ session_key, driver_number, identity }) => {
+        try {
+          return {
+            key: sessionKeyOf(identity),
+            payload: await fetchJson(`${BASE}/session/${session_key}/${driver_number}`),
+          }
+        } catch {
+          // A missing session fixture is survivable — every panel except the lap chart
+          // reads from the clips. Degrade, don't fail.
+          return null
+        }
+      })
+    )
+  ).filter(Boolean)
+
+  return { clips, sessions, version, source: SOURCE.LIVE }
 }
 
 export async function loadSession() {

@@ -1167,3 +1167,40 @@
 .story__hint {
   font-size: var(--t-3xs);
 }
+
+/* --- session picker ------------------------------------------------------
+   Native <select>: the product register's rule is earned familiarity, and a
+   custom dropdown for a standard task is a reinvented affordance. Styled only
+   as far as making it match the bar it sits in. */
+
+.sessionpick select {
+  appearance: none;
+  padding: var(--s-1) var(--s-5) var(--s-1) var(--s-2);
+  border: 1px solid var(--line-bright);
+  border-radius: var(--radius);
+  background: var(--surface-2);
+  color: var(--ink-2);
+  font-family: var(--mono);
+  font-size: var(--t-3xs);
+  cursor: pointer;
+  /* Caret drawn in the border colour so it reads as chrome, not as data. */
+  background-image: linear-gradient(45deg, transparent 50%, currentColor 50%),
+    linear-gradient(135deg, currentColor 50%, transparent 50%);
+  background-position: right 12px center, right 7px center;
+  background-size: 5px 5px, 5px 5px;
+  background-repeat: no-repeat;
+  transition: border-color var(--d-fast) var(--ease-out-expo),
+    color var(--d-fast) var(--ease-out-expo);
+}
+
+.sessionpick select:hover {
+  border-color: var(--papaya);
+  color: var(--ink);
+}
+
+/* The native option list is drawn by the OS, which ignores the page's dark
+   surface tokens on some platforms. Setting both sides keeps it readable. */
+.sessionpick option {
+  background: var(--surface-2);
+  color: var(--ink);
+}

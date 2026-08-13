@@ -1,0 +1,1133 @@
+{
+  "race_id": "2023_Monaco_Grand_Prix",
+  "driver_id": "GEORUS01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 850.0,
+    "driver": 1554.2
+  },
+  "decision_boundary_hz": 1202.1,
+  "separation_ratio": 3.019,
+  "segments_pooled": 60,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_GEORUS01_63_20230528_131429",
+      "lap_number": null,
+      "transcription": "Fuel point one safe.",
+      "segments": [
+        {
+          "start": 1.029,
+          "end": 3.123,
+          "hnr": 5.055,
+          "centroid": 744.5,
+          "channel": "engineer",
+          "duration_s": 2.094
+        },
+        {
+          "start": 3.136,
+          "end": 3.829,
+          "hnr": 1.445,
+          "centroid": 1977.7,
+          "channel": "driver",
+          "duration_s": 0.693
+        }
+      ],
+      "driver_speech_s": 0.693,
+      "engineer_speech_s": 2.094,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.094,
+        "voiced_s": 2.0,
+        "f0_mean": 134.6316,
+        "f0_std": 24.3386,
+        "f0_range": 58.3586,
+        "voiced_fraction": 0.4329,
+        "rms_mean": 0.116,
+        "intensity_mean": 70.4786,
+        "intensity_std": 6.6081,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8113,
+        "shimmer": 11.3139,
+        "hnr": 4.7701,
+        "word_count": 3,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_GEORUS01_63_20230528_140705",
+      "lap_number": 4,
+      "transcription": "How are bright temps?",
+      "segments": [],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_GEORUS01_63_20230528_140721",
+      "lap_number": 4,
+      "transcription": "It'll go quick.",
+      "segments": [
+        {
+          "start": 1.467,
+          "end": 2.147,
+          "hnr": 4.383,
+          "centroid": 926.6,
+          "channel": "engineer",
+          "duration_s": 0.68
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.68,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_GEORUS01_63_20230528_141303",
+      "lap_number": 8,
+      "transcription": "Let me know when you're ready for me to hit the bridge a bit harder.",
+      "segments": [
+        {
+          "start": 1.365,
+          "end": 4.725,
+          "hnr": 3.067,
+          "centroid": 1678.2,
+          "channel": "driver",
+          "duration_s": 3.36
+        }
+      ],
+      "driver_speech_s": 3.36,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 3.36,
+        "voiced_s": 3.04,
+        "f0_mean": 158.2323,
+        "f0_std": 33.5822,
+        "f0_range": 116.2885,
+        "voiced_fraction": 0.3774,
+        "rms_mean": 0.0775,
+        "intensity_mean": 68.1385,
+        "intensity_std": 6.0476,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4839,
+        "shimmer": 7.8549,
+        "hnr": 2.8896,
+        "word_count": 15,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_GEORUS01_63_20230528_142323",
+      "lap_number": 16,
+      "transcription": "So some medium runners complaining of graining them.",
+      "segments": [
+        {
+          "start": 3.204,
+          "end": 3.577,
+          "hnr": 3.047,
+          "centroid": 1684.3,
+          "channel": "driver",
+          "duration_s": 0.373
+        }
+      ],
+      "driver_speech_s": 0.373,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_GEORUS01_63_20230528_142501",
+      "lap_number": 17,
+      "transcription": "Thank you.",
+      "segments": [],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_GEORUS01_63_20230528_142519",
+      "lap_number": 17,
+      "transcription": "If we increase those peak brake pressures that will help load up the fronts.",
+      "segments": [
+        {
+          "start": 0.352,
+          "end": 1.165,
+          "hnr": 8.607,
+          "centroid": 914.4,
+          "channel": "engineer",
+          "duration_s": 0.813
+        },
+        {
+          "start": 2.472,
+          "end": 3.072,
+          "hnr": 4.617,
+          "centroid": 1243.2,
+          "channel": "driver",
+          "duration_s": 0.6
+        }
+      ],
+      "driver_speech_s": 0.6,
+      "engineer_speech_s": 0.813,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 0.813,
+        "voiced_s": 0.707,
+        "f0_mean": 107.2003,
+        "f0_std": 9.922,
+        "f0_range": 29.5208,
+        "voiced_fraction": 0.7581,
+        "rms_mean": 0.1345,
+        "intensity_mean": 73.3212,
+        "intensity_std": 6.1496,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.3422,
+        "shimmer": 8.8243,
+        "hnr": 9.2729,
+        "word_count": 8,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_GEORUS01_63_20230528_142524",
+      "lap_number": 17,
+      "transcription": "If we increase those peak brake pressures, that will help load up the fronts.",
+      "segments": [
+        {
+          "start": 1.535,
+          "end": 2.348,
+          "hnr": 9.006,
+          "centroid": 919.3,
+          "channel": "engineer",
+          "duration_s": 0.813
+        },
+        {
+          "start": 3.655,
+          "end": 4.255,
+          "hnr": 4.711,
+          "centroid": 1235.6,
+          "channel": "driver",
+          "duration_s": 0.6
+        }
+      ],
+      "driver_speech_s": 0.6,
+      "engineer_speech_s": 0.813,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 0.813,
+        "voiced_s": 0.707,
+        "f0_mean": 106.7561,
+        "f0_std": 9.5093,
+        "f0_range": 27.8605,
+        "voiced_fraction": 0.7419,
+        "rms_mean": 0.1346,
+        "intensity_mean": 73.337,
+        "intensity_std": 6.1517,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.1714,
+        "shimmer": 7.7719,
+        "hnr": 9.204,
+        "word_count": 8,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_GEORUS01_63_20230528_142531",
+      "lap_number": 18,
+      "transcription": "Yeah, but you asked me to manage peaks.",
+      "segments": [
+        {
+          "start": 1.335,
+          "end": 2.708,
+          "hnr": 2.81,
+          "centroid": 1373.9,
+          "channel": "driver",
+          "duration_s": 1.373
+        }
+      ],
+      "driver_speech_s": 1.373,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.373,
+        "voiced_s": 1.267,
+        "f0_mean": 139.52,
+        "f0_std": 25.3928,
+        "f0_range": 82.0409,
+        "voiced_fraction": 0.3019,
+        "rms_mean": 0.0955,
+        "intensity_mean": 68.3428,
+        "intensity_std": 8.1887,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3398,
+        "shimmer": 10.8342,
+        "hnr": 2.666,
+        "word_count": 8,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_GEORUS01_63_20230528_143109",
+      "lap_number": 22,
+      "transcription": "I mean, I'm getting these brake fall ins every lap at the moment. A firm, yeah, we're just bobbling along at the top of the limits on the front left caliper.",
+      "segments": [
+        {
+          "start": 1.379,
+          "end": 4.165,
+          "hnr": 4.826,
+          "centroid": 1841.6,
+          "channel": "driver",
+          "duration_s": 2.786
+        },
+        {
+          "start": 7.512,
+          "end": 7.979,
+          "hnr": -1.792,
+          "centroid": 1152.8,
+          "channel": "engineer",
+          "duration_s": 0.467
+        },
+        {
+          "start": 10.765,
+          "end": 12.245,
+          "hnr": 3.396,
+          "centroid": 1067.5,
+          "channel": "engineer",
+          "duration_s": 1.48
+        }
+      ],
+      "driver_speech_s": 2.786,
+      "engineer_speech_s": 1.947,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.786,
+        "voiced_s": 2.68,
+        "f0_mean": 134.7748,
+        "f0_std": 46.6184,
+        "f0_range": 82.4212,
+        "voiced_fraction": 0.4703,
+        "rms_mean": 0.0984,
+        "intensity_mean": 70.4269,
+        "intensity_std": 5.8305,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.1872,
+        "shimmer": 10.2955,
+        "hnr": 3.8748,
+        "word_count": 18,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 1.947,
+        "voiced_s": 1.853,
+        "f0_mean": 98.1248,
+        "f0_std": 20.6133,
+        "f0_range": 56.955,
+        "voiced_fraction": 0.5395,
+        "rms_mean": 0.0814,
+        "intensity_mean": 67.8987,
+        "intensity_std": 5.0304,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 0.8915,
+        "shimmer": 10.8634,
+        "hnr": 2.6426,
+        "word_count": 13,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5886,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_GEORUS01_63_20230528_143614",
+      "lap_number": 26,
+      "transcription": "So we just need to increase front surface temps in those areas.",
+      "segments": [
+        {
+          "start": 1.832,
+          "end": 2.352,
+          "hnr": 9.954,
+          "centroid": 1181.1,
+          "channel": "engineer",
+          "duration_s": 0.52
+        },
+        {
+          "start": 4.792,
+          "end": 5.459,
+          "hnr": 11.1,
+          "centroid": 1342.2,
+          "channel": "driver",
+          "duration_s": 0.667
+        }
+      ],
+      "driver_speech_s": 0.667,
+      "engineer_speech_s": 0.52,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_GEORUS01_63_20230528_145804",
+      "lap_number": 43,
+      "transcription": "Gaz is backing me up I reckon. Not sure why.",
+      "segments": [
+        {
+          "start": 1.592,
+          "end": 1.965,
+          "hnr": 2.262,
+          "centroid": 1823.6,
+          "channel": "driver",
+          "duration_s": 0.373
+        },
+        {
+          "start": 5.419,
+          "end": 6.245,
+          "hnr": 7.363,
+          "centroid": 938.0,
+          "channel": "engineer",
+          "duration_s": 0.826
+        }
+      ],
+      "driver_speech_s": 0.373,
+      "engineer_speech_s": 0.826,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 0.826,
+        "voiced_s": 0.72,
+        "f0_mean": 147.9515,
+        "f0_std": 6.128,
+        "f0_range": 17.2339,
+        "voiced_fraction": 0.746,
+        "rms_mean": 0.0807,
+        "intensity_mean": 71.0697,
+        "intensity_std": 4.1096,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7333,
+        "shimmer": 9.0425,
+        "hnr": 6.8667,
+        "word_count": 7,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_GEORUS01_63_20230528_145847",
+      "lap_number": 44,
+      "transcription": "Starts to get a little bit of grain up.",
+      "segments": [
+        {
+          "start": 1.495,
+          "end": 4.868,
+          "hnr": 3.605,
+          "centroid": 1536.75,
+          "channel": "driver",
+          "duration_s": 3.373
+        }
+      ],
+      "driver_speech_s": 3.373,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 3.373,
+        "voiced_s": 3.24,
+        "f0_mean": 141.0922,
+        "f0_std": 47.7667,
+        "f0_range": 123.2592,
+        "voiced_fraction": 0.4173,
+        "rms_mean": 0.1082,
+        "intensity_mean": 69.4403,
+        "intensity_std": 7.3237,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4587,
+        "shimmer": 8.5542,
+        "hnr": 2.7479,
+        "word_count": 9,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_GEORUS01_63_20230528_150737",
+      "lap_number": 51,
+      "transcription": "Yeah, split in, turn three.",
+      "segments": [
+        {
+          "start": 2.176,
+          "end": 2.616,
+          "hnr": 4.229,
+          "centroid": 1377.6,
+          "channel": "driver",
+          "duration_s": 0.44
+        }
+      ],
+      "driver_speech_s": 0.44,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_GEORUS01_63_20230528_150913",
+      "lap_number": 51,
+      "transcription": "Yeah, it's raining more and more.",
+      "segments": [
+        {
+          "start": 2.084,
+          "end": 2.631,
+          "hnr": -2.189,
+          "centroid": 940.0,
+          "channel": "engineer",
+          "duration_s": 0.547
+        },
+        {
+          "start": 3.191,
+          "end": 3.857,
+          "hnr": 8.256,
+          "centroid": 1382.3,
+          "channel": "driver",
+          "duration_s": 0.666
+        }
+      ],
+      "driver_speech_s": 0.666,
+      "engineer_speech_s": 0.547,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_GEORUS01_63_20230528_152241",
+      "lap_number": 60,
+      "transcription": "George, all cool, we're all cool, you're in a good position and we're looking at the heavy wets, we are monitoring, keep talking to us, all cool. Just 6-1, extraordinarily wet, 3-6.",
+      "segments": [
+        {
+          "start": 3.161,
+          "end": 3.521,
+          "hnr": 9.142,
+          "centroid": 498.3,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 4.121,
+          "end": 4.521,
+          "hnr": 10.324,
+          "centroid": 457.5,
+          "channel": "engineer",
+          "duration_s": 0.4
+        },
+        {
+          "start": 4.855,
+          "end": 5.441,
+          "hnr": 10.575,
+          "centroid": 578.1,
+          "channel": "engineer",
+          "duration_s": 0.586
+        },
+        {
+          "start": 5.748,
+          "end": 6.228,
+          "hnr": 9.669,
+          "centroid": 525.1,
+          "channel": "engineer",
+          "duration_s": 0.48
+        },
+        {
+          "start": 10.015,
+          "end": 10.388,
+          "hnr": 0.87,
+          "centroid": 1886.1,
+          "channel": "driver",
+          "duration_s": 0.373
+        },
+        {
+          "start": 11.148,
+          "end": 11.615,
+          "hnr": 4.258,
+          "centroid": 1309.6,
+          "channel": "driver",
+          "duration_s": 0.467
+        },
+        {
+          "start": 12.535,
+          "end": 12.921,
+          "hnr": 4.657,
+          "centroid": 1509.3,
+          "channel": "driver",
+          "duration_s": 0.386
+        },
+        {
+          "start": 13.295,
+          "end": 13.681,
+          "hnr": 1.072,
+          "centroid": 2004.2,
+          "channel": "driver",
+          "duration_s": 0.386
+        }
+      ],
+      "driver_speech_s": 1.612,
+      "engineer_speech_s": 1.826,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.612,
+        "voiced_s": 1.507,
+        "f0_mean": 181.9149,
+        "f0_std": 13.5739,
+        "f0_range": 42.214,
+        "voiced_fraction": 0.376,
+        "rms_mean": 0.1278,
+        "intensity_mean": 74.2787,
+        "intensity_std": 4.941,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9284,
+        "shimmer": 11.6962,
+        "hnr": 2.5491,
+        "word_count": 15,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5603,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      },
+      "engineer_prosody": {
+        "duration_s": 1.826,
+        "voiced_s": 1.72,
+        "f0_mean": 145.8535,
+        "f0_std": 40.8926,
+        "f0_range": 47.5522,
+        "voiced_fraction": 0.7483,
+        "rms_mean": 0.0906,
+        "intensity_mean": 71.9146,
+        "intensity_std": 3.8503,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6966,
+        "shimmer": 11.7574,
+        "hnr": 8.686,
+        "word_count": 17,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4046,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_GEORUS01_63_20230528_152340",
+      "lap_number": 60,
+      "transcription": "So we have a five second time penalty for the rejoin. Yeah, understood. We couldn't see anything.",
+      "segments": [
+        {
+          "start": 2.483,
+          "end": 3.229,
+          "hnr": 9.485,
+          "centroid": 747.5,
+          "channel": "engineer",
+          "duration_s": 0.746
+        },
+        {
+          "start": 6.536,
+          "end": 7.069,
+          "hnr": 6.457,
+          "centroid": 1415.8,
+          "channel": "driver",
+          "duration_s": 0.533
+        },
+        {
+          "start": 7.083,
+          "end": 7.496,
+          "hnr": 0.6,
+          "centroid": 976.3,
+          "channel": "engineer",
+          "duration_s": 0.413
+        },
+        {
+          "start": 9.736,
+          "end": 10.536,
+          "hnr": 3.329,
+          "centroid": 1985.8,
+          "channel": "driver",
+          "duration_s": 0.8
+        }
+      ],
+      "driver_speech_s": 1.333,
+      "engineer_speech_s": 1.159,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.333,
+        "voiced_s": 1.213,
+        "f0_mean": 150.213,
+        "f0_std": 12.2576,
+        "f0_range": 35.7639,
+        "voiced_fraction": 0.4854,
+        "rms_mean": 0.1398,
+        "intensity_mean": 73.9867,
+        "intensity_std": 6.4987,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.1999,
+        "shimmer": 9.3042,
+        "hnr": 4.6141,
+        "word_count": 9,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6668,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 1.159,
+        "voiced_s": 1.053,
+        "f0_mean": 146.4351,
+        "f0_std": 6.8586,
+        "f0_range": 23.2131,
+        "voiced_fraction": 0.4944,
+        "rms_mean": 0.1057,
+        "intensity_mean": 71.8253,
+        "intensity_std": 5.911,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7742,
+        "shimmer": 13.2922,
+        "hnr": 6.0262,
+        "word_count": 8,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7688,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_GEORUS01_63_20230528_152823",
+      "lap_number": 63,
+      "transcription": "If a clerk gets close, could we potentially invert positions? And I don't go more than a five ahead of Lewis. If he didn't, obviously get Esteban. Don't need to answer, no obligation. This place is very good at five.",
+      "segments": [
+        {
+          "start": 3.521,
+          "end": 4.121,
+          "hnr": 3.942,
+          "centroid": 1064.5,
+          "channel": "engineer",
+          "duration_s": 0.6
+        },
+        {
+          "start": 4.268,
+          "end": 4.668,
+          "hnr": 3.445,
+          "centroid": 1647.6,
+          "channel": "driver",
+          "duration_s": 0.4
+        },
+        {
+          "start": 4.961,
+          "end": 5.361,
+          "hnr": 2.826,
+          "centroid": 1720.1,
+          "channel": "driver",
+          "duration_s": 0.4
+        },
+        {
+          "start": 7.388,
+          "end": 7.828,
+          "hnr": 8.811,
+          "centroid": 1306.5,
+          "channel": "driver",
+          "duration_s": 0.44
+        },
+        {
+          "start": 8.161,
+          "end": 8.708,
+          "hnr": 6.395,
+          "centroid": 1272.8,
+          "channel": "driver",
+          "duration_s": 0.547
+        },
+        {
+          "start": 11.055,
+          "end": 12.281,
+          "hnr": 7.146,
+          "centroid": 1587.4,
+          "channel": "driver",
+          "duration_s": 1.226
+        },
+        {
+          "start": 13.615,
+          "end": 14.095,
+          "hnr": 5.205,
+          "centroid": 1626.4,
+          "channel": "driver",
+          "duration_s": 0.48
+        },
+        {
+          "start": 14.521,
+          "end": 15.001,
+          "hnr": 8.794,
+          "centroid": 1183.4,
+          "channel": "engineer",
+          "duration_s": 0.48
+        },
+        {
+          "start": 15.041,
+          "end": 15.641,
+          "hnr": 5.454,
+          "centroid": 1349.5,
+          "channel": "driver",
+          "duration_s": 0.6
+        },
+        {
+          "start": 17.095,
+          "end": 19.335,
+          "hnr": 2.536,
+          "centroid": 1025.0,
+          "channel": "engineer",
+          "duration_s": 2.24
+        }
+      ],
+      "driver_speech_s": 4.093,
+      "engineer_speech_s": 3.32,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 4.093,
+        "voiced_s": 3.987,
+        "f0_mean": 156.7977,
+        "f0_std": 16.39,
+        "f0_range": 45.5722,
+        "voiced_fraction": 0.6667,
+        "rms_mean": 0.0851,
+        "intensity_mean": 70.5512,
+        "intensity_std": 5.0409,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.334,
+        "shimmer": 9.8124,
+        "hnr": 5.5031,
+        "word_count": 22,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6401,
+        "word_count_estimated": true,
+        "segments_spliced": 7
+      },
+      "engineer_prosody": {
+        "duration_s": 3.32,
+        "voiced_s": 3.227,
+        "f0_mean": 122.1832,
+        "f0_std": 35.1407,
+        "f0_range": 123.5992,
+        "voiced_fraction": 0.6374,
+        "rms_mean": 0.096,
+        "intensity_mean": 71.5321,
+        "intensity_std": 4.9617,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0645,
+        "shimmer": 11.2246,
+        "hnr": 3.6224,
+        "word_count": 18,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7901,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_GEORUS01_63_20230528_152913",
+      "lap_number": 63,
+      "transcription": "Their rain intensity is going to be reducing from here on.",
+      "segments": [
+        {
+          "start": 3.537,
+          "end": 4.057,
+          "hnr": 11.609,
+          "centroid": 542.7,
+          "channel": "engineer",
+          "duration_s": 0.52
+        },
+        {
+          "start": 4.537,
+          "end": 5.137,
+          "hnr": 7.601,
+          "centroid": 869.2,
+          "channel": "engineer",
+          "duration_s": 0.6
+        },
+        {
+          "start": 5.217,
+          "end": 5.631,
+          "hnr": 3.772,
+          "centroid": 1876.1,
+          "channel": "driver",
+          "duration_s": 0.414
+        }
+      ],
+      "driver_speech_s": 0.414,
+      "engineer_speech_s": 1.12,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.12,
+        "voiced_s": 1.027,
+        "f0_mean": 115.7925,
+        "f0_std": 19.3953,
+        "f0_range": 55.1068,
+        "voiced_fraction": 0.7674,
+        "rms_mean": 0.1726,
+        "intensity_mean": 76.2047,
+        "intensity_std": 5.8753,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6237,
+        "shimmer": 11.9925,
+        "hnr": 9.8814,
+        "word_count": 8,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_GEORUS01_63_20230528_153050",
+      "lap_number": 64,
+      "transcription": "Can I have a shot, Ocon? Or is Lewis capturing him?",
+      "segments": [
+        {
+          "start": 1.911,
+          "end": 2.564,
+          "hnr": 3.492,
+          "centroid": 1269.4,
+          "channel": "driver",
+          "duration_s": 0.653
+        },
+        {
+          "start": 3.817,
+          "end": 4.444,
+          "hnr": 3.424,
+          "centroid": 1448.4,
+          "channel": "driver",
+          "duration_s": 0.627
+        }
+      ],
+      "driver_speech_s": 1.28,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.28,
+        "voiced_s": 1.187,
+        "f0_mean": 154.9264,
+        "f0_std": 10.8849,
+        "f0_range": 28.6004,
+        "voiced_fraction": 0.5051,
+        "rms_mean": 0.1153,
+        "intensity_mean": 71.927,
+        "intensity_std": 6.4077,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4495,
+        "shimmer": 12.4766,
+        "hnr": 3.5598,
+        "word_count": 11,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4947,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_GEORUS01_63_20230528_153724",
+      "lap_number": 68,
+      "transcription": "I'm going to strike right off the left gearbox here.",
+      "segments": [
+        {
+          "start": 1.776,
+          "end": 2.749,
+          "hnr": 4.04,
+          "centroid": 1411.3,
+          "channel": "driver",
+          "duration_s": 0.973
+        }
+      ],
+      "driver_speech_s": 0.973,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 0.973,
+        "voiced_s": 0.787,
+        "f0_mean": 154.3126,
+        "f0_std": 7.1317,
+        "f0_range": 22.797,
+        "voiced_fraction": 0.4595,
+        "rms_mean": 0.1192,
+        "intensity_mean": 71.0486,
+        "intensity_std": 7.8129,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.3847,
+        "shimmer": 11.1667,
+        "hnr": 3.9496,
+        "word_count": 10,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_GEORUS01_63_20230528_154909",
+      "lap_number": 76,
+      "transcription": "The card is a fill right after that touch from you're trying to bring over, eh? Yeah, AFirm, you're doing a really good job. You've got three laps remaining.",
+      "segments": [
+        {
+          "start": 3.028,
+          "end": 3.815,
+          "hnr": 4.325,
+          "centroid": 1266.6,
+          "channel": "driver",
+          "duration_s": 0.787
+        },
+        {
+          "start": 3.841,
+          "end": 4.455,
+          "hnr": 8.251,
+          "centroid": 912.8,
+          "channel": "engineer",
+          "duration_s": 0.614
+        },
+        {
+          "start": 5.081,
+          "end": 6.028,
+          "hnr": 4.64,
+          "centroid": 1291.0,
+          "channel": "driver",
+          "duration_s": 0.947
+        },
+        {
+          "start": 7.481,
+          "end": 7.908,
+          "hnr": 11.95,
+          "centroid": 645.5,
+          "channel": "engineer",
+          "duration_s": 0.427
+        },
+        {
+          "start": 8.615,
+          "end": 8.975,
+          "hnr": 9.731,
+          "centroid": 739.4,
+          "channel": "engineer",
+          "duration_s": 0.36
+        }
+      ],
+      "driver_speech_s": 1.734,
+      "engineer_speech_s": 1.401,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.734,
+        "voiced_s": 1.64,
+        "f0_mean": 164.7035,
+        "f0_std": 12.8639,
+        "f0_range": 47.1945,
+        "voiced_fraction": 0.6,
+        "rms_mean": 0.1142,
+        "intensity_mean": 72.018,
+        "intensity_std": 6.6198,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6763,
+        "shimmer": 10.1771,
+        "hnr": 4.5926,
+        "word_count": 16,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.422,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 1.401,
+        "voiced_s": 1.307,
+        "f0_mean": 147.5865,
+        "f0_std": 39.4317,
+        "f0_range": 89.4459,
+        "voiced_fraction": 0.8807,
+        "rms_mean": 0.0706,
+        "intensity_mean": 69.0254,
+        "intensity_std": 4.6189,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6881,
+        "shimmer": 10.3696,
+        "hnr": 9.0946,
+        "word_count": 13,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7271,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    }
+  ]
+}

@@ -325,6 +325,29 @@ def main() -> None:
     print(f"segment-level 2-means on spectral centroid:")
     print(f"  {engineer_centre:.0f} Hz (engineer) / {driver_centre:.0f} Hz (driver)")
     print(f"separation ratio: {ratio:.2f}   decision boundary: {boundary:.0f} Hz")
+    # C30. A ratio of exactly 0.0 is not a weak split, it is a DEGENERATE one: `two_means`
+    # breaks out when a cluster empties and returns its seeds untouched, and
+    # `separation_ratio` returns 0.0 when either side holds fewer than two points. Both
+    # happen when every segment in a session lands on one side of the seeded boundary.
+    #
+    # The consequence used to be silent and severe. Every segment was labelled `engineer`,
+    # the session produced zero driver clips, and `12_score_clips` wrote nothing while
+    # reporting success — the corpus sweep recorded two weekends (2023 Monaco / Sainz and
+    # 2024 Australian / Norris) as "ok" when they had in fact produced no usable output at
+    # all. A pipeline that yields nothing must say so.
+    #
+    # Deliberately NOT fixed by re-seeding or by forcing a split at, say, the median. Both
+    # would manufacture a driver/engineer boundary out of a distribution that does not
+    # contain one, and every downstream number would then rest on invented speech. The
+    # honest outcome is that this session's radio cannot be separated by this method.
+    if ratio == 0.0 or driver_centre == SEED_DRIVER:
+        raise SystemExit(
+            f"separation degenerate for {args.race} / {args.driver}: one cluster is empty, so "
+            f"every segment would be labelled a single channel (centres "
+            f"{engineer_centre:.0f}/{driver_centre:.0f} Hz are the untouched seeds, ratio "
+            f"{ratio:.2f}). Refusing to emit a session whose speaker assignment is an "
+            f"artefact of the seeds rather than of the audio."
+        )
     if ratio < 1.0:
         print("  WARNING: ratio below 1.0 — the two clusters overlap more than they separate.")
         print("  Treat every assignment below as unreliable and prefer the multi-race fallback.")

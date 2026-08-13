@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { loadSession, SOURCE, API_BASE } from './api'
+import { loadSession, SOURCE, API_BASE, sessionKeyOf } from './api'
 import { QUADRANT, clockUTC, num } from './lib/format'
 import Panel from './components/Panel'
 import Playback from './components/Playback'
@@ -13,6 +13,10 @@ import ReplayBar from './components/ReplayBar'
 import StoryBar from './components/StoryBar'
 import { useReplay } from './lib/useReplay'
 
+// The demo target. Story Mode's beats are this session's clip ids, and part0-findings
+// picked it as the densest driver-weekend in the whole 2023+ range.
+const DEMO_SESSION = '2024_Hungarian_Grand_Prix__LANNOR01'
+
 export default function App() {
   const [data, setData] = useState({ status: 'loading' })
   const [selectedId, setSelectedId] = useState(null)
@@ -23,6 +27,10 @@ export default function App() {
   // session with the voice channel switched off is not.
   const [blind, setBlind] = useState(false)
   const [story, setStory] = useState(false)
+  // Which driver-weekend is on screen. The corpus holds several; the instrument shows one
+  // at a time, because a baseline is per-driver-per-session and mixing two of them would
+  // make every z-score meaningless.
+  const [sessionId, setSessionId] = useState(null)
 
   useEffect(() => {
     let cancelled = false
@@ -30,12 +38,20 @@ export default function App() {
       .then((result) => {
         if (cancelled) return
         setData({ status: 'ready', ...result })
-        // Open on the moment most worth listening to — rank 1 in the tower — rather
-        // than whichever clip happened to sort first. The product exists to route
-        // attention; landing on an arbitrary clip undercuts that on first paint.
-        const ranked = [...result.clips].sort(
-          (x, y) => Math.abs(y.fusion.arousal) - Math.abs(x.fusion.arousal)
-        )
+
+        // Open on the demo session when it is present, not on whichever fixture sorted
+        // first. Story Mode's beats are 2024 Hungarian clip ids, so landing anywhere else
+        // would hide the guided tour on first paint.
+        const keys = result.clips.map((c) => sessionKeyOf(c.identity))
+        const preferred = keys.find((k) => k === DEMO_SESSION) ?? keys[0] ?? null
+        setSessionId(preferred)
+
+        // Then the moment most worth listening to WITHIN that session — rank 1 in the
+        // tower. The product exists to route attention; landing on an arbitrary clip
+        // undercuts that.
+        const ranked = result.clips
+          .filter((c) => sessionKeyOf(c.identity) === preferred)
+          .sort((x, y) => Math.abs(y.fusion.arousal) - Math.abs(x.fusion.arousal))
         setSelectedId(ranked[0]?.identity?.clip_id ?? null)
       })
       .catch((error) => {
@@ -50,7 +66,37 @@ export default function App() {
     document.documentElement.dataset.demo = demo ? 'on' : 'off'
   }, [demo])
 
-  const clips = data.clips ?? []
+  // Every clip in the corpus, and the subset belonging to the session on screen. The
+  // panels below only ever see the subset: a per-driver baseline is meaningless across
+  // drivers, so showing Verstappen's clips under Norris's header would not merely look
+  // wrong, it would misrepresent every z-score on the page.
+  const allClips = data.clips ?? []
+  const clips = useMemo(
+    () => (sessionId ? allClips.filter((c) => sessionKeyOf(c.identity) === sessionId) : allClips),
+    [allClips, sessionId]
+  )
+
+  const sessionOptions = useMemo(() => {
+    const seen = new Map()
+    for (const clip of allClips) {
+      const key = sessionKeyOf(clip.identity)
+      if (!seen.has(key)) {
+        seen.set(key, {
+          key,
+          label: `${clip.identity.driver_acronym ?? clip.identity.driver_id} · ${clip.identity.grand_prix}`,
+          count: 0,
+        })
+      }
+      seen.get(key).count += 1
+    }
+    return [...seen.values()].sort((a, b) => b.count - a.count)
+  }, [allClips])
+
+  const session = useMemo(
+    () => (data.sessions ?? []).find((s) => s.key === sessionId)?.payload ?? null,
+    [data.sessions, sessionId]
+  )
+
   const selected = useMemo(
     () => clips.find((c) => c.identity.clip_id === selectedId) ?? clips[0] ?? null,
     [clips, selectedId]
@@ -59,7 +105,7 @@ export default function App() {
   // Summaries for the plots: prefer the session fixture, fall back to deriving them from
   // the clips so the scatter and tower still work when /session is unavailable.
   const summaries = useMemo(() => {
-    if (data.session?.clips?.length) return data.session.clips
+    if (session?.clips?.length) return session.clips
     return clips.map((c) => ({
       clip_id: c.identity.clip_id,
       message_timestamp_utc: c.identity.message_timestamp_utc,
@@ -69,14 +115,27 @@ export default function App() {
       valence: c.fusion.valence,
       confidence: c.fusion.confidence,
     }))
-  }, [data.session, clips])
+  }, [session, clips])
 
   const select = useCallback((id) => setSelectedId(id), [])
+
+  // Switching driver-weekend must move the selection with it. Leaving `selectedId`
+  // pointing into the previous session falls back to `clips[0]`, which silently shows a
+  // different clip than the tower highlights.
+  const chooseSession = useCallback((key) => {
+    setSessionId(key)
+    setStory(false)
+    setBlind(false)
+    const ranked = allClips
+      .filter((c) => sessionKeyOf(c.identity) === key)
+      .sort((x, y) => Math.abs(y.fusion.arousal) - Math.abs(x.fusion.arousal))
+    setSelectedId(ranked[0]?.identity?.clip_id ?? null)
+  }, [allClips])
 
   // Replay Mode (#11). It owns a clock and nothing else: every panel below keeps
   // rendering exactly what it already rendered, from a list that is now filtered to
   // "what had arrived by this instant".
-  const allLaps = data.session?.laps ?? []
+  const allLaps = session?.laps ?? []
   const replay = useReplay(allLaps, summaries, { onSelect: select })
   const visibleSummaries = replay.active ? replay.visibleClips : summaries
   const visibleLaps = replay.active ? replay.visibleLaps : allLaps
@@ -152,6 +211,9 @@ export default function App() {
         degradedFrom={data.degradedFrom}
         reason={data.reason}
         clipCount={clips.length}
+        sessions={sessionOptions}
+        sessionId={sessionId}
+        onChooseSession={chooseSession}
         demo={demo}
         onToggleDemo={() => setDemo((v) => !v)}
         blind={blind}
@@ -194,7 +256,7 @@ export default function App() {
           </div>
         ) : blind ? (
           <BlindPitWall
-            invisible={data.session?.invisible_to_pace}
+            invisible={session?.invisible_to_pace}
             onReveal={() => setBlind(false)}
           />
         ) : (
@@ -270,7 +332,7 @@ export default function App() {
             />
             {!blind && (
               <p className="caveat">
-                {data.session?.correlation?.caveat ??
+                {session?.correlation?.caveat ??
                   'No correlation has been computed. Co-occurrence only — never causation.'}
               </p>
             )}
@@ -335,7 +397,7 @@ function BlindPitWall({ invisible, onReveal }) {
 }
 
 function SessionBar({ identity, source, degradedFrom, reason, clipCount, demo, onToggleDemo,
-                     blind, onToggleBlind }) {
+                     blind, onToggleBlind, sessions = [], sessionId, onChooseSession }) {
   return (
     <header className="sessionbar">
       <div className="sessionbar__id">
@@ -352,6 +414,19 @@ function SessionBar({ identity, source, degradedFrom, reason, clipCount, demo, o
         <span className="muted">
           {identity.session_date} · {clipCount} driver clips scored
         </span>
+        {sessions.length > 1 && (
+          <label className="sessionpick">
+            <span className="sr-only">Driver-weekend</span>
+            {/* A native select on purpose. The product register's rule is earned
+                familiarity — a custom dropdown here would be a reinvented affordance for
+                a standard task, and this one has to work on a projector. */}
+            <select value={sessionId ?? ''} onChange={(e) => onChooseSession(e.target.value)}>
+              {sessions.map((s) => (
+                <option key={s.key} value={s.key}>{s.label} ({s.count})</option>
+              ))}
+            </select>
+          </label>
+        )}
       </div>
 
       <div className="sessionbar__right">

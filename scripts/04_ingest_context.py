@@ -198,14 +198,14 @@ def build(race_id: str, driver_id: str) -> None:
 
     print("  fetching context endpoints...")
     laps_raw = vj.openf1("laps", session_key=session_key, driver_number=driver_number)
-    stints = vj.openf1("stints", session_key=session_key, driver_number=driver_number)
-    pits = vj.openf1("pit", session_key=session_key, driver_number=driver_number)
-    weather = vj.openf1("weather", session_key=session_key)
-    intervals = vj.openf1("intervals", session_key=session_key, driver_number=driver_number)
-    positions = vj.openf1("position", session_key=session_key, driver_number=driver_number)
-    race_control = vj.openf1("race_control", session_key=session_key)
-    drivers = vj.openf1("drivers", session_key=session_key, driver_number=driver_number)
-    meetings = vj.openf1("meetings", meeting_key=meeting_key)
+    stints = vj.openf1("stints", optional=True, session_key=session_key, driver_number=driver_number)
+    pits = vj.openf1("pit", optional=True, session_key=session_key, driver_number=driver_number)
+    weather = vj.openf1("weather", optional=True, session_key=session_key)
+    intervals = vj.openf1("intervals", optional=True, session_key=session_key, driver_number=driver_number)
+    positions = vj.openf1("position", optional=True, session_key=session_key, driver_number=driver_number)
+    race_control = vj.openf1("race_control", optional=True, session_key=session_key)
+    drivers = vj.openf1("drivers", optional=True, session_key=session_key, driver_number=driver_number)
+    meetings = vj.openf1("meetings", optional=True, meeting_key=meeting_key)
 
     laps = [l for l in laps_raw if l.get("date_start")]
     laps.sort(key=lambda x: x["date_start"])
