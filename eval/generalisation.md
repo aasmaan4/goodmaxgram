@@ -10,9 +10,14 @@ The label-free answer to *"did you tune the weights to one race?"*
 | 2023 Miami Grand Prix / MAXVER01 | **no** | 10 | 49/68 | 72% |
 | 2023 Monaco Grand Prix / GEORUS01 | **no** | 10 | 63/70 | 90% |
 | 2023 United States Grand Prix / LANNOR01 | **no** | 14 | 90/98 | 92% |
+| 2024 Hungarian Grand Prix / GEORUS01 | **no** | 3 | 6/21 | 29% ‡ |
 | 2024 Hungarian Grand Prix / LANNOR01 | yes | 8 | 46/56 | 82% |
+| 2024 Hungarian Grand Prix / LEWHAM01 | **no** | 8 | 47/56 | 84% |
+| 2024 Hungarian Grand Prix / MAXVER01 | **no** | 10 | 61/70 | 87% |
 
-**Tuned weekend: 82%. Held-out weekends: 84%** across 4 weekend(s) and 39 clips.
+‡ Fewer than 4 clips: leave-one-out leaves fewer values than the robust baseline needs, so most features drop out and the row measures the sample size rather than the pipeline. Shown for completeness, excluded from the totals.
+
+**Tuned weekend: 82%. Held-out weekends: 84%** across 6 weekend(s) and 57 clips.
 
 The held-out rate is at or above the tuned one, which at this n says the thresholds are not finely tuned to the demo session rather than that the method is strong.
 

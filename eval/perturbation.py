@@ -607,8 +607,20 @@ def main() -> None:
         sys.exit(1)
 
 
+# The weights were tuned against one DRIVER-WEEKEND, not one race. Marking every 2024
+# Hungarian row as "tuned" counted Hamilton, Verstappen and Russell as tuned-on when the
+# thresholds have never seen them — it understated the held-out evidence by three sessions.
+TUNED_RACE, TUNED_DRIVER = "2024_Hungarian_Grand_Prix", "LANNOR01"
+
+# Below this many clips, leave-one-out leaves fewer than the 3 values
+# `robust_centre_scale` needs, so most features drop out and the row measures the sample
+# size rather than the pipeline. Shown, but kept out of the aggregate.
+MIN_CLIPS_FOR_RATE = 4
+
+
 def render_generalisation(rows: list[dict], args) -> str:
-    tuned = "2024_Hungarian_Grand_Prix"
+    def is_tuned(row):
+        return row["race"] == TUNED_RACE and row["driver"] == TUNED_DRIVER
     lines = [
         "# Generalisation across driver-weekends",
         "",
@@ -624,15 +636,27 @@ def render_generalisation(rows: list[dict], args) -> str:
         "|---|---|---|---|---|",
     ]
     for row in rows:
+        thin = row["clips"] < MIN_CLIPS_FOR_RATE
         rate = f"{100 * row['passed'] / row['total']:.0f}%" if row["total"] else "—"
+        if thin:
+            rate += " ‡"
         lines.append(
             f"| {row['race'].replace('_', ' ')} / {row['driver']} | "
-            f"{'yes' if row['race'] == tuned else '**no**'} | {row['clips']} | "
+            f"{'yes' if is_tuned(row) else '**no**'} | {row['clips']} | "
             f"{row['passed']}/{row['total']} | {rate} |"
         )
 
-    held = [r for r in rows if r["race"] != tuned and r["total"]]
-    tuned_rows = [r for r in rows if r["race"] == tuned and r["total"]]
+    scored = [r for r in rows if r["total"] and r["clips"] >= MIN_CLIPS_FOR_RATE]
+    held = [r for r in scored if not is_tuned(r)]
+    tuned_rows = [r for r in scored if is_tuned(r)]
+    thin_rows = [r for r in rows if r["clips"] < MIN_CLIPS_FOR_RATE]
+    if thin_rows:
+        lines += [
+            "",
+            "‡ Fewer than 4 clips: leave-one-out leaves fewer values than the robust "
+            "baseline needs, so most features drop out and the row measures the sample size "
+            "rather than the pipeline. Shown for completeness, excluded from the totals.",
+        ]
     if held and tuned_rows:
         t = 100 * sum(r["passed"] for r in tuned_rows) / sum(r["total"] for r in tuned_rows)
         h = 100 * sum(r["passed"] for r in held) / sum(r["total"] for r in held)
