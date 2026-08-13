@@ -114,7 +114,16 @@
     "tyre_age": 11,
     "stint_number": 3,
     "active_flag": "GREEN",
-    "race_control_nearby": [],
+    "race_control_nearby": [
+      {
+        "offset_s": -28.6,
+        "category": "Flag",
+        "flag": "BLUE",
+        "scope": "Driver",
+        "sector": null,
+        "message": "WAVED BLUE FLAG FOR CAR 20 (MAG) TIMED AT 16:20:03"
+      }
+    ],
     "track_temp": 44.2,
     "air_temp": 29.0,
     "rainfall": false,
@@ -143,7 +152,7 @@
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T18:13:20+00:00",
+    "computed_at": "2026-08-13T18:21:15+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 0.96,

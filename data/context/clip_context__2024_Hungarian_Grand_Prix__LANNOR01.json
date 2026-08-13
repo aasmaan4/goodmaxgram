@@ -25,6 +25,7 @@
       "transcription": "Launch feedback: You were on target, initial throttle was good, and a reminder to leave a gap to the car ahead.",
       "transcription_chars": 111,
       "is_compilation": false,
+      "race_control_nearby": null,
       "context": null
     },
     {
@@ -37,6 +38,7 @@
       "transcription": "Just worth a check, but my throttle pedal potentially seems a little bit lighter than what I think it should be. It might just be me, but please double check, it would be lovely. Copy, we'll check.",
       "transcription_chars": 197,
       "is_compilation": false,
+      "race_control_nearby": null,
       "context": null
     },
     {
@@ -49,6 +51,7 @@
       "transcription": "Yeah, just confirming something's definitely not right with the throttle. It's not how it should be.",
       "transcription_chars": 100,
       "is_compilation": false,
+      "race_control_nearby": null,
       "context": null
     },
     {
@@ -61,6 +64,14 @@
       "transcription": "Max has to give the position. We're on it.",
       "transcription_chars": 42,
       "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": 17.6,
+        "category": "Drs",
+        "flag": null,
+        "scope": null,
+        "sector": null,
+        "message": "DRS ENABLED"
+      },
       "context": {
         "lap_number": 1,
         "date_start": "2024-07-21T13:02:58.550000+00:00",
@@ -70,6 +81,9 @@
           30.754,
           23.631
         ],
+        "i1_speed": 274,
+        "i2_speed": 238,
+        "st_speed": 242,
         "is_pit_out_lap": false,
         "pit_duration": null,
         "compound": "MEDIUM",
@@ -87,6 +101,8 @@
         "gap_to_leader": 0.436,
         "under_pressure": true,
         "samples": 342,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
         "brake_variance": 43.0451,
         "throttle_variance": 43.0221,
         "brake_applications": 14,
@@ -108,6 +124,14 @@
       "transcription": "Yeah, he committed to the outside, so he knew he would run off. You can't do that.",
       "transcription_chars": 82,
       "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": -9.6,
+        "category": "Other",
+        "flag": null,
+        "scope": null,
+        "sector": null,
+        "message": "TURN 1 INCIDENT INVOLVING CAR 1 (VER) NOTED - LEAVING THE TRACK AND GAINING AN ADVANTAGE"
+      },
       "context": {
         "lap_number": 2,
         "date_start": "2024-07-21T13:04:28.361000+00:00",
@@ -117,6 +141,9 @@
           30.38,
           23.769
         ],
+        "i1_speed": 272,
+        "i2_speed": 235,
+        "st_speed": 291,
         "is_pit_out_lap": false,
         "pit_duration": null,
         "compound": "MEDIUM",
@@ -134,6 +161,8 @@
         "gap_to_leader": 2.643,
         "under_pressure": false,
         "samples": 316,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
         "brake_variance": 41.5269,
         "throttle_variance": 43.3605,
         "brake_applications": 10,
@@ -155,6 +184,7 @@
       "transcription": "We've informed Rose Control Bugger the regulation they should give the petition back or face a more severe penalty. Yeah, he was only ahead because he brakes made since he committed to the exit.",
       "transcription_chars": 194,
       "is_compilation": false,
+      "race_control_nearby": null,
       "context": {
         "lap_number": 3,
         "date_start": "2024-07-21T13:05:52.604000+00:00",
@@ -164,6 +194,9 @@
           30.495,
           23.67
         ],
+        "i1_speed": 270,
+        "i2_speed": 234,
+        "st_speed": 288,
         "is_pit_out_lap": false,
         "pit_duration": null,
         "compound": "MEDIUM",
@@ -181,6 +214,8 @@
         "gap_to_leader": 2.845,
         "under_pressure": false,
         "samples": 311,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
         "brake_variance": 42.1798,
         "throttle_variance": 43.7366,
         "brake_applications": 10,
@@ -202,6 +237,7 @@
       "transcription": "Hernando just managed to pace a little bit in turn eleven and rear slips turn seven.",
       "transcription_chars": 84,
       "is_compilation": false,
+      "race_control_nearby": null,
       "context": {
         "lap_number": 9,
         "date_start": "2024-07-21T13:14:16.525000+00:00",
@@ -211,6 +247,9 @@
           30.14,
           23.833
         ],
+        "i1_speed": 277,
+        "i2_speed": 235,
+        "st_speed": null,
         "is_pit_out_lap": false,
         "pit_duration": null,
         "compound": "MEDIUM",
@@ -228,6 +267,8 @@
         "gap_to_leader": 2.666,
         "under_pressure": false,
         "samples": 314,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
         "brake_variance": 40.9691,
         "throttle_variance": 43.2119,
         "brake_applications": 11,
@@ -249,6 +290,7 @@
       "transcription": "And we believe our race is with Verstappen. Continue to open a gap. This is good. It's now 2.9.",
       "transcription_chars": 95,
       "is_compilation": false,
+      "race_control_nearby": null,
       "context": {
         "lap_number": 14,
         "date_start": "2024-07-21T13:21:17.897000+00:00",
@@ -258,6 +300,9 @@
           30.1,
           24.013
         ],
+        "i1_speed": null,
+        "i2_speed": 240,
+        "st_speed": 287,
         "is_pit_out_lap": false,
         "pit_duration": null,
         "compound": "MEDIUM",
@@ -275,6 +320,8 @@
         "gap_to_leader": 3.724,
         "under_pressure": false,
         "samples": 319,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
         "brake_variance": 43.3464,
         "throttle_variance": 43.472,
         "brake_applications": 11,
@@ -296,6 +343,7 @@
       "transcription": "And then, though, both safeguard windows are open for plan A, please confirm.",
       "transcription_chars": 77,
       "is_compilation": false,
+      "race_control_nearby": null,
       "context": {
         "lap_number": 16,
         "date_start": "2024-07-21T13:24:06.611000+00:00",
@@ -305,6 +353,9 @@
           30.153,
           23.876
         ],
+        "i1_speed": 279,
+        "i2_speed": 238,
+        "st_speed": null,
         "is_pit_out_lap": false,
         "pit_duration": null,
         "compound": "MEDIUM",
@@ -322,6 +373,8 @@
         "gap_to_leader": 3.443,
         "under_pressure": false,
         "samples": 307,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
         "brake_variance": 43.3482,
         "throttle_variance": 43.6684,
         "brake_applications": 12,
@@ -343,6 +396,7 @@
       "transcription": "100% pace, please. 100% pace.",
       "transcription_chars": 29,
       "is_compilation": false,
+      "race_control_nearby": null,
       "context": {
         "lap_number": 17,
         "date_start": "2024-07-21T13:25:31.072000+00:00",
@@ -352,6 +406,9 @@
           30.116,
           26.064
         ],
+        "i1_speed": 275,
+        "i2_speed": 237,
+        "st_speed": 287,
         "is_pit_out_lap": false,
         "pit_duration": 21.8,
         "compound": "MEDIUM",
@@ -369,6 +426,8 @@
         "gap_to_leader": 3.502,
         "under_pressure": false,
         "samples": 317,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
         "brake_variance": 43.437,
         "throttle_variance": 42.5564,
         "brake_applications": 14,
@@ -390,6 +449,7 @@
       "transcription": "This is outlap two or three, stint two. We are not trying to undercut. Snowden and Men Hamilton over the start finish line are behind.",
       "transcription_chars": 134,
       "is_compilation": false,
+      "race_control_nearby": null,
       "context": {
         "lap_number": 18,
         "date_start": "2024-07-21T13:26:57.360000+00:00",
@@ -399,6 +459,9 @@
           29.961,
           23.268
         ],
+        "i1_speed": 269,
+        "i2_speed": 234,
+        "st_speed": null,
         "is_pit_out_lap": true,
         "pit_duration": null,
         "compound": "HARD",
@@ -416,6 +479,8 @@
         "gap_to_leader": 3.527,
         "under_pressure": false,
         "samples": 382,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
         "brake_variance": 41.7668,
         "throttle_variance": 39.7873,
         "brake_applications": 13,
@@ -437,6 +502,7 @@
       "transcription": "Hard tires have shown high decks, so we'll have to manage them.",
       "transcription_chars": 63,
       "is_compilation": false,
+      "race_control_nearby": null,
       "context": {
         "lap_number": 18,
         "date_start": "2024-07-21T13:26:57.360000+00:00",
@@ -446,6 +512,9 @@
           29.961,
           23.268
         ],
+        "i1_speed": 269,
+        "i2_speed": 234,
+        "st_speed": null,
         "is_pit_out_lap": true,
         "pit_duration": null,
         "compound": "HARD",
@@ -463,6 +532,8 @@
         "gap_to_leader": 3.527,
         "under_pressure": false,
         "samples": 382,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
         "brake_variance": 41.7668,
         "throttle_variance": 39.7873,
         "brake_applications": 13,
@@ -484,6 +555,7 @@
       "transcription": "Okay, Lando, for Stappen and Seins, we need to manage the pace a little bit more on turn four. Hamilton is a car behind 2.2.",
       "transcription_chars": 124,
       "is_compilation": false,
+      "race_control_nearby": null,
       "context": {
         "lap_number": 22,
         "date_start": "2024-07-21T13:32:50.130000+00:00",
@@ -493,6 +565,9 @@
           29.898,
           23.495
         ],
+        "i1_speed": null,
+        "i2_speed": 236,
+        "st_speed": 290,
         "is_pit_out_lap": false,
         "pit_duration": null,
         "compound": "HARD",
@@ -510,6 +585,8 @@
         "gap_to_leader": 9.718,
         "under_pressure": true,
         "samples": 316,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
         "brake_variance": 41.7374,
         "throttle_variance": 43.4732,
         "brake_applications": 12,
@@ -531,6 +608,7 @@
       "transcription": "Suggest blue b7, blue b7. What you did in turn 5 was good. Same now in turn 13.",
       "transcription_chars": 79,
       "is_compilation": false,
+      "race_control_nearby": null,
       "context": {
         "lap_number": 29,
         "date_start": "2024-07-21T13:42:32.232000+00:00",
@@ -540,6 +618,9 @@
           29.464,
           23.408
         ],
+        "i1_speed": null,
+        "i2_speed": 243,
+        "st_speed": null,
         "is_pit_out_lap": false,
         "pit_duration": null,
         "compound": "HARD",
@@ -557,6 +638,8 @@
         "gap_to_leader": 3.871,
         "under_pressure": false,
         "samples": 301,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
         "brake_variance": 41.5986,
         "throttle_variance": 43.1727,
         "brake_applications": 12,
@@ -578,6 +661,7 @@
       "transcription": "Atlanta is 1.3, okay to raise the papaya car, but still the mid-forties.",
       "transcription_chars": 72,
       "is_compilation": false,
+      "race_control_nearby": null,
       "context": {
         "lap_number": 39,
         "date_start": "2024-07-21T13:56:29.968000+00:00",
@@ -587,6 +671,9 @@
           30.038,
           23.781
         ],
+        "i1_speed": 277,
+        "i2_speed": 241,
+        "st_speed": 291,
         "is_pit_out_lap": false,
         "pit_duration": null,
         "compound": "HARD",
@@ -604,6 +691,8 @@
         "gap_to_leader": 1.356,
         "under_pressure": false,
         "samples": 309,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
         "brake_variance": 43.4405,
         "throttle_variance": 42.3921,
         "brake_applications": 12,
@@ -625,6 +714,7 @@
       "transcription": "And Lambert is 1.3. Okay to raise the propy car, but still the mid 40s.",
       "transcription_chars": 71,
       "is_compilation": false,
+      "race_control_nearby": null,
       "context": {
         "lap_number": 39,
         "date_start": "2024-07-21T13:56:29.968000+00:00",
@@ -634,6 +724,9 @@
           30.038,
           23.781
         ],
+        "i1_speed": 277,
+        "i2_speed": 241,
+        "st_speed": 291,
         "is_pit_out_lap": false,
         "pit_duration": null,
         "compound": "HARD",
@@ -651,6 +744,8 @@
         "gap_to_leader": 1.356,
         "under_pressure": false,
         "samples": 309,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
         "brake_variance": 43.4405,
         "throttle_variance": 42.3921,
         "brake_applications": 12,
@@ -672,6 +767,7 @@
       "transcription": "So, Lando, gap to Hamilton is 28.5. We think it's a bit early at the moment. We'd still like to do target minus five at whatever pace we can get.",
       "transcription_chars": 145,
       "is_compilation": false,
+      "race_control_nearby": null,
       "context": {
         "lap_number": 43,
         "date_start": "2024-07-21T14:02:06.343000+00:00",
@@ -681,6 +777,9 @@
           29.997,
           23.857
         ],
+        "i1_speed": 281,
+        "i2_speed": 239,
+        "st_speed": null,
         "is_pit_out_lap": false,
         "pit_duration": null,
         "compound": "HARD",
@@ -698,6 +797,8 @@
         "gap_to_leader": 1.791,
         "under_pressure": false,
         "samples": 315,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
         "brake_variance": 41.9913,
         "throttle_variance": 42.2393,
         "brake_applications": 11,
@@ -719,6 +820,7 @@
       "transcription": "Orlando Opportunity, Turn Two, Breaking Point is Good, Less Peak.",
       "transcription_chars": 65,
       "is_compilation": false,
+      "race_control_nearby": null,
       "context": {
         "lap_number": 45,
         "date_start": "2024-07-21T14:04:54.928000+00:00",
@@ -728,6 +830,9 @@
           29.89,
           26.1
         ],
+        "i1_speed": 280,
+        "i2_speed": 243,
+        "st_speed": null,
         "is_pit_out_lap": false,
         "pit_duration": 21.2,
         "compound": "HARD",
@@ -745,6 +850,8 @@
         "gap_to_leader": 2.051,
         "under_pressure": false,
         "samples": 303,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
         "brake_variance": 44.0813,
         "throttle_variance": 42.4023,
         "brake_applications": 12,
@@ -766,6 +873,7 @@
       "transcription": "Okay, Lando, Oscar has just pitted. He will likely come out just behind you. We'd like to re-establish the order at your convenience.",
       "transcription_chars": 133,
       "is_compilation": false,
+      "race_control_nearby": null,
       "context": {
         "lap_number": 48,
         "date_start": "2024-07-21T14:09:23.343000+00:00",
@@ -775,6 +883,9 @@
           29.261,
           23.248
         ],
+        "i1_speed": 281,
+        "i2_speed": 240,
+        "st_speed": 302,
         "is_pit_out_lap": false,
         "pit_duration": null,
         "compound": "MEDIUM",
@@ -792,6 +903,8 @@
         "gap_to_leader": 8.955,
         "under_pressure": false,
         "samples": 314,
+        "drs_open_fraction": 0.0955,
+        "drs_eligible": true,
         "brake_variance": 42.8317,
         "throttle_variance": 43.4978,
         "brake_applications": 10,
@@ -813,6 +926,14 @@
       "transcription": "Lando, still 21 laps after this one. You do have the current fastest lap. Look after the tyres.",
       "transcription_chars": 95,
       "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": -3.2,
+        "category": "Flag",
+        "flag": "BLUE",
+        "scope": "Driver",
+        "sector": null,
+        "message": "WAVED BLUE FLAG FOR CAR 77 (BOT) TIMED AT 16:11:38"
+      },
       "context": {
         "lap_number": 49,
         "date_start": "2024-07-21T14:10:45.425000+00:00",
@@ -822,6 +943,9 @@
           29.223,
           23.13
         ],
+        "i1_speed": null,
+        "i2_speed": 243,
+        "st_speed": 290,
         "is_pit_out_lap": false,
         "pit_duration": null,
         "compound": "MEDIUM",
@@ -839,6 +963,8 @@
         "gap_to_leader": 6.774,
         "under_pressure": false,
         "samples": 324,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
         "brake_variance": 43.6518,
         "throttle_variance": 42.9595,
         "brake_applications": 11,
@@ -860,6 +986,14 @@
       "transcription": "And land low radio check please. Yes, slowly clear. Okay, save the tyres in turn 4 and turn 11 then please.",
       "transcription_chars": 107,
       "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": 28.9,
+        "category": "Flag",
+        "flag": "BLUE",
+        "scope": "Driver",
+        "sector": null,
+        "message": "WAVED BLUE FLAG FOR CAR 2 (SAR) TIMED AT 16:17:09"
+      },
       "context": {
         "lap_number": 53,
         "date_start": "2024-07-21T14:16:13.652000+00:00",
@@ -869,6 +1003,9 @@
           29.12,
           23.222
         ],
+        "i1_speed": 281,
+        "i2_speed": 244,
+        "st_speed": null,
         "is_pit_out_lap": false,
         "pit_duration": null,
         "compound": "MEDIUM",
@@ -886,6 +1023,8 @@
         "gap_to_leader": 0.0,
         "under_pressure": true,
         "samples": 296,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
         "brake_variance": 42.0659,
         "throttle_variance": 42.7424,
         "brake_applications": 11,
@@ -907,6 +1046,14 @@
       "transcription": "We need you to save more ties, please, and we do want to let Oscar through. We should have boxed him first and fully, huh? Doesn't matter. I mean, it does. For me, maybe.",
       "transcription_chars": 170,
       "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": -28.6,
+        "category": "Flag",
+        "flag": "BLUE",
+        "scope": "Driver",
+        "sector": null,
+        "message": "WAVED BLUE FLAG FOR CAR 20 (MAG) TIMED AT 16:20:03"
+      },
       "context": {
         "lap_number": 56,
         "date_start": "2024-07-21T14:20:19.504000+00:00",
@@ -916,6 +1063,9 @@
           29.208,
           23.525
         ],
+        "i1_speed": 282,
+        "i2_speed": 245,
+        "st_speed": 306,
         "is_pit_out_lap": false,
         "pit_duration": null,
         "compound": "MEDIUM",
@@ -933,6 +1083,8 @@
         "gap_to_leader": 0.0,
         "under_pressure": true,
         "samples": 315,
+        "drs_open_fraction": 0.0984,
+        "drs_eligible": true,
         "brake_variance": 43.347,
         "throttle_variance": 43.4744,
         "brake_applications": 12,
@@ -954,6 +1106,14 @@
       "transcription": "Orlando, we still think you're using the tyres too much. Turn 4, turn 11, and the rear's exit. Turn 6, turn 9. Oscar's 3.5. I know you'll do the right thing.",
       "transcription_chars": 157,
       "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": 1.9,
+        "category": "Flag",
+        "flag": "BLUE",
+        "scope": "Driver",
+        "sector": null,
+        "message": "WAVED BLUE FLAG FOR CAR 2 (SAR) TIMED AT 16:22:45"
+      },
       "context": {
         "lap_number": 57,
         "date_start": "2024-07-21T14:21:41.715000+00:00",
@@ -963,6 +1123,9 @@
           29.201,
           23.132
         ],
+        "i1_speed": 284,
+        "i2_speed": 245,
+        "st_speed": 291,
         "is_pit_out_lap": false,
         "pit_duration": null,
         "compound": "MEDIUM",
@@ -980,6 +1143,8 @@
         "gap_to_leader": 0.0,
         "under_pressure": true,
         "samples": 315,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
         "brake_variance": 41.9913,
         "throttle_variance": 42.6632,
         "brake_applications": 12,
@@ -1001,6 +1166,14 @@
       "transcription": "And Lando, Hiroshi is stressed about the tire energies.",
       "transcription_chars": 55,
       "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": 6.2,
+        "category": "Flag",
+        "flag": "BLUE",
+        "scope": "Driver",
+        "sector": null,
+        "message": "WAVED BLUE FLAG FOR CAR 2 (SAR) TIMED AT 16:24:30"
+      },
       "context": {
         "lap_number": 58,
         "date_start": "2024-07-21T14:23:03.857000+00:00",
@@ -1010,6 +1183,9 @@
           29.008,
           23.275
         ],
+        "i1_speed": 282,
+        "i2_speed": 246,
+        "st_speed": null,
         "is_pit_out_lap": false,
         "pit_duration": null,
         "compound": "MEDIUM",
@@ -1027,6 +1203,8 @@
         "gap_to_leader": 0.0,
         "under_pressure": true,
         "samples": 302,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
         "brake_variance": 43.2053,
         "throttle_variance": 43.3998,
         "brake_applications": 11,
@@ -1048,6 +1226,14 @@
       "transcription": "Turn four, turn eleven. It's gonna get boring.",
       "transcription_chars": 46,
       "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": -17.2,
+        "category": "Flag",
+        "flag": "BLUE",
+        "scope": "Driver",
+        "sector": null,
+        "message": "WAVED BLUE FLAG FOR CAR 27 (HUL) TIMED AT 16:25:14"
+      },
       "context": {
         "lap_number": 59,
         "date_start": "2024-07-21T14:24:25.939000+00:00",
@@ -1057,6 +1243,9 @@
           29.282,
           23.339
         ],
+        "i1_speed": 283,
+        "i2_speed": 244,
+        "st_speed": null,
         "is_pit_out_lap": false,
         "pit_duration": null,
         "compound": "MEDIUM",
@@ -1074,6 +1263,8 @@
         "gap_to_leader": 0.0,
         "under_pressure": true,
         "samples": 311,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
         "brake_variance": 42.7786,
         "throttle_variance": 43.3165,
         "brake_applications": 11,
@@ -1095,6 +1286,14 @@
       "transcription": "Okay, Lando, 10 laps to go. We think both cars are using their tyres too much. Just remember every single Sunday morning meeting we have.",
       "transcription_chars": 137,
       "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": -22.0,
+        "category": "Flag",
+        "flag": "BLUE",
+        "scope": "Driver",
+        "sector": null,
+        "message": "WAVED BLUE FLAG FOR CAR 20 (MAG) TIMED AT 16:27:20"
+      },
       "context": {
         "lap_number": 61,
         "date_start": "2024-07-21T14:27:09.860000+00:00",
@@ -1104,6 +1303,9 @@
           28.978,
           23.298
         ],
+        "i1_speed": 283,
+        "i2_speed": 245,
+        "st_speed": null,
         "is_pit_out_lap": false,
         "pit_duration": null,
         "compound": "MEDIUM",
@@ -1121,6 +1323,8 @@
         "gap_to_leader": 0.0,
         "under_pressure": true,
         "samples": 307,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
         "brake_variance": 42.5727,
         "throttle_variance": 43.5417,
         "brake_applications": 12,
@@ -1142,6 +1346,14 @@
       "transcription": "Yeah, tell him to catch up then, please.",
       "transcription_chars": 40,
       "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": 26.5,
+        "category": "Flag",
+        "flag": "BLUE",
+        "scope": "Driver",
+        "sector": null,
+        "message": "WAVED BLUE FLAG FOR CAR 24 (ZHO) TIMED AT 16:28:43"
+      },
       "context": {
         "lap_number": 61,
         "date_start": "2024-07-21T14:27:09.860000+00:00",
@@ -1151,6 +1363,9 @@
           28.978,
           23.298
         ],
+        "i1_speed": 283,
+        "i2_speed": 245,
+        "st_speed": null,
         "is_pit_out_lap": false,
         "pit_duration": null,
         "compound": "MEDIUM",
@@ -1168,6 +1383,8 @@
         "gap_to_leader": 0.0,
         "under_pressure": true,
         "samples": 307,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
         "brake_variance": 42.5727,
         "throttle_variance": 43.5417,
         "brake_applications": 12,
@@ -1189,6 +1406,14 @@
       "transcription": "Lando, he can't catch you up. You've proved your point, and it really doesn't matter. He's on much bigger ties. My pressure, he's still it. I mean, I would have tried to run the cut anyway. If I didn't, I would have gone long. Mate, we did the stop sequence in this order for the good of the team. Every junk ticket is going to happen. Okay, I'm trying to protect you, mate. I promise, I'm trying to protect you.",
       "transcription_chars": 412,
       "is_compilation": true,
+      "race_control_nearby": {
+        "offset_s": -2.8,
+        "category": "Flag",
+        "flag": "BLUE",
+        "scope": "Driver",
+        "sector": null,
+        "message": "WAVED BLUE FLAG FOR CAR 23 (ALB) TIMED AT 16:31:34"
+      },
       "context": {
         "lap_number": 64,
         "date_start": "2024-07-21T14:31:16.275000+00:00",
@@ -1198,6 +1423,9 @@
           29.142,
           23.389
         ],
+        "i1_speed": 281,
+        "i2_speed": 246,
+        "st_speed": 293,
         "is_pit_out_lap": false,
         "pit_duration": null,
         "compound": "MEDIUM",
@@ -1215,6 +1443,8 @@
         "gap_to_leader": 0.0,
         "under_pressure": true,
         "samples": 299,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
         "brake_variance": 42.3444,
         "throttle_variance": 42.6011,
         "brake_applications": 11,
@@ -1236,6 +1466,14 @@
       "transcription": "There are five laps to go. The way to win a championship is not by yourself, it's with the team. You're going to need Oscar, and you're going to need the team.",
       "transcription_chars": 159,
       "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": -15.5,
+        "category": "Flag",
+        "flag": "BLUE",
+        "scope": "Driver",
+        "sector": null,
+        "message": "WAVED BLUE FLAG FOR CAR 31 (OCO) TIMED AT 16:34:39"
+      },
       "context": {
         "lap_number": 66,
         "date_start": "2024-07-21T14:34:01.175000+00:00",
@@ -1245,6 +1483,9 @@
           29.301,
           23.462
         ],
+        "i1_speed": 278,
+        "i2_speed": 246,
+        "st_speed": null,
         "is_pit_out_lap": false,
         "pit_duration": null,
         "compound": "MEDIUM",
@@ -1262,6 +1503,8 @@
         "gap_to_leader": 0.0,
         "under_pressure": true,
         "samples": 324,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
         "brake_variance": 40.9402,
         "throttle_variance": 42.5827,
         "brake_applications": 12,
@@ -1283,6 +1526,7 @@
       "transcription": "Since there's your safety car now, it's going to make this very awkward. Please do it now.",
       "transcription_chars": 90,
       "is_compilation": false,
+      "race_control_nearby": null,
       "context": {
         "lap_number": 67,
         "date_start": "2024-07-21T14:35:23.823000+00:00",
@@ -1292,6 +1536,9 @@
           29.797,
           25.808
         ],
+        "i1_speed": 276,
+        "i2_speed": 242,
+        "st_speed": 290,
         "is_pit_out_lap": false,
         "pit_duration": null,
         "compound": "MEDIUM",
@@ -1309,6 +1556,8 @@
         "gap_to_leader": 0.0,
         "under_pressure": true,
         "samples": 326,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
         "brake_variance": 42.4744,
         "throttle_variance": 41.7616,
         "brake_applications": 11,
@@ -1330,6 +1579,7 @@
       "transcription": "Yeah, you don't need to say anything.",
       "transcription_chars": 37,
       "is_compilation": false,
+      "race_control_nearby": null,
       "context": {
         "lap_number": 68,
         "date_start": "2024-07-21T14:36:49.442000+00:00",
@@ -1339,6 +1589,9 @@
           29.562,
           23.419
         ],
+        "i1_speed": 281,
+        "i2_speed": 246,
+        "st_speed": 187,
         "is_pit_out_lap": false,
         "pit_duration": null,
         "compound": "MEDIUM",
@@ -1356,6 +1609,8 @@
         "gap_to_leader": 0.0,
         "under_pressure": true,
         "samples": 315,
+        "drs_open_fraction": 0.0317,
+        "drs_eligible": true,
         "brake_variance": 41.9913,
         "throttle_variance": 40.3603,
         "brake_applications": 10,
@@ -1377,6 +1632,7 @@
       "transcription": "Well done, good one, two, good load of points. Congrats, T. Well deserved. As we said this morning, mate, many more opportunities.",
       "transcription_chars": 130,
       "is_compilation": false,
+      "race_control_nearby": null,
       "context": {
         "lap_number": 70,
         "date_start": "2024-07-21T14:39:39.184000+00:00",
@@ -1386,6 +1642,9 @@
           29.8,
           24.14
         ],
+        "i1_speed": null,
+        "i2_speed": 244,
+        "st_speed": 295,
         "is_pit_out_lap": false,
         "pit_duration": null,
         "compound": "MEDIUM",
@@ -1403,6 +1662,8 @@
         "gap_to_leader": 1.065,
         "under_pressure": false,
         "samples": 915,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
         "brake_variance": 36.0308,
         "throttle_variance": 35.5925,
         "brake_applications": 16,

@@ -160,9 +160,19 @@ def weights_hash() -> str:
     return hashlib.sha256(payload.encode()).hexdigest()[:12]
 
 
-def context_block(lap: dict | None) -> dict:
-    """Only the fields the frozen schema names. Extra OpenF1 columns stay out."""
+def context_block(lap: dict | None, clip_ctx: dict | None = None) -> dict:
+    """Only the fields the frozen schema names. Extra OpenF1 columns stay out.
+
+    `race_control_nearby` has been in the schema since 1.0.0 and has shipped empty in every
+    fixture. It is filled here from the clip's own timestamp rather than the lap's, because
+    a lap is 84 seconds and a radio call is a moment inside it: pairing on time answers
+    "why now", pairing on lap only answers "why this lap". The offset is signed, so a reader
+    can tell whether race control logged the incident BEFORE the driver spoke — which is the
+    ordering that makes the message a plausible trigger — or after, which is a different
+    story. Populating an existing array field keeps this additive against the frozen schema.
+    """
     lap = lap or {}
+    nearby = (clip_ctx or {}).get("race_control_nearby")
     return {
         "lap_duration": lap.get("lap_duration"),
         "lap_delta": lap.get("lap_delta"),
@@ -173,7 +183,7 @@ def context_block(lap: dict | None) -> dict:
         "tyre_age": lap.get("tyre_age"),
         "stint_number": lap.get("stint_number"),
         "active_flag": lap.get("active_flag"),
-        "race_control_nearby": lap.get("race_control_nearby") or [],
+        "race_control_nearby": ([nearby] if nearby else lap.get("race_control_nearby") or []),
         "track_temp": lap.get("track_temp"),
         "air_temp": lap.get("air_temp"),
         "rainfall": lap.get("rainfall"),
@@ -324,7 +334,7 @@ def main() -> None:
             }],
             "text_sentiment": {"score": None, "model_name": "not-run"},
             "fusion": fused,
-            "context": context_block(lap),
+            "context": context_block(lap, ctx),
             "flags": flags,
             "meta": {
                 "schema_version": SCHEMA_VERSION,

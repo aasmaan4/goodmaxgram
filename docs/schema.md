@@ -117,7 +117,7 @@ All from OpenF1, all pre-cached. This block is what makes the correlation defens
 | `tyre_age` | int \| null | `stints` (derived from `tyre_age_at_start` + lap offset) |
 | `stint_number` | int \| null | `stints` |
 | `active_flag` | string \| null | `race_control` — `GREEN` / `YELLOW` / `SC` / `VSC` / `RED` |
-| `race_control_nearby` | array | `race_control` messages within ±2 laps |
+| `race_control_nearby` | array | `race_control` messages within **±30s of the clip timestamp**, each `{offset_s, category, flag, scope, sector, message}`. `offset_s` is signed: negative means race control logged it *before* the driver spoke. Pairs on time rather than on lap, because a lap is ~84s and a radio call is a moment inside it |
 | `track_temp` | float \| null | `weather` |
 | `air_temp` | float \| null | `weather` |
 | `rainfall` | bool \| null | `weather` |
