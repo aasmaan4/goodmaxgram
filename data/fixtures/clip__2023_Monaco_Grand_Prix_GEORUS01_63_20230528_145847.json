@@ -140,7 +140,8 @@
     "low_snr": false,
     "baseline_unstable": false,
     "insufficient_speech": false,
-    "confounded": false
+    "confounded": false,
+    "speaker_suspect": false
   },
   "meta": {
     "schema_version": "1.0.0",
@@ -153,7 +154,7 @@
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T22:56:49+00:00",
+    "computed_at": "2026-08-13T23:29:35+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 3.373,

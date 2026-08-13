@@ -1398,3 +1398,37 @@
 @media (max-width: 700px) {
   .samevoice__pair { grid-template-columns: 1fr; }
 }
+
+/* --- garage: every driver in this race ------------------------------------ */
+
+.garage__list { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-1); }
+
+.garage__row {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 3rem 1fr 5.5rem;
+  align-items: center;
+  gap: var(--s-3);
+  padding: var(--s-2);
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: var(--radius);
+  cursor: pointer;
+  text-align: left;
+  transition: background var(--d-fast) var(--ease-out-expo),
+    border-color var(--d-fast) var(--ease-out-expo);
+}
+
+.garage__row:hover { background: var(--surface-2); }
+.garage__row.is-selected { background: var(--surface-2); border-color: var(--papaya); }
+.garage__row:focus-visible { outline: 2px solid var(--papaya); outline-offset: 2px; }
+
+.garage__driver { font-size: var(--t-sm); font-weight: 700; color: var(--ink); }
+
+.garage__strip { display: flex; gap: 2px; align-items: stretch; min-height: 18px; }
+.garage__cell { flex: 1 1 0; min-width: 3px; max-width: 22px; border-radius: 1px; }
+
+.garage__count { font-size: var(--t-3xs); color: var(--ink-2); text-align: right; }
+.garage__count strong { color: var(--ink); font-size: var(--t-sm); }
+
+.garage__note { margin: var(--s-3) 0 0; font-size: var(--t-3xs); line-height: 1.7; max-width: 74ch; }

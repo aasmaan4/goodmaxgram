@@ -113,6 +113,13 @@ reported those as successes and shipped session fixtures with `clips=0`. Forcing
 by re-seeding or cutting at the median would have manufactured a boundary the audio does
 not contain, so they fail loudly instead.
 
+**The separation is the biggest open problem, and it is worse than "pitch is a weak
+discriminator".** See **C33**: the assigned driver channel is bimodal in every session with
+enough clips, which means a second voice is getting through. 13 of 68 clips now carry
+`flags.speaker_suspect`. Until that is resolved by ear, treat every per-driver baseline as
+provisional regardless of what `baseline_unstable` says — that flag counts clips, and C33 is
+about whether the clips are the right person.
+
 **Honest weakness in the separation itself:** pitch does *not* separate the driver and
 engineer populations (141.0 vs 142.6 Hz). HNR does (2.62 vs 7.15) and is an independent
 check, since it is not used for the assignment. But final validation of speaker
@@ -210,6 +217,7 @@ video, the pitch, and any Vercel account setting changes.
 | **C30** | **Speaker separation can degenerate silently, and used to report success.** `two_means` breaks out when a cluster empties and returns its seeds untouched, so the tell is exact: centres equal to the seeds (1240/2380 Hz) and `separation_ratio == 0.00`. Every segment then labels `engineer`, the session yields 0 driver clips, and `12_score_clips` wrote a `clips=0` session fixture while the sweep logged "ok". Now a hard stop. **Do not fix by re-seeding or splitting at the median** — that manufactures a boundary the audio does not contain. |
 | **C31** | **`12_score_clips.py --no-ser` drops the SER channel entirely; it does not reuse a cached one.** The docstring said "reuse cached SER" and it cost a set of fixtures that silently lost their largest term (weight 0.35), moving STRESSED and FATIGUED to UNCERTAIN. Never produce fixtures with it. |
 | **C32** | **Praat's `Get mean (points)` returns `nan` on an empty pitch tier**, and f-string interpolation turns that into the literal `nan + (0.3) * (self - nan)`, which Praat rejects as an unknown variable. It killed a whole cross-session run on one unvoiced clip. Probe the mean before building the formula, and treat the manipulation as **inapplicable** rather than as a failed prediction — an untested row must not be summed into an agreement rate. |
+| **C33** | **The "driver" channel is bimodal in every session — the separation is letting a second voice through.** A single speaker's pitch varies continuously; the assigned driver channel instead splits into two clumps with a clean gap holding **36–68% of the whole f0 range** in 7 of 7 sessions with enough clips. Verstappen at Hungarian: `[101, 128, 144, 156 \| 198, 203, 204, 205, 208, 219]` — more than an octave, with a hole in the middle. f0 is an **independent** check (the clustering uses spectral centroid and never sees pitch), and it disagrees with the assignment. Consequence: the baseline median can land in the wrong mode, which is how that session produced a z of **-11.9**. Clips in the minority cluster now carry `flags.speaker_suspect` (13 of 68). **Flagged, not dropped** — choosing a mode would be assuming which one is the driver, and only a human ear can settle it. |
 | — | Praat emits large **negative dB** for silent frames, not `inf`. Gate to 60 dB below peak. |
 | — | Pin **wavesurfer.js** to **v7** explicitly (already pinned in `frontend/package.json`; the v6 regions API differs a lot and agents mix them). |
 | — | Whisper **hallucinates on static**. VAD-gate, `condition_on_previous_text=False`, threshold `no_speech_prob`, cap output length vs duration. |

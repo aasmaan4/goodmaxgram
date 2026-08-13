@@ -53,6 +53,12 @@ export const FLAG_COPY = {
     short: 'Transcript suspect',
     why: 'ASR output implausible for this duration',
   },
+  // C33. The loudest flag in the set, because it undermines the segment itself rather
+  // than qualifying the reading taken from it.
+  speaker_suspect: {
+    short: 'Speaker suspect',
+    why: 'pitch sits in the minority cluster of this driver — the segment may not be them',
+  },
 }
 
 export const FEATURE_COPY = {

@@ -33,6 +33,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import math
 import pathlib
 import sys
 import time
@@ -69,6 +70,57 @@ FEATURE_SOURCE = {
     "pause_ratio": "pause_ratio_timeline",
     "articulation_rate": "articulation_rate",  # None at segment level; drops out
 }
+
+
+# C33. One gap holding this much of a session's whole f0 range means the "driver" channel
+# holds two pitch populations rather than one speaker's variation.
+BIMODAL_GAP_SHARE = 0.35
+
+
+def speaker_suspect_f0(values: list[float | None]) -> set[int]:
+    """Indices whose f0 sits in the MINORITY pitch cluster of this driver's own session.
+
+    C33, and it is the most serious open problem in the pipeline.
+
+    A single speaker's pitch varies continuously. Across every session with enough clips,
+    the assigned driver channel instead splits into two clumps separated by a clean gap
+    holding 36-68% of the entire range — Verstappen at Hungarian runs
+    [101, 128, 144, 156 | 198, 203, 204, 205, 208, 219]. That is not one person under
+    varying load; 101 to 219 Hz is more than an octave, and real within-speaker variation
+    does not leave a hole in the middle.
+
+    So the separation is letting a second voice through. This is exactly the C23 situation
+    again: f0 is an INDEPENDENT check on the assignment, because the clustering runs on
+    spectral centroid and never sees pitch — and the independent check disagrees.
+
+    Why it matters rather than being a curiosity: the baseline is a median over this
+    population, so when the minority cluster is large the median lands in the wrong mode
+    and every z in the session is measured from the wrong centre. Verstappen's Hungarian
+    median is 202.6 Hz while four of his ten clips sit between 101 and 156, which is how
+    that session produced a z of -11.9.
+
+    Flagged, not dropped. Dropping the minority cluster would be assuming which mode is the
+    driver, and this method cannot tell — that needs a human ear (see HANDOVER §4). The
+    honest move is to mark the affected clips and let every consumer decide.
+    """
+    usable = sorted((v, i) for i, v in enumerate(values) if v is not None and math.isfinite(v))
+    if len(usable) < 4:
+        return set()
+    lo, hi = usable[0][0], usable[-1][0]
+    spread = hi - lo
+    if spread <= 0:
+        return set()
+
+    widest, cut = 0.0, None
+    for (a, _), (b, _) in zip(usable, usable[1:]):
+        if b - a > widest:
+            widest, cut = b - a, (a + b) / 2
+    if cut is None or widest / spread < BIMODAL_GAP_SHARE:
+        return set()
+
+    below = [i for v, i in usable if v < cut]
+    above = [i for v, i in usable if v >= cut]
+    return set(below if len(below) <= len(above) else above)
 
 
 def parse_utc(value: str):
@@ -270,6 +322,12 @@ def main() -> None:
                             for r in driver_records) if v is not None]
     valence_baseline = float(np.median(valences)) if valences else None
 
+    # C33: which clips sit in the minority pitch cluster of this driver's own session.
+    suspect = speaker_suspect_f0(populations.get("f0_mean", []))
+    if suspect:
+        print(f"  C33: {len(suspect)}/{len(driver_records)} clips sit in the minority f0 "
+              f"cluster — driver channel likely contaminated, flagged not dropped")
+
     fixtures = []
     for index, record in enumerate(driver_records):
         clip_id = record["clip_id"]
@@ -289,6 +347,9 @@ def main() -> None:
             "baseline_unstable": len(driver_records) < fusion.MIN_BASELINE_N,
             "insufficient_speech": bool(prosody.get("insufficient_speech", False)),
             "confounded": is_confounded(lap),
+            # Additive. True when this clip's pitch sits in the minority mode of its own
+            # driver's session, which is evidence the segment may not be the driver at all.
+            "speaker_suspect": index in suspect,
         }
 
         fused = fusion.fuse(

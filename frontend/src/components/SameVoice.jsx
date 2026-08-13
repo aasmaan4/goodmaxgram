@@ -24,6 +24,10 @@ export function findPair(clips) {
   const usable = clips
     .filter((c) => c.prosody?.f0_mean?.raw != null && c.prosody?.f0_mean?.z != null)
     .filter((c) => c.fusion.label !== 'UNCERTAIN')
+    // C33: never demonstrate the baseline on a clip whose segment may not be the driver.
+    // The whole argument is "this is the same person's normal", so a contaminated segment
+    // would be showcasing the pipeline's worst open bug as if it were its best feature.
+    .filter((c) => !c.flags?.speaker_suspect)
 
   let best = null
   for (let i = 0; i < usable.length; i++) {

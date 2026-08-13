@@ -12,6 +12,7 @@ import ContextStrip from './components/ContextStrip'
 import TrackMap from './components/TrackMap'
 import Brief from './components/Brief'
 import SameVoice from './components/SameVoice'
+import Garage from './components/Garage'
 import ReplayBar from './components/ReplayBar'
 import StoryBar from './components/StoryBar'
 import { useReplay } from './lib/useReplay'
@@ -348,6 +349,17 @@ export default function App() {
                   'No correlation has been computed. Co-occurrence only — never causation.'}
               </p>
             )}
+          </Panel>
+        </div>
+
+        <div className="span-12">
+          <Panel title="Every driver in this race" meta="routing attention between people, not moments">
+            <Garage
+              clips={allClips}
+              activeKey={sessionId}
+              onChoose={chooseSession}
+              sessionKeyOf={sessionKeyOf}
+            />
           </Panel>
         </div>
 

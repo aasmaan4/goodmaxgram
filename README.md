@@ -113,6 +113,15 @@ Verstappen (n=10), 2023 Monaco / Russell (n=10) — and their fixtures no longer
 `baseline_unstable`. The demo session itself still does: 2024 Hungarian has n=8, and leave-one-out
 scores each clip against 7.
 
+**The speaker separation is letting a second voice through, and we found it by checking.** In
+every session with enough clips, the pitch of the assigned "driver" channel splits into two
+clusters with a clean gap holding 36–68% of the range — Verstappen at Hungarian runs 101 to
+219 Hz with a hole in the middle, which is not one person. Pitch is an independent check here,
+because the separation clusters on spectral centroid and never sees it. 13 of 68 clips carry
+`speaker_suspect` as a result, and the interface shows the flag rather than hiding it — including
+on a clip in the guided tour. They are flagged, not dropped: choosing which cluster is the driver
+would be assuming the answer, and that needs a human ear.
+
 Two of the seven weekends we swept produced **no usable output at all** and are excluded rather
 than patched: the speaker separation degenerated into a single cluster there, and forcing a split
 would have invented driver speech. `scripts/13_sweep.py` reports them as failures.

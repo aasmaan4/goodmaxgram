@@ -57,6 +57,15 @@ TARGETS = [
     ("2024_Australian_Grand_Prix", "LANNOR01"),  # 22 — same driver again
     ("2023_Miami_Grand_Prix", "MAXVER01"),       # 22
     ("2023_Mexico_City_Grand_Prix", "OSCPIA01"), # 22
+
+    # The demo weekend's other talkers. Same session, same laps, same weather, same
+    # circuit — which is what makes a cross-driver comparison mean something. Every other
+    # pair in this list differs by event as well as by driver, so a difference between
+    # them could always be the race rather than the person. These five cannot.
+    ("2024_Hungarian_Grand_Prix", "LEWHAM01"),   # 14
+    ("2024_Hungarian_Grand_Prix", "MAXVER01"),   # 13
+    ("2024_Hungarian_Grand_Prix", "GEORUS01"),   # 12
+    ("2024_Hungarian_Grand_Prix", "OSCPIA01"),   # 10
 ]
 
 STAGES = [
