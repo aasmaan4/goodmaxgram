@@ -142,4 +142,3 @@ Every interactive element ships default / hover / focus-visible / active / disab
 ## Z-index scale
 
 `base 0 · raised 10 · sticky 100 · overlay 200 · modal 300 · toast 400 · tooltip 500`
-
