@@ -23,4 +23,3 @@ duckdb==1.5.5          # reads the HF parquet remotely, column-pruned — no 2.5
 fastapi==0.115.6
 uvicorn[standard]==0.34.0
 # python-multipart   <- add when /analyze accepts a real upload (issue #6)
-
