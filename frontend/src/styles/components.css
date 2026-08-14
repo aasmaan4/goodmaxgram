@@ -1896,6 +1896,13 @@
   font-size: var(--t-3xs);
 }
 
+/* Shares the document's measure so the strip lines up with the rail and the prose. */
+.methodstrip {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--s-4) var(--s-4) 0;
+}
+
 .method {
   max-width: 1200px;
   margin: 0 auto;

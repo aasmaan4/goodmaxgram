@@ -53,11 +53,17 @@ export default function Methodology({ clips = [] }) {
         <p className="methodbar__sub muted">
           How the reading is produced, and what it is not evidence of
         </p>
-        {/* Same component, same fixture as the dashboard strip. The "What has been
-            tested" section below expands every one of these; this is the summary a
-            reader lands on rather than scrolls to. */}
-        <Evidence compact />
       </header>
+
+      {/* Same component, same fixture as the dashboard strip. The "What has been tested"
+          section below expands every one of these; this is the summary a reader lands on
+          rather than scrolls to. Below the sticky bar and not inside it: the bar is a
+          fixed two-row grid, so the strip auto-placed into a third row in the back
+          button's column, stacked its tiles vertically and made the sticky header half
+          the viewport tall. It only has to be first, not permanent. */}
+      <div className="methodstrip">
+        <Evidence compact />
+      </div>
 
       <div className="method">
         <nav className="method__rail" aria-label="Sections">
