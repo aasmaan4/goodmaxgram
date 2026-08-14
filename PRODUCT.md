@@ -94,4 +94,3 @@ approximation. The UI's job is to make that exactness visible.
 - Full keyboard operation. Visible focus rings, never `outline: none`.
 - `prefers-reduced-motion` honoured on every animation — and this design has a lot of them.
 - The waveform is not the only route to the content: transcript text is always present.
-
