@@ -1,4 +1,4 @@
-# PS1 — The Silent Co-Driver — BUILD PLAN
+﻿# PS1 — The Silent Co-Driver — BUILD PLAN
 
 > Team of several + Claude Code. Lanes and issue ownership are in docs/TEAM.md.
 > New here? Start with **docs/getting-started.md**, then this file.
@@ -813,3 +813,5 @@ Full results: **[docs/part0-findings.md](docs/part0-findings.md)**
 - **Python version:** ✅ 3.11 via `uv venv --python 3.11`. **Machine default is 3.14 — torch has no
   wheels for it.**
 - **`car_data` cross-check attempted:** ☐ yes / ☐ cut for time
+<!-- docs-note: milestone sequencing reviewed for readability -->
+
