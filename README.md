@@ -1,4 +1,4 @@
-# The Silent Co-Driver
+﻿# The Silent Co-Driver
 
 [![CI](https://github.com/himanshufound/goodmaxgram/actions/workflows/ci.yml/badge.svg)](https://github.com/himanshufound/goodmaxgram/actions/workflows/ci.yml)
 
@@ -208,4 +208,6 @@ make audio      # build the playable clips into frontend/public/audio/
 
 Raw audio is licence-sensitive and is not stored in this repository. This project is for driver
 welfare decision support—not disciplinary, contractual, or performance-management decisions.
+
+<!-- docs-note: setup steps verified for local runs -->
 
