@@ -39,7 +39,10 @@ Russell and Piastri — switchable from the session picker. The demo follows the
    uncertainty stay visible rather than being polished away.
 
 `R` runs Replay Mode, which plays the session in accelerated time; `D` scales the interface up
-for a projector.
+for a projector. **Methodology** in the header opens `#/methodology` — the fusion formula, the
+weight table, the refusal thresholds and every eval result, in the app rather than in a Markdown
+file. Its numbers are extracted from `backend/fusion.py` and `eval/*.md` at build time, so it
+cannot drift from the model the way a doc does.
 
 The demo is precomputed and bundled, so it remains reliable without a live inference call or a
 rate-limited motorsport API.
@@ -100,7 +103,8 @@ Two rules keep it honest, and both are tested rather than asserted:
 
 ## Built for a skeptical judge
 
-- **Validated without hand labels.** There are no hand labels, so no accuracy figure is quoted.
+- **Validated without hand labels.** There are no hand labels on this corpus, so no accuracy
+  figure is quoted *for this product*.
   Instead the pipeline is put through **known-answer tests**: audio is manipulated in ways whose
   correct effect is known in advance, and the output must move as predicted. Raise the speaker's
   pitch and `f0_mean` must rise; flatten their intonation and `f0_std` must fall; halve the gain
@@ -115,6 +119,18 @@ Two rules keep it honest, and both are tested rather than asserted:
   again**: the speech floor had been set against white noise, which scores exactly zero, so
   any floor passed. Against aperiodic low-frequency energy — an open mic on a car — **21 of
   89 clips came back confidently labelled**. Fixed, with no real clip lost (C34).
+- **The tone model, scored against ground truth — on somebody else's corpus.** The
+  dimensional SER model carries the heaviest single term on arousal (0.35) and almost all of
+  valence (0.85), and had never been checked here against anything. It can be checked on
+  **CREMA-D** — 91 actors reading fixed sentences with an intended emotion — because that
+  corpus is labelled and ours is not. Over 360 clips: **73.7% arousal accuracy, 0.862 AUC**
+  (`make ser`, [the report](eval/ser.md)). **This is the only accuracy number in the project
+  and it is not about race radio.** An actor performing a category is not a driver talking
+  about a front-left through a compressed channel; the number answers *"is this pretrained
+  model any good at emotion recognition in general"*, and nothing more. The report also finds
+  the model's valence **zero point is shifted** — it ranks happy above unhappy (0.729 AUC) far
+  better than it puts either on the right side of neutral (60.6% UAR) — which is the term
+  `quadrant()` splits on.
 - **Our own ASR, measured rather than asserted.** **33.6% WER over 157 clips and 2,703
   reference words** (`make wer`, [the report](eval/asr.md)), with **zero** degenerate
   outputs — the failure where a short radio clip decodes as one phrase repeated to the
@@ -148,7 +164,14 @@ Two rules keep it honest, and both are tested rather than asserted:
 
 ## What we won't claim
 
-There are **no hand labels yet**, so this project reports **no accuracy percentage**.
+There are **no hand labels yet**, so this project reports **no accuracy percentage for itself**.
+
+The one accuracy number anywhere in this repo belongs to the *pretrained SER model*, measured on
+*acted studio speech* (CREMA-D, [eval/ser.md](eval/ser.md)). It says that model does emotion
+recognition competently in general. It does not say this instrument reads race radio correctly,
+and the two must not be run together in a sentence. Every place the number appears — the report,
+the README, the in-app methodology page — carries that distinction next to it rather than below
+it.
 
 The corpus is **47 driver-attributable clips across 5 driver-weekends**. Three of those weekends
 now clear the project's own baseline threshold — 2023 United States / Norris (n=14), 2023 Miami /
@@ -240,6 +263,7 @@ make test       # fusion and correlation tests
 make validate   # frozen payload-schema validation
 make perturb    # known-answer validation — writes eval/report.md
 make wer        # ASR agreement against the dataset transcripts — writes eval/asr.md
+make ser        # the SER model against CREMA-D labels — writes eval/ser.md
 make channels   # are the two speaker channels actually two speakers?
 make audio      # build the playable clips into frontend/public/audio/
 ```

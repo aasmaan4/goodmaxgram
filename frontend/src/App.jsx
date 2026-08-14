@@ -17,7 +17,9 @@ import Garage from './components/Garage'
 import ReplayBar from './components/ReplayBar'
 import StoryBar from './components/StoryBar'
 import SessionPicker, { Headshot } from './components/SessionPicker'
+import Methodology from './components/Methodology'
 import { teamColor } from './lib/f1'
+import { useHashRoute, go, ROUTE } from './lib/route'
 import { useReplay } from './lib/useReplay'
 
 // The demo target. Story Mode's beats are this session's clip ids, and part0-findings
@@ -38,6 +40,7 @@ export default function App() {
   // at a time, because a baseline is per-driver-per-session and mixing two of them would
   // make every z-score meaningless.
   const [sessionId, setSessionId] = useState(null)
+  const route = useHashRoute()
 
   useEffect(() => {
     let cancelled = false
@@ -176,6 +179,10 @@ export default function App() {
   useEffect(() => {
     const onKey = (event) => {
       if (event.target.matches?.('input, textarea, select')) return
+      // The dashboard's single-letter shortcuts must not fire while the reader is on the
+      // methodology page — pressing B there would silently arm Blind mode on a screen
+      // that is not showing.
+      if (route === ROUTE.METHODOLOGY) return
       if (event.key === 'd' && !event.metaKey && !event.ctrlKey) {
         setDemo((value) => !value)
         return
@@ -209,7 +216,14 @@ export default function App() {
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
-  }, [summaries, selectedId, select])
+  }, [summaries, selectedId, select, route])
+
+  // The methodology route reads the SAME clips the dashboard is rendering, which is the
+  // whole point of it being a route rather than a doc: its corpus counts cannot disagree
+  // with the instrument next door. Placed before the loading gate so it paints straight
+  // away — none of its model card depends on fixtures, and the corpus section says so
+  // when they have not arrived.
+  if (route === ROUTE.METHODOLOGY) return <Methodology clips={allClips} />
 
   if (data.status === 'loading') return <LoadingShell />
   if (data.status === 'error') return <ErrorShell message={data.message} />
@@ -509,6 +523,12 @@ function SessionBar({ identity, source, degradedFrom, reason, clipCount, demo, o
                 onClick={onToggleDemo} aria-pressed={demo}>
           Demo mode <kbd>D</kbd>
         </button>
+        {/* Not a mode toggle, so it does not get a toggle's affordance — it navigates,
+            and it sits last because it leads away from the instrument. */}
+        <a className="demobtn demobtn--link" href="#/methodology"
+           onClick={(event) => { event.preventDefault(); go(ROUTE.METHODOLOGY) }}>
+          Methodology
+        </a>
       </div>
 
       {degradedFrom && (
@@ -542,7 +562,12 @@ function Attribution() {
       <p>
         Decision support for driver welfare, not performance management. This is a triage tool,
         not an emotion classifier — it routes attention and shows its reasoning. No accuracy
-        figure is quoted because the hand-labelled validation set does not exist yet.
+        figure is quoted <em>for this product</em>, because the hand-labelled validation set
+        does not exist yet. The SER model itself has been scored against a labelled public
+        corpus of acted speech, which is a different claim and is stated as one:{' '}
+        <a href="#/methodology" onClick={(event) => { event.preventDefault(); go(ROUTE.METHODOLOGY) }}>
+          how this works, and what it is not evidence of
+        </a>.
       </p>
     </footer>
   )

@@ -110,4 +110,17 @@ export async function loadSession() {
   return fromBundle()
 }
 
+/**
+ * The model card the methodology route renders.
+ *
+ * Bundled only, never fetched from the backend, and that is deliberate rather than an
+ * omission: it is extracted at BUILD time from backend/fusion.py and the generated
+ * reports in eval/ by frontend/scripts/sync-fixtures.mjs. So the page shows the weights
+ * and thresholds of the code that produced the fixtures beside it, and cannot drift from
+ * them the way a hand-written doc does.
+ */
+export async function loadMethodology() {
+  return fetchJson('/fixtures/methodology.json')
+}
+
 export const API_BASE = BASE

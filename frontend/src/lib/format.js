@@ -70,6 +70,28 @@ export const FEATURE_COPY = {
   rms_mean: 'Loudness',
   jitter: 'Jitter',
   shimmer: 'Shimmer',
+  hnr: 'Harmonics-to-noise',
+}
+
+/**
+ * Why each feature carries the sign it carries. Read by the methodology route beside the
+ * live weight, so a reader can check the direction against the number rather than take
+ * either on faith.
+ *
+ * These are claims from the prosody and voice-quality literature, restated in
+ * docs/schema.md. They are the reason a weight is negative, never a description of what
+ * the model learned — nothing here was fitted.
+ */
+export const FEATURE_DIRECTION = {
+  ser_arousal: 'the dimensional model’s own activation reading',
+  f0_mean: 'stress raises pitch',
+  f0_std: 'stress widens intonation; flat speech reads depleted',
+  articulation_rate: 'stress speeds speech up, fatigue slows it',
+  pause_ratio: 'gappy speech reads as fatigue — the one negative term on arousal',
+  rms_mean: 'louder under load, quieter when depleted',
+  jitter: 'cycle-to-cycle pitch instability rises under strain',
+  shimmer: 'cycle-to-cycle amplitude instability rises under strain',
+  hnr: 'a strained voice is less periodic, so this falls — hence negative',
 }
 
 export const COMPOUND = {

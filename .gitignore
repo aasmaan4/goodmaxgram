@@ -50,6 +50,11 @@ fastf1_cache/
 # OS
 .DS_Store
 
+# CREMA-D benchmark audio, downloaded on demand by eval/ser.py. Public and ODbL, but
+# ~360 wavs of someone else's corpus does not belong in this repo's history. The report
+# it produces (eval/ser.md) IS committed — that is the artefact.
+data/crema_d/
+
 # Audio is licence-sensitive and large; each labeller downloads their own.
 data/clips/
 data/labels/*.local.json

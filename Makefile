@@ -6,7 +6,7 @@
 
 PY := .venv/bin/python
 
-.PHONY: help setup verify survey join mock validate clean-cache serve warm score eval test perturb generalise sweep audio publish channels wer priors
+.PHONY: help setup verify survey join mock validate clean-cache serve warm score eval test perturb generalise sweep audio publish channels wer priors ser
 
 help:
 	@echo "make setup     create .venv on Python 3.11 and install requirements.txt"
@@ -16,6 +16,7 @@ help:
 	@echo "make score     re-score driver clips into data/fixtures/ (loads the SER model)"
 	@echo "make publish   re-derive the comms block into the fixtures (no models, seconds)"
 	@echo "make eval      agreement + confusion matrix + ablation table"
+	@echo "make ser       score the SER model against CREMA-D — the only accuracy number"
 	@echo "make channels  cross-channel independence — C33 evidence + the rms_mean null"
 	@echo "make wer       our own ASR against the dataset transcripts (loads Whisper)"
 	@echo "make priors    re-measure the corpus-wide spread floor (no models)"
@@ -77,6 +78,12 @@ publish:
 
 eval:
 	$(PY) eval/run_eval.py
+
+# The one accuracy figure in the repo, and it is about the MODEL on acted studio speech,
+# not about this product on race radio. Loads the SER model and downloads ~360 CREMA-D
+# clips into data/crema_d/ (cached, gitignored). Writes eval/ser.md.
+ser:
+	$(PY) eval/ser.py
 
 # Label-free, and it answers two questions at once: whether the two speaker channels
 # behave like two people (C33), and whether rms_mean is reading the broadcast mix.
