@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { loadMethodology } from '../api'
 import { FEATURE_COPY, FEATURE_DIRECTION, QUADRANT, FLAG_COPY } from '../lib/format'
 import { go, ROUTE } from '../lib/route'
+import Evidence from './Evidence'
 
 /**
  * The methodology route — the instrument's spec sheet.
@@ -52,6 +53,10 @@ export default function Methodology({ clips = [] }) {
         <p className="methodbar__sub muted">
           How the reading is produced, and what it is not evidence of
         </p>
+        {/* Same component, same fixture as the dashboard strip. The "What has been
+            tested" section below expands every one of these; this is the summary a
+            reader lands on rather than scrolls to. */}
+        <Evidence compact />
       </header>
 
       <div className="method">

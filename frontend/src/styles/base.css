@@ -101,6 +101,15 @@ button {
   position: relative;
 }
 
+/* The panel a Story beat is arguing from. It does not move, recolour its contents, or
+   change any number — it only says "this is the thing the caption is about", because the
+   tour scrolls here and the viewer needs to know where to look. Left as a persistent ring
+   rather than a flash: over a compressed screenshare a 1.2s pulse is frames, not a cue. */
+.panel.is-cited {
+  border-color: var(--papaya);
+  box-shadow: 0 0 0 2px oklch(0.76 0.19 62 / 0.28);
+}
+
 .panel__head {
   display: flex;
   align-items: center;

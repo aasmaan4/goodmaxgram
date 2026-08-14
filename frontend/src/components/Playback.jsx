@@ -29,7 +29,7 @@ function loadAudioIndex() {
   return indexPromise
 }
 
-export default function Playback({ clipId, waveform, segments, separationRatio }) {
+export default function Playback({ clipId, waveform, segments, separationRatio, autoPlayKey }) {
   const audioRef = useRef(null)
   const [available, setAvailable] = useState(null)
   const [playing, setPlaying] = useState(false)
@@ -87,6 +87,19 @@ export default function Playback({ clipId, waveform, segments, separationRatio }
     return () => window.removeEventListener('keydown', onKey)
   }, [src, toggle])
 
+  // Story Mode arms playback by bumping a counter. `S` and `→` are user gestures, so the
+  // browser's autoplay policy permits the play() that follows — and the existing catch
+  // already degrades to "not playing" if some other policy blocks it. Skipped at 0 so
+  // merely mounting the component never starts talking.
+  useEffect(() => {
+    if (!autoPlayKey || !src) return undefined
+    // One frame, so the <audio> has taken the new `src` before play() is called on it.
+    const timer = setTimeout(() => {
+      audioRef.current?.play().then(() => setPlaying(true)).catch(() => setPlaying(false))
+    }, 60)
+    return () => clearTimeout(timer)
+  }, [autoPlayKey, src])
+
   const scrub = useCallback((time) => {
     const el = audioRef.current
     if (!el) return
@@ -132,6 +145,17 @@ export default function Playback({ clipId, waveform, segments, separationRatio }
           <span className="playback__time num">
             {(playhead ?? 0).toFixed(1)}s / {(waveform?.duration_s ?? 0).toFixed(1)}s
           </span>
+          {/* Over a screenshare the audio only reaches the viewer if the presenter ticked
+              "share sound", and there is no way for this page to know whether they did.
+              So say on screen that sound is playing: the moving playhead and the lit
+              speaker band still carry the speaker-separation argument in silence, and
+              this stops a silent viewer reading them as a bug. */}
+          {playing && (
+            <span className="playback__live" role="status">
+              <i className="playback__live-dot" aria-hidden="true" />
+              Sound playing
+            </span>
+          )}
           <span className="playback__hint muted">
             Click the waveform to scrub. The lit band is the speaker the pipeline assigned.
           </span>

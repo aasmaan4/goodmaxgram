@@ -25,19 +25,29 @@ neutral grey), which makes the saturated hues sit on it without vibrating.
 | `--bg` | `oklch(0.145 0.012 250)` | page |
 | `--surface` | `oklch(0.185 0.014 250)` | panels |
 | `--surface-2` | `oklch(0.225 0.016 250)` | raised, headers |
-| `--line` | `oklch(0.30 0.018 250)` | borders |
-| `--line-bright` | `oklch(0.42 0.02 250)` | active borders |
+| `--line` | `oklch(0.38 0.02 250)` | borders — 1.86:1 on `--surface` |
+| `--line-bright` | `oklch(0.50 0.022 250)` | active borders — 3.10:1 on `--surface` |
+
+Both line tokens were raised (from `0.30` / `0.42`) for the screenshare case. At `0.30` a 1px
+border measures **1.37:1** against `--surface`; a video encoder spends no bits on a
+one-pixel edge at that contrast and deletes it, so the panels merge into one grey field.
+A projector never showed this, because a projector does not re-encode.
 
 ### Ink
 
 | Token | OKLCH | Contrast on `--bg` |
 |---|---|---|
-| `--ink` | `oklch(0.97 0.005 250)` | 16.8:1 |
-| `--ink-2` | `oklch(0.80 0.008 250)` | 9.4:1 |
-| `--ink-3` | `oklch(0.64 0.010 250)` | 5.2:1 — floor for body |
+| `--ink` | `oklch(0.97 0.005 250)` | 18.1:1 |
+| `--ink-2` | `oklch(0.80 0.008 250)` | 10.6:1 |
+| `--ink-3` | `oklch(0.70 0.010 250)` | 7.4:1 — floor for body |
 
 `--ink-3` is the muted floor. Nothing dimmer carries text. Placeholders use `--ink-3`, not a
-lighter grey.
+lighter grey. It was raised from `0.64` (5.90:1): the old floor sat just above the 4.5:1
+minimum, and a compressed stream needs headroom above the minimum rather than exactly it.
+
+Ratios are WCAG 2.x, measured by rasterising each token and its background through the
+browser's own OKLCH pipeline rather than computed from the `L` channel — the two disagree,
+and what reaches the encoder is what the browser paints.
 
 ### Quadrant — the core semantic ramp
 
@@ -80,9 +90,16 @@ Contrast axis: **condensed grotesque display + monospace data**. Not two similar
 
 Fixed rem scale, not fluid — product register. Ratio 1.2.
 
-`0.6875 · 0.75 · 0.8125 · 0.875 · 1 · 1.125 · 1.375 · 1.75 · 2.25 · 3rem`
+`0.75 · 0.8125 · 0.875 · 0.9375 · 1 · 1.125 · 1.375 · 1.75 · 2.25 · 3rem`
 
-Demo mode multiplies the root scale by 1.25; it does not change the ratio or the layout.
+The small end starts one notch higher than it did (`0.6875 · 0.75 · 0.8125 · 0.875`). **12px
+is the floor**, in SVG chart labels as well as in text. Sixty-nine rules carried real content
+at the old 11px floor, and chart ticks sat at 9px; at screenshare bitrates mono glyph
+interiors close up there and `8`/`6`/`5` stop being separable.
+
+Demo mode multiplies the root scale by 1.25, and scales `--s-3`/`--s-4`/`--s-5` by the same
+factor. It does not change the ratio or the layout. Spacing used to stay fixed while the type
+grew, which made panels denser exactly when they were being asked to be more legible.
 
 - All numeric readouts: `font-variant-numeric: tabular-nums`. Non-negotiable — digits must
   not jitter as values update in Replay Mode.

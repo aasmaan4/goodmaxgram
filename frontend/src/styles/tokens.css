@@ -6,13 +6,20 @@
   --bg: oklch(0.145 0.012 250);
   --surface: oklch(0.185 0.014 250);
   --surface-2: oklch(0.225 0.016 250);
-  --line: oklch(0.30 0.018 250);
-  --line-bright: oklch(0.42 0.02 250);
+  /* Lifted from 0.30/0.42. These are 1px borders, and the demo is delivered over a Zoom
+     screenshare: at 0.30 on a 0.185 surface the edge is ~1.3:1, which H.264 spends no bits
+     on and simply deletes. The panels then merge into one grey field. A projector never
+     showed this because a projector does not re-encode. */
+  --line: oklch(0.38 0.02 250);
+  --line-bright: oklch(0.50 0.022 250);
 
-  /* --- ink. --ink-3 is the muted FLOOR at 5.2:1; nothing dimmer carries text --- */
+  /* --- ink. --ink-3 is the muted FLOOR; nothing dimmer carries text. Raised from 0.64
+     (5.2:1) to 0.70 (6.7:1) for the same reason as the lines: the floor was set for a
+     projector, and a compressed stream needs headroom above the WCAG minimum, not exactly
+     the minimum. --- */
   --ink: oklch(0.97 0.005 250);
   --ink-2: oklch(0.80 0.008 250);
-  --ink-3: oklch(0.64 0.010 250);
+  --ink-3: oklch(0.70 0.010 250);
 
   /* --- quadrant: the core semantic ramp. One hue, one meaning, everywhere.
      Never the only channel — always paired with label text and scatter position. --- */
@@ -43,10 +50,15 @@
   --display: 'Archivo', 'Arial Narrow', system-ui, sans-serif;
   --mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 
-  --t-3xs: 0.6875rem;
-  --t-2xs: 0.75rem;
-  --t-xs: 0.8125rem;
-  --t-sm: 0.875rem;
+  /* The small end of the scale moved up one notch (was 0.6875/0.75/0.8125/0.875). The
+     ratio and the step count are unchanged — it starts higher. 11px mono over a
+     screenshare is where glyph interiors close up and 8/6/5 stop being distinguishable,
+     and 69 places in this stylesheet carried real content at --t-3xs. 12px is the floor
+     now. Nothing above --t-base moved. */
+  --t-3xs: 0.75rem;
+  --t-2xs: 0.8125rem;
+  --t-xs: 0.875rem;
+  --t-sm: 0.9375rem;
   --t-base: 1rem;
   --t-md: 1.125rem;
   --t-lg: 1.375rem;
@@ -82,9 +94,15 @@
   --z-tooltip: 500;
 }
 
-/* Demo mode scales the root, not the layout. Same instrument, readable across a room. */
+/* Demo mode scales the root, not the layout. Same instrument, readable across a room.
+   Spacing is in px and so does not follow the root, which meant the type grew inside
+   padding that did not — panels got denser exactly when they were meant to get more
+   legible. The gutters scale with it now, at the same 1.25. */
 :root[data-demo='on'] {
   font-size: 20px;
+  --s-3: 15px;
+  --s-4: 20px;
+  --s-5: 30px;
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -55,7 +55,10 @@ export default function Witnesses({ clip }) {
   const present = CHANNELS.filter((c) => c.test(clip))
 
   return (
-    <div className="witnesses">
+    // The id is Story Mode's scroll target: beat 2 argues from these channels, and they
+    // sit near the bottom of a tall panel — centring the panel is not the same as showing
+    // the row the caption is about.
+    <div className="witnesses" id="panel-witnesses">
       <div className="witnesses__head">
         <span className="label">Independent channels</span>
         <span className="witnesses__count num">{present.length}/3</span>

@@ -233,7 +233,7 @@ to be measuring the data source rather than the race.
 
 | # | Task | Issue | Blocked by |
 |---|---|---|---|
-| 0 | **Demo video** — Story Mode (`S`) is built to be recorded straight through | — | a human |
+| 0 | **Demo video** — Story Mode (`S`) is built to be recorded straight through, and `▶ Auto` now advances the beats on a timer, so this is one unattended take | — | a human |
 | 1 | **Hand labels** — human-only validation set | — | teammate's ears |
 | 2 | Threshold tuning against hand labels | [#7](../../issues/7) | **hand labels** |
 | 3 | ~~ASR (Whisper)~~ — **done**. `make wer`, 33.6% agreement over 157 clips, sidecar feeds `asr_agreement`. VAD is still open | [#6](../../issues/6) | nothing |

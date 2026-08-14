@@ -148,5 +148,60 @@ check('AROUSAL_THRESHOLD matches backend/fusion.py', () => {
   assert.equal(Number(jsValue), Number(pyValue))
 })
 
+console.log('\nStory Mode anchors')
+
+// Each beat names the panel it argues from. If a panel id is renamed the beat does not
+// throw — it silently stops scrolling, and the tour goes back to citing evidence that is
+// off screen, which is the exact failure this was built to fix. Assert the two agree.
+// Not async: `check` calls fn() inside try/catch, so a rejected promise from an async
+// callback is swallowed and the check passes no matter what it asserts.
+check('every STORY focus matches a Panel id in App.jsx', () => {
+  const app = readFileSync(new URL('../src/App.jsx', import.meta.url), 'utf8')
+  const witnesses = readFileSync(new URL('../src/components/Witnesses.jsx', import.meta.url), 'utf8')
+  const ids = new Set([
+    ...[...app.matchAll(/<Panel[^>]*\bid="([\w-]+)"/g)].map((m) => m[1]),
+    // Not a Panel — beat 2 scrolls to the independent-channels row inside Driver state.
+    ...[...witnesses.matchAll(/id="panel-([\w-]+)"/g)].map((m) => m[1]),
+  ])
+  const story = readFileSync(new URL('../src/lib/story.js', import.meta.url), 'utf8')
+  const focuses = [...story.matchAll(/focus: '([\w-]+)'/g)].map((m) => m[1])
+  assert.ok(focuses.length, 'no focus fields in story.js')
+  for (const focus of focuses) {
+    assert.ok(ids.has(focus), `STORY focus "${focus}" has no matching panel id (have: ${[...ids].join(', ')})`)
+  }
+})
+
+console.log('\ndeep links')
+
+const { readDeepLink } = await import('../src/lib/route.js')
+const atHash = (hash) => {
+  globalThis.window = { location: { hash } }
+  return readDeepLink()
+}
+
+check('a full link carries session and clip', () => {
+  assert.deepEqual(atHash('#/s/2024_Hungarian_Grand_Prix__LANNOR01/c/abc_123'), {
+    sessionId: '2024_Hungarian_Grand_Prix__LANNOR01',
+    clipId: 'abc_123',
+  })
+})
+
+check('a session-only link carries no clip', () => {
+  assert.deepEqual(atHash('#/s/2023_Monaco_Grand_Prix__GEORUS01'), {
+    sessionId: '2023_Monaco_Grand_Prix__GEORUS01',
+    clipId: null,
+  })
+})
+
+// A hand-edited or stale link must fall back to the default session rather than render an
+// empty dashboard, so it has to parse to nulls and not to garbage.
+check('the methodology route is not read as a deep link', () => {
+  assert.deepEqual(atHash('#/methodology'), { sessionId: null, clipId: null })
+})
+
+check('an empty hash is not read as a deep link', () => {
+  assert.deepEqual(atHash(''), { sessionId: null, clipId: null })
+})
+
 console.log(`\n${PASSED.length} passed, ${FAILED.length} failed`)
 if (FAILED.length) process.exit(1)

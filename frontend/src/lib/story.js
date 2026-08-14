@@ -19,12 +19,18 @@
  * and the voice reads FATIGUED. A model that classifies the TEXT cannot produce that
  * reading, and a categorical emotion model has no fatigue class to produce it with. It is
  * also one of the two moments the Blind Pit Wall shows lap time could not surface.
+ *
+ * `focus` names the panel the beat argues FROM, matching a `<Panel id>` in App.jsx. It is
+ * not decoration: beat 2's evidence is the Witnesses row inside Driver state, which sits
+ * below the fold at 720p, and beat 5's is the lap chart further down still. Without it the
+ * tour asserted things that were off screen while it asserted them.
  */
 
 export const STORY = [
   {
     clip_id: '2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_150346',
     lap: 1,
+    focus: 'state',
     title: 'The dispute opens',
     caption:
       'Lap 1. A position is contested and the driver reads STRESSED — high arousal, ' +
@@ -33,6 +39,7 @@ export const STORY = [
   {
     clip_id: '2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_150439',
     lap: 2,
+    focus: 'witnesses',
     title: 'Something else saw it too',
     caption:
       'Lap 2. Race control logged "TURN 1 INCIDENT INVOLVING CAR 1 (VER)" 9.6 seconds ' +
@@ -42,6 +49,7 @@ export const STORY = [
   {
     clip_id: '2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_161953',
     lap: 56,
+    focus: 'state',
     title: 'It declines to answer',
     caption:
       'Lap 56. Confidence 0.00, label UNCERTAIN. There is not enough usable driver speech ' +
@@ -51,6 +59,7 @@ export const STORY = [
   {
     clip_id: '2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_162801',
     lap: 61,
+    focus: 'why',
     title: 'The peak',
     caption:
       'Lap 61. The highest arousal of the session. The contribution bars beside it are the ' +
@@ -60,6 +69,7 @@ export const STORY = [
   {
     clip_id: '2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_164251',
     lap: 70,
+    focus: 'lapchart',
     title: 'Listen to the last one',
     caption:
       'Lap 70. The words are "well done, good load of points, congrats". The voice reads ' +

@@ -47,6 +47,20 @@ cannot drift from the model the way a doc does.
 The demo is precomputed and bundled, so it remains reliable without a live inference call or a
 rate-limited motorsport API.
 
+### Running it over a screenshare
+
+1. **Tick "share sound"** before sharing. Screenshare does not carry browser audio by default,
+   and half of what this tool argues is audible. The player says `SOUND PLAYING` on screen so a
+   silent viewer reads it as a Zoom setting rather than a broken page — but the tick is the fix.
+2. Share the **browser window**, not the whole desktop. Fewer moving pixels, cleaner encode.
+3. `D` if the far side reports it small. Demo mode scales type *and* spacing.
+4. `S`, then `→`. Each beat now scrolls to the panel it is arguing from and rings it, so the
+   caption and its evidence are on screen together. `▶ Auto` advances on a timer if you would
+   rather not drive.
+5. `B` last: the blind pit wall, and the two flagged moments lap time could not surface.
+6. Every selection is in the address bar — `#/s/<weekend>/c/<clip>` — so any single moment is a
+   link you can paste into chat or a slide.
+
 ## Why this is different
 
 | Instead of | The Silent Co-Driver does |

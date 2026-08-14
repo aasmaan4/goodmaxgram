@@ -9,8 +9,17 @@ import { STORY } from '../lib/story'
  * as a dead step. That keeps the demo honest on a partial `make score`, where a beat might
  * point at a clip nobody has generated yet.
  */
-export default function StoryBar({ clips, onSelect, active, onEnter, onExit }) {
+
+// Long enough to read the caption, hear the clip, and look at the panel it points to.
+// Shorter than this and the auto-advance outruns the evidence it just scrolled to.
+const BEAT_MS = 18000
+export default function StoryBar({ clips, onSelect, onBeat, active, onEnter, onExit }) {
   const [index, setIndex] = useState(0)
+  // Auto-advance. The demo is presenter-driven over a screenshare, so this is a safety
+  // net rather than the main path: if the presenter fumbles, or Q&A runs long and the
+  // screen still needs to be saying something, the tour keeps making its own argument. It
+  // also lets the whole thing be recorded in one unattended take (HANDOVER task #0).
+  const [auto, setAuto] = useState(false)
   const indexRef = useRef(0)
 
   const beats = useMemo(() => {
@@ -25,8 +34,9 @@ export default function StoryBar({ clips, onSelect, active, onEnter, onExit }) {
       indexRef.current = clamped
       setIndex(clamped)
       onSelect(beats[clamped].clip_id)
+      onBeat?.(beats[clamped])
     },
-    [beats, onSelect]
+    [beats, onSelect, onBeat]
   )
 
   // `go` is absolute, so a relative step has to read the CURRENT position. Reading it from
@@ -40,8 +50,30 @@ export default function StoryBar({ clips, onSelect, active, onEnter, onExit }) {
     onEnter()
     indexRef.current = 0
     setIndex(0)
-    if (beats.length) onSelect(beats[0].clip_id)
-  }, [beats, onEnter, onSelect])
+    if (beats.length) {
+      onSelect(beats[0].clip_id)
+      onBeat?.(beats[0])
+    }
+  }, [beats, onEnter, onSelect, onBeat])
+
+  // Stop at the last beat rather than looping. A tour that silently restarts leaves a
+  // viewer unsure whether they have seen the end, and the last beat IS the argument.
+  useEffect(() => {
+    if (!active || !auto) return undefined
+    const timer = setInterval(() => {
+      if (indexRef.current >= beats.length - 1) {
+        setAuto(false)
+        return
+      }
+      step(1)
+    }, BEAT_MS)
+    return () => clearInterval(timer)
+  }, [active, auto, beats.length, step])
+
+  // Leaving the tour must not leave a timer running against a bar nobody is looking at.
+  useEffect(() => {
+    if (!active) setAuto(false)
+  }, [active])
 
   useEffect(() => {
     const onKey = (event) => {
@@ -58,10 +90,12 @@ export default function StoryBar({ clips, onSelect, active, onEnter, onExit }) {
       // reaches for with a clicker in their hand.
       if (event.key === 'ArrowRight' || event.key === 'Enter') {
         event.preventDefault()
+        setAuto(false)
         step(1)
       }
       if (event.key === 'ArrowLeft') {
         event.preventDefault()
+        setAuto(false)
         step(-1)
       }
     }
@@ -102,10 +136,18 @@ export default function StoryBar({ clips, onSelect, active, onEnter, onExit }) {
       <p className="story__caption">{beat.caption}</p>
 
       <div className="story__controls">
-        <button type="button" className="story__nav" onClick={() => step(-1)}
+        <button type="button" className="story__nav" onClick={() => { setAuto(false); step(-1) }}
                 disabled={index === 0} aria-label="Previous moment">←</button>
-        <button type="button" className="story__nav" onClick={() => step(1)}
+        <button type="button" className="story__nav" onClick={() => { setAuto(false); step(1) }}
                 disabled={index === beats.length - 1} aria-label="Next moment">→</button>
+        {/* Any manual step above turns auto off — the presenter has taken the wheel back,
+            and a timer firing over the top of that is the worst thing this could do. */}
+        <button type="button" className={`story__nav story__auto${auto ? ' is-on' : ''}`}
+                onClick={() => setAuto((v) => !v)}
+                disabled={index === beats.length - 1 && !auto}
+                aria-pressed={auto}>
+          {auto ? '❚❚ Auto' : '▶ Auto'}
+        </button>
         <span className="story__spacer" />
         <button type="button" className="story__nav story__nav--exit" onClick={onExit}>
           Exit <kbd>S</kbd>

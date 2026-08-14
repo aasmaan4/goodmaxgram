@@ -18,8 +18,9 @@ import ReplayBar from './components/ReplayBar'
 import StoryBar from './components/StoryBar'
 import SessionPicker, { Headshot } from './components/SessionPicker'
 import Methodology from './components/Methodology'
+import Evidence from './components/Evidence'
 import { teamColor } from './lib/f1'
-import { useHashRoute, go, ROUTE } from './lib/route'
+import { useHashRoute, go, ROUTE, readDeepLink, writeDeepLink } from './lib/route'
 import { useReplay } from './lib/useReplay'
 
 // The demo target. Story Mode's beats are this session's clip ids, and part0-findings
@@ -36,6 +37,11 @@ export default function App() {
   // session with the voice channel switched off is not.
   const [blind, setBlind] = useState(false)
   const [story, setStory] = useState(false)
+  // Which panel the current Story beat is arguing from, and a counter that arms playback.
+  // Both are Story Mode's only reach into the dashboard: a beat selects a clip, scrolls to
+  // the evidence it cites, rings that panel, and plays the audio. Nothing else moves.
+  const [cited, setCited] = useState(null)
+  const [autoPlayKey, setAutoPlayKey] = useState(0)
   // Which driver-weekend is on screen. The corpus holds several; the instrument shows one
   // at a time, because a baseline is per-driver-per-session and mixing two of them would
   // make every z-score meaningless.
@@ -49,11 +55,17 @@ export default function App() {
         if (cancelled) return
         setData({ status: 'ready', ...result })
 
-        // Open on the demo session when it is present, not on whichever fixture sorted
-        // first. Story Mode's beats are 2024 Hungarian clip ids, so landing anywhere else
-        // would hide the guided tour on first paint.
+        // A deep link wins, then the demo session, then whatever sorted first. Story
+        // Mode's beats are 2024 Hungarian clip ids, so landing anywhere else by default
+        // would hide the guided tour on first paint — but a link someone was sent points
+        // at a specific moment on purpose, and that outranks the default.
+        const link = readDeepLink()
         const keys = result.clips.map((c) => sessionKeyOf(c.identity))
-        const preferred = keys.find((k) => k === DEMO_SESSION) ?? keys[0] ?? null
+        const preferred =
+          (link.sessionId && keys.includes(link.sessionId) ? link.sessionId : null) ??
+          keys.find((k) => k === DEMO_SESSION) ??
+          keys[0] ??
+          null
         setSessionId(preferred)
 
         // Then the moment most worth listening to WITHIN that session — rank 1 in the
@@ -62,7 +74,8 @@ export default function App() {
         const ranked = result.clips
           .filter((c) => sessionKeyOf(c.identity) === preferred)
           .sort((x, y) => Math.abs(y.fusion.arousal) - Math.abs(x.fusion.arousal))
-        setSelectedId(ranked[0]?.identity?.clip_id ?? null)
+        const linked = ranked.find((c) => c.identity.clip_id === link.clipId)
+        setSelectedId(linked?.identity?.clip_id ?? ranked[0]?.identity?.clip_id ?? null)
       })
       .catch((error) => {
         if (!cancelled) setData({ status: 'error', message: String(error.message ?? error) })
@@ -75,6 +88,27 @@ export default function App() {
   useEffect(() => {
     document.documentElement.dataset.demo = demo ? 'on' : 'off'
   }, [demo])
+
+  // Scroll to whatever the current beat cites. An effect rather than a callback, because
+  // this has to run AFTER the commit that renders the panel — the beat changes the
+  // selected clip and the cited panel together. Keyed on `autoPlayKey` as well as
+  // `cited`, so beats 1 and 3, which both cite Driver state, each scroll back to it.
+  useEffect(() => {
+    if (!cited) return
+    // Instant, not smooth, and not because of reduced-motion. A smooth scroll across a
+    // screenshare is hundreds of milliseconds of full-frame motion for the encoder to
+    // chew through — it arrives as a smear, and the panel is unreadable until it settles.
+    // A jump costs one keyframe and lands legible. It is also the only behaviour that
+    // works in a backgrounded tab, which is what made this testable at all.
+    document.getElementById(`panel-${cited}`)?.scrollIntoView({ block: 'center', behavior: 'instant' })
+  }, [cited, autoPlayKey])
+
+  // Keep the address bar pointing at what is on screen, so any moment can be sent as a
+  // link. Skipped on the methodology route, which owns the hash while it is showing.
+  useEffect(() => {
+    if (route === ROUTE.METHODOLOGY) return
+    writeDeepLink(sessionId, selectedId)
+  }, [route, sessionId, selectedId])
 
   // Every clip in the corpus, and the subset belonging to the session on screen. The
   // panels below only ever see the subset: a per-driver baseline is meaningless across
@@ -139,6 +173,15 @@ export default function App() {
 
   const select = useCallback((id) => setSelectedId(id), [])
 
+  // A Story beat lands. The panel it cites has to be on screen for the caption to mean
+  // anything: beat 2 argues from Witnesses, which sits near the bottom of a tall panel,
+  // and beat 5 from the lap chart further down. Selecting the clip and leaving the
+  // viewport where it was is how the tour used to talk about evidence nobody could see.
+  const onBeat = useCallback((beat) => {
+    setCited(beat?.focus ?? null)
+    setAutoPlayKey((n) => n + 1)
+  }, [])
+
   // Switching driver-weekend must move the selection with it. Leaving `selectedId`
   // pointing into the previous session falls back to `clips[0]`, which silently shows a
   // different clip than the tower highlights.
@@ -146,6 +189,7 @@ export default function App() {
     setSessionId(key)
     setStory(false)
     setBlind(false)
+    setCited(null)
     const ranked = allClips
       .filter((c) => sessionKeyOf(c.identity) === key)
       .sort((x, y) => Math.abs(y.fusion.arousal) - Math.abs(x.fusion.arousal))
@@ -252,13 +296,20 @@ export default function App() {
       />
 
       <main className="shell" style={{ '--q': quadrant.color }}>
+        {/* First thing under the identity bar, because "why should I believe this" is the
+            first question and it used to be answerable only by leaving the dashboard. */}
+        <div className="span-12">
+          <Evidence />
+        </div>
+
         <div className="span-12">
           <StoryBar
             clips={summaries}
             onSelect={select}
+            onBeat={onBeat}
             active={story}
             onEnter={() => { setStory(true); setBlind(false) }}
-            onExit={() => setStory(false)}
+            onExit={() => { setStory(false); setCited(null) }}
           />
         </div>
 
@@ -292,61 +343,83 @@ export default function App() {
           />
         ) : (
         <>
-        <div className="span-7">
-          <Panel title="Radio" meta={`${clockUTC(identity.message_timestamp_utc)} · ${num(selected.meta?.waveform?.duration_s, 1, 's')} clip`} sweepKey={selectedId}>
+        {/* Column pairing is load-bearing, not cosmetic. `align-items: start` lets each
+            column end where its content ends, which is right — but only if the two columns
+            carry comparable content. They did not: the right stack ran 1,390px past the
+            Radio panel, and that gap rendered as a black hole down the middle of the page.
+            Radio+Comms against Driver state+Why lands the two within ~0px of each other.
+            The reading order survives the move: hear it -> what to say on the left,
+            verdict -> why on the right. */}
+        <div className="span-7 stack">
+          <Panel id="radio" title="Radio" meta={`${clockUTC(identity.message_timestamp_utc)} · ${num(selected.meta?.waveform?.duration_s, 1, 's')} clip`} sweepKey={selectedId} cited={cited === 'radio'}>
             <Playback
               clipId={selectedId}
               waveform={selected.meta?.waveform}
               segments={selected.meta?.speaker_separation?.segments ?? []}
               separationRatio={selected.meta?.speaker_separation?.separation_ratio}
+              autoPlayKey={autoPlayKey}
             />
             <blockquote className="transcript">
               <p>{selected.transcript.text || <span className="muted">No transcript.</span>}</p>
               <footer className="transcript__src muted">{selected.transcript.source_model}</footer>
             </blockquote>
           </Panel>
-        </div>
-
-        <div className="span-5 stack">
-          <Panel title="Driver state" meta={`Lap ${identity.lap_number ?? '—'}`} sweepKey={selectedId}>
-            <StatePanel clip={selected} />
-          </Panel>
-          <Panel title="Why" meta="exact attribution">
-            <Contributions
-              contributions={selected.fusion.contributions}
-              arousal={selected.fusion.arousal}
-            />
-          </Panel>
           {/* The only panel that makes a call, and it makes one about the radio channel
               rather than about the driver. Every uncertainty degrades it to "safe to
               talk" — see the fail-safe note in backend/advisor.py. */}
           {selected.advisory && (
-            <Panel title="Comms" meta="channel capacity, not a driver score" sweepKey={selectedId}>
+            <Panel id="comms" title="Comms" meta="channel capacity, not a driver score" sweepKey={selectedId} cited={cited === 'comms'}>
               <Comms clip={selected} />
             </Panel>
           )}
         </div>
 
-        {/* Alerts + the context strip together, so this row balances the tall scatter. */}
+        <div className="span-5 stack">
+          <Panel id="state" title="Driver state" meta={`Lap ${identity.lap_number ?? '—'}`} sweepKey={selectedId} cited={cited === 'state' || cited === 'witnesses'}>
+            {/* `witnesses` cites the independent-channels row inside this panel — the ring
+                goes on the panel, the scroll goes to the row (Witnesses.jsx). */}
+            <StatePanel clip={selected} />
+          </Panel>
+          <Panel id="why" title="Why" meta="exact attribution" cited={cited === 'why'}>
+            <Contributions
+              contributions={selected.fusion.contributions}
+              arousal={selected.fusion.arousal}
+            />
+          </Panel>
+        </div>
+
+        {/* Alerts, context and the lap chart together: three short panels against the two
+            tall plots opposite, which is what keeps this row's columns level too. */}
         <div className="span-7 stack">
           <Panel
+            id="alerts"
             title="Alerts"
             meta={`${visibleSummaries.filter((c) => c.label !== 'CALM' && c.label !== 'UNCERTAIN').length} flagged of ${visibleSummaries.length} · ↑↓ to move`}
           >
             <ClipTower clips={visibleSummaries} selectedId={selectedId} onSelect={select} />
           </Panel>
 
-          <Panel title="Race context" meta={`Lap ${identity.lap_number ?? '—'}`} sweepKey={selectedId}>
+          <Panel id="context" title="Race context" meta={`Lap ${identity.lap_number ?? '—'}`} sweepKey={selectedId} cited={cited === 'context'}>
             <ContextStrip
               context={selected.context}
               confounded={selected.flags?.confounded}
               lapNumber={identity.lap_number}
             />
           </Panel>
+
+          <SessionPanel
+            laps={visibleLaps}
+            clips={visibleSummaries}
+            selectedId={selectedId}
+            onSelect={select}
+            session={session}
+            blind={false}
+            cited={cited === 'lapchart'}
+          />
         </div>
 
         <div className="span-5 stack">
-          <Panel title="Where on track" meta={`${visibleSummaries.filter((c) => c.track_position).length} located`}>
+          <Panel id="track" title="Where on track" meta={`${visibleSummaries.filter((c) => c.track_position).length} located`}>
             <TrackMap
               outline={session?.track_outline ?? []}
               clips={visibleSummaries}
@@ -354,7 +427,7 @@ export default function App() {
               onSelect={select}
             />
           </Panel>
-          <Panel title="Arousal × Valence" meta={`n=${visibleSummaries.length}`}>
+          <Panel id="scatter" title="Arousal × Valence" meta={`n=${visibleSummaries.length}`}>
             <Scatter clips={visibleSummaries} selectedId={selectedId} onSelect={select} />
           </Panel>
         </div>
@@ -362,29 +435,17 @@ export default function App() {
         </>
         )}
 
-        <div className="span-12">
-          <Panel
-            title="Session"
-            meta={blind
-              ? `${visibleLaps.length} laps · lap time only`
-              : `${visibleLaps.length} laps · radio marked on the same axis`}
-          >
-            {/* The lap chart survives Blind mode because lap time is exactly what a pit wall
-                already has. Only the radio markers go — that is the whole demonstration. */}
-            <LapChart
-              laps={visibleLaps}
-              clips={blind ? [] : visibleSummaries}
-              selectedId={blind ? null : selectedId}
-              onSelect={select}
-            />
-            {!blind && (
-              <p className="caveat">
-                {session?.correlation?.caveat ??
-                  'No correlation has been computed. Co-occurrence only — never causation.'}
-              </p>
-            )}
-          </Panel>
-        </div>
+        {/* Blind mode keeps the lap chart, because lap time is exactly what a pit wall
+            already has — only the radio markers go, and that is the whole demonstration.
+            It goes full-width here rather than staying in the left column, since the rest
+            of that column is switched off. Same for `awaiting`, where the laps are the
+            only thing that has happened yet. */}
+        {(blind || awaiting) && (
+          <div className="span-12">
+            <SessionPanel laps={visibleLaps} clips={blind ? [] : visibleSummaries}
+                          selectedId={null} onSelect={select} session={session} blind={blind} />
+          </div>
+        )}
 
         {/* Both of these read voice labels, so both belong behind the Blind Pit Wall.
             Leaving a strip coloured by quadrant on screen while claiming the voice channel
@@ -424,6 +485,32 @@ export default function App() {
         <Attribution />
       </main>
     </>
+  )
+}
+
+/**
+ * The lap chart and its caveat. Extracted only because it renders in two places now — in
+ * the left column normally, full-width under Blind and under `awaiting` — and a second
+ * copy of the caveat logic is exactly how the two would drift apart.
+ */
+function SessionPanel({ laps, clips, selectedId, onSelect, session, blind, cited }) {
+  return (
+    <Panel
+      id="lapchart"
+      cited={cited}
+      title="Session"
+      meta={blind
+        ? `${laps.length} laps · lap time only`
+        : `${laps.length} laps · radio marked on the same axis`}
+    >
+      <LapChart laps={laps} clips={clips} selectedId={selectedId} onSelect={onSelect} />
+      {!blind && (
+        <p className="caveat">
+          {session?.correlation?.caveat ??
+            'No correlation has been computed. Co-occurrence only — never causation.'}
+        </p>
+      )}
+    </Panel>
   )
 }
 

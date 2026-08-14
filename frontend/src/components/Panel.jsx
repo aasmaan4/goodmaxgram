@@ -6,8 +6,11 @@ import { useEffect, useRef, useState } from 'react'
  * The sweep enhances an already-rendered element. Content visibility never depends on it
  * firing — a headless renderer or a background tab that never runs the animation still
  * shows the full panel.
+ *
+ * `id` exists so Story Mode can scroll to the panel a beat is arguing from, and `cited`
+ * so that panel says so. Both are inert unless a beat is running.
  */
-export default function Panel({ title, meta, sweepKey, children }) {
+export default function Panel({ id, cited, title, meta, sweepKey, children }) {
   const [sweeping, setSweeping] = useState(false)
   const first = useRef(true)
 
@@ -23,7 +26,7 @@ export default function Panel({ title, meta, sweepKey, children }) {
   }, [sweepKey])
 
   return (
-    <section className="panel">
+    <section className={`panel${cited ? ' is-cited' : ''}`} id={id ? `panel-${id}` : undefined}>
       <header className="panel__head">
         <h2 className="panel__title">{title}</h2>
         {meta && <span className="panel__meta num">{meta}</span>}
