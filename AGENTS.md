@@ -1,4 +1,4 @@
-# AGENTS.md
+﻿# AGENTS.md
 
 **Read this before writing any code in this repo.** It is loaded automatically by most
 coding agents. If you are a human, it is still the shortest accurate description of how we
@@ -187,3 +187,5 @@ Design system is committed: [PRODUCT.md](PRODUCT.md) (strategy, users, anti-refe
 - **The demo video and the pitch**
 
 Flag these rather than working around them.
+<!-- docs-note: contributor guidance wording reviewed -->
+
