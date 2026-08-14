@@ -1,0 +1,169 @@
+import { useEffect, useRef, useState } from 'react'
+import { flagOf, splitGP, teamColor } from '../lib/f1'
+
+/**
+ * Driver-weekend picker.
+ *
+ * A native <select> used to do this job, and it was the right first call — but it cannot
+ * show the two things that make the choice: WHO the driver is, and how much of this
+ * weekend is asking for attention. A row here carries the headshot, the livery, and the
+ * flagged count, so the choice is made from the list instead of after it.
+ *
+ * Rows are grouped by race, because "same laps, same weather, same circuit" is the only
+ * frame in which two drivers are comparable — the same reason the garage panel exists.
+ *
+ * Not a reinvented affordance for its own sake: it is a listbox with the listbox
+ * keyboard contract (↑↓ Home End Enter Escape), light-dismiss, and the trigger returning
+ * focus on close.
+ */
+
+export default function SessionPicker({ sessions = [], sessionId, onChoose }) {
+  const [open, setOpen] = useState(false)
+  const root = useRef(null)
+  const list = useRef(null)
+
+  const current = sessions.find((s) => s.key === sessionId) ?? sessions[0]
+
+  useEffect(() => {
+    if (!open) return
+    const onPointer = (event) => {
+      if (!root.current?.contains(event.target)) setOpen(false)
+    }
+    document.addEventListener('pointerdown', onPointer)
+    return () => document.removeEventListener('pointerdown', onPointer)
+  }, [open])
+
+  // Open lands focus on the selected row, so the keyboard user starts where they are
+  // rather than at the top of a list of eight.
+  useEffect(() => {
+    if (!open) return
+    const selected = list.current?.querySelector('[aria-selected="true"]')
+    ;(selected ?? list.current?.querySelector('[role="option"]'))?.focus()
+  }, [open])
+
+  const close = ({ refocus = true } = {}) => {
+    setOpen(false)
+    if (refocus) root.current?.querySelector('.racepick__trigger')?.focus()
+  }
+
+  const onListKey = (event) => {
+    const options = [...(list.current?.querySelectorAll('[role="option"]') ?? [])]
+    const index = options.indexOf(document.activeElement)
+    const move = { ArrowDown: index + 1, ArrowUp: index - 1, Home: 0, End: options.length - 1 }[event.key]
+    if (move == null) return
+    event.preventDefault()
+    options[Math.max(0, Math.min(options.length - 1, move))]?.focus()
+  }
+
+  if (!current) return null
+
+  // Group by race, preserving the incoming order (busiest driver-weekend first), then
+  // float the race on screen to the top — scrolling to find where you already are is the
+  // one thing a picker must never ask.
+  const races = []
+  for (const session of sessions) {
+    let group = races.find((r) => r.gp === session.grandPrix)
+    if (!group) races.push((group = { gp: session.grandPrix, rows: [] }))
+    group.rows.push(session)
+  }
+  races.sort((a, b) => Number(b.gp === current.grandPrix) - Number(a.gp === current.grandPrix))
+
+  const gp = splitGP(current.grandPrix)
+
+  return (
+    <div className="racepick" ref={root} onKeyDown={(e) => e.key === 'Escape' && open && close()}>
+      <button
+        type="button"
+        className={`racepick__trigger${open ? ' is-open' : ''}`}
+        aria-haspopup="listbox"
+        aria-expanded={open}
+        onClick={() => (open ? close({ refocus: false }) : setOpen(true))}
+      >
+        <span className="racepick__flag" aria-hidden="true">{flagOf(current.grandPrix)}</span>
+        <span className="racepick__trigger-label">
+          <span className="racepick__year num">{gp.year}</span> {gp.name}
+        </span>
+        <Chevron />
+      </button>
+
+      {open && (
+        <div className="racepick__menu" role="listbox" aria-label="Driver weekend"
+             ref={list} onKeyDown={onListKey}>
+          {races.map((race) => {
+            const parts = splitGP(race.gp)
+            return (
+              <div className="racepick__group" key={race.gp}>
+                <div className="racepick__grouphead">
+                  <span className="racepick__flag" aria-hidden="true">{flagOf(race.gp)}</span>
+                  <span className="racepick__gp">
+                    <span className="racepick__year num">{parts.year}</span> {parts.name}
+                  </span>
+                  <span className="racepick__drivers num">{race.rows.length} driver{race.rows.length > 1 ? 's' : ''}</span>
+                </div>
+
+                {race.rows.map((row) => {
+                  const selected = row.key === sessionId
+                  return (
+                    <button
+                      key={row.key}
+                      type="button"
+                      role="option"
+                      aria-selected={selected}
+                      className={`racepick__row${selected ? ' is-selected' : ''}`}
+                      style={{ '--team': teamColor(row.team) }}
+                      onClick={() => { onChoose(row.key); close() }}
+                    >
+                      <Headshot src={row.headshot} acronym={row.acronym} />
+                      <span className="racepick__who">
+                        <span className="racepick__acr">{row.acronym}</span>
+                        <span className="racepick__team">{row.team ?? '—'}</span>
+                      </span>
+                      <span className="racepick__counts num">
+                        {selected
+                          ? <span className="racepick__viewing">On screen</span>
+                          : row.flagged > 0 && (
+                              <span className="racepick__flagged">{row.flagged} flagged</span>
+                            )}
+                        <span className="muted">{row.count} calls</span>
+                      </span>
+                    </button>
+                  )
+                })}
+              </div>
+            )
+          })}
+        </div>
+      )}
+    </div>
+  )
+}
+
+/**
+ * The headshot is decoration over data that already reads without it, so a dead URL is
+ * allowed to fail: the acronym monogram underneath is the actual identifier, and the
+ * image sits on top of it only once it has loaded.
+ */
+export function Headshot({ src, acronym, className = '' }) {
+  // 'idle' | 'ok' | 'fail'. The portraits are cut out on transparency, so the monogram has
+  // to leave once the photo lands — otherwise the letters read through the shoulders.
+  const [state, setState] = useState('idle')
+  useEffect(() => { setState('idle') }, [src])
+
+  return (
+    <span className={`shot ${className}`}>
+      {state !== 'ok' && <span className="shot__fallback num" aria-hidden="true">{acronym}</span>}
+      {src && state !== 'fail' && (
+        <img className="shot__img" src={src} alt="" loading="lazy" decoding="async"
+             onLoad={() => setState('ok')} onError={() => setState('fail')} />
+      )}
+    </span>
+  )
+}
+
+function Chevron() {
+  return (
+    <svg className="racepick__chev" viewBox="0 0 10 6" width="10" height="6" aria-hidden="true">
+      <path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.6" />
+    </svg>
+  )
+}

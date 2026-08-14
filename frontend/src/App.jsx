@@ -15,6 +15,8 @@ import SameVoice from './components/SameVoice'
 import Garage from './components/Garage'
 import ReplayBar from './components/ReplayBar'
 import StoryBar from './components/StoryBar'
+import SessionPicker, { Headshot } from './components/SessionPicker'
+import { teamColor } from './lib/f1'
 import { useReplay } from './lib/useReplay'
 
 // The demo target. Story Mode's beats are this session's clip ids, and part0-findings
@@ -80,6 +82,8 @@ export default function App() {
     [allClips, sessionId]
   )
 
+  // One entry per driver-weekend, carrying enough identity for the picker to be chosen
+  // FROM rather than read after. `flagged` is the reason to switch, so it travels with it.
   const sessionOptions = useMemo(() => {
     const seen = new Map()
     for (const clip of allClips) {
@@ -87,11 +91,18 @@ export default function App() {
       if (!seen.has(key)) {
         seen.set(key, {
           key,
-          label: `${clip.identity.driver_acronym ?? clip.identity.driver_id} · ${clip.identity.grand_prix}`,
+          acronym: clip.identity.driver_acronym ?? clip.identity.driver_id,
+          name: clip.identity.driver_full_name ?? clip.identity.driver_id,
+          team: clip.identity.team_name,
+          headshot: clip.identity.headshot_url,
+          grandPrix: clip.identity.grand_prix,
           count: 0,
+          flagged: 0,
         })
       }
-      seen.get(key).count += 1
+      const entry = seen.get(key)
+      entry.count += 1
+      if (clip.fusion.label !== 'CALM' && clip.fusion.label !== 'UNCERTAIN') entry.flagged += 1
     }
     return [...seen.values()].sort((a, b) => b.count - a.count)
   }, [allClips])
@@ -446,35 +457,34 @@ function BlindPitWall({ invisible, onReveal }) {
 
 function SessionBar({ identity, source, degradedFrom, reason, clipCount, demo, onToggleDemo,
                      blind, onToggleBlind, sessions = [], sessionId, onChooseSession }) {
+  // The livery drives the header's accent. Quarantined to identity chrome — see lib/f1.js.
+  const team = teamColor(identity.team_name)
+  const surname = (identity.driver_full_name ?? '').split(' ').slice(1).join(' ')
+  const first = (identity.driver_full_name ?? identity.driver_id ?? '').split(' ')[0]
+
   return (
-    <header className="sessionbar">
+    <header className="sessionbar" style={{ '--team': team }}>
       <div className="sessionbar__id">
-        <span className="sessionbar__driver">
-          <i className="sessionbar__num num">{identity.driver_number}</i>
-          {identity.driver_acronym}
+        <Headshot src={identity.headshot_url} acronym={identity.driver_acronym}
+                  className="shot--lg" />
+        <i className="sessionbar__num num">{identity.driver_number}</i>
+        <span className="sessionbar__acr">{identity.driver_acronym}</span>
+        <span className="sessionbar__name">
+          <span className="sessionbar__first">{first}</span>{' '}
+          <b>{surname || identity.driver_id}</b>
         </span>
-        <span className="sessionbar__name">{identity.driver_full_name ?? identity.driver_id}</span>
-        <span className="sessionbar__team muted">{identity.team_name ?? '—'}</span>
+        <span className="sessionbar__team">{identity.team_name ?? '—'}</span>
       </div>
 
       <div className="sessionbar__race">
-        <strong>{identity.grand_prix}</strong>
-        <span className="muted">
-          {identity.session_date} · {clipCount} driver clips scored
-        </span>
-        {sessions.length > 1 && (
-          <label className="sessionpick">
-            <span className="sr-only">Driver-weekend</span>
-            {/* A native select on purpose. The product register's rule is earned
-                familiarity — a custom dropdown here would be a reinvented affordance for
-                a standard task, and this one has to work on a projector. */}
-            <select value={sessionId ?? ''} onChange={(e) => onChooseSession(e.target.value)}>
-              {sessions.map((s) => (
-                <option key={s.key} value={s.key}>{s.label} ({s.count})</option>
-              ))}
-            </select>
-          </label>
+        {sessions.length > 1 ? (
+          <SessionPicker sessions={sessions} sessionId={sessionId} onChoose={onChooseSession} />
+        ) : (
+          <strong>{identity.grand_prix}</strong>
         )}
+        <span className="sessionbar__racemeta muted">
+          {identity.session_date ? `${identity.session_date} · ` : ''}{clipCount} driver clips scored
+        </span>
       </div>
 
       <div className="sessionbar__right">

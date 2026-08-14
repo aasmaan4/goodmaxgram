@@ -5,8 +5,14 @@
   align-items: center;
   gap: var(--s-5);
   flex-wrap: wrap;
-  padding: var(--s-3) var(--s-4);
-  background: var(--surface-2);
+  padding: var(--s-2) var(--s-4);
+  background:
+    /* The livery bleeds in from the leading edge and dies within a third of the bar, so
+       the driver on screen is legible at a glance from across a room without the colour
+       ever reaching the panels below, where hue means a reading. */
+    linear-gradient(96deg, color-mix(in oklch, var(--team, var(--papaya)) 26%, transparent) 0%,
+      color-mix(in oklch, var(--team, var(--papaya)) 6%, transparent) 34%, transparent 62%),
+    var(--surface-2);
   border-bottom: 2px solid var(--f1-red);
   position: sticky;
   top: 0;
@@ -15,53 +21,127 @@
 
 .sessionbar__id {
   display: flex;
-  align-items: baseline;
+  align-items: center;
   gap: var(--s-3);
   min-width: 0;
+  /* The livery stripe an F1 timing tower puts down the left of the driver row. */
+  border-left: 3px solid var(--team, var(--papaya));
+  padding-left: var(--s-3);
 }
 
-.sessionbar__driver {
-  display: flex;
-  align-items: center;
-  gap: var(--s-2);
+/* --- headshot ------------------------------------------------------------
+   Monogram underneath, photo on top. The acronym is the identifier; the image is
+   the enhancement, so a dead CDN costs the header nothing but the picture. */
+
+.shot {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  flex: none;
+  border-radius: 50%;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 50% 118%, color-mix(in oklch, var(--team, var(--line-bright)) 70%, transparent),
+      color-mix(in oklch, var(--team, var(--line-bright)) 14%, transparent) 70%),
+    var(--surface);
+  box-shadow: inset 0 0 0 1px color-mix(in oklch, var(--team, var(--line-bright)) 55%, transparent);
+}
+
+.shot--lg {
+  width: 46px;
+  height: 46px;
+}
+
+.shot__fallback {
   font-family: var(--display);
-  font-size: var(--t-lg);
+  font-size: var(--t-3xs);
   font-weight: 700;
-  letter-spacing: -0.02em;
-  color: var(--papaya);
+  letter-spacing: 0.02em;
+  color: var(--ink-2);
+}
+
+.shot__img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* The source crops tight at the chin; nudging up keeps the eyeline centred. */
+  object-position: 50% 12%;
 }
 
 .sessionbar__num {
   display: inline-grid;
   place-items: center;
   min-width: 2.1em;
-  padding: 0.1em 0.35em;
-  background: var(--papaya);
+  padding: 0.12em 0.4em;
+  background: var(--team, var(--papaya));
   color: oklch(0.16 0.01 250);
   font-style: normal;
-  font-size: var(--t-sm);
+  font-size: var(--t-md);
   font-weight: 700;
+  line-height: 1.1;
   /* Angular leading edge — the broadcast gesture, used sparingly. */
   clip-path: polygon(0 0, 100% 0, 92% 100%, 0 100%);
 }
 
+.sessionbar__acr {
+  font-family: var(--display);
+  font-size: var(--t-xl);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: var(--team, var(--papaya));
+}
+
 .sessionbar__name {
   font-size: var(--t-sm);
+  color: var(--ink-2);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.sessionbar__first { color: var(--ink-3); }
+
+.sessionbar__name b {
+  font-family: var(--display);
+  font-size: var(--t-md);
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+
+.sessionbar__team {
+  font-size: var(--t-3xs);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: color-mix(in oklch, var(--team, var(--papaya)) 72%, var(--ink));
+  white-space: nowrap;
 }
 
 .sessionbar__race {
   display: flex;
   flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
   line-height: 1.3;
   font-size: var(--t-2xs);
   margin-left: auto;
-  text-align: right;
 }
 
 .sessionbar__race strong {
   font-family: var(--display);
   font-size: var(--t-sm);
   letter-spacing: -0.01em;
+}
+
+.sessionbar__racemeta { font-size: var(--t-3xs); }
+
+@media (max-width: 780px) {
+  .sessionbar__name,
+  .sessionbar__racemeta { display: none; }
 }
 
 .sessionbar__right {
@@ -1169,40 +1249,182 @@
 }
 
 /* --- session picker ------------------------------------------------------
-   Native <select>: the product register's rule is earned familiarity, and a
-   custom dropdown for a standard task is a reinvented affordance. Styled only
-   as far as making it match the bar it sits in. */
+   A native <select> cannot show a face, a livery or a flagged count, and those
+   three are the whole basis of the choice. Grouped by race, because two drivers
+   are only comparable inside one. */
 
-.sessionpick select {
-  appearance: none;
-  padding: var(--s-1) var(--s-5) var(--s-1) var(--s-2);
+.racepick { position: relative; }
+
+.racepick__trigger {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  padding: var(--s-1) var(--s-3);
   border: 1px solid var(--line-bright);
   border-radius: var(--radius);
-  background: var(--surface-2);
-  color: var(--ink-2);
-  font-family: var(--mono);
-  font-size: var(--t-3xs);
-  cursor: pointer;
-  /* Caret drawn in the border colour so it reads as chrome, not as data. */
-  background-image: linear-gradient(45deg, transparent 50%, currentColor 50%),
-    linear-gradient(135deg, currentColor 50%, transparent 50%);
-  background-position: right 12px center, right 7px center;
-  background-size: 5px 5px, 5px 5px;
-  background-repeat: no-repeat;
+  background: var(--surface);
+  font-family: var(--display);
+  font-size: var(--t-sm);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--ink);
   transition: border-color var(--d-fast) var(--ease-out-expo),
-    color var(--d-fast) var(--ease-out-expo);
+    background var(--d-fast) var(--ease-out-expo);
 }
 
-.sessionpick select:hover {
-  border-color: var(--papaya);
-  color: var(--ink);
+.racepick__trigger:hover,
+.racepick__trigger.is-open {
+  border-color: var(--f1-red);
+  background: color-mix(in oklch, var(--f1-red) 12%, var(--surface));
 }
 
-/* The native option list is drawn by the OS, which ignores the page's dark
-   surface tokens on some platforms. Setting both sides keeps it readable. */
-.sessionpick option {
+.racepick__trigger-label {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.racepick__year { color: var(--ink-3); font-family: var(--mono); font-size: var(--t-2xs); }
+.racepick__flag { font-size: var(--t-md); line-height: 1; }
+
+.racepick__chev {
+  color: var(--ink-3);
+  transition: transform var(--d-fast) var(--ease-out-expo);
+}
+
+.racepick__trigger.is-open .racepick__chev { transform: rotate(180deg); }
+
+.racepick__menu {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  min-width: 340px;
+  max-height: min(68vh, 560px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  z-index: var(--z-overlay);
+  background: var(--surface);
+  border: 1px solid var(--f1-red);
+  border-radius: var(--radius);
+  box-shadow: 0 18px 44px oklch(0.08 0.01 250 / 0.72);
+  animation: racepick-in var(--d-fast) var(--ease-out-expo);
+  text-align: left;
+}
+
+@keyframes racepick-in {
+  from { opacity: 0; transform: translateY(-6px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .racepick__menu { animation: none; }
+}
+
+.racepick__grouphead {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  padding: var(--s-2) var(--s-3);
+  position: sticky;
+  top: 0;
   background: var(--surface-2);
-  color: var(--ink);
+  border-bottom: 1px solid var(--line);
+  font-size: var(--t-2xs);
+}
+
+.racepick__group + .racepick__group .racepick__grouphead { border-top: 1px solid var(--line); }
+
+.racepick__gp {
+  font-family: var(--display);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.racepick__drivers {
+  margin-left: auto;
+  font-size: var(--t-3xs);
+  color: var(--ink-3);
+}
+
+.racepick__row {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  width: 100%;
+  padding: var(--s-2) var(--s-3);
+  text-align: left;
+  border-left: 3px solid transparent;
+  transition: background var(--d-fast) var(--ease-out-expo),
+    border-color var(--d-fast) var(--ease-out-expo);
+}
+
+.racepick__row:hover,
+.racepick__row:focus-visible {
+  background: color-mix(in oklch, var(--team) 14%, transparent);
+  border-left-color: var(--team);
+}
+
+.racepick__row.is-selected {
+  background: color-mix(in oklch, var(--team) 20%, transparent);
+  border-left-color: var(--team);
+}
+
+.racepick__who {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  line-height: 1.25;
+}
+
+.racepick__acr {
+  font-family: var(--display);
+  font-size: var(--t-md);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--team);
+}
+
+.racepick__team {
+  font-size: var(--t-3xs);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+.racepick__counts {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+  margin-left: auto;
+  font-size: var(--t-3xs);
+  white-space: nowrap;
+}
+
+/* The one reason to switch driver-weekend, so it carries the alert hue rather than
+   the livery — this is a reading, not identity. */
+.racepick__flagged {
+  padding: 1px var(--s-2);
+  border: 1px solid color-mix(in oklch, var(--q-stressed) 55%, transparent);
+  background: color-mix(in oklch, var(--q-stressed) 18%, transparent);
+  color: var(--q-stressed);
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+/* Replaces the flagged count on the row already loaded: what is on screen is not a
+   reason to switch, and leaving both would read as two competing calls to action. */
+.racepick__viewing {
+  padding: 1px var(--s-2);
+  border-radius: 999px;
+  background: var(--team);
+  color: oklch(0.16 0.01 250);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 560px) {
+  .racepick__menu { min-width: min(88vw, 340px); }
 }
 
 /* --- track map ------------------------------------------------------------ */
