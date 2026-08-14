@@ -1,4 +1,4 @@
-# Pinned on purpose. An unpinned dep that resolves differently on the HF Space than
+﻿# Pinned on purpose. An unpinned dep that resolves differently on the HF Space than
 # on your laptop costs a 20-minute rebuild to discover. See docs/TEAM.md rule 6.
 #
 # Python 3.11 or 3.12 ONLY. Not 3.14 — torch publishes no wheels for it and the
@@ -23,3 +23,5 @@ duckdb==1.5.5          # reads the HF parquet remotely, column-pruned — no 2.5
 fastapi==0.115.6
 uvicorn[standard]==0.34.0
 # python-multipart   <- add when /analyze accepts a real upload (issue #6)
+# note: keep dependency pins aligned with CI runtime
+

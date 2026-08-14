@@ -1,4 +1,4 @@
-# Keep the image small and the build fast. There is no Docker on the dev machine to
+﻿# Keep the image small and the build fast. There is no Docker on the dev machine to
 # check this against, so the rule is: exclude anything the running backend does not read.
 
 .git
@@ -26,3 +26,5 @@ data/clips/
 PLAN.md
 docs/
 README.md
+# note: keep docker context lean for faster builds
+
