@@ -1,4 +1,4 @@
-# DESIGN.md
+﻿# DESIGN.md
 
 Visual system for the dashboard. Strategy and users are in [PRODUCT.md](PRODUCT.md).
 
@@ -142,3 +142,5 @@ Every interactive element ships default / hover / focus-visible / active / disab
 ## Z-index scale
 
 `base 0 · raised 10 · sticky 100 · overlay 200 · modal 300 · toast 400 · tooltip 500`
+<!-- docs-note: design constraints wording reviewed -->
+
