@@ -1,0 +1,83 @@
+{
+  "model": "openai/whisper-base.en",
+  "clips": {
+    "2024_Hungarian_Grand_Prix_MAXVER01_1_20240721_142025": {
+      "hypothesis": "Yeah, are you a ticket? Okay, ready, it's good. Now folks, I'll balance.",
+      "wer": 0.5833,
+      "agreement": 0.4167,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_MAXVER01_1_20240721_150531": {
+      "hypothesis": "Understepper.",
+      "wer": 1.0,
+      "agreement": 0.0,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_MAXVER01_1_20240721_150711": {
+      "hypothesis": "The incident is under investigation. I think our recommendation is you let this go. We can talk about it later. If you let Lando pass down to turn one. Why can't they not just say what they think? And then we decide that's the",
+      "wer": 0.0909,
+      "agreement": 0.9091,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_MAXVER01_1_20240721_150811": {
+      "hypothesis": "Okay, so you can describe people of the track then. And you can tell the FAA that's what we're going to make now. Just describe people off the road.",
+      "wer": 0.2258,
+      "agreement": 0.7742,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_MAXVER01_1_20240721_151819": {
+      "hypothesis": "Would you like a change for the high speed diff max? 10-4, 10-11.",
+      "wer": 0.3,
+      "agreement": 0.7,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_MAXVER01_1_20240721_152754": {
+      "hypothesis": "I can't break. I can not handle corners. What am I just thinking about? Copy that much.",
+      "wer": 0.625,
+      "agreement": 0.375,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_MAXVER01_1_20240721_155218": {
+      "hypothesis": "A minus 5.5 price and it takes its dazzle. It's unbelievable.",
+      "wer": 0.6429,
+      "agreement": 0.3571,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_MAXVER01_1_20240721_155850": {
+      "hypothesis": "Mode 9. Press and hold the overtake. Then press and hold",
+      "wer": 0.6071,
+      "agreement": 0.3929,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_MAXVER01_1_20240721_160049": {
+      "hypothesis": "It's quite impressive how we let ourselves get undercut at this completely f***ing race.",
+      "wer": 0.4615,
+      "agreement": 0.5385,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_MAXVER01_1_20240721_161727": {
+      "hypothesis": "That's some gentle erosion.",
+      "wer": 0.8636,
+      "agreement": 0.1364,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_MAXVER01_1_20240721_162956": {
+      "hypothesis": "Should you leave the car, is it? I think you were behind at the apex, mate. Okay, whatever, mate?",
+      "wer": 0.2778,
+      "agreement": 0.7222,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_MAXVER01_1_20240721_163209": {
+      "hypothesis": "Yeah, we've done the braking. I'm not even going to get into a radio climb with the other team's max. We'll let this shoot us do that thing. It's childish on the radio. Childish.",
+      "wer": 0.3548,
+      "agreement": 0.6452,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_MAXVER01_1_20240721_164513": {
+      "hypothesis": "Understand the medical delicate. Under put for conditions. Under the medical. Underfoot. Underput. Under make conditions.",
+      "wer": 0.825,
+      "agreement": 0.175,
+      "degenerate": null
+    }
+  }
+}

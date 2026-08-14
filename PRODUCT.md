@@ -28,12 +28,37 @@ follows from that sentence — most importantly, the interface must always be ab
 | **Primary, immediate** | A hackathon judge, 3 minutes, possibly on a projector. Needs to grasp what it does, see it work on real data, and find the reason to trust it — fast. |
 | **Never** | A team principal using it to evaluate a driver. The output is framed as "someone should listen to this", never as a score, and never as grounds for a disciplinary or contractual decision. This is a hard product boundary, not a disclaimer. |
 
+## The one recommendation it makes
+
+Everything above stops at *"this moment deserves a human listen"*, which is honest and is
+also not yet a decision — the engineer still has to make one. So there is exactly one
+recommendation in the product, and it is about the **radio channel**, not about the driver:
+how much traffic they can absorb right now (`backend/advisor.py`).
+
+This stays inside the boundary above, and the distinction is not a technicality. A comms
+window says *"a long call is expensive at this moment"*. A driver score says *"this driver
+is worse than that one"*. The first is a property of the channel and can be wrong without
+following anyone into a contract negotiation. The second is the thing this project refuses
+to build, and adding a 0–100 risk number would be exactly that thing wearing a different
+name.
+
+Two rules keep it there:
+
+1. **Every uncertainty degrades toward OPEN, never toward CLOSED.** The only power this
+   layer has over an engineer is to *restrict* comms, so restricting on a reading the
+   project has already called weak — provisional baseline, suspect speaker, refused
+   state, low confidence — is the single failure that could do harm. It is a safety
+   property, and `eval/test_advisor.py` pins it rather than trusting a comment.
+2. **Safety traffic is a literal term match, never a classifier.** A model that is 96%
+   right about intent is 4% wrong about a fire, and those two errors do not cost the same.
+
 ## The job
 
 1. Show me the moments worth listening to, ranked, out of a whole session.
 2. Show me *why* you flagged each one — the exact contribution of each feature.
 3. Tell me when you are not sure, and tell me what would have confounded the reading.
 4. Let me hear it myself.
+5. Tell me whether this is a moment to be on the radio at all — and let me disagree.
 
 Interpretability is not a feature here, it is the product. The fusion layer is linear
 specifically so a contribution *is* `weight × z` — an exact attribution, not an

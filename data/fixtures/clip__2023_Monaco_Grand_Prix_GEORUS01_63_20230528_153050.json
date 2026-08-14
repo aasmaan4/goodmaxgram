@@ -22,7 +22,8 @@
     "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
     "segments": [],
     "dataset_transcription": "Can I have a shot, Ocon? Or is Lewis capturing him?",
-    "asr_agreement": null
+    "asr_agreement": 0.0,
+    "asr_text": "All gone."
   },
   "prosody": {
     "f0_mean": {
@@ -39,7 +40,7 @@
     },
     "pause_ratio": {
       "raw": 0.4947,
-      "z": -1.3363150258174816
+      "z": -0.8693860733415747
     },
     "rms_mean": {
       "raw": 0.1153,
@@ -47,11 +48,15 @@
     },
     "jitter": {
       "raw": 1.4495,
-      "z": null
+      "z": -0.028303337948008298
     },
     "shimmer": {
       "raw": 12.4766,
-      "z": null
+      "z": 1.665519863832253
+    },
+    "hnr": {
+      "raw": 3.5598,
+      "z": -0.2156563025123097
     }
   },
   "ser": [
@@ -69,10 +74,11 @@
     "model_name": "not-run"
   },
   "fusion": {
-    "arousal": -0.325,
+    "arousal": -0.3799,
     "valence": 0.2499,
     "label": "UNCERTAIN",
     "confidence": 0.0,
+    "uncertain_reason": "no_speech",
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -101,13 +107,42 @@
       {
         "feature": "pause_ratio",
         "weight": -0.1176,
-        "z": -1.3363,
-        "signed_contribution": 0.1571
+        "z": -0.8694,
+        "signed_contribution": 0.1022
       }
     ],
+    "strain": 0.3482,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.29,
+        "z": -0.0283,
+        "signed_contribution": -0.0082
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.26,
+        "z": 1.6655,
+        "signed_contribution": 0.433
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.29,
+        "z": -0.2157,
+        "signed_contribution": 0.0625
+      },
+      {
+        "feature": "pause_ratio",
+        "weight": 0.16,
+        "z": -0.8694,
+        "signed_contribution": -0.1391
+      }
+    ],
+    "channel_mismatch": false,
+    "effort_quality": null,
     "arousal_ci": {
-      "low": -0.7155,
-      "high": 0.091,
+      "low": -0.7347,
+      "high": 0.0674,
       "draws": 1000
     }
   },
@@ -164,12 +199,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:29:36+00:00",
+    "computed_at": "2026-08-14T13:23:41+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 1.28,
@@ -614,5 +649,21 @@
       "duration_s": 5.328,
       "sample_rate": 16000
     }
+  },
+  "advisory": {
+    "radio_window": "OPEN",
+    "window_reason": "No restriction from this reading: there was not enough readable speech in this transmission; the state reading was refused, not produced; confidence 0.0 is below the 0.35 floor. Comms stay open deliberately \u2014 restricting a call on a reading this project has already called weak is the one failure that could do harm.",
+    "word_budget": 26,
+    "intent": "physical_strain",
+    "hazard_terms": [],
+    "downplay_terms": [],
+    "overrides": [
+      "degraded"
+    ],
+    "action": {
+      "headline": "No comms call from this clip \u2014 listen to it yourself.",
+      "rationale": "This is what the tool is for: it has surfaced a moment and declined to draw a conclusion from it. The audio and the transcript are on screen for exactly this case."
+    },
+    "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }
 }

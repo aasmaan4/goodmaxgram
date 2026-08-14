@@ -32,6 +32,11 @@ jobs:
       - name: correlation unit tests
         run: python eval/test_correlate.py
 
+      # The comms layer can only ever hurt an engineer by restricting comms, so its
+      # fail-safe direction is a safety property rather than a preference.
+      - name: advisor unit tests
+        run: python eval/test_advisor.py
+
       - name: schema validation (mocks)
         run: python scripts/03_validate_schema.py
 
@@ -39,6 +44,26 @@ jobs:
       # This is the check that catches a scoring run that silently changed the payload shape.
       - name: schema validation (all committed fixtures)
         run: python scripts/03_validate_schema.py data/fixtures/*.json
+
+      # A repeated clip_id is invisible on the API — FixtureStore keys on it — and visible
+      # in the offline bundle, which fetches every file the index lists. That is the one
+      # path that has to work when everything else is down.
+      - name: no duplicate clip fixtures
+        run: |
+          python - <<'PY'
+          import collections, glob, json, sys
+          seen = collections.Counter(
+              json.load(open(p))["identity"]["clip_id"]
+              for p in glob.glob("data/fixtures/clip__*.json")
+          )
+          dupes = {cid: n for cid, n in seen.items() if n > 1}
+          if dupes:
+              print(f"{len(dupes)} duplicated clip_id(s):")
+              for cid, n in list(dupes.items())[:5]:
+                  print(f"  {cid} x{n}")
+              sys.exit(1)
+          print(f"{len(seen)} clip fixtures, no duplicates")
+          PY
 
   frontend:
     name: frontend build

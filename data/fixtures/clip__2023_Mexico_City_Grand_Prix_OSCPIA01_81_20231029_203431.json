@@ -22,7 +22,8 @@
     "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
     "segments": [],
     "dataset_transcription": "So I just feel like they're coming back to me. Copy.",
-    "asr_agreement": null
+    "asr_agreement": 0.3636,
+    "asr_text": "DRS, look, they're coming back tonight. Copy."
   },
   "prosody": {
     "f0_mean": {
@@ -47,11 +48,15 @@
     },
     "jitter": {
       "raw": 1.7452,
-      "z": null
+      "z": -0.23567962002641482
     },
     "shimmer": {
       "raw": 13.5981,
-      "z": null
+      "z": 2.0522579944229173
+    },
+    "hnr": {
+      "raw": 0.0819,
+      "z": -0.9454656215212071
     }
   },
   "ser": [
@@ -72,7 +77,8 @@
     "arousal": 0.3724,
     "valence": 0.2103,
     "label": "CALM",
-    "confidence": 0.562,
+    "confidence": 0.45,
+    "uncertain_reason": null,
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -99,9 +105,32 @@
         "signed_contribution": 0.0587
       }
     ],
+    "strain": 0.8802,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.3452,
+        "z": -0.2357,
+        "signed_contribution": -0.0814
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.3095,
+        "z": 2.0523,
+        "signed_contribution": 0.6352
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.3452,
+        "z": -0.9455,
+        "signed_contribution": 0.3264
+      }
+    ],
+    "channel_mismatch": false,
+    "effort_quality": null,
     "arousal_ci": {
-      "low": -0.0433,
-      "high": 1.094,
+      "low": -0.2004,
+      "high": 1.0712,
       "draws": 1000
     }
   },
@@ -154,12 +183,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:30:43+00:00",
+    "computed_at": "2026-08-14T13:23:15+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 2.266,
@@ -599,5 +628,21 @@
       "duration_s": 4.248,
       "sample_rate": 16000
     }
+  },
+  "advisory": {
+    "radio_window": "OPEN",
+    "window_reason": "No restriction from this reading: this driver's baseline is provisional, so the deviation is not reliable. Comms stay open deliberately \u2014 restricting a call on a reading this project has already called weak is the one failure that could do harm.",
+    "word_budget": 26,
+    "intent": "unknown",
+    "hazard_terms": [],
+    "downplay_terms": [],
+    "overrides": [
+      "degraded"
+    ],
+    "action": {
+      "headline": "No comms call from this clip \u2014 listen to it yourself.",
+      "rationale": "This is what the tool is for: it has surfaced a moment and declined to draw a conclusion from it. The audio and the transcript are on screen for exactly this case."
+    },
+    "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }
 }

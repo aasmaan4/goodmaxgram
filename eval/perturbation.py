@@ -50,6 +50,7 @@ from __future__ import annotations
 import argparse
 import json
 import pathlib
+import re
 import sys
 import time
 import warnings
@@ -86,6 +87,12 @@ FEATURE_SOURCE = {
     "rms_mean": "rms_mean",
     "pause_ratio": "pause_ratio_timeline",
     "articulation_rate": "articulation_rate",
+    # C35. The strain axis. Present here so the harness scores the same model production
+    # does — without them `fuse()` would return strain 0.0 for every variant and the
+    # report would be quietly describing a different pipeline.
+    "jitter": "jitter",
+    "shimmer": "shimmer",
+    "hnr": "hnr",
 }
 
 # Praat manipulation bounds. The pitch floor/ceiling must bracket real speech or the
@@ -221,6 +228,88 @@ def pure_noise(audio: np.ndarray, sr: int) -> np.ndarray:
     return rng.normal(0.0, 0.05, size=audio.size)
 
 
+# --- the adversarial set --------------------------------------------------------
+#
+# Everything below replaces the driver audio entirely with a signal that contains no
+# speech. The correct answer to every one of them is a refusal WITH A REASON, and the
+# reason must be `no_speech` rather than `low_confidence` — a system that reaches
+# "uncertain" by way of two channels disagreeing about static got the right answer for the
+# wrong reason, and would get it wrong on the next clip.
+#
+# Each one is a distinct way for the refusal path to be open, and they are separated on
+# purpose: C27 was exactly this failure, found because ONE of these rows existed.
+
+
+def silence(audio: np.ndarray, sr: int) -> np.ndarray:
+    """Digital silence. No energy at all — the degenerate input."""
+    return np.zeros_like(audio)
+
+
+def dc_offset(audio: np.ndarray, sr: int) -> np.ndarray:
+    """A constant. Maximum RMS, zero information.
+
+    This is the input that breaks an energy-based gate, because `rms_mean` reads high while
+    nothing whatsoever is happening. C27's fix was to stop trusting intensity; this row is
+    what proves the fix rather than asserting it.
+    """
+    return np.full_like(audio, 0.4)
+
+
+def single_click(audio: np.ndarray, sr: int) -> np.ndarray:
+    """One full-scale sample in an otherwise silent clip.
+
+    A broadband impulse: energy at every frequency, for one sample. Peak normalisation
+    cannot rescue it and no pitch tracker should find a voice in it.
+    """
+    out = np.zeros_like(audio)
+    out[out.size // 2] = 1.0
+    return out
+
+
+def fragment(seconds: float):
+    """Real driver speech, truncated far below anything readable.
+
+    Not noise — this is the driver, and the audio is genuine. It is still not enough to
+    measure: `insufficient_speech` gates on 1.5s of voiced time, and the honest answer to a
+    third of a second of radio is that there is nothing to say about it.
+    """
+
+    def run(audio: np.ndarray, sr: int) -> np.ndarray:
+        return audio[: max(1, int(seconds * sr))]
+
+    return run
+
+
+def engine_roar(audio: np.ndarray, sr: int) -> np.ndarray:
+    """A low-frequency aperiodic bed, the shape of an open radio channel with no one on it.
+
+    Brownian noise (integrated white noise) has a 1/f^2 spectrum, so almost all of its
+    energy sits under a few hundred Hz — the same band as speech F0, and the reason a
+    naive pitch tracker can be fooled by engine noise. It is still aperiodic, so
+    `voiced_fraction` is the discriminator that has to hold here.
+    """
+    rng = np.random.default_rng(20240722)
+    brown = np.cumsum(rng.normal(0.0, 1.0, size=audio.size))
+    brown -= brown.mean()
+    peak = np.max(np.abs(brown)) or 1.0
+    return 0.6 * brown / peak
+
+
+def music_tone(audio: np.ndarray, sr: int) -> np.ndarray:
+    """A sustained chord with vibrato. Strongly periodic, and not a person.
+
+    This row is deliberately the hardest one and is NOT scored as a hard failure. Our gate
+    is a speech-presence gate, not a music detector: it asks whether frames carry a
+    detectable F0, and a chord does. Whether the pipeline refuses this is therefore a
+    finding to report rather than a property we have engineered, and the report says which.
+    """
+    t = np.arange(audio.size) / sr
+    vibrato = 1.0 + 0.02 * np.sin(2 * np.pi * 5.5 * t)
+    tone = sum(np.sin(2 * np.pi * f * vibrato * t) for f in (220.0, 277.2, 329.6))
+    peak = np.max(np.abs(tone)) or 1.0
+    return 0.7 * tone / peak
+
+
 # --- the test matrix ------------------------------------------------------------
 #
 # `expect` is the PRE-SPECIFIED prediction, written before the run. `feature` names the
@@ -293,10 +382,79 @@ PERTURBATIONS = [
         "expect_arousal": "uncertain",
         "why": "the pipeline must decline to label static",
     },
+    {
+        "name": "digital silence",
+        "fn": silence,
+        "control": "raw",
+        "feature": None,
+        "expect_feature": None,
+        "expect_arousal": "uncertain",
+        "why": "no energy at all — the degenerate input, and the one an empty buffer produces",
+    },
+    {
+        "name": "DC offset (constant)",
+        "fn": dc_offset,
+        "control": "raw",
+        "feature": None,
+        "expect_feature": None,
+        "expect_arousal": "uncertain",
+        "why": "maximum RMS with zero information: the input that defeats an energy-based gate",
+    },
+    {
+        "name": "single click",
+        "fn": single_click,
+        "control": "raw",
+        "feature": None,
+        "expect_feature": None,
+        "expect_arousal": "uncertain",
+        "why": "a one-sample impulse is broadband energy and no voice",
+    },
+    {
+        "name": "0.3s fragment of real speech",
+        "fn": fragment(0.3),
+        "control": "raw",
+        "feature": None,
+        "expect_feature": None,
+        "expect_arousal": "uncertain",
+        "why": "genuine driver audio, far below the 1.5s of voiced time the gate requires",
+    },
+    {
+        "name": "engine roar (aperiodic, low-frequency)",
+        "fn": engine_roar,
+        "control": "raw",
+        "feature": None,
+        "expect_feature": None,
+        "expect_arousal": "uncertain",
+        "why": "energy in the F0 band with no periodicity — voiced_fraction is what has to catch it",
+    },
+    {
+        "name": "music (sustained chord)",
+        "fn": music_tone,
+        "control": "raw",
+        "feature": None,
+        "expect_feature": None,
+        "expect_arousal": "uncertain",
+        "hard": False,
+        "expect_reason": None,
+        "why": "strongly periodic and not a person; our gate detects speech presence, not music, "
+               "so this row is reported rather than engineered",
+    },
 ]
 
 for _spec_default in PERTURBATIONS:
     _spec_default.setdefault("kind", "audio")
+    # A hard row is one that must hold on EVERY clip or the run fails. Directional rows can
+    # legitimately miss on a clip with a weak pitch track; invariance and the refusal path
+    # cannot, because both are properties of the build rather than of the audio.
+    _spec_default.setdefault("hard", _spec_default["expect_arousal"] in ("same", "uncertain"))
+    # Refusing for the right reason is part of the prediction. `no_speech` means the gate
+    # saw that there was no readable voice; `low_confidence` means it labelled the static
+    # and then hedged, which is the same answer arrived at by luck. Only the music row,
+    # which our gate is not built to catch, accepts any refusal at all.
+    if _spec_default["expect_arousal"] == "uncertain":
+        _spec_default.setdefault("expect_reason", "no_speech")
+    else:
+        _spec_default.setdefault("expect_reason", None)
 
 # How large a change counts as a change at all. Below this, "up" and "down" are noise and the
 # honest verdict is "no movement", which is scored as a miss for a directional prediction and
@@ -386,10 +544,10 @@ def score_variant(audio: np.ndarray, sr: int, word_count: int, populations: dict
     for feature, source in FEATURE_SOURCE.items():
         values = list(populations[feature])
         values[index] = prosody.get(source)
-        feature_z[feature] = fusion.leave_one_out_z(values, index)
+        feature_z[feature] = fusion.leave_one_out_z(values, index, feature)
     ser_values = list(populations["ser_arousal"])
     ser_values[index] = ser.get("arousal")
-    feature_z["ser_arousal"] = fusion.leave_one_out_z(ser_values, index)
+    feature_z["ser_arousal"] = fusion.leave_one_out_z(ser_values, index, "ser_arousal")
 
     flags = {
         "low_snr": bool(prosody.get("low_snr", False)),
@@ -514,6 +672,7 @@ def run_session(race: str, driver: str, args) -> tuple[dict, dict, int]:
                 "d_arousal": d_arousal,
                 "label_control": control["fused"]["label"],
                 "label_variant": variant["fused"]["label"],
+                "reason_variant": variant["fused"].get("uncertain_reason"),
                 "insufficient": variant["fused"]["label"] == "UNCERTAIN",
             })
 
@@ -532,7 +691,7 @@ def hard_failures(results: dict) -> list[str]:
     invariance is exact arithmetic, and labelling static is the failure a judge will try
     on stage.
     """
-    hard = [p["name"] for p in PERTURBATIONS if p["expect_arousal"] in ("same", "uncertain")]
+    hard = [p["name"] for p in PERTURBATIONS if p["hard"]]
     return [
         name for name in hard
         if (results.get(name) or []) and not all(_passes(name, r) for r in results[name])
@@ -572,6 +731,10 @@ def main() -> None:
     # evidence the response is a property of the method rather than of the demo session.
     sessions = []
     for path in sorted(FEATURES_DIR.glob("segments__*.json")):
+        # Finder/iCloud "name 2.json" copies are byte-identical duplicates. Globbing them
+        # lists a driver-weekend twice with identical numbers and inflates every total.
+        if re.search(r" \d+$", path.stem):
+            continue
         stem = path.stem.replace("segments__", "")
         race, _, driver = stem.rpartition("__")
         sessions.append((race, driver))
@@ -698,7 +861,11 @@ def _spec(name: str) -> dict:
 def _passes(name: str, row: dict) -> bool:
     spec = _spec(name)
     if spec["expect_arousal"] == "uncertain":
-        return row["label_variant"] == "UNCERTAIN"
+        if row["label_variant"] != "UNCERTAIN":
+            return False
+        # Refusing for the stated reason is part of the prediction — see the note beside
+        # `expect_reason` in the matrix.
+        return spec["expect_reason"] in (None, row.get("reason_variant"))
     return direction(row["d_arousal"]) == spec["expect_arousal"]
 
 
@@ -738,7 +905,9 @@ def render(results: dict, args, n_clips: int, populations: dict | None = None) -
         arous = [r["d_arousal"] for r in rows]
         arous_txt = f"{np.mean(arous):+.3f}" if arous else "—"
         if spec["expect_arousal"] == "uncertain":
-            arous_txt = f"{sum(1 for r in rows if r['insufficient'])}/{len(rows)} UNCERTAIN"
+            refused = sum(1 for r in rows if r["insufficient"])
+            reasons = sorted({r.get("reason_variant") or "—" for r in rows if r["insufficient"]})
+            arous_txt = f"{refused}/{len(rows)} refused ({', '.join(reasons) or '—'})"
 
         lines.append(
             f"| {spec['name']} | {spec['feature'] or 'the refusal path'} | "
@@ -794,6 +963,48 @@ def render(results: dict, args, n_clips: int, populations: dict | None = None) -
                 "",
                 "It was found by a known-answer test rather than by inspection, which is the "
                 "argument for having one.",
+                "",
+            ]
+
+    # The adversarial block gets its own section because it answers a different question
+    # from the directional rows. Those ask "does the instrument respond correctly"; these
+    # ask "does it know when to say nothing", which is the one a judge tests on stage.
+    adversarial = [s for s in PERTURBATIONS
+                   if s["expect_arousal"] == "uncertain" and (results.get(s["name"]) or [])]
+    if adversarial:
+        soft = [s for s in adversarial if not s["hard"]]
+        lines += [
+            "### The adversarial set — does it know when to say nothing",
+            "",
+            "Each row replaces the driver audio entirely with a signal that contains no speech, "
+            "and the correct answer to every one is a refusal **with the right reason**. "
+            "`no_speech` means the gate saw there was no readable voice; `low_confidence` means "
+            "it labelled the input and then hedged — the same answer arrived at by luck, and a "
+            "pass we do not accept. Every row except the music one is a **hard** row: it must "
+            "hold on every clip or the run exits non-zero.",
+            "",
+        ]
+        for spec in adversarial:
+            rows = results[spec["name"]]
+            passes = sum(1 for r in rows if _passes(spec["name"], r))
+            mark = "hard" if spec["hard"] else "reported"
+            lines.append(f"- **{spec['name']}** ({mark}) — {passes}/{len(rows)}. {spec['why']}.")
+        lines.append("")
+        for spec in soft:
+            rows = results[spec["name"]]
+            missed = [r for r in rows if not _passes(spec["name"], r)]
+            if not missed:
+                continue
+            lines += [
+                f"**Finding: `{spec['name']}` is not refused on {len(missed)} of {len(rows)} "
+                f"clips.** This is a real gap and it is stated rather than engineered away. "
+                f"`insufficient_speech` is a *speech-presence* gate: it asks whether frames "
+                f"carry a detectable F0, and a sustained chord does. Closing it would need a "
+                f"discriminator that separates a voice from any other periodic source, which "
+                f"is a different and much larger problem than the one this gate solves. Until "
+                f"then the honest position is that the pipeline rejects noise, silence, "
+                f"impulses, low-frequency rumble and audio that is simply too short — and "
+                f"does not detect music.",
                 "",
             ]
 

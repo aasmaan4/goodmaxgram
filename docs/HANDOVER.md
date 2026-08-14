@@ -23,7 +23,8 @@ to show our reasoning. Two axes (arousal × valence) instead of one flat label, 
 what lets us detect **fatigue** — a state categorical emotion models have no class for.
 Z-scored against each driver's **own** baseline, joined to real lap telemetry.
 
-Read in this order: **[getting-started.md](getting-started.md)** → **[../PLAN.md](../PLAN.md)**
+Read in this order: **[getting-started.md](getting-started.md)** → **[flow.md](flow.md)** →
+**[../PLAN.md](../PLAN.md)**
 → **[part0-findings.md](part0-findings.md)** → **[schema.md](schema.md)** when you touch
 API data → **[deploy.md](deploy.md)** when you ship.
 
@@ -69,7 +70,11 @@ half-built parts.
 | Design system | ✅ [PRODUCT.md](../PRODUCT.md) + [DESIGN.md](../DESIGN.md), contrast verified |
 | Agent guidelines | ✅ [AGENTS.md](../AGENTS.md) — auto-loaded by most coding agents |
 | Correlation engine | ✅ [#8](../../issues/8) — tyre-age residuals, lead/lag, permutation test, alerts |
-| ASR + VAD | ❌ [#6](../../issues/6) remainder — transcripts are the dataset's, not ours |
+| **ASR** | ✅ `make wer` — Whisper with anti-loop decode settings and a degenerate detector. **33.6% agreement over 157 clips / 2,703 reference words**, 0 degenerate. Sidecar fills `transcript.asr_agreement`. Displayed text is still the dataset's, on purpose. VAD remains open |
+| **Strain axis** | ✅ C35 — jitter/shimmer/HNR were extracted from Part 2 and reached nothing. Now `fusion.STRAIN_WEIGHTS`, with `effort_quality` splitting clean effort from strained |
+| **Adversarial refusal suite** | ✅ 7 constructed inputs, each must refuse *with the reason* `no_speech`. Found C34 |
+| **Comms layer** | ✅ `backend/advisor.py` — window, word budget, action, message compression. Fail-safe direction pinned by `eval/test_advisor.py` |
+| **Channel independence** | ✅ `make channels` — third independent line of evidence on C33, and a measured null that keeps `rms_mean` on the arousal axis |
 | Replay Mode | ✅ [#11](../../issues/11) — accelerated session transport, scrubber, pause-on-alert |
 | HF Space | 🚫 not the production path — see [deploy.md](deploy.md); Vercel serves UI + API |
 
@@ -125,6 +130,58 @@ engineer populations (141.0 vs 142.6 Hz). HNR does (2.62 vs 7.15) and is an inde
 check, since it is not used for the assignment. But final validation of speaker
 separation needs a human ear, not another metric.
 
+**Two new lines of evidence, and both point the same way (`make channels`).**
+
+*First — the channels covary when they should not.* If they really held two people, a
+feature measured on the driver should not track the same feature measured on the engineer
+*in the same clip*:
+
+| feature | n | \|r\| | permutation p |
+|---|---|---|---|
+| `f0_mean` | 39 | **0.469** | 0.0030 |
+| `rms_mean` | 40 | 0.413 | 0.0081 |
+| `hnr` | 40 | 0.243 | 0.1463 |
+| `jitter` | 39 | 0.130 | 0.4252 |
+| `shimmer` | 39 | 0.058 | 0.7259 |
+
+Two people's pitch does not covary at r=0.47. There are two explanations — the channels
+share a speaker, or a per-clip recording effect moves both estimates — and the ordering
+discriminates: **HNR does not reach significance**, and HNR is the feature the assignment
+never sees (C23) and the one that *does* separate the two speaker populations. A recording
+artefact should drag it along. It does not.
+
+*Second, and stronger — the engineer channel is not like this.* The engineer channel is the
+control that matters: same clips, same recordings, same codec, same session. Sample size is
+the confound (the widest relative gap shrinks as n grows, and the engineer channel usually
+has more clips), so the engineer's pitch is subsampled to the driver's n, 2,000 times:
+
+| weekend / driver | n | driver gap | engineer median | p |
+|---|---|---|---|---|
+| 2023 Mexico City / OSCPIA01 | 5 | 0.37 | 0.46 | 0.83 |
+| 2023 Miami / MAXVER01 | 9 | **0.68** | 0.37 | 0.0125 |
+| 2023 Monaco / GEORUS01 | 10 | **0.37** | 0.25 | 0.0005 |
+| 2023 United States / LANNOR01 | 14 | **0.63** | 0.27 | 0.0005 |
+| 2024 Hungarian / LANNOR01 | 8 | 0.49 | 0.38 | 0.24 |
+| 2024 Hungarian / LEWHAM01 | 8 | **0.64** | 0.29 | 0.0005 |
+| 2024 Hungarian / MAXVER01 | 10 | 0.36 | 0.25 | 0.077 |
+
+**4 of 7 significant at p<0.05, and the driver channel is more split than the matched-n
+engineer median in 6 of 7 — with nothing significant in the other direction.** This is the
+result that closes off the comfortable explanation. C33 could have been an artefact of
+codec, of clip length, or of the gap statistic itself at small n; every one of those would
+hit the engineer channel equally, and none of them does. What is left is a second voice
+inside the assigned driver channel.
+
+It still does not say **which** cluster is the driver, and that is the whole difficulty:
+choosing would assume the answer. It needs an ear. But the question is now narrower — it is
+no longer "is this real?" but "which mode is him?".
+
+**The same script closes a different question with a null.** Absolute loudness on broadcast
+audio is set by the gallery, not the driver, so `rms_mean` carrying weight on the arousal
+axis needed an answer. Driver `rms_mean` against how much engineer speech shares the clip:
+**r=0.065, p=0.66, n=48** — no evidence it is reading the mix. It stays. Reported because a
+null on a real question is worth as much as a hit (rule 10).
+
 ---
 
 ## 4b. Investigated and rejected — do not rebuild these
@@ -179,14 +236,22 @@ to be measuring the data source rather than the race.
 | 0 | **Demo video** — Story Mode (`S`) is built to be recorded straight through | — | a human |
 | 1 | **Hand labels** — human-only validation set | — | teammate's ears |
 | 2 | Threshold tuning against hand labels | [#7](../../issues/7) | **hand labels** |
-| 3 | ASR (Whisper) + VAD — remainder of Part 3 | [#6](../../issues/6) | nothing |
+| 3 | ~~ASR (Whisper)~~ — **done**. `make wer`, 33.6% agreement over 157 clips, sidecar feeds `asr_agreement`. VAD is still open | [#6](../../issues/6) | nothing |
 | 4 | Multi-race baseline pooling | — | a scope decision — ask first |
 | 5 | Serve audio, or waveform peaks only? | [#3](../../issues/3) | a decision (D4) |
 | 6 | Demo video, deck, pitch | — | human account/content work |
 
 **Recommended order:** get hand labels first, because they gate threshold tuning and any
-accuracy claim. In parallel, a coding agent can pick up ASR/VAD (#6) or prepare the
-multi-race baseline experiment, but pooling is a scope decision before implementation.
+accuracy claim. In parallel, a coding agent can prepare the multi-race baseline experiment,
+but pooling is a scope decision before implementation.
+
+**Newly opened by this round of work:**
+
+| # | Task | Why |
+|---|---|---|
+| 7 | Resolve C33 with a calibrated speaker gate | `make channels` is a third independent line of evidence (below). Embedding-based identity with a published false-accept rate is the only route that does not assume the answer |
+| 8 | Delete the Finder `… 2.json` duplicates | 25 in `data/fixtures`, 3 in `data/features`. They double a weekend in anything that globs. CI now fails on duplicate `clip_id`s, and the session-discovery globs skip them, but the files should go |
+| 9 | Tighten the ASR degenerate detector | It missed a 6-word clip decoded as 19 invented words. A dataset-transcript length comparison would catch it, at the cost of no longer being independent of the reference |
 
 **Needs a human, not an agent:** hand-labelling ([labelling.md](labelling.md)), the demo
 video, the pitch, and any Vercel account setting changes.
@@ -240,7 +305,10 @@ video, the pitch, and any Vercel account setting changes.
 | **C31** | **`12_score_clips.py --no-ser` drops the SER channel entirely; it does not reuse a cached one.** The docstring said "reuse cached SER" and it cost a set of fixtures that silently lost their largest term (weight 0.35), moving STRESSED and FATIGUED to UNCERTAIN. Never produce fixtures with it. |
 | **C32** | **Praat's `Get mean (points)` returns `nan` on an empty pitch tier**, and f-string interpolation turns that into the literal `nan + (0.3) * (self - nan)`, which Praat rejects as an unknown variable. It killed a whole cross-session run on one unvoiced clip. Probe the mean before building the formula, and treat the manipulation as **inapplicable** rather than as a failed prediction — an untested row must not be summed into an agreement rate. |
 | **C33** | **The "driver" channel is bimodal in every session — the separation is letting a second voice through.** A single speaker's pitch varies continuously; the assigned driver channel instead splits into two clumps with a clean gap holding **36–68% of the whole f0 range** in 7 of 7 sessions with enough clips. Verstappen at Hungarian: `[101, 128, 144, 156 \| 198, 203, 204, 205, 208, 219]` — more than an octave, with a hole in the middle. f0 is an **independent** check (the clustering uses spectral centroid and never sees pitch), and it disagrees with the assignment. Consequence: the baseline median can land in the wrong mode, which is how that session produced a z of **-11.9**. Clips in the minority cluster now carry `flags.speaker_suspect` (13 of 68). **Flagged, not dropped** — choosing a mode would be assuming which one is the driver, and only a human ear can settle it. |
+| **C34** | **The refusal gate was validated against the one input that could not break it.** `MIN_VOICED_FRACTION` was set to 0.05 against *white* noise, which scores exactly 0.0 — so any floor above zero passed, and the margin looked enormous. The realistic adversarial input is not white static, it is an open channel on a car: low-frequency **aperiodic** energy, which Praat's tracker locks onto often enough to score 0.05–0.12. Measured over the whole corpus (89 driver clips, each replaced by a Brownian-noise surrogate): at the old floor **21 of 89 were confidently labelled**. At 0.08, zero pass and **no real clip is lost** — the weakest real driver clip measures 0.0952. Same shape as C27, one level down: the gate was tested against the easy case. Adversarial rows live in `eval/perturbation.py`; add the hard version, not the convenient one. |
+| **C35** | **`jitter`, `shimmer` and `hnr` were extracted from Part 2 and reached nothing for weeks.** They were in every features file, in `prosody_block`, visible in the payload — and absent from `AROUSAL_WEIGHTS`, so no scored output ever depended on them. Nothing failed, because a feature that is computed and unused looks exactly like a feature that is working. They now carry `fusion.STRAIN_WEIGHTS`. If you add a feature, add the assertion that something consumes it in the same commit. |
 | — | Praat emits large **negative dB** for silent frames, not `inf`. Gate to 60 dB below peak. |
+| — | **A duplicate fixture file is invisible on the API and visible in the demo.** `data/fixtures/` had accumulated 25 Finder-style `… 2.json` copies. `FixtureStore` keys on `clip_id` so the served API silently deduped them — but `sync-fixtures.mjs` copies the whole directory and `api.js` fetches every file the bundle index lists, so the **offline** path showed each of those calls twice. The path that exists to be trusted during a demo was the one that broke — the bundle indexed **93 clips for a 68-clip corpus**. `sync-fixtures.mjs` now excludes them from the index and says how many it skipped, `15_publish_fixtures.py` warns on any repeated `clip_id`, and CI fails on one. None of them deletes: those files are untracked and not a build step's to remove. |
 | — | Pin **wavesurfer.js** to **v7** explicitly (already pinned in `frontend/package.json`; the v6 regions API differs a lot and agents mix them). |
 | — | Whisper **hallucinates on static**. VAD-gate, `condition_on_previous_text=False`, threshold `no_speech_prob`, cap output length vs duration. |
 | — | Production is **Vercel**, same-origin UI + API under `/api`. The old HF Space path is not active because HF now requires PRO for Docker/Gradio Spaces. The Dockerfile remains useful for Render, Fly, or HF PRO, but is unused by Vercel. |
@@ -252,14 +320,16 @@ video, the pitch, and any Vercel account setting changes.
 | Don't say | Why |
 |---|---|
 | any accuracy percentage | **There are no hand labels yet.** The eval harness prints a refusal instead of a number, on purpose. |
-| "46/56 accuracy" | That is the **known-answer** result: the instrument responds correctly to known inputs. It is not agreement with a human judgement and must never be presented as one. Say "46 of 56 known-answer predictions held". |
+| "94/104 accuracy" | That is the **known-answer** result: the instrument responds correctly to known inputs. It is not agreement with a human judgement and must never be presented as one. Say "94 of 104 known-answer predictions held". |
 | that pause structure feeds the current output | `pause_ratio` reaches the fused output on **zero** of 8 clips — only 2 carry `pause_ratio_timeline` and the robust baseline needs 3. The weight exists; the term is inert. |
 | "Stress **causes** slow laps" | Co-occurrence only. |
 | "Statistically significant" | n=8 driver clips. Permutation test, state n. |
 | "Cross-validated against two independent sources" | Dataset and OpenF1 share the F1 livetiming feed. Say **"verified alignment"**. |
 | "Parallel inference" | Sequential on 2 vCPU. |
 | "Official F1 data" | OpenF1 is an **unofficial** community API. |
-| "We transcribe the audio" | Transcripts are currently the dataset's shipped Cohere text. Our own ASR is [#6](../../issues/6), not built. |
+| "33.6% word error rate" | It is **agreement with the dataset transcript**, which is itself Cohere machine output — two models can agree and both be wrong. Say "33.6% WER against the dataset transcripts". A real WER still needs a human reference. |
+| "The transcripts you see are ours" | They are still the dataset's. Our Whisper decode runs as a *check* on them (`transcript.asr_agreement`), not as a replacement — swapping the displayed text would be claiming ours is better, and nothing measured says that. |
+| "Our ASR does not hallucinate" | Zero degenerate outputs over 157 clips **under a detector we wrote**, which catches length-vs-duration and repeated n-grams. The worst clip decoded 6 reference words as 19 invented ones and the detector did not fire. Say "no degenerate output was detected", and say what the detector looks for. |
 
 Attribution is a licence obligation: dataset **CC BY 4.0** (Michele Ciletti / Cohere Labs /
 Formula 1 broadcasts); `audeering` SER is **CC-BY-NC-SA**, non-commercial.

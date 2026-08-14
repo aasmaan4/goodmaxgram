@@ -49,10 +49,12 @@ rate-limited motorsport API.
 | Instead of | The Silent Co-Driver does |
 |---|---|
 | A black-box “emotion score” | Uses an **arousal × valence** map, with confidence and flags beside every state. |
+| One axis, so a driver attacking and a driver drowning look the same | Adds a second, independent **strain** axis from voice quality — jitter, shimmer, harmonics-to-noise. Two clips on the demo weekend both read ENERGISED; strain separates *clean effort* from *effort that is costing something*. |
 | Treating every loud driver alike | Normalises against that driver's own session baseline — and **shows it**: two clips 0.1 Hz apart on raw pitch, from different drivers, read CALM and ENERGISED. |
-| A mysterious alert | Displays the linear model's exact `weight × z` contribution for each signal. |
+| A mysterious alert | Displays the linear model's exact `weight × z` contribution for each signal — on both axes. |
 | Ignoring race conditions | Places each alert beside tyre age, lap timing, weather, and track-status context. |
-| Hiding uncertainty | Marks insufficient speech, mixed channels, boundary joins, and provisional baselines explicitly. |
+| Hiding uncertainty | Marks insufficient speech, mixed channels, boundary joins, provisional baselines and recording-condition mismatches explicitly. |
+| Stopping at a label | Makes exactly **one** call, about the radio channel rather than the driver: how much traffic they can absorb right now, and the message cut to fit. |
 
 ## How it works
 
@@ -61,9 +63,11 @@ real team radio + verified UTC timestamp
         ↓
 driver-channel segmentation → speech emotion regression + Praat prosody
         ↓
-linear, inspectable fusion → arousal × valence + confidence + contribution bars
+linear, inspectable fusion → arousal × valence, strain, confidence, contribution bars
         ↓
 cached race context → ranked moments, replay, waveform, transcript, and lap chart
+        ↓
+comms window → talk / keep it short / hold, with the message cut to the budget
 ```
 
 The fusion layer is deliberately linear. That means an on-screen contribution is not a
@@ -71,21 +75,58 @@ post-hoc explanation: it is exactly the value used in the result. Voice-derived 
 compared with physical driving inputs such as braking and throttle variance—an independent
 channel the audio models never see.
 
+**The one recommendation.** Everything above stops at *"this moment deserves a listen"*,
+which is honest and is also not yet a decision. So there is exactly one recommendation, and
+it is about the **radio channel**, not the driver: `OPEN` / `CAUTION` / `CLOSED` with a word
+budget, plus what to say and the engineer's own message cut to fit. A comms window says a
+long call is expensive right now. A driver score says one driver is worse than another —
+that is the line this project does not cross, and a 0–100 risk number would be exactly that
+thing under a different name.
+
+Two rules keep it honest, and both are tested rather than asserted:
+
+- **Every uncertainty degrades toward OPEN, never toward CLOSED.** A provisional baseline,
+  a suspect speaker, a refused reading or low confidence all hand the decision back. The
+  only power this layer has is to *restrict* comms, so restricting on a reading we have
+  already called weak is the single failure that could do harm. On the current corpus that
+  is not a hypothetical: **48 of 68 clips hand the decision straight back and say why** —
+  the tool restricts comms on 11 and refuses to on the rest.
+- **Safety traffic is a literal term match, never a classifier.** A model that is 96% right
+  about intent is 4% wrong about a fire, and those two errors do not cost the same. The
+  first term list was measured against the corpus and **fired on 10 clips, all 10 false** —
+  seven on the bare word *"off"* (*"back off"*, *"forced off"*, *"run off"*). An override
+  that cries wolf is one an engineer stops reading, so the list was cut to phrases that are
+  unambiguous on race radio. Those ten lines are now a regression test.
+
 ## Built for a skeptical judge
 
 - **Validated without hand labels.** There are no hand labels, so no accuracy figure is quoted.
   Instead the pipeline is put through **known-answer tests**: audio is manipulated in ways whose
   correct effect is known in advance, and the output must move as predicted. Raise the speaker's
   pitch and `f0_mean` must rise; flatten their intonation and `f0_std` must fall; halve the gain
-  and *nothing* may change; hand it pure static and it must refuse to answer. **46 of 56
+  and *nothing* may change; hand it pure static and it must refuse to answer. **94 of 104
   predictions hold** on the demo weekend — and the misses were more useful than the hits
   (see [the report](eval/report.md)). Run it yourself with `make perturb`.
+- **It refuses seven different kinds of junk, and says which.** Silence, white noise, a
+  one-sample click, a DC offset, a third of a second of real speech, low-frequency engine
+  rumble — each has to come back `UNCERTAIN` *with the reason* `no_speech`, not merely
+  uncertain. Refusing static because two channels happened to disagree is the right answer
+  by luck, and it does not count. **Adding the engine-rumble row found the gate open
+  again**: the speech floor had been set against white noise, which scores exactly zero, so
+  any floor passed. Against aperiodic low-frequency energy — an open mic on a car — **21 of
+  89 clips came back confidently labelled**. Fixed, with no real clip lost (C34).
+- **Our own ASR, measured rather than asserted.** **33.6% WER over 157 clips and 2,703
+  reference words** (`make wer`, [the report](eval/asr.md)), with **zero** degenerate
+  outputs — the failure where a short radio clip decodes as one phrase repeated to the
+  length cap. It is scored against the dataset's own transcripts, which are themselves
+  machine output, so it is *agreement*, not a word error rate against ground truth, and it
+  is described that way everywhere it appears.
 - **It holds on drivers and races we never tuned on.** The same frozen weights, run over
-  every scored driver-weekend: **82% on the one the project was developed against, 84%
-  across the six it was not** (57 clips). Gain invariance and the refusal path held on every
-  single one. The held-out rate being level with the tuned rate is the evidence that the
-  thresholds are not fitted to the demo session — [the comparison](eval/generalisation.md),
-  via `make generalise`. Per-weekend it ranges 71% to 92%, and that spread is reported
+  every scored driver-weekend: **90% on the one the project was developed against, 91%
+  across the six it was not** (57 clips). Gain invariance and all seven refusal rows held on
+  every single one. The held-out rate being level with the tuned rate is the evidence that
+  the thresholds are not fitted to the demo session — [the comparison](eval/generalisation.md),
+  via `make generalise`. Per-weekend it ranges 83% to 96%, and that spread is reported
   rather than averaged away. Note the unit is a driver-weekend, not a race: Hamilton and
   Verstappen at the *tuned* Grand Prix are still held-out drivers, and both score above it.
 - **Corroborated by things that never heard the audio.** Three channels, none of them a
@@ -124,11 +165,21 @@ because the separation clusters on spectral centroid and never sees it. 13 of 68
 on a clip in the guided tour. They are flagged, not dropped: choosing which cluster is the driver
 would be assuming the answer, and that needs a human ear.
 
+**And we went looking for the comfortable explanation rather than waiting for someone else
+to.** A split like that could be an artefact of the codec, of clip length, or of the gap
+statistic itself at small n. Every one of those would hit the *engineer* channel equally —
+same clips, same recordings, same session. So the engineer's pitch was subsampled to the
+driver's sample size, two thousand times per weekend, and scored against it: **the driver
+channel is more split in 6 of 7 weekends, 4 of them at p<0.05, and nothing is significant
+in the other direction** (`make channels`). The artefact explanations are gone. What is
+left is a second voice, and a narrower question: not *"is this real"* but *"which mode is
+him"* — which is still a question for an ear, not another metric.
+
 Two of the seven weekends we swept produced **no usable output at all** and are excluded rather
 than patched: the speaker separation degenerated into a single cluster there, and forcing a split
 would have invented driver speech. `scripts/13_sweep.py` reports them as failures.
 
-**The 46/56 above is not an accuracy figure and must not be quoted as one.** It says the
+**The 94/104 above is not an accuracy figure and must not be quoted as one.** It says the
 *instrument* responds correctly to known inputs — the equivalent of checking a pressure gauge
 against a known pressure. It says nothing about whether the arousal axis matches what a human
 would call stress. That is a question about the construct, and it needs the hand-labelled set in
@@ -160,8 +211,11 @@ Read the fuller [limitations and ethics notes](docs/HANDOVER.md#4-the-standing-l
 | Reasoning | Per-driver baseline and an inspectable linear fusion layer |
 | Product | FastAPI fixture API + React dashboard with waveform, replay, evidence bars, A×V plane, and lap chart |
 
-The current transcripts are dataset-provided Cohere text; our own ASR is intentionally not
-presented as complete work.
+The transcripts on screen remain the dataset's Cohere text. Our own Whisper decode now runs
+too, but as a *check* on that text rather than a replacement for it: `transcript.asr_agreement`
+carries how closely the two land, and a clip whose decode looks degenerate is flagged rather
+than displayed. Swapping the displayed text for ours would mean claiming ours is better, and
+nothing measured here says that.
 
 ## Run it locally
 
@@ -185,6 +239,8 @@ Useful checks:
 make test       # fusion and correlation tests
 make validate   # frozen payload-schema validation
 make perturb    # known-answer validation — writes eval/report.md
+make wer        # ASR agreement against the dataset transcripts — writes eval/asr.md
+make channels   # are the two speaker channels actually two speakers?
 make audio      # build the playable clips into frontend/public/audio/
 ```
 
@@ -192,6 +248,7 @@ make audio      # build the playable clips into frontend/public/audio/
 
 - [Product strategy](PRODUCT.md) — the audience, product boundary, and demo philosophy
 - [Design system](DESIGN.md) — broadcast-grade visual and accessibility rules
+- [Execution trace](docs/flow.md) — what actually runs, file by file, and where each number is born
 - [Findings](docs/part0-findings.md) — data-join and feasibility investigation
 - [Schema](docs/schema.md) — payload contract and uncertainty flags
 - [Handover](docs/HANDOVER.md) — current status, known traps, and task queue
@@ -201,7 +258,9 @@ make audio      # build the playable clips into frontend/public/audio/
 
 - Radio clips: [MikCil/f1-team-radio](https://huggingface.co/datasets/MikCil/f1-team-radio),
   **CC BY 4.0**; created by Michele Ciletti, with Cohere Labs transcriptions and Formula 1
-  broadcast source audio.
+  broadcast source audio. **Pinned** to parquet revision `59bc9d41` (built from source
+  revision `a0b99e1a`) — `refs/convert/parquet` is a moving ref, so without the pin
+  "reproducible" would mean "whatever was on the Hub that afternoon".
 - Race context: [OpenF1](https://openf1.org), an unofficial community API, cached ahead of time.
 - Dimensional SER: `audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim`,
   **CC-BY-NC-SA** and used here for non-commercial work.

@@ -22,16 +22,17 @@
     "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
     "segments": [],
     "dataset_transcription": "And then there'll be brakes on when you come to a stop. We'll be doing outlap one, stint two. Outlap one, stint two.",
-    "asr_agreement": null
+    "asr_agreement": 0.4783,
+    "asr_text": "And then those breaks on when you come to a stop. We'll be doing Out-Lab 1, stint 2. Out-Lup 1, sprint 2."
   },
   "prosody": {
     "f0_mean": {
       "raw": 141.9722,
-      "z": -1.1468054849252336
+      "z": -0.6562345783585118
     },
     "f0_std": {
       "raw": 47.7817,
-      "z": 13.130566484751144
+      "z": 4.780550142167981
     },
     "articulation_rate": {
       "raw": null,
@@ -43,15 +44,19 @@
     },
     "rms_mean": {
       "raw": 0.1175,
-      "z": 3.465487005586644
+      "z": 2.660714285714285
     },
     "jitter": {
       "raw": 2.9019,
-      "z": null
+      "z": 1.8636324539179288
     },
     "shimmer": {
       "raw": 15.3661,
-      "z": null
+      "z": 2.364759296146834
+    },
+    "hnr": {
+      "raw": 1.6375,
+      "z": -0.30349625223623333
     }
   },
   "ser": [
@@ -69,10 +74,11 @@
     "model_name": "not-run"
   },
   "fusion": {
-    "arousal": 2.6578,
+    "arousal": 0.9787,
     "valence": 0.1836,
     "label": "UNCERTAIN",
-    "confidence": 0.039,
+    "confidence": 0.149,
+    "uncertain_reason": "low_confidence",
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -83,25 +89,48 @@
       {
         "feature": "f0_mean",
         "weight": 0.2,
-        "z": -1.1468,
-        "signed_contribution": -0.2294
+        "z": -0.6562,
+        "signed_contribution": -0.1312
       },
       {
         "feature": "f0_std",
         "weight": 0.2,
-        "z": 13.1306,
-        "signed_contribution": 2.6261
+        "z": 4.7806,
+        "signed_contribution": 0.9561
       },
       {
         "feature": "rms_mean",
         "weight": 0.1333,
-        "z": 3.4655,
-        "signed_contribution": 0.462
+        "z": 2.6607,
+        "signed_contribution": 0.3547
       }
     ],
+    "strain": 1.48,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.3452,
+        "z": 1.8636,
+        "signed_contribution": 0.6433
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.3095,
+        "z": 2.3648,
+        "signed_contribution": 0.7319
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.3452,
+        "z": -0.3035,
+        "signed_contribution": 0.1048
+      }
+    ],
+    "channel_mismatch": false,
+    "effort_quality": null,
     "arousal_ci": {
-      "low": 2.0006,
-      "high": 2.9712,
+      "low": 2.0311,
+      "high": 2.9322,
       "draws": 1000
     }
   },
@@ -154,12 +183,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:30:00+00:00",
+    "computed_at": "2026-08-14T13:23:55+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 1.866,
@@ -614,5 +643,21 @@
       "duration_s": 9.312,
       "sample_rate": 16000
     }
+  },
+  "advisory": {
+    "radio_window": "OPEN",
+    "window_reason": "No restriction from this reading: the state reading was refused, not produced; confidence 0.149 is below the 0.35 floor. Comms stay open deliberately \u2014 restricting a call on a reading this project has already called weak is the one failure that could do harm.",
+    "word_budget": 26,
+    "intent": "car_problem",
+    "hazard_terms": [],
+    "downplay_terms": [],
+    "overrides": [
+      "degraded"
+    ],
+    "action": {
+      "headline": "No comms call from this clip \u2014 listen to it yourself.",
+      "rationale": "This is what the tool is for: it has surfaced a moment and declined to draw a conclusion from it. The audio and the transcript are on screen for exactly this case."
+    },
+    "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }
 }

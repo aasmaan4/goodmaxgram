@@ -22,7 +22,8 @@
     "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
     "segments": [],
     "dataset_transcription": "Max has to give the position. We're on it.",
-    "asr_agreement": null
+    "asr_agreement": 0.4444,
+    "asr_text": "Maxar stick in position. We're on it."
   },
   "prosody": {
     "f0_mean": {
@@ -47,11 +48,15 @@
     },
     "jitter": {
       "raw": 1.8232,
-      "z": null
+      "z": 0.5546838947854174
     },
     "shimmer": {
       "raw": 11.4752,
-      "z": null
+      "z": 0.9201463078984526
+    },
+    "hnr": {
+      "raw": 0.1124,
+      "z": -1.7392226012217917
     }
   },
   "ser": [
@@ -72,7 +77,8 @@
     "arousal": 1.2477,
     "valence": -0.0465,
     "label": "STRESSED",
-    "confidence": 0.658,
+    "confidence": 0.526,
+    "uncertain_reason": null,
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -99,9 +105,32 @@
         "signed_contribution": 0.0873
       }
     ],
+    "strain": 1.0767,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.3452,
+        "z": 0.5547,
+        "signed_contribution": 0.1915
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.3095,
+        "z": 0.9201,
+        "signed_contribution": 0.2848
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.3452,
+        "z": -1.7392,
+        "signed_contribution": 0.6004
+      }
+    ],
+    "channel_mismatch": false,
+    "effort_quality": "strained",
     "arousal_ci": {
-      "low": 0.6454,
-      "high": 1.6488,
+      "low": 0.6084,
+      "high": 1.6489,
       "draws": 1000
     }
   },
@@ -163,12 +192,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:29:12+00:00",
+    "computed_at": "2026-08-14T13:24:16+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 1.96,
@@ -613,5 +642,21 @@
       "duration_s": 7.44,
       "sample_rate": 16000
     }
+  },
+  "advisory": {
+    "radio_window": "OPEN",
+    "window_reason": "No restriction from this reading: this driver's baseline is provisional, so the deviation is not reliable; this segment may not be the driver (C33). Comms stay open deliberately \u2014 restricting a call on a reading this project has already called weak is the one failure that could do harm.",
+    "word_budget": 26,
+    "intent": "unknown",
+    "hazard_terms": [],
+    "downplay_terms": [],
+    "overrides": [
+      "degraded"
+    ],
+    "action": {
+      "headline": "No comms call from this clip \u2014 listen to it yourself.",
+      "rationale": "This is what the tool is for: it has surfaced a moment and declined to draw a conclusion from it. The audio and the transcript are on screen for exactly this case."
+    },
+    "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }
 }

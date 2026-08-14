@@ -14,9 +14,15 @@ Pitch manipulations are compared against an **identity resynthesis** control, no
 | exaggerate f0 contour (x1.8) | f0_std | up | +57% | +0.207 | **7/8** |
 | widen pauses x3 (timeline) | pause_ratio | down | +89% | +0.000 | **0/8** |
 | gain x0.5 (invariance) | rms_mean | same | +0% | +0.000 | **8/8** |
-| pure noise, no speech | the refusal path | uncertain | — | 8/8 UNCERTAIN | **8/8** |
+| pure noise, no speech | the refusal path | uncertain | — | 8/8 refused (no_speech) | **8/8** |
+| digital silence | the refusal path | uncertain | — | 8/8 refused (no_speech) | **8/8** |
+| DC offset (constant) | the refusal path | uncertain | — | 8/8 refused (no_speech) | **8/8** |
+| single click | the refusal path | uncertain | — | 8/8 refused (no_speech) | **8/8** |
+| 0.3s fragment of real speech | the refusal path | uncertain | — | 8/8 refused (no_speech) | **8/8** |
+| engine roar (aperiodic, low-frequency) | the refusal path | uncertain | — | 8/8 refused (no_speech) | **8/8** |
+| music (sustained chord) | the refusal path | uncertain | — | 8/8 refused (low_confidence, no_speech) | **8/8** |
 
-**Overall: 46/56 predictions held.**
+**Overall: 94/104 predictions held.**
 
 ### Finding: an inert term
 
@@ -28,6 +34,18 @@ This matters because `pause_ratio` carries the only NEGATIVE weight in `AROUSAL_
 
 It was found by a known-answer test rather than by inspection, which is the argument for having one.
 
+### The adversarial set — does it know when to say nothing
+
+Each row replaces the driver audio entirely with a signal that contains no speech, and the correct answer to every one is a refusal **with the right reason**. `no_speech` means the gate saw there was no readable voice; `low_confidence` means it labelled the input and then hedged — the same answer arrived at by luck, and a pass we do not accept. Every row except the music one is a **hard** row: it must hold on every clip or the run exits non-zero.
+
+- **pure noise, no speech** (hard) — 8/8. the pipeline must decline to label static.
+- **digital silence** (hard) — 8/8. no energy at all — the degenerate input, and the one an empty buffer produces.
+- **DC offset (constant)** (hard) — 8/8. maximum RMS with zero information: the input that defeats an energy-based gate.
+- **single click** (hard) — 8/8. a one-sample impulse is broadband energy and no voice.
+- **0.3s fragment of real speech** (hard) — 8/8. genuine driver audio, far below the 1.5s of voiced time the gate requires.
+- **engine roar (aperiodic, low-frequency)** (hard) — 8/8. energy in the F0 band with no periodicity — voiced_fraction is what has to catch it.
+- **music (sustained chord)** (reported) — 8/8. strongly periodic and not a person; our gate detects speech presence, not music, so this row is reported rather than engineered.
+
 ### Why each prediction is what it is
 
 - **pitch +2 semitones** — stress raises pitch; f0_mean carries weight +0.15.
@@ -37,6 +55,12 @@ It was found by a known-answer test rather than by inspection, which is the argu
 - **widen pauses x3 (timeline)** — pause_ratio carries a NEGATIVE weight (-0.10): gappy speech reads as fatigue.
 - **gain x0.5 (invariance)** — load_16k_mono peak-normalises; radio gain must not change a driver's state.
 - **pure noise, no speech** — the pipeline must decline to label static.
+- **digital silence** — no energy at all — the degenerate input, and the one an empty buffer produces.
+- **DC offset (constant)** — maximum RMS with zero information: the input that defeats an energy-based gate.
+- **single click** — a one-sample impulse is broadband energy and no voice.
+- **0.3s fragment of real speech** — genuine driver audio, far below the 1.5s of voiced time the gate requires.
+- **engine roar (aperiodic, low-frequency)** — energy in the F0 band with no periodicity — voiced_fraction is what has to catch it.
+- **music (sustained chord)** — strongly periodic and not a person; our gate detects speech presence, not music, so this row is reported rather than engineered.
 
 ### What this does and does not establish
 

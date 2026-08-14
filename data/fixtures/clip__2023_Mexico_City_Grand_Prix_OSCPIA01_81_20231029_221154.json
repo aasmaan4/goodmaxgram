@@ -22,7 +22,8 @@
     "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
     "segments": [],
     "dataset_transcription": "That is P8. That's a shame, that. Unfortunately, with the contact with Sunoda, but good team points to take away. And thanks for letting Lando through. He finished P5, got Ricardo and Russell. Yeah, well done, everyone. Yeah, just struggle with tyres. Thank you. Try again next week.",
-    "asr_agreement": null
+    "asr_agreement": 0.8542,
+    "asr_text": "That is PA. As a shame that. Unfortunately with the contact with Sunoda. But good team points to take away. And thanks for letting Lando through. He finished P5. Got Ricardo and Russell. Yep. Yeah. More than everyone. Yeah, just struggle with Tyre's. Yeah thank you. Try again next week."
   },
   "prosody": {
     "f0_mean": {
@@ -43,15 +44,19 @@
     },
     "rms_mean": {
       "raw": 0.1293,
-      "z": -5.652525821265806
+      "z": -2.294642857142857
     },
     "jitter": {
       "raw": 1.1371,
-      "z": null
+      "z": -2.27059173772078
     },
     "shimmer": {
       "raw": 10.8011,
-      "z": null
+      "z": -0.5590009668350703
+    },
+    "hnr": {
+      "raw": 3.7245,
+      "z": 2.3712168410555514
     }
   },
   "ser": [
@@ -69,10 +74,11 @@
     "model_name": "not-run"
   },
   "fusion": {
-    "arousal": -2.3837,
+    "arousal": -1.9361,
     "valence": -0.1463,
-    "label": "FATIGUED",
-    "confidence": 0.435,
+    "label": "UNCERTAIN",
+    "confidence": 0.286,
+    "uncertain_reason": "low_confidence",
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -95,13 +101,36 @@
       {
         "feature": "rms_mean",
         "weight": 0.1333,
-        "z": -5.6525,
-        "signed_contribution": -0.7535
+        "z": -2.2946,
+        "signed_contribution": -0.3059
       }
     ],
+    "strain": -1.7753,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.3452,
+        "z": -2.2706,
+        "signed_contribution": -0.7838
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.3095,
+        "z": -0.559,
+        "signed_contribution": -0.173
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.3452,
+        "z": 2.3712,
+        "signed_contribution": -0.8185
+      }
+    ],
+    "channel_mismatch": false,
+    "effort_quality": null,
     "arousal_ci": {
-      "low": -3.0948,
-      "high": -0.3893,
+      "low": -3.2487,
+      "high": -0.4718,
       "draws": 1000
     }
   },
@@ -146,12 +175,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:30:43+00:00",
+    "computed_at": "2026-08-14T13:23:15+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 2.68,
@@ -636,5 +665,21 @@
       "duration_s": 21.048,
       "sample_rate": 16000
     }
+  },
+  "advisory": {
+    "radio_window": "OPEN",
+    "window_reason": "No restriction from this reading: the state reading was refused, not produced; confidence 0.286 is below the 0.35 floor; this driver's baseline is provisional, so the deviation is not reliable; this segment may not be the driver (C33). Comms stay open deliberately \u2014 restricting a call on a reading this project has already called weak is the one failure that could do harm.",
+    "word_budget": 26,
+    "intent": "car_problem",
+    "hazard_terms": [],
+    "downplay_terms": [],
+    "overrides": [
+      "degraded"
+    ],
+    "action": {
+      "headline": "No comms call from this clip \u2014 listen to it yourself.",
+      "rationale": "This is what the tool is for: it has surfaced a moment and declined to draw a conclusion from it. The audio and the transcript are on screen for exactly this case."
+    },
+    "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }
 }

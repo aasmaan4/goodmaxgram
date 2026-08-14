@@ -22,7 +22,8 @@
     "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
     "segments": [],
     "dataset_transcription": "I'm going to strike right off the left gearbox here.",
-    "asr_agreement": null
+    "asr_agreement": 0.2,
+    "asr_text": "Let's take right up low skit box here."
   },
   "prosody": {
     "f0_mean": {
@@ -47,11 +48,15 @@
     },
     "jitter": {
       "raw": 1.3847,
-      "z": null
+      "z": -0.22765728349484715
     },
     "shimmer": {
       "raw": 11.1667,
-      "z": null
+      "z": 0.7167638431173731
+    },
+    "hnr": {
+      "raw": 3.9496,
+      "z": 0.29415584923246463
     }
   },
   "ser": [
@@ -73,6 +78,7 @@
     "valence": 0.2463,
     "label": "UNCERTAIN",
     "confidence": 0.0,
+    "uncertain_reason": "no_speech",
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -99,9 +105,32 @@
         "signed_contribution": 0.0779
       }
     ],
+    "strain": 0.0416,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.3452,
+        "z": -0.2277,
+        "signed_contribution": -0.0786
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.3095,
+        "z": 0.7168,
+        "signed_contribution": 0.2218
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.3452,
+        "z": 0.2942,
+        "signed_contribution": -0.1016
+      }
+    ],
+    "channel_mismatch": false,
+    "effort_quality": null,
     "arousal_ci": {
-      "low": -1.0412,
-      "high": 0.0642,
+      "low": -1.0494,
+      "high": 0.0852,
       "draws": 1000
     }
   },
@@ -158,12 +187,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:29:36+00:00",
+    "computed_at": "2026-08-14T13:23:41+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 0.973,
@@ -603,5 +632,21 @@
       "duration_s": 5.352,
       "sample_rate": 16000
     }
+  },
+  "advisory": {
+    "radio_window": "OPEN",
+    "window_reason": "No restriction from this reading: there was not enough readable speech in this transmission; the state reading was refused, not produced; confidence 0.0 is below the 0.35 floor. Comms stay open deliberately \u2014 restricting a call on a reading this project has already called weak is the one failure that could do harm.",
+    "word_budget": 26,
+    "intent": "car_problem",
+    "hazard_terms": [],
+    "downplay_terms": [],
+    "overrides": [
+      "degraded"
+    ],
+    "action": {
+      "headline": "No comms call from this clip \u2014 listen to it yourself.",
+      "rationale": "This is what the tool is for: it has surfaced a moment and declined to draw a conclusion from it. The audio and the transcript are on screen for exactly this case."
+    },
+    "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }
 }

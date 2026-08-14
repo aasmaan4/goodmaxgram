@@ -22,7 +22,8 @@
     "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
     "segments": [],
     "dataset_transcription": "A reminder, stationary time will be around half of your standard weight at 20 seconds.",
-    "asr_agreement": null
+    "asr_agreement": 0.7333,
+    "asr_text": "Arabinder, station in time will be around half of your standard weight at twenty seconds."
   },
   "prosody": {
     "f0_mean": {
@@ -47,11 +48,15 @@
     },
     "jitter": {
       "raw": 2.1431,
-      "z": null
+      "z": 0.3518877685011286
     },
     "shimmer": {
       "raw": 13.1349,
-      "z": null
+      "z": 1.243931724335141
+    },
+    "hnr": {
+      "raw": 1.9488,
+      "z": -0.6907991753005392
     }
   },
   "ser": [
@@ -73,6 +78,7 @@
     "valence": 0.1873,
     "label": "CALM",
     "confidence": 0.622,
+    "uncertain_reason": null,
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -99,9 +105,32 @@
         "signed_contribution": 0.0021
       }
     ],
+    "strain": 0.745,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.3452,
+        "z": 0.3519,
+        "signed_contribution": 0.1215
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.3095,
+        "z": 1.2439,
+        "signed_contribution": 0.385
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.3452,
+        "z": -0.6908,
+        "signed_contribution": 0.2385
+      }
+    ],
+    "channel_mismatch": false,
+    "effort_quality": null,
     "arousal_ci": {
-      "low": -1.8767,
-      "high": -0.5709,
+      "low": -1.8855,
+      "high": -0.5249,
       "draws": 1000
     }
   },
@@ -151,12 +180,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:30:26+00:00",
+    "computed_at": "2026-08-14T13:23:28+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 8.694,
@@ -596,5 +625,21 @@
       "duration_s": 10.992,
       "sample_rate": 16000
     }
+  },
+  "advisory": {
+    "radio_window": "CAUTION",
+    "window_reason": "The voice reads composed, but voice quality is well above this driver's own normal. Drivers downplay load; the larynx does not.",
+    "word_budget": 12,
+    "intent": "unknown",
+    "hazard_terms": [],
+    "downplay_terms": [],
+    "overrides": [
+      "strain_without_arousal"
+    ],
+    "action": {
+      "headline": "Normal comms.",
+      "rationale": "Nothing in this transmission changes how you would already be working."
+    },
+    "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }
 }

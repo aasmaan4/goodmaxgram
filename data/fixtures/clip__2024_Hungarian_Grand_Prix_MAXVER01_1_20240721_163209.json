@@ -22,12 +22,13 @@
     "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
     "segments": [],
     "dataset_transcription": "Yeah, moved under braking. I'm not even gonna get into a radio fight with the other teams, Max. We'll let the shoes do their thing. It's childish on the radio, childish.",
-    "asr_agreement": null
+    "asr_agreement": 0.6452,
+    "asr_text": "Yeah, we've done the braking. I'm not even going to get into a radio climb with the other team's max. We'll let this shoot us do that thing. It's childish on the radio. Childish."
   },
   "prosody": {
     "f0_mean": {
       "raw": 100.9961,
-      "z": -11.929318721135449
+      "z": -7.485331487032931
     },
     "f0_std": {
       "raw": 10.5386,
@@ -47,11 +48,15 @@
     },
     "jitter": {
       "raw": 2.2019,
-      "z": null
+      "z": 0.02577078396649888
     },
     "shimmer": {
       "raw": 12.4256,
-      "z": null
+      "z": 1.9020582078835944
+    },
+    "hnr": {
+      "raw": 1.8711,
+      "z": -1.642248303953119
     }
   },
   "ser": [
@@ -69,10 +74,11 @@
     "model_name": "not-run"
   },
   "fusion": {
-    "arousal": -3.0734,
+    "arousal": -2.2891,
     "valence": -0.0505,
-    "label": "UNCERTAIN",
-    "confidence": 0.257,
+    "label": "FATIGUED",
+    "confidence": 0.501,
+    "uncertain_reason": null,
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -83,8 +89,8 @@
       {
         "feature": "f0_mean",
         "weight": 0.1765,
-        "z": -11.9293,
-        "signed_contribution": -2.1055
+        "z": -7.4853,
+        "signed_contribution": -1.3212
       },
       {
         "feature": "f0_std",
@@ -105,9 +111,38 @@
         "signed_contribution": 0.2084
       }
     ],
+    "strain": 0.6948,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.29,
+        "z": 0.0258,
+        "signed_contribution": 0.0075
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.26,
+        "z": 1.9021,
+        "signed_contribution": 0.4945
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.29,
+        "z": -1.6422,
+        "signed_contribution": 0.4763
+      },
+      {
+        "feature": "pause_ratio",
+        "weight": 0.16,
+        "z": -1.7721,
+        "signed_contribution": -0.2835
+      }
+    ],
+    "channel_mismatch": false,
+    "effort_quality": null,
     "arousal_ci": {
-      "low": -3.346,
-      "high": -2.0054,
+      "low": -3.3361,
+      "high": -1.9863,
       "draws": 1000
     }
   },
@@ -164,12 +199,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:31:21+00:00",
+    "computed_at": "2026-08-14T13:24:40+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 5.56,
@@ -634,5 +669,21 @@
       "duration_s": 13.056,
       "sample_rate": 16000
     }
+  },
+  "advisory": {
+    "radio_window": "OPEN",
+    "window_reason": "No restriction from this reading: this segment may not be the driver (C33). Comms stay open deliberately \u2014 restricting a call on a reading this project has already called weak is the one failure that could do harm.",
+    "word_budget": 26,
+    "intent": "unknown",
+    "hazard_terms": [],
+    "downplay_terms": [],
+    "overrides": [
+      "degraded"
+    ],
+    "action": {
+      "headline": "No comms call from this clip \u2014 listen to it yourself.",
+      "rationale": "This is what the tool is for: it has surfaced a moment and declined to draw a conclusion from it. The audio and the transcript are on screen for exactly this case."
+    },
+    "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }
 }

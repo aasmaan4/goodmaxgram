@@ -5345,8 +5345,8 @@
       "valence": 0.0434,
       "confidence": 0.946,
       "arousal_ci": {
-        "low": -1.0498,
-        "high": 0.2121,
+        "low": -1.0137,
+        "high": 0.2072,
         "draws": 1000
       },
       "track_position": null
@@ -5360,8 +5360,8 @@
       "valence": 0.08,
       "confidence": 0.0,
       "arousal_ci": {
-        "low": -1.715,
-        "high": -0.5963,
+        "low": -1.6732,
+        "high": -0.5745,
         "draws": 1000
       },
       "track_position": null
@@ -5373,10 +5373,10 @@
       "label": "STRESSED",
       "arousal": 1.2477,
       "valence": -0.0465,
-      "confidence": 0.658,
+      "confidence": 0.526,
       "arousal_ci": {
-        "low": 0.6454,
-        "high": 1.6488,
+        "low": 0.6084,
+        "high": 1.6489,
         "draws": 1000
       },
       "track_position": {
@@ -5393,8 +5393,8 @@
       "valence": 0.088,
       "confidence": 0.99,
       "arousal_ci": {
-        "low": -0.2069,
-        "high": 0.8908,
+        "low": -0.1801,
+        "high": 0.8813,
         "draws": 1000
       },
       "track_position": {
@@ -5411,7 +5411,7 @@
       "valence": 0.4089,
       "confidence": 0.825,
       "arousal_ci": {
-        "low": 0.2855,
+        "low": 0.2737,
         "high": 1.436,
         "draws": 1000
       },
@@ -5429,8 +5429,8 @@
       "valence": -0.2442,
       "confidence": 0.0,
       "arousal_ci": {
-        "low": -1.5292,
-        "high": -0.4276,
+        "low": -1.5993,
+        "high": -0.402,
         "draws": 1000
       },
       "track_position": {
@@ -5447,8 +5447,8 @@
       "valence": 0.2177,
       "confidence": 0.667,
       "arousal_ci": {
-        "low": 1.0738,
-        "high": 2.0924,
+        "low": 1.0432,
+        "high": 2.1216,
         "draws": 1000
       },
       "track_position": {
@@ -5463,10 +5463,10 @@
       "label": "FATIGUED",
       "arousal": -1.3573,
       "valence": -0.2598,
-      "confidence": 0.595,
+      "confidence": 0.476,
       "arousal_ci": {
-        "low": -1.7351,
-        "high": -0.667,
+        "low": -1.7507,
+        "high": -0.6531,
         "draws": 1000
       },
       "track_position": {
@@ -6302,7 +6302,7 @@
         1,
         1
       ],
-      "severity": "attention",
+      "severity": "watch",
       "headline": "Stress spike under pressure, lap 1",
       "evidence": [
         {
@@ -6469,12 +6469,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:29:12+00:00",
+    "computed_at": "2026-08-14T13:24:16+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 10.174,

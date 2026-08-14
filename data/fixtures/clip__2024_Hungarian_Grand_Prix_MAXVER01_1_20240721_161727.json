@@ -22,7 +22,8 @@
     "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
     "segments": [],
     "dataset_transcription": "Well, that's some gentle introduction. No, don't give me that. You guys give me the strategy, okay? I'm trying to rescue myself.",
-    "asr_agreement": null
+    "asr_agreement": 0.1364,
+    "asr_text": "That's some gentle erosion."
   },
   "prosody": {
     "f0_mean": {
@@ -47,11 +48,15 @@
     },
     "jitter": {
       "raw": 1.5253,
-      "z": null
+      "z": -1.2340433596076357
     },
     "shimmer": {
       "raw": 7.2386,
-      "z": null
+      "z": -0.9294396037655428
+    },
+    "hnr": {
+      "raw": 9.4605,
+      "z": 1.488059382723759
     }
   },
   "ser": [
@@ -72,7 +77,8 @@
     "arousal": 0.9498,
     "valence": -0.1455,
     "label": "STRESSED",
-    "confidence": 0.567,
+    "confidence": 0.453,
+    "uncertain_reason": null,
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -105,9 +111,38 @@
         "signed_contribution": -0.0803
       }
     ],
+    "strain": -0.9219,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.29,
+        "z": -1.234,
+        "signed_contribution": -0.3579
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.26,
+        "z": -0.9294,
+        "signed_contribution": -0.2417
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.29,
+        "z": 1.4881,
+        "signed_contribution": -0.4315
+      },
+      {
+        "feature": "pause_ratio",
+        "weight": 0.16,
+        "z": 0.6825,
+        "signed_contribution": 0.1092
+      }
+    ],
+    "channel_mismatch": false,
+    "effort_quality": "clean",
     "arousal_ci": {
-      "low": 0.7222,
-      "high": 1.6176,
+      "low": 0.7402,
+      "high": 1.608,
       "draws": 1000
     }
   },
@@ -155,12 +190,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:31:21+00:00",
+    "computed_at": "2026-08-14T13:24:40+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 1.88,
@@ -625,5 +660,19 @@
       "duration_s": 13.368,
       "sample_rate": 16000
     }
+  },
+  "advisory": {
+    "radio_window": "CLOSED",
+    "window_reason": "High activation with negative valence. A non-critical call now competes with whatever the driver is already dealing with.",
+    "word_budget": 6,
+    "intent": "information_request",
+    "hazard_terms": [],
+    "downplay_terms": [],
+    "overrides": [],
+    "action": {
+      "headline": "Hold non-critical traffic until the next clean lap.",
+      "rationale": "The state is elevated and the subject is unclear \u2014 the safe default is silence."
+    },
+    "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }
 }

@@ -1,0 +1,143 @@
+{
+  "model": "openai/whisper-base.en",
+  "clips": {
+    "2023_United_States_Grand_Prix_LANNOR01_4_20231022_195751": {
+      "hypothesis": "Ok Lando, time and fail. Everybody starts medium except for Hulkenberg and Stroll in the pit line.",
+      "wer": 0.25,
+      "agreement": 0.75,
+      "degenerate": null
+    },
+    "2023_United_States_Grand_Prix_LANNOR01_4_20231022_195801": {
+      "hypothesis": "Ok Lando, time and fail. Everybody starts medium except for Hulkenberg and Stroll and the Pit line they've got hard ones.",
+      "wer": 0.25,
+      "agreement": 0.75,
+      "degenerate": null
+    },
+    "2023_United_States_Grand_Prix_LANNOR01_4_20231022_200538": {
+      "hypothesis": "Reminder. Bottom toggle below speed. Baseline might be red A6. Red A6",
+      "wer": 0.5,
+      "agreement": 0.5,
+      "degenerate": null
+    },
+    "2023_United_States_Grand_Prix_LANNOR01_4_20231022_200819": {
+      "hypothesis": "DRS has been enabled. Leclerc is 2.2 behind. Then sights. Hamilton. Fishnap and Oscar 6.7. Then is Russell 10.",
+      "wer": 0.1739,
+      "agreement": 0.8261,
+      "degenerate": null
+    },
+    "2023_United_States_Grand_Prix_LANNOR01_4_20231022_202737": {
+      "hypothesis": "Ok, Lando looks like Hamilton behind is pushing a bit on you. When he tried it yesterday he did get off. If we could maintain the gap we would. But also, Plan A target plus five. Yeah, I'm pace zero. I can't do a lot at a minute.",
+      "wer": 0.1489,
+      "agreement": 0.8511,
+      "degenerate": null
+    },
+    "2023_United_States_Grand_Prix_LANNOR01_4_20231022_203021": {
+      "hypothesis": "I don't know what's going on. It's in 8 to 9. I wish I could go over the bonus. Okay, we're on it.",
+      "wer": 0.375,
+      "agreement": 0.625,
+      "degenerate": null
+    },
+    "2023_United_States_Grand_Prix_LANNOR01_4_20231022_203114": {
+      "hypothesis": "No China void to occur through there. The wind is inconsistent to which might be what you're feeling.",
+      "wer": 0.3889,
+      "agreement": 0.6111,
+      "degenerate": null
+    },
+    "2023_United_States_Grand_Prix_LANNOR01_4_20231022_203306": {
+      "hypothesis": "And then those breaks on when you come to a stop. We'll be doing Out-Lab 1, stint 2. Out-Lup 1, sprint 2.",
+      "wer": 0.5217,
+      "agreement": 0.4783,
+      "degenerate": null
+    },
+    "2023_United_States_Grand_Prix_LANNOR01_4_20231022_203649": {
+      "hypothesis": "And just be careful the apex go and turn 9.",
+      "wer": 0.5,
+      "agreement": 0.5,
+      "degenerate": null
+    },
+    "2023_United_States_Grand_Prix_LANNOR01_4_20231022_204311": {
+      "hypothesis": "Plano, our race is with the staff and he's got medium medium so has to stop again. We think plan B. Do you agree? Yeah, I think so.",
+      "wer": 0.2,
+      "agreement": 0.8,
+      "degenerate": null
+    },
+    "2023_United_States_Grand_Prix_LANNOR01_4_20231022_204433": {
+      "hypothesis": "Alanda, we sink for the dash. Turn 1 and turn 20 in the best places.",
+      "wer": 0.375,
+      "agreement": 0.625,
+      "degenerate": null
+    },
+    "2023_United_States_Grand_Prix_LANNOR01_4_20231022_204742": {
+      "hypothesis": "And Lando rethink for the dash turn one and turn twenty in the best places. Here, front left. Okay, you want it. You can have the pace three to six because it seems to hurt eight to nine.",
+      "wer": 0.4359,
+      "agreement": 0.5641,
+      "degenerate": null
+    },
+    "2023_United_States_Grand_Prix_LANNOR01_4_20231022_204942": {
+      "hypothesis": "That's about timing. Track them. It's second strike to 19.",
+      "wer": 0.7,
+      "agreement": 0.3,
+      "degenerate": null
+    },
+    "2023_United_States_Grand_Prix_LANNOR01_4_20231022_205202": {
+      "hypothesis": "I don't know if he went off or not. I have to see from my side.",
+      "wer": 0.1333,
+      "agreement": 0.8667,
+      "degenerate": null
+    },
+    "2023_United_States_Grand_Prix_LANNOR01_4_20231022_205322": {
+      "hypothesis": "Suggest strap 13. Strap 13.",
+      "wer": 0.8,
+      "agreement": 0.2,
+      "degenerate": null
+    },
+    "2023_United_States_Grand_Prix_LANNOR01_4_20231022_205621": {
+      "hypothesis": "Track limits for staff in six, last corner.",
+      "wer": 0.5455,
+      "agreement": 0.4545,
+      "degenerate": null
+    },
+    "2023_United_States_Grand_Prix_LANNOR01_4_20231022_210148": {
+      "hypothesis": "Yeah, peace zero. Okay. How's the balance? How's balance? It's fine. Up for one baby.",
+      "wer": 0.3889,
+      "agreement": 0.6111,
+      "degenerate": null
+    },
+    "2023_United_States_Grand_Prix_LANNOR01_4_20231022_210250": {
+      "hypothesis": "Just a reminder, this is Outlap 2. If not Outlap 3, it rustles the car behind 4 seconds and the clerk ahead 3.",
+      "wer": 0.45,
+      "agreement": 0.55,
+      "degenerate": null
+    },
+    "2023_United_States_Grand_Prix_LANNOR01_4_20231022_211146": {
+      "hypothesis": "I can land a good work, so Hamilton picked it. He is six seconds behind. Did a slow out lap and now push it.",
+      "wer": 0.5263,
+      "agreement": 0.4737,
+      "degenerate": null
+    },
+    "2023_United_States_Grand_Prix_LANNOR01_4_20231022_212236": {
+      "hypothesis": "We think the best way to get the pack up is Red Button in terms 3.10.4.",
+      "wer": 0.2632,
+      "agreement": 0.7368,
+      "degenerate": null
+    },
+    "2023_United_States_Grand_Prix_LANNOR01_4_20231022_214016": {
+      "hypothesis": "Can I ask P3? P3. Aye aye. That was a tough one. Better not have audio. What are boys and girls? You load a point. Thank you very much. Good weekend. Yep. Good effort mate.",
+      "wer": 0.3611,
+      "agreement": 0.6389,
+      "degenerate": null
+    },
+    "2023_United_States_Grand_Prix_LANNOR01_4_20231022_214231": {
+      "hypothesis": "Aye aye. Thought it's a fun. But another podium.",
+      "wer": 0.6364,
+      "agreement": 0.3636,
+      "degenerate": null
+    },
+    "2023_United_States_Grand_Prix_LANNOR01_4_20231022_215223": {
+      "hypothesis": "Water and poison girls. Good load of points. Good weekend. Good outfit mate. And Landau driver of the day as well. Thanks. Thanks fans. Basically a win then really.",
+      "wer": 0.3514,
+      "agreement": 0.6486,
+      "degenerate": null
+    }
+  }
+}

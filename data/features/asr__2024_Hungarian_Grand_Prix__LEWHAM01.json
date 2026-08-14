@@ -1,0 +1,89 @@
+{
+  "model": "openai/whisper-base.en",
+  "clips": {
+    "2024_Hungarian_Grand_Prix_LEWHAM01_44_20240721_142058": {
+      "hypothesis": "Just noting track looks very dirty. Round turns two through.",
+      "wer": 0.2,
+      "agreement": 0.8,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_LEWHAM01_44_20240721_152756": {
+      "hypothesis": "Plan in the back half of lap. No, it's just a bad chance at times. Shassy people.",
+      "wer": 0.8,
+      "agreement": 0.2,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_LEWHAM01_44_20240721_152854": {
+      "hypothesis": "So this happens to stay down. So it's three seconds safe to him. Just keep pitching that gap out.",
+      "wer": 0.3333,
+      "agreement": 0.6667,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_LEWHAM01_44_20240721_153108": {
+      "hypothesis": "This side of the castle is dripping.",
+      "wer": 1.0,
+      "agreement": 0.0,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_LEWHAM01_44_20240721_154157": {
+      "hypothesis": "We're at by losing.",
+      "wer": 0.75,
+      "agreement": 0.25,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_LEWHAM01_44_20240721_154159": {
+      "hypothesis": "Second half of the lap. Mainly the final sector.",
+      "wer": 0.1,
+      "agreement": 0.9,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_LEWHAM01_44_20240721_154344": {
+      "hypothesis": "Lifting 50m lift and coast helps surface temps.",
+      "wer": 0.6667,
+      "agreement": 0.3333,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_LEWHAM01_44_20240721_155406": {
+      "hypothesis": "So we can pass others with trouble.",
+      "wer": 0.7273,
+      "agreement": 0.2727,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_LEWHAM01_44_20240721_155824": {
+      "hypothesis": "The long way to go.",
+      "wer": 0.5556,
+      "agreement": 0.4444,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_LEWHAM01_44_20240721_160417": {
+      "hypothesis": "Everyone's still going. On that tyre. I'm going to be in trouble at the end of the race.",
+      "wer": 0.1053,
+      "agreement": 0.8947,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_LEWHAM01_44_20240721_160940": {
+      "hypothesis": "Restop two shot. That was it mate. Okay copy.",
+      "wer": 0.7,
+      "agreement": 0.3,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_LEWHAM01_44_20240721_161636": {
+      "hypothesis": "Lift and update your tyre switch for safety car",
+      "wer": 0.72,
+      "agreement": 0.28,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_LEWHAM01_44_20240721_163155": {
+      "hypothesis": "Open the steering lane. Copy mate. So that was for stapping. He arrived out of control into that one.",
+      "wer": 0.1579,
+      "agreement": 0.8421,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_LEWHAM01_44_20240721_164548": {
+      "hypothesis": "200 times you've been up on that podium. Amazing. I've been down without you guys. I'm so proud of all of you and grateful to all of your put here back in the battery for all the hard work. I am really grateful to have done this with you. Great job today.",
+      "wer": 0.2407,
+      "agreement": 0.7593,
+      "degenerate": null
+    }
+  }
+}

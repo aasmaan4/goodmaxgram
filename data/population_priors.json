@@ -1,0 +1,42 @@
+{
+  "n_clips": 68,
+  "source": "driver-spliced prosody, every scored driver-weekend",
+  "note": "A floor on SPREAD only. Centres stay per-driver \u2014 see backend/fusion.py.",
+  "features": {
+    "f0_mean": {
+      "centre": 141.0922,
+      "spread": 27.1534,
+      "n": 67
+    },
+    "f0_std": {
+      "centre": 17.8545,
+      "spread": 12.5204,
+      "n": 67
+    },
+    "rms_mean": {
+      "centre": 0.095,
+      "spread": 0.0336,
+      "n": 68
+    },
+    "pause_ratio": {
+      "centre": 0.5796,
+      "spread": 0.2427,
+      "n": 34
+    },
+    "jitter": {
+      "centre": 1.8232,
+      "spread": 0.6501,
+      "n": 67
+    },
+    "shimmer": {
+      "centre": 11.1667,
+      "spread": 2.7613,
+      "n": 67
+    },
+    "hnr": {
+      "centre": 3.061,
+      "spread": 1.8829,
+      "n": 68
+    }
+  }
+}

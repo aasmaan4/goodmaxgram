@@ -22,7 +22,8 @@
     "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
     "segments": [],
     "dataset_transcription": "The slip's all okay, I've been braking. Slips are very good, Max.",
-    "asr_agreement": null
+    "asr_agreement": 0.25,
+    "asr_text": "Slip turn, okay, up and breaking. Slip's a very good mix."
   },
   "prosody": {
     "f0_mean": {
@@ -47,11 +48,15 @@
     },
     "jitter": {
       "raw": 1.1345,
-      "z": null
+      "z": -1.572483023805945
     },
     "shimmer": {
       "raw": 11.0474,
-      "z": null
+      "z": -0.08809124884820224
+    },
+    "hnr": {
+      "raw": -3.8771,
+      "z": -2.860004649015525
     }
   },
   "ser": [
@@ -73,6 +78,7 @@
     "valence": 0.1436,
     "label": "UNCERTAIN",
     "confidence": 0.0,
+    "uncertain_reason": "no_speech",
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -99,9 +105,32 @@
         "signed_contribution": -0.289
       }
     ],
+    "strain": 0.4172,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.3452,
+        "z": -1.5725,
+        "signed_contribution": -0.5428
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.3095,
+        "z": -0.0881,
+        "signed_contribution": -0.0273
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.3452,
+        "z": -2.86,
+        "signed_contribution": 0.9873
+      }
+    ],
+    "channel_mismatch": true,
+    "effort_quality": null,
     "arousal_ci": {
-      "low": -1.9619,
-      "high": -0.6473,
+      "low": -1.9379,
+      "high": -0.6304,
       "draws": 1000
     }
   },
@@ -149,12 +178,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:30:26+00:00",
+    "computed_at": "2026-08-14T13:23:28+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 1.547,
@@ -604,5 +633,21 @@
       "duration_s": 7.704,
       "sample_rate": 16000
     }
+  },
+  "advisory": {
+    "radio_window": "OPEN",
+    "window_reason": "No restriction from this reading: there was not enough readable speech in this transmission; the state reading was refused, not produced; confidence 0.0 is below the 0.35 floor. Comms stay open deliberately \u2014 restricting a call on a reading this project has already called weak is the one failure that could do harm.",
+    "word_budget": 26,
+    "intent": "unknown",
+    "hazard_terms": [],
+    "downplay_terms": [],
+    "overrides": [
+      "degraded"
+    ],
+    "action": {
+      "headline": "No comms call from this clip \u2014 listen to it yourself.",
+      "rationale": "This is what the tool is for: it has surfaced a moment and declined to draw a conclusion from it. The audio and the transcript are on screen for exactly this case."
+    },
+    "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }
 }

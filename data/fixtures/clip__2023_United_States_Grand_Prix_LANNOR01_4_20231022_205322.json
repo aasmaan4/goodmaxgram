@@ -22,16 +22,17 @@
     "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
     "segments": [],
     "dataset_transcription": "Suggest strat 13, strat 13. Yeah, I just don't have the face at the minute.",
-    "asr_agreement": null
+    "asr_agreement": 0.2,
+    "asr_text": "Suggest strap 13. Strap 13."
   },
   "prosody": {
     "f0_mean": {
       "raw": 156.9164,
-      "z": 1.1975671411562545
+      "z": 0.7519647631604153
     },
     "f0_std": {
       "raw": 18.3394,
-      "z": 0.10454563651393713
+      "z": 0.07745758921440205
     },
     "articulation_rate": {
       "raw": null,
@@ -43,15 +44,19 @@
     },
     "rms_mean": {
       "raw": 0.0931,
-      "z": 1.5738117721120555
+      "z": 1.2083333333333333
     },
     "jitter": {
       "raw": 2.5429,
-      "z": null
+      "z": 1.2658981101704647
     },
     "shimmer": {
       "raw": 18.1542,
-      "z": null
+      "z": 4.085139578368676
+    },
+    "hnr": {
+      "raw": 0.4776,
+      "z": -1.7564395347602104
     }
   },
   "ser": [
@@ -69,10 +74,11 @@
     "model_name": "not-run"
   },
   "fusion": {
-    "arousal": 0.8696,
+    "arousal": 0.7432,
     "valence": 0.0246,
     "label": "ENERGISED",
-    "confidence": 0.597,
+    "confidence": 0.429,
+    "uncertain_reason": null,
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -83,20 +89,20 @@
       {
         "feature": "f0_mean",
         "weight": 0.1765,
-        "z": 1.1976,
-        "signed_contribution": 0.2114
+        "z": 0.752,
+        "signed_contribution": 0.1327
       },
       {
         "feature": "f0_std",
         "weight": 0.1765,
-        "z": 0.1045,
-        "signed_contribution": 0.0184
+        "z": 0.0775,
+        "signed_contribution": 0.0137
       },
       {
         "feature": "rms_mean",
         "weight": 0.1176,
-        "z": 1.5738,
-        "signed_contribution": 0.1851
+        "z": 1.2083,
+        "signed_contribution": 0.1421
       },
       {
         "feature": "pause_ratio",
@@ -105,9 +111,38 @@
         "signed_contribution": 0.0198
       }
     ],
+    "strain": 1.9116,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.29,
+        "z": 1.2659,
+        "signed_contribution": 0.3671
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.26,
+        "z": 4.0851,
+        "signed_contribution": 1.0621
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.29,
+        "z": -1.7564,
+        "signed_contribution": 0.5094
+      },
+      {
+        "feature": "pause_ratio",
+        "weight": 0.16,
+        "z": -0.1687,
+        "signed_contribution": -0.027
+      }
+    ],
+    "channel_mismatch": false,
+    "effort_quality": "strained",
     "arousal_ci": {
-      "low": 0.2032,
-      "high": 0.9684,
+      "low": -0.0015,
+      "high": 0.9609,
       "draws": 1000
     }
   },
@@ -155,12 +190,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:30:00+00:00",
+    "computed_at": "2026-08-14T13:23:55+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 1.854,
@@ -610,5 +645,19 @@
       "duration_s": 8.568,
       "sample_rate": 16000
     }
+  },
+  "advisory": {
+    "radio_window": "CLOSED",
+    "window_reason": "High effort and the voice quality is degrading with it. The effort is being paid for, even though the driver does not sound unhappy about it.",
+    "word_budget": 6,
+    "intent": "unknown",
+    "hazard_terms": [],
+    "downplay_terms": [],
+    "overrides": [],
+    "action": {
+      "headline": "Nothing needed. Let them work.",
+      "rationale": "High effort with a clean voice is the state you do not interrupt."
+    },
+    "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }
 }

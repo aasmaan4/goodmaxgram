@@ -89,12 +89,17 @@ Weighted low. Race radio is short, profane, jargon-dense and ASR-corrupted.
 ### `fusion`
 | Field | Type | Notes |
 |---|---|---|
-| `arousal` | float | z-scored against the driver's own baseline |
+| `arousal` | float | z-scored against the driver's own baseline. The **centre** is always personal; the **spread** is floored at half the corpus-wide spread for that feature (`data/population_priors.json`), so a baseline whose clips happen to land together cannot claim a precision it does not have and emit a z of ±12 |
 | `valence` | float | **near-absolute scale, NOT z-scored the same way** — see note below |
 | `label` | `"CALM"` \| `"STRESSED"` \| `"FATIGUED"` \| `"ENERGISED"` \| `"UNCERTAIN"` | |
 | `confidence` | float | 0–1 |
 | `arousal_ci` | object \| null | **added 1.0.0+, additive.** `{low, high, draws}` — a 5th–95th percentile interval on `arousal`, from 1,000 bootstrap resamples of the leave-one-out baseline at a fixed seed. **Only the baseline CENTRE is resampled; the scale is held at its point estimate.** Resampling both explodes at n=7 (a resample of near-identical values collapses the MAD, and z divides by almost nothing), which produced intervals of width 13–41 on arousals of ~1.7. So this is a FLOOR on the uncertainty, not the whole of it, and must not be quoted as a full confidence interval |
 | `contributions` | array | `{feature, weight, z, signed_contribution}` |
+| `uncertain_reason` | `"no_speech"` \| `"low_confidence"` \| null | **added 1.0.0+, additive.** Non-null only when `label == "UNCERTAIN"`. `no_speech` = the audio never carried a readable voice; `low_confidence` = it did, and the channels disagreed. Two different things to tell an engineer, and `eval/perturbation.py` scores the adversarial rows on the reason, not just the label |
+| `strain` | float | **added 1.0.0+, additive.** The second axis: voice quality, z-scored against the driver's own baseline like `arousal`. Rises with jitter and shimmer, falls with harmonics-to-noise, rises with pause structure. Independent of `valence` — a driver can be strained without sounding unhappy, which is the normal case for a professional |
+| `strain_contributions` | array | `{feature, weight, z, signed_contribution}` — same exact-sum property as `contributions`, over `fusion.STRAIN_WEIGHTS` |
+| `effort_quality` | `"clean"` \| `"strained"` \| null | **added 1.0.0+, additive.** Null below `AROUSAL_THRESHOLD` and on `UNCERTAIN`: at rest, clean and strained both just mean resting |
+| `channel_mismatch` | bool | **added 1.0.0+, additive.** True when this clip's harmonics-to-noise sits more than 2.5σ from the driver's own. Measured cause: HNR spread *within one driver* runs to 14.4 dB on this corpus, because broadcast radio is mixed per transmission. A large deviation is either a strained voice or a worse recording and the audio cannot distinguish them, so confidence is reduced by 0.85 and the caveat is shown rather than the clip dropped |
 
 > **Why valence is treated differently.** Z-scoring *arousal* against the driver's own session is the
 > good idea: "activated relative to their normal". Z-scoring *valence* the same way destroys its
@@ -103,6 +108,18 @@ Weighted low. Race radio is short, profane, jargon-dense and ASR-corrupted.
 
 > **`contributions` is exact, not estimated.** The fusion layer is linear, so a feature's
 > contribution *is* `weight × z`. No SHAP, no approximation. Render these as signed bars.
+
+> **Why a strain axis at all.** Arousal cannot separate a driver on a qualifying lap from a
+> driver who is drowning — both read high. Valence separates them only if the drowning
+> driver *sounds* unhappy, which is exactly the case where a professional does not. Voice
+> quality degrades under physical load regardless of what the driver says about it, so it
+> is an independent reading rather than a second opinion on the same one.
+>
+> `label` deliberately does **not** move: strain is reported beside the quadrant, never
+> folded into it. Folding it in would need thresholds nobody has validated, and the
+> quadrant is what every fixture, test and screenshot in this repo already means. Note also
+> that `pause_ratio` appears on both axes with opposite signs — gappy speech lowers arousal
+> and raises strain, and both are true statements about the same measurement.
 
 ### `context`
 All from OpenF1, all pre-cached. This block is what makes the correlation defensible.

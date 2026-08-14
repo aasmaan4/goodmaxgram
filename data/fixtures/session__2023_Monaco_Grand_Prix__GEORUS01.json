@@ -3425,12 +3425,12 @@
       "message_timestamp_utc": "2023-05-28T13:13:11.728000+00:00",
       "lap_number": 8,
       "label": "ENERGISED",
-      "arousal": 1.0153,
+      "arousal": 0.6961,
       "valence": 0.4303,
-      "confidence": 0.636,
+      "confidence": 0.858,
       "arousal_ci": {
-        "low": 0.3724,
-        "high": 1.4714,
+        "low": 0.3642,
+        "high": 1.4428,
         "draws": 1000
       },
       "track_position": {
@@ -3443,12 +3443,12 @@
       "message_timestamp_utc": "2023-05-28T13:26:09.371000+00:00",
       "lap_number": 18,
       "label": "UNCERTAIN",
-      "arousal": -0.7013,
+      "arousal": -0.676,
       "valence": 0.0609,
       "confidence": 0.0,
       "arousal_ci": {
-        "low": -1.7547,
-        "high": -0.1893,
+        "low": -1.85,
+        "high": -0.2318,
         "draws": 1000
       },
       "track_position": {
@@ -3461,12 +3461,12 @@
       "message_timestamp_utc": "2023-05-28T13:31:47.833000+00:00",
       "lap_number": 22,
       "label": "ENERGISED",
-      "arousal": 0.9794,
+      "arousal": 0.732,
       "valence": 0.4619,
-      "confidence": 0.467,
+      "confidence": 0.588,
       "arousal_ci": {
-        "low": 0.2744,
-        "high": 1.4196,
+        "low": 0.2635,
+        "high": 1.4194,
         "draws": 1000
       },
       "track_position": {
@@ -3478,13 +3478,13 @@
       "clip_id": "2023_Monaco_Grand_Prix_GEORUS01_63_20230528_145847",
       "message_timestamp_utc": "2023-05-28T13:59:17.491000+00:00",
       "lap_number": 44,
-      "label": "UNCERTAIN",
-      "arousal": 1.2774,
+      "label": "ENERGISED",
+      "arousal": 0.924,
       "valence": 0.261,
-      "confidence": 0.347,
+      "confidence": 0.387,
       "arousal_ci": {
-        "low": 0.58,
-        "high": 1.7386,
+        "low": 0.5701,
+        "high": 1.746,
         "draws": 1000
       },
       "track_position": {
@@ -3497,12 +3497,12 @@
       "message_timestamp_utc": "2023-05-28T14:23:25.184000+00:00",
       "lap_number": 60,
       "label": "ENERGISED",
-      "arousal": 1.3576,
+      "arousal": 0.9108,
       "valence": 0.2946,
-      "confidence": 0.791,
+      "confidence": 0.692,
       "arousal_ci": {
         "low": 1.047,
-        "high": 1.9461,
+        "high": 1.9414,
         "draws": 1000
       },
       "track_position": {
@@ -3515,12 +3515,12 @@
       "message_timestamp_utc": "2023-05-28T14:24:31.964000+00:00",
       "lap_number": 60,
       "label": "UNCERTAIN",
-      "arousal": -0.5767,
+      "arousal": -0.5586,
       "valence": 0.0544,
       "confidence": 0.0,
       "arousal_ci": {
-        "low": -0.9307,
-        "high": -0.1869,
+        "low": -0.9419,
+        "high": -0.1877,
         "draws": 1000
       },
       "track_position": {
@@ -3533,12 +3533,12 @@
       "message_timestamp_utc": "2023-05-28T14:29:01.253818+00:00",
       "lap_number": 63,
       "label": "CALM",
-      "arousal": 0.1334,
+      "arousal": 0.1535,
       "valence": -0.0207,
-      "confidence": 0.542,
+      "confidence": 0.441,
       "arousal_ci": {
-        "low": -0.2901,
-        "high": 0.5943,
+        "low": -0.3237,
+        "high": 0.5905,
         "draws": 1000
       },
       "track_position": {
@@ -3551,12 +3551,12 @@
       "message_timestamp_utc": "2023-05-28T14:31:16.426000+00:00",
       "lap_number": 64,
       "label": "UNCERTAIN",
-      "arousal": -0.325,
+      "arousal": -0.3799,
       "valence": 0.2499,
       "confidence": 0.0,
       "arousal_ci": {
-        "low": -0.7155,
-        "high": 0.091,
+        "low": -0.7347,
+        "high": 0.0674,
         "draws": 1000
       },
       "track_position": {
@@ -3573,8 +3573,8 @@
       "valence": 0.2463,
       "confidence": 0.0,
       "arousal_ci": {
-        "low": -1.0412,
-        "high": 0.0642,
+        "low": -1.0494,
+        "high": 0.0852,
         "draws": 1000
       },
       "track_position": {
@@ -3587,12 +3587,12 @@
       "message_timestamp_utc": "2023-05-28T14:49:44.671000+00:00",
       "lap_number": 76,
       "label": "CALM",
-      "arousal": 0.4948,
+      "arousal": 0.2355,
       "valence": -0.0114,
-      "confidence": 0.576,
+      "confidence": 0.718,
       "arousal_ci": {
-        "low": 0.1653,
-        "high": 1.0851,
+        "low": 0.1676,
+        "high": 1.075,
         "draws": 1000
       },
       "track_position": {
@@ -4465,69 +4465,69 @@
     "lead_lag": [
       {
         "offset_laps": -3,
-        "r": -0.714,
-        "n": 5,
-        "permutation_p": 0.1701
+        "r": -0.708,
+        "n": 6,
+        "permutation_p": 0.0948
       },
       {
         "offset_laps": -2,
-        "r": -0.582,
-        "n": 5,
-        "permutation_p": 0.2741
+        "r": -0.639,
+        "n": 6,
+        "permutation_p": 0.1624
       },
       {
         "offset_laps": -1,
-        "r": -0.091,
-        "n": 5,
-        "permutation_p": 0.8531
+        "r": -0.333,
+        "n": 6,
+        "permutation_p": 0.4624
       },
       {
         "offset_laps": 0,
-        "r": 0.252,
-        "n": 5,
-        "permutation_p": 0.6421
+        "r": -0.103,
+        "n": 6,
+        "permutation_p": 0.7789
       },
       {
         "offset_laps": 1,
-        "r": -0.207,
-        "n": 5,
-        "permutation_p": 0.7643
+        "r": -0.562,
+        "n": 6,
+        "permutation_p": 0.2183
       },
       {
         "offset_laps": 2,
-        "r": 0.333,
-        "n": 4,
-        "permutation_p": 0.5442
+        "r": -0.211,
+        "n": 5,
+        "permutation_p": 0.6854
       },
       {
         "offset_laps": 3,
-        "r": 0.129,
-        "n": 4,
-        "permutation_p": 0.8323
+        "r": -0.332,
+        "n": 5,
+        "permutation_p": 0.6029
       }
     ],
     "method": "Pearson r on within-stint tyre-age-adjusted lap residuals (76 comparable laps; out-laps, pit laps and non-green laps excluded), paired at lap offsets -3..3. Two-sided permutation test, 10,000 shuffles, seed 20240721. Offsets with fewer than 3 pairs are omitted rather than reported.",
-    "caveat": "r=-0.714 at -3 laps, permutation p=0.1701, n=5 \u2014 suggestive, not significant. Co-occurrence, not causation. That row is the largest |r| of 7 offsets tested; no correction for multiple comparisons is applied, so its p is optimistic by roughly that factor. With n this small the permutation null is also coarse \u2014 p cannot go much below 1/n! \u2014 so treat every row here as a direction to investigate rather than a result."
+    "caveat": "r=-0.708 at -3 laps, permutation p=0.0948, n=6 \u2014 suggestive, not significant. Co-occurrence, not causation. That row is the largest |r| of 7 offsets tested; no correction for multiple comparisons is applied, so its p is optimistic by roughly that factor. With n this small the permutation null is also coarse \u2014 p cannot go much below 1/n! \u2014 so treat every row here as a direction to investigate rather than a result."
   },
   "cross_check": {
-    "r": 0.205,
-    "n": 5,
-    "note": "Voice arousal vs per-lap brake variance: r=0.205, n=5, permutation p=0.741. Pre-specified channel; throttle variance gives r=-0.058 on the same laps. These are independent channels \u2014 one is a microphone, the other is the car \u2014 which is what makes agreement between them non-circular. Leave-one-out r ranges -0.002 to 0.476: deleting one lap reverses the sign, so the direction of this result is decided by which lap you keep. Treat it as no result. Arousal also tracks lap number on its own (r=-0.448), so part of this is a time confound: voice was sampled at the start and the end of the race, where fuel, tyres and traffic all differ. At this n it is a direction to investigate, not evidence."
+    "r": 0.091,
+    "n": 6,
+    "note": "Voice arousal vs per-lap brake variance: r=0.091, n=6, permutation p=0.8742. Pre-specified channel; throttle variance gives r=0.143 on the same laps. These are independent channels \u2014 one is a microphone, the other is the car \u2014 which is what makes agreement between them non-circular. Leave-one-out r ranges -0.091 to 0.256: deleting one lap reverses the sign, so the direction of this result is decided by which lap you keep. Treat it as no result. Arousal also tracks lap number on its own (r=-0.495), so part of this is a time confound: voice was sampled at the start and the end of the race, where fuel, tyres and traffic all differ. At this n it is a direction to investigate, not evidence."
   },
   "alerts": [
     {
-      "alert_id": "unexplained_arousal__2023_Monaco_Grand_Prix_GEORUS01_63_20230528_141303",
-      "kind": "UNEXPLAINED_AROUSAL",
+      "alert_id": "cognitive_load__2023_Monaco_Grand_Prix_GEORUS01_63_20230528_141303",
+      "kind": "COGNITIVE_LOAD",
       "lap_range": [
         8,
         8
       ],
-      "severity": "attention",
-      "headline": "Arousal with no battle to explain it, lap 8",
+      "severity": "watch",
+      "headline": "Elevated load, lap 8",
       "evidence": [
         {
           "feature": "arousal",
-          "value": 1.015,
+          "value": 0.696,
           "direction": "high"
         },
         {
@@ -4536,8 +4536,8 @@
           "direction": "positive"
         },
         {
-          "feature": "gap_ahead",
-          "value": 1.696,
+          "feature": "brake_variance",
+          "value": 46.504,
           "direction": "high"
         }
       ],
@@ -4556,7 +4556,7 @@
       "evidence": [
         {
           "feature": "arousal",
-          "value": 0.979,
+          "value": 0.732,
           "direction": "high"
         },
         {
@@ -4574,18 +4574,47 @@
       "confounded": false
     },
     {
-      "alert_id": "unexplained_arousal__2023_Monaco_Grand_Prix_GEORUS01_63_20230528_152241",
-      "kind": "UNEXPLAINED_AROUSAL",
+      "alert_id": "cognitive_load__2023_Monaco_Grand_Prix_GEORUS01_63_20230528_145847",
+      "kind": "COGNITIVE_LOAD",
+      "lap_range": [
+        44,
+        44
+      ],
+      "severity": "watch",
+      "headline": "Elevated load, lap 44",
+      "evidence": [
+        {
+          "feature": "arousal",
+          "value": 0.924,
+          "direction": "high"
+        },
+        {
+          "feature": "valence",
+          "value": 0.261,
+          "direction": "positive"
+        },
+        {
+          "feature": "brake_variance",
+          "value": 44.79,
+          "direction": "high"
+        }
+      ],
+      "context_note": "lap 44 of a hard stint, P4",
+      "confounded": false
+    },
+    {
+      "alert_id": "cognitive_load__2023_Monaco_Grand_Prix_GEORUS01_63_20230528_152241",
+      "kind": "COGNITIVE_LOAD",
       "lap_range": [
         60,
         60
       ],
       "severity": "watch",
-      "headline": "Arousal with no battle to explain it, lap 60",
+      "headline": "Elevated load, lap 60",
       "evidence": [
         {
           "feature": "arousal",
-          "value": 1.358,
+          "value": 0.911,
           "direction": "high"
         },
         {
@@ -4594,8 +4623,8 @@
           "direction": "positive"
         },
         {
-          "feature": "gap_ahead",
-          "value": 6.124,
+          "feature": "brake_variance",
+          "value": 45.418,
           "direction": "high"
         }
       ],
@@ -4604,16 +4633,16 @@
     }
   ],
   "invisible_to_pace": {
-    "total_alerts": 3,
-    "invisible": 2,
+    "total_alerts": 4,
+    "invisible": 3,
     "no_pace_data": 0,
-    "comparable": 3,
+    "comparable": 4,
     "band_s": 2.038,
     "laps": [
       {
         "lap_number": 8,
-        "kind": "UNEXPLAINED_AROUSAL",
-        "severity": "attention",
+        "kind": "COGNITIVE_LOAD",
+        "severity": "watch",
         "pace_residual_s": 0.699
       },
       {
@@ -4621,9 +4650,15 @@
         "kind": "COGNITIVE_LOAD",
         "severity": "watch",
         "pace_residual_s": -1.164
+      },
+      {
+        "lap_number": 44,
+        "kind": "COGNITIVE_LOAD",
+        "severity": "watch",
+        "pace_residual_s": -2.256
       }
     ],
-    "note": "Of 3 flagged moments, lap time could only be compared on 3: the other 0 fell on out-laps, pit laps or non-green laps that pace analysis excludes. Of those 3, 2 sat within 2.04s of this session's median tyre-age-adjusted pace \u2014 inside its own noise band, so the timing screen gave no reason to look. This says what lap time did not surface; it does not say the voice reading was right."
+    "note": "Of 4 flagged moments, lap time could only be compared on 4: the other 0 fell on out-laps, pit laps or non-green laps that pace analysis excludes. Of those 4, 3 sat within 2.04s of this session's median tyre-age-adjusted pace \u2014 inside its own noise band, so the timing screen gave no reason to look. This says what lap time did not surface; it does not say the voice reading was right."
   },
   "meta": {
     "schema_version": "1.0.0",
@@ -4631,12 +4666,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:29:35+00:00",
+    "computed_at": "2026-08-14T13:23:40+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 3.36,

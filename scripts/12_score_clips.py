@@ -69,6 +69,13 @@ FEATURE_SOURCE = {
     "rms_mean": "rms_mean",
     "pause_ratio": "pause_ratio_timeline",
     "articulation_rate": "articulation_rate",  # None at segment level; drops out
+    # C35. The strain axis. These were extracted from the start and reached nothing until
+    # fusion.STRAIN_WEIGHTS existed; they are read straight from the spliced driver audio,
+    # unlike pause_ratio, because voice quality survives splicing and pause structure
+    # does not (C24).
+    "jitter": "jitter",
+    "shimmer": "shimmer",
+    "hnr": "hnr",
 }
 
 
@@ -196,7 +203,7 @@ def prosody_block(driver_prosody: dict | None, z_by_feature: dict[str, float | N
     """The schema's prosody block: every feature as {raw, z}, either may be null."""
     block = {}
     for name in ("f0_mean", "f0_std", "articulation_rate", "pause_ratio",
-                 "rms_mean", "jitter", "shimmer"):
+                 "rms_mean", "jitter", "shimmer", "hnr"):
         source = FEATURE_SOURCE.get(name, name)
         raw = (driver_prosody or {}).get(source)
         block[name] = {"raw": raw, "z": z_by_feature.get(name)}
@@ -204,7 +211,7 @@ def prosody_block(driver_prosody: dict | None, z_by_feature: dict[str, float | N
 
 
 def weights_hash() -> str:
-    """A stable fingerprint of the arousal weights.
+    """A stable fingerprint of the model's weights — both axes.
 
     This used to be `hash(tuple(sorted(...)))`. Python salts the hash of a str per
     process, so it produced a DIFFERENT value on every run — every fixture's
@@ -213,8 +220,16 @@ def weights_hash() -> str:
     with the same weights?", so it was answering it wrongly in both directions.
 
     SHA-256 of the sorted weights, truncated. Deterministic across runs and machines.
+
+    C35: the strain weights are in the hash too. The field answers "were these scored with
+    the same model?", and a fixture carrying a strain axis is not the same model as one
+    that does not — so the hash has to change when the axis is added. Older fixtures will
+    disagree with newer ones, which is the point.
     """
-    payload = json.dumps(sorted(fusion.AROUSAL_WEIGHTS.items()), separators=(",", ":"))
+    payload = json.dumps(
+        [sorted(fusion.AROUSAL_WEIGHTS.items()), sorted(fusion.STRAIN_WEIGHTS.items())],
+        separators=(",", ":"),
+    )
     return hashlib.sha256(payload.encode()).hexdigest()[:12]
 
 
@@ -288,6 +303,14 @@ def main() -> None:
     segments = json.loads(seg_path.read_text())
     records = segments["clips"]
 
+    # Our own ASR, if it has been run (`python eval/wer.py`). Optional on purpose: the
+    # displayed transcript is still the dataset's, so a missing sidecar leaves
+    # `asr_agreement` null exactly as before rather than blocking a scoring run.
+    asr_path = FEATURES_DIR / f"asr__{args.race}__{args.driver}.json"
+    asr = json.loads(asr_path.read_text())["clips"] if asr_path.exists() else {}
+    if asr:
+        print(f"ASR sidecar: {len(asr)} clip(s) from {json.loads(asr_path.read_text())['model']}")
+
     context = json.loads((CONTEXT_DIR / f"clip_context__{args.race}__{args.driver}.json").read_text())
     clip_ctx = {c["clip_id"]: c for c in context["clips"]}
     laps_doc = json.loads((CONTEXT_DIR / f"lap_context__{args.race}__{args.driver}.json").read_text())
@@ -337,12 +360,18 @@ def main() -> None:
         ser = ser_by_clip.get(clip_id) or {}
 
         feature_z = {
-            name: fusion.leave_one_out_z(values, index)
+            # The feature NAME matters here: it is what lets `robust_centre_scale` clamp a
+            # thin baseline's spread against the corpus-wide prior (A2).
+            name: fusion.leave_one_out_z(values, index, name)
             for name, values in populations.items()
         }
 
         flags = {
-            "whisper_hallucination_suspected": False,  # our own ASR is issue #6, not run yet
+            # Filled from the ASR sidecar when one exists (`eval/wer.py`). The detector
+            # is length-vs-duration plus repeated-n-gram share, not `no_speech_prob`:
+            # blocking repeats at decode time stops the obvious loop and leaves the
+            # fluent-sentence-about-nothing case, which only the detector catches.
+            "whisper_hallucination_suspected": bool((asr.get(clip_id) or {}).get("degenerate")),
             "low_snr": bool(prosody.get("low_snr", False)),
             "baseline_unstable": len(driver_records) < fusion.MIN_BASELINE_N,
             "insufficient_speech": bool(prosody.get("insufficient_speech", False)),
@@ -359,7 +388,7 @@ def main() -> None:
             text_score=None,          # text sentiment is issue #6
             ser_max_prob=None,        # dimensional model has no class probabilities
             flags=flags,
-            asr_agreement=None,
+            asr_agreement=(asr.get(clip_id) or {}).get("agreement"),
             # The EFFECTIVE baseline size, not the population size. Leave-one-out means
             # this clip is scored against every OTHER clip, so it is n-1. Passing the
             # full n here reported baseline_unstable=false for all 8 clips while each
@@ -404,7 +433,11 @@ def main() -> None:
                 "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
                 "segments": [],
                 "dataset_transcription": record["transcription"],
-                "asr_agreement": None,
+                # Agreement with the DATASET transcript, which is itself machine output —
+                # see eval/asr.md. Not a word error rate against ground truth, and the
+                # displayed text above is still the dataset's.
+                "asr_agreement": (asr.get(clip_id) or {}).get("agreement"),
+                "asr_text": (asr.get(clip_id) or {}).get("hypothesis"),
             },
             "prosody": prosody_block(prosody, feature_z),
             "ser": [{

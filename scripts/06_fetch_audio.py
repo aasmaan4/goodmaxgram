@@ -16,16 +16,21 @@ from __future__ import annotations
 
 import argparse
 import pathlib
+import sys
+
+from importlib import import_module
 
 import duckdb
 
 REPO = pathlib.Path(__file__).resolve().parent.parent
 CLIPS_DIR = REPO / "data" / "clips"
 
-PARQUET_BASE = (
-    "https://huggingface.co/datasets/MikCil/f1-team-radio"
-    "/resolve/refs%2Fconvert%2Fparquet/default/train/"
-)
+# Pinned to the same commit the survey uses, imported rather than repeated. Two copies of
+# a revision string is one copy that goes stale, and the audio fetched here has to be the
+# audio the clip index describes — a different revision would silently pair a clip_id with
+# a different recording.
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+PARQUET_BASE = import_module("00_survey_dataset").PARQUET_BASE
 N_SHARDS = 5
 
 

@@ -22,12 +22,13 @@
     "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
     "segments": [],
     "dataset_transcription": "George, all cool, we're all cool, you're in a good position and we're looking at the heavy wets, we are monitoring, keep talking to us, all cool. Just 6-1, extraordinarily wet, 3-6.",
-    "asr_agreement": null
+    "asr_agreement": 0.5882,
+    "asr_text": "And charge. All cool. We're all cool. In a good position and we're looking at the heavyweights. We are monitoring. Keep talking. Fast forward. Just six, one. Extraordinarily wet. Three, two, six."
   },
   "prosody": {
     "f0_mean": {
       "raw": 181.9149,
-      "z": 4.541295806981357
+      "z": 2.0330639993518296
     },
     "f0_std": {
       "raw": 13.5739,
@@ -43,15 +44,19 @@
     },
     "rms_mean": {
       "raw": 0.1278,
-      "z": 1.2018198987037514
+      "z": 1.1666666666666663
     },
     "jitter": {
       "raw": 1.9284,
-      "z": null
+      "z": 1.4733117981848942
     },
     "shimmer": {
       "raw": 11.6962,
-      "z": null
+      "z": 1.1002788541628943
+    },
+    "hnr": {
+      "raw": 2.5491,
+      "z": -1.2094851884730455
     }
   },
   "ser": [
@@ -69,10 +74,11 @@
     "model_name": "not-run"
   },
   "fusion": {
-    "arousal": 1.3576,
+    "arousal": 0.9108,
     "valence": 0.2946,
     "label": "ENERGISED",
-    "confidence": 0.791,
+    "confidence": 0.692,
+    "uncertain_reason": null,
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -83,8 +89,8 @@
       {
         "feature": "f0_mean",
         "weight": 0.1765,
-        "z": 4.5413,
-        "signed_contribution": 0.8015
+        "z": 2.0331,
+        "signed_contribution": 0.3588
       },
       {
         "feature": "f0_std",
@@ -95,8 +101,8 @@
       {
         "feature": "rms_mean",
         "weight": 0.1176,
-        "z": 1.2018,
-        "signed_contribution": 0.1413
+        "z": 1.1667,
+        "signed_contribution": 0.1372
       },
       {
         "feature": "pause_ratio",
@@ -105,9 +111,38 @@
         "signed_contribution": 0.0066
       }
     ],
+    "strain": 1.0553,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.29,
+        "z": 1.4733,
+        "signed_contribution": 0.4273
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.26,
+        "z": 1.1003,
+        "signed_contribution": 0.2861
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.29,
+        "z": -1.2095,
+        "signed_contribution": 0.3508
+      },
+      {
+        "feature": "pause_ratio",
+        "weight": 0.16,
+        "z": -0.0557,
+        "signed_contribution": -0.0089
+      }
+    ],
+    "channel_mismatch": false,
+    "effort_quality": "strained",
     "arousal_ci": {
       "low": 1.047,
-      "high": 1.9461,
+      "high": 1.9414,
       "draws": 1000
     }
   },
@@ -164,12 +199,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:29:35+00:00",
+    "computed_at": "2026-08-14T13:23:40+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 1.612,
@@ -644,5 +679,21 @@
       "duration_s": 15.216,
       "sample_rate": 16000
     }
+  },
+  "advisory": {
+    "radio_window": "OPEN",
+    "window_reason": "No restriction from this reading: this segment may not be the driver (C33). Comms stay open deliberately \u2014 restricting a call on a reading this project has already called weak is the one failure that could do harm.",
+    "word_budget": 26,
+    "intent": "unknown",
+    "hazard_terms": [],
+    "downplay_terms": [],
+    "overrides": [
+      "degraded"
+    ],
+    "action": {
+      "headline": "No comms call from this clip \u2014 listen to it yourself.",
+      "rationale": "This is what the tool is for: it has surfaced a moment and declined to draw a conclusion from it. The audio and the transcript are on screen for exactly this case."
+    },
+    "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }
 }

@@ -22,7 +22,8 @@
     "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
     "segments": [],
     "dataset_transcription": "Did you leave the car sled? I think you were behind at the Apex Max. Okay, whatever then.",
-    "asr_agreement": null
+    "asr_agreement": 0.7222,
+    "asr_text": "Should you leave the car, is it? I think you were behind at the apex, mate. Okay, whatever, mate?"
   },
   "prosody": {
     "f0_mean": {
@@ -47,11 +48,15 @@
     },
     "jitter": {
       "raw": 3.966,
-      "z": null
+      "z": 3.2656670330274133
     },
     "shimmer": {
       "raw": 9.8565,
-      "z": null
+      "z": 0.3654095625104243
+    },
+    "hnr": {
+      "raw": 4.4127,
+      "z": -0.3733611235076531
     }
   },
   "ser": [
@@ -73,6 +78,7 @@
     "valence": 0.3546,
     "label": "ENERGISED",
     "confidence": 0.777,
+    "uncertain_reason": null,
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -105,9 +111,38 @@
         "signed_contribution": 0.1658
       }
     ],
+    "strain": 0.9247,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.29,
+        "z": 3.2657,
+        "signed_contribution": 0.947
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.26,
+        "z": 0.3654,
+        "signed_contribution": 0.095
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.29,
+        "z": -0.3734,
+        "signed_contribution": 0.1083
+      },
+      {
+        "feature": "pause_ratio",
+        "weight": 0.16,
+        "z": -1.4102,
+        "signed_contribution": -0.2256
+      }
+    ],
+    "channel_mismatch": false,
+    "effort_quality": "strained",
     "arousal_ci": {
-      "low": 0.6652,
-      "high": 1.8017,
+      "low": 0.6773,
+      "high": 1.7871,
       "draws": 1000
     }
   },
@@ -169,12 +204,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:31:21+00:00",
+    "computed_at": "2026-08-14T13:24:40+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 4.281,
@@ -624,5 +659,19 @@
       "duration_s": 9.048,
       "sample_rate": 16000
     }
+  },
+  "advisory": {
+    "radio_window": "CLOSED",
+    "window_reason": "High effort and the voice quality is degrading with it. The effort is being paid for, even though the driver does not sound unhappy about it.",
+    "word_budget": 6,
+    "intent": "information_request",
+    "hazard_terms": [],
+    "downplay_terms": [],
+    "overrides": [],
+    "action": {
+      "headline": "Answer with the number. No context around it.",
+      "rationale": "They asked, so answer \u2014 but at this effort level give data, not conversation."
+    },
+    "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }
 }

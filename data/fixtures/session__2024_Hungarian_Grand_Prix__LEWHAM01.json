@@ -2057,12 +2057,12 @@
       "message_timestamp_utc": "2024-07-21T12:21:08.519000+00:00",
       "lap_number": null,
       "label": "UNCERTAIN",
-      "arousal": -0.739,
+      "arousal": -0.5921,
       "valence": 0.1509,
       "confidence": 0.0,
       "arousal_ci": {
         "low": -1.5127,
-        "high": -0.4901,
+        "high": -0.4957,
         "draws": 1000
       },
       "track_position": null
@@ -2072,12 +2072,12 @@
       "message_timestamp_utc": "2024-07-21T13:28:32.329000+00:00",
       "lap_number": 18,
       "label": "UNCERTAIN",
-      "arousal": 6.2992,
+      "arousal": 5.5118,
       "valence": -0.1035,
       "confidence": 0.0,
       "arousal_ci": {
-        "low": 4.5681,
-        "high": 6.6469,
+        "low": 4.5495,
+        "high": 6.6435,
         "draws": 1000
       },
       "track_position": {
@@ -2090,12 +2090,12 @@
       "message_timestamp_utc": "2024-07-21T13:29:05.709000+00:00",
       "lap_number": 19,
       "label": "UNCERTAIN",
-      "arousal": 2.0031,
+      "arousal": 1.9059,
       "valence": 0.1964,
-      "confidence": 0.209,
+      "confidence": 0.191,
       "arousal_ci": {
-        "low": 0.107,
-        "high": 2.3172,
+        "low": 0.093,
+        "high": 2.3024,
         "draws": 1000
       },
       "track_position": {
@@ -2108,12 +2108,12 @@
       "message_timestamp_utc": "2024-07-21T13:42:22.236000+00:00",
       "lap_number": 28,
       "label": "UNCERTAIN",
-      "arousal": 1.7023,
+      "arousal": 1.7336,
       "valence": 0.1558,
-      "confidence": 0.135,
+      "confidence": 0.14,
       "arousal_ci": {
-        "low": -0.041,
-        "high": 2.1053,
+        "low": -0.0227,
+        "high": 2.1179,
         "draws": 1000
       },
       "track_position": {
@@ -2126,12 +2126,12 @@
       "message_timestamp_utc": "2024-07-21T13:44:02.426000+00:00",
       "lap_number": 30,
       "label": "UNCERTAIN",
-      "arousal": 0.0662,
+      "arousal": -0.0325,
       "valence": 0.2226,
       "confidence": 0.0,
       "arousal_ci": {
-        "low": -0.772,
-        "high": 0.2496,
+        "low": -0.7964,
+        "high": 0.2452,
         "draws": 1000
       },
       "track_position": {
@@ -2144,12 +2144,12 @@
       "message_timestamp_utc": "2024-07-21T14:10:02.322000+00:00",
       "lap_number": 48,
       "label": "FATIGUED",
-      "arousal": -0.706,
+      "arousal": -0.6119,
       "valence": -0.2474,
-      "confidence": 0.527,
+      "confidence": 0.386,
       "arousal_ci": {
-        "low": -2.1392,
-        "high": -0.4458,
+        "low": -2.138,
+        "high": -0.4532,
         "draws": 1000
       },
       "track_position": {
@@ -2162,12 +2162,12 @@
       "message_timestamp_utc": "2024-07-21T14:17:13.407000+00:00",
       "lap_number": 53,
       "label": "UNCERTAIN",
-      "arousal": -0.4342,
+      "arousal": -0.3564,
       "valence": 0.0686,
       "confidence": 0.0,
       "arousal_ci": {
-        "low": -1.2284,
-        "high": -0.1893,
+        "low": -1.2254,
+        "high": -0.192,
         "draws": 1000
       },
       "track_position": {
@@ -2180,12 +2180,12 @@
       "message_timestamp_utc": "2024-07-21T14:32:09.284648+00:00",
       "lap_number": 64,
       "label": "UNCERTAIN",
-      "arousal": 0.6329,
+      "arousal": 0.5739,
       "valence": -0.0212,
       "confidence": 0.0,
       "arousal_ci": {
-        "low": -0.3292,
-        "high": 0.8568,
+        "low": -0.3377,
+        "high": 0.8466,
         "draws": 1000
       },
       "track_position": {
@@ -2986,12 +2986,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:31:00+00:00",
+    "computed_at": "2026-08-14T13:24:26+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 1.106,

@@ -22,16 +22,17 @@
     "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
     "segments": [],
     "dataset_transcription": "Yeah, face zero, I mean. Okay. How's the balance? How's the balance? It's fine, like. Up one, maybe.",
-    "asr_agreement": null
+    "asr_agreement": 0.6111,
+    "asr_text": "Yeah, peace zero. Okay. How's the balance? How's balance? It's fine. Up for one baby."
   },
   "prosody": {
     "f0_mean": {
       "raw": 152.9113,
-      "z": 0.7277579340641308
+      "z": 0.45696671503384556
     },
     "f0_std": {
       "raw": 21.7317,
-      "z": 1.701122469682333
+      "z": 0.6193412351043095
     },
     "articulation_rate": {
       "raw": null,
@@ -39,19 +40,23 @@
     },
     "pause_ratio": {
       "raw": 0.0568,
-      "z": -8.02314686408145
+      "z": -5.420683971981871
     },
     "rms_mean": {
       "raw": 0.0529,
-      "z": -2.2609690247243583
+      "z": -1.416666666666667
     },
     "jitter": {
       "raw": 1.7826,
-      "z": null
+      "z": -0.07647504967941501
     },
     "shimmer": {
       "raw": 11.5337,
-      "z": null
+      "z": -0.44382702530521967
+    },
+    "hnr": {
+      "raw": 3.6981,
+      "z": 1.4883863655266376
     }
   },
   "ser": [
@@ -69,10 +74,11 @@
     "model_name": "not-run"
   },
   "fusion": {
-    "arousal": 1.7649,
+    "arousal": 1.3195,
     "valence": 0.5463,
     "label": "ENERGISED",
-    "confidence": 0.869,
+    "confidence": 0.788,
+    "uncertain_reason": null,
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -83,31 +89,60 @@
       {
         "feature": "f0_mean",
         "weight": 0.1765,
-        "z": 0.7278,
-        "signed_contribution": 0.1285
+        "z": 0.457,
+        "signed_contribution": 0.0807
       },
       {
         "feature": "f0_std",
         "weight": 0.1765,
-        "z": 1.7011,
-        "signed_contribution": 0.3002
+        "z": 0.6193,
+        "signed_contribution": 0.1093
       },
       {
         "feature": "rms_mean",
         "weight": 0.1176,
-        "z": -2.261,
-        "signed_contribution": -0.2659
+        "z": -1.4167,
+        "signed_contribution": -0.1666
       },
       {
         "feature": "pause_ratio",
         "weight": -0.1176,
-        "z": -8.0231,
-        "signed_contribution": 0.9435
+        "z": -5.4207,
+        "signed_contribution": 0.6375
       }
     ],
+    "strain": -1.4365,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.29,
+        "z": -0.0765,
+        "signed_contribution": -0.0222
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.26,
+        "z": -0.4438,
+        "signed_contribution": -0.1154
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.29,
+        "z": 1.4884,
+        "signed_contribution": -0.4316
+      },
+      {
+        "feature": "pause_ratio",
+        "weight": 0.16,
+        "z": -5.4207,
+        "signed_contribution": -0.8673
+      }
+    ],
+    "channel_mismatch": false,
+    "effort_quality": "clean",
     "arousal_ci": {
-      "low": 0.6221,
-      "high": 1.9299,
+      "low": 0.2407,
+      "high": 1.9036,
       "draws": 1000
     }
   },
@@ -160,12 +195,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:30:00+00:00",
+    "computed_at": "2026-08-14T13:23:55+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 7.52,
@@ -615,5 +650,21 @@
       "duration_s": 9.912,
       "sample_rate": 16000
     }
+  },
+  "advisory": {
+    "radio_window": "CAUTION",
+    "window_reason": "High effort with a clean voice \u2014 this reads as performance, not distress. Nothing here justifies withholding a call, but keep it short.",
+    "word_budget": 12,
+    "intent": "car_problem",
+    "hazard_terms": [],
+    "downplay_terms": [
+      "it's fine"
+    ],
+    "overrides": [],
+    "action": {
+      "headline": "Nothing needed. Let them work.",
+      "rationale": "High effort with a clean voice is the state you do not interrupt."
+    },
+    "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }
 }

@@ -3653,8 +3653,8 @@
       "valence": 0.0946,
       "confidence": 0.499,
       "arousal_ci": {
-        "low": -1.0169,
-        "high": -0.1039,
+        "low": -1.029,
+        "high": -0.0609,
         "draws": 1000
       },
       "track_position": null
@@ -3668,8 +3668,8 @@
       "valence": 0.1873,
       "confidence": 0.622,
       "arousal_ci": {
-        "low": -1.8767,
-        "high": -0.5709,
+        "low": -1.8855,
+        "high": -0.5249,
         "draws": 1000
       },
       "track_position": null
@@ -3681,10 +3681,10 @@
       "label": "UNCERTAIN",
       "arousal": 2.5622,
       "valence": 0.4785,
-      "confidence": 0.219,
+      "confidence": 0.176,
       "arousal_ci": {
-        "low": 2.3475,
-        "high": 3.1202,
+        "low": 2.3343,
+        "high": 3.1167,
         "draws": 1000
       },
       "track_position": {
@@ -3701,8 +3701,8 @@
       "valence": 0.1436,
       "confidence": 0.0,
       "arousal_ci": {
-        "low": -1.9619,
-        "high": -0.6473,
+        "low": -1.9379,
+        "high": -0.6304,
         "draws": 1000
       },
       "track_position": {
@@ -3717,10 +3717,10 @@
       "label": "UNCERTAIN",
       "arousal": 1.56,
       "valence": -0.1355,
-      "confidence": 0.323,
+      "confidence": 0.258,
       "arousal_ci": {
-        "low": 1.3699,
-        "high": 1.9879,
+        "low": 1.3498,
+        "high": 2.0178,
         "draws": 1000
       },
       "track_position": {
@@ -3735,10 +3735,10 @@
       "label": "FATIGUED",
       "arousal": -0.721,
       "valence": -0.0269,
-      "confidence": 0.722,
+      "confidence": 0.578,
       "arousal_ci": {
-        "low": -1.1678,
-        "high": -0.3099,
+        "low": -1.1735,
+        "high": -0.2855,
         "draws": 1000
       },
       "track_position": {
@@ -3755,8 +3755,8 @@
       "valence": 0.1341,
       "confidence": 0.0,
       "arousal_ci": {
-        "low": 0.3896,
-        "high": 1.3468,
+        "low": 0.3534,
+        "high": 1.3491,
         "draws": 1000
       },
       "track_position": {
@@ -3773,8 +3773,8 @@
       "valence": -0.5298,
       "confidence": 0.0,
       "arousal_ci": {
-        "low": -0.2452,
-        "high": 0.7158,
+        "low": -0.2467,
+        "high": 0.6937,
         "draws": 1000
       },
       "track_position": {
@@ -3791,8 +3791,8 @@
       "valence": 0.3054,
       "confidence": 0.982,
       "arousal_ci": {
-        "low": -0.4148,
-        "high": 0.4786,
+        "low": -0.4229,
+        "high": 0.4693,
         "draws": 1000
       },
       "track_position": {
@@ -3809,7 +3809,7 @@
       "valence": -0.0296,
       "confidence": 0.0,
       "arousal_ci": {
-        "low": -1.5572,
+        "low": -1.3798,
         "high": -0.4592,
         "draws": 1000
       },
@@ -4479,12 +4479,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:30:26+00:00",
+    "computed_at": "2026-08-14T13:23:28+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 2.04,

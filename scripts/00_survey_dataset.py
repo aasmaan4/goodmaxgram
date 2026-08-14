@@ -21,10 +21,26 @@ REPO = pathlib.Path(__file__).resolve().parent.parent
 OUT_DIR = REPO / "data" / "context"
 OUT = OUT_DIR / "clip_index.parquet"
 
-# The HF "convert to parquet" branch — stable, and served over HTTP range requests.
+# The HF "convert to parquet" branch, served over HTTP range requests.
+#
+# PINNED TO A COMMIT, not to the branch name. `refs/convert/parquet` is a MOVING ref: the
+# Hub regenerates it whenever the dataset changes, so "we surveyed the dataset" without a
+# revision means "we surveyed whatever was there that afternoon". Every count, every clip
+# id and every timestamp in this repo traces back to this file, so a silent upstream edit
+# would make the corpus unreproducible without anything failing.
+#
+# Resolve a current value with:
+#   curl -s https://huggingface.co/api/datasets/MikCil/f1-team-radio/revision/refs%2Fconvert%2Fparquet
+# and change it deliberately, in a commit that also re-runs `make sweep`.
+DATASET_REVISION = "59bc9d41338e17a83c9b8de2d3d9b34eaa6fa9f6"
+
+# The source revision the parquet branch was built from. Recorded for attribution and for
+# anyone reconciling this corpus against the dataset card.
+DATASET_SOURCE_REVISION = "a0b99e1a325d92d63b574541a24902a660a352ea"
+
 PARQUET_BASE = (
     "https://huggingface.co/datasets/MikCil/f1-team-radio"
-    "/resolve/refs%2Fconvert%2Fparquet/default/train/"
+    f"/resolve/{DATASET_REVISION}/default/train/"
 )
 N_SHARDS = 5
 

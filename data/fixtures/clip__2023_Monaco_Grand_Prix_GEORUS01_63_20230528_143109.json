@@ -22,16 +22,17 @@
     "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
     "segments": [],
     "dataset_transcription": "I mean, I'm getting these brake fall ins every lap at the moment. A firm, yeah, we're just bobbling along at the top of the limits on the front left caliper.",
-    "asr_agreement": null
+    "asr_agreement": 0.8065,
+    "asr_text": "I mean I'm getting these brake warnings every lap at the moment. Hey Fermi, we're just boggling along at the top of the limits on the front left caliper."
   },
   "prosody": {
     "f0_mean": {
       "raw": 134.7748,
-      "z": -2.883707724502172
+      "z": -1.484278211936627
     },
     "f0_std": {
       "raw": 46.6184,
-      "z": 7.91456620912764
+      "z": 5.278505479058177
     },
     "articulation_rate": {
       "raw": null,
@@ -47,11 +48,15 @@
     },
     "jitter": {
       "raw": 1.1872,
-      "z": null
+      "z": -0.8352561144439319
     },
     "shimmer": {
       "raw": 10.2955,
-      "z": null
+      "z": 0.08069897526478331
+    },
+    "hnr": {
+      "raw": 3.8748,
+      "z": 0.2377093189025816
     }
   },
   "ser": [
@@ -69,10 +74,11 @@
     "model_name": "not-run"
   },
   "fusion": {
-    "arousal": 0.9794,
+    "arousal": 0.732,
     "valence": 0.4619,
     "label": "ENERGISED",
-    "confidence": 0.467,
+    "confidence": 0.588,
+    "uncertain_reason": null,
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -83,14 +89,14 @@
       {
         "feature": "f0_mean",
         "weight": 0.2,
-        "z": -2.8837,
-        "signed_contribution": -0.5767
+        "z": -1.4843,
+        "signed_contribution": -0.2969
       },
       {
         "feature": "f0_std",
         "weight": 0.2,
-        "z": 7.9146,
-        "signed_contribution": 1.5829
+        "z": 5.2785,
+        "signed_contribution": 1.0557
       },
       {
         "feature": "rms_mean",
@@ -99,9 +105,32 @@
         "signed_contribution": -0.1045
       }
     ],
+    "strain": -0.3454,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.3452,
+        "z": -0.8353,
+        "signed_contribution": -0.2883
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.3095,
+        "z": 0.0807,
+        "signed_contribution": 0.025
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.3452,
+        "z": 0.2377,
+        "signed_contribution": -0.0821
+      }
+    ],
+    "channel_mismatch": false,
+    "effort_quality": "clean",
     "arousal_ci": {
-      "low": 0.2744,
-      "high": 1.4196,
+      "low": 0.2635,
+      "high": 1.4194,
       "draws": 1000
     }
   },
@@ -149,12 +178,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:29:35+00:00",
+    "computed_at": "2026-08-14T13:23:40+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 2.786,
@@ -604,5 +633,19 @@
       "duration_s": 17.424,
       "sample_rate": 16000
     }
+  },
+  "advisory": {
+    "radio_window": "CAUTION",
+    "window_reason": "High effort with a clean voice \u2014 this reads as performance, not distress. Nothing here justifies withholding a call, but keep it short.",
+    "word_budget": 12,
+    "intent": "car_problem",
+    "hazard_terms": [],
+    "downplay_terms": [],
+    "overrides": [],
+    "action": {
+      "headline": "Nothing needed. Let them work.",
+      "rationale": "High effort with a clean voice is the state you do not interrupt."
+    },
+    "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }
 }

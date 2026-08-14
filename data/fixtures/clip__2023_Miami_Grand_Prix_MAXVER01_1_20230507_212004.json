@@ -22,7 +22,8 @@
     "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
     "segments": [],
     "dataset_transcription": "So the biggest delta turns four and six seven turns four six seven",
-    "asr_agreement": null
+    "asr_agreement": 0.5385,
+    "asr_text": "So the biggest delta turns 4 and 6, 7. Turns 4, 6,7."
   },
   "prosody": {
     "f0_mean": {
@@ -47,11 +48,15 @@
     },
     "jitter": {
       "raw": 1.8262,
-      "z": null
+      "z": -0.20716921932310745
     },
     "shimmer": {
       "raw": 14.1204,
-      "z": null
+      "z": 1.679008726209853
+    },
+    "hnr": {
+      "raw": 4.337,
+      "z": 0.7968535257593881
     }
   },
   "ser": [
@@ -72,7 +77,8 @@
     "arousal": -0.721,
     "valence": -0.0269,
     "label": "FATIGUED",
-    "confidence": 0.722,
+    "confidence": 0.578,
+    "uncertain_reason": null,
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -99,9 +105,32 @@
         "signed_contribution": 0.0517
       }
     ],
+    "strain": 0.1731,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.3452,
+        "z": -0.2072,
+        "signed_contribution": -0.0715
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.3095,
+        "z": 1.679,
+        "signed_contribution": 0.5197
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.3452,
+        "z": 0.7969,
+        "signed_contribution": -0.2751
+      }
+    ],
+    "channel_mismatch": false,
+    "effort_quality": null,
     "arousal_ci": {
-      "low": -1.1678,
-      "high": -0.3099,
+      "low": -1.1735,
+      "high": -0.2855,
       "draws": 1000
     }
   },
@@ -149,12 +178,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:30:26+00:00",
+    "computed_at": "2026-08-14T13:23:28+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 3.067,
@@ -599,5 +628,19 @@
       "duration_s": 6.792,
       "sample_rate": 16000
     }
+  },
+  "advisory": {
+    "radio_window": "CAUTION",
+    "window_reason": "Low activation with negative valence. Keep it short and concrete: a tired driver's decoding gets worse before their driving does.",
+    "word_budget": 12,
+    "intent": "unknown",
+    "hazard_terms": [],
+    "downplay_terms": [],
+    "overrides": [],
+    "action": {
+      "headline": "Simplify every remaining call. One instruction at a time.",
+      "rationale": "Fatigue degrades decoding before it degrades driving."
+    },
+    "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }
 }

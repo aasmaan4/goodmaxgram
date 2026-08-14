@@ -22,7 +22,8 @@
     "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
     "segments": [],
     "dataset_transcription": "So effective track position now minus 1.7, minus 1.7.",
-    "asr_agreement": null
+    "asr_agreement": 0.9091,
+    "asr_text": "Effective track position now minus 1.7. Minus 1. 7."
   },
   "prosody": {
     "f0_mean": {
@@ -47,11 +48,15 @@
     },
     "jitter": {
       "raw": 1.3334,
-      "z": null
+      "z": -1.212090244598706
     },
     "shimmer": {
       "raw": 9.5871,
-      "z": null
+      "z": -0.6841766937808341
+    },
+    "hnr": {
+      "raw": 3.977,
+      "z": 0.5709177030819637
     }
   },
   "ser": [
@@ -73,6 +78,7 @@
     "valence": 0.3054,
     "label": "CALM",
     "confidence": 0.982,
+    "uncertain_reason": null,
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -99,9 +105,32 @@
         "signed_contribution": 0.016
       }
     ],
+    "strain": -0.8273,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.3452,
+        "z": -1.2121,
+        "signed_contribution": -0.4184
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.3095,
+        "z": -0.6842,
+        "signed_contribution": -0.2118
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.3452,
+        "z": 0.5709,
+        "signed_contribution": -0.1971
+      }
+    ],
+    "channel_mismatch": false,
+    "effort_quality": null,
     "arousal_ci": {
-      "low": -0.4148,
-      "high": 0.4786,
+      "low": -0.4229,
+      "high": 0.4693,
       "draws": 1000
     }
   },
@@ -158,12 +187,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:30:26+00:00",
+    "computed_at": "2026-08-14T13:23:28+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 2.867,
@@ -608,5 +637,19 @@
       "duration_s": 8.232,
       "sample_rate": 16000
     }
+  },
+  "advisory": {
+    "radio_window": "OPEN",
+    "window_reason": "Close to this driver's normal. Good window for a full briefing.",
+    "word_budget": 26,
+    "intent": "unknown",
+    "hazard_terms": [],
+    "downplay_terms": [],
+    "overrides": [],
+    "action": {
+      "headline": "Normal comms.",
+      "rationale": "Nothing in this transmission changes how you would already be working."
+    },
+    "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }
 }

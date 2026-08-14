@@ -22,7 +22,8 @@
     "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
     "segments": [],
     "dataset_transcription": "Effective track position is around 5 seconds behind Cheko. Obviously, the longer we can extend this, the better.",
-    "asr_agreement": null
+    "asr_agreement": 0.9444,
+    "asr_text": "Effective track position is around 5 seconds behind checker. Obviously the longer we can extend this the better."
   },
   "prosody": {
     "f0_mean": {
@@ -47,11 +48,15 @@
     },
     "jitter": {
       "raw": 2.6892,
-      "z": null
+      "z": 1.4082920562815013
     },
     "shimmer": {
       "raw": 8.7188,
-      "z": null
+      "z": -1.003515722639532
+    },
+    "hnr": {
+      "raw": 3.8041,
+      "z": 0.5211738657190976
     }
   },
   "ser": [
@@ -73,6 +78,7 @@
     "valence": 0.1341,
     "label": "UNCERTAIN",
     "confidence": 0.0,
+    "uncertain_reason": "no_speech",
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -99,9 +105,32 @@
         "signed_contribution": -0.002
       }
     ],
+    "strain": -0.0044,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.3452,
+        "z": 1.4083,
+        "signed_contribution": 0.4861
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.3095,
+        "z": -1.0035,
+        "signed_contribution": -0.3106
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.3452,
+        "z": 0.5212,
+        "signed_contribution": -0.1799
+      }
+    ],
+    "channel_mismatch": false,
+    "effort_quality": null,
     "arousal_ci": {
-      "low": 0.3896,
-      "high": 1.3468,
+      "low": 0.3534,
+      "high": 1.3491,
       "draws": 1000
     }
   },
@@ -158,12 +187,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:30:26+00:00",
+    "computed_at": "2026-08-14T13:23:28+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 1.227,
@@ -618,5 +647,21 @@
       "duration_s": 9.624,
       "sample_rate": 16000
     }
+  },
+  "advisory": {
+    "radio_window": "OPEN",
+    "window_reason": "No restriction from this reading: there was not enough readable speech in this transmission; the state reading was refused, not produced; confidence 0.0 is below the 0.35 floor. Comms stay open deliberately \u2014 restricting a call on a reading this project has already called weak is the one failure that could do harm.",
+    "word_budget": 26,
+    "intent": "unknown",
+    "hazard_terms": [],
+    "downplay_terms": [],
+    "overrides": [
+      "degraded"
+    ],
+    "action": {
+      "headline": "No comms call from this clip \u2014 listen to it yourself.",
+      "rationale": "This is what the tool is for: it has surfaced a moment and declined to draw a conclusion from it. The audio and the transcript are on screen for exactly this case."
+    },
+    "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }
 }

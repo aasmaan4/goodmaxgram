@@ -37,6 +37,50 @@ AROUSAL_WEIGHTS = {
     "pause_ratio": -0.10,
 }
 
+# --- strain, the second axis ----------------------------------------------------
+#
+# C35. jitter, shimmer and hnr have been extracted since Part 2 and reached nothing. They
+# are the voice-quality measures — cycle-to-cycle instability in pitch and amplitude, and
+# how much of the signal is periodic at all — and they carry the one thing arousal and
+# valence between them cannot express: whether the effort is CLEAN.
+#
+# The distinction matters on a pit wall. A driver on a qualifying lap and a driver who is
+# drowning both read high arousal. Valence separates them only if the drowning driver
+# sounds unhappy, which is exactly the case where a professional does not. Voice quality
+# degrades under physical load whether or not the driver complains, so it is an independent
+# reading rather than a second opinion on the same one.
+#
+# Directions are from the voice-quality literature and are stated in docs/schema.md:
+# jitter and shimmer RISE under strain, harmonics-to-noise FALLS (hence a negative weight),
+# and pause structure lengthens with fatigue. Same convention as AROUSAL_WEIGHTS — |weights|
+# sum to 1.0, so a contribution reads as a share of the total, and the axis is a sum rather
+# than an approximation of one.
+#
+# pause_ratio appears on BOTH axes on purpose, with opposite signs. Gappy speech lowers
+# arousal and raises strain, and those are two true statements about the same measurement.
+STRAIN_WEIGHTS = {
+    "jitter": 0.29,
+    "shimmer": 0.26,
+    "hnr": -0.29,
+    "pause_ratio": 0.16,
+}
+
+# Above this, the effort in the voice is not clean. Same magnitude as AROUSAL_THRESHOLD
+# and, like it, a prior rather than a fitted value until the hand-labelled set exists.
+STRAIN_THRESHOLD = 0.5
+
+# B5. Beyond this many sigma from a driver's own harmonics-to-noise, the strain axis is
+# comparing RECORDING CONDITIONS rather than voices.
+#
+# Measured, not chosen: HNR spread inside a single driver's own clips runs to 14.4 dB
+# (Verstappen) and 10.5 dB (Norris) across this corpus — broadcast radio is mixed per
+# transmission and the noise floor moves with it. So a large HNR deviation has two
+# explanations, a strained voice and a worse recording, and nothing in the audio
+# distinguishes them. The honest response is not to drop the clip but to say the reading
+# is less trustworthy. 2.5 sits at roughly the 90th percentile of |z| over the corpus
+# (median 0.95, p90 2.37, p95 3.03), so it marks the tail rather than a tenth of the data.
+HNR_MISMATCH_Z = 2.5
+
 # Valence draws almost entirely on the dimensional SER model. Text sentiment is weighted
 # low on purpose: race radio is short, profane, jargon-dense and ASR-corrupted, so it is
 # the least trustworthy of the three channels.
@@ -84,7 +128,45 @@ def ser_to_signed(value: float | None) -> float | None:
 # --- Fix 3: robust, leave-one-out baseline --------------------------------------
 
 
-def robust_centre_scale(values: list[float]) -> tuple[float, float] | None:
+# A2. Corpus-wide spread per feature, from `scripts/17_population_priors.py`. Loaded
+# lazily and treated as optional: a missing file must not break scoring, it only removes
+# the clamp below.
+_PRIORS: dict[str, dict] | None = None
+
+
+def population_priors() -> dict[str, dict]:
+    global _PRIORS
+    if _PRIORS is None:
+        import json
+        import pathlib
+
+        path = pathlib.Path(__file__).resolve().parent.parent / "data" / "population_priors.json"
+        try:
+            _PRIORS = json.loads(path.read_text())["features"]
+        except (OSError, KeyError, ValueError):
+            _PRIORS = {}
+    return _PRIORS
+
+
+# A2. A single driver's baseline may not claim to be more precise than this fraction of the
+# corpus-wide spread.
+#
+# WHY A FLOOR ON SPREAD AND NOT ON CENTRE. The centre must stay personal — "loud for this
+# driver" is the entire premise of the project, and pulling it toward a population mean
+# would undo it. What a handful of clips genuinely cannot support is a claim of PRECISION:
+# when several land close together the MAD collapses, the scale approaches zero, and
+# `z = (x - centre) / scale` explodes. C33 records the symptom, a z of **-11.9**, and
+# correctly blames a bimodal channel for the wrong centre — but the arithmetic that turned
+# a wrong centre into a number that large is an unclamped scale.
+#
+# 0.5 is a judgement, not a measurement: half the corpus spread is the tightest a
+# driver-weekend of 5–14 clips is allowed to assert. It only ever widens a scale, so it can
+# only ever pull a z toward zero — it cannot manufacture a reading, only refuse to inflate
+# one.
+MIN_SPREAD_FRACTION = 0.5
+
+
+def robust_centre_scale(values: list[float], feature: str | None = None) -> tuple[float, float] | None:
     """Median and MAD-derived scale, with the top and bottom decile trimmed.
 
     Why not mean/std over the first five clips, as the source guide had it: at n=5 the
@@ -114,10 +196,17 @@ def robust_centre_scale(values: list[float]) -> tuple[float, float] | None:
         scale = statistics.pstdev(usable)
     if scale <= 1e-9:
         return None
+
+    # A2. Widen — never narrow — against the corpus-wide spread for this feature.
+    prior = population_priors().get(feature or "")
+    if prior:
+        scale = max(scale, prior["spread"] * MIN_SPREAD_FRACTION)
+
     return centre, scale
 
 
-def leave_one_out_z(values: list[float | None], index: int) -> float | None:
+def leave_one_out_z(values: list[float | None], index: int,
+                    feature: str | None = None) -> float | None:
     """Z-score of values[index] against the baseline of every OTHER clip.
 
     Fix 3, second half. If a clip contributes to the baseline it is measured against, it
@@ -129,7 +218,7 @@ def leave_one_out_z(values: list[float | None], index: int) -> float | None:
     if target is None or not math.isfinite(target):
         return None
     others = [v for i, v in enumerate(values) if i != index]
-    stats = robust_centre_scale(others)
+    stats = robust_centre_scale(others, feature)
     if stats is None:
         return None
     centre, scale = stats
@@ -147,6 +236,7 @@ def compute_confidence(
     low_snr: bool,
     asr_agreement: float | None,
     insufficient_speech: bool,
+    hnr_z: float | None = None,
 ) -> float:
     """Agreement between the independent channels, penalised by known weaknesses.
 
@@ -179,11 +269,30 @@ def compute_confidence(
         confidence *= 0.7
     if asr_agreement is not None and asr_agreement < 0.6:
         confidence *= 0.8
+    # B5. A voice sitting far from its own harmonics-to-noise baseline is either strained
+    # or badly recorded, and the audio cannot say which. Reduce, do not drop.
+    if hnr_z is not None and abs(hnr_z) > HNR_MISMATCH_Z:
+        confidence *= 0.85
 
     return round(max(0.0, min(1.0, confidence)), 3)
 
 
 # --- quadrant -------------------------------------------------------------------
+
+
+def uncertain_reason(confidence: float, insufficient_speech: bool) -> str | None:
+    """Which of the two refusal paths fired, for a clip that came back UNCERTAIN.
+
+    There are exactly two ways to reach UNCERTAIN and they mean different things to an
+    engineer: `no_speech` says the audio never contained a readable voice, `low_confidence`
+    says it did but the channels disagreed. A refusal that does not say which is a shrug,
+    and the adversarial rows in `eval/perturbation.py` check the reason, not just the label.
+    """
+    if insufficient_speech:
+        return "no_speech"
+    if confidence < CONFIDENCE_FLOOR:
+        return "low_confidence"
+    return None
 
 
 def quadrant(arousal: float, valence: float, confidence: float, insufficient_speech: bool) -> str:
@@ -207,16 +316,21 @@ def quadrant(arousal: float, valence: float, confidence: float, insufficient_spe
 # --- arousal, extracted so the bootstrap can reuse it exactly --------------------
 
 
-def arousal_from_z(feature_z: dict[str, float | None]) -> tuple[float, list[dict]]:
+def axis_from_z(weights: dict[str, float],
+                feature_z: dict[str, float | None]) -> tuple[float, list[dict]]:
     """The linear combination, and the contributions that make it up.
 
     Lifted out of `fuse()` so that `bootstrap_arousal_ci()` recomputes arousal through
     THIS function rather than through a second copy of the same arithmetic. An interval
     produced by a slightly different formula than the point estimate would be worse than
     no interval at all.
+
+    Takes `weights` as an argument so arousal and strain go down exactly the same path,
+    including the renormalisation below. Two axes computed by two near-identical functions
+    is how one of them quietly stops renormalising.
     """
     contributions = []
-    for feature, weight in AROUSAL_WEIGHTS.items():
+    for feature, weight in weights.items():
         z = feature_z.get(feature)
         if z is None:
             continue
@@ -227,23 +341,28 @@ def arousal_from_z(feature_z: dict[str, float | None]) -> tuple[float, list[dict
             "signed_contribution": round(weight * z, 4),
         })
 
-    # Arousal IS the sum. Not approximately — the schema validator checks this
+    # The axis IS the sum. Not approximately — the schema validator checks this
     # reconciles, because a contribution panel that does not add up is a panel that lies.
-    arousal = sum(c["signed_contribution"] for c in contributions)
+    value = sum(c["signed_contribution"] for c in contributions)
 
     # Renormalise when features are missing, so a clip with half its features does not
     # look artificially calm. The weights are rescaled and the contributions rewritten
     # to match, preserving the exact-sum property.
-    present = sum(abs(AROUSAL_WEIGHTS[c["feature"]]) for c in contributions)
-    total = sum(abs(w) for w in AROUSAL_WEIGHTS.values())
+    present = sum(abs(weights[c["feature"]]) for c in contributions)
+    total = sum(abs(w) for w in weights.values())
     if contributions and present < total:
         scale = total / present
         for c in contributions:
             c["weight"] = round(c["weight"] * scale, 4)
             c["signed_contribution"] = round(c["weight"] * c["z"], 4)
-        arousal = sum(c["signed_contribution"] for c in contributions)
+        value = sum(c["signed_contribution"] for c in contributions)
 
-    return arousal, contributions
+    return value, contributions
+
+
+def arousal_from_z(feature_z: dict[str, float | None]) -> tuple[float, list[dict]]:
+    """The arousal axis. Kept as a named function because the bootstrap calls it."""
+    return axis_from_z(AROUSAL_WEIGHTS, feature_z)
 
 
 # Fixed so two runs of `make score` produce byte-identical fixtures. Same seed as the
@@ -344,6 +463,7 @@ def fuse(
     arousal ones (Fix 1), used only as a mild offset (Fix 2).
     """
     arousal, contributions = arousal_from_z(feature_z)
+    strain, strain_contributions = axis_from_z(STRAIN_WEIGHTS, feature_z)
 
     # --- Fix 2: valence is near-absolute -----------------------------------------
     #
@@ -370,16 +490,38 @@ def fuse(
         low_snr=flags.get("low_snr", False),
         asr_agreement=asr_agreement,
         insufficient_speech=flags.get("insufficient_speech", False),
+        hnr_z=feature_z.get("hnr"),
     )
 
-    label = quadrant(arousal, valence, confidence, flags.get("insufficient_speech", False))
+    insufficient = flags.get("insufficient_speech", False)
+    label = quadrant(arousal, valence, confidence, insufficient)
 
     return {
         "arousal": round(arousal, 4),
         "valence": round(valence, 4),
         "label": label,
         "confidence": confidence,
+        # Additive. None on every clip that got a real label; the UI renders it only when
+        # the answer is a refusal, because "we don't know" is more useful with the because.
+        "uncertain_reason": uncertain_reason(confidence, insufficient) if label == "UNCERTAIN" else None,
         "contributions": contributions,
+        # C35, additive. `label` is deliberately unchanged: strain is reported beside the
+        # quadrant, not folded into it. Folding it in would need thresholds nobody has
+        # validated, and the quadrant is what every fixture, test and screenshot already
+        # means. `effort_quality` is the one derived word, and it is only meaningful when
+        # arousal is high — at rest, clean and strained both just mean "resting".
+        "strain": round(strain, 4),
+        "strain_contributions": strain_contributions,
+        # B5. Surfaced rather than folded silently into the confidence number, because
+        # "this clip was recorded differently" is a different caveat from "the channels
+        # disagreed" and an engineer should be able to tell them apart.
+        "channel_mismatch": bool(
+            feature_z.get("hnr") is not None and abs(feature_z["hnr"]) > HNR_MISMATCH_Z
+        ),
+        "effort_quality": (
+            None if label == "UNCERTAIN" or arousal <= AROUSAL_THRESHOLD
+            else ("strained" if strain > STRAIN_THRESHOLD else "clean")
+        ),
         "baseline_n": baseline_n,
         "baseline_unstable": baseline_n < MIN_BASELINE_N,
     }

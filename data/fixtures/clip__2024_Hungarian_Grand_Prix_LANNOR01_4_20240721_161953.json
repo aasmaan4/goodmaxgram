@@ -22,7 +22,8 @@
     "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
     "segments": [],
     "dataset_transcription": "We need you to save more ties, please, and we do want to let Oscar through. We should have boxed him first and fully, huh? Doesn't matter. I mean, it does. For me, maybe.",
-    "asr_agreement": null
+    "asr_agreement": 0.6471,
+    "asr_text": "We'll need you to save more Tyre, please, if we do want to let us go through. Uhh, we see the box in first and through, Lena. Doesn't matter. I mean, it does. For me, maybe."
   },
   "prosody": {
     "f0_mean": {
@@ -47,11 +48,15 @@
     },
     "jitter": {
       "raw": 1.3092,
-      "z": null
+      "z": -1.5102291955083837
     },
     "shimmer": {
       "raw": 8.581,
-      "z": null
+      "z": -1.2831637272299288
+    },
+    "hnr": {
+      "raw": 2.3506,
+      "z": 0.08371015382979685
     }
   },
   "ser": [
@@ -73,6 +78,7 @@
     "valence": -0.2442,
     "label": "UNCERTAIN",
     "confidence": 0.0,
+    "uncertain_reason": "no_speech",
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -99,9 +105,32 @@
         "signed_contribution": -0.2007
       }
     ],
+    "strain": -0.9474,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.3452,
+        "z": -1.5102,
+        "signed_contribution": -0.5213
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.3095,
+        "z": -1.2832,
+        "signed_contribution": -0.3972
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.3452,
+        "z": 0.0837,
+        "signed_contribution": -0.0289
+      }
+    ],
+    "channel_mismatch": false,
+    "effort_quality": null,
     "arousal_ci": {
-      "low": -1.5292,
-      "high": -0.4276,
+      "low": -1.5993,
+      "high": -0.402,
       "draws": 1000
     }
   },
@@ -158,12 +187,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:29:12+00:00",
+    "computed_at": "2026-08-14T13:24:16+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 0.96,
@@ -628,5 +657,21 @@
       "duration_s": 16.104,
       "sample_rate": 16000
     }
+  },
+  "advisory": {
+    "radio_window": "OPEN",
+    "window_reason": "No restriction from this reading: there was not enough readable speech in this transmission; the state reading was refused, not produced; confidence 0.0 is below the 0.35 floor; this driver's baseline is provisional, so the deviation is not reliable. Comms stay open deliberately \u2014 restricting a call on a reading this project has already called weak is the one failure that could do harm.",
+    "word_budget": 26,
+    "intent": "information_request",
+    "hazard_terms": [],
+    "downplay_terms": [],
+    "overrides": [
+      "degraded"
+    ],
+    "action": {
+      "headline": "No comms call from this clip \u2014 listen to it yourself.",
+      "rationale": "This is what the tool is for: it has surfaced a moment and declined to draw a conclusion from it. The audio and the transcript are on screen for exactly this case."
+    },
+    "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }
 }

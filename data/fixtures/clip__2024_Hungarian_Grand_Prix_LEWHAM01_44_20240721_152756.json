@@ -22,12 +22,13 @@
     "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
     "segments": [],
     "dataset_transcription": "Plenty of back off or what? No, it's just the crashes at times. The chassis defaults. What are you doing?",
-    "asr_agreement": null
+    "asr_agreement": 0.2,
+    "asr_text": "Plan in the back half of lap. No, it's just a bad chance at times. Shassy people."
   },
   "prosody": {
     "f0_mean": {
       "raw": 163.1272,
-      "z": 6.762258489856764
+      "z": 3.200740975347469
     },
     "f0_std": {
       "raw": 15.7236,
@@ -43,15 +44,19 @@
     },
     "rms_mean": {
       "raw": 0.1466,
-      "z": 3.4789523383529666
+      "z": 2.916666666666667
     },
     "jitter": {
       "raw": 2.485,
-      "z": null
+      "z": 0.013158961305284687
     },
     "shimmer": {
       "raw": 7.7475,
-      "z": null
+      "z": -2.2114812750335773
+    },
+    "hnr": {
+      "raw": 1.797,
+      "z": -1.305964204153168
     }
   },
   "ser": [
@@ -69,10 +74,11 @@
     "model_name": "not-run"
   },
   "fusion": {
-    "arousal": 6.2992,
+    "arousal": 5.5118,
     "valence": -0.1035,
     "label": "UNCERTAIN",
     "confidence": 0.0,
+    "uncertain_reason": "no_speech",
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -83,8 +89,8 @@
       {
         "feature": "f0_mean",
         "weight": 0.2,
-        "z": 6.7623,
-        "signed_contribution": 1.3525
+        "z": 3.2007,
+        "signed_contribution": 0.6401
       },
       {
         "feature": "f0_std",
@@ -95,13 +101,36 @@
       {
         "feature": "rms_mean",
         "weight": 0.1333,
-        "z": 3.479,
-        "signed_contribution": 0.4638
+        "z": 2.9167,
+        "signed_contribution": 0.3888
       }
     ],
+    "strain": -0.2291,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.3452,
+        "z": 0.0132,
+        "signed_contribution": 0.0046
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.3095,
+        "z": -2.2115,
+        "signed_contribution": -0.6845
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.3452,
+        "z": -1.306,
+        "signed_contribution": 0.4508
+      }
+    ],
+    "channel_mismatch": false,
+    "effort_quality": null,
     "arousal_ci": {
-      "low": 4.5681,
-      "high": 6.6469,
+      "low": 4.5495,
+      "high": 6.6435,
       "draws": 1000
     }
   },
@@ -149,12 +178,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:31:00+00:00",
+    "computed_at": "2026-08-14T13:24:27+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 1.56,
@@ -599,5 +628,21 @@
       "duration_s": 7.656,
       "sample_rate": 16000
     }
+  },
+  "advisory": {
+    "radio_window": "OPEN",
+    "window_reason": "No restriction from this reading: there was not enough readable speech in this transmission; the state reading was refused, not produced; confidence 0.0 is below the 0.35 floor; this driver's baseline is provisional, so the deviation is not reliable; this segment may not be the driver (C33). Comms stay open deliberately \u2014 restricting a call on a reading this project has already called weak is the one failure that could do harm.",
+    "word_budget": 26,
+    "intent": "information_request",
+    "hazard_terms": [],
+    "downplay_terms": [],
+    "overrides": [
+      "degraded"
+    ],
+    "action": {
+      "headline": "No comms call from this clip \u2014 listen to it yourself.",
+      "rationale": "This is what the tool is for: it has surfaced a moment and declined to draw a conclusion from it. The audio and the transcript are on screen for exactly this case."
+    },
+    "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }
 }

@@ -22,16 +22,17 @@
     "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
     "segments": [],
     "dataset_transcription": "Nando, try and avoid the curb through there. The wind is inconsistent, which might be what you're feeling.",
-    "asr_agreement": null
+    "asr_agreement": 0.6111,
+    "asr_text": "No China void to occur through there. The wind is inconsistent to which might be what you're feeling."
   },
   "prosody": {
     "f0_mean": {
       "raw": 156.3638,
-      "z": 1.1327456466020327
+      "z": 0.711262677970346
     },
     "f0_std": {
       "raw": 58.3869,
-      "z": 17.783600637096928
+      "z": 6.474617424363438
     },
     "articulation_rate": {
       "raw": null,
@@ -39,19 +40,23 @@
     },
     "pause_ratio": {
       "raw": 0.3844,
-      "z": -4.027429453511242
+      "z": -2.7210548001648123
     },
     "rms_mean": {
       "raw": 0.0725,
-      "z": -0.3631873320258597
+      "z": -0.25000000000000056
     },
     "jitter": {
       "raw": 3.4281,
-      "z": null
+      "z": 2.7397544920235433
     },
     "shimmer": {
       "raw": 13.3515,
-      "z": null
+      "z": 1.121662521797233
+    },
+    "hnr": {
+      "raw": 0.9275,
+      "z": -1.2785596685963143
     }
   },
   "ser": [
@@ -69,10 +74,11 @@
     "model_name": "not-run"
   },
   "fusion": {
-    "arousal": 3.4529,
+    "arousal": 1.2422,
     "valence": 0.1322,
     "label": "UNCERTAIN",
-    "confidence": 0.019,
+    "confidence": 0.127,
+    "uncertain_reason": "low_confidence",
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -83,31 +89,60 @@
       {
         "feature": "f0_mean",
         "weight": 0.1765,
-        "z": 1.1327,
-        "signed_contribution": 0.1999
+        "z": 0.7113,
+        "signed_contribution": 0.1255
       },
       {
         "feature": "f0_std",
         "weight": 0.1765,
-        "z": 17.7836,
-        "signed_contribution": 3.1388
+        "z": 6.4746,
+        "signed_contribution": 1.1428
       },
       {
         "feature": "rms_mean",
         "weight": 0.1176,
-        "z": -0.3632,
-        "signed_contribution": -0.0427
+        "z": -0.25,
+        "signed_contribution": -0.0294
       },
       {
         "feature": "pause_ratio",
         "weight": -0.1176,
-        "z": -4.0274,
-        "signed_contribution": 0.4736
+        "z": -2.7211,
+        "signed_contribution": 0.32
       }
     ],
+    "strain": 1.0215,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.29,
+        "z": 2.7398,
+        "signed_contribution": 0.7945
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.26,
+        "z": 1.1217,
+        "signed_contribution": 0.2916
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.29,
+        "z": -1.2786,
+        "signed_contribution": 0.3708
+      },
+      {
+        "feature": "pause_ratio",
+        "weight": 0.16,
+        "z": -2.7211,
+        "signed_contribution": -0.4354
+      }
+    ],
+    "channel_mismatch": false,
+    "effort_quality": null,
     "arousal_ci": {
-      "low": 2.5603,
-      "high": 3.6801,
+      "low": 2.5886,
+      "high": 3.6737,
       "draws": 1000
     }
   },
@@ -164,12 +199,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:30:00+00:00",
+    "computed_at": "2026-08-14T13:23:55+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 1.707,
@@ -624,5 +659,21 @@
       "duration_s": 7.248,
       "sample_rate": 16000
     }
+  },
+  "advisory": {
+    "radio_window": "OPEN",
+    "window_reason": "No restriction from this reading: the state reading was refused, not produced; confidence 0.127 is below the 0.35 floor. Comms stay open deliberately \u2014 restricting a call on a reading this project has already called weak is the one failure that could do harm.",
+    "word_budget": 26,
+    "intent": "unknown",
+    "hazard_terms": [],
+    "downplay_terms": [],
+    "overrides": [
+      "degraded"
+    ],
+    "action": {
+      "headline": "No comms call from this clip \u2014 listen to it yourself.",
+      "rationale": "This is what the tool is for: it has surfaced a moment and declined to draw a conclusion from it. The audio and the transcript are on screen for exactly this case."
+    },
+    "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }
 }

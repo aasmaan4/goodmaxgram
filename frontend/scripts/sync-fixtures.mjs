@@ -31,7 +31,21 @@ await mkdir(target, { recursive: true })
 await cp(source, target, { recursive: true })
 
 // An index so the client can discover what exists without a directory listing.
-const files = (await readdir(target)).filter((f) => f.endsWith('.json'))
+//
+// Finder and iCloud leave "name 2.json" copies of files they have touched, and a plain
+// directory copy brings them along. That is invisible on the API — FixtureStore keys clips
+// on clip_id and silently dedupes — but the offline path fetches every file this index
+// lists, so each duplicated call appeared TWICE in the alert tower. The bundle exists to be
+// the reliable path during a demo, so it is the one place that must not carry them.
+//
+// Excluded from the index rather than deleted from disk: this script does not own those
+// files, and a build step that quietly removes things in `data/` is worse than one that
+// ignores them.
+const isCopy = (name) => / \d+\.json$/.test(name)
+const all = (await readdir(target)).filter((f) => f.endsWith('.json'))
+const files = all.filter((f) => !isCopy(f))
+const skipped = all.length - files.length
+
 const clips = files.filter((f) => f.startsWith('clip__'))
 const sessions = files.filter((f) => f.startsWith('session__'))
 await writeFile(
@@ -40,3 +54,9 @@ await writeFile(
 )
 
 console.log(`[fixtures] ${clips.length} clips, ${sessions.length} sessions -> public/fixtures/`)
+if (skipped > 0) {
+  console.warn(
+    `[fixtures] skipped ${skipped} duplicate "name N.json" file(s). They are Finder/iCloud ` +
+      `copies in data/fixtures — delete them at the source.`
+  )
+}

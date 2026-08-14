@@ -22,12 +22,13 @@
     "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
     "segments": [],
     "dataset_transcription": "Can you update your tyre switch for safety car? Yeah, this tyre is crap, sir. I'll change it. These guys are catching up their knees.",
-    "asr_agreement": null
+    "asr_agreement": 0.28,
+    "asr_text": "Lift and update your tyre switch for safety car"
   },
   "prosody": {
     "f0_mean": {
       "raw": 115.3373,
-      "z": -0.9367654418729843
+      "z": -0.5480124036032323
     },
     "f0_std": {
       "raw": 12.847,
@@ -47,11 +48,15 @@
     },
     "jitter": {
       "raw": 1.948,
-      "z": null
+      "z": -0.660108507087537
     },
     "shimmer": {
       "raw": 12.2765,
-      "z": null
+      "z": -0.4737094542067681
+    },
+    "hnr": {
+      "raw": 3.0956,
+      "z": 0.5035848956397047
     }
   },
   "ser": [
@@ -69,10 +74,11 @@
     "model_name": "not-run"
   },
   "fusion": {
-    "arousal": -0.4342,
+    "arousal": -0.3564,
     "valence": 0.0686,
     "label": "UNCERTAIN",
     "confidence": 0.0,
+    "uncertain_reason": "no_speech",
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -83,8 +89,8 @@
       {
         "feature": "f0_mean",
         "weight": 0.2,
-        "z": -0.9368,
-        "signed_contribution": -0.1874
+        "z": -0.548,
+        "signed_contribution": -0.1096
       },
       {
         "feature": "f0_std",
@@ -99,9 +105,32 @@
         "signed_contribution": 0.0054
       }
     ],
+    "strain": -0.5483,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.3452,
+        "z": -0.6601,
+        "signed_contribution": -0.2279
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.3095,
+        "z": -0.4737,
+        "signed_contribution": -0.1466
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.3452,
+        "z": 0.5036,
+        "signed_contribution": -0.1738
+      }
+    ],
+    "channel_mismatch": false,
+    "effort_quality": null,
     "arousal_ci": {
-      "low": -1.2284,
-      "high": -0.1893,
+      "low": -1.2254,
+      "high": -0.192,
       "draws": 1000
     }
   },
@@ -158,12 +187,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:31:00+00:00",
+    "computed_at": "2026-08-14T13:24:27+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 1.16,
@@ -613,5 +642,23 @@
       "duration_s": 10.104,
       "sample_rate": 16000
     }
+  },
+  "advisory": {
+    "radio_window": "OPEN",
+    "window_reason": "Safety-critical traffic goes through whatever the driver load. Opened on the literal term 'safety car' \u2014 a term match, not a classifier.",
+    "word_budget": 26,
+    "intent": "hazard",
+    "hazard_terms": [
+      "safety car"
+    ],
+    "downplay_terms": [],
+    "overrides": [
+      "hazard"
+    ],
+    "action": {
+      "headline": "Send the safety call now, in the fewest words that carry it.",
+      "rationale": "Safety overrides load management. The message still has to fit the driver's capacity, so send the instruction and leave the explanation for later."
+    },
+    "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }
 }

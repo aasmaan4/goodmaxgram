@@ -22,12 +22,13 @@
     "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
     "segments": [],
     "dataset_transcription": "And I understand the medical delegate needs to have a look at you and examine you under proper air conditions when he gets out. We could send the medical delegate, the stewards, they can have a look. They're all okay.",
-    "asr_agreement": null
+    "asr_agreement": 0.175,
+    "asr_text": "Understand the medical delicate. Under put for conditions. Under the medical. Underfoot. Underput. Under make conditions."
   },
   "prosody": {
     "f0_mean": {
       "raw": 144.4584,
-      "z": -6.8275227351278645
+      "z": -4.284089653597706
     },
     "f0_std": {
       "raw": 60.719,
@@ -47,11 +48,15 @@
     },
     "jitter": {
       "raw": 2.177,
-      "z": null
+      "z": -0.008784825884444465
     },
     "shimmer": {
       "raw": 12.3293,
-      "z": null
+      "z": 1.8560441386447195
+    },
+    "hnr": {
+      "raw": 5.0108,
+      "z": -0.24729852445045133
     }
   },
   "ser": [
@@ -69,10 +74,11 @@
     "model_name": "not-run"
   },
   "fusion": {
-    "arousal": -1.1671,
+    "arousal": -0.7181,
     "valence": 0.0361,
-    "label": "UNCERTAIN",
-    "confidence": 0.315,
+    "label": "CALM",
+    "confidence": 0.369,
+    "uncertain_reason": null,
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -83,8 +89,8 @@
       {
         "feature": "f0_mean",
         "weight": 0.1765,
-        "z": -6.8275,
-        "signed_contribution": -1.2051
+        "z": -4.2841,
+        "signed_contribution": -0.7561
       },
       {
         "feature": "f0_std",
@@ -105,9 +111,38 @@
         "signed_contribution": -0.0928
       }
     ],
+    "strain": 0.678,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.29,
+        "z": -0.0088,
+        "signed_contribution": -0.0025
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.26,
+        "z": 1.856,
+        "signed_contribution": 0.4826
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.29,
+        "z": -0.2473,
+        "signed_contribution": 0.0717
+      },
+      {
+        "feature": "pause_ratio",
+        "weight": 0.16,
+        "z": 0.789,
+        "signed_contribution": 0.1262
+      }
+    ],
+    "channel_mismatch": false,
+    "effort_quality": null,
     "arousal_ci": {
-      "low": -1.407,
-      "high": 0.0594,
+      "low": -1.4077,
+      "high": 0.081,
       "draws": 1000
     }
   },
@@ -155,12 +190,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:31:21+00:00",
+    "computed_at": "2026-08-14T13:24:40+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 1.867,
@@ -640,5 +675,21 @@
       "duration_s": 17.352,
       "sample_rate": 16000
     }
+  },
+  "advisory": {
+    "radio_window": "OPEN",
+    "window_reason": "No restriction from this reading: this segment may not be the driver (C33). Comms stay open deliberately \u2014 restricting a call on a reading this project has already called weak is the one failure that could do harm.",
+    "word_budget": 26,
+    "intent": "unknown",
+    "hazard_terms": [],
+    "downplay_terms": [],
+    "overrides": [
+      "degraded"
+    ],
+    "action": {
+      "headline": "No comms call from this clip \u2014 listen to it yourself.",
+      "rationale": "This is what the tool is for: it has surfaced a moment and declined to draw a conclusion from it. The audio and the transcript are on screen for exactly this case."
+    },
+    "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }
 }

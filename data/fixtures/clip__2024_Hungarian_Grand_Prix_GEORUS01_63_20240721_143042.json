@@ -22,7 +22,8 @@
     "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
     "segments": [],
     "dataset_transcription": "Do you want to take this halo fan please?",
-    "asr_agreement": null
+    "asr_agreement": 0.4444,
+    "asr_text": "So we take this halo pump, please."
   },
   "prosody": {
     "f0_mean": {
@@ -52,6 +53,10 @@
     "shimmer": {
       "raw": 12.4717,
       "z": null
+    },
+    "hnr": {
+      "raw": 3.9641,
+      "z": null
     }
   },
   "ser": [
@@ -73,7 +78,12 @@
     "valence": 0.2642,
     "label": "UNCERTAIN",
     "confidence": 0.0,
+    "uncertain_reason": "no_speech",
     "contributions": [],
+    "strain": 0,
+    "strain_contributions": [],
+    "channel_mismatch": false,
+    "effort_quality": null,
     "arousal_ci": null
   },
   "context": {
@@ -113,12 +123,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:31:35+00:00",
+    "computed_at": "2026-08-14T13:24:04+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 1.547,
@@ -558,5 +568,21 @@
       "duration_s": 3.048,
       "sample_rate": 16000
     }
+  },
+  "advisory": {
+    "radio_window": "OPEN",
+    "window_reason": "No restriction from this reading: there was not enough readable speech in this transmission; the state reading was refused, not produced; confidence 0.0 is below the 0.35 floor; this driver's baseline is provisional, so the deviation is not reliable. Comms stay open deliberately \u2014 restricting a call on a reading this project has already called weak is the one failure that could do harm.",
+    "word_budget": 26,
+    "intent": "information_request",
+    "hazard_terms": [],
+    "downplay_terms": [],
+    "overrides": [
+      "degraded"
+    ],
+    "action": {
+      "headline": "No comms call from this clip \u2014 listen to it yourself.",
+      "rationale": "This is what the tool is for: it has surfaced a moment and declined to draw a conclusion from it. The audio and the transcript are on screen for exactly this case."
+    },
+    "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }
 }

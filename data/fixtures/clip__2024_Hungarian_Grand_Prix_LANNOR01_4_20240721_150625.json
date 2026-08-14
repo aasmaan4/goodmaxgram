@@ -22,7 +22,8 @@
     "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
     "segments": [],
     "dataset_transcription": "We've informed Rose Control Bugger the regulation they should give the petition back or face a more severe penalty. Yeah, he was only ahead because he brakes made since he committed to the exit.",
-    "asr_agreement": null
+    "asr_agreement": 0.7353,
+    "asr_text": "We have been forced raise control by the regulation. They should give the petition back or face the more severe penalty. Yeah, he was only ahead because he breaks away since he committed to the exit."
   },
   "prosody": {
     "f0_mean": {
@@ -47,11 +48,15 @@
     },
     "jitter": {
       "raw": 2.2271,
-      "z": null
+      "z": 1.797261959698508
     },
     "shimmer": {
       "raw": 9.9759,
-      "z": null
+      "z": -0.22633232593518143
+    },
+    "hnr": {
+      "raw": 2.1214,
+      "z": -0.1593088232399378
     }
   },
   "ser": [
@@ -73,6 +78,7 @@
     "valence": 0.4089,
     "label": "ENERGISED",
     "confidence": 0.825,
+    "uncertain_reason": null,
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -99,8 +105,31 @@
         "signed_contribution": 0.0939
       }
     ],
+    "strain": 0.6054,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.3452,
+        "z": 1.7973,
+        "signed_contribution": 0.6204
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.3095,
+        "z": -0.2263,
+        "signed_contribution": -0.07
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.3452,
+        "z": -0.1593,
+        "signed_contribution": 0.055
+      }
+    ],
+    "channel_mismatch": false,
+    "effort_quality": "strained",
     "arousal_ci": {
-      "low": 0.2855,
+      "low": 0.2737,
       "high": 1.436,
       "draws": 1000
     }
@@ -154,12 +183,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:29:12+00:00",
+    "computed_at": "2026-08-14T13:24:16+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 5.2,
@@ -604,5 +633,21 @@
       "duration_s": 13.896,
       "sample_rate": 16000
     }
+  },
+  "advisory": {
+    "radio_window": "OPEN",
+    "window_reason": "No restriction from this reading: this driver's baseline is provisional, so the deviation is not reliable. Comms stay open deliberately \u2014 restricting a call on a reading this project has already called weak is the one failure that could do harm.",
+    "word_budget": 26,
+    "intent": "car_problem",
+    "hazard_terms": [],
+    "downplay_terms": [],
+    "overrides": [
+      "degraded"
+    ],
+    "action": {
+      "headline": "No comms call from this clip \u2014 listen to it yourself.",
+      "rationale": "This is what the tool is for: it has surfaced a moment and declined to draw a conclusion from it. The audio and the transcript are on screen for exactly this case."
+    },
+    "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }
 }

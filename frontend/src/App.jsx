@@ -5,6 +5,7 @@ import Panel from './components/Panel'
 import Playback from './components/Playback'
 import StatePanel from './components/StatePanel'
 import Contributions from './components/Contributions'
+import Comms from './components/Comms'
 import Scatter from './components/Scatter'
 import LapChart from './components/LapChart'
 import ClipTower from './components/ClipTower'
@@ -302,6 +303,14 @@ export default function App() {
               arousal={selected.fusion.arousal}
             />
           </Panel>
+          {/* The only panel that makes a call, and it makes one about the radio channel
+              rather than about the driver. Every uncertainty degrades it to "safe to
+              talk" — see the fail-safe note in backend/advisor.py. */}
+          {selected.advisory && (
+            <Panel title="Comms" meta="channel capacity, not a driver score" sweepKey={selectedId}>
+              <Comms clip={selected} />
+            </Panel>
+          )}
         </div>
 
         {/* Alerts + the context strip together, so this row balances the tall scatter. */}

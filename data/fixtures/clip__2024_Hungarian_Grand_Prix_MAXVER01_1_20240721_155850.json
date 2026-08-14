@@ -22,12 +22,13 @@
     "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
     "segments": [],
     "dataset_transcription": "Mode 9. Or press and hold the overtake if you... Why? Why Mode 9? Then press and hold the overtake max if you're in Mode 7. Thank you.",
-    "asr_agreement": null
+    "asr_agreement": 0.3929,
+    "asr_text": "Mode 9. Press and hold the overtake. Then press and hold"
   },
   "prosody": {
     "f0_mean": {
       "raw": 127.6915,
-      "z": -8.79569522295733
+      "z": -5.519065752355137
     },
     "f0_std": {
       "raw": 15.3221,
@@ -47,11 +48,15 @@
     },
     "jitter": {
       "raw": 1.1299,
-      "z": null
+      "z": -1.9730116231073471
     },
     "shimmer": {
       "raw": 5.8393,
-      "z": null
+      "z": -1.4262365927831233
+    },
+    "hnr": {
+      "raw": 2.984,
+      "z": -1.2184926495433288
     }
   },
   "ser": [
@@ -69,10 +74,11 @@
     "model_name": "not-run"
   },
   "fusion": {
-    "arousal": -2.884,
+    "arousal": -2.2287,
     "valence": 0.611,
-    "label": "UNCERTAIN",
-    "confidence": 0.243,
+    "label": "CALM",
+    "confidence": 0.359,
+    "uncertain_reason": null,
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -83,8 +89,8 @@
       {
         "feature": "f0_mean",
         "weight": 0.2,
-        "z": -8.7957,
-        "signed_contribution": -1.7591
+        "z": -5.5191,
+        "signed_contribution": -1.1038
       },
       {
         "feature": "f0_std",
@@ -99,9 +105,32 @@
         "signed_contribution": -0.1619
       }
     ],
+    "strain": -0.7019,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.3452,
+        "z": -1.973,
+        "signed_contribution": -0.6811
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.3095,
+        "z": -1.4262,
+        "signed_contribution": -0.4414
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.3452,
+        "z": -1.2185,
+        "signed_contribution": 0.4206
+      }
+    ],
+    "channel_mismatch": false,
+    "effort_quality": null,
     "arousal_ci": {
-      "low": -3.1526,
-      "high": -1.6734,
+      "low": -3.1498,
+      "high": -1.5956,
       "draws": 1000
     }
   },
@@ -154,12 +183,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:31:21+00:00",
+    "computed_at": "2026-08-14T13:24:40+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 1.68,
@@ -604,5 +633,21 @@
       "duration_s": 13.536,
       "sample_rate": 16000
     }
+  },
+  "advisory": {
+    "radio_window": "OPEN",
+    "window_reason": "No restriction from this reading: this segment may not be the driver (C33). Comms stay open deliberately \u2014 restricting a call on a reading this project has already called weak is the one failure that could do harm.",
+    "word_budget": 26,
+    "intent": "information_request",
+    "hazard_terms": [],
+    "downplay_terms": [],
+    "overrides": [
+      "degraded"
+    ],
+    "action": {
+      "headline": "No comms call from this clip \u2014 listen to it yourself.",
+      "rationale": "This is what the tool is for: it has surfaced a moment and declined to draw a conclusion from it. The audio and the transcript are on screen for exactly this case."
+    },
+    "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }
 }

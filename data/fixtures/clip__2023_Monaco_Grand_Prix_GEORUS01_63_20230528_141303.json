@@ -22,7 +22,8 @@
     "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
     "segments": [],
     "dataset_transcription": "Let me know when you're ready for me to hit the bridge a bit harder.",
-    "asr_agreement": null
+    "asr_agreement": 0.6,
+    "asr_text": "Let me know when you're ready for me to ahead of me."
   },
   "prosody": {
     "f0_mean": {
@@ -31,7 +32,7 @@
     },
     "f0_std": {
       "raw": 33.5822,
-      "z": 4.792235170212548
+      "z": 3.1961119453052613
     },
     "articulation_rate": {
       "raw": null,
@@ -47,11 +48,15 @@
     },
     "jitter": {
       "raw": 1.4839,
-      "z": null
+      "z": 0.10230371307757882
     },
     "shimmer": {
       "raw": 7.8549,
-      "z": null
+      "z": -1.767718103791693
+    },
+    "hnr": {
+      "raw": 2.8896,
+      "z": -0.8988344328910345
     }
   },
   "ser": [
@@ -69,10 +74,11 @@
     "model_name": "not-run"
   },
   "fusion": {
-    "arousal": 1.0153,
+    "arousal": 0.6961,
     "valence": 0.4303,
     "label": "ENERGISED",
-    "confidence": 0.636,
+    "confidence": 0.858,
+    "uncertain_reason": null,
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -89,8 +95,8 @@
       {
         "feature": "f0_std",
         "weight": 0.2,
-        "z": 4.7922,
-        "signed_contribution": 0.9584
+        "z": 3.1961,
+        "signed_contribution": 0.6392
       },
       {
         "feature": "rms_mean",
@@ -99,9 +105,32 @@
         "signed_contribution": -0.2426
       }
     ],
+    "strain": -0.2015,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.3452,
+        "z": 0.1023,
+        "signed_contribution": 0.0353
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.3095,
+        "z": -1.7677,
+        "signed_contribution": -0.5471
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.3452,
+        "z": -0.8988,
+        "signed_contribution": 0.3103
+      }
+    ],
+    "channel_mismatch": false,
+    "effort_quality": "clean",
     "arousal_ci": {
-      "low": 0.3724,
-      "high": 1.4714,
+      "low": 0.3642,
+      "high": 1.4428,
       "draws": 1000
     }
   },
@@ -149,12 +178,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:29:35+00:00",
+    "computed_at": "2026-08-14T13:23:40+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 3.36,
@@ -594,5 +623,19 @@
       "duration_s": 5.304,
       "sample_rate": 16000
     }
+  },
+  "advisory": {
+    "radio_window": "CAUTION",
+    "window_reason": "High effort with a clean voice \u2014 this reads as performance, not distress. Nothing here justifies withholding a call, but keep it short.",
+    "word_budget": 12,
+    "intent": "unknown",
+    "hazard_terms": [],
+    "downplay_terms": [],
+    "overrides": [],
+    "action": {
+      "headline": "Nothing needed. Let them work.",
+      "rationale": "High effort with a clean voice is the state you do not interrupt."
+    },
+    "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }
 }

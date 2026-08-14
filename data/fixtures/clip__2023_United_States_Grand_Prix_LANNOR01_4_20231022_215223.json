@@ -22,16 +22,17 @@
     "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
     "segments": [],
     "dataset_transcription": "What on boys and girls, well done. Good load of points, thank you very much. Good weekend. Yep, good effort mate. And Lando, driver of the day as well. Thanks, thanks fans. Basically a win then really.",
-    "asr_agreement": null
+    "asr_agreement": 0.6486,
+    "asr_text": "Water and poison girls. Good load of points. Good weekend. Good outfit mate. And Landau driver of the day as well. Thanks. Thanks fans. Basically a win then really."
   },
   "prosody": {
     "f0_mean": {
       "raw": 146.5698,
-      "z": -0.5309509102138051
+      "z": -0.3175955865563803
     },
     "f0_std": {
       "raw": 4.3252,
-      "z": -4.674339037413161
+      "z": -2.2386185744864386
     },
     "articulation_rate": {
       "raw": null,
@@ -43,15 +44,19 @@
     },
     "rms_mean": {
       "raw": 0.0696,
-      "z": -0.613959537472286
+      "z": -0.42261904761904817
     },
     "jitter": {
       "raw": 0.82,
-      "z": null
+      "z": -1.476428482676002
     },
     "shimmer": {
       "raw": 9.3198,
-      "z": null
+      "z": -1.5933887161622844
+    },
+    "hnr": {
+      "raw": 8.3548,
+      "z": 5.40374552739981
     }
   },
   "ser": [
@@ -69,10 +74,11 @@
     "model_name": "not-run"
   },
   "fusion": {
-    "arousal": -1.9654,
+    "arousal": -1.4754,
     "valence": 0.2536,
     "label": "UNCERTAIN",
     "confidence": 0.0,
+    "uncertain_reason": "no_speech",
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -83,20 +89,20 @@
       {
         "feature": "f0_mean",
         "weight": 0.1765,
-        "z": -0.531,
-        "signed_contribution": -0.0937
+        "z": -0.3176,
+        "signed_contribution": -0.0561
       },
       {
         "feature": "f0_std",
         "weight": 0.1765,
-        "z": -4.6743,
-        "signed_contribution": -0.825
+        "z": -2.2386,
+        "signed_contribution": -0.3951
       },
       {
         "feature": "rms_mean",
         "weight": 0.1176,
-        "z": -0.614,
-        "signed_contribution": -0.0722
+        "z": -0.4226,
+        "signed_contribution": -0.0497
       },
       {
         "feature": "pause_ratio",
@@ -105,9 +111,38 @@
         "signed_contribution": -0.1794
       }
     ],
+    "strain": -2.1656,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.29,
+        "z": -1.4764,
+        "signed_contribution": -0.4282
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.26,
+        "z": -1.5934,
+        "signed_contribution": -0.4143
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.29,
+        "z": 5.4037,
+        "signed_contribution": -1.5671
+      },
+      {
+        "feature": "pause_ratio",
+        "weight": 0.16,
+        "z": 1.5253,
+        "signed_contribution": 0.244
+      }
+    ],
+    "channel_mismatch": true,
+    "effort_quality": null,
     "arousal_ci": {
-      "low": -2.8109,
-      "high": -1.6932,
+      "low": -3.053,
+      "high": -1.684,
       "draws": 1000
     }
   },
@@ -152,12 +187,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:30:01+00:00",
+    "computed_at": "2026-08-14T13:23:55+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 1.494,
@@ -622,5 +657,21 @@
       "duration_s": 20.64,
       "sample_rate": 16000
     }
+  },
+  "advisory": {
+    "radio_window": "OPEN",
+    "window_reason": "No restriction from this reading: there was not enough readable speech in this transmission; the state reading was refused, not produced; confidence 0.0 is below the 0.35 floor. Comms stay open deliberately \u2014 restricting a call on a reading this project has already called weak is the one failure that could do harm.",
+    "word_budget": 26,
+    "intent": "unknown",
+    "hazard_terms": [],
+    "downplay_terms": [],
+    "overrides": [
+      "degraded"
+    ],
+    "action": {
+      "headline": "No comms call from this clip \u2014 listen to it yourself.",
+      "rationale": "This is what the tool is for: it has surfaced a moment and declined to draw a conclusion from it. The audio and the transcript are on screen for exactly this case."
+    },
+    "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }
 }

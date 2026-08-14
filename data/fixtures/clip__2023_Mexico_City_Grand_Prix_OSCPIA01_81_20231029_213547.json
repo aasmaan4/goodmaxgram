@@ -22,7 +22,8 @@
     "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
     "segments": [],
     "dataset_transcription": "It is chopped across.",
-    "asr_agreement": null
+    "asr_agreement": 0.75,
+    "asr_text": "It is chuffed across."
   },
   "prosody": {
     "f0_mean": {
@@ -47,11 +48,15 @@
     },
     "jitter": {
       "raw": 1.6819,
-      "z": null
+      "z": -0.3597937626859164
     },
     "shimmer": {
       "raw": 10.7282,
-      "z": null
+      "z": -0.6175766667665604
+    },
+    "hnr": {
+      "raw": 0.8401,
+      "z": -0.32748705792848687
     }
   },
   "ser": [
@@ -73,6 +78,7 @@
     "valence": -0.2437,
     "label": "CALM",
     "confidence": 0.49,
+    "uncertain_reason": null,
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -99,9 +105,32 @@
         "signed_contribution": 0.116
       }
     ],
+    "strain": -0.2022,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.3452,
+        "z": -0.3598,
+        "signed_contribution": -0.1242
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.3095,
+        "z": -0.6176,
+        "signed_contribution": -0.1911
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.3452,
+        "z": -0.3275,
+        "signed_contribution": 0.1131
+      }
+    ],
+    "channel_mismatch": false,
+    "effort_quality": null,
     "arousal_ci": {
-      "low": -0.4132,
-      "high": 0.7747,
+      "low": -0.4751,
+      "high": 0.7326,
       "draws": 1000
     }
   },
@@ -158,12 +187,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:30:43+00:00",
+    "computed_at": "2026-08-14T13:23:15+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 2.094,
@@ -603,5 +632,21 @@
       "duration_s": 4.512,
       "sample_rate": 16000
     }
+  },
+  "advisory": {
+    "radio_window": "OPEN",
+    "window_reason": "No restriction from this reading: this driver's baseline is provisional, so the deviation is not reliable. Comms stay open deliberately \u2014 restricting a call on a reading this project has already called weak is the one failure that could do harm.",
+    "word_budget": 26,
+    "intent": "unknown",
+    "hazard_terms": [],
+    "downplay_terms": [],
+    "overrides": [
+      "degraded"
+    ],
+    "action": {
+      "headline": "No comms call from this clip \u2014 listen to it yourself.",
+      "rationale": "This is what the tool is for: it has surfaced a moment and declined to draw a conclusion from it. The audio and the transcript are on screen for exactly this case."
+    },
+    "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }
 }

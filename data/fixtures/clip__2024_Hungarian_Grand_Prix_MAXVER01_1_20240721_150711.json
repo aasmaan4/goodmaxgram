@@ -22,12 +22,13 @@
     "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
     "segments": [],
     "dataset_transcription": "Max, the incident is under investigation. I think our recommendation is you let this go, we can talk about it later. So if you let Lando pass down to turn one. Why can't they not just say what they think and then we decide?",
-    "asr_agreement": null
+    "asr_agreement": 0.9091,
+    "asr_text": "The incident is under investigation. I think our recommendation is you let this go. We can talk about it later. If you let Lando pass down to turn one. Why can't they not just say what they think? And then we decide that's the"
   },
   "prosody": {
     "f0_mean": {
       "raw": 156.1586,
-      "z": -5.454101784200603
+      "z": -3.422304389137271
     },
     "f0_std": {
       "raw": 63.4521,
@@ -47,11 +48,15 @@
     },
     "jitter": {
       "raw": 2.1856,
-      "z": null
+      "z": 0.008900752695256527
     },
     "shimmer": {
       "raw": 11.3657,
-      "z": null
+      "z": 1.3956167542357887
+    },
+    "hnr": {
+      "raw": 5.8291,
+      "z": -0.07482398038004781
     }
   },
   "ser": [
@@ -69,10 +74,11 @@
     "model_name": "not-run"
   },
   "fusion": {
-    "arousal": -1.3842,
+    "arousal": -1.0256,
     "valence": 0.0522,
     "label": "CALM",
-    "confidence": 0.875,
+    "confidence": 0.645,
+    "uncertain_reason": null,
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -83,8 +89,8 @@
       {
         "feature": "f0_mean",
         "weight": 0.1765,
-        "z": -5.4541,
-        "signed_contribution": -0.9626
+        "z": -3.4223,
+        "signed_contribution": -0.604
       },
       {
         "feature": "f0_std",
@@ -105,9 +111,38 @@
         "signed_contribution": 0.0542
       }
     ],
+    "strain": 0.3134,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.29,
+        "z": 0.0089,
+        "signed_contribution": 0.0026
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.26,
+        "z": 1.3956,
+        "signed_contribution": 0.3629
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.29,
+        "z": -0.0748,
+        "signed_contribution": 0.0217
+      },
+      {
+        "feature": "pause_ratio",
+        "weight": 0.16,
+        "z": -0.4613,
+        "signed_contribution": -0.0738
+      }
+    ],
+    "channel_mismatch": false,
+    "effort_quality": null,
     "arousal_ci": {
-      "low": -1.616,
-      "high": 0.0415,
+      "low": -1.6664,
+      "high": -0.0435,
       "draws": 1000
     }
   },
@@ -169,12 +204,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:31:20+00:00",
+    "computed_at": "2026-08-14T13:24:39+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 6.293,
@@ -649,5 +684,21 @@
       "duration_s": 17.928,
       "sample_rate": 16000
     }
+  },
+  "advisory": {
+    "radio_window": "OPEN",
+    "window_reason": "No restriction from this reading: this segment may not be the driver (C33). Comms stay open deliberately \u2014 restricting a call on a reading this project has already called weak is the one failure that could do harm.",
+    "word_budget": 26,
+    "intent": "information_request",
+    "hazard_terms": [],
+    "downplay_terms": [],
+    "overrides": [
+      "degraded"
+    ],
+    "action": {
+      "headline": "No comms call from this clip \u2014 listen to it yourself.",
+      "rationale": "This is what the tool is for: it has surfaced a moment and declined to draw a conclusion from it. The audio and the transcript are on screen for exactly this case."
+    },
+    "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }
 }

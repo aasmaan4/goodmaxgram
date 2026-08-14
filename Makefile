@@ -6,7 +6,7 @@
 
 PY := .venv/bin/python
 
-.PHONY: help setup verify survey join mock validate clean-cache serve warm score eval test perturb generalise sweep audio
+.PHONY: help setup verify survey join mock validate clean-cache serve warm score eval test perturb generalise sweep audio publish channels wer priors
 
 help:
 	@echo "make setup     create .venv on Python 3.11 and install requirements.txt"
@@ -14,7 +14,11 @@ help:
 	@echo "make serve     run the backend locally on :7860, same port as the Space"
 	@echo "make warm URL=https://...hf.space   keep the Space awake + check the contract"
 	@echo "make score     re-score driver clips into data/fixtures/ (loads the SER model)"
+	@echo "make publish   re-derive the comms block into the fixtures (no models, seconds)"
 	@echo "make eval      agreement + confusion matrix + ablation table"
+	@echo "make channels  cross-channel independence — C33 evidence + the rms_mean null"
+	@echo "make wer       our own ASR against the dataset transcripts (loads Whisper)"
+	@echo "make priors    re-measure the corpus-wide spread floor (no models)"
 	@echo "make perturb   known-answer validation — no hand labels needed"
 	@echo "make generalise  the same tests on every weekend, tuned vs held-out"
 	@echo "make sweep     re-ingest and re-score the whole corpus (slow, hits OpenF1)"
@@ -59,13 +63,37 @@ warm:
 	@test -n "$(URL)" || { echo "usage: make warm URL=https://<user>-<space>.hf.space"; exit 1; }
 	$(PY) scripts/11_warm_ping.py $(URL)
 
-# Full inference pipeline: segments -> SER on driver audio -> fusion -> fixtures.
+# Full inference pipeline: segments -> SER on driver audio -> fusion -> fixtures -> bundle.
 score:
 	$(PY) scripts/09_segment_speakers.py
 	$(PY) scripts/12_score_clips.py
+	$(MAKE) publish
+
+# The comms layer is rules-only, so this is a second, not a re-score. The offline bundle
+# is handled separately: frontend/scripts/sync-fixtures.mjs runs on predev and prebuild.
+publish:
+	$(PY) scripts/15_publish_fixtures.py
+	$(PY) scripts/03_validate_schema.py
 
 eval:
 	$(PY) eval/run_eval.py
+
+# Label-free, and it answers two questions at once: whether the two speaker channels
+# behave like two people (C33), and whether rms_mean is reading the broadcast mix.
+channels:
+	$(PY) scripts/16_channel_independence.py
+
+# What "normal" looks like across every driver. Feeds the spread floor in
+# fusion.robust_centre_scale — a thin baseline may not claim to be more precise
+# than half the corpus spread. Re-run after `make sweep` changes the corpus.
+priors:
+	$(PY) scripts/17_population_priors.py
+
+# Loads Whisper. Writes eval/asr.md and an asr__* sidecar per weekend, which
+# 12_score_clips reads to fill transcript.asr_agreement. Optional: a missing
+# sidecar leaves that field null rather than failing a scoring run.
+wer:
+	$(PY) eval/wer.py --model openai/whisper-base.en
 
 # Known-answer tests. Loads the SER model; add --no-ser for the fast prosody-only pass.
 perturb:
@@ -80,6 +108,7 @@ generalise:
 # corpus. Everything is cached, so a second run is cheap, but the first is not.
 sweep:
 	$(PY) scripts/13_sweep.py
+	$(MAKE) publish
 
 # Needs ffmpeg. Writes frontend/public/audio/ — the app degrades to peaks without it.
 audio:
@@ -88,6 +117,7 @@ audio:
 test:
 	$(PY) eval/test_fusion.py
 	$(PY) eval/test_correlate.py
+	$(PY) eval/test_advisor.py
 
 survey:
 	$(PY) scripts/00_survey_dataset.py

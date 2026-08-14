@@ -308,5 +308,19 @@
       "context": "OpenF1 api.openf1.org/v1 (unofficial)"
     },
     "computed_at": "2024-07-21T14:25:40+00:00"
+  },
+  "advisory": {
+    "radio_window": "CAUTION",
+    "window_reason": "Low activation with negative valence. Keep it short and concrete: a tired driver's decoding gets worse before their driving does.",
+    "word_budget": 12,
+    "intent": "unknown",
+    "hazard_terms": [],
+    "downplay_terms": [],
+    "overrides": [],
+    "action": {
+      "headline": "Simplify every remaining call. One instruction at a time.",
+      "rationale": "Fatigue degrades decoding before it degrades driving."
+    },
+    "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }
 }

@@ -22,12 +22,13 @@
     "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
     "segments": [],
     "dataset_transcription": "The card is a fill right after that touch from you're trying to bring over, eh? Yeah, AFirm, you're doing a really good job. You've got three laps remaining.",
-    "asr_agreement": null
+    "asr_agreement": 0.6207,
+    "asr_text": "The car doesn't feel right after that touch. You're trying to bring it home, alright? Yeah, hey, firm. You doing a really good job. You've got three laps remaining."
   },
   "prosody": {
     "f0_mean": {
       "raw": 164.7035,
-      "z": 1.7095731370488167
+      "z": 0.7653479858875859
     },
     "f0_std": {
       "raw": 12.8639,
@@ -39,7 +40,7 @@
     },
     "pause_ratio": {
       "raw": 0.422,
-      "z": -2.2571690767836508
+      "z": -1.4684796044499389
     },
     "rms_mean": {
       "raw": 0.1142,
@@ -47,11 +48,15 @@
     },
     "jitter": {
       "raw": 1.6763,
-      "z": null
+      "z": 0.697738809413936
     },
     "shimmer": {
       "raw": 10.1771,
-      "z": null
+      "z": -0.08056058299407809
+    },
+    "hnr": {
+      "raw": 4.5926,
+      "z": 0.8580047498305547
     }
   },
   "ser": [
@@ -69,10 +74,11 @@
     "model_name": "not-run"
   },
   "fusion": {
-    "arousal": 0.4948,
+    "arousal": 0.2355,
     "valence": -0.0114,
     "label": "CALM",
-    "confidence": 0.576,
+    "confidence": 0.718,
+    "uncertain_reason": null,
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -83,8 +89,8 @@
       {
         "feature": "f0_mean",
         "weight": 0.1765,
-        "z": 1.7096,
-        "signed_contribution": 0.3017
+        "z": 0.7653,
+        "signed_contribution": 0.1351
       },
       {
         "feature": "f0_std",
@@ -101,13 +107,42 @@
       {
         "feature": "pause_ratio",
         "weight": -0.1176,
-        "z": -2.2572,
-        "signed_contribution": 0.2654
+        "z": -1.4685,
+        "signed_contribution": 0.1727
       }
     ],
+    "strain": -0.3024,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.29,
+        "z": 0.6977,
+        "signed_contribution": 0.2023
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.26,
+        "z": -0.0806,
+        "signed_contribution": -0.0209
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.29,
+        "z": 0.858,
+        "signed_contribution": -0.2488
+      },
+      {
+        "feature": "pause_ratio",
+        "weight": 0.16,
+        "z": -1.4685,
+        "signed_contribution": -0.235
+      }
+    ],
+    "channel_mismatch": false,
+    "effort_quality": null,
     "arousal_ci": {
-      "low": 0.1653,
-      "high": 1.0851,
+      "low": 0.1676,
+      "high": 1.075,
       "draws": 1000
     }
   },
@@ -164,12 +199,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:29:36+00:00",
+    "computed_at": "2026-08-14T13:23:41+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 1.734,
@@ -629,5 +664,19 @@
       "duration_s": 10.776,
       "sample_rate": 16000
     }
+  },
+  "advisory": {
+    "radio_window": "OPEN",
+    "window_reason": "Close to this driver's normal. Good window for a full briefing.",
+    "word_budget": 26,
+    "intent": "information_request",
+    "hazard_terms": [],
+    "downplay_terms": [],
+    "overrides": [],
+    "action": {
+      "headline": "Normal comms.",
+      "rationale": "Nothing in this transmission changes how you would already be working."
+    },
+    "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }
 }

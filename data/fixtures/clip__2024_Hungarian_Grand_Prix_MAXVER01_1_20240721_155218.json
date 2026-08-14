@@ -22,7 +22,8 @@
     "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
     "segments": [],
     "dataset_transcription": "I'm minus five day price and the thing is it doesn't turn. It's unbelievable.",
-    "asr_agreement": null
+    "asr_agreement": 0.3571,
+    "asr_text": "A minus 5.5 price and it takes its dazzle. It's unbelievable."
   },
   "prosody": {
     "f0_mean": {
@@ -47,11 +48,15 @@
     },
     "jitter": {
       "raw": 2.174,
-      "z": null
+      "z": -0.011849300030181044
     },
     "shimmer": {
       "raw": 7.9567,
-      "z": null
+      "z": -0.5181970013157702
+    },
+    "hnr": {
+      "raw": 10.5336,
+      "z": 1.9277896585404872
     }
   },
   "ser": [
@@ -72,7 +77,8 @@
     "arousal": 0.4679,
     "valence": 0.0204,
     "label": "CALM",
-    "confidence": 0.611,
+    "confidence": 0.489,
+    "uncertain_reason": null,
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -105,9 +111,38 @@
         "signed_contribution": 0.2741
       }
     ],
+    "strain": -1.0701,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.29,
+        "z": -0.0118,
+        "signed_contribution": -0.0034
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.26,
+        "z": -0.5182,
+        "signed_contribution": -0.1347
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.29,
+        "z": 1.9278,
+        "signed_contribution": -0.5591
+      },
+      {
+        "feature": "pause_ratio",
+        "weight": 0.16,
+        "z": -2.3306,
+        "signed_contribution": -0.3729
+      }
+    ],
+    "channel_mismatch": false,
+    "effort_quality": null,
     "arousal_ci": {
-      "low": 0.2838,
-      "high": 1.1142,
+      "low": 0.2666,
+      "high": 1.0553,
       "draws": 1000
     }
   },
@@ -164,12 +199,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:31:21+00:00",
+    "computed_at": "2026-08-14T13:24:40+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 1.694,
@@ -624,5 +659,19 @@
       "duration_s": 9.96,
       "sample_rate": 16000
     }
+  },
+  "advisory": {
+    "radio_window": "OPEN",
+    "window_reason": "Close to this driver's normal. Good window for a full briefing.",
+    "word_budget": 26,
+    "intent": "team_friction",
+    "hazard_terms": [],
+    "downplay_terms": [],
+    "overrides": [],
+    "action": {
+      "headline": "Normal comms.",
+      "rationale": "Nothing in this transmission changes how you would already be working."
+    },
+    "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }
 }

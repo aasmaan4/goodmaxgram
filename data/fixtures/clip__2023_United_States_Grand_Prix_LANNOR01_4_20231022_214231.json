@@ -22,16 +22,17 @@
     "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
     "segments": [],
     "dataset_transcription": "Aye aye, that was a tough one. Better not a podium.",
-    "asr_agreement": null
+    "asr_agreement": 0.3636,
+    "asr_text": "Aye aye. Thought it's a fun. But another podium."
   },
   "prosody": {
     "f0_mean": {
       "raw": 156.1218,
-      "z": 1.1043583833336277
+      "z": 0.6934380224944211
     },
     "f0_std": {
       "raw": 16.6348,
-      "z": -0.43492980843722573
+      "z": -0.27229162007603636
     },
     "articulation_rate": {
       "raw": null,
@@ -39,19 +40,23 @@
     },
     "pause_ratio": {
       "raw": 0.2003,
-      "z": -6.27288603252826
+      "z": -4.238154099711578
     },
     "rms_mean": {
       "raw": 0.0767,
-      "z": 0.26841979203660415
+      "z": 0.2321428571428572
     },
     "jitter": {
       "raw": 0.8696,
-      "z": null
+      "z": -1.4050811982442697
     },
     "shimmer": {
       "raw": 6.5768,
-      "z": null
+      "z": -2.948297652994434
+    },
+    "hnr": {
+      "raw": 7.0964,
+      "z": 4.345681239534756
     }
   },
   "ser": [
@@ -69,10 +74,11 @@
     "model_name": "not-run"
   },
   "fusion": {
-    "arousal": 0.3783,
+    "arousal": 0.0909,
     "valence": 0.2376,
     "label": "UNCERTAIN",
-    "confidence": 0.253,
+    "confidence": 0.22,
+    "uncertain_reason": "low_confidence",
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -83,31 +89,60 @@
       {
         "feature": "f0_mean",
         "weight": 0.1765,
-        "z": 1.1044,
-        "signed_contribution": 0.1949
+        "z": 0.6934,
+        "signed_contribution": 0.1224
       },
       {
         "feature": "f0_std",
         "weight": 0.1765,
-        "z": -0.4349,
-        "signed_contribution": -0.0768
+        "z": -0.2723,
+        "signed_contribution": -0.0481
       },
       {
         "feature": "rms_mean",
         "weight": 0.1176,
-        "z": 0.2684,
-        "signed_contribution": 0.0316
+        "z": 0.2321,
+        "signed_contribution": 0.0273
       },
       {
         "feature": "pause_ratio",
         "weight": -0.1176,
-        "z": -6.2729,
-        "signed_contribution": 0.7377
+        "z": -4.2382,
+        "signed_contribution": 0.4984
       }
     ],
+    "strain": -3.1124,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.29,
+        "z": -1.4051,
+        "signed_contribution": -0.4075
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.26,
+        "z": -2.9483,
+        "signed_contribution": -0.7666
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.29,
+        "z": 4.3457,
+        "signed_contribution": -1.2602
+      },
+      {
+        "feature": "pause_ratio",
+        "weight": 0.16,
+        "z": -4.2382,
+        "signed_contribution": -0.6781
+      }
+    ],
+    "channel_mismatch": true,
+    "effort_quality": null,
     "arousal_ci": {
-      "low": -0.5678,
-      "high": 0.5558,
+      "low": -0.6686,
+      "high": 0.5347,
       "draws": 1000
     }
   },
@@ -155,12 +190,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:30:01+00:00",
+    "computed_at": "2026-08-14T13:23:55+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 1.653,
@@ -610,5 +645,21 @@
       "duration_s": 7.296,
       "sample_rate": 16000
     }
+  },
+  "advisory": {
+    "radio_window": "OPEN",
+    "window_reason": "No restriction from this reading: the state reading was refused, not produced; confidence 0.22 is below the 0.35 floor. Comms stay open deliberately \u2014 restricting a call on a reading this project has already called weak is the one failure that could do harm.",
+    "word_budget": 26,
+    "intent": "unknown",
+    "hazard_terms": [],
+    "downplay_terms": [],
+    "overrides": [
+      "degraded"
+    ],
+    "action": {
+      "headline": "No comms call from this clip \u2014 listen to it yourself.",
+      "rationale": "This is what the tool is for: it has surfaced a moment and declined to draw a conclusion from it. The audio and the transcript are on screen for exactly this case."
+    },
+    "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }
 }

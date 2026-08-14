@@ -1,0 +1,191 @@
+{
+  "model": "openai/whisper-base.en",
+  "clips": {
+    "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_142226": {
+      "hypothesis": "Large feedback you got on target. Initial throttle was good. Reminder to leave a gap to the car ahead.",
+      "wer": 0.1905,
+      "agreement": 0.8095,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_142806": {
+      "hypothesis": "Just, just a little check. But my throttle pedal potentially seems a little bit lighter than what I think it should be. It might just be me, but please don't look checked. It would be lovely. Copy, well checked.",
+      "wer": 0.1892,
+      "agreement": 0.8108,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_143049": {
+      "hypothesis": "Just confirming something is definitely not right with the throttle. It's not how it should be.",
+      "wer": 0.1875,
+      "agreement": 0.8125,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_150346": {
+      "hypothesis": "Maxar stick in position. We're on it.",
+      "wer": 0.5556,
+      "agreement": 0.4444,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_150439": {
+      "hypothesis": "He committed to the outside, so he would run off. He can't be left.",
+      "wer": 0.3529,
+      "agreement": 0.6471,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_150625": {
+      "hypothesis": "We have been forced raise control by the regulation. They should give the petition back or face the more severe penalty. Yeah, he was only ahead because he breaks away since he committed to the exit.",
+      "wer": 0.2647,
+      "agreement": 0.7353,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_151442": {
+      "hypothesis": "And I just managed to place a little bit in turn 11 and rear slips turn 7.",
+      "wer": 0.3125,
+      "agreement": 0.6875,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_152139": {
+      "hypothesis": "We believe our race is with Verstappen. Continue to open a gap. This is good. It's now 2.9.",
+      "wer": 0.05,
+      "agreement": 0.95,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_152414": {
+      "hypothesis": "Both safety car windows are open. Plan A. Please confirm.",
+      "wer": 0.4615,
+      "agreement": 0.5385,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_152620": {
+      "hypothesis": "100% price.",
+      "wer": 0.8,
+      "agreement": 0.2,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_152730": {
+      "hypothesis": "This is Outlap 2 or 3. Stint 2. We are not trying to undercut. Sonoda and then Hamilton. I've just got finished finder behind.",
+      "wer": 0.44,
+      "agreement": 0.56,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_152823": {
+      "hypothesis": "Hard tyres have shown high deck so we'll have to manage something.",
+      "wer": 0.25,
+      "agreement": 0.75,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_153302": {
+      "hypothesis": "I know this is Dappen and Science. We need to manage the pace a little bit more in turn four. Hamilton is the car behind 2.2.",
+      "wer": 0.3077,
+      "agreement": 0.6923,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_154241": {
+      "hypothesis": "Suggest blue B7. Blue B7, what we did in turn 5 was good. Same now in turn 13.",
+      "wer": 0.0556,
+      "agreement": 0.9444,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_155642": {
+      "hypothesis": "And now, is 1.3. OK to raise the piper car, but still the mid 40s.",
+      "wer": 0.3333,
+      "agreement": 0.6667,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_155713": {
+      "hypothesis": "And now is 1.3. OK to raise the pike car, but still the mid 40s.",
+      "wer": 0.1875,
+      "agreement": 0.8125,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_160245": {
+      "hypothesis": "Lando gap to Hamilton. It is 28.5. We think it's a bit early at the moment. We still like to do target minus five at whatever pace we can get.",
+      "wer": 0.0968,
+      "agreement": 0.9032,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_160504": {
+      "hypothesis": "Plano opportunity turn two. Breaking point is good. Less peak.",
+      "wer": 0.1,
+      "agreement": 0.9,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_161018": {
+      "hypothesis": "Oskar's just pitted. You'll likely come out just behind you. We'd like to re-establish the order at your convenience.",
+      "wer": 0.25,
+      "agreement": 0.75,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_161123": {
+      "hypothesis": "Plan D still 21 laps after this one. You do have the current passes lap. MacArthur tyres.",
+      "wer": 0.3333,
+      "agreement": 0.6667,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_161627": {
+      "hypothesis": "And land low radio check please. Yes, slowly clear. Okay, save the tyres in turn 4 and turn 11 and please.",
+      "wer": 0.0476,
+      "agreement": 0.9524,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_161953": {
+      "hypothesis": "We'll need you to save more Tyre, please, if we do want to let us go through. Uhh, we see the box in first and through, Lena. Doesn't matter. I mean, it does. For me, maybe.",
+      "wer": 0.3529,
+      "agreement": 0.6471,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_162225": {
+      "hypothesis": "We still think you're using the tyres too much. Turn 4. Turn 11. And the rear exit turn 6. Turn 9. Oscar's 3.5. I know you'll do the right thing.",
+      "wer": 0.0625,
+      "agreement": 0.9375,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_162348": {
+      "hypothesis": "And Lando Hiroshi is stressed about the tyre energies.",
+      "wer": 0.1111,
+      "agreement": 0.8889,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_162509": {
+      "hypothesis": "Turn four. Turn the ladder. It's gonna get boring.",
+      "wer": 0.25,
+      "agreement": 0.75,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_162730": {
+      "hypothesis": "Okay, London. 10 laps to go. We think both cars are using their tyres too much. Just remember, every single Sunday morning meeting we have.",
+      "wer": 0.04,
+      "agreement": 0.96,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_162801": {
+      "hypothesis": "Yeah, tell him to catch up then, please.",
+      "wer": 0.0,
+      "agreement": 1.0,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_163425": {
+      "hypothesis": "Lando, there are five laps to go. The way to win a championship is not by yourself. It's with the team. You're going to need Oscar and you're going need the team",
+      "wer": 0.0625,
+      "agreement": 0.9375,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_163616": {
+      "hypothesis": "Virtual safety cars now. It's going to make this very awkward. Please do it now.",
+      "wer": 0.2353,
+      "agreement": 0.7647,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_163707": {
+      "hypothesis": "Yeah, you don't need to say anything.",
+      "wer": 0.0,
+      "agreement": 1.0,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_164251": {
+      "hypothesis": "Why don't you want to get a point? Progress tick. Well deserved. As we said this morning, there are many more opportunities.",
+      "wer": 0.5909,
+      "agreement": 0.4091,
+      "degenerate": null
+    }
+  }
+}

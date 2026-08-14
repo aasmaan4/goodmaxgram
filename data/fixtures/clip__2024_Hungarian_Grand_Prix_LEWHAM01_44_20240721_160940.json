@@ -22,12 +22,13 @@
     "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
     "segments": [],
     "dataset_transcription": "Please stop too short, that first send me. Okay, copy.",
-    "asr_agreement": null
+    "asr_agreement": 0.3,
+    "asr_text": "Restop two shot. That was it mate. Okay copy."
   },
   "prosody": {
     "f0_mean": {
       "raw": 117.4204,
-      "z": -0.664859964228398
+      "z": -0.3945804208681051
     },
     "f0_std": {
       "raw": 28.5686,
@@ -43,15 +44,19 @@
     },
     "rms_mean": {
       "raw": 0.0826,
-      "z": -1.2470236134509147
+      "z": -0.9464285714285713
     },
     "jitter": {
       "raw": 0.8779,
-      "z": null
+      "z": -2.018573742187777
     },
     "shimmer": {
       "raw": 12.6493,
-      "z": null
+      "z": -0.38485466953844955
+    },
+    "hnr": {
+      "raw": 4.601,
+      "z": 2.1026076796431035
     }
   },
   "ser": [
@@ -69,10 +74,11 @@
     "model_name": "not-run"
   },
   "fusion": {
-    "arousal": -0.706,
+    "arousal": -0.6119,
     "valence": -0.2474,
     "label": "FATIGUED",
-    "confidence": 0.527,
+    "confidence": 0.386,
+    "uncertain_reason": null,
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -83,8 +89,8 @@
       {
         "feature": "f0_mean",
         "weight": 0.2,
-        "z": -0.6649,
-        "signed_contribution": -0.133
+        "z": -0.3946,
+        "signed_contribution": -0.0789
       },
       {
         "feature": "f0_std",
@@ -95,13 +101,36 @@
       {
         "feature": "rms_mean",
         "weight": 0.1333,
-        "z": -1.247,
-        "signed_contribution": -0.1662
+        "z": -0.9464,
+        "signed_contribution": -0.1262
       }
     ],
+    "strain": -1.5417,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.3452,
+        "z": -2.0186,
+        "signed_contribution": -0.6968
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.3095,
+        "z": -0.3849,
+        "signed_contribution": -0.1191
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.3452,
+        "z": 2.1026,
+        "signed_contribution": -0.7258
+      }
+    ],
+    "channel_mismatch": false,
+    "effort_quality": null,
     "arousal_ci": {
-      "low": -2.1392,
-      "high": -0.4458,
+      "low": -2.138,
+      "high": -0.4532,
       "draws": 1000
     }
   },
@@ -163,12 +192,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:31:00+00:00",
+    "computed_at": "2026-08-14T13:24:27+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 1.894,
@@ -613,5 +642,21 @@
       "duration_s": 8.016,
       "sample_rate": 16000
     }
+  },
+  "advisory": {
+    "radio_window": "OPEN",
+    "window_reason": "No restriction from this reading: this driver's baseline is provisional, so the deviation is not reliable. Comms stay open deliberately \u2014 restricting a call on a reading this project has already called weak is the one failure that could do harm.",
+    "word_budget": 26,
+    "intent": "unknown",
+    "hazard_terms": [],
+    "downplay_terms": [],
+    "overrides": [
+      "degraded"
+    ],
+    "action": {
+      "headline": "No comms call from this clip \u2014 listen to it yourself.",
+      "rationale": "This is what the tool is for: it has surfaced a moment and declined to draw a conclusion from it. The audio and the transcript are on screen for exactly this case."
+    },
+    "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }
 }

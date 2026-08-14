@@ -1,0 +1,77 @@
+{
+  "model": "openai/whisper-base.en",
+  "clips": {
+    "2024_Hungarian_Grand_Prix_GEORUS01_63_20240721_142815": {
+      "hypothesis": "13 exit as well. Really. Lots of marbles. Yeah, I...",
+      "wer": 0.1818,
+      "agreement": 0.8182,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_GEORUS01_63_20240721_143042": {
+      "hypothesis": "So we take this halo pump, please.",
+      "wer": 0.5556,
+      "agreement": 0.4444,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_GEORUS01_63_20240721_151347": {
+      "hypothesis": "So, George, we do need that mode. Strata 11.",
+      "wer": 0.2222,
+      "agreement": 0.7778,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_GEORUS01_63_20240721_153725": {
+      "hypothesis": "Don't lose time with sights here. We are racing Perez.",
+      "wer": 0.1,
+      "agreement": 0.9,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_GEORUS01_63_20240721_154218": {
+      "hypothesis": "And George currently, Plan B",
+      "wer": 0.25,
+      "agreement": 0.75,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_GEORUS01_63_20240721_154504": {
+      "hypothesis": "Can we even consider one stop?",
+      "wer": 0.1429,
+      "agreement": 0.8571,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_GEORUS01_63_20240721_154513": {
+      "hypothesis": "I need it for you to just feedback on tyres.",
+      "wer": 0.1111,
+      "agreement": 0.8889,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_GEORUS01_63_20240721_154522": {
+      "hypothesis": "I feel like I'm stabilised.",
+      "wer": 0.4,
+      "agreement": 0.6,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_GEORUS01_63_20240721_154855": {
+      "hypothesis": "Feedback on tyres please, George. Nothing. No, it's time to pace. The slimer, take back for a friendly.",
+      "wer": 2.5,
+      "agreement": 0.0,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_GEORUS01_63_20240721_155130": {
+      "hypothesis": "For love, understand.",
+      "wer": 1.0,
+      "agreement": 0.0,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_GEORUS01_63_20240721_160337": {
+      "hypothesis": "Perestage quick, consider me eight of a tyres.",
+      "wer": 0.6667,
+      "agreement": 0.3333,
+      "degenerate": null
+    },
+    "2024_Hungarian_Grand_Prix_GEORUS01_63_20240721_164825": {
+      "hypothesis": "Good job on the podium. Obviously, I know that we've done yesterday, but at least we have some points on the board.",
+      "wer": 0.4667,
+      "agreement": 0.5333,
+      "degenerate": null
+    }
+  }
+}

@@ -22,7 +22,8 @@
     "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
     "segments": [],
     "dataset_transcription": "If a clerk gets close, could we potentially invert positions? And I don't go more than a five ahead of Lewis. If he didn't, obviously get Esteban. Don't need to answer, no obligation. This place is very good at five.",
-    "asr_agreement": null
+    "asr_agreement": 0.55,
+    "asr_text": "If the clock gets close, can we potentially invert positions? I don't go more than a fibrehead of Lewis. If he didn't obviously get a span. Don't advance, no obligation."
   },
   "prosody": {
     "f0_mean": {
@@ -39,7 +40,7 @@
     },
     "pause_ratio": {
       "raw": 0.6401,
-      "z": 1.0983031021990546
+      "z": 0.927894519983519
     },
     "rms_mean": {
       "raw": 0.0851,
@@ -47,11 +48,15 @@
     },
     "jitter": {
       "raw": 1.334,
-      "z": null
+      "z": -0.3836332871865868
     },
     "shimmer": {
       "raw": 9.8124,
-      "z": null
+      "z": -0.3287062301050571
+    },
+    "hnr": {
+      "raw": 5.5031,
+      "z": 1.6144080464230413
     }
   },
   "ser": [
@@ -69,10 +74,11 @@
     "model_name": "not-run"
   },
   "fusion": {
-    "arousal": 0.1334,
+    "arousal": 0.1535,
     "valence": -0.0207,
     "label": "CALM",
-    "confidence": 0.542,
+    "confidence": 0.441,
+    "uncertain_reason": null,
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -101,13 +107,42 @@
       {
         "feature": "pause_ratio",
         "weight": -0.1176,
-        "z": 1.0983,
-        "signed_contribution": -0.1292
+        "z": 0.9279,
+        "signed_contribution": -0.1091
       }
     ],
+    "strain": -0.5165,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.29,
+        "z": -0.3836,
+        "signed_contribution": -0.1113
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.26,
+        "z": -0.3287,
+        "signed_contribution": -0.0855
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.29,
+        "z": 1.6144,
+        "signed_contribution": -0.4682
+      },
+      {
+        "feature": "pause_ratio",
+        "weight": 0.16,
+        "z": 0.9279,
+        "signed_contribution": 0.1485
+      }
+    ],
+    "channel_mismatch": false,
+    "effort_quality": null,
     "arousal_ci": {
-      "low": -0.2901,
-      "high": 0.5943,
+      "low": -0.3237,
+      "high": 0.5905,
       "draws": 1000
     }
   },
@@ -164,12 +199,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:29:35+00:00",
+    "computed_at": "2026-08-14T13:23:40+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 4.093,
@@ -654,5 +689,19 @@
       "duration_s": 20.376,
       "sample_rate": 16000
     }
+  },
+  "advisory": {
+    "radio_window": "OPEN",
+    "window_reason": "Close to this driver's normal. Good window for a full briefing.",
+    "word_budget": 26,
+    "intent": "information_request",
+    "hazard_terms": [],
+    "downplay_terms": [],
+    "overrides": [],
+    "action": {
+      "headline": "Normal comms.",
+      "rationale": "Nothing in this transmission changes how you would already be working."
+    },
+    "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }
 }

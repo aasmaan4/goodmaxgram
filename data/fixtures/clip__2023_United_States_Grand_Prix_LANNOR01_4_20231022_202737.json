@@ -22,16 +22,17 @@
     "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
     "segments": [],
     "dataset_transcription": "Okay, Lando, looks like Hamilton behind is pushing a bit on you. When he tried it yesterday, he did get off. If we could maintain the gap, we would, but also, plan A, target plus five. Yeah, I'm phase zero. I'll do a lot of the minutes.",
-    "asr_agreement": null
+    "asr_agreement": 0.8511,
+    "asr_text": "Ok, Lando looks like Hamilton behind is pushing a bit on you. When he tried it yesterday he did get off. If we could maintain the gap we would. But also, Plan A target plus five. Yeah, I'm pace zero. I can't do a lot at a minute."
   },
   "prosody": {
     "f0_mean": {
       "raw": 145.4041,
-      "z": -0.705061083587906
+      "z": -0.4034559208054973
     },
     "f0_std": {
       "raw": 35.6026,
-      "z": 7.7869833137751545
+      "z": 2.8350691671192614
     },
     "articulation_rate": {
       "raw": null,
@@ -43,15 +44,19 @@
     },
     "rms_mean": {
       "raw": 0.063,
-      "z": -1.3014821696942738
+      "z": -0.8154761904761908
     },
     "jitter": {
       "raw": 1.973,
-      "z": null
+      "z": 0.20498490120406032
     },
     "shimmer": {
       "raw": 10.8621,
-      "z": null
+      "z": -0.8315673332690207
+    },
+    "hnr": {
+      "raw": 1.9279,
+      "z": -0.12497627725263578
     }
   },
   "ser": [
@@ -69,10 +74,11 @@
     "model_name": "not-run"
   },
   "fusion": {
-    "arousal": 1.7682,
+    "arousal": 1.0047,
     "valence": 0.455,
     "label": "ENERGISED",
-    "confidence": 0.67,
+    "confidence": 0.382,
+    "uncertain_reason": null,
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -83,20 +89,20 @@
       {
         "feature": "f0_mean",
         "weight": 0.1765,
-        "z": -0.7051,
-        "signed_contribution": -0.1245
+        "z": -0.4035,
+        "signed_contribution": -0.0712
       },
       {
         "feature": "f0_std",
         "weight": 0.1765,
-        "z": 7.787,
-        "signed_contribution": 1.3744
+        "z": 2.8351,
+        "signed_contribution": 0.5004
       },
       {
         "feature": "rms_mean",
         "weight": 0.1176,
-        "z": -1.3015,
-        "signed_contribution": -0.1531
+        "z": -0.8155,
+        "signed_contribution": -0.0959
       },
       {
         "feature": "pause_ratio",
@@ -105,9 +111,38 @@
         "signed_contribution": -0.0351
       }
     ],
+    "strain": -0.0729,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.29,
+        "z": 0.205,
+        "signed_contribution": 0.0594
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.26,
+        "z": -0.8316,
+        "signed_contribution": -0.2162
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.29,
+        "z": -0.125,
+        "signed_contribution": 0.0362
+      },
+      {
+        "feature": "pause_ratio",
+        "weight": 0.16,
+        "z": 0.2983,
+        "signed_contribution": 0.0477
+      }
+    ],
+    "channel_mismatch": false,
+    "effort_quality": "clean",
     "arousal_ci": {
-      "low": 1.1824,
-      "high": 1.9806,
+      "low": 1.2462,
+      "high": 2.005,
       "draws": 1000
     }
   },
@@ -155,12 +190,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:30:00+00:00",
+    "computed_at": "2026-08-14T13:23:54+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 3.587,
@@ -625,5 +660,19 @@
       "duration_s": 17.256,
       "sample_rate": 16000
     }
+  },
+  "advisory": {
+    "radio_window": "CAUTION",
+    "window_reason": "High effort with a clean voice \u2014 this reads as performance, not distress. Nothing here justifies withholding a call, but keep it short.",
+    "word_budget": 12,
+    "intent": "information_request",
+    "hazard_terms": [],
+    "downplay_terms": [],
+    "overrides": [],
+    "action": {
+      "headline": "Answer with the number. No context around it.",
+      "rationale": "They asked, so answer \u2014 but at this effort level give data, not conversation."
+    },
+    "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }
 }

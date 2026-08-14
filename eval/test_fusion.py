@@ -177,6 +177,137 @@ check("n of 8 or more is not flagged",
       not fusion.fuse({"ser_arousal": 0.0}, 0.0, 0.0, None, 0.8, {}, 0.9, 8)["baseline_unstable"])
 
 
+# --- C35: the strain axis -------------------------------------------------------
+
+print("\nC35 — strain axis")
+
+# The property that makes a contribution panel honest: the axis IS the sum of its parts,
+# for strain exactly as for arousal. Checked on a partial feature set, because that is
+# where a renormalisation bug hides.
+strained = fusion.fuse(
+    feature_z={"ser_arousal": 1.5, "f0_mean": 1.2, "jitter": 2.0, "shimmer": 1.8, "hnr": -1.5},
+    ser_valence=-0.4, valence_baseline=0.0, text_score=None, ser_max_prob=0.8,
+    flags={}, asr_agreement=0.9, baseline_n=10,
+)
+check("strain reconciles with its contributions",
+      abs(sum(c["signed_contribution"] for c in strained["strain_contributions"])
+          - strained["strain"]) < 1e-9,
+      f"strain={strained['strain']}")
+check("rising jitter/shimmer and falling HNR read as strain", strained["strain"] > 0)
+
+# hnr carries the only negative weight on this axis. A voice that becomes MORE periodic
+# has to move strain down, or the sign is wrong and every fatigue reading is inverted.
+clean_voice = fusion.fuse(
+    feature_z={"ser_arousal": 1.5, "f0_mean": 1.2, "jitter": -1.5, "shimmer": -1.2, "hnr": 2.0},
+    ser_valence=-0.4, valence_baseline=0.0, text_score=None, ser_max_prob=0.8,
+    flags={}, asr_agreement=0.9, baseline_n=10,
+)
+check("a cleaner voice reads as less strain", clean_voice["strain"] < strained["strain"])
+
+# The whole reason the axis exists: two clips with the SAME arousal and valence, separated
+# only by voice quality. Valence cannot express this, so if effort_quality does not split
+# them the axis is decorative.
+check("same arousal, different effort quality",
+      strained["effort_quality"] == "strained" and clean_voice["effort_quality"] == "clean",
+      f"{strained['effort_quality']} vs {clean_voice['effort_quality']}")
+
+# Strain is reported beside the quadrant, never folded into it. If this starts failing,
+# someone has wired strain into `quadrant()` and every fixture's label has moved.
+check("strain does not change the quadrant label",
+      strained["label"] == clean_voice["label"], f"{strained['label']} vs {clean_voice['label']}")
+
+# At rest, "clean" and "strained" both just mean resting, so the word is withheld.
+resting = fusion.fuse(
+    feature_z={"ser_arousal": 0.0, "jitter": 2.0}, ser_valence=0.0, valence_baseline=0.0,
+    text_score=None, ser_max_prob=0.8, flags={}, asr_agreement=0.9, baseline_n=10,
+)
+check("effort_quality is withheld below the arousal threshold",
+      resting["effort_quality"] is None)
+
+# A clip with no voice-quality features must not read as strain 0 "measured". It reads 0
+# because nothing reached it — and the empty contribution list is what says so.
+bare = fusion.fuse(
+    feature_z={"ser_arousal": 1.5}, ser_valence=0.0, valence_baseline=0.0, text_score=None,
+    ser_max_prob=0.8, flags={}, asr_agreement=0.9, baseline_n=10,
+)
+check("no strain features means no strain contributions", bare["strain_contributions"] == [])
+
+
+# --- A2: the population spread floor ---------------------------------------------
+
+print("\nA2 — population spread floor")
+
+# Eight clips within 0.4 Hz of each other. The MAD collapses, and without a floor the ninth
+# clip 30 Hz away scores an absurd z. This is the arithmetic behind the z of -11.9 in C33.
+tight = [141.0, 141.1, 141.2, 141.0, 141.3, 141.1, 141.2, 141.0, 171.0]
+clamped = fusion.leave_one_out_z(tight, 8, "f0_mean")
+unclamped = fusion.leave_one_out_z(tight, 8)
+check("a collapsed baseline no longer manufactures a huge z",
+      abs(clamped) < 10 < abs(unclamped),
+      f"clamped {clamped:.2f}, unclamped {unclamped:.2f}")
+
+# The floor may only ever widen a scale, so it may only ever pull a z toward zero. If it
+# could push one outward it would be manufacturing readings rather than refusing to.
+check("the floor can only shrink |z|, never grow it", abs(clamped) <= abs(unclamped))
+
+# A healthy baseline must be left alone — the whole point is that the centre stays personal
+# and a well-estimated spread is already trustworthy.
+wide = [110.0, 125.0, 141.0, 155.0, 170.0, 133.0, 148.0, 160.0, 190.0]
+check("a healthy baseline is untouched by the floor",
+      fusion.leave_one_out_z(wide, 8, "f0_mean") == fusion.leave_one_out_z(wide, 8))
+
+# An unknown feature name has no prior, so it must behave exactly as before.
+check("an unknown feature falls through unclamped",
+      fusion.leave_one_out_z(tight, 8, "not_a_feature") == unclamped)
+
+
+# --- B5: recording-condition mismatch -------------------------------------------
+
+print("\nB5 — HNR mismatch")
+
+near = fusion.fuse(
+    feature_z={"ser_arousal": 1.0, "f0_mean": 1.0, "jitter": 0.5, "hnr": 0.5},
+    ser_valence=-0.2, valence_baseline=0.0, text_score=None, ser_max_prob=0.8,
+    flags={}, asr_agreement=0.9, baseline_n=10,
+)
+far = fusion.fuse(
+    feature_z={"ser_arousal": 1.0, "f0_mean": 1.0, "jitter": 0.5, "hnr": -3.5},
+    ser_valence=-0.2, valence_baseline=0.0, text_score=None, ser_max_prob=0.8,
+    flags={}, asr_agreement=0.9, baseline_n=10,
+)
+check("a large HNR deviation is flagged",
+      far["channel_mismatch"] and not near["channel_mismatch"])
+check("a large HNR deviation reduces confidence",
+      far["confidence"] < near["confidence"],
+      f"{far['confidence']} vs {near['confidence']}")
+check("a clip with no HNR is not flagged",
+      not fusion.fuse({"ser_arousal": 1.0}, 0.0, 0.0, None, 0.8, {}, 0.9, 10)["channel_mismatch"])
+
+
+# --- the refusal reason ---------------------------------------------------------
+
+print("\nrefusal reasons")
+
+no_speech = fusion.fuse(
+    feature_z={}, ser_valence=None, valence_baseline=None, text_score=None, ser_max_prob=None,
+    flags={"insufficient_speech": True}, asr_agreement=None, baseline_n=10,
+)
+check("no speech refuses with reason no_speech", no_speech["uncertain_reason"] == "no_speech")
+
+# Disagreeing channels plus bad audio: readable, but not trustworthy. A different answer
+# from the one above, and the adversarial suite scores them differently.
+hedged = fusion.fuse(
+    feature_z={"ser_arousal": 2.0, "f0_mean": -2.0}, ser_valence=0.0, valence_baseline=0.0,
+    text_score=None, ser_max_prob=0.3, flags={"low_snr": True}, asr_agreement=0.2,
+    baseline_n=10,
+)
+check("a hedged reading refuses with reason low_confidence",
+      hedged["label"] == "UNCERTAIN" and hedged["uncertain_reason"] == "low_confidence",
+      f"{hedged['label']}/{hedged['uncertain_reason']} conf={hedged['confidence']}")
+check("a clip that got a real label carries no reason",
+      strained["uncertain_reason"] is None)
+
+
 # --- summary --------------------------------------------------------------------
 
 print(f"\n{len(PASSED)} passed, {len(FAILED)} failed")

@@ -22,16 +22,17 @@
     "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
     "segments": [],
     "dataset_transcription": "I don't know if he went off or not, hard to see from my side.",
-    "asr_agreement": null
+    "asr_agreement": 0.8667,
+    "asr_text": "I don't know if he went off or not. I have to see from my side."
   },
   "prosody": {
     "f0_mean": {
       "raw": 140.9572,
-      "z": -1.277453396390422
+      "z": -0.7309950135158024
     },
     "f0_std": {
       "raw": 17.3954,
-      "z": -0.24086221938562805
+      "z": -0.1507939043481043
     },
     "articulation_rate": {
       "raw": null,
@@ -43,15 +44,19 @@
     },
     "rms_mean": {
       "raw": 0.0845,
-      "z": 0.9070737799857662
+      "z": 0.6964285714285716
     },
     "jitter": {
       "raw": 1.708,
-      "z": null
+      "z": -0.1658957190537779
     },
     "shimmer": {
       "raw": 13.0937,
-      "z": null
+      "z": 0.9625885873053601
+    },
+    "hnr": {
+      "raw": 2.7301,
+      "z": 0.5408601431948469
     }
   },
   "ser": [
@@ -69,10 +74,11 @@
     "model_name": "not-run"
   },
   "fusion": {
-    "arousal": -1.4326,
+    "arousal": -1.3334,
     "valence": -0.1224,
     "label": "UNCERTAIN",
-    "confidence": 0.311,
+    "confidence": 0.283,
+    "uncertain_reason": "low_confidence",
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -83,25 +89,48 @@
       {
         "feature": "f0_mean",
         "weight": 0.2,
-        "z": -1.2775,
-        "signed_contribution": -0.2555
+        "z": -0.731,
+        "signed_contribution": -0.1462
       },
       {
         "feature": "f0_std",
         "weight": 0.2,
-        "z": -0.2409,
-        "signed_contribution": -0.0482
+        "z": -0.1508,
+        "signed_contribution": -0.0302
       },
       {
         "feature": "rms_mean",
         "weight": 0.1333,
-        "z": 0.9071,
-        "signed_contribution": 0.1209
+        "z": 0.6964,
+        "signed_contribution": 0.0928
       }
     ],
+    "strain": 0.0539,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.3452,
+        "z": -0.1659,
+        "signed_contribution": -0.0573
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.3095,
+        "z": 0.9626,
+        "signed_contribution": 0.2979
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.3452,
+        "z": 0.5409,
+        "signed_contribution": -0.1867
+      }
+    ],
+    "channel_mismatch": false,
+    "effort_quality": null,
     "arousal_ci": {
-      "low": -2.3135,
-      "high": -1.163,
+      "low": -2.2868,
+      "high": -1.1661,
       "draws": 1000
     }
   },
@@ -149,12 +178,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:30:00+00:00",
+    "computed_at": "2026-08-14T13:23:55+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 3.16,
@@ -594,5 +623,21 @@
       "duration_s": 8.208,
       "sample_rate": 16000
     }
+  },
+  "advisory": {
+    "radio_window": "OPEN",
+    "window_reason": "No restriction from this reading: the state reading was refused, not produced; confidence 0.283 is below the 0.35 floor. Comms stay open deliberately \u2014 restricting a call on a reading this project has already called weak is the one failure that could do harm.",
+    "word_budget": 26,
+    "intent": "unknown",
+    "hazard_terms": [],
+    "downplay_terms": [],
+    "overrides": [
+      "degraded"
+    ],
+    "action": {
+      "headline": "No comms call from this clip \u2014 listen to it yourself.",
+      "rationale": "This is what the tool is for: it has surfaced a moment and declined to draw a conclusion from it. The audio and the transcript are on screen for exactly this case."
+    },
+    "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }
 }

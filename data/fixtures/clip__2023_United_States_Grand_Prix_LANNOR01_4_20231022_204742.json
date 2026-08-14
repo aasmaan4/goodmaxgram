@@ -22,16 +22,17 @@
     "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
     "segments": [],
     "dataset_transcription": "And Lando, we think for the dash, turn 1 and turn 20 are the best places. Here you go, front left. Okay, we're on it. Be careful, pace 3 to 6, because it seems to hurt 8 to 9.",
-    "asr_agreement": null
+    "asr_agreement": 0.5641,
+    "asr_text": "And Lando rethink for the dash turn one and turn twenty in the best places. Here, front left. Okay, you want it. You can have the pace three to six because it seems to hurt eight to nine."
   },
   "prosody": {
     "f0_mean": {
       "raw": 134.4774,
-      "z": -2.111514811870363
+      "z": -1.208268577783998
     },
     "f0_std": {
       "raw": 20.9829,
-      "z": 1.3725862824084936
+      "z": 0.4997284431807289
     },
     "articulation_rate": {
       "raw": null,
@@ -43,15 +44,19 @@
     },
     "rms_mean": {
       "raw": 0.0641,
-      "z": -1.1969836013246604
+      "z": -0.75
     },
     "jitter": {
       "raw": 1.6174,
-      "z": null
+      "z": -0.2744950842725082
     },
     "shimmer": {
       "raw": 11.0078,
-      "z": null
+      "z": -0.7595986011886547
+    },
+    "hnr": {
+      "raw": 3.2284,
+      "z": 1.0934620203182648
     }
   },
   "ser": [
@@ -69,10 +74,11 @@
     "model_name": "not-run"
   },
   "fusion": {
-    "arousal": -0.0154,
+    "arousal": 0.0425,
     "valence": 0.1822,
     "label": "CALM",
-    "confidence": 0.563,
+    "confidence": 0.473,
+    "uncertain_reason": null,
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -83,20 +89,20 @@
       {
         "feature": "f0_mean",
         "weight": 0.1765,
-        "z": -2.1115,
-        "signed_contribution": -0.3727
+        "z": -1.2083,
+        "signed_contribution": -0.2133
       },
       {
         "feature": "f0_std",
         "weight": 0.1765,
-        "z": 1.3726,
-        "signed_contribution": 0.2423
+        "z": 0.4997,
+        "signed_contribution": 0.0882
       },
       {
         "feature": "rms_mean",
         "weight": 0.1176,
-        "z": -1.197,
-        "signed_contribution": -0.1408
+        "z": -0.75,
+        "signed_contribution": -0.0882
       },
       {
         "feature": "pause_ratio",
@@ -105,9 +111,38 @@
         "signed_contribution": -0.0159
       }
     ],
+    "strain": -0.5726,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.29,
+        "z": -0.2745,
+        "signed_contribution": -0.0796
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.26,
+        "z": -0.7596,
+        "signed_contribution": -0.1975
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.29,
+        "z": 1.0935,
+        "signed_contribution": -0.3171
+      },
+      {
+        "feature": "pause_ratio",
+        "weight": 0.16,
+        "z": 0.135,
+        "signed_contribution": 0.0216
+      }
+    ],
+    "channel_mismatch": false,
+    "effort_quality": null,
     "arousal_ci": {
-      "low": -0.9149,
-      "high": 0.2117,
+      "low": -1.5027,
+      "high": 0.1981,
       "draws": 1000
     }
   },
@@ -164,12 +199,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:30:00+00:00",
+    "computed_at": "2026-08-14T13:23:55+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 1.693,
@@ -634,5 +669,19 @@
       "duration_s": 13.824,
       "sample_rate": 16000
     }
+  },
+  "advisory": {
+    "radio_window": "OPEN",
+    "window_reason": "Close to this driver's normal. Good window for a full briefing.",
+    "word_budget": 26,
+    "intent": "unknown",
+    "hazard_terms": [],
+    "downplay_terms": [],
+    "overrides": [],
+    "action": {
+      "headline": "Normal comms.",
+      "rationale": "Nothing in this transmission changes how you would already be working."
+    },
+    "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }
 }

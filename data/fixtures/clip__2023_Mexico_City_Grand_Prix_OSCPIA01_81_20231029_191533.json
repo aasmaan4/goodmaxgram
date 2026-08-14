@@ -22,7 +22,8 @@
     "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
     "segments": [],
     "dataset_transcription": "I think I have like a board, like a paper sign stuck in the floor somewhere. I ran over and I didn't see it come out.",
-    "asr_agreement": null
+    "asr_agreement": 0.8462,
+    "asr_text": "I think I have like a board. I have paper sign stuck in the floor somewhere. Over and over and I didn't see it come out."
   },
   "prosody": {
     "f0_mean": {
@@ -47,11 +48,15 @@
     },
     "jitter": {
       "raw": 2.1691,
-      "z": null
+      "z": 1.0105715029750455
     },
     "shimmer": {
       "raw": 9.4363,
-      "z": null
+      "z": -1.2988747452257399
+    },
+    "hnr": {
+      "raw": 3.3669,
+      "z": 2.1113893116051257
     }
   },
   "ser": [
@@ -73,6 +78,7 @@
     "valence": 0.0407,
     "label": "CALM",
     "confidence": 0.541,
+    "uncertain_reason": null,
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -99,9 +105,32 @@
         "signed_contribution": 0.0968
       }
     ],
+    "strain": -0.782,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.3452,
+        "z": 1.0106,
+        "signed_contribution": 0.3489
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.3095,
+        "z": -1.2989,
+        "signed_contribution": -0.402
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.3452,
+        "z": 2.1114,
+        "signed_contribution": -0.7289
+      }
+    ],
+    "channel_mismatch": false,
+    "effort_quality": null,
     "arousal_ci": {
-      "low": -0.0419,
-      "high": 1.1639,
+      "low": -0.0186,
+      "high": 1.1192,
       "draws": 1000
     }
   },
@@ -142,12 +171,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:30:43+00:00",
+    "computed_at": "2026-08-14T13:23:15+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 5.613,
@@ -592,5 +621,21 @@
       "duration_s": 11.952,
       "sample_rate": 16000
     }
+  },
+  "advisory": {
+    "radio_window": "OPEN",
+    "window_reason": "No restriction from this reading: this driver's baseline is provisional, so the deviation is not reliable. Comms stay open deliberately \u2014 restricting a call on a reading this project has already called weak is the one failure that could do harm.",
+    "word_budget": 26,
+    "intent": "car_problem",
+    "hazard_terms": [],
+    "downplay_terms": [],
+    "overrides": [
+      "degraded"
+    ],
+    "action": {
+      "headline": "No comms call from this clip \u2014 listen to it yourself.",
+      "rationale": "This is what the tool is for: it has surfaced a moment and declined to draw a conclusion from it. The audio and the transcript are on screen for exactly this case."
+    },
+    "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }
 }

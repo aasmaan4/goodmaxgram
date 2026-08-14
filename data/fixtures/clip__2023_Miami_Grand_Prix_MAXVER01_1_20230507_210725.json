@@ -22,7 +22,8 @@
     "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
     "segments": [],
     "dataset_transcription": "The upfields are not that smooth. Okay, understood.",
-    "asr_agreement": null
+    "asr_agreement": 0.25,
+    "asr_text": "I'm pinched on our dead smoothie. Okay. Understood."
   },
   "prosody": {
     "f0_mean": {
@@ -47,11 +48,15 @@
     },
     "jitter": {
       "raw": 2.4804,
-      "z": null
+      "z": 1.0604257586929795
     },
     "shimmer": {
       "raw": 9.0596,
-      "z": null
+      "z": -0.9021033074763513
+    },
+    "hnr": {
+      "raw": 4.5753,
+      "z": 0.877850879107137
     }
   },
   "ser": [
@@ -72,7 +77,8 @@
     "arousal": 1.56,
     "valence": -0.1355,
     "label": "UNCERTAIN",
-    "confidence": 0.323,
+    "confidence": 0.258,
+    "uncertain_reason": "low_confidence",
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -99,9 +105,32 @@
         "signed_contribution": 0.3558
       }
     ],
+    "strain": -0.2162,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.3452,
+        "z": 1.0604,
+        "signed_contribution": 0.3661
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.3095,
+        "z": -0.9021,
+        "signed_contribution": -0.2792
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.3452,
+        "z": 0.8779,
+        "signed_contribution": -0.3031
+      }
+    ],
+    "channel_mismatch": false,
+    "effort_quality": null,
     "arousal_ci": {
-      "low": 1.3699,
-      "high": 1.9879,
+      "low": 1.3498,
+      "high": 2.0178,
       "draws": 1000
     }
   },
@@ -149,12 +178,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:30:26+00:00",
+    "computed_at": "2026-08-14T13:23:28+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 2.294,
@@ -594,5 +623,21 @@
       "duration_s": 7.656,
       "sample_rate": 16000
     }
+  },
+  "advisory": {
+    "radio_window": "OPEN",
+    "window_reason": "No restriction from this reading: the state reading was refused, not produced; confidence 0.258 is below the 0.35 floor; this segment may not be the driver (C33). Comms stay open deliberately \u2014 restricting a call on a reading this project has already called weak is the one failure that could do harm.",
+    "word_budget": 26,
+    "intent": "unknown",
+    "hazard_terms": [],
+    "downplay_terms": [],
+    "overrides": [
+      "degraded"
+    ],
+    "action": {
+      "headline": "No comms call from this clip \u2014 listen to it yourself.",
+      "rationale": "This is what the tool is for: it has surfaced a moment and declined to draw a conclusion from it. The audio and the transcript are on screen for exactly this case."
+    },
+    "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }
 }

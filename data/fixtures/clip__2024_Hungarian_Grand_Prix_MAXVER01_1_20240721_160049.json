@@ -22,7 +22,8 @@
     "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
     "segments": [],
     "dataset_transcription": "It's quite impressive how we let ourselves get Omnicard and just completely erase.",
-    "asr_agreement": null
+    "asr_agreement": 0.5385,
+    "asr_text": "It's quite impressive how we let ourselves get undercut at this completely f***ing race."
   },
   "prosody": {
     "f0_mean": {
@@ -47,11 +48,15 @@
     },
     "jitter": {
       "raw": 1.0251,
-      "z": null
+      "z": -2.1688737222848125
     },
     "shimmer": {
       "raw": 8.3125,
-      "z": null
+      "z": -0.42114757870910047
+    },
+    "hnr": {
+      "raw": 9.7367,
+      "z": 1.601239423894741
     }
   },
   "ser": [
@@ -73,6 +78,7 @@
     "valence": -0.1219,
     "label": "UNCERTAIN",
     "confidence": 0.0,
+    "uncertain_reason": "no_speech",
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -105,9 +111,38 @@
         "signed_contribution": -0.0704
       }
     ],
+    "strain": -1.1071,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.29,
+        "z": -2.1689,
+        "signed_contribution": -0.629
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.26,
+        "z": -0.4211,
+        "signed_contribution": -0.1095
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.29,
+        "z": 1.6012,
+        "signed_contribution": -0.4644
+      },
+      {
+        "feature": "pause_ratio",
+        "weight": 0.16,
+        "z": 0.5986,
+        "signed_contribution": 0.0958
+      }
+    ],
+    "channel_mismatch": false,
+    "effort_quality": null,
     "arousal_ci": {
-      "low": -0.466,
-      "high": 0.3825,
+      "low": -0.4692,
+      "high": 0.3885,
       "draws": 1000
     }
   },
@@ -155,12 +190,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:31:21+00:00",
+    "computed_at": "2026-08-14T13:24:40+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 1.281,
@@ -615,5 +650,21 @@
       "duration_s": 9.408,
       "sample_rate": 16000
     }
+  },
+  "advisory": {
+    "radio_window": "OPEN",
+    "window_reason": "No restriction from this reading: there was not enough readable speech in this transmission; the state reading was refused, not produced; confidence 0.0 is below the 0.35 floor. Comms stay open deliberately \u2014 restricting a call on a reading this project has already called weak is the one failure that could do harm.",
+    "word_budget": 26,
+    "intent": "unknown",
+    "hazard_terms": [],
+    "downplay_terms": [],
+    "overrides": [
+      "degraded"
+    ],
+    "action": {
+      "headline": "No comms call from this clip \u2014 listen to it yourself.",
+      "rationale": "This is what the tool is for: it has surfaced a moment and declined to draw a conclusion from it. The audio and the transcript are on screen for exactly this case."
+    },
+    "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }
 }

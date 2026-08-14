@@ -22,12 +22,13 @@
     "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
     "segments": [],
     "dataset_transcription": "Just noting, track looks very dirty, round turns 2-3.",
-    "asr_agreement": null
+    "asr_agreement": 0.8,
+    "asr_text": "Just noting track looks very dirty. Round turns two through."
   },
   "prosody": {
     "f0_mean": {
       "raw": 108.725,
-      "z": -1.7692933485551616
+      "z": -1.0350453350225024
     },
     "f0_std": {
       "raw": 6.5934,
@@ -47,11 +48,15 @@
     },
     "jitter": {
       "raw": 2.7039,
-      "z": null
+      "z": 0.28749197366022106
     },
     "shimmer": {
       "raw": 20.464,
-      "z": null
+      "z": 3.2643481377851926
+    },
+    "hnr": {
+      "raw": 2.6215,
+      "z": -0.4139547773723609
     }
   },
   "ser": [
@@ -69,10 +74,11 @@
     "model_name": "not-run"
   },
   "fusion": {
-    "arousal": -0.739,
+    "arousal": -0.5921,
     "valence": 0.1509,
     "label": "UNCERTAIN",
     "confidence": 0.0,
+    "uncertain_reason": "no_speech",
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -83,8 +89,8 @@
       {
         "feature": "f0_mean",
         "weight": 0.2,
-        "z": -1.7693,
-        "signed_contribution": -0.3539
+        "z": -1.035,
+        "signed_contribution": -0.207
       },
       {
         "feature": "f0_std",
@@ -99,9 +105,32 @@
         "signed_contribution": -0.0051
       }
     ],
+    "strain": 1.2524,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.3452,
+        "z": 0.2875,
+        "signed_contribution": 0.0992
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.3095,
+        "z": 3.2643,
+        "signed_contribution": 1.0103
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.3452,
+        "z": -0.414,
+        "signed_contribution": 0.1429
+      }
+    ],
+    "channel_mismatch": false,
+    "effort_quality": null,
     "arousal_ci": {
       "low": -1.5127,
-      "high": -0.4901,
+      "high": -0.4957,
       "draws": 1000
     }
   },
@@ -142,12 +171,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:31:00+00:00",
+    "computed_at": "2026-08-14T13:24:26+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 1.106,
@@ -592,5 +621,21 @@
       "duration_s": 4.704,
       "sample_rate": 16000
     }
+  },
+  "advisory": {
+    "radio_window": "OPEN",
+    "window_reason": "No restriction from this reading: there was not enough readable speech in this transmission; the state reading was refused, not produced; confidence 0.0 is below the 0.35 floor; this driver's baseline is provisional, so the deviation is not reliable. Comms stay open deliberately \u2014 restricting a call on a reading this project has already called weak is the one failure that could do harm.",
+    "word_budget": 26,
+    "intent": "unknown",
+    "hazard_terms": [],
+    "downplay_terms": [],
+    "overrides": [
+      "degraded"
+    ],
+    "action": {
+      "headline": "No comms call from this clip \u2014 listen to it yourself.",
+      "rationale": "This is what the tool is for: it has surfaced a moment and declined to draw a conclusion from it. The audio and the transcript are on screen for exactly this case."
+    },
+    "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }
 }

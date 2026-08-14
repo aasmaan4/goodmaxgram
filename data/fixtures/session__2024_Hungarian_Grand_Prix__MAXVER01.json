@@ -2059,10 +2059,10 @@
       "label": "CALM",
       "arousal": 0.0177,
       "valence": 0.154,
-      "confidence": 0.775,
+      "confidence": 0.62,
       "arousal_ci": {
-        "low": -0.1875,
-        "high": 0.6376,
+        "low": -0.2039,
+        "high": 0.6539,
         "draws": 1000
       },
       "track_position": {
@@ -2075,12 +2075,12 @@
       "message_timestamp_utc": "2024-07-21T13:07:30.099000+00:00",
       "lap_number": 4,
       "label": "CALM",
-      "arousal": -1.3842,
+      "arousal": -1.0256,
       "valence": 0.0522,
-      "confidence": 0.875,
+      "confidence": 0.645,
       "arousal_ci": {
-        "low": -1.616,
-        "high": 0.0415,
+        "low": -1.6664,
+        "high": -0.0435,
         "draws": 1000
       },
       "track_position": {
@@ -2097,8 +2097,8 @@
       "valence": 0.4036,
       "confidence": 0.496,
       "arousal_ci": {
-        "low": -0.5451,
-        "high": 0.5183,
+        "low": -0.5664,
+        "high": 0.3812,
         "draws": 1000
       },
       "track_position": {
@@ -2113,10 +2113,10 @@
       "label": "CALM",
       "arousal": 0.4679,
       "valence": 0.0204,
-      "confidence": 0.611,
+      "confidence": 0.489,
       "arousal_ci": {
-        "low": 0.2838,
-        "high": 1.1142,
+        "low": 0.2666,
+        "high": 1.0553,
         "draws": 1000
       },
       "track_position": {
@@ -2128,13 +2128,13 @@
       "clip_id": "2024_Hungarian_Grand_Prix_MAXVER01_1_20240721_155850",
       "message_timestamp_utc": "2024-07-21T13:59:31.574000+00:00",
       "lap_number": 41,
-      "label": "UNCERTAIN",
-      "arousal": -2.884,
+      "label": "CALM",
+      "arousal": -2.2287,
       "valence": 0.611,
-      "confidence": 0.243,
+      "confidence": 0.359,
       "arousal_ci": {
-        "low": -3.1526,
-        "high": -1.6734,
+        "low": -3.1498,
+        "high": -1.5956,
         "draws": 1000
       },
       "track_position": {
@@ -2151,8 +2151,8 @@
       "valence": -0.1219,
       "confidence": 0.0,
       "arousal_ci": {
-        "low": -0.466,
-        "high": 0.3825,
+        "low": -0.4692,
+        "high": 0.3885,
         "draws": 1000
       },
       "track_position": {
@@ -2167,10 +2167,10 @@
       "label": "STRESSED",
       "arousal": 0.9498,
       "valence": -0.1455,
-      "confidence": 0.567,
+      "confidence": 0.453,
       "arousal_ci": {
-        "low": 0.7222,
-        "high": 1.6176,
+        "low": 0.7402,
+        "high": 1.608,
         "draws": 1000
       },
       "track_position": {
@@ -2187,8 +2187,8 @@
       "valence": 0.3546,
       "confidence": 0.777,
       "arousal_ci": {
-        "low": 0.6652,
-        "high": 1.8017,
+        "low": 0.6773,
+        "high": 1.7871,
         "draws": 1000
       },
       "track_position": {
@@ -2200,13 +2200,13 @@
       "clip_id": "2024_Hungarian_Grand_Prix_MAXVER01_1_20240721_163209",
       "message_timestamp_utc": "2024-07-21T14:32:42.913000+00:00",
       "lap_number": 64,
-      "label": "UNCERTAIN",
-      "arousal": -3.0734,
+      "label": "FATIGUED",
+      "arousal": -2.2891,
       "valence": -0.0505,
-      "confidence": 0.257,
+      "confidence": 0.501,
       "arousal_ci": {
-        "low": -3.346,
-        "high": -2.0054,
+        "low": -3.3361,
+        "high": -1.9863,
         "draws": 1000
       },
       "track_position": {
@@ -2218,13 +2218,13 @@
       "clip_id": "2024_Hungarian_Grand_Prix_MAXVER01_1_20240721_164513",
       "message_timestamp_utc": "2024-07-21T14:43:39.207000+00:00",
       "lap_number": 70,
-      "label": "UNCERTAIN",
-      "arousal": -1.1671,
+      "label": "CALM",
+      "arousal": -0.7181,
       "valence": 0.0361,
-      "confidence": 0.315,
+      "confidence": 0.369,
       "arousal_ci": {
-        "low": -1.407,
-        "high": 0.0594,
+        "low": -1.4077,
+        "high": 0.081,
         "draws": 1000
       },
       "track_position": {
@@ -3009,54 +3009,54 @@
     "lead_lag": [
       {
         "offset_laps": -3,
-        "r": -0.99,
-        "n": 3,
-        "permutation_p": 0.1664
+        "r": -0.217,
+        "n": 6,
+        "permutation_p": 0.7611
       },
       {
         "offset_laps": -2,
-        "r": 0.411,
-        "n": 4,
-        "permutation_p": 0.5868
+        "r": -0.308,
+        "n": 7,
+        "permutation_p": 0.4639
       },
       {
         "offset_laps": -1,
-        "r": 0.011,
-        "n": 5,
-        "permutation_p": 0.9907
+        "r": -0.416,
+        "n": 8,
+        "permutation_p": 0.2943
       },
       {
         "offset_laps": 0,
-        "r": 0.338,
-        "n": 5,
-        "permutation_p": 0.5534
+        "r": 0.415,
+        "n": 7,
+        "permutation_p": 0.4122
       },
       {
         "offset_laps": 1,
-        "r": 0.796,
-        "n": 5,
-        "permutation_p": 0.1348
+        "r": 0.636,
+        "n": 7,
+        "permutation_p": 0.146
       },
       {
         "offset_laps": 2,
-        "r": 0.28,
-        "n": 5,
-        "permutation_p": 0.6511
+        "r": 0.563,
+        "n": 7,
+        "permutation_p": 0.203
       },
       {
         "offset_laps": 3,
-        "r": 0.414,
-        "n": 5,
-        "permutation_p": 0.51
+        "r": 0.499,
+        "n": 7,
+        "permutation_p": 0.2439
       }
     ],
     "method": "Pearson r on within-stint tyre-age-adjusted lap residuals (65 comparable laps; out-laps, pit laps and non-green laps excluded), paired at lap offsets -3..3. Two-sided permutation test, 10,000 shuffles, seed 20240721. Offsets with fewer than 3 pairs are omitted rather than reported.",
-    "caveat": "r=-0.99 at -3 laps, permutation p=0.1664, n=3 \u2014 suggestive, not significant. Co-occurrence, not causation. That row is the largest |r| of 7 offsets tested; no correction for multiple comparisons is applied, so its p is optimistic by roughly that factor. With n this small the permutation null is also coarse \u2014 p cannot go much below 1/n! \u2014 so treat every row here as a direction to investigate rather than a result."
+    "caveat": "r=0.636 at +1 laps, permutation p=0.146, n=7 \u2014 suggestive, not significant. Co-occurrence, not causation. That row is the largest |r| of 7 offsets tested; no correction for multiple comparisons is applied, so its p is optimistic by roughly that factor. With n this small the permutation null is also coarse \u2014 p cannot go much below 1/n! \u2014 so treat every row here as a direction to investigate rather than a result."
   },
   "cross_check": {
-    "r": 0.492,
-    "n": 5,
-    "note": "Voice arousal vs per-lap brake variance: r=0.492, n=5, permutation p=0.4165. Pre-specified channel; throttle variance gives r=0.761 on the same laps. These are independent channels \u2014 one is a microphone, the other is the car \u2014 which is what makes agreement between them non-circular. Leave-one-out r ranges 0.372 to 0.626: no single lap carries the result. Arousal also tracks lap number on its own (r=0.887), so part of this is a time confound: voice was sampled at the start and the end of the race, where fuel, tyres and traffic all differ. At this n it is a direction to investigate, not evidence."
+    "r": 0.016,
+    "n": 8,
+    "note": "Voice arousal vs per-lap brake variance: r=0.016, n=8, permutation p=0.9717. Pre-specified channel; throttle variance gives r=0.143 on the same laps. These are independent channels \u2014 one is a microphone, the other is the car \u2014 which is what makes agreement between them non-circular. Leave-one-out r ranges -0.16 to 0.572: deleting one lap reverses the sign, so the direction of this result is decided by which lap you keep. Treat it as no result. At this n it is a direction to investigate, not evidence."
   },
   "alerts": [
     {
@@ -3116,13 +3116,42 @@
       ],
       "context_note": "lap 14 of a medium stint, P5",
       "confounded": false
+    },
+    {
+      "alert_id": "fatigue_signature__2024_Hungarian_Grand_Prix_MAXVER01_1_20240721_163209",
+      "kind": "FATIGUE_SIGNATURE",
+      "lap_range": [
+        64,
+        64
+      ],
+      "severity": "watch",
+      "headline": "Fatigue signature, lap 64",
+      "evidence": [
+        {
+          "feature": "arousal",
+          "value": -2.289,
+          "direction": "low"
+        },
+        {
+          "feature": "valence",
+          "value": -0.051,
+          "direction": "negative"
+        },
+        {
+          "feature": "tyre_age",
+          "value": 14,
+          "direction": "high"
+        }
+      ],
+      "context_note": "lap 15 of a medium stint, P5",
+      "confounded": false
     }
   ],
   "invisible_to_pace": {
-    "total_alerts": 2,
+    "total_alerts": 3,
     "invisible": 1,
     "no_pace_data": 0,
-    "comparable": 2,
+    "comparable": 3,
     "band_s": 0.607,
     "laps": [
       {
@@ -3132,7 +3161,7 @@
         "pace_residual_s": 0.073
       }
     ],
-    "note": "Of 2 flagged moments, lap time could only be compared on 2: the other 0 fell on out-laps, pit laps or non-green laps that pace analysis excludes. Of those 2, 1 sat within 0.61s of this session's median tyre-age-adjusted pace \u2014 inside its own noise band, so the timing screen gave no reason to look. This says what lap time did not surface; it does not say the voice reading was right."
+    "note": "Of 3 flagged moments, lap time could only be compared on 3: the other 0 fell on out-laps, pit laps or non-green laps that pace analysis excludes. Of those 3, 1 sat within 0.61s of this session's median tyre-age-adjusted pace \u2014 inside its own noise band, so the timing screen gave no reason to look. This says what lap time did not surface; it does not say the voice reading was right."
   },
   "meta": {
     "schema_version": "1.0.0",
@@ -3140,12 +3169,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:31:20+00:00",
+    "computed_at": "2026-08-14T13:24:39+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 2.52,

@@ -82,6 +82,33 @@ export default function StatePanel({ clip }) {
             <em className="muted"> near-absolute</em>
           </dd>
         </div>
+        {/* The second axis. It sits beside the quadrant rather than inside it: strain is
+            reported, not folded into the label. `effort_quality` is withheld at rest,
+            because clean and strained both just mean resting there. */}
+        {fusion.strain != null && (
+          <div>
+            <dt className="label">Strain</dt>
+            <dd className="num state__axis">
+              {fusion.strain >= 0 ? '+' : ''}
+              {fusion.strain.toFixed(2)}
+              <em className="muted"> voice quality</em>
+              {/* The strain reading has two explanations when HNR is far from normal,
+                  and the audio cannot separate them. Say so next to the number. */}
+              {fusion.channel_mismatch && (
+                <em className="state__effort state__effort--strained">
+                  recorded unlike this driver's other clips — read with care
+                </em>
+              )}
+              {fusion.effort_quality && (
+                <em className={`state__effort state__effort--${fusion.effort_quality}`}>
+                  {fusion.effort_quality === 'strained'
+                    ? 'effort is costing something'
+                    : 'effort looks clean'}
+                </em>
+              )}
+            </dd>
+          </div>
+        )}
       </dl>
 
       {flags.length > 0 && (

@@ -22,16 +22,17 @@
     "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
     "segments": [],
     "dataset_transcription": "Yeah, but you asked me to manage peaks.",
-    "asr_agreement": null
+    "asr_agreement": 0.0,
+    "asr_text": "Happy offering the managed fix."
   },
   "prosody": {
     "f0_mean": {
       "raw": 139.52,
-      "z": -2.2046663633046624
+      "z": -1.1347676534062026
     },
     "f0_std": {
       "raw": 25.3928,
-      "z": 2.8307726420148187
+      "z": 1.88794287722437
     },
     "articulation_rate": {
       "raw": null,
@@ -47,11 +48,15 @@
     },
     "jitter": {
       "raw": 2.3398,
-      "z": null
+      "z": 2.738963236425165
     },
     "shimmer": {
       "raw": 10.8342,
-      "z": null
+      "z": 0.44786568113588326
+    },
+    "hnr": {
+      "raw": 2.666,
+      "z": -1.1028329907416592
     }
   },
   "ser": [
@@ -69,10 +74,11 @@
     "model_name": "not-run"
   },
   "fusion": {
-    "arousal": -0.7013,
+    "arousal": -0.676,
     "valence": 0.0609,
     "label": "UNCERTAIN",
     "confidence": 0.0,
+    "uncertain_reason": "no_speech",
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -83,14 +89,14 @@
       {
         "feature": "f0_mean",
         "weight": 0.2,
-        "z": -2.2047,
-        "signed_contribution": -0.4409
+        "z": -1.1348,
+        "signed_contribution": -0.227
       },
       {
         "feature": "f0_std",
         "weight": 0.2,
-        "z": 2.8308,
-        "signed_contribution": 0.5662
+        "z": 1.8879,
+        "signed_contribution": 0.3776
       },
       {
         "feature": "rms_mean",
@@ -99,9 +105,32 @@
         "signed_contribution": -0.1236
       }
     ],
+    "strain": 1.4648,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.3452,
+        "z": 2.739,
+        "signed_contribution": 0.9455
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.3095,
+        "z": 0.4479,
+        "signed_contribution": 0.1386
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.3452,
+        "z": -1.1028,
+        "signed_contribution": 0.3807
+      }
+    ],
+    "channel_mismatch": false,
+    "effort_quality": null,
     "arousal_ci": {
-      "low": -1.7547,
-      "high": -0.1893,
+      "low": -1.85,
+      "high": -0.2318,
       "draws": 1000
     }
   },
@@ -149,12 +178,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:29:35+00:00",
+    "computed_at": "2026-08-14T13:23:40+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 1.373,
@@ -594,5 +623,21 @@
       "duration_s": 3.696,
       "sample_rate": 16000
     }
+  },
+  "advisory": {
+    "radio_window": "OPEN",
+    "window_reason": "No restriction from this reading: there was not enough readable speech in this transmission; the state reading was refused, not produced; confidence 0.0 is below the 0.35 floor. Comms stay open deliberately \u2014 restricting a call on a reading this project has already called weak is the one failure that could do harm.",
+    "word_budget": 26,
+    "intent": "unknown",
+    "hazard_terms": [],
+    "downplay_terms": [],
+    "overrides": [
+      "degraded"
+    ],
+    "action": {
+      "headline": "No comms call from this clip \u2014 listen to it yourself.",
+      "rationale": "This is what the tool is for: it has surfaced a moment and declined to draw a conclusion from it. The audio and the transcript are on screen for exactly this case."
+    },
+    "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }
 }

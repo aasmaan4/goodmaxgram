@@ -22,7 +22,8 @@
     "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
     "segments": [],
     "dataset_transcription": "And we're going to the grid. Go to the grid. Copy, going to the grid.",
-    "asr_agreement": null
+    "asr_agreement": 0.3333,
+    "asr_text": "Copy going to the grid."
   },
   "prosody": {
     "f0_mean": {
@@ -43,15 +44,19 @@
     },
     "rms_mean": {
       "raw": 0.0305,
-      "z": -20.139414307415265
+      "z": -8.175595238095239
     },
     "jitter": {
       "raw": 3.8038,
-      "z": null
+      "z": 5.7875792692773125
     },
     "shimmer": {
       "raw": 14.0151,
-      "z": null
+      "z": 2.3542896461811473
+    },
+    "hnr": {
+      "raw": -1.0165,
+      "z": -1.459167362062805
     }
   },
   "ser": [
@@ -69,10 +74,11 @@
     "model_name": "not-run"
   },
   "fusion": {
-    "arousal": -2.2297,
+    "arousal": -0.6349,
     "valence": 0.0585,
     "label": "UNCERTAIN",
     "confidence": 0.0,
+    "uncertain_reason": "no_speech",
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -95,13 +101,36 @@
       {
         "feature": "rms_mean",
         "weight": 0.1333,
-        "z": -20.1394,
-        "signed_contribution": -2.6846
+        "z": -8.1756,
+        "signed_contribution": -1.0898
       }
     ],
+    "strain": 3.2303,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.3452,
+        "z": 5.7876,
+        "signed_contribution": 1.9979
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.3095,
+        "z": 2.3543,
+        "signed_contribution": 0.7287
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.3452,
+        "z": -1.4592,
+        "signed_contribution": 0.5037
+      }
+    ],
+    "channel_mismatch": false,
+    "effort_quality": null,
     "arousal_ci": {
-      "low": -2.6745,
-      "high": -1.0102,
+      "low": -2.7453,
+      "high": -1.0816,
       "draws": 1000
     }
   },
@@ -142,12 +171,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:30:43+00:00",
+    "computed_at": "2026-08-14T13:23:15+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 1.013,
@@ -597,5 +626,21 @@
       "duration_s": 9.432,
       "sample_rate": 16000
     }
+  },
+  "advisory": {
+    "radio_window": "OPEN",
+    "window_reason": "No restriction from this reading: there was not enough readable speech in this transmission; the state reading was refused, not produced; confidence 0.0 is below the 0.35 floor; this driver's baseline is provisional, so the deviation is not reliable; this segment may not be the driver (C33). Comms stay open deliberately \u2014 restricting a call on a reading this project has already called weak is the one failure that could do harm.",
+    "word_budget": 26,
+    "intent": "unknown",
+    "hazard_terms": [],
+    "downplay_terms": [],
+    "overrides": [
+      "degraded"
+    ],
+    "action": {
+      "headline": "No comms call from this clip \u2014 listen to it yourself.",
+      "rationale": "This is what the tool is for: it has surfaced a moment and declined to draw a conclusion from it. The audio and the transcript are on screen for exactly this case."
+    },
+    "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }
 }

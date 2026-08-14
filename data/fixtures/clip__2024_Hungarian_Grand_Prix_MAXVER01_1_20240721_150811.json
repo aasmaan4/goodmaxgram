@@ -22,7 +22,8 @@
     "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
     "segments": [],
     "dataset_transcription": "Okay, so you can just drive people off the track then. Then you can tell the FAA that's how we're going to make it now. Just drive people off the road.",
-    "asr_agreement": null
+    "asr_agreement": 0.7742,
+    "asr_text": "Okay, so you can describe people of the track then. And you can tell the FAA that's what we're going to make now. Just describe people off the road."
   },
   "prosody": {
     "f0_mean": {
@@ -47,11 +48,15 @@
     },
     "jitter": {
       "raw": 3.1022,
-      "z": null
+      "z": 1.6888737501156859
     },
     "shimmer": {
       "raw": 13.8388,
-      "z": null
+      "z": 2.5773134794140033
+    },
+    "hnr": {
+      "raw": 7.4751,
+      "z": 0.3902188991945716
     }
   },
   "ser": [
@@ -73,6 +78,7 @@
     "valence": 0.4036,
     "label": "CALM",
     "confidence": 0.496,
+    "uncertain_reason": null,
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -105,9 +111,38 @@
         "signed_contribution": -0.0099
       }
     ],
+    "strain": 1.0602,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.29,
+        "z": 1.6889,
+        "signed_contribution": 0.4898
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.26,
+        "z": 2.5773,
+        "signed_contribution": 0.6701
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.29,
+        "z": 0.3902,
+        "signed_contribution": -0.1132
+      },
+      {
+        "feature": "pause_ratio",
+        "weight": 0.16,
+        "z": 0.0846,
+        "signed_contribution": 0.0135
+      }
+    ],
+    "channel_mismatch": false,
+    "effort_quality": null,
     "arousal_ci": {
-      "low": -0.5451,
-      "high": 0.5183,
+      "low": -0.5664,
+      "high": 0.3812,
       "draws": 1000
     }
   },
@@ -155,12 +190,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:31:21+00:00",
+    "computed_at": "2026-08-14T13:24:39+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 3.586,
@@ -620,5 +655,21 @@
       "duration_s": 15.168,
       "sample_rate": 16000
     }
+  },
+  "advisory": {
+    "radio_window": "CAUTION",
+    "window_reason": "The voice reads composed, but voice quality is well above this driver's own normal. Drivers downplay load; the larynx does not.",
+    "word_budget": 12,
+    "intent": "unknown",
+    "hazard_terms": [],
+    "downplay_terms": [],
+    "overrides": [
+      "strain_without_arousal"
+    ],
+    "action": {
+      "headline": "Normal comms.",
+      "rationale": "Nothing in this transmission changes how you would already be working."
+    },
+    "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }
 }

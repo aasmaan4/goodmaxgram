@@ -22,7 +22,8 @@
     "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
     "segments": [],
     "dataset_transcription": "Yeah, he committed to the outside, so he knew he would run off. You can't do that.",
-    "asr_agreement": null
+    "asr_agreement": 0.6471,
+    "asr_text": "He committed to the outside, so he would run off. He can't be left."
   },
   "prosody": {
     "f0_mean": {
@@ -47,11 +48,15 @@
     },
     "jitter": {
       "raw": 1.6429,
-      "z": null
+      "z": -0.3336373423213365
     },
     "shimmer": {
       "raw": 11.0392,
-      "z": null
+      "z": 0.5076628988880296
+    },
+    "hnr": {
+      "raw": 3.321,
+      "z": 1.022954568684627
     }
   },
   "ser": [
@@ -73,6 +78,7 @@
     "valence": 0.088,
     "label": "ENERGISED",
     "confidence": 0.99,
+    "uncertain_reason": null,
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -99,9 +105,32 @@
         "signed_contribution": 0.1223
       }
     ],
+    "strain": -0.3112,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.3452,
+        "z": -0.3336,
+        "signed_contribution": -0.1152
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.3095,
+        "z": 0.5077,
+        "signed_contribution": 0.1571
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.3452,
+        "z": 1.023,
+        "signed_contribution": -0.3531
+      }
+    ],
+    "channel_mismatch": false,
+    "effort_quality": "clean",
     "arousal_ci": {
-      "low": -0.2069,
-      "high": 0.8908,
+      "low": -0.1801,
+      "high": 0.8813,
       "draws": 1000
     }
   },
@@ -158,12 +187,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:29:12+00:00",
+    "computed_at": "2026-08-14T13:24:16+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 4.414,
@@ -603,5 +632,21 @@
       "duration_s": 8.112,
       "sample_rate": 16000
     }
+  },
+  "advisory": {
+    "radio_window": "OPEN",
+    "window_reason": "No restriction from this reading: this driver's baseline is provisional, so the deviation is not reliable. Comms stay open deliberately \u2014 restricting a call on a reading this project has already called weak is the one failure that could do harm.",
+    "word_budget": 26,
+    "intent": "unknown",
+    "hazard_terms": [],
+    "downplay_terms": [],
+    "overrides": [
+      "degraded"
+    ],
+    "action": {
+      "headline": "No comms call from this clip \u2014 listen to it yourself.",
+      "rationale": "This is what the tool is for: it has surfaced a moment and declined to draw a conclusion from it. The audio and the transcript are on screen for exactly this case."
+    },
+    "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }
 }

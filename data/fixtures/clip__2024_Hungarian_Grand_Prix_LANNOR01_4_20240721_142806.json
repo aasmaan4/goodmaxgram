@@ -22,7 +22,8 @@
     "source_model": "cohere-transcribe-03-2026 (dataset-shipped)",
     "segments": [],
     "dataset_transcription": "Just worth a check, but my throttle pedal potentially seems a little bit lighter than what I think it should be. It might just be me, but please double check, it would be lovely. Copy, we'll check.",
-    "asr_agreement": null
+    "asr_agreement": 0.8108,
+    "asr_text": "Just, just a little check. But my throttle pedal potentially seems a little bit lighter than what I think it should be. It might just be me, but please don't look checked. It would be lovely. Copy, well checked."
   },
   "prosody": {
     "f0_mean": {
@@ -47,11 +48,15 @@
     },
     "jitter": {
       "raw": 1.4823,
-      "z": null
+      "z": -0.9776957391170592
     },
     "shimmer": {
       "raw": 10.3526,
-      "z": null
+      "z": 0.08992398904080894
+    },
+    "hnr": {
+      "raw": 3.8296,
+      "z": 1.4925589496152176
     }
   },
   "ser": [
@@ -73,6 +78,7 @@
     "valence": 0.0434,
     "label": "CALM",
     "confidence": 0.946,
+    "uncertain_reason": null,
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -99,9 +105,32 @@
         "signed_contribution": -0.2712
       }
     ],
+    "strain": -0.8249,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.3452,
+        "z": -0.9777,
+        "signed_contribution": -0.3375
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.3095,
+        "z": 0.0899,
+        "signed_contribution": 0.0278
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.3452,
+        "z": 1.4926,
+        "signed_contribution": -0.5152
+      }
+    ],
+    "channel_mismatch": false,
+    "effort_quality": null,
     "arousal_ci": {
-      "low": -1.0498,
-      "high": 0.2121,
+      "low": -1.0137,
+      "high": 0.2072,
       "draws": 1000
     }
   },
@@ -142,12 +171,12 @@
       "ser_dimensional": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "prosody": "praat-parselmouth"
     },
-    "weights_hash": "f66dd94872c5",
+    "weights_hash": "1359be04a5bf",
     "data_sources": {
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-13T23:29:12+00:00",
+    "computed_at": "2026-08-14T13:24:16+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 10.174,
@@ -612,5 +641,21 @@
       "duration_s": 18.24,
       "sample_rate": 16000
     }
+  },
+  "advisory": {
+    "radio_window": "OPEN",
+    "window_reason": "No restriction from this reading: this driver's baseline is provisional, so the deviation is not reliable. Comms stay open deliberately \u2014 restricting a call on a reading this project has already called weak is the one failure that could do harm.",
+    "word_budget": 26,
+    "intent": "unknown",
+    "hazard_terms": [],
+    "downplay_terms": [],
+    "overrides": [
+      "degraded"
+    ],
+    "action": {
+      "headline": "No comms call from this clip \u2014 listen to it yourself.",
+      "rationale": "This is what the tool is for: it has surfaced a moment and declined to draw a conclusion from it. The audio and the transcript are on screen for exactly this case."
+    },
+    "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }
 }

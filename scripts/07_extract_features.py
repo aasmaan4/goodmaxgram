@@ -59,10 +59,26 @@ MIN_PAUSE_S = 0.18
 # a confident quadrant label instead of UNCERTAIN.
 #
 # voiced_fraction is the right discriminator because it counts frames where Praat found an
-# actual F0. Noise has no periodicity, so it scores 0.0. Measured on the eight real driver
-# clips in this session: 0.095 .. 0.469. The floor sits below the weakest real clip with
-# roughly a 2x margin, so it rejects static without rejecting a quiet, gruff radio call.
-MIN_VOICED_FRACTION = 0.05
+# actual F0. Noise has no periodicity, so it scores 0.0.
+#
+# C34. The floor was 0.05, chosen against WHITE noise, and white noise was the easy case —
+# it scores exactly 0.0, so any floor above zero passes that test and the margin looked
+# enormous. Low-frequency APERIODIC energy is the hard case, and it is also the realistic
+# one: an open radio channel on a car is engine rumble, not white static. Measured over the
+# whole corpus (89 driver clips, each replaced by a Brownian-noise surrogate with the same
+# 1/f^2 tilt, `eval/perturbation.py::engine_roar`):
+#
+#     floor   real clips newly refused   engine-roar clips still labelled
+#     0.05                           0                               21
+#     0.08                           0                                0
+#
+# 21 of 89 — the refusal path was open again, in the same shape as C27 and for the same
+# underlying reason: the gate was validated against the one adversarial input that could
+# not fail it. The weakest real driver clip that passes today measures 0.0952, so 0.08
+# sits below every real clip and above every engine surrogate that is not already caught
+# by the 1.5s voiced-time condition. That is a narrower margin than the old comment
+# claimed, and the narrowness is the finding.
+MIN_VOICED_FRACTION = 0.08
 
 SER_MODELS = [
     ("audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim", "dimensional"),
