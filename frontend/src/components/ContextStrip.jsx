@@ -74,6 +74,24 @@ export default function ContextStrip({ context, confounded, lapNumber }) {
           position rather than driver state.
         </p>
       )}
+
+      {/* An on-track position change near the call. This is timing data, not audio, so it
+          corroborates a voice reading instead of restating it — the same independence
+          argument as brake variance. The sign is what carries the meaning: an overtake
+          BEFORE the radio is a candidate trigger for it, one after is a different story. */}
+      {context.overtake_nearby && (
+        <p className="ctx__note ctx__note--overtake">
+          <strong>
+            {context.overtake_nearby.direction === 'made' ? 'Passed' : 'Was passed by'} car
+            #{context.overtake_nearby.other_driver_number}
+          </strong>{' '}
+          {context.overtake_nearby.seconds_after_radio >= 0
+            ? `${context.overtake_nearby.seconds_after_radio}s after this call`
+            : `${Math.abs(context.overtake_nearby.seconds_after_radio)}s before this call`}
+          {context.overtake_nearby.position != null && ` · to P${context.overtake_nearby.position}`}
+          . On-track position change from timing, independent of the audio.
+        </p>
+      )}
     </div>
   )
 }

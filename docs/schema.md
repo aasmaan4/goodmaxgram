@@ -93,6 +93,7 @@ Weighted low. Race radio is short, profane, jargon-dense and ASR-corrupted.
 | `valence` | float | **near-absolute scale, NOT z-scored the same way** — see note below |
 | `label` | `"CALM"` \| `"STRESSED"` \| `"FATIGUED"` \| `"ENERGISED"` \| `"UNCERTAIN"` | |
 | `confidence` | float | 0–1 |
+| `arousal_ci` | object \| null | **added 1.0.0+, additive.** `{low, high, draws}` — a 5th–95th percentile interval on `arousal`, from 1,000 bootstrap resamples of the leave-one-out baseline at a fixed seed. **Only the baseline CENTRE is resampled; the scale is held at its point estimate.** Resampling both explodes at n=7 (a resample of near-identical values collapses the MAD, and z divides by almost nothing), which produced intervals of width 13–41 on arousals of ~1.7. So this is a FLOOR on the uncertainty, not the whole of it, and must not be quoted as a full confidence interval |
 | `contributions` | array | `{feature, weight, z, signed_contribution}` |
 
 > **Why valence is treated differently.** Z-scoring *arousal* against the driver's own session is the
@@ -117,7 +118,7 @@ All from OpenF1, all pre-cached. This block is what makes the correlation defens
 | `tyre_age` | int \| null | `stints` (derived from `tyre_age_at_start` + lap offset) |
 | `stint_number` | int \| null | `stints` |
 | `active_flag` | string \| null | `race_control` — `GREEN` / `YELLOW` / `SC` / `VSC` / `RED` |
-| `race_control_nearby` | array | `race_control` messages within ±2 laps |
+| `race_control_nearby` | array | `race_control` messages within **±30s of the clip timestamp**, each `{offset_s, category, flag, scope, sector, message}`. `offset_s` is signed: negative means race control logged it *before* the driver spoke. Pairs on time rather than on lap, because a lap is ~84s and a radio call is a moment inside it |
 | `track_temp` | float \| null | `weather` |
 | `air_temp` | float \| null | `weather` |
 | `rainfall` | bool \| null | `weather` |
@@ -131,6 +132,8 @@ All from OpenF1, all pre-cached. This block is what makes the correlation defens
 | `throttle_variance` | float \| null | std of throttle over the lap. **Weak — see note.** Kept for completeness |
 | `throttle_mean` | float \| null | mean throttle over the lap |
 | `speed_mean` / `speed_max` | float \| null | from `car_data` |
+| `overtake_nearby` | object \| null | **added 1.0.0+, additive.** Closest on-track position change involving this driver within **±45s of the clip timestamp**: `{seconds_after_radio, direction, other_driver_number, position}`. `direction` is `made` or `lost`; `seconds_after_radio` is signed, and negative means the pass happened *before* the driver spoke, which is the ordering that makes it a candidate trigger. From `overtakes` — timing, not audio, so it corroborates a voice reading rather than restating it |
+| `track_position` | object \| null | **added 1.0.0+, additive.** `{x, y}` from `location` at the moment of the call, in OpenF1 units (tenths of a metre). Null for clips outside the timed session |
 
 > **Which telemetry metric to use for the voice cross-check.** Measured on 2024 Hungarian /
 > Norris, 70 laps:

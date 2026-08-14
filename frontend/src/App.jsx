@@ -1,21 +1,40 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { loadSession, SOURCE, API_BASE } from './api'
+import { loadSession, SOURCE, API_BASE, sessionKeyOf } from './api'
 import { QUADRANT, clockUTC, num } from './lib/format'
 import Panel from './components/Panel'
-import Waveform from './components/Waveform'
+import Playback from './components/Playback'
 import StatePanel from './components/StatePanel'
 import Contributions from './components/Contributions'
 import Scatter from './components/Scatter'
 import LapChart from './components/LapChart'
 import ClipTower from './components/ClipTower'
 import ContextStrip from './components/ContextStrip'
+import TrackMap from './components/TrackMap'
+import Brief from './components/Brief'
+import SameVoice from './components/SameVoice'
+import Garage from './components/Garage'
 import ReplayBar from './components/ReplayBar'
+import StoryBar from './components/StoryBar'
 import { useReplay } from './lib/useReplay'
+
+// The demo target. Story Mode's beats are this session's clip ids, and part0-findings
+// picked it as the densest driver-weekend in the whole 2023+ range.
+const DEMO_SESSION = '2024_Hungarian_Grand_Prix__LANNOR01'
 
 export default function App() {
   const [data, setData] = useState({ status: 'loading' })
   const [selectedId, setSelectedId] = useState(null)
   const [demo, setDemo] = useState(false)
+  // Blind Pit Wall. Hides every voice-derived panel, leaving exactly what a conventional
+  // timing screen shows. The product's thesis is that some moments worth attention are not
+  // visible in lap time; asserting that in a README is weak, and letting someone watch the
+  // session with the voice channel switched off is not.
+  const [blind, setBlind] = useState(false)
+  const [story, setStory] = useState(false)
+  // Which driver-weekend is on screen. The corpus holds several; the instrument shows one
+  // at a time, because a baseline is per-driver-per-session and mixing two of them would
+  // make every z-score meaningless.
+  const [sessionId, setSessionId] = useState(null)
 
   useEffect(() => {
     let cancelled = false
@@ -23,12 +42,20 @@ export default function App() {
       .then((result) => {
         if (cancelled) return
         setData({ status: 'ready', ...result })
-        // Open on the moment most worth listening to — rank 1 in the tower — rather
-        // than whichever clip happened to sort first. The product exists to route
-        // attention; landing on an arbitrary clip undercuts that on first paint.
-        const ranked = [...result.clips].sort(
-          (x, y) => Math.abs(y.fusion.arousal) - Math.abs(x.fusion.arousal)
-        )
+
+        // Open on the demo session when it is present, not on whichever fixture sorted
+        // first. Story Mode's beats are 2024 Hungarian clip ids, so landing anywhere else
+        // would hide the guided tour on first paint.
+        const keys = result.clips.map((c) => sessionKeyOf(c.identity))
+        const preferred = keys.find((k) => k === DEMO_SESSION) ?? keys[0] ?? null
+        setSessionId(preferred)
+
+        // Then the moment most worth listening to WITHIN that session — rank 1 in the
+        // tower. The product exists to route attention; landing on an arbitrary clip
+        // undercuts that.
+        const ranked = result.clips
+          .filter((c) => sessionKeyOf(c.identity) === preferred)
+          .sort((x, y) => Math.abs(y.fusion.arousal) - Math.abs(x.fusion.arousal))
         setSelectedId(ranked[0]?.identity?.clip_id ?? null)
       })
       .catch((error) => {
@@ -43,7 +70,37 @@ export default function App() {
     document.documentElement.dataset.demo = demo ? 'on' : 'off'
   }, [demo])
 
-  const clips = data.clips ?? []
+  // Every clip in the corpus, and the subset belonging to the session on screen. The
+  // panels below only ever see the subset: a per-driver baseline is meaningless across
+  // drivers, so showing Verstappen's clips under Norris's header would not merely look
+  // wrong, it would misrepresent every z-score on the page.
+  const allClips = data.clips ?? []
+  const clips = useMemo(
+    () => (sessionId ? allClips.filter((c) => sessionKeyOf(c.identity) === sessionId) : allClips),
+    [allClips, sessionId]
+  )
+
+  const sessionOptions = useMemo(() => {
+    const seen = new Map()
+    for (const clip of allClips) {
+      const key = sessionKeyOf(clip.identity)
+      if (!seen.has(key)) {
+        seen.set(key, {
+          key,
+          label: `${clip.identity.driver_acronym ?? clip.identity.driver_id} · ${clip.identity.grand_prix}`,
+          count: 0,
+        })
+      }
+      seen.get(key).count += 1
+    }
+    return [...seen.values()].sort((a, b) => b.count - a.count)
+  }, [allClips])
+
+  const session = useMemo(
+    () => (data.sessions ?? []).find((s) => s.key === sessionId)?.payload ?? null,
+    [data.sessions, sessionId]
+  )
+
   const selected = useMemo(
     () => clips.find((c) => c.identity.clip_id === selectedId) ?? clips[0] ?? null,
     [clips, selectedId]
@@ -52,7 +109,7 @@ export default function App() {
   // Summaries for the plots: prefer the session fixture, fall back to deriving them from
   // the clips so the scatter and tower still work when /session is unavailable.
   const summaries = useMemo(() => {
-    if (data.session?.clips?.length) return data.session.clips
+    if (session?.clips?.length) return session.clips
     return clips.map((c) => ({
       clip_id: c.identity.clip_id,
       message_timestamp_utc: c.identity.message_timestamp_utc,
@@ -61,15 +118,29 @@ export default function App() {
       arousal: c.fusion.arousal,
       valence: c.fusion.valence,
       confidence: c.fusion.confidence,
+      track_position: c.context?.track_position ?? null,
     }))
-  }, [data.session, clips])
+  }, [session, clips])
 
   const select = useCallback((id) => setSelectedId(id), [])
+
+  // Switching driver-weekend must move the selection with it. Leaving `selectedId`
+  // pointing into the previous session falls back to `clips[0]`, which silently shows a
+  // different clip than the tower highlights.
+  const chooseSession = useCallback((key) => {
+    setSessionId(key)
+    setStory(false)
+    setBlind(false)
+    const ranked = allClips
+      .filter((c) => sessionKeyOf(c.identity) === key)
+      .sort((x, y) => Math.abs(y.fusion.arousal) - Math.abs(x.fusion.arousal))
+    setSelectedId(ranked[0]?.identity?.clip_id ?? null)
+  }, [allClips])
 
   // Replay Mode (#11). It owns a clock and nothing else: every panel below keeps
   // rendering exactly what it already rendered, from a list that is now filtered to
   // "what had arrived by this instant".
-  const allLaps = data.session?.laps ?? []
+  const allLaps = session?.laps ?? []
   const replay = useReplay(allLaps, summaries, { onSelect: select })
   const visibleSummaries = replay.active ? replay.visibleClips : summaries
   const visibleLaps = replay.active ? replay.visibleLaps : allLaps
@@ -95,6 +166,10 @@ export default function App() {
       if (event.target.matches?.('input, textarea, select')) return
       if (event.key === 'd' && !event.metaKey && !event.ctrlKey) {
         setDemo((value) => !value)
+        return
+      }
+      if (event.key === 'b' && !event.metaKey && !event.ctrlKey) {
+        setBlind((value) => !value)
         return
       }
       // Space is the transport control everyone already knows. It only binds once
@@ -141,11 +216,26 @@ export default function App() {
         degradedFrom={data.degradedFrom}
         reason={data.reason}
         clipCount={clips.length}
+        sessions={sessionOptions}
+        sessionId={sessionId}
+        onChooseSession={chooseSession}
         demo={demo}
         onToggleDemo={() => setDemo((v) => !v)}
+        blind={blind}
+        onToggleBlind={() => setBlind((v) => !v)}
       />
 
       <main className="shell" style={{ '--q': quadrant.color }}>
+        <div className="span-12">
+          <StoryBar
+            clips={summaries}
+            onSelect={select}
+            active={story}
+            onEnter={() => { setStory(true); setBlind(false) }}
+            onExit={() => setStory(false)}
+          />
+        </div>
+
         <div className="span-12">
           <ReplayBar replay={replay} clips={summaries} />
         </div>
@@ -169,11 +259,17 @@ export default function App() {
               </p>
             </div>
           </div>
+        ) : blind ? (
+          <BlindPitWall
+            invisible={session?.invisible_to_pace}
+            onReveal={() => setBlind(false)}
+          />
         ) : (
         <>
         <div className="span-7">
           <Panel title="Radio" meta={`${clockUTC(identity.message_timestamp_utc)} · ${num(selected.meta?.waveform?.duration_s, 1, 's')} clip`} sweepKey={selectedId}>
-            <Waveform
+            <Playback
+              clipId={selectedId}
               waveform={selected.meta?.waveform}
               segments={selected.meta?.speaker_separation?.segments ?? []}
               separationRatio={selected.meta?.speaker_separation?.separation_ratio}
@@ -215,7 +311,15 @@ export default function App() {
           </Panel>
         </div>
 
-        <div className="span-5">
+        <div className="span-5 stack">
+          <Panel title="Where on track" meta={`${visibleSummaries.filter((c) => c.track_position).length} located`}>
+            <TrackMap
+              outline={session?.track_outline ?? []}
+              clips={visibleSummaries}
+              selectedId={selectedId}
+              onSelect={select}
+            />
+          </Panel>
           <Panel title="Arousal × Valence" meta={`n=${visibleSummaries.length}`}>
             <Scatter clips={visibleSummaries} selectedId={selectedId} onSelect={select} />
           </Panel>
@@ -227,19 +331,60 @@ export default function App() {
         <div className="span-12">
           <Panel
             title="Session"
-            meta={`${visibleLaps.length} laps · radio marked on the same axis`}
+            meta={blind
+              ? `${visibleLaps.length} laps · lap time only`
+              : `${visibleLaps.length} laps · radio marked on the same axis`}
           >
+            {/* The lap chart survives Blind mode because lap time is exactly what a pit wall
+                already has. Only the radio markers go — that is the whole demonstration. */}
             <LapChart
               laps={visibleLaps}
-              clips={visibleSummaries}
-              selectedId={selectedId}
+              clips={blind ? [] : visibleSummaries}
+              selectedId={blind ? null : selectedId}
               onSelect={select}
             />
-            <p className="caveat">
-              {data.session?.correlation?.caveat ??
-                'No correlation has been computed. Co-occurrence only — never causation.'}
-            </p>
+            {!blind && (
+              <p className="caveat">
+                {session?.correlation?.caveat ??
+                  'No correlation has been computed. Co-occurrence only — never causation.'}
+              </p>
+            )}
           </Panel>
+        </div>
+
+        {/* Both of these read voice labels, so both belong behind the Blind Pit Wall.
+            Leaving a strip coloured by quadrant on screen while claiming the voice channel
+            is switched off would give the whole demonstration away. */}
+        {!blind && (
+        <div className="span-12">
+          <Panel title="Every driver in this race" meta="routing attention between people, not moments">
+            <Garage
+              clips={allClips}
+              activeKey={sessionId}
+              onChoose={chooseSession}
+              sessionKeyOf={sessionKeyOf}
+            />
+          </Panel>
+        </div>
+        )}
+
+        {/* Reads the WHOLE corpus, not the selected session: the comparison only exists
+            across drivers, so it is deliberately outside the session filter. */}
+        {!blind && allClips.length > clips.length && (
+          <div className="span-12">
+            <Panel title="Same voice, different normal" meta="differentiator #2, shown not claimed">
+              <SameVoice clips={allClips} />
+            </Panel>
+          </div>
+        )}
+
+        <div className="span-12">
+          <Brief
+            identity={identity}
+            clips={summaries}
+            session={session}
+            clipsById={Object.fromEntries(clips.map((c) => [c.identity.clip_id, c]))}
+          />
         </div>
 
         <Attribution />
@@ -248,7 +393,59 @@ export default function App() {
   )
 }
 
-function SessionBar({ identity, source, degradedFrom, reason, clipCount, demo, onToggleDemo }) {
+function BlindPitWall({ invisible, onReveal }) {
+  const total = invisible?.total_alerts
+  const hidden = (invisible?.invisible ?? 0) + (invisible?.no_pace_data ?? 0)
+
+  return (
+    <div className="span-12 panel blind">
+      <div className="panel__head">
+        <span className="panel__title">Blind pit wall</span>
+        <span className="panel__meta muted">voice channel off · lap time only</span>
+      </div>
+      <div className="panel__body stack">
+        <p className="blind__lead">
+          This is the session as a conventional pit wall sees it: lap time, tyre, position,
+          gaps, flags. Every voice-derived panel is switched off.
+        </p>
+
+        {invisible ? (
+          <>
+            <p className="blind__stat num">
+              <b>{hidden}</b> of <b>{total}</b>
+              <span className="blind__stat-label"> flagged moments are not visible here</span>
+            </p>
+            <p className="muted">{invisible.note}</p>
+            {invisible.laps?.length > 0 && (
+              <ul className="blind__laps">
+                {invisible.laps.map((lap) => (
+                  <li key={`${lap.lap_number}-${lap.kind}`}>
+                    <span className="num">Lap {lap.lap_number}</span> — {lap.kind.replace(/_/g, ' ').toLowerCase()},{' '}
+                    {lap.pace_residual_s == null
+                      ? 'no comparable lap time at all'
+                      : `${lap.pace_residual_s > 0 ? '+' : ''}${lap.pace_residual_s}s vs the tyre model`}
+                  </li>
+                ))}
+              </ul>
+            )}
+          </>
+        ) : (
+          <p className="muted">
+            No session fixture is loaded, so the comparison cannot be computed. It is derived
+            from tyre-age-adjusted pace residuals, not from anything the interface decides.
+          </p>
+        )}
+
+        <button type="button" className="blind__reveal" onClick={onReveal}>
+          Turn the voice channel back on <kbd>B</kbd>
+        </button>
+      </div>
+    </div>
+  )
+}
+
+function SessionBar({ identity, source, degradedFrom, reason, clipCount, demo, onToggleDemo,
+                     blind, onToggleBlind, sessions = [], sessionId, onChooseSession }) {
   return (
     <header className="sessionbar">
       <div className="sessionbar__id">
@@ -265,6 +462,19 @@ function SessionBar({ identity, source, degradedFrom, reason, clipCount, demo, o
         <span className="muted">
           {identity.session_date} · {clipCount} driver clips scored
         </span>
+        {sessions.length > 1 && (
+          <label className="sessionpick">
+            <span className="sr-only">Driver-weekend</span>
+            {/* A native select on purpose. The product register's rule is earned
+                familiarity — a custom dropdown here would be a reinvented affordance for
+                a standard task, and this one has to work on a projector. */}
+            <select value={sessionId ?? ''} onChange={(e) => onChooseSession(e.target.value)}>
+              {sessions.map((s) => (
+                <option key={s.key} value={s.key}>{s.label} ({s.count})</option>
+              ))}
+            </select>
+          </label>
+        )}
       </div>
 
       <div className="sessionbar__right">
@@ -272,6 +482,10 @@ function SessionBar({ identity, source, degradedFrom, reason, clipCount, demo, o
           <i className="srcpill__dot" />
           {source === SOURCE.LIVE ? 'Live API' : 'Bundled fixtures'}
         </span>
+        <button type="button" className={`demobtn${blind ? ' is-on' : ''}`}
+                onClick={onToggleBlind} aria-pressed={blind}>
+          Blind <kbd>B</kbd>
+        </button>
         <button type="button" className={`demobtn${demo ? ' is-on' : ''}`}
                 onClick={onToggleDemo} aria-pressed={demo}>
           Demo mode <kbd>D</kbd>

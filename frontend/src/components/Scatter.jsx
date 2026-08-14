@@ -58,6 +58,20 @@ export default function Scatter({ clips = [], selectedId, onSelect }) {
           const quadrant = QUADRANT[clip.label] ?? QUADRANT.UNCERTAIN
           return (
             <g key={clip.clip_id}>
+              {/* Uncertainty on the arousal axis only. Valence is not z-scored against a
+                  resampled baseline (Fix 2), so it has no interval of this kind and
+                  drawing one would invent symmetry the model does not have. */}
+              {clip.arousal_ci && (
+                <line
+                  x1={toX(clip.valence)} x2={toX(clip.valence)}
+                  y1={toY(clip.arousal_ci.high)} y2={toY(clip.arousal_ci.low)}
+                  stroke={quadrant.color}
+                  strokeOpacity={selected ? 0.85 : 0.3}
+                  strokeWidth={selected ? 2 : 1.25}
+                  strokeLinecap="round"
+                  className="scatter__ci"
+                />
+              )}
               <circle
                 cx={toX(clip.valence)}
                 cy={toY(clip.arousal)}

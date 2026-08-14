@@ -93,7 +93,8 @@ def fetch_car_data_aggregates(
     window_start = lap_starts[0]
     session_end = lap_starts[-1] + dt.timedelta(minutes=5)
     buckets: dict[int, dict[str, list]] = {
-        n: {"brake": [], "throttle": [], "speed": [], "rpm": [], "gear": []} for n in lap_numbers
+        n: {"brake": [], "throttle": [], "speed": [], "rpm": [], "gear": [], "drs": []}
+        for n in lap_numbers
     }
 
     windows = 0
@@ -122,6 +123,7 @@ def fetch_car_data_aggregates(
             bucket["speed"].append(row.get("speed"))
             bucket["rpm"].append(row.get("rpm"))
             bucket["gear"].append(row.get("n_gear"))
+            bucket["drs"].append(row.get("drs"))
         window_start = window_end
 
     print(f"    car_data: {windows} windows fetched")
@@ -153,8 +155,22 @@ def fetch_car_data_aggregates(
                 reversals += 1
             direction = new_direction
 
+        # DRS, per OpenF1's documented encoding: 0 and 1 are off, 8 is "detected, eligible
+        # once in the activation zone", and 10/12/14 are on. 2, 3 and 9 are undocumented and
+        # are counted as neither rather than guessed at.
+        #
+        # This is a BATTLE proxy from the car, not from the microphone. DRS only arms when
+        # the driver is within a second of the car ahead at the detection point, so it says
+        # "there was someone to chase" using a channel the audio pipeline never sees — the
+        # same independence argument that makes brake_variance worth having.
+        drs = [d for d in bucket["drs"] if isinstance(d, (int, float))]
+        drs_open = sum(1 for d in drs if d in (10, 12, 14))
+        drs_eligible = sum(1 for d in drs if d == 8)
+
         aggregates[lap_number] = {
             "samples": len(brake),
+            "drs_open_fraction": round(drs_open / len(drs), 4) if drs else None,
+            "drs_eligible": bool(drs_eligible) if drs else None,
             "brake_variance": safe_std(brake),
             "throttle_variance": safe_std(throttle),
             "brake_applications": applications if brake else None,
@@ -182,14 +198,19 @@ def build(race_id: str, driver_id: str) -> None:
 
     print("  fetching context endpoints...")
     laps_raw = vj.openf1("laps", session_key=session_key, driver_number=driver_number)
-    stints = vj.openf1("stints", session_key=session_key, driver_number=driver_number)
-    pits = vj.openf1("pit", session_key=session_key, driver_number=driver_number)
-    weather = vj.openf1("weather", session_key=session_key)
-    intervals = vj.openf1("intervals", session_key=session_key, driver_number=driver_number)
-    positions = vj.openf1("position", session_key=session_key, driver_number=driver_number)
-    race_control = vj.openf1("race_control", session_key=session_key)
-    drivers = vj.openf1("drivers", session_key=session_key, driver_number=driver_number)
-    meetings = vj.openf1("meetings", meeting_key=meeting_key)
+    stints = vj.openf1("stints", optional=True, session_key=session_key, driver_number=driver_number)
+    pits = vj.openf1("pit", optional=True, session_key=session_key, driver_number=driver_number)
+    weather = vj.openf1("weather", optional=True, session_key=session_key)
+    intervals = vj.openf1("intervals", optional=True, session_key=session_key, driver_number=driver_number)
+    positions = vj.openf1("position", optional=True, session_key=session_key, driver_number=driver_number)
+    race_control = vj.openf1("race_control", optional=True, session_key=session_key)
+    drivers = vj.openf1("drivers", optional=True, session_key=session_key, driver_number=driver_number)
+    meetings = vj.openf1("meetings", optional=True, meeting_key=meeting_key)
+    # Session-wide, then filtered to this driver — one request instead of two, and the
+    # rows are small. An overtake is a POSITION CHANGE ON TRACK, which is a different
+    # event from the interval gap we already carry: `gap_ahead` says someone is close,
+    # this says something actually happened.
+    overtakes = vj.openf1("overtakes", optional=True, session_key=session_key)
 
     laps = [l for l in laps_raw if l.get("date_start")]
     laps.sort(key=lambda x: x["date_start"])
@@ -227,6 +248,72 @@ def build(race_id: str, driver_id: str) -> None:
     print("  fetching car telemetry in windows...")
     car = fetch_car_data_aggregates(session_key, driver_number, lap_starts, lap_numbers)
 
+    # --- overtakes involving this driver -------------------------------------
+    #
+    # Independent of the microphone in the same way brake variance is: it comes from
+    # timing, not from audio, so "the radio fired 8s after he was passed" is corroboration
+    # rather than a restatement of the voice signal.
+    mine = [
+        o for o in overtakes
+        if driver_number in (o.get("overtaking_driver_number"), o.get("overtaken_driver_number"))
+    ]
+    overtakes_t = timed(mine)
+    print(f"  overtakes involving #{driver_number}: {len(mine)}")
+
+    def overtake_near(when: dt.datetime, window_s: float = 45.0) -> dict | None:
+        """Closest on-track position change within `window_s` of a radio call.
+
+        Signed: negative means the overtake happened BEFORE the radio, which is the
+        interesting direction — it makes the pass a candidate cause of the call rather
+        than a consequence of it.
+        """
+        best = None
+        for at, row in overtakes_t:
+            delta = (when - at).total_seconds()
+            if abs(delta) <= window_s and (best is None or abs(delta) < abs(best[0])):
+                best = (delta, row)
+        if best is None:
+            return None
+        delta, row = best
+        made = row.get("overtaking_driver_number") == driver_number
+        return {
+            "seconds_after_radio": round(-delta, 1),
+            "direction": "made" if made else "lost",
+            "other_driver_number": (
+                row.get("overtaken_driver_number") if made else row.get("overtaking_driver_number")
+            ),
+            "position": row.get("position"),
+        }
+
+    # --- track position at the moment of each radio call ----------------------
+    #
+    # A short window per clip rather than the whole session: location runs at ~4 Hz, so a
+    # race is ~20k rows and ~3 MB of cache per driver, and the repo commits its cache.
+    # Twelve seconds around each call is a few KB, and pooling those windows also draws
+    # the circuit outline — so the map costs no extra requests beyond the positions.
+    def location_window(when: dt.datetime) -> list[dict]:
+        return vj.openf1(
+            "location", optional=True,
+            session_key=session_key, driver_number=driver_number,
+            **{
+                "date>": (when - dt.timedelta(seconds=6)).strftime("%Y-%m-%dT%H:%M:%S"),
+                "date<": (when + dt.timedelta(seconds=6)).strftime("%Y-%m-%dT%H:%M:%S"),
+            },
+        )
+
+    def nearest_xy(rows: list[dict], when: dt.datetime) -> dict | None:
+        best = None
+        for row in rows:
+            if row.get("x") is None or not row.get("date"):
+                continue
+            # OpenF1 pads the track with (0,0) rows when the car is not being tracked.
+            if row["x"] == 0 and row["y"] == 0:
+                continue
+            delta = abs((vj.parse_utc(row["date"]) - when).total_seconds())
+            if best is None or delta < best[0]:
+                best = (delta, row)
+        return {"x": best[1]["x"], "y": best[1]["y"]} if best else None
+
     # --- per-lap rows ---------------------------------------------------------
     lap_rows = []
     for lap in laps:
@@ -248,6 +335,13 @@ def build(race_id: str, driver_id: str) -> None:
                     lap.get("duration_sector_2"),
                     lap.get("duration_sector_3"),
                 ],
+                # Speed traps, straight from the laps payload and previously unused. i1/i2
+                # are the two intermediate points, st is the speed trap proper. Against a
+                # driver's own distribution these read as tow and traffic: a lap that is
+                # unusually slow at the trap on the same tyre is a lap spent behind someone.
+                "i1_speed": lap.get("i1_speed"),
+                "i2_speed": lap.get("i2_speed"),
+                "st_speed": lap.get("st_speed"),
                 "is_pit_out_lap": bool(lap.get("is_pit_out_lap")),
                 "pit_duration": (pit_by_lap.get(n) or {}).get("pit_duration"),
                 "compound": (stint or {}).get("compound"),
@@ -306,7 +400,47 @@ def build(race_id: str, driver_id: str) -> None:
 
     lap_by_number = {r["lap_number"]: r for r in lap_rows}
 
+    # --- race control near each clip -----------------------------------------
+    #
+    # Already cached, previously only counted per lap (race_control_count), which loses the
+    # thing that matters: a lap is 84 seconds and a radio call is a moment inside it. Pairing
+    # a clip with the message nearest in TIME answers "why now" instead of "why this lap".
+    #
+    # This is external corroboration, not a model output. When a driver's arousal spikes 8
+    # seconds after race control logged an incident, the incident is evidence from a source
+    # that has never heard the audio. When there is nothing nearby, the field is null and the
+    # UI must say nothing rather than reach for the lap-level count.
+    RC_PROXIMITY_S = 30.0
+    rc_timed = sorted(
+        ((vj.parse_utc(m["date"]), m) for m in race_control if m.get("date")),
+        key=lambda pair: pair[0],
+    )
+
+    def race_control_near(when):
+        best, best_gap = None, None
+        for stamp, message in rc_timed:
+            gap = (stamp - when).total_seconds()
+            if abs(gap) > RC_PROXIMITY_S:
+                continue
+            if best_gap is None or abs(gap) < abs(best_gap):
+                best, best_gap = message, gap
+        if best is None:
+            return None
+        return {
+            # Signed on purpose: negative means race control logged it BEFORE the driver
+            # spoke, which is the ordering that makes the message a plausible trigger.
+            # Positive means the driver spoke first, which is a different story entirely.
+            "offset_s": round(best_gap, 1),
+            "category": best.get("category"),
+            "flag": best.get("flag"),
+            "scope": best.get("scope"),
+            "sector": best.get("sector"),
+            "message": best.get("message"),
+        }
+
     # --- per-clip rows -------------------------------------------------------
+    print(f"  fetching track position for {len(clips)} clips...")
+    outline: list[list[float]] = []
     clip_rows = []
     for clip in clips:
         i = bisect.bisect_right(lap_starts, clip["ts"]) - 1
@@ -314,6 +448,17 @@ def build(race_id: str, driver_id: str) -> None:
         lap_number = lap_numbers[i] if in_session else None
         edge = abs((clip["ts"] - lap_starts[i]).total_seconds()) if in_session else None
         text = clip["transcription"] or ""
+
+        # Only for clips inside the timed session: a grid or post-race call has no
+        # meaningful position on the racing line.
+        track_position = None
+        if in_session:
+            rows = location_window(clip["ts"])
+            track_position = nearest_xy(rows, clip["ts"])
+            outline.extend(
+                [r["x"], r["y"]] for r in rows
+                if r.get("x") is not None and not (r["x"] == 0 and r["y"] == 0)
+            )
 
         clip_rows.append(
             {
@@ -329,6 +474,9 @@ def build(race_id: str, driver_id: str) -> None:
                 "transcription_chars": len(text),
                 # C14: multi-speaker compilations corrupt SER and the personal baseline.
                 "is_compilation": len(text) > 400,
+                "race_control_nearby": race_control_near(clip["ts"]),
+                "overtake_nearby": overtake_near(clip["ts"]),
+                "track_position": track_position,
                 "context": lap_by_number.get(lap_number) if lap_number else None,
             }
         )
@@ -348,6 +496,11 @@ def build(race_id: str, driver_id: str) -> None:
         "team_name": (drivers[0].get("team_name") if drivers else None),
         "headshot_url": (drivers[0].get("headshot_url") if drivers else None),
         "source": "OpenF1 api.openf1.org/v1 (unofficial, not F1-affiliated)",
+        # Circuit outline, pooled from the same position windows the clips already needed
+        # — so the map costs no requests of its own. Rounded to whole units (the data is
+        # in tenths of a metre) and deduplicated, which takes ~10k points to ~1.5k without
+        # any visible change at map scale.
+        "track_outline": sorted({(round(x), round(y)) for x, y in outline}),
     }
 
     lap_path = OUT_DIR / f"lap_context__{race_id}__{driver_id}.json"

@@ -98,7 +98,12 @@
         "z": 0.655,
         "signed_contribution": 0.0873
       }
-    ]
+    ],
+    "arousal_ci": {
+      "low": 0.6454,
+      "high": 1.6488,
+      "draws": 1000
+    }
   },
   "context": {
     "lap_duration": 89.812,
@@ -114,7 +119,16 @@
     "tyre_age": 0,
     "stint_number": 1,
     "active_flag": "GREEN",
-    "race_control_nearby": [],
+    "race_control_nearby": [
+      {
+        "offset_s": 17.6,
+        "category": "Drs",
+        "flag": null,
+        "scope": null,
+        "sector": null,
+        "message": "DRS ENABLED"
+      }
+    ],
     "track_temp": 45.5,
     "air_temp": 28.9,
     "rainfall": false,
@@ -123,14 +137,25 @@
     "gap_behind": null,
     "under_pressure": true,
     "brake_variance": 43.0451,
-    "throttle_variance": 43.0221
+    "throttle_variance": 43.0221,
+    "overtake_nearby": {
+      "seconds_after_radio": -41.9,
+      "direction": "made",
+      "other_driver_number": 44,
+      "position": 3
+    },
+    "track_position": {
+      "x": 1687,
+      "y": -272
+    }
   },
   "flags": {
     "whisper_hallucination_suspected": false,
     "low_snr": true,
     "baseline_unstable": true,
     "insufficient_speech": false,
-    "confounded": false
+    "confounded": false,
+    "speaker_suspect": true
   },
   "meta": {
     "schema_version": "1.0.0",
@@ -143,7 +168,7 @@
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-12T17:20:49+00:00",
+    "computed_at": "2026-08-13T23:29:12+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 1.96,

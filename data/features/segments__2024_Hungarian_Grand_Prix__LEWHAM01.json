@@ -1,0 +1,840 @@
+{
+  "race_id": "2024_Hungarian_Grand_Prix",
+  "driver_id": "LEWHAM01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 923.2,
+    "driver": 1731.4
+  },
+  "decision_boundary_hz": 1327.3,
+  "separation_ratio": 3.826,
+  "segments_pooled": 44,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_LEWHAM01_44_20240721_142058",
+      "lap_number": null,
+      "transcription": "Just noting, track looks very dirty, round turns 2-3.",
+      "segments": [
+        {
+          "start": 1.232,
+          "end": 1.952,
+          "hnr": 4.144,
+          "centroid": 1394.0,
+          "channel": "driver",
+          "duration_s": 0.72
+        },
+        {
+          "start": 4.099,
+          "end": 4.485,
+          "hnr": 0.387,
+          "centroid": 1572.0,
+          "channel": "driver",
+          "duration_s": 0.386
+        }
+      ],
+      "driver_speech_s": 1.106,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.106,
+        "voiced_s": 1.0,
+        "f0_mean": 108.725,
+        "f0_std": 6.5934,
+        "f0_range": 20.5412,
+        "voiced_fraction": 0.3647,
+        "rms_mean": 0.0976,
+        "intensity_mean": 71.0542,
+        "intensity_std": 6.1728,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.7039,
+        "shimmer": 20.464,
+        "hnr": 2.6215,
+        "word_count": 9,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.66,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_LEWHAM01_44_20240721_152756",
+      "lap_number": 18,
+      "transcription": "Plenty of back off or what? No, it's just the crashes at times. The chassis defaults. What are you doing?",
+      "segments": [
+        {
+          "start": 0.975,
+          "end": 4.988,
+          "hnr": 2.501,
+          "centroid": 1104.4,
+          "channel": "engineer",
+          "duration_s": 4.013
+        },
+        {
+          "start": 5.801,
+          "end": 7.361,
+          "hnr": 1.792,
+          "centroid": 1440.2,
+          "channel": "driver",
+          "duration_s": 1.56
+        }
+      ],
+      "driver_speech_s": 1.56,
+      "engineer_speech_s": 4.013,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.56,
+        "voiced_s": 1.467,
+        "f0_mean": 163.1272,
+        "f0_std": 15.7236,
+        "f0_range": 52.8886,
+        "voiced_fraction": 0.3223,
+        "rms_mean": 0.1466,
+        "intensity_mean": 75.3951,
+        "intensity_std": 4.9428,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.485,
+        "shimmer": 7.7475,
+        "hnr": 1.797,
+        "word_count": 6,
+        "insufficient_speech": true,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 4.013,
+        "voiced_s": 3.907,
+        "f0_mean": 110.0096,
+        "f0_std": 36.0167,
+        "f0_range": 101.0708,
+        "voiced_fraction": 0.4465,
+        "rms_mean": 0.0939,
+        "intensity_mean": 69.6373,
+        "intensity_std": 6.0466,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 0.9957,
+        "shimmer": 15.6685,
+        "hnr": 2.501,
+        "word_count": 14,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_LEWHAM01_44_20240721_152854",
+      "lap_number": 19,
+      "transcription": "So, Vesap has stayed out, so it's three seconds safe to him. Just keep inching that gap out.",
+      "segments": [
+        {
+          "start": 0.977,
+          "end": 4.257,
+          "hnr": 2.33,
+          "centroid": 1930.833,
+          "channel": "driver",
+          "duration_s": 3.28
+        },
+        {
+          "start": 4.564,
+          "end": 6.071,
+          "hnr": 1.149,
+          "centroid": 1764.9,
+          "channel": "driver",
+          "duration_s": 1.507
+        }
+      ],
+      "driver_speech_s": 4.787,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 4.787,
+        "voiced_s": 4.547,
+        "f0_mean": 128.2122,
+        "f0_std": 26.9182,
+        "f0_range": 86.6719,
+        "voiced_fraction": 0.2586,
+        "rms_mean": 0.0815,
+        "intensity_mean": 68.4727,
+        "intensity_std": 6.789,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.4745,
+        "shimmer": 14.264,
+        "hnr": 2.3666,
+        "word_count": 18,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.0603,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_LEWHAM01_44_20240721_153108",
+      "lap_number": 20,
+      "transcription": "It is signed the Casa Descriptions.",
+      "segments": [
+        {
+          "start": 3.043,
+          "end": 5.043,
+          "hnr": 0.499,
+          "centroid": 1251.9,
+          "channel": "engineer",
+          "duration_s": 2.0
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.0,
+        "voiced_s": 1.907,
+        "f0_mean": 155.3283,
+        "f0_std": 15.4465,
+        "f0_range": 23.2252,
+        "voiced_fraction": 0.3312,
+        "rms_mean": 0.2233,
+        "intensity_mean": 78.3316,
+        "intensity_std": 5.221,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.9522,
+        "shimmer": 8.3401,
+        "hnr": 0.2591,
+        "word_count": 6,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_LEWHAM01_44_20240721_154157",
+      "lap_number": 28,
+      "transcription": "Where am I losing?",
+      "segments": [
+        {
+          "start": 1.08,
+          "end": 1.853,
+          "hnr": 5.353,
+          "centroid": 901.9,
+          "channel": "engineer",
+          "duration_s": 0.773
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.773,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_LEWHAM01_44_20240721_154159",
+      "lap_number": 28,
+      "transcription": "So second half of the lap, mainly the final sector.",
+      "segments": [
+        {
+          "start": 1.204,
+          "end": 2.337,
+          "hnr": 2.815,
+          "centroid": 1612.4,
+          "channel": "driver",
+          "duration_s": 1.133
+        },
+        {
+          "start": 3.457,
+          "end": 4.897,
+          "hnr": 3.717,
+          "centroid": 1644.2,
+          "channel": "driver",
+          "duration_s": 1.44
+        }
+      ],
+      "driver_speech_s": 2.573,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.573,
+        "voiced_s": 2.467,
+        "f0_mean": 119.6717,
+        "f0_std": 18.4824,
+        "f0_range": 51.9885,
+        "voiced_fraction": 0.302,
+        "rms_mean": 0.1071,
+        "intensity_mean": 70.5798,
+        "intensity_std": 6.955,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9363,
+        "shimmer": 11.4341,
+        "hnr": 3.2862,
+        "word_count": 10,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3033,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_LEWHAM01_44_20240721_154344",
+      "lap_number": 30,
+      "transcription": "And this could do with another 50 meters lift and coast to help surface temps.",
+      "segments": [
+        {
+          "start": 2.041,
+          "end": 3.655,
+          "hnr": 3.809,
+          "centroid": 1185.2,
+          "channel": "engineer",
+          "duration_s": 1.614
+        },
+        {
+          "start": 3.708,
+          "end": 4.748,
+          "hnr": 2.027,
+          "centroid": 1674.5,
+          "channel": "driver",
+          "duration_s": 1.04
+        }
+      ],
+      "driver_speech_s": 1.04,
+      "engineer_speech_s": 1.614,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.04,
+        "voiced_s": 0.947,
+        "f0_mean": 125.6946,
+        "f0_std": 21.8333,
+        "f0_range": 40.2493,
+        "voiced_fraction": 0.25,
+        "rms_mean": 0.0946,
+        "intensity_mean": 71.0977,
+        "intensity_std": 5.758,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 4.0314,
+        "shimmer": 15.916,
+        "hnr": 2.0271,
+        "word_count": 6,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 1.614,
+        "voiced_s": 1.52,
+        "f0_mean": 117.5206,
+        "f0_std": 19.4924,
+        "f0_range": 37.0639,
+        "voiced_fraction": 0.5079,
+        "rms_mean": 0.0982,
+        "intensity_mean": 71.1069,
+        "intensity_std": 5.6197,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.4115,
+        "shimmer": 13.6823,
+        "hnr": 3.5141,
+        "word_count": 9,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_LEWHAM01_44_20240721_155406",
+      "lap_number": 37,
+      "transcription": "How slow are we compared to others? Are we in trouble?",
+      "segments": [
+        {
+          "start": 1.148,
+          "end": 3.748,
+          "hnr": 1.983,
+          "centroid": 1118.2,
+          "channel": "engineer",
+          "duration_s": 2.6
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.6,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.6,
+        "voiced_s": 2.507,
+        "f0_mean": 152.6011,
+        "f0_std": 32.501,
+        "f0_range": 91.7132,
+        "voiced_fraction": 0.4927,
+        "rms_mean": 0.2176,
+        "intensity_mean": 78.6055,
+        "intensity_std": 4.8756,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.296,
+        "shimmer": 10.3579,
+        "hnr": 1.9972,
+        "word_count": 11,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_LEWHAM01_44_20240721_155824",
+      "lap_number": 40,
+      "transcription": "A long way to go, it's not that tired.",
+      "segments": [
+        {
+          "start": 3.308,
+          "end": 5.228,
+          "hnr": 4.129,
+          "centroid": 848.5,
+          "channel": "engineer",
+          "duration_s": 1.92
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.92,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.92,
+        "voiced_s": 1.813,
+        "f0_mean": 173.5715,
+        "f0_std": 31.6957,
+        "f0_range": 64.5968,
+        "voiced_fraction": 0.6267,
+        "rms_mean": 0.2451,
+        "intensity_mean": 79.8356,
+        "intensity_std": 5.1202,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8991,
+        "shimmer": 9.4087,
+        "hnr": 4.1446,
+        "word_count": 9,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_LEWHAM01_44_20240721_160417",
+      "lap_number": 44,
+      "transcription": "Everyone's still going on that tyre. You're going to be in trouble at the end of the race now.",
+      "segments": [
+        {
+          "start": 1.005,
+          "end": 2.619,
+          "hnr": 5.561,
+          "centroid": 908.2,
+          "channel": "engineer",
+          "duration_s": 1.614
+        },
+        {
+          "start": 2.885,
+          "end": 3.325,
+          "hnr": 6.529,
+          "centroid": 1021.6,
+          "channel": "engineer",
+          "duration_s": 0.44
+        },
+        {
+          "start": 3.712,
+          "end": 5.272,
+          "hnr": 4.79,
+          "centroid": 925.6,
+          "channel": "engineer",
+          "duration_s": 1.56
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.614,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.614,
+        "voiced_s": 3.4,
+        "f0_mean": 136.4201,
+        "f0_std": 27.2548,
+        "f0_range": 94.3364,
+        "voiced_fraction": 0.5385,
+        "rms_mean": 0.1069,
+        "intensity_mean": 69.5853,
+        "intensity_std": 7.2133,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5989,
+        "shimmer": 11.2254,
+        "hnr": 5.601,
+        "word_count": 19,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.153,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_LEWHAM01_44_20240721_160940",
+      "lap_number": 48,
+      "transcription": "Please stop too short, that first send me. Okay, copy.",
+      "segments": [
+        {
+          "start": 4.148,
+          "end": 4.561,
+          "hnr": 5.228,
+          "centroid": 828.5,
+          "channel": "engineer",
+          "duration_s": 0.413
+        },
+        {
+          "start": 4.601,
+          "end": 6.495,
+          "hnr": 4.564,
+          "centroid": 1821.5,
+          "channel": "driver",
+          "duration_s": 1.894
+        }
+      ],
+      "driver_speech_s": 1.894,
+      "engineer_speech_s": 0.413,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.894,
+        "voiced_s": 1.8,
+        "f0_mean": 117.4204,
+        "f0_std": 28.5686,
+        "f0_range": 66.0781,
+        "voiced_fraction": 0.6689,
+        "rms_mean": 0.0826,
+        "intensity_mean": 67.834,
+        "intensity_std": 6.2891,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 0.8779,
+        "shimmer": 12.6493,
+        "hnr": 4.601,
+        "word_count": 8,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_LEWHAM01_44_20240721_161636",
+      "lap_number": 53,
+      "transcription": "Can you update your tyre switch for safety car? Yeah, this tyre is crap, sir. I'll change it. These guys are catching up their knees.",
+      "segments": [
+        {
+          "start": 1.445,
+          "end": 2.085,
+          "hnr": 4.193,
+          "centroid": 1234.0,
+          "channel": "engineer",
+          "duration_s": 0.64
+        },
+        {
+          "start": 2.099,
+          "end": 3.259,
+          "hnr": 3.952,
+          "centroid": 1816.0,
+          "channel": "driver",
+          "duration_s": 1.16
+        },
+        {
+          "start": 3.792,
+          "end": 10.059,
+          "hnr": 0.811,
+          "centroid": 1307.6,
+          "channel": "engineer",
+          "duration_s": 6.267
+        }
+      ],
+      "driver_speech_s": 1.16,
+      "engineer_speech_s": 6.907,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.16,
+        "voiced_s": 1.053,
+        "f0_mean": 115.3373,
+        "f0_std": 12.847,
+        "f0_range": 41.5516,
+        "voiced_fraction": 0.3371,
+        "rms_mean": 0.0985,
+        "intensity_mean": 71.899,
+        "intensity_std": 5.3454,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.948,
+        "shimmer": 12.2765,
+        "hnr": 3.0956,
+        "word_count": 4,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 6.907,
+        "voiced_s": 6.813,
+        "f0_mean": 125.721,
+        "f0_std": 29.6129,
+        "f0_range": 83.2628,
+        "voiced_fraction": 0.3352,
+        "rms_mean": 0.1551,
+        "intensity_mean": 75.2955,
+        "intensity_std": 4.8825,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.9256,
+        "shimmer": 10.8497,
+        "hnr": 1.0711,
+        "word_count": 21,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": 0.1982,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_LEWHAM01_44_20240721_163155",
+      "lap_number": 64,
+      "transcription": "Move the steering, mate. Copy, mate. So that was for Stappen. He arrived out of control into that one.",
+      "segments": [
+        {
+          "start": 1.443,
+          "end": 4.203,
+          "hnr": 0.569,
+          "centroid": 1100.4,
+          "channel": "engineer",
+          "duration_s": 2.76
+        },
+        {
+          "start": 4.789,
+          "end": 5.789,
+          "hnr": 3.079,
+          "centroid": 1638.3,
+          "channel": "driver",
+          "duration_s": 1.0
+        },
+        {
+          "start": 6.096,
+          "end": 6.483,
+          "hnr": 9.013,
+          "centroid": 698.3,
+          "channel": "engineer",
+          "duration_s": 0.387
+        }
+      ],
+      "driver_speech_s": 1.0,
+      "engineer_speech_s": 3.147,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.0,
+        "voiced_s": 0.907,
+        "f0_mean": 122.7775,
+        "f0_std": 30.8119,
+        "f0_range": 88.2751,
+        "voiced_fraction": 0.3684,
+        "rms_mean": 0.1206,
+        "intensity_mean": 73.9294,
+        "intensity_std": 4.9227,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.1828,
+        "shimmer": 17.8353,
+        "hnr": 3.0265,
+        "word_count": 5,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 3.147,
+        "voiced_s": 3.053,
+        "f0_mean": 129.614,
+        "f0_std": 28.2148,
+        "f0_range": 75.0642,
+        "voiced_fraction": 0.4355,
+        "rms_mean": 0.1591,
+        "intensity_mean": 76.308,
+        "intensity_std": 4.107,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.376,
+        "shimmer": 9.951,
+        "hnr": 1.4601,
+        "word_count": 14,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": 0.3756,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_LEWHAM01_44_20240721_164548",
+      "lap_number": 70,
+      "transcription": "200 times you've been up on that podium. Amazing. Thanks, Bono. I couldn't have done it without you guys. I'm so proud of all of you and grateful to all of you, both here back at the factory, for all the hard work. Really grateful to have done this with you. Great job today.",
+      "segments": [
+        {
+          "start": 1.736,
+          "end": 2.123,
+          "hnr": 4.79,
+          "centroid": 1097.1,
+          "channel": "engineer",
+          "duration_s": 0.387
+        },
+        {
+          "start": 2.163,
+          "end": 2.549,
+          "hnr": 5.507,
+          "centroid": 1672.3,
+          "channel": "driver",
+          "duration_s": 0.386
+        },
+        {
+          "start": 5.416,
+          "end": 6.376,
+          "hnr": 10.453,
+          "centroid": 725.55,
+          "channel": "engineer",
+          "duration_s": 0.96
+        },
+        {
+          "start": 7.349,
+          "end": 7.909,
+          "hnr": 10.734,
+          "centroid": 709.9,
+          "channel": "engineer",
+          "duration_s": 0.56
+        },
+        {
+          "start": 8.043,
+          "end": 8.403,
+          "hnr": 10.95,
+          "centroid": 2043.4,
+          "channel": "driver",
+          "duration_s": 0.36
+        },
+        {
+          "start": 10.576,
+          "end": 11.056,
+          "hnr": 11.162,
+          "centroid": 508.0,
+          "channel": "engineer",
+          "duration_s": 0.48
+        },
+        {
+          "start": 12.496,
+          "end": 13.016,
+          "hnr": 11.459,
+          "centroid": 555.5,
+          "channel": "engineer",
+          "duration_s": 0.52
+        },
+        {
+          "start": 13.603,
+          "end": 14.949,
+          "hnr": 10.811,
+          "centroid": 872.1,
+          "channel": "engineer",
+          "duration_s": 1.346
+        },
+        {
+          "start": 15.976,
+          "end": 16.803,
+          "hnr": 10.805,
+          "centroid": 607.4,
+          "channel": "engineer",
+          "duration_s": 0.827
+        },
+        {
+          "start": 17.883,
+          "end": 18.296,
+          "hnr": 9.564,
+          "centroid": 906.2,
+          "channel": "engineer",
+          "duration_s": 0.413
+        },
+        {
+          "start": 18.976,
+          "end": 19.389,
+          "hnr": 9.011,
+          "centroid": 1054.4,
+          "channel": "engineer",
+          "duration_s": 0.413
+        },
+        {
+          "start": 20.603,
+          "end": 20.989,
+          "hnr": 7.076,
+          "centroid": 946.9,
+          "channel": "engineer",
+          "duration_s": 0.386
+        }
+      ],
+      "driver_speech_s": 0.746,
+      "engineer_speech_s": 6.292,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 6.292,
+        "voiced_s": 6.12,
+        "f0_mean": 141.0537,
+        "f0_std": 12.2249,
+        "f0_range": 34.7884,
+        "voiced_fraction": 0.7,
+        "rms_mean": 0.0789,
+        "intensity_mean": 69.2595,
+        "intensity_std": 5.4603,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9819,
+        "shimmer": 9.7723,
+        "hnr": 9.9656,
+        "word_count": 48,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6732,
+        "word_count_estimated": true,
+        "segments_spliced": 10
+      }
+    }
+  ]
+}

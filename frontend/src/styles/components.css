@@ -734,7 +734,7 @@
   font-size: var(--t-3xs);
   line-height: 1.6;
   color: var(--ink-2);
-  max-width: 88ch;
+  max-width: 74ch;
 }
 
 /* --- attribution ----------------------------------------------------------- */
@@ -952,3 +952,483 @@
     flex-basis: 100%;
   }
 }
+
+/* --- playback ------------------------------------------------------------
+   Audio over the waveform. The playhead itself is already styled above
+   (.wave__playhead, --f1-red) — this is only the transport row beneath it. */
+
+.playback__bar {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  margin-top: var(--s-2);
+  flex-wrap: wrap;
+}
+
+.playback__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-2);
+  padding: var(--s-1) var(--s-3);
+  border: 1px solid var(--line-bright);
+  border-radius: var(--radius);
+  font-size: var(--t-3xs);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+  flex: none;
+  transition: background var(--d-fast) var(--ease-out-expo),
+    color var(--d-fast) var(--ease-out-expo), border-color var(--d-fast) var(--ease-out-expo);
+}
+
+.playback__btn:hover {
+  border-color: var(--papaya);
+  color: var(--ink);
+}
+
+/* Playing is a state worth reading at projector distance, so it takes the driver
+   identity colour rather than a subtle border change. */
+.playback__btn.is-playing {
+  background: var(--papaya);
+  border-color: var(--papaya);
+  color: oklch(0.16 0.01 250);
+}
+
+.playback__time {
+  font-size: var(--t-3xs);
+  color: var(--ink-2);
+  flex: none;
+}
+
+.playback__hint,
+.playback__none {
+  font-size: var(--t-3xs);
+  flex: 1 1 12rem;
+  min-width: 0;
+}
+
+.playback__none {
+  margin-top: var(--s-2);
+}
+
+@media (max-width: 900px) {
+  .playback__hint {
+    flex-basis: 100%;
+  }
+}
+
+/* --- blind pit wall ------------------------------------------------------
+   The reveal. Deliberately plain: this panel is meant to feel like an absence,
+   so it borrows no accent colour until the number itself. */
+
+.blind__lead {
+  max-width: 68ch;
+}
+
+.blind__stat {
+  font-size: var(--t-2xl);
+  color: var(--ink);
+  line-height: 1.1;
+}
+
+.blind__stat b {
+  color: var(--f1-red);
+}
+
+.blind__stat-label {
+  font-size: var(--t-xs);
+  color: var(--ink-2);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.blind__laps {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-1);
+  font-size: var(--t-2xs);
+  color: var(--ink-2);
+  max-width: 68ch;
+}
+
+.blind__reveal {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-2);
+  padding: var(--s-2) var(--s-3);
+  border: 1px solid var(--papaya);
+  border-radius: var(--radius);
+  font-size: var(--t-3xs);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink);
+  transition: background var(--d-fast) var(--ease-out-expo),
+    color var(--d-fast) var(--ease-out-expo);
+}
+
+.blind__reveal:hover {
+  background: var(--papaya);
+  color: oklch(0.16 0.01 250);
+}
+
+/* --- story mode ----------------------------------------------------------
+   The guided tour. Sits above the replay transport and borrows its language,
+   because they are the same kind of control: something that moves you through
+   the session without changing what the panels below are. */
+
+.story {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  flex-wrap: wrap;
+}
+
+.story--on {
+  flex-direction: column;
+  align-items: stretch;
+  gap: var(--s-2);
+  padding: var(--s-3);
+  border: 1px solid var(--papaya);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.story__head {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  flex-wrap: wrap;
+}
+
+.story__step {
+  font-size: var(--t-3xs);
+  color: var(--papaya);
+  flex: none;
+}
+
+.story__title {
+  font-size: var(--t-md);
+  color: var(--ink);
+}
+
+.story__lap {
+  font-size: var(--t-3xs);
+  color: var(--ink-2);
+}
+
+.story__spacer { flex: 1 1 auto; }
+
+.story__controls {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  flex-wrap: wrap;
+}
+
+.story__enter,
+.story__nav {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-2);
+  padding: var(--s-1) var(--s-3);
+  border: 1px solid var(--line-bright);
+  border-radius: var(--radius);
+  font-size: var(--t-3xs);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+  flex: none;
+  transition: border-color var(--d-fast) var(--ease-out-expo),
+    color var(--d-fast) var(--ease-out-expo);
+}
+
+.story__enter:hover,
+.story__nav:hover:not(:disabled) {
+  border-color: var(--papaya);
+  color: var(--ink);
+}
+
+.story__nav:disabled {
+  /* Not 0.4: PRODUCT.md's scene is a projector across a room, and a disabled arrow at
+     0.4 simply vanishes there. WCAG exempts disabled controls from the contrast floor,
+     but "exempt" is not the same as "legible", and a presenter needs to see that the
+     control exists before they press it. */
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.story__caption {
+  font-size: var(--t-xs);
+  color: var(--ink-2);
+  max-width: 74ch;
+}
+
+.story__hint {
+  font-size: var(--t-3xs);
+}
+
+/* --- session picker ------------------------------------------------------
+   Native <select>: the product register's rule is earned familiarity, and a
+   custom dropdown for a standard task is a reinvented affordance. Styled only
+   as far as making it match the bar it sits in. */
+
+.sessionpick select {
+  appearance: none;
+  padding: var(--s-1) var(--s-5) var(--s-1) var(--s-2);
+  border: 1px solid var(--line-bright);
+  border-radius: var(--radius);
+  background: var(--surface-2);
+  color: var(--ink-2);
+  font-family: var(--mono);
+  font-size: var(--t-3xs);
+  cursor: pointer;
+  /* Caret drawn in the border colour so it reads as chrome, not as data. */
+  background-image: linear-gradient(45deg, transparent 50%, currentColor 50%),
+    linear-gradient(135deg, currentColor 50%, transparent 50%);
+  background-position: right 12px center, right 7px center;
+  background-size: 5px 5px, 5px 5px;
+  background-repeat: no-repeat;
+  transition: border-color var(--d-fast) var(--ease-out-expo),
+    color var(--d-fast) var(--ease-out-expo);
+}
+
+.sessionpick select:hover {
+  border-color: var(--papaya);
+  color: var(--ink);
+}
+
+/* The native option list is drawn by the OS, which ignores the page's dark
+   surface tokens on some platforms. Setting both sides keeps it readable. */
+.sessionpick option {
+  background: var(--surface-2);
+  color: var(--ink);
+}
+
+/* --- track map ------------------------------------------------------------ */
+
+.trackmap__svg { width: 100%; height: auto; display: block; }
+
+/* The outline is data, not chrome, but it is CONTEXT for the calls plotted on it —
+   so it sits at the muted floor and the calls carry the quadrant hues. */
+.trackmap__track {
+  stroke: var(--line-bright);
+  stroke-width: 3;
+}
+
+.trackmap__dot {
+  cursor: pointer;
+  stroke: var(--bg);
+  stroke-width: 1.5;
+  transition: r var(--d-fast) var(--ease-out-expo);
+}
+
+.trackmap__dot:hover { stroke: var(--ink); }
+.trackmap__dot:focus-visible { outline: 2px solid var(--papaya); outline-offset: 2px; }
+
+.trackmap__halo {
+  fill: none;
+  stroke: var(--papaya);
+  stroke-width: 1.5;
+  opacity: 0.9;
+}
+
+.trackmap__note,
+.trackmap__empty {
+  margin: var(--s-3) 0 0;
+  font-size: var(--t-3xs);
+  line-height: 1.6;
+  max-width: 74ch;
+}
+
+.ctx__note--overtake { color: var(--ink-2); }
+.ctx__note--overtake strong { color: var(--papaya); font-weight: 700; }
+
+/* --- witnesses ------------------------------------------------------------
+   Colour is protocol: an active channel uses the same papaya that means
+   "this is live/selected" everywhere else, and an absent one sits at the
+   muted floor. Presence is never carried by colour alone — the row also
+   states what it found, or that it found nothing. */
+
+.witnesses { margin-top: var(--s-4); border-top: 1px solid var(--line); padding-top: var(--s-3); }
+
+.witnesses__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--s-2);
+}
+
+.witnesses__count { color: var(--ink); font-weight: 700; font-size: var(--t-sm); }
+
+.witnesses__list { list-style: none; margin: var(--s-2) 0 0; padding: 0; display: grid; gap: var(--s-1); }
+
+.witnesses__item {
+  display: grid;
+  grid-template-columns: 10px 4.5rem 1fr;
+  align-items: baseline;
+  gap: var(--s-2);
+  font-size: var(--t-3xs);
+  line-height: 1.5;
+}
+
+.witnesses__dot {
+  width: 7px; height: 7px;
+  border-radius: 50%;
+  background: transparent;
+  border: 1px solid var(--line-bright);
+  align-self: center;
+}
+
+.witnesses__item.is-on .witnesses__dot { background: var(--papaya); border-color: var(--papaya); }
+.witnesses__label { color: var(--ink-3); text-transform: uppercase; letter-spacing: 0.06em; }
+.witnesses__item.is-on .witnesses__label { color: var(--ink); }
+.witnesses__note { margin: var(--s-3) 0 0; font-size: var(--t-3xs); line-height: 1.6; max-width: 74ch; }
+
+/* --- counterfactual ------------------------------------------------------- */
+
+.counterfactual { margin-top: var(--s-3); border-top: 1px solid var(--line); padding-top: var(--s-3); }
+.counterfactual__line { margin: var(--s-2) 0 0; font-size: var(--t-3xs); line-height: 1.7; max-width: 74ch; color: var(--ink-2); }
+.counterfactual__line strong { color: var(--papaya); font-weight: 700; }
+.counterfactual__note { margin: var(--s-2) 0 0; font-size: var(--t-3xs); }
+
+/* Interval readout beside the arousal point estimate. */
+.state__ci {
+  display: block;
+  margin-top: var(--s-1);
+  font-size: var(--t-3xs);
+  font-style: normal;
+  color: var(--ink-3);
+}
+
+/* Whiskers are information, not decoration, so they do not animate in. */
+.scatter__ci { pointer-events: none; }
+
+/* --- session brief -------------------------------------------------------- */
+
+.brief {
+  grid-column: 1 / -1;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  padding: var(--s-3) var(--s-4);
+}
+
+.brief__summary {
+  cursor: pointer;
+  font-size: var(--t-2xs);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink);
+}
+
+.brief__summary::marker { color: var(--papaya); }
+.brief__summary:focus-visible { outline: 2px solid var(--papaya); outline-offset: 2px; }
+
+.brief__body { margin-top: var(--s-4); max-width: 74ch; }
+.brief__head h2 { font-size: var(--t-lg); margin: 0; }
+.brief__meta { font-size: var(--t-2xs); color: var(--ink-3); margin: var(--s-1) 0 0; }
+.brief__body h3 {
+  font-size: var(--t-2xs);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-3);
+  margin: var(--s-5) 0 var(--s-2);
+}
+.brief__body p { font-size: var(--t-xs); line-height: 1.7; color: var(--ink-2); margin: 0 0 var(--s-2); }
+.brief__list { margin: 0; padding-left: var(--s-5); display: grid; gap: var(--s-4); }
+.brief__moment strong { color: var(--ink); }
+.brief__quote {
+  border-left: 1px solid var(--line-bright);
+  padding-left: var(--s-3);
+  color: var(--ink);
+}
+.brief__support, .brief__caveat { font-size: var(--t-3xs) !important; }
+.brief__foot { margin-top: var(--s-5); border-top: 1px solid var(--line); padding-top: var(--s-3); }
+
+/* Printing yields the brief alone — the instrument around it is not the document. */
+@media print {
+  body { background: #fff; color: #000; }
+  .sessionbar, .shell > .span-12:not(:has(.brief)), .shell > div:not(:has(.brief)),
+  .attribution, .replaybar, .story { display: none !important; }
+  .brief { border: 0; background: #fff; padding: 0; }
+  .brief__body { max-width: none; }
+  .brief__body p, .brief__moment strong, .brief__quote { color: #000; }
+  .brief__summary { display: none; }
+  .brief[open] .brief__body, .brief .brief__body { display: block !important; }
+}
+
+/* --- same voice, different normal ----------------------------------------- */
+
+.samevoice__pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--s-4);
+}
+
+.samevoice__side {
+  display: grid;
+  gap: var(--s-2);
+  padding: var(--s-3);
+  background: oklch(0.165 0.012 250);
+  border: 1px solid var(--line);
+}
+
+.samevoice__driver { font-size: var(--t-3xs); color: var(--ink-3); }
+.samevoice__rows { margin: 0; display: grid; gap: var(--s-2); }
+.samevoice__rows dt { margin-bottom: 2px; }
+.samevoice__rows dd { margin: 0; }
+.samevoice__raw { font-size: var(--t-md); color: var(--ink); }
+.samevoice__z { font-size: var(--t-md); color: var(--papaya); }
+
+.samevoice__label {
+  font-family: var(--display);
+  font-size: var(--t-lg);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.samevoice__note, .samevoice__empty {
+  margin: var(--s-3) 0 0;
+  font-size: var(--t-3xs);
+  line-height: 1.7;
+  max-width: 74ch;
+}
+.samevoice__note strong { color: var(--ink); }
+
+@media (max-width: 700px) {
+  .samevoice__pair { grid-template-columns: 1fr; }
+}
+
+/* --- garage: every driver in this race ------------------------------------ */
+
+.garage__list { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-1); }
+
+.garage__row {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 3rem 1fr 5.5rem;
+  align-items: center;
+  gap: var(--s-3);
+  padding: var(--s-2);
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: var(--radius);
+  cursor: pointer;
+  text-align: left;
+  transition: background var(--d-fast) var(--ease-out-expo),
+    border-color var(--d-fast) var(--ease-out-expo);
+}
+
+.garage__row:hover { background: var(--surface-2); }
+.garage__row.is-selected { background: var(--surface-2); border-color: var(--papaya); }
+.garage__row:focus-visible { outline: 2px solid var(--papaya); outline-offset: 2px; }
+
+.garage__driver { font-size: var(--t-sm); font-weight: 700; color: var(--ink); }
+
+.garage__strip { display: flex; gap: 2px; align-items: stretch; min-height: 18px; }
+.garage__cell { flex: 1 1 0; min-width: 3px; max-width: 22px; border-radius: 1px; }
+
+.garage__count { font-size: var(--t-3xs); color: var(--ink-2); text-align: right; }
+.garage__count strong { color: var(--ink); font-size: var(--t-sm); }
+
+.garage__note { margin: var(--s-3) 0 0; font-size: var(--t-3xs); line-height: 1.7; max-width: 74ch; }

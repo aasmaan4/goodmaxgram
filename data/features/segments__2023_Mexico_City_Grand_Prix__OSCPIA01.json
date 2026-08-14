@@ -1,0 +1,1217 @@
+{
+  "race_id": "2023_Mexico_City_Grand_Prix",
+  "driver_id": "OSCPIA01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 992.1,
+    "driver": 2532.7
+  },
+  "decision_boundary_hz": 1762.4,
+  "separation_ratio": 3.768,
+  "segments_pooled": 88,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_OSCPIA01_81_20231029_191533",
+      "lap_number": null,
+      "transcription": "I think I have like a board, like a paper sign stuck in the floor somewhere. I ran over and I didn't see it come out.",
+      "segments": [
+        {
+          "start": 1.763,
+          "end": 7.376,
+          "hnr": 3.646,
+          "centroid": 2451.633,
+          "channel": "driver",
+          "duration_s": 5.613
+        },
+        {
+          "start": 7.403,
+          "end": 11.136,
+          "hnr": 6.244,
+          "centroid": 1302.6,
+          "channel": "engineer",
+          "duration_s": 3.733
+        }
+      ],
+      "driver_speech_s": 5.613,
+      "engineer_speech_s": 3.733,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 5.613,
+        "voiced_s": 5.467,
+        "f0_mean": 121.2974,
+        "f0_std": 33.1583,
+        "f0_range": 31.0616,
+        "voiced_fraction": 0.4081,
+        "rms_mean": 0.171,
+        "intensity_mean": 75.4076,
+        "intensity_std": 6.3117,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1691,
+        "shimmer": 9.4363,
+        "hnr": 3.3669,
+        "word_count": 16,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 3.733,
+        "voiced_s": 3.627,
+        "f0_mean": 115.05,
+        "f0_std": 5.5109,
+        "f0_range": 17.9497,
+        "voiced_fraction": 0.4305,
+        "rms_mean": 0.1505,
+        "intensity_mean": 72.4178,
+        "intensity_std": 8.2757,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4454,
+        "shimmer": 9.4758,
+        "hnr": 6.1575,
+        "word_count": 10,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_OSCPIA01_81_20231029_191812",
+      "lap_number": null,
+      "transcription": "And we're going to the grid. Go to the grid. Copy, going to the grid.",
+      "segments": [
+        {
+          "start": 1.376,
+          "end": 1.749,
+          "hnr": 7.097,
+          "centroid": 582.0,
+          "channel": "engineer",
+          "duration_s": 0.373
+        },
+        {
+          "start": 3.883,
+          "end": 4.896,
+          "hnr": null,
+          "centroid": 3627.1,
+          "channel": "driver",
+          "duration_s": 1.013
+        },
+        {
+          "start": 6.523,
+          "end": 8.109,
+          "hnr": 4.72,
+          "centroid": 1291.35,
+          "channel": "engineer",
+          "duration_s": 1.586
+        }
+      ],
+      "driver_speech_s": 1.013,
+      "engineer_speech_s": 1.959,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.013,
+        "voiced_s": 0.907,
+        "f0_mean": 81.0285,
+        "f0_std": 0.4222,
+        "f0_range": 1.1597,
+        "voiced_fraction": 0.1154,
+        "rms_mean": 0.0305,
+        "intensity_mean": 63.618,
+        "intensity_std": 0.7014,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.8038,
+        "shimmer": 14.0151,
+        "hnr": -1.0165,
+        "word_count": 5,
+        "insufficient_speech": true,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 1.959,
+        "voiced_s": 1.853,
+        "f0_mean": 121.3936,
+        "f0_std": 12.2179,
+        "f0_range": 33.8028,
+        "voiced_fraction": 0.4771,
+        "rms_mean": 0.1785,
+        "intensity_mean": 73.8658,
+        "intensity_std": 7.8951,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8883,
+        "shimmer": 10.933,
+        "hnr": 6.8361,
+        "word_count": 10,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.709,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_OSCPIA01_81_20231029_200038",
+      "lap_number": null,
+      "transcription": "And Oscar, clutch drop feedback. You were 1% shallow, 1% shallow, and a reminder for PU cooling on the formation lap.",
+      "segments": [
+        {
+          "start": 4.379,
+          "end": 5.259,
+          "hnr": 5.193,
+          "centroid": 1385.5,
+          "channel": "engineer",
+          "duration_s": 0.88
+        },
+        {
+          "start": 5.845,
+          "end": 7.059,
+          "hnr": 8.164,
+          "centroid": 869.6,
+          "channel": "engineer",
+          "duration_s": 1.214
+        },
+        {
+          "start": 7.699,
+          "end": 8.152,
+          "hnr": 8.049,
+          "centroid": 719.6,
+          "channel": "engineer",
+          "duration_s": 0.453
+        },
+        {
+          "start": 8.459,
+          "end": 8.845,
+          "hnr": 4.553,
+          "centroid": 1264.6,
+          "channel": "engineer",
+          "duration_s": 0.386
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.933,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.933,
+        "voiced_s": 2.693,
+        "f0_mean": 114.2709,
+        "f0_std": 36.5752,
+        "f0_range": 44.1506,
+        "voiced_fraction": 0.645,
+        "rms_mean": 0.1895,
+        "intensity_mean": 76.1763,
+        "intensity_std": 7.8231,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8875,
+        "shimmer": 9.3498,
+        "hnr": 6.6388,
+        "word_count": 21,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3433,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_OSCPIA01_81_20231029_200829",
+      "lap_number": 4,
+      "transcription": "Good use of Red Button Oscar, early overtake now available into turn one.",
+      "segments": [
+        {
+          "start": 1.165,
+          "end": 3.419,
+          "hnr": 6.501,
+          "centroid": 1034.733,
+          "channel": "engineer",
+          "duration_s": 2.254
+        },
+        {
+          "start": 3.699,
+          "end": 4.205,
+          "hnr": 6.507,
+          "centroid": 685.6,
+          "channel": "engineer",
+          "duration_s": 0.506
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.76,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.76,
+        "voiced_s": 2.64,
+        "f0_mean": 133.4674,
+        "f0_std": 9.0766,
+        "f0_range": 28.0137,
+        "voiced_fraction": 0.6498,
+        "rms_mean": 0.2338,
+        "intensity_mean": 78.4506,
+        "intensity_std": 6.3947,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.5291,
+        "shimmer": 9.7487,
+        "hnr": 6.486,
+        "word_count": 13,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.0921,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_OSCPIA01_81_20231029_201538",
+      "lap_number": 9,
+      "transcription": "1.1 to Hamilton. So, Oscar, this is good. We want to keep managing the temperatures where we can and keep going with this train. Could be opportunities ahead.",
+      "segments": [
+        {
+          "start": 1.176,
+          "end": 2.296,
+          "hnr": 6.069,
+          "centroid": 881.1,
+          "channel": "engineer",
+          "duration_s": 1.12
+        },
+        {
+          "start": 2.349,
+          "end": 3.083,
+          "hnr": 4.483,
+          "centroid": 2239.3,
+          "channel": "driver",
+          "duration_s": 0.734
+        },
+        {
+          "start": 3.536,
+          "end": 5.283,
+          "hnr": 8.853,
+          "centroid": 811.4,
+          "channel": "engineer",
+          "duration_s": 1.747
+        },
+        {
+          "start": 6.843,
+          "end": 7.323,
+          "hnr": 3.805,
+          "centroid": 797.7,
+          "channel": "engineer",
+          "duration_s": 0.48
+        }
+      ],
+      "driver_speech_s": 0.734,
+      "engineer_speech_s": 3.347,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.347,
+        "voiced_s": 3.147,
+        "f0_mean": 139.4454,
+        "f0_std": 18.4956,
+        "f0_range": 43.4931,
+        "voiced_fraction": 0.6477,
+        "rms_mean": 0.2147,
+        "intensity_mean": 76.6975,
+        "intensity_std": 7.2184,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1323,
+        "shimmer": 11.6677,
+        "hnr": 6.6617,
+        "word_count": 23,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4555,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_OSCPIA01_81_20231029_201607",
+      "lap_number": 9,
+      "transcription": "Oscar picture, Hulkenberg P8, last lap 24-9. That's the gap opening up behind.",
+      "segments": [
+        {
+          "start": 2.44,
+          "end": 3.747,
+          "hnr": 7.094,
+          "centroid": 870.133,
+          "channel": "engineer",
+          "duration_s": 1.307
+        },
+        {
+          "start": 4.067,
+          "end": 4.56,
+          "hnr": 10.545,
+          "centroid": 529.1,
+          "channel": "engineer",
+          "duration_s": 0.493
+        },
+        {
+          "start": 4.947,
+          "end": 5.653,
+          "hnr": 6.623,
+          "centroid": 596.1,
+          "channel": "engineer",
+          "duration_s": 0.706
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.506,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.506,
+        "voiced_s": 2.32,
+        "f0_mean": 134.1701,
+        "f0_std": 12.7539,
+        "f0_range": 39.7884,
+        "voiced_fraction": 0.6751,
+        "rms_mean": 0.1802,
+        "intensity_mean": 75.3767,
+        "intensity_std": 7.134,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9321,
+        "shimmer": 7.1567,
+        "hnr": 7.5757,
+        "word_count": 13,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.22,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_OSCPIA01_81_20231029_202345",
+      "lap_number": 15,
+      "transcription": "That pack is very tightly spaced, so the longer we can extend, the better.",
+      "segments": [
+        {
+          "start": 2.375,
+          "end": 3.161,
+          "hnr": 7.519,
+          "centroid": 1232.3,
+          "channel": "engineer",
+          "duration_s": 0.786
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.786,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_OSCPIA01_81_20231029_202748",
+      "lap_number": 18,
+      "transcription": "And Oscar, both safety car windows open. Both safety car windows open.",
+      "segments": [
+        {
+          "start": 0.163,
+          "end": 1.896,
+          "hnr": 5.746,
+          "centroid": 1121.933,
+          "channel": "engineer",
+          "duration_s": 1.733
+        },
+        {
+          "start": 3.029,
+          "end": 3.509,
+          "hnr": 7.411,
+          "centroid": 548.7,
+          "channel": "engineer",
+          "duration_s": 0.48
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.213,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.213,
+        "voiced_s": 1.96,
+        "f0_mean": 121.6363,
+        "f0_std": 10.4914,
+        "f0_range": 33.8172,
+        "voiced_fraction": 0.5632,
+        "rms_mean": 0.1758,
+        "intensity_mean": 74.4874,
+        "intensity_std": 8.7493,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.247,
+        "shimmer": 10.3734,
+        "hnr": 6.2854,
+        "word_count": 12,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3386,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_OSCPIA01_81_20231029_203329",
+      "lap_number": 22,
+      "transcription": "And Oscar, the Stappen behind looking quick. Objective is to minimise time loss to the Stappen. He should be past Russell soon.",
+      "segments": [
+        {
+          "start": 1.095,
+          "end": 2.495,
+          "hnr": 4.926,
+          "centroid": 1131.95,
+          "channel": "engineer",
+          "duration_s": 1.4
+        },
+        {
+          "start": 3.721,
+          "end": 4.868,
+          "hnr": 7.753,
+          "centroid": 898.1,
+          "channel": "engineer",
+          "duration_s": 1.147
+        },
+        {
+          "start": 6.775,
+          "end": 7.641,
+          "hnr": 3.91,
+          "centroid": 1438.2,
+          "channel": "engineer",
+          "duration_s": 0.866
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.413,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.413,
+        "voiced_s": 3.253,
+        "f0_mean": 129.4181,
+        "f0_std": 11.0131,
+        "f0_range": 35.2146,
+        "voiced_fraction": 0.5741,
+        "rms_mean": 0.179,
+        "intensity_mean": 75.8596,
+        "intensity_std": 6.2903,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.6721,
+        "shimmer": 10.3472,
+        "hnr": 5.9855,
+        "word_count": 22,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4786,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_OSCPIA01_81_20231029_203431",
+      "lap_number": 23,
+      "transcription": "So I just feel like they're coming back to me. Copy.",
+      "segments": [
+        {
+          "start": 0.831,
+          "end": 3.097,
+          "hnr": 0.067,
+          "centroid": 2783.4,
+          "channel": "driver",
+          "duration_s": 2.266
+        }
+      ],
+      "driver_speech_s": 2.266,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.266,
+        "voiced_s": 2.16,
+        "f0_mean": 133.8023,
+        "f0_std": 7.2179,
+        "f0_range": 25.2488,
+        "voiced_fraction": 0.2191,
+        "rms_mean": 0.1647,
+        "intensity_mean": 77.5138,
+        "intensity_std": 2.717,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7452,
+        "shimmer": 13.5981,
+        "hnr": 0.0819,
+        "word_count": 11,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_OSCPIA01_81_20231029_204208",
+      "lap_number": 28,
+      "transcription": "We'll be close with Ricardo at pit exit. Use overtake.",
+      "segments": [
+        {
+          "start": 1.379,
+          "end": 1.845,
+          "hnr": 4.942,
+          "centroid": 1052.9,
+          "channel": "engineer",
+          "duration_s": 0.466
+        },
+        {
+          "start": 2.872,
+          "end": 3.472,
+          "hnr": 9.53,
+          "centroid": 915.5,
+          "channel": "engineer",
+          "duration_s": 0.6
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.066,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.066,
+        "voiced_s": 0.96,
+        "f0_mean": 141.6623,
+        "f0_std": 7.209,
+        "f0_range": 23.7238,
+        "voiced_fraction": 0.6951,
+        "rms_mean": 0.2374,
+        "intensity_mean": 80.0675,
+        "intensity_std": 4.8633,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7397,
+        "shimmer": 8.6672,
+        "hnr": 7.6085,
+        "word_count": 10,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4907,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_OSCPIA01_81_20231029_204400",
+      "lap_number": 29,
+      "transcription": "PU temp's looking better Oscar, let's keep doing that, get some margin back.",
+      "segments": [
+        {
+          "start": 0.933,
+          "end": 2.187,
+          "hnr": 4.405,
+          "centroid": 1159.1,
+          "channel": "engineer",
+          "duration_s": 1.254
+        },
+        {
+          "start": 2.827,
+          "end": 3.213,
+          "hnr": 13.248,
+          "centroid": 585.2,
+          "channel": "engineer",
+          "duration_s": 0.386
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.64,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.64,
+        "voiced_s": 1.52,
+        "f0_mean": 138.0532,
+        "f0_std": 9.4124,
+        "f0_range": 31.8724,
+        "voiced_fraction": 0.6016,
+        "rms_mean": 0.2109,
+        "intensity_mean": 77.2523,
+        "intensity_std": 6.4844,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7998,
+        "shimmer": 8.0455,
+        "hnr": 6.7158,
+        "word_count": 13,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2807,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_OSCPIA01_81_20231029_204631",
+      "lap_number": 31,
+      "transcription": "Okay, Oscar, we're still on for plan A. These tyres on Lando were consistent, but rear limitation, so manage the rears.",
+      "segments": [
+        {
+          "start": 1.203,
+          "end": 2.803,
+          "hnr": 6.917,
+          "centroid": 925.85,
+          "channel": "engineer",
+          "duration_s": 1.6
+        },
+        {
+          "start": 3.603,
+          "end": 5.389,
+          "hnr": 9.623,
+          "centroid": 1206.05,
+          "channel": "engineer",
+          "duration_s": 1.786
+        },
+        {
+          "start": 5.909,
+          "end": 6.709,
+          "hnr": 7.728,
+          "centroid": 858.75,
+          "channel": "engineer",
+          "duration_s": 0.8
+        },
+        {
+          "start": 7.483,
+          "end": 7.843,
+          "hnr": 10.963,
+          "centroid": 1138.6,
+          "channel": "engineer",
+          "duration_s": 0.36
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 4.546,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 4.546,
+        "voiced_s": 4.293,
+        "f0_mean": 131.8747,
+        "f0_std": 21.7153,
+        "f0_range": 57.2459,
+        "voiced_fraction": 0.65,
+        "rms_mean": 0.2015,
+        "intensity_mean": 76.1319,
+        "intensity_std": 6.9903,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0549,
+        "shimmer": 9.429,
+        "hnr": 8.19,
+        "word_count": 21,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3154,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_OSCPIA01_81_20231029_212011",
+      "lap_number": 38,
+      "transcription": "And red button where you can.",
+      "segments": [
+        {
+          "start": 1.107,
+          "end": 1.813,
+          "hnr": 6.937,
+          "centroid": 609.8,
+          "channel": "engineer",
+          "duration_s": 0.706
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.706,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_OSCPIA01_81_20231029_212706",
+      "lap_number": 44,
+      "transcription": "Oscar, we need more LICO turn 12 for PU temps.",
+      "segments": [
+        {
+          "start": 1.791,
+          "end": 3.164,
+          "hnr": 7.704,
+          "centroid": 864.933,
+          "channel": "engineer",
+          "duration_s": 1.373
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.373,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.373,
+        "voiced_s": 1.213,
+        "f0_mean": 126.2195,
+        "f0_std": 6.0572,
+        "f0_range": 18.8541,
+        "voiced_fraction": 0.6038,
+        "rms_mean": 0.225,
+        "intensity_mean": 78.1013,
+        "intensity_std": 7.0721,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8219,
+        "shimmer": 9.1692,
+        "hnr": 7.7148,
+        "word_count": 10,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_OSCPIA01_81_20231029_213547",
+      "lap_number": 50,
+      "transcription": "It is chopped across.",
+      "segments": [
+        {
+          "start": 1.309,
+          "end": 3.403,
+          "hnr": 0.981,
+          "centroid": 2353.2,
+          "channel": "driver",
+          "duration_s": 2.094
+        }
+      ],
+      "driver_speech_s": 2.094,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.094,
+        "voiced_s": 2.0,
+        "f0_mean": 113.9693,
+        "f0_std": 17.944,
+        "f0_range": 51.2808,
+        "voiced_fraction": 0.378,
+        "rms_mean": 0.1739,
+        "intensity_mean": 76.4275,
+        "intensity_std": 4.9178,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6819,
+        "shimmer": 10.7282,
+        "hnr": 0.8401,
+        "word_count": 4,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_OSCPIA01_81_20231029_214207",
+      "lap_number": 54,
+      "transcription": "Oscar, consider red mid six. That should help rotation turn six. That's the time to find to Lando.",
+      "segments": [
+        {
+          "start": 1.699,
+          "end": 2.365,
+          "hnr": 7.108,
+          "centroid": 1349.9,
+          "channel": "engineer",
+          "duration_s": 0.666
+        },
+        {
+          "start": 3.539,
+          "end": 4.939,
+          "hnr": 3.496,
+          "centroid": 1550.6,
+          "channel": "engineer",
+          "duration_s": 1.4
+        },
+        {
+          "start": 5.805,
+          "end": 6.219,
+          "hnr": 9.723,
+          "centroid": 759.6,
+          "channel": "engineer",
+          "duration_s": 0.414
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.48,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.48,
+        "voiced_s": 2.387,
+        "f0_mean": 131.3293,
+        "f0_std": 19.9056,
+        "f0_range": 78.939,
+        "voiced_fraction": 0.5949,
+        "rms_mean": 0.1889,
+        "intensity_mean": 76.7708,
+        "intensity_std": 5.8702,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3773,
+        "shimmer": 12.7268,
+        "hnr": 5.3569,
+        "word_count": 18,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4513,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_OSCPIA01_81_20231029_214410",
+      "lap_number": 56,
+      "transcription": "Oscar, if this is our pace, we would let Lando pass to go and attack Ricciardo. We would need to find half a second.",
+      "segments": [
+        {
+          "start": 1.792,
+          "end": 4.592,
+          "hnr": 8.147,
+          "centroid": 1098.52,
+          "channel": "engineer",
+          "duration_s": 2.8
+        },
+        {
+          "start": 5.379,
+          "end": 6.085,
+          "hnr": 9.689,
+          "centroid": 569.1,
+          "channel": "engineer",
+          "duration_s": 0.706
+        },
+        {
+          "start": 6.405,
+          "end": 6.872,
+          "hnr": 5.863,
+          "centroid": 812.4,
+          "channel": "engineer",
+          "duration_s": 0.467
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.973,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.973,
+        "voiced_s": 3.733,
+        "f0_mean": 143.9822,
+        "f0_std": 16.9268,
+        "f0_range": 46.8405,
+        "voiced_fraction": 0.6497,
+        "rms_mean": 0.2479,
+        "intensity_mean": 78.9974,
+        "intensity_std": 7.0974,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1555,
+        "shimmer": 7.7746,
+        "hnr": 8.3456,
+        "word_count": 24,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2179,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_OSCPIA01_81_20231029_214516",
+      "lap_number": 57,
+      "transcription": "So Oscar, the plan is to follow Lando through and attack Ricardo.",
+      "segments": [
+        {
+          "start": 1.257,
+          "end": 2.164,
+          "hnr": 6.641,
+          "centroid": 1180.4,
+          "channel": "engineer",
+          "duration_s": 0.907
+        },
+        {
+          "start": 2.804,
+          "end": 4.071,
+          "hnr": 11.746,
+          "centroid": 545.8,
+          "channel": "engineer",
+          "duration_s": 1.267
+        },
+        {
+          "start": 4.484,
+          "end": 4.884,
+          "hnr": 9.02,
+          "centroid": 612.8,
+          "channel": "engineer",
+          "duration_s": 0.4
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.574,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.574,
+        "voiced_s": 2.453,
+        "f0_mean": 137.7259,
+        "f0_std": 16.1615,
+        "f0_range": 50.7667,
+        "voiced_fraction": 0.7129,
+        "rms_mean": 0.2399,
+        "intensity_mean": 79.0642,
+        "intensity_std": 6.2102,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7503,
+        "shimmer": 6.9557,
+        "hnr": 9.4555,
+        "word_count": 12,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2903,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_OSCPIA01_81_20231029_215444",
+      "lap_number": 63,
+      "transcription": "Oscar, main time to find turn six and final corner, earlier turn in.",
+      "segments": [
+        {
+          "start": 1.389,
+          "end": 2.096,
+          "hnr": 5.369,
+          "centroid": 1069.8,
+          "channel": "engineer",
+          "duration_s": 0.707
+        },
+        {
+          "start": 2.456,
+          "end": 2.989,
+          "hnr": 4.906,
+          "centroid": 2696.2,
+          "channel": "driver",
+          "duration_s": 0.533
+        }
+      ],
+      "driver_speech_s": 0.533,
+      "engineer_speech_s": 0.707,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_OSCPIA01_81_20231029_220208",
+      "lap_number": 68,
+      "transcription": "And Oscar, there's some battling ahead. Let's keep the pace up where we can.",
+      "segments": [
+        {
+          "start": 1.031,
+          "end": 2.351,
+          "hnr": 4.939,
+          "centroid": 1091.1,
+          "channel": "engineer",
+          "duration_s": 1.32
+        },
+        {
+          "start": 2.844,
+          "end": 3.204,
+          "hnr": 3.77,
+          "centroid": 1350.7,
+          "channel": "engineer",
+          "duration_s": 0.36
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.68,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.68,
+        "voiced_s": 1.547,
+        "f0_mean": 131.5746,
+        "f0_std": 10.3961,
+        "f0_range": 32.6212,
+        "voiced_fraction": 0.4962,
+        "rms_mean": 0.1901,
+        "intensity_mean": 77.3218,
+        "intensity_std": 5.5184,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1226,
+        "shimmer": 8.8132,
+        "hnr": 4.8241,
+        "word_count": 14,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2269,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_OSCPIA01_81_20231029_221154",
+      "lap_number": 71,
+      "transcription": "That is P8. That's a shame, that. Unfortunately, with the contact with Sunoda, but good team points to take away. And thanks for letting Lando through. He finished P5, got Ricardo and Russell. Yeah, well done, everyone. Yeah, just struggle with tyres. Thank you. Try again next week.",
+      "segments": [
+        {
+          "start": 1.711,
+          "end": 2.124,
+          "hnr": 8.368,
+          "centroid": 591.7,
+          "channel": "engineer",
+          "duration_s": 0.413
+        },
+        {
+          "start": 2.417,
+          "end": 3.124,
+          "hnr": 6.838,
+          "centroid": 1313.8,
+          "channel": "engineer",
+          "duration_s": 0.707
+        },
+        {
+          "start": 4.377,
+          "end": 4.991,
+          "hnr": 8.369,
+          "centroid": 1110.4,
+          "channel": "engineer",
+          "duration_s": 0.614
+        },
+        {
+          "start": 8.444,
+          "end": 9.151,
+          "hnr": 9.683,
+          "centroid": 624.6,
+          "channel": "engineer",
+          "duration_s": 0.707
+        },
+        {
+          "start": 10.871,
+          "end": 14.057,
+          "hnr": 8.003,
+          "centroid": 951.625,
+          "channel": "engineer",
+          "duration_s": 3.186
+        },
+        {
+          "start": 14.071,
+          "end": 15.631,
+          "hnr": 3.36,
+          "centroid": 2091.2,
+          "channel": "driver",
+          "duration_s": 1.56
+        },
+        {
+          "start": 15.871,
+          "end": 16.377,
+          "hnr": 6.389,
+          "centroid": 1722.1,
+          "channel": "engineer",
+          "duration_s": 0.506
+        },
+        {
+          "start": 16.457,
+          "end": 17.057,
+          "hnr": 5.14,
+          "centroid": 2414.9,
+          "channel": "driver",
+          "duration_s": 0.6
+        },
+        {
+          "start": 17.977,
+          "end": 20.337,
+          "hnr": 5.281,
+          "centroid": 1300.15,
+          "channel": "engineer",
+          "duration_s": 2.36
+        },
+        {
+          "start": 20.484,
+          "end": 21.004,
+          "hnr": 1.81,
+          "centroid": 2299.1,
+          "channel": "driver",
+          "duration_s": 0.52
+        }
+      ],
+      "driver_speech_s": 2.68,
+      "engineer_speech_s": 8.493,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.68,
+        "voiced_s": 2.587,
+        "f0_mean": 94.3289,
+        "f0_std": 26.4631,
+        "f0_range": 68.4458,
+        "voiced_fraction": 0.5735,
+        "rms_mean": 0.1293,
+        "intensity_mean": 71.7496,
+        "intensity_std": 6.9111,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.1371,
+        "shimmer": 10.8011,
+        "hnr": 3.7245,
+        "word_count": 12,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6134,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": {
+        "duration_s": 8.493,
+        "voiced_s": 8.16,
+        "f0_mean": 125.8182,
+        "f0_std": 23.9351,
+        "f0_range": 69.5993,
+        "voiced_fraction": 0.6124,
+        "rms_mean": 0.1653,
+        "intensity_mean": 73.6847,
+        "intensity_std": 7.9837,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2231,
+        "shimmer": 9.0191,
+        "hnr": 7.47,
+        "word_count": 36,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.544,
+        "word_count_estimated": true,
+        "segments_spliced": 7
+      }
+    }
+  ]
+}

@@ -34,6 +34,8 @@ function ConfidenceRing({ value }) {
   )
 }
 
+import Witnesses from './Witnesses'
+
 export default function StatePanel({ clip }) {
   const fusion = clip?.fusion
   if (!fusion) return null
@@ -61,6 +63,15 @@ export default function StatePanel({ clip }) {
             {fusion.arousal >= 0 ? '+' : ''}
             {fusion.arousal?.toFixed(2) ?? '—'}
             <em className="muted"> z vs own baseline</em>
+            {/* The point estimate comes off a baseline of seven other clips. Printing it
+                alone is the false precision PRODUCT.md calls a toy. */}
+            {fusion.arousal_ci && (
+              <em className="state__ci num">
+                90% {fusion.arousal_ci.low >= 0 ? '+' : ''}{fusion.arousal_ci.low.toFixed(2)}
+                {' … '}
+                {fusion.arousal_ci.high >= 0 ? '+' : ''}{fusion.arousal_ci.high.toFixed(2)}
+              </em>
+            )}
           </dd>
         </div>
         <div>
@@ -83,6 +94,7 @@ export default function StatePanel({ clip }) {
           ))}
         </ul>
       )}
+          <Witnesses clip={clip} />
     </div>
   )
 }

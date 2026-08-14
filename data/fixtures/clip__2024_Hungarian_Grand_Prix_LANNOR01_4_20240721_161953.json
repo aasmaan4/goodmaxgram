@@ -98,7 +98,12 @@
         "z": -1.5055,
         "signed_contribution": -0.2007
       }
-    ]
+    ],
+    "arousal_ci": {
+      "low": -1.5292,
+      "high": -0.4276,
+      "draws": 1000
+    }
   },
   "context": {
     "lap_duration": 82.171,
@@ -114,7 +119,16 @@
     "tyre_age": 11,
     "stint_number": 3,
     "active_flag": "GREEN",
-    "race_control_nearby": [],
+    "race_control_nearby": [
+      {
+        "offset_s": -28.6,
+        "category": "Flag",
+        "flag": "BLUE",
+        "scope": "Driver",
+        "sector": null,
+        "message": "WAVED BLUE FLAG FOR CAR 20 (MAG) TIMED AT 16:20:03"
+      }
+    ],
     "track_temp": 44.2,
     "air_temp": 29.0,
     "rainfall": false,
@@ -123,14 +137,20 @@
     "gap_behind": null,
     "under_pressure": true,
     "brake_variance": 43.347,
-    "throttle_variance": 43.4744
+    "throttle_variance": 43.4744,
+    "overtake_nearby": null,
+    "track_position": {
+      "x": -5136,
+      "y": 4101
+    }
   },
   "flags": {
     "whisper_hallucination_suspected": false,
     "low_snr": false,
     "baseline_unstable": true,
     "insufficient_speech": true,
-    "confounded": false
+    "confounded": false,
+    "speaker_suspect": false
   },
   "meta": {
     "schema_version": "1.0.0",
@@ -143,7 +163,7 @@
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-12T17:20:49+00:00",
+    "computed_at": "2026-08-13T23:29:12+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 0.96,

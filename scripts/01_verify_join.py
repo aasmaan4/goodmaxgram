@@ -45,11 +45,26 @@ DEFAULT_DRIVER = "LANNOR01"
 MATCH_TOLERANCE_S = 90
 
 
-def openf1(endpoint: str, **params) -> list[dict]:
+def openf1(endpoint: str, optional: bool = False, **params) -> list[dict]:
     """GET an OpenF1 endpoint, caching the response to disk on first fetch.
 
     Everything is cached because OpenF1 is rate-limited, unofficial, and must never
     be called during the demo (PLAN.md C12).
+
+    C29. `optional=True` treats a 404 as "no rows" rather than an error, because OpenF1
+    answers a filter that matches nothing with a 404 instead of an empty array. That is a
+    real difference: a driver with no pit entries is a fact about the race, not a failure,
+    and the ingest already handles the empty case everywhere it matters. Before this, one
+    404 on `pit` aborted the entire weekend — it cost 3 of 7 weekends in the first corpus
+    sweep, including both halves of the two-driver baseline proof at 2023 Monaco.
+
+    The empty result is cached like any other, so a re-run does not re-hit a rate-limited
+    API to be told "nothing" again. If OpenF1 later backfills a session, `make clean-cache`
+    is the way to pick it up.
+
+    Endpoints the pipeline genuinely cannot proceed without — `laps` above all — must stay
+    non-optional, so a real outage still fails loudly instead of silently producing a
+    fixture with no context in it.
     """
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
     qs = urllib.parse.urlencode(sorted(params.items()))
@@ -61,8 +76,15 @@ def openf1(endpoint: str, **params) -> list[dict]:
 
     url = f"{OPENF1}/{endpoint}?{qs}"
     time.sleep(REQUEST_SPACING_S)
-    with urllib.request.urlopen(url, timeout=60) as resp:
-        payload = json.loads(resp.read())
+    try:
+        with urllib.request.urlopen(url, timeout=60) as resp:
+            payload = json.loads(resp.read())
+    except urllib.error.HTTPError as exc:
+        if exc.code == 404 and optional:
+            print(f"    {endpoint}: 404, treating as no rows (optional)")
+            cached.write_text("[]")
+            return []
+        raise
     cached.write_text(json.dumps(payload))
     print(f"    fetched {endpoint} ({len(payload)} rows) -> cached")
     return payload

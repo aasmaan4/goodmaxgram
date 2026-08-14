@@ -98,7 +98,12 @@
         "z": 1.1283,
         "signed_contribution": 0.1504
       }
-    ]
+    ],
+    "arousal_ci": {
+      "low": 1.0738,
+      "high": 2.0924,
+      "draws": 1000
+    }
   },
   "context": {
     "lap_duration": 81.886,
@@ -114,7 +119,16 @@
     "tyre_age": 16,
     "stint_number": 3,
     "active_flag": "GREEN",
-    "race_control_nearby": [],
+    "race_control_nearby": [
+      {
+        "offset_s": 26.5,
+        "category": "Flag",
+        "flag": "BLUE",
+        "scope": "Driver",
+        "sector": null,
+        "message": "WAVED BLUE FLAG FOR CAR 24 (ZHO) TIMED AT 16:28:43"
+      }
+    ],
     "track_temp": 46.4,
     "air_temp": 29.7,
     "rainfall": false,
@@ -123,14 +137,20 @@
     "gap_behind": null,
     "under_pressure": true,
     "brake_variance": 42.5727,
-    "throttle_variance": 43.5417
+    "throttle_variance": 43.5417,
+    "overtake_nearby": null,
+    "track_position": {
+      "x": 245,
+      "y": 1083
+    }
   },
   "flags": {
     "whisper_hallucination_suspected": false,
     "low_snr": false,
     "baseline_unstable": true,
     "insufficient_speech": false,
-    "confounded": false
+    "confounded": false,
+    "speaker_suspect": true
   },
   "meta": {
     "schema_version": "1.0.0",
@@ -143,7 +163,7 @@
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-12T17:20:49+00:00",
+    "computed_at": "2026-08-13T23:29:12+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 2.654,

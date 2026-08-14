@@ -1,0 +1,1546 @@
+{
+  "race_id": "2023_United_States_Grand_Prix",
+  "driver_id": "LANNOR01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 869.2,
+    "driver": 2116.2
+  },
+  "decision_boundary_hz": 1492.7,
+  "separation_ratio": 2.853,
+  "segments_pooled": 82,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_United_States_Grand_Prix_LANNOR01_4_20231022_195751",
+      "lap_number": null,
+      "transcription": "Okay Lando, time info. Everybody starts medium except for Hulkenberg and Stroll in the pit lane.",
+      "segments": [
+        {
+          "start": 3.2,
+          "end": 3.56,
+          "hnr": 7.153,
+          "centroid": 736.6,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 4.507,
+          "end": 5.4,
+          "hnr": 6.062,
+          "centroid": 516.8,
+          "channel": "engineer",
+          "duration_s": 0.893
+        },
+        {
+          "start": 6.013,
+          "end": 6.387,
+          "hnr": 6.808,
+          "centroid": 424.0,
+          "channel": "engineer",
+          "duration_s": 0.374
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.627,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.627,
+        "voiced_s": 1.493,
+        "f0_mean": 114.7794,
+        "f0_std": 6.1921,
+        "f0_range": 18.5518,
+        "voiced_fraction": 0.5591,
+        "rms_mean": 0.1073,
+        "intensity_mean": 70.6773,
+        "intensity_std": 7.1773,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1965,
+        "shimmer": 13.9547,
+        "hnr": 6.4112,
+        "word_count": 16,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4895,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_LANNOR01_4_20231022_195801",
+      "lap_number": null,
+      "transcription": "Okay, Lando, time info. Everybody starts medium except for Hulkenberg and Stroll in the pit lane. They've got hard ones.",
+      "segments": [
+        {
+          "start": 4.804,
+          "end": 5.164,
+          "hnr": 7.307,
+          "centroid": 760.9,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 6.111,
+          "end": 7.004,
+          "hnr": 6.492,
+          "centroid": 495.55,
+          "channel": "engineer",
+          "duration_s": 0.893
+        },
+        {
+          "start": 7.604,
+          "end": 8.937,
+          "hnr": 6.699,
+          "centroid": 632.25,
+          "channel": "engineer",
+          "duration_s": 1.333
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.586,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.586,
+        "voiced_s": 2.24,
+        "f0_mean": 112.9207,
+        "f0_std": 8.5934,
+        "f0_range": 20.3158,
+        "voiced_fraction": 0.5025,
+        "rms_mean": 0.0867,
+        "intensity_mean": 67.3064,
+        "intensity_std": 8.2108,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.8829,
+        "shimmer": 13.4944,
+        "hnr": 6.151,
+        "word_count": 20,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3743,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_LANNOR01_4_20231022_200538",
+      "lap_number": 2,
+      "transcription": "Reminder: Bottom toggle for low speed, bass line might be Red A-6, Red A-6.",
+      "segments": [
+        {
+          "start": 0.508,
+          "end": 2.188,
+          "hnr": 6.33,
+          "centroid": 726.2,
+          "channel": "engineer",
+          "duration_s": 1.68
+        },
+        {
+          "start": 2.575,
+          "end": 3.748,
+          "hnr": 6.189,
+          "centroid": 730.65,
+          "channel": "engineer",
+          "duration_s": 1.173
+        },
+        {
+          "start": 3.868,
+          "end": 4.255,
+          "hnr": 7.071,
+          "centroid": 1754.6,
+          "channel": "driver",
+          "duration_s": 0.387
+        }
+      ],
+      "driver_speech_s": 0.387,
+      "engineer_speech_s": 2.853,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.853,
+        "voiced_s": 2.68,
+        "f0_mean": 131.0552,
+        "f0_std": 11.7977,
+        "f0_range": 38.0197,
+        "voiced_fraction": 0.6489,
+        "rms_mean": 0.0885,
+        "intensity_mean": 69.4956,
+        "intensity_std": 5.6195,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1975,
+        "shimmer": 13.3984,
+        "hnr": 6.2165,
+        "word_count": 12,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1194,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_LANNOR01_4_20231022_200819",
+      "lap_number": 4,
+      "transcription": "Okay, Lando, DRS has been enabled. Leclerc is 2.2 behind. Then Sainz, Hamilton, Verstappen, and Oscar 6.7. Then is Russell 10.",
+      "segments": [
+        {
+          "start": 1.151,
+          "end": 1.657,
+          "hnr": 7.708,
+          "centroid": 736.1,
+          "channel": "engineer",
+          "duration_s": 0.506
+        },
+        {
+          "start": 4.604,
+          "end": 4.964,
+          "hnr": 7.913,
+          "centroid": 2273.3,
+          "channel": "driver",
+          "duration_s": 0.36
+        },
+        {
+          "start": 9.231,
+          "end": 9.604,
+          "hnr": 11.597,
+          "centroid": 610.4,
+          "channel": "engineer",
+          "duration_s": 0.373
+        }
+      ],
+      "driver_speech_s": 0.36,
+      "engineer_speech_s": 0.879,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 0.879,
+        "voiced_s": 0.773,
+        "f0_mean": 139.1703,
+        "f0_std": 11.8769,
+        "f0_range": 38.4388,
+        "voiced_fraction": 0.6716,
+        "rms_mean": 0.1172,
+        "intensity_mean": 73.2906,
+        "intensity_std": 4.9704,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.7848,
+        "shimmer": 13.5775,
+        "hnr": 8.7602,
+        "word_count": 15,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.896,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_LANNOR01_4_20231022_202737",
+      "lap_number": 15,
+      "transcription": "Okay, Lando, looks like Hamilton behind is pushing a bit on you. When he tried it yesterday, he did get off. If we could maintain the gap, we would, but also, plan A, target plus five. Yeah, I'm phase zero. I'll do a lot of the minutes.",
+      "segments": [
+        {
+          "start": 0.948,
+          "end": 2.041,
+          "hnr": 1.603,
+          "centroid": 1740.9,
+          "channel": "driver",
+          "duration_s": 1.093
+        },
+        {
+          "start": 4.201,
+          "end": 5.428,
+          "hnr": 5.888,
+          "centroid": 1047.6,
+          "channel": "engineer",
+          "duration_s": 1.227
+        },
+        {
+          "start": 7.921,
+          "end": 8.388,
+          "hnr": 10.298,
+          "centroid": 361.9,
+          "channel": "engineer",
+          "duration_s": 0.467
+        },
+        {
+          "start": 10.961,
+          "end": 11.521,
+          "hnr": 3.538,
+          "centroid": 709.7,
+          "channel": "engineer",
+          "duration_s": 0.56
+        },
+        {
+          "start": 12.681,
+          "end": 13.455,
+          "hnr": 4.137,
+          "centroid": 1969.9,
+          "channel": "driver",
+          "duration_s": 0.774
+        },
+        {
+          "start": 14.815,
+          "end": 16.535,
+          "hnr": 2.263,
+          "centroid": 3122.0,
+          "channel": "driver",
+          "duration_s": 1.72
+        }
+      ],
+      "driver_speech_s": 3.587,
+      "engineer_speech_s": 2.254,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 3.587,
+        "voiced_s": 3.493,
+        "f0_mean": 145.4041,
+        "f0_std": 35.6026,
+        "f0_range": 123.4691,
+        "voiced_fraction": 0.2827,
+        "rms_mean": 0.063,
+        "intensity_mean": 66.5939,
+        "intensity_std": 5.0089,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.973,
+        "shimmer": 10.8621,
+        "hnr": 1.9279,
+        "word_count": 29,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": 0.7699,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": {
+        "duration_s": 2.254,
+        "voiced_s": 2.16,
+        "f0_mean": 142.3717,
+        "f0_std": 39.6099,
+        "f0_range": 38.6748,
+        "voiced_fraction": 0.5763,
+        "rms_mean": 0.1181,
+        "intensity_mean": 72.6802,
+        "intensity_std": 5.2912,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3057,
+        "shimmer": 13.009,
+        "hnr": 6.2435,
+        "word_count": 18,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6921,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_LANNOR01_4_20231022_203021",
+      "lap_number": 16,
+      "transcription": "I don't know what's going on, it's in 8 and 10 9, but I'm struggling a lot with the balance. Okay, we're on it.",
+      "segments": [
+        {
+          "start": 1.975,
+          "end": 7.468,
+          "hnr": 1.652,
+          "centroid": 2506.1,
+          "channel": "driver",
+          "duration_s": 5.493
+        },
+        {
+          "start": 8.001,
+          "end": 8.801,
+          "hnr": 10.913,
+          "centroid": 737.65,
+          "channel": "engineer",
+          "duration_s": 0.8
+        }
+      ],
+      "driver_speech_s": 5.493,
+      "engineer_speech_s": 0.8,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 5.493,
+        "voiced_s": 5.387,
+        "f0_mean": 150.8817,
+        "f0_std": 16.3172,
+        "f0_range": 44.6609,
+        "voiced_fraction": 0.1628,
+        "rms_mean": 0.0566,
+        "intensity_mean": 66.3348,
+        "intensity_std": 4.6188,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8464,
+        "shimmer": 12.6268,
+        "hnr": 1.6162,
+        "word_count": 21,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 0.8,
+        "voiced_s": 0.667,
+        "f0_mean": 142.5436,
+        "f0_std": 21.9173,
+        "f0_range": 56.4693,
+        "voiced_fraction": 0.6557,
+        "rms_mean": 0.0893,
+        "intensity_mean": 67.8358,
+        "intensity_std": 7.6416,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7603,
+        "shimmer": 14.434,
+        "hnr": 11.244,
+        "word_count": 3,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_LANNOR01_4_20231022_203114",
+      "lap_number": 17,
+      "transcription": "Nando, try and avoid the curb through there. The wind is inconsistent, which might be what you're feeling.",
+      "segments": [
+        {
+          "start": 1.977,
+          "end": 2.924,
+          "hnr": 4.981,
+          "centroid": 1247.6,
+          "channel": "engineer",
+          "duration_s": 0.947
+        },
+        {
+          "start": 3.044,
+          "end": 3.871,
+          "hnr": 1.503,
+          "centroid": 1606.8,
+          "channel": "driver",
+          "duration_s": 0.827
+        },
+        {
+          "start": 4.937,
+          "end": 5.817,
+          "hnr": 2.436,
+          "centroid": 2503.0,
+          "channel": "driver",
+          "duration_s": 0.88
+        },
+        {
+          "start": 5.844,
+          "end": 6.404,
+          "hnr": 5.626,
+          "centroid": 580.0,
+          "channel": "engineer",
+          "duration_s": 0.56
+        }
+      ],
+      "driver_speech_s": 1.707,
+      "engineer_speech_s": 1.507,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.707,
+        "voiced_s": 1.613,
+        "f0_mean": 156.3638,
+        "f0_std": 58.3869,
+        "f0_range": 141.6244,
+        "voiced_fraction": 0.3534,
+        "rms_mean": 0.0725,
+        "intensity_mean": 69.8614,
+        "intensity_std": 3.8202,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.4281,
+        "shimmer": 13.3515,
+        "hnr": 0.9275,
+        "word_count": 10,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": 0.3844,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 1.507,
+        "voiced_s": 1.413,
+        "f0_mean": 145.2592,
+        "f0_std": 13.1897,
+        "f0_range": 39.225,
+        "voiced_fraction": 0.5726,
+        "rms_mean": 0.1149,
+        "intensity_mean": 72.7283,
+        "intensity_std": 5.3269,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8677,
+        "shimmer": 10.8961,
+        "hnr": 5.1649,
+        "word_count": 8,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6596,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_LANNOR01_4_20231022_203306",
+      "lap_number": 18,
+      "transcription": "And then there'll be brakes on when you come to a stop. We'll be doing outlap one, stint two. Outlap one, stint two.",
+      "segments": [
+        {
+          "start": 0.643,
+          "end": 1.389,
+          "hnr": 4.155,
+          "centroid": 842.4,
+          "channel": "engineer",
+          "duration_s": 0.746
+        },
+        {
+          "start": 1.669,
+          "end": 2.056,
+          "hnr": 8.66,
+          "centroid": 620.5,
+          "channel": "engineer",
+          "duration_s": 0.387
+        },
+        {
+          "start": 3.629,
+          "end": 4.016,
+          "hnr": 11.117,
+          "centroid": 502.8,
+          "channel": "engineer",
+          "duration_s": 0.387
+        },
+        {
+          "start": 4.643,
+          "end": 6.509,
+          "hnr": 1.638,
+          "centroid": 1620.6,
+          "channel": "driver",
+          "duration_s": 1.866
+        }
+      ],
+      "driver_speech_s": 1.866,
+      "engineer_speech_s": 1.52,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.866,
+        "voiced_s": 1.76,
+        "f0_mean": 141.9722,
+        "f0_std": 47.7817,
+        "f0_range": 37.3426,
+        "voiced_fraction": 0.3904,
+        "rms_mean": 0.1175,
+        "intensity_mean": 72.1634,
+        "intensity_std": 5.6982,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.9019,
+        "shimmer": 15.3661,
+        "hnr": 1.6375,
+        "word_count": 13,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 1.52,
+        "voiced_s": 1.427,
+        "f0_mean": 123.0913,
+        "f0_std": 10.3348,
+        "f0_range": 33.7751,
+        "voiced_fraction": 0.7797,
+        "rms_mean": 0.0929,
+        "intensity_mean": 70.3262,
+        "intensity_std": 5.5876,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2863,
+        "shimmer": 10.5,
+        "hnr": 7.3533,
+        "word_count": 10,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5494,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_LANNOR01_4_20231022_203649",
+      "lap_number": 20,
+      "transcription": "I landed just be careful of the apex goad in turn nine.",
+      "segments": [
+        {
+          "start": 0.789,
+          "end": 2.509,
+          "hnr": 3.15,
+          "centroid": 1219.6,
+          "channel": "engineer",
+          "duration_s": 1.72
+        },
+        {
+          "start": 2.883,
+          "end": 4.243,
+          "hnr": 8.559,
+          "centroid": 1243.9,
+          "channel": "engineer",
+          "duration_s": 1.36
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.08,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.08,
+        "voiced_s": 2.987,
+        "f0_mean": 140.5881,
+        "f0_std": 44.8865,
+        "f0_range": 168.7103,
+        "voiced_fraction": 0.5021,
+        "rms_mean": 0.0919,
+        "intensity_mean": 70.2289,
+        "intensity_std": 5.6424,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1237,
+        "shimmer": 12.0431,
+        "hnr": 4.8471,
+        "word_count": 12,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1083,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_LANNOR01_4_20231022_204311",
+      "lap_number": 24,
+      "transcription": "Our race is with Verstappen. He's gone medium, medium, so has to stop again. We think plan B. Do you agree? Yeah, I think so.",
+      "segments": [
+        {
+          "start": 4.001,
+          "end": 5.068,
+          "hnr": 8.114,
+          "centroid": 784.6,
+          "channel": "engineer",
+          "duration_s": 1.067
+        },
+        {
+          "start": 5.881,
+          "end": 7.295,
+          "hnr": 7.479,
+          "centroid": 1044.3,
+          "channel": "engineer",
+          "duration_s": 1.414
+        },
+        {
+          "start": 10.295,
+          "end": 10.828,
+          "hnr": 4.895,
+          "centroid": 1745.3,
+          "channel": "driver",
+          "duration_s": 0.533
+        }
+      ],
+      "driver_speech_s": 0.533,
+      "engineer_speech_s": 2.481,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.481,
+        "voiced_s": 2.387,
+        "f0_mean": 150.3649,
+        "f0_std": 30.9354,
+        "f0_range": 44.4175,
+        "voiced_fraction": 0.7282,
+        "rms_mean": 0.1008,
+        "intensity_mean": 70.2272,
+        "intensity_std": 6.4038,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0985,
+        "shimmer": 10.6156,
+        "hnr": 7.444,
+        "word_count": 21,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2468,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_LANNOR01_4_20231022_204433",
+      "lap_number": 25,
+      "transcription": "And Lando, we think for the dash, turn one and turn twenty are the best places.",
+      "segments": [
+        {
+          "start": 1.739,
+          "end": 2.779,
+          "hnr": 2.229,
+          "centroid": 1312.9,
+          "channel": "engineer",
+          "duration_s": 1.04
+        },
+        {
+          "start": 3.192,
+          "end": 3.552,
+          "hnr": 2.03,
+          "centroid": 1964.3,
+          "channel": "driver",
+          "duration_s": 0.36
+        },
+        {
+          "start": 3.579,
+          "end": 4.072,
+          "hnr": 11.926,
+          "centroid": 670.9,
+          "channel": "engineer",
+          "duration_s": 0.493
+        }
+      ],
+      "driver_speech_s": 0.36,
+      "engineer_speech_s": 1.533,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.533,
+        "voiced_s": 1.427,
+        "f0_mean": 142.2112,
+        "f0_std": 14.153,
+        "f0_range": 51.5599,
+        "voiced_fraction": 0.5546,
+        "rms_mean": 0.0984,
+        "intensity_mean": 71.3197,
+        "intensity_std": 4.952,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.2539,
+        "shimmer": 13.133,
+        "hnr": 5.4577,
+        "word_count": 13,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3429,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_LANNOR01_4_20231022_204742",
+      "lap_number": 26,
+      "transcription": "And Lando, we think for the dash, turn 1 and turn 20 are the best places. Here you go, front left. Okay, we're on it. Be careful, pace 3 to 6, because it seems to hurt 8 to 9.",
+      "segments": [
+        {
+          "start": 0.565,
+          "end": 1.605,
+          "hnr": 2.541,
+          "centroid": 1325.7,
+          "channel": "engineer",
+          "duration_s": 1.04
+        },
+        {
+          "start": 2.019,
+          "end": 2.379,
+          "hnr": 1.603,
+          "centroid": 1898.7,
+          "channel": "driver",
+          "duration_s": 0.36
+        },
+        {
+          "start": 2.405,
+          "end": 2.912,
+          "hnr": 11.002,
+          "centroid": 697.0,
+          "channel": "engineer",
+          "duration_s": 0.507
+        },
+        {
+          "start": 5.792,
+          "end": 6.592,
+          "hnr": 3.749,
+          "centroid": 1646.9,
+          "channel": "driver",
+          "duration_s": 0.8
+        },
+        {
+          "start": 7.419,
+          "end": 7.952,
+          "hnr": null,
+          "centroid": 3375.5,
+          "channel": "driver",
+          "duration_s": 0.533
+        },
+        {
+          "start": 8.325,
+          "end": 9.285,
+          "hnr": 9.448,
+          "centroid": 674.7,
+          "channel": "engineer",
+          "duration_s": 0.96
+        }
+      ],
+      "driver_speech_s": 1.693,
+      "engineer_speech_s": 2.507,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.693,
+        "voiced_s": 1.587,
+        "f0_mean": 134.4774,
+        "f0_std": 20.9829,
+        "f0_range": 68.6656,
+        "voiced_fraction": 0.3712,
+        "rms_mean": 0.0641,
+        "intensity_mean": 65.8401,
+        "intensity_std": 6.1194,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6174,
+        "shimmer": 11.0078,
+        "hnr": 3.2284,
+        "word_count": 16,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7146,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": {
+        "duration_s": 2.507,
+        "voiced_s": 2.413,
+        "f0_mean": 140.7562,
+        "f0_std": 11.1118,
+        "f0_range": 37.0795,
+        "voiced_fraction": 0.5381,
+        "rms_mean": 0.1093,
+        "intensity_mean": 70.6111,
+        "intensity_std": 6.2105,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.2635,
+        "shimmer": 12.4733,
+        "hnr": 6.8956,
+        "word_count": 23,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7125,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_LANNOR01_4_20231022_204942",
+      "lap_number": 28,
+      "transcription": "Rando notices bad timing, track limits, second strike, turn nineteen.",
+      "segments": [
+        {
+          "start": 0.525,
+          "end": 2.099,
+          "hnr": 1.187,
+          "centroid": 1863.3,
+          "channel": "driver",
+          "duration_s": 1.574
+        },
+        {
+          "start": 3.525,
+          "end": 4.072,
+          "hnr": 3.491,
+          "centroid": 1662.5,
+          "channel": "driver",
+          "duration_s": 0.547
+        }
+      ],
+      "driver_speech_s": 2.121,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.121,
+        "voiced_s": 2.027,
+        "f0_mean": 135.1631,
+        "f0_std": 17.6657,
+        "f0_range": 57.5485,
+        "voiced_fraction": 0.3434,
+        "rms_mean": 0.0969,
+        "intensity_mean": 71.1178,
+        "intensity_std": 4.9467,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.4091,
+        "shimmer": 12.5456,
+        "hnr": 1.6266,
+        "word_count": 10,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": 0.402,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_LANNOR01_4_20231022_205202",
+      "lap_number": 29,
+      "transcription": "I don't know if he went off or not, hard to see from my side.",
+      "segments": [
+        {
+          "start": 4.204,
+          "end": 7.364,
+          "hnr": 2.823,
+          "centroid": 1899.8,
+          "channel": "driver",
+          "duration_s": 3.16
+        }
+      ],
+      "driver_speech_s": 3.16,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 3.16,
+        "voiced_s": 3.067,
+        "f0_mean": 140.9572,
+        "f0_std": 17.3954,
+        "f0_range": 35.8991,
+        "voiced_fraction": 0.3373,
+        "rms_mean": 0.0845,
+        "intensity_mean": 68.3236,
+        "intensity_std": 6.2509,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.708,
+        "shimmer": 13.0937,
+        "hnr": 2.7301,
+        "word_count": 15,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_LANNOR01_4_20231022_205322",
+      "lap_number": 30,
+      "transcription": "Suggest strat 13, strat 13. Yeah, I just don't have the face at the minute.",
+      "segments": [
+        {
+          "start": 0.777,
+          "end": 1.831,
+          "hnr": 0.002,
+          "centroid": 2311.2,
+          "channel": "driver",
+          "duration_s": 1.054
+        },
+        {
+          "start": 2.937,
+          "end": 3.497,
+          "hnr": 5.86,
+          "centroid": 1474.0,
+          "channel": "engineer",
+          "duration_s": 0.56
+        },
+        {
+          "start": 5.577,
+          "end": 6.377,
+          "hnr": 1.36,
+          "centroid": 1830.7,
+          "channel": "driver",
+          "duration_s": 0.8
+        }
+      ],
+      "driver_speech_s": 1.854,
+      "engineer_speech_s": 0.56,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.854,
+        "voiced_s": 1.76,
+        "f0_mean": 156.9164,
+        "f0_std": 18.3394,
+        "f0_range": 48.0392,
+        "voiced_fraction": 0.1862,
+        "rms_mean": 0.0931,
+        "intensity_mean": 69.6117,
+        "intensity_std": 5.7412,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.5429,
+        "shimmer": 18.1542,
+        "hnr": 0.4776,
+        "word_count": 12,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": 0.6689,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_LANNOR01_4_20231022_205621",
+      "lap_number": 31,
+      "transcription": "Truck limits for stuff in the second to last corner. Okay.",
+      "segments": [
+        {
+          "start": 3.389,
+          "end": 6.243,
+          "hnr": -1.248,
+          "centroid": 3505.8,
+          "channel": "driver",
+          "duration_s": 2.854
+        },
+        {
+          "start": 6.443,
+          "end": 7.323,
+          "hnr": 5.565,
+          "centroid": 1183.9,
+          "channel": "engineer",
+          "duration_s": 0.88
+        }
+      ],
+      "driver_speech_s": 2.854,
+      "engineer_speech_s": 0.88,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.854,
+        "voiced_s": 2.76,
+        "f0_mean": 146.7072,
+        "f0_std": 17.8545,
+        "f0_range": 47.0594,
+        "voiced_fraction": 0.16,
+        "rms_mean": 0.0797,
+        "intensity_mean": 70.2043,
+        "intensity_std": 3.7676,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.3775,
+        "shimmer": 11.1801,
+        "hnr": -1.0077,
+        "word_count": 8,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 0.88,
+        "voiced_s": 0.773,
+        "f0_mean": 164.0735,
+        "f0_std": 8.4512,
+        "f0_range": 26.2751,
+        "voiced_fraction": 0.1642,
+        "rms_mean": 0.0757,
+        "intensity_mean": 66.7359,
+        "intensity_std": 5.9873,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.3879,
+        "shimmer": 14.2036,
+        "hnr": 4.3053,
+        "word_count": 3,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_LANNOR01_4_20231022_210148",
+      "lap_number": 35,
+      "transcription": "Yeah, face zero, I mean. Okay. How's the balance? How's the balance? It's fine, like. Up one, maybe.",
+      "segments": [
+        {
+          "start": 0.549,
+          "end": 1.016,
+          "hnr": 5.308,
+          "centroid": 1462.7,
+          "channel": "engineer",
+          "duration_s": 0.467
+        },
+        {
+          "start": 1.083,
+          "end": 1.856,
+          "hnr": 4.914,
+          "centroid": 2014.8,
+          "channel": "driver",
+          "duration_s": 0.773
+        },
+        {
+          "start": 2.309,
+          "end": 9.056,
+          "hnr": 3.474,
+          "centroid": 2156.6,
+          "channel": "driver",
+          "duration_s": 6.747
+        }
+      ],
+      "driver_speech_s": 7.52,
+      "engineer_speech_s": 0.467,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 7.52,
+        "voiced_s": 7.413,
+        "f0_mean": 152.9113,
+        "f0_std": 21.7317,
+        "f0_range": 72.4444,
+        "voiced_fraction": 0.2575,
+        "rms_mean": 0.0529,
+        "intensity_mean": 65.0159,
+        "intensity_std": 5.0724,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7826,
+        "shimmer": 11.5337,
+        "hnr": 3.6981,
+        "word_count": 17,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.0568,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_LANNOR01_4_20231022_210250",
+      "lap_number": 35,
+      "transcription": "Just a reminder, this is outlap two, if not outlap three. Russell's the car behind, four seconds. Leclerc ahead, three.",
+      "segments": [
+        {
+          "start": 0.533,
+          "end": 1.507,
+          "hnr": 8.541,
+          "centroid": 1264.1,
+          "channel": "engineer",
+          "duration_s": 0.974
+        },
+        {
+          "start": 1.88,
+          "end": 3.333,
+          "hnr": 7.399,
+          "centroid": 770.45,
+          "channel": "engineer",
+          "duration_s": 1.453
+        },
+        {
+          "start": 4.707,
+          "end": 5.147,
+          "hnr": 10.093,
+          "centroid": 937.1,
+          "channel": "engineer",
+          "duration_s": 0.44
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.867,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.867,
+        "voiced_s": 2.72,
+        "f0_mean": 130.4567,
+        "f0_std": 16.1289,
+        "f0_range": 35.0761,
+        "voiced_fraction": 0.5752,
+        "rms_mean": 0.1115,
+        "intensity_mean": 71.9278,
+        "intensity_std": 6.1775,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1031,
+        "shimmer": 11.8489,
+        "hnr": 7.7557,
+        "word_count": 20,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3786,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_LANNOR01_4_20231022_211146",
+      "lap_number": 40,
+      "transcription": "Okay, Lander, good work. So Hamilton pitted. He is six seconds behind. Did a slow outlap and now pushing.",
+      "segments": [
+        {
+          "start": 1.615,
+          "end": 2.068,
+          "hnr": 4.76,
+          "centroid": 1169.2,
+          "channel": "engineer",
+          "duration_s": 0.453
+        },
+        {
+          "start": 3.588,
+          "end": 4.095,
+          "hnr": 4.363,
+          "centroid": 1908.8,
+          "channel": "driver",
+          "duration_s": 0.507
+        },
+        {
+          "start": 6.508,
+          "end": 6.961,
+          "hnr": -1.373,
+          "centroid": 1746.2,
+          "channel": "driver",
+          "duration_s": 0.453
+        }
+      ],
+      "driver_speech_s": 0.96,
+      "engineer_speech_s": 0.453,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 0.96,
+        "voiced_s": 0.853,
+        "f0_mean": 195.9408,
+        "f0_std": 54.988,
+        "f0_range": 134.9931,
+        "voiced_fraction": 0.137,
+        "rms_mean": 0.0728,
+        "intensity_mean": 68.9293,
+        "intensity_std": 5.0695,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 4.366,
+        "shimmer": 15.4488,
+        "hnr": 2.1312,
+        "word_count": 13,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7154,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_LANNOR01_4_20231022_212236",
+      "lap_number": 47,
+      "transcription": "And though we think the best way to get the pack up is Red Button, Turn 3, Turn 4.",
+      "segments": [
+        {
+          "start": 0.284,
+          "end": 1.471,
+          "hnr": 5.675,
+          "centroid": 658.0,
+          "channel": "engineer",
+          "duration_s": 1.187
+        },
+        {
+          "start": 2.951,
+          "end": 3.777,
+          "hnr": 7.803,
+          "centroid": 1096.4,
+          "channel": "engineer",
+          "duration_s": 0.826
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.013,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.013,
+        "voiced_s": 1.907,
+        "f0_mean": 141.751,
+        "f0_std": 16.7445,
+        "f0_range": 61.9893,
+        "voiced_fraction": 0.4494,
+        "rms_mean": 0.0872,
+        "intensity_mean": 68.105,
+        "intensity_std": 6.8061,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.225,
+        "shimmer": 11.3286,
+        "hnr": 6.4097,
+        "word_count": 19,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4237,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_LANNOR01_4_20231022_214016",
+      "lap_number": 56,
+      "transcription": "Okay mate, that's P3, P3. Aye aye, that was a tough one. But another podium. What on boys and girls, well done. Good load of points, thank you very much. Good weekend. Yep, good effort mate.",
+      "segments": [
+        {
+          "start": 0.507,
+          "end": 2.893,
+          "hnr": 3.274,
+          "centroid": 1047.7,
+          "channel": "engineer",
+          "duration_s": 2.386
+        },
+        {
+          "start": 3.867,
+          "end": 4.693,
+          "hnr": 8.259,
+          "centroid": 1694.0,
+          "channel": "driver",
+          "duration_s": 0.826
+        },
+        {
+          "start": 5.52,
+          "end": 5.907,
+          "hnr": 6.613,
+          "centroid": 1887.2,
+          "channel": "driver",
+          "duration_s": 0.387
+        },
+        {
+          "start": 10.067,
+          "end": 10.613,
+          "hnr": 12.139,
+          "centroid": 1691.7,
+          "channel": "driver",
+          "duration_s": 0.546
+        },
+        {
+          "start": 11.707,
+          "end": 12.16,
+          "hnr": 5.675,
+          "centroid": 1316.0,
+          "channel": "engineer",
+          "duration_s": 0.453
+        }
+      ],
+      "driver_speech_s": 1.759,
+      "engineer_speech_s": 2.839,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.759,
+        "voiced_s": 1.653,
+        "f0_mean": 152.5886,
+        "f0_std": 14.1062,
+        "f0_range": 46.8726,
+        "voiced_fraction": 0.5839,
+        "rms_mean": 0.0829,
+        "intensity_mean": 69.0842,
+        "intensity_std": 5.8951,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 0.8927,
+        "shimmer": 6.6364,
+        "hnr": 9.4821,
+        "word_count": 14,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7393,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": {
+        "duration_s": 2.839,
+        "voiced_s": 2.72,
+        "f0_mean": 146.0263,
+        "f0_std": 20.1854,
+        "f0_range": 69.544,
+        "voiced_fraction": 0.4107,
+        "rms_mean": 0.1146,
+        "intensity_mean": 72.3365,
+        "intensity_std": 5.5424,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6914,
+        "shimmer": 10.2291,
+        "hnr": 3.4571,
+        "word_count": 22,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7564,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_LANNOR01_4_20231022_214231",
+      "lap_number": 56,
+      "transcription": "Aye aye, that was a tough one. Better not a podium.",
+      "segments": [
+        {
+          "start": 1.948,
+          "end": 2.921,
+          "hnr": 8.142,
+          "centroid": 1795.1,
+          "channel": "driver",
+          "duration_s": 0.973
+        },
+        {
+          "start": 3.335,
+          "end": 4.015,
+          "hnr": 7.458,
+          "centroid": 2380.3,
+          "channel": "driver",
+          "duration_s": 0.68
+        },
+        {
+          "start": 5.361,
+          "end": 5.815,
+          "hnr": 10.505,
+          "centroid": 1339.1,
+          "channel": "engineer",
+          "duration_s": 0.454
+        }
+      ],
+      "driver_speech_s": 1.653,
+      "engineer_speech_s": 0.454,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.653,
+        "voiced_s": 1.547,
+        "f0_mean": 156.1218,
+        "f0_std": 16.6348,
+        "f0_range": 49.9417,
+        "voiced_fraction": 0.4186,
+        "rms_mean": 0.0767,
+        "intensity_mean": 67.6265,
+        "intensity_std": 6.6533,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 0.8696,
+        "shimmer": 6.5768,
+        "hnr": 7.0964,
+        "word_count": 9,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2003,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_LANNOR01_4_20231022_215223",
+      "lap_number": 56,
+      "transcription": "What on boys and girls, well done. Good load of points, thank you very much. Good weekend. Yep, good effort mate. And Lando, driver of the day as well. Thanks, thanks fans. Basically a win then really.",
+      "segments": [
+        {
+          "start": 4.373,
+          "end": 4.92,
+          "hnr": 11.992,
+          "centroid": 1883.3,
+          "channel": "driver",
+          "duration_s": 0.547
+        },
+        {
+          "start": 6.093,
+          "end": 6.48,
+          "hnr": 5.937,
+          "centroid": 1468.7,
+          "channel": "engineer",
+          "duration_s": 0.387
+        },
+        {
+          "start": 12.133,
+          "end": 13.027,
+          "hnr": 11.403,
+          "centroid": 574.4,
+          "channel": "engineer",
+          "duration_s": 0.894
+        },
+        {
+          "start": 13.547,
+          "end": 14.0,
+          "hnr": 3.694,
+          "centroid": 952.7,
+          "channel": "engineer",
+          "duration_s": 0.453
+        },
+        {
+          "start": 15.28,
+          "end": 15.64,
+          "hnr": -2.281,
+          "centroid": 3672.2,
+          "channel": "driver",
+          "duration_s": 0.36
+        },
+        {
+          "start": 18.333,
+          "end": 18.92,
+          "hnr": 6.242,
+          "centroid": 2046.9,
+          "channel": "driver",
+          "duration_s": 0.587
+        }
+      ],
+      "driver_speech_s": 1.494,
+      "engineer_speech_s": 1.734,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.494,
+        "voiced_s": 1.4,
+        "f0_mean": 146.5698,
+        "f0_std": 4.3252,
+        "f0_range": 13.6949,
+        "voiced_fraction": 0.4914,
+        "rms_mean": 0.0696,
+        "intensity_mean": 67.7345,
+        "intensity_std": 5.3048,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 0.82,
+        "shimmer": 9.3198,
+        "hnr": 8.3548,
+        "word_count": 17,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.8973,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": {
+        "duration_s": 1.734,
+        "voiced_s": 1.64,
+        "f0_mean": 132.8011,
+        "f0_std": 23.8738,
+        "f0_range": 72.8738,
+        "voiced_fraction": 0.8074,
+        "rms_mean": 0.0846,
+        "intensity_mean": 69.8556,
+        "intensity_std": 5.6394,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6846,
+        "shimmer": 8.5161,
+        "hnr": 8.3566,
+        "word_count": 20,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7807,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    }
+  ]
+}

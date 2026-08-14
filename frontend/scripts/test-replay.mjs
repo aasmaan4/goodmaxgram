@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs'
 /**
  * Tests for Replay Mode's clock. No test framework — plain asserts, matching
  * eval/test_fusion.py. Run with `node frontend/scripts/test-replay.mjs`.
@@ -129,6 +130,22 @@ check('elapsed reads as mm:ss from the session start', () => {
 
 check('elapsed never goes negative when scrubbed to the very start', () => {
   assert.equal(elapsed(0, 1000 * 1000), '00:00')
+})
+
+console.log('\nconstants shared with the Python fusion layer')
+
+// The counterfactual panel needs the arousal band to answer "what would flip this".
+// That constant now exists in two languages, which is exactly how two sources of truth
+// start. Rather than port the fusion layer to JS, assert the two literals agree — the
+// cheapest possible guard against the one thing that can silently drift.
+check('AROUSAL_THRESHOLD matches backend/fusion.py', () => {
+  const js = readFileSync(new URL('../src/components/Contributions.jsx', import.meta.url), 'utf8')
+  const py = readFileSync(new URL('../../backend/fusion.py', import.meta.url), 'utf8')
+  const jsValue = js.match(/const AROUSAL_THRESHOLD = ([\d.]+)/)?.[1]
+  const pyValue = py.match(/^AROUSAL_THRESHOLD = ([\d.]+)/m)?.[1]
+  assert.ok(jsValue, 'no AROUSAL_THRESHOLD in Contributions.jsx')
+  assert.ok(pyValue, 'no AROUSAL_THRESHOLD in fusion.py')
+  assert.equal(Number(jsValue), Number(pyValue))
 })
 
 console.log(`\n${PASSED.length} passed, ${FAILED.length} failed`)

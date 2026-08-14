@@ -1,5 +1,7 @@
 # The Silent Co-Driver
 
+[![CI](https://github.com/himanshufound/goodmaxgram/actions/workflows/ci.yml/badge.svg)](https://github.com/himanshufound/goodmaxgram/actions/workflows/ci.yml)
+
 ### Hear the moment the dashboard missed.
 
 **The Silent Co-Driver** turns real F1 team radio into a focused attention queue: the few
@@ -20,14 +22,24 @@ Race engineers are already watching lap deltas, tyres, weather, and strategy. Ra
 second signal—tone—but it is easy to miss in a busy session. The Silent Co-Driver makes that
 signal reviewable without pretending it is certain.
 
-For the demo, follow **2024 Hungarian GP · Lando Norris · 32 radio clips · 70 laps**:
+The corpus is **47 driver-attributable clips across 5 driver-weekends** — Norris, Verstappen,
+Russell and Piastri — switchable from the session picker. The demo follows the densest of them,
+**2024 Hungarian GP · Lando Norris · 32 radio clips · 70 laps**:
 
-1. **Start in Replay Mode.** The session moves at presentation speed and pauses at a noteworthy
-   radio moment.
-2. **Inspect the evidence.** A waveform and transcript sit next to an arousal × valence position,
-   confidence, exact feature contributions, and lap context.
-3. **Listen and decide.** The system routes attention; the human makes the call. Confounds and
+1. **Press `S` for the guided tour.** Five moments in the order that makes the argument, ending
+   on a driver being congratulated while his voice reads FATIGUED.
+2. **Press `B` for the blind pit wall.** Every voice-derived panel switches off, leaving what a
+   conventional timing screen shows. **2 of 5** flagged moments are not visible there.
+3. **Press `P` to hear it.** The clip plays with the playhead tracking the waveform, and the
+   driver/engineer band lights up as each speaker talks — so the speaker separation is something
+   you check rather than something we assert.
+4. **Inspect the evidence.** Waveform and transcript sit next to an arousal × valence position,
+   confidence, exact feature contributions, lap context, and **where on the circuit the call
+   happened** — a map traced from real position samples, not a stored graphic. Confounds and
    uncertainty stay visible rather than being polished away.
+
+`R` runs Replay Mode, which plays the session in accelerated time; `D` scales the interface up
+for a projector.
 
 The demo is precomputed and bundled, so it remains reliable without a live inference call or a
 rate-limited motorsport API.
@@ -37,7 +49,7 @@ rate-limited motorsport API.
 | Instead of | The Silent Co-Driver does |
 |---|---|
 | A black-box “emotion score” | Uses an **arousal × valence** map, with confidence and flags beside every state. |
-| Treating every loud driver alike | Normalises against that driver's own session baseline. |
+| Treating every loud driver alike | Normalises against that driver's own session baseline — and **shows it**: two clips 0.1 Hz apart on raw pitch, from different drivers, read CALM and ENERGISED. |
 | A mysterious alert | Displays the linear model's exact `weight × z` contribution for each signal. |
 | Ignoring race conditions | Places each alert beside tyre age, lap timing, weather, and track-status context. |
 | Hiding uncertainty | Marks insufficient speech, mixed channels, boundary joins, and provisional baselines explicitly. |
@@ -61,6 +73,28 @@ channel the audio models never see.
 
 ## Built for a skeptical judge
 
+- **Validated without hand labels.** There are no hand labels, so no accuracy figure is quoted.
+  Instead the pipeline is put through **known-answer tests**: audio is manipulated in ways whose
+  correct effect is known in advance, and the output must move as predicted. Raise the speaker's
+  pitch and `f0_mean` must rise; flatten their intonation and `f0_std` must fall; halve the gain
+  and *nothing* may change; hand it pure static and it must refuse to answer. **46 of 56
+  predictions hold** on the demo weekend — and the misses were more useful than the hits
+  (see [the report](eval/report.md)). Run it yourself with `make perturb`.
+- **It holds on drivers and races we never tuned on.** The same frozen weights, run over
+  every scored driver-weekend: **82% on the one the project was developed against, 84%
+  across the six it was not** (57 clips). Gain invariance and the refusal path held on every
+  single one. The held-out rate being level with the tuned rate is the evidence that the
+  thresholds are not fitted to the demo session — [the comparison](eval/generalisation.md),
+  via `make generalise`. Per-weekend it ranges 71% to 92%, and that spread is reported
+  rather than averaged away. Note the unit is a driver-weekend, not a race: Hamilton and
+  Verstappen at the *tuned* Grand Prix are still held-out drivers, and both score above it.
+- **Corroborated by things that never heard the audio.** Three channels, none of them a
+  microphone: brake and throttle variance from car telemetry, the nearest race-control message in
+  time, and **on-track overtakes**. The lap-2 call lands **9.6s after** race control logged
+  `TURN 1 INCIDENT INVOLVING CAR 1 (VER)`. Lap 17's *"100% pace, please"* sits **eleven seconds
+  before** he loses the position; lap 68's *"you don't need to say anything"* sits **forty-five
+  seconds after** his own teammate comes past. Agreement between a microphone and a timing feed is
+  not circular the way agreement between two audio features would be.
 - **Real, aligned data.** The radio dataset's timestamps were verified against OpenF1 team-radio
   timestamps at **0.0s across 32/32 tested clips**. This is *verified alignment*, not a claim of
   independent cross-validation.
@@ -73,9 +107,43 @@ channel the audio models never see.
 
 ## What we won't claim
 
-There are **no hand labels yet**, so this project reports **no accuracy percentage**. The current
-demo has only **8 driver-attributable clips**; leave-one-out baseline scoring uses `n=7`, below the
-project's own stability threshold. Every fixture therefore declares `baseline_unstable: true`.
+There are **no hand labels yet**, so this project reports **no accuracy percentage**.
+
+The corpus is **47 driver-attributable clips across 5 driver-weekends**. Three of those weekends
+now clear the project's own baseline threshold — 2023 United States / Norris (n=14), 2023 Miami /
+Verstappen (n=10), 2023 Monaco / Russell (n=10) — and their fixtures no longer carry
+`baseline_unstable`. The demo session itself still does: 2024 Hungarian has n=8, and leave-one-out
+scores each clip against 7.
+
+**The speaker separation is letting a second voice through, and we found it by checking.** In
+every session with enough clips, the pitch of the assigned "driver" channel splits into two
+clusters with a clean gap holding 36–68% of the range — Verstappen at Hungarian runs 101 to
+219 Hz with a hole in the middle, which is not one person. Pitch is an independent check here,
+because the separation clusters on spectral centroid and never sees it. 13 of 68 clips carry
+`speaker_suspect` as a result, and the interface shows the flag rather than hiding it — including
+on a clip in the guided tour. They are flagged, not dropped: choosing which cluster is the driver
+would be assuming the answer, and that needs a human ear.
+
+Two of the seven weekends we swept produced **no usable output at all** and are excluded rather
+than patched: the speaker separation degenerated into a single cluster there, and forcing a split
+would have invented driver speech. `scripts/13_sweep.py` reports them as failures.
+
+**The 46/56 above is not an accuracy figure and must not be quoted as one.** It says the
+*instrument* responds correctly to known inputs — the equivalent of checking a pressure gauge
+against a known pressure. It says nothing about whether the arousal axis matches what a human
+would call stress. That is a question about the construct, and it needs the hand-labelled set in
+[labelling.md](docs/labelling.md).
+
+Two of the misses are worth more than the passes, and both are recorded rather than buried:
+
+- **`pause_ratio` is inert.** It carries the only negative weight in the model and is the term
+  the fatigue signature is meant to lean on — and it reaches the output on **zero** of 8 clips,
+  because only 2 carry the measure and the robust baseline needs 3. The numbers are not wrong
+  (the fusion renormalises correctly), but any description crediting pause structure with a role
+  in the current output would be overclaiming.
+- **The refusal path was open.** `insufficient_speech` tested an intensity measure, which cannot
+  tell speech from static, so 2 of 8 pure-noise clips came back with a confident label. Fixed
+  (C27), and the test now holds 8/8.
 
 We also do not claim that a vocal state **causes** lap degradation, that small-sample results are
 statistically significant, or that the dataset and OpenF1 are independent sources. This is a
@@ -116,6 +184,8 @@ Useful checks:
 ```bash
 make test       # fusion and correlation tests
 make validate   # frozen payload-schema validation
+make perturb    # known-answer validation — writes eval/report.md
+make audio      # build the playable clips into frontend/public/audio/
 ```
 
 ## Project guide
