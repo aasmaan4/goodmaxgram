@@ -145,6 +145,28 @@ across 4 drivers — 3 or 4 each, against a per-driver baseline threshold of 8. 
 if segment boundaries are ever validated by ear (see §4), because that is the assumption
 the whole measure rests on.
 
+**Data-derived 2-means seeds — measured, and reverted.** The seeds in
+`09_segment_speakers.py` are hardcoded at 1240/2380 Hz and were derived from one session,
+so the obvious suspicion is that C30's degeneracies are a seeding artefact rather than a
+property of the audio. **They are.** Seeding from the pool's own quartiles instead recovers
+all three refused weekends: Sainz separates at 605/1206 Hz with ratio 3.06 and yields 9
+driver clips, Australian/Norris at 623/1308 (ratio 4.17), Hungarian/Piastri at 679/1439
+(ratio 4.23). Sainz's real clusters are nowhere near the hardcoded seeds, which is exactly
+why every one of his segments fell on one side of the fixed boundary. It is worth +19 clips.
+
+It was still reverted, for two measured reasons. **It does not fix C33**: re-swept with
+data-derived seeds, f0 bimodality is unchanged at 9 of 9 sessions, so the contamination is
+not a seeding problem. And it **removes the only detectable failure mode** — with fixed
+seeds a bad session announces itself with `separation_ratio == 0.00`, whereas data-derived
+seeds always find two clusters and always report a healthy-looking 2.4–4.2, including on a
+session that may contain one speaker. That is the "invent a driver who was never there"
+failure this script's own docstring warns about, made silent.
+
+So: the fixed seeds are demonstrably wrong for some drivers AND the alternative is not
+safe to ship blind. Both facts are needed by whoever resolves this properly, and resolving
+it properly means validating a handful of segments by ear first (§4). Do that before
+changing the seeds, not after.
+
 **Mini-sector flags — see C28.** Same shape of failure: a plausible signal that turned out
 to be measuring the data source rather than the race.
 
