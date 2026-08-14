@@ -53,8 +53,15 @@ export default function TrackMap({ outline = [], clips = [], selectedId, onSelec
     <div className="trackmap">
       <svg viewBox={`0 0 ${W} ${H}`} className="trackmap__svg" role="img"
            aria-label={`Circuit map showing where ${placed.length} radio calls happened`}>
+        {/* Drawn twice: a wide dark bed and a narrower light line over it. The single
+            dotted stroke read as a scattering of grey specks in a large empty panel —
+            two passes turn the same 1,329 samples into something that reads as asphalt,
+            without inventing a circuit graphic or changing what the dots are. */}
         {outline.length > 0 && (
-          <path d={track} className="trackmap__track" strokeLinecap="round" fill="none" />
+          <>
+            <path d={track} className="trackmap__bed" strokeLinecap="round" fill="none" />
+            <path d={track} className="trackmap__track" strokeLinecap="round" fill="none" />
+          </>
         )}
 
         {placed.map((clip) => {

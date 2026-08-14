@@ -5,8 +5,10 @@
   align-items: center;
   gap: var(--s-5);
   flex-wrap: wrap;
-  padding: var(--s-2) var(--s-4);
+  /* Top padding carries the 6px kerb painted as the first background layer. */
+  padding: calc(var(--s-2) + 6px) var(--s-4) var(--s-2);
   background:
+    var(--kerb) top left / 100% 6px repeat-x,
     /* The livery bleeds in from the leading edge and dies within a third of the bar, so
        the driver on screen is legible at a glance from across a room without the colour
        ever reaching the panels below, where hue means a reading. */
@@ -17,6 +19,20 @@
   position: sticky;
   top: 0;
   z-index: var(--z-sticky);
+}
+
+/* The kerb. The racing gesture used to be a 1px diagonal rake tiled across the entire
+   viewport — ambient noise behind every chart, and bits the screenshare encoder spent on
+   a grid it could never resolve. Spent twice instead, at the two edges of the page, where
+   it reads instantly as a rumble strip and touches no data. 22px blocks because the
+   encoder keeps an edge that wide; at the rake's 1px it kept nothing. `--kerb` is in
+   tokens.css. */
+.attribution::before {
+  content: '';
+  display: block;
+  height: 6px;
+  margin-bottom: var(--s-5);
+  background: var(--kerb);
 }
 
 .sessionbar__id {
@@ -115,9 +131,8 @@
 
 .sessionbar__team {
   font-size: var(--t-3xs);
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: color-mix(in oklch, var(--team, var(--papaya)) 72%, var(--ink));
+  letter-spacing: 0.01em;
+  color: color-mix(in oklab, var(--team, var(--papaya)) 72%, var(--ink));
   white-space: nowrap;
 }
 
@@ -151,6 +166,7 @@
 }
 
 .srcpill {
+  font-weight: 500;
   display: inline-flex;
   align-items: center;
   gap: var(--s-2);
@@ -158,8 +174,7 @@
   border: 1px solid var(--line-bright);
   border-radius: 999px;
   font-size: var(--t-3xs);
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--ink-2);
 }
 
@@ -176,12 +191,12 @@
 }
 
 .demobtn {
+  font-weight: 500;
   padding: var(--s-1) var(--s-3);
   border: 1px solid var(--line-bright);
   border-radius: var(--radius);
   font-size: var(--t-3xs);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--ink-2);
   transition: background var(--d-fast) var(--ease-out-expo),
     color var(--d-fast) var(--ease-out-expo), border-color var(--d-fast) var(--ease-out-expo);
@@ -219,7 +234,7 @@
 .wave__canvas-wrap {
   position: relative;
   height: 172px;
-  background: oklch(0.165 0.012 250);
+  background: var(--well);
   border: 1px solid var(--line);
   cursor: crosshair;
   overflow: hidden;
@@ -277,8 +292,7 @@
   display: inline-flex;
   align-items: center;
   gap: var(--s-2);
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--ink-2);
 }
 
@@ -341,7 +355,7 @@
 .transcript {
   margin: var(--s-4) 0 0;
   padding: var(--s-3) var(--s-4);
-  background: oklch(0.165 0.012 250);
+  background: var(--well);
   border-left: 1px solid var(--line-bright);
   max-width: 68ch;
 }
@@ -458,8 +472,7 @@
 
 .flag__name {
   font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--sector-yellow);
 }
 
@@ -496,7 +509,7 @@
 .contrib__track {
   position: relative;
   height: 16px;
-  background: oklch(0.165 0.012 250);
+  background: var(--well);
 }
 
 .contrib__axis {
@@ -648,7 +661,7 @@
   padding: var(--s-2) var(--s-2) var(--s-2) 0;
   text-align: left;
   font-size: var(--t-2xs);
-  background: oklch(0.165 0.012 250);
+  background: var(--well);
   border-left: 3px solid var(--q);
   transition: background var(--d-fast) var(--ease-out-expo),
     transform var(--d-fast) var(--ease-out-expo);
@@ -660,7 +673,7 @@
 }
 
 .tower__row.is-selected {
-  background: color-mix(in oklch, var(--q) 14%, var(--surface-2));
+  background: color-mix(in oklab, var(--q) 14%, var(--surface-2));
 }
 
 .tower__pos {
@@ -741,13 +754,17 @@
   font-size: var(--t-sm);
 }
 
+/* The compound marking is filled now, not outlined. An outline at 2px is the first thing
+   a screenshare encoder softens; the fill survives, and the compound is one of the few
+   readings on this page that an F1 viewer identifies by colour before reading anything. */
 .ctx__tyre {
   display: inline-grid;
   place-items: center;
-  width: 1.6em;
-  height: 1.6em;
+  width: 1.7em;
+  height: 1.7em;
   border: 2px solid var(--c);
   border-radius: 50%;
+  background: color-mix(in oklch, var(--c) 22%, transparent);
   color: var(--c);
   font-style: normal;
   font-size: var(--t-3xs);
@@ -801,6 +818,34 @@
   transition: r var(--d-fast) var(--ease-out-expo);
 }
 
+/* The best-lap overlay is information, not an entrance — it does not draw in. */
+.lapchart__key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2) var(--s-4);
+  margin: var(--s-3) 0 0;
+  font-size: var(--t-3xs);
+  color: var(--ink-2);
+}
+
+.lapchart__key-item {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-2);
+}
+
+.lapchart__key-item::before {
+  content: '';
+  width: 14px;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--key-c);
+}
+
+.lapchart__key-item--session { --key-c: var(--sector-purple); }
+.lapchart__key-item--personal { --key-c: var(--sector-green); }
+.lapchart__key-item--flag { --key-c: color-mix(in oklch, var(--sector-yellow) 40%, transparent); }
+
 @media (prefers-reduced-motion: reduce) {
   .lapchart__line {
     animation: none;
@@ -808,22 +853,23 @@
   }
 }
 
+/* Apparatus, not a finding. A boxed footnote ranks with the data it qualifies; an
+   indented one reads as what it is. Not one word was cut — only the frame. */
 .caveat {
   margin: var(--s-4) 0 0;
-  padding: var(--s-3);
-  background: oklch(0.165 0.012 250);
-  border: 1px solid var(--line);
+  padding: 0 0 0 var(--s-3);
+  border-left: 1px solid var(--line);
   font-size: var(--t-3xs);
-  line-height: 1.6;
-  color: var(--ink-2);
+  line-height: 1.7;
+  color: var(--ink-3);
   max-width: 74ch;
+  text-wrap: pretty;
 }
 
 /* --- attribution ----------------------------------------------------------- */
 
 .attribution {
   padding: var(--s-5) 0 var(--s-6);
-  border-top: 1px solid var(--line);
   font-size: var(--t-3xs);
   line-height: 1.7;
   color: var(--ink-3);
@@ -860,12 +906,12 @@
 
 .replay__enter,
 .replay__exit {
+  font-weight: 500;
   padding: var(--s-1) var(--s-3);
   border: 1px solid var(--line-bright);
   border-radius: var(--radius);
   font-size: var(--t-3xs);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--ink-2);
   white-space: nowrap;
   transition: border-color var(--d-fast) var(--ease-out-expo),
@@ -1002,6 +1048,7 @@
 }
 
 .replay__speed {
+  font-weight: 500;
   padding: var(--s-1) var(--s-2);
   border: 1px solid var(--line);
   font-size: var(--t-3xs);
@@ -1048,6 +1095,7 @@
 }
 
 .playback__btn {
+  font-weight: 500;
   display: inline-flex;
   align-items: center;
   gap: var(--s-2);
@@ -1055,8 +1103,7 @@
   border: 1px solid var(--line-bright);
   border-radius: var(--radius);
   font-size: var(--t-3xs);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--ink-2);
   flex: none;
   transition: background var(--d-fast) var(--ease-out-expo),
@@ -1090,8 +1137,7 @@
   align-items: center;
   gap: var(--s-2);
   font-size: var(--t-3xs);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--papaya);
   flex: none;
 }
@@ -1150,8 +1196,7 @@
 .blind__stat-label {
   font-size: var(--t-xs);
   color: var(--ink-2);
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.01em;
 }
 
 .blind__laps {
@@ -1164,6 +1209,7 @@
 }
 
 .blind__reveal {
+  font-weight: 500;
   align-self: flex-start;
   display: inline-flex;
   align-items: center;
@@ -1172,8 +1218,7 @@
   border: 1px solid var(--papaya);
   border-radius: var(--radius);
   font-size: var(--t-3xs);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--ink);
   transition: background var(--d-fast) var(--ease-out-expo),
     color var(--d-fast) var(--ease-out-expo);
@@ -1240,6 +1285,7 @@
 
 .story__enter,
 .story__nav {
+  font-weight: 500;
   display: inline-flex;
   align-items: center;
   gap: var(--s-2);
@@ -1247,8 +1293,7 @@
   border: 1px solid var(--line-bright);
   border-radius: var(--radius);
   font-size: var(--t-3xs);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--ink-2);
   flex: none;
   transition: border-color var(--d-fast) var(--ease-out-expo),
@@ -1312,7 +1357,7 @@
 .racepick__trigger:hover,
 .racepick__trigger.is-open {
   border-color: var(--f1-red);
-  background: color-mix(in oklch, var(--f1-red) 12%, var(--surface));
+  background: color-mix(in oklab, var(--f1-red) 12%, var(--surface));
 }
 
 .racepick__trigger-label {
@@ -1389,20 +1434,21 @@
   width: 100%;
   padding: var(--s-2) var(--s-3);
   text-align: left;
-  border-left: 3px solid transparent;
+  border: 1px solid transparent;
   transition: background var(--d-fast) var(--ease-out-expo),
     border-color var(--d-fast) var(--ease-out-expo);
 }
 
+/* The livery reads from the row fill and from the acronym, which is already in `--team`.
+   A stripe was a third statement of the same fact, in the one place nobody was looking. */
 .racepick__row:hover,
 .racepick__row:focus-visible {
-  background: color-mix(in oklch, var(--team) 14%, transparent);
-  border-left-color: var(--team);
+  background: color-mix(in oklch, var(--team) 16%, transparent);
 }
 
 .racepick__row.is-selected {
-  background: color-mix(in oklch, var(--team) 20%, transparent);
-  border-left-color: var(--team);
+  background: color-mix(in oklch, var(--team) 22%, transparent);
+  border-color: color-mix(in oklch, var(--team) 60%, transparent);
 }
 
 .racepick__who {
@@ -1422,8 +1468,7 @@
 
 .racepick__team {
   font-size: var(--t-3xs);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--ink-3);
 }
 
@@ -1456,8 +1501,7 @@
   background: var(--team);
   color: oklch(0.16 0.01 250);
   font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
 }
 
 @media (max-width: 560px) {
@@ -1470,9 +1514,14 @@
 
 /* The outline is data, not chrome, but it is CONTEXT for the calls plotted on it —
    so it sits at the muted floor and the calls carry the quadrant hues. */
+.trackmap__bed {
+  stroke: var(--surface-2);
+  stroke-width: 11;
+}
+
 .trackmap__track {
   stroke: var(--line-bright);
-  stroke-width: 3;
+  stroke-width: 5;
 }
 
 .trackmap__dot {
@@ -1540,7 +1589,7 @@
 }
 
 .witnesses__item.is-on .witnesses__dot { background: var(--papaya); border-color: var(--papaya); }
-.witnesses__label { color: var(--ink-3); text-transform: uppercase; letter-spacing: 0.06em; }
+.witnesses__label { color: var(--ink-3); letter-spacing: 0.01em; }
 .witnesses__item.is-on .witnesses__label { color: var(--ink); }
 .witnesses__note { margin: var(--s-3) 0 0; font-size: var(--t-3xs); line-height: 1.6; max-width: 74ch; }
 
@@ -1573,10 +1622,10 @@
 }
 
 .brief__summary {
+  font-weight: 500;
   cursor: pointer;
   font-size: var(--t-2xs);
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.01em;
   color: var(--ink);
 }
 
@@ -1588,8 +1637,7 @@
 .brief__meta { font-size: var(--t-2xs); color: var(--ink-3); margin: var(--s-1) 0 0; }
 .brief__body h3 {
   font-size: var(--t-2xs);
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.01em;
   color: var(--ink-3);
   margin: var(--s-5) 0 var(--s-2);
 }
@@ -1609,6 +1657,9 @@
   body { background: #fff; color: #000; }
   .sessionbar, .shell > .span-12:not(:has(.brief)), .shell > div:not(:has(.brief)),
   .attribution, .replaybar, .story { display: none !important; }
+  /* The kerb is chrome, and a red/white rumble strip across a printed brief is ink for
+     nothing. Belt and braces — its hosts are hidden above, but neither is `.methodbar`. */
+  .sessionbar::before, .attribution::before, .methodbar { display: none !important; }
   .brief { border: 0; background: #fff; padding: 0; }
   .brief__body { max-width: none; }
   .brief__body p, .brief__moment strong, .brief__quote { color: #000; }
@@ -1628,7 +1679,7 @@
   display: grid;
   gap: var(--s-2);
   padding: var(--s-3);
-  background: oklch(0.165 0.012 250);
+  background: var(--well);
   border: 1px solid var(--line);
 }
 
@@ -1684,8 +1735,11 @@
 
 .garage__driver { font-size: var(--t-sm); font-weight: 700; color: var(--ink); }
 
-.garage__strip { display: flex; gap: 2px; align-items: stretch; min-height: 18px; }
-.garage__cell { flex: 1 1 0; min-width: 3px; max-width: 22px; border-radius: 1px; }
+/* One cell per clip, in the quadrant hue. This row IS the "routing attention between
+   people" claim, and at 18px of 3px slivers it was unreadable — the signature only lands
+   if the colours have enough area to be compared across drivers. */
+.garage__strip { display: flex; gap: 3px; align-items: stretch; min-height: 26px; }
+.garage__cell { flex: 1 1 0; min-width: 5px; max-width: 26px; border-radius: 1px; }
 
 .garage__count { font-size: var(--t-3xs); color: var(--ink-2); text-align: right; }
 .garage__count strong { color: var(--ink); font-size: var(--t-sm); }
@@ -1699,6 +1753,20 @@
    as "go / careful / hold", and reusing the quadrant hues here would imply the
    window IS the state. It is not — a STRESSED reading with an unstable baseline
    opens the window. -------------------------------------------------------- */
+
+/* Comms takes tier 1's SIZE but not its colour. Every other tier-1 panel wears the
+   quadrant hue on its top edge; putting that hue here would say the comms window IS the
+   driver state, which is the one inference this panel exists to refuse — a STRESSED
+   reading on a provisional baseline opens the window. It keeps the flag-track ramp, and
+   its own verdict rule is already the loudest thing in the panel. */
+#panel-comms[data-tier='1'] {
+  border-top-color: var(--line-bright);
+}
+
+#panel-comms[data-tier='1'] .panel__head {
+  background: var(--surface-2);
+  border-bottom-color: var(--line);
+}
 
 .comms {
   --comms: var(--sector-green);
@@ -1748,9 +1816,13 @@
 
 .comms__reason { color: var(--ink-2); }
 
+/* Full border rather than a leading stripe. The stripe put the flag colour where the eye
+   was not — on the far left margin — while the sentence it qualifies sat inside. The
+   border encloses the claim it is about. */
 .comms__override {
   padding: var(--s-2) var(--s-3);
-  border-left: 3px solid var(--comms);
+  border: 1px solid color-mix(in oklch, var(--comms) 55%, transparent);
+  border-radius: var(--radius);
   background: color-mix(in oklch, var(--comms) 10%, transparent);
   color: var(--ink-2);
 }
@@ -1800,7 +1872,8 @@
 .comms__out {
   padding: var(--s-2) var(--s-3);
   background: var(--surface-2);
-  border-left: 3px solid var(--comms);
+  border: 1px solid color-mix(in oklch, var(--comms) 45%, transparent);
+  border-radius: var(--radius);
 }
 
 .comms__compressed {
@@ -1844,7 +1917,9 @@
   /* Height of the methodology bar, measured. Everything that has to sit under it reads
      this rather than guessing: the rail sticks below it, and section headings scroll to
      below it. A guessed offset puts every heading the rail navigates to behind the bar. */
-  --bar-h: 4.375rem;
+  /* Re-measured after the type change: the bar dropped its capitals and gained the 6px
+     kerb, so the old 4.375rem would put every heading the rail scrolls to behind it. */
+  --bar-h: 4.875rem;
 }
 
 .methodbar {
@@ -1858,20 +1933,23 @@
     'back sub';
   align-items: baseline;
   column-gap: var(--s-5);
-  padding: var(--s-3) var(--s-4);
-  background: var(--surface-2);
+  /* Same kerb as the dashboard's session bar — the two routes are one instrument. */
+  padding: calc(var(--s-3) + 6px) var(--s-4) var(--s-3);
+  background:
+    var(--kerb) top left / 100% 6px repeat-x,
+    var(--surface-2);
   border-bottom: 2px solid var(--f1-red);
 }
 
 .methodbar__back {
+  font-weight: 500;
   grid-area: back;
   align-self: center;
   padding: var(--s-1) var(--s-3);
   border: 1px solid var(--line-bright);
   border-radius: var(--radius);
   font-size: var(--t-3xs);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--ink-2);
   white-space: nowrap;
   transition: border-color var(--d-fast) var(--ease-out-expo),
@@ -1886,8 +1964,7 @@
 .methodbar__title {
   grid-area: title;
   font-size: var(--t-md);
-  letter-spacing: 0.02em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
 }
 
 .methodbar__sub {
@@ -2042,7 +2119,7 @@
 .method__note {
   margin: var(--s-5) 0;
   padding: var(--s-4);
-  background: oklch(0.165 0.012 250);
+  background: var(--well);
   border: 1px solid var(--line);
 }
 
@@ -2080,7 +2157,7 @@
 .method__doc .formula {
   margin: 0 0 var(--s-4);
   padding: var(--s-3) var(--s-4);
-  background: oklch(0.165 0.012 250);
+  background: var(--well);
   border: 1px solid var(--line);
   border-left: 1px solid var(--line);
   font-size: var(--t-md);
@@ -2089,8 +2166,7 @@
 
 .formula b {
   font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.01em;
 }
 
 .formula__op { color: var(--ink-3); margin-inline: var(--s-2); }
@@ -2294,8 +2370,7 @@
 .result__head h3 {
   margin: 0;
   font-size: var(--t-2xs);
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--ink-2);
 }
 
@@ -2331,7 +2406,7 @@
 .method__doc .result__limit {
   margin-top: var(--s-4);
   padding: var(--s-3);
-  background: oklch(0.165 0.012 250);
+  background: var(--well);
   border: 1px solid var(--line);
   color: var(--ink-2);
 }
@@ -2410,7 +2485,7 @@
 
 .dist__track {
   height: 14px;
-  background: oklch(0.165 0.012 250);
+  background: var(--well);
 }
 
 /* `grow` only declares its `to`, so the start state has to be here — without it the bar
@@ -2582,38 +2657,46 @@
   align-items: stretch;
   gap: var(--s-3);
   flex-wrap: wrap;
+  padding: var(--s-2) var(--s-3);
+  background: var(--well);
+  border-block: 1px solid var(--line);
 }
 
 .evidence__row {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
-  gap: var(--s-3);
+  gap: 0;
   flex: 1 1 32rem;
   min-width: 0;
+  padding: 0;
+  list-style: none;
+  /* Each tile carries its own leading divider; this pulls the grid one pixel left and
+     clips it, so the divider disappears at the start of EVERY row rather than only the
+     first tile. `auto-fit` wraps to 2x2 under about 30rem, and a `:first-child` rule
+     leaves a stray rule hanging off the third tile there. */
+  margin: 0 0 0 -1px;
+  overflow: hidden;
 }
 
+/* One band, divided — not four cards. Four equal boxes with a big number, a small label
+   and a caveat is the KPI-grid shape, and it sat at the very top of the page setting the
+   tone for everything under it. A broadcast spec strip is the same information at the same
+   density with a tenth of the chrome: hairline rules instead of four borders, and the
+   values aligned on one baseline so they read as one row of measurements. */
 .evidence__tile {
   display: flex;
   flex-direction: column;
   gap: 2px;
-  padding: var(--s-2) var(--s-3);
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-left: 3px solid var(--line-bright);
-  border-radius: var(--radius);
+  padding: var(--s-2) var(--s-4);
   min-width: 0;
-}
-
-/* The CREMA-D number is the one most likely to be quoted as if it were about this
-   product. Its caveat gets the alert hue so it is read at the same moment as the value. */
-.evidence__tile.is-warn {
-  border-left-color: var(--f1-red);
+  border-left: 1px solid var(--line);
 }
 
 .evidence__value {
   font-family: var(--display);
-  font-size: var(--t-lg);
+  font-size: var(--t-xl);
   font-weight: 700;
+  font-variant-numeric: tabular-nums;
   letter-spacing: -0.02em;
   color: var(--ink);
   line-height: 1.05;
@@ -2632,18 +2715,27 @@
   text-wrap: balance;
 }
 
+/* The CREMA-D number is the one most likely to be quoted as if it were about this
+   product. The rule under the value is the alert hue, so the eye reaches the caveat in
+   the same movement it reads the figure — a side stripe put that warning where nothing
+   was looking. */
+.evidence__tile.is-warn .evidence__value {
+  padding-bottom: 2px;
+  box-shadow: inset 0 -2px 0 var(--f1-red);
+}
+
 .evidence__tile.is-warn .evidence__caveat {
-  color: var(--f1-red);
-  font-weight: 700;
+  color: var(--f1-red-ink);
+  font-weight: 500;
 }
 
 .evidence__more {
+  font-weight: 500;
   display: flex;
   align-items: center;
   padding: 0 var(--s-3);
   font-size: var(--t-3xs);
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--ink-2);
   border: 1px solid var(--line);
   border-radius: var(--radius);

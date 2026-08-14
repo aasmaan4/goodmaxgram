@@ -47,6 +47,28 @@ export default function LapChart({ laps = [], clips = [], selectedId, onSelect }
     else stints.push({ compound: lap.compound, start: lap.lap_number, end: lap.lap_number })
   })
 
+  // Broadcast timing convention, applied to the one driver on screen: purple for the
+  // session's fastest lap, green for a lap that was a personal best when it was set.
+  // Everything else stays neutral — it is NOT painted yellow, because yellow already
+  // means a yellow flag on this same chart and one hue may only mean one thing.
+  const best = Math.min(...durations)
+  const bestSegments = []
+  let running = Infinity
+  timed.forEach((lap, i) => {
+    const improved = lap.lap_duration < running
+    if (improved) running = lap.lap_duration
+    const kind = lap.lap_duration === best ? 'session' : improved ? 'personal' : null
+    if (!kind || i === 0) return
+    const from = timed[i - 1]
+    bestSegments.push({
+      kind,
+      lap: lap.lap_number,
+      x1: x(from.lap_number), y1: y(from.lap_duration),
+      x2: x(lap.lap_number), y2: y(lap.lap_duration),
+    })
+  })
+  const hasBest = bestSegments.length > 0
+
   return (
     <div className="lapchart scroll-x">
       <svg width={width} height={H + 34} className="lapchart__svg" role="img"
@@ -72,6 +94,14 @@ export default function LapChart({ laps = [], clips = [], selectedId, onSelect }
 
         <path d={path} fill="none" stroke="var(--ink-3)" strokeWidth="1.5"
               className="lapchart__line" />
+
+        {/* Drawn over the neutral trace rather than replacing it, so the line keeps its
+            single draw-in and the colour sits only where it carries a reading. */}
+        {bestSegments.map((seg) => (
+          <line key={`best-${seg.lap}`} x1={seg.x1} y1={seg.y1} x2={seg.x2} y2={seg.y2}
+                stroke={seg.kind === 'session' ? 'var(--sector-purple)' : 'var(--sector-green)'}
+                strokeWidth="2.5" strokeLinecap="round" className="lapchart__best" />
+        ))}
 
         {clips.map((clip) => {
           if (clip.lap_number == null) return null
@@ -115,6 +145,16 @@ export default function LapChart({ laps = [], clips = [], selectedId, onSelect }
           )
         })}
       </svg>
+
+      {/* Colour is never the only channel: the key says what purple and green mean, in the
+          same words a timing screen uses. */}
+      {hasBest && (
+        <p className="lapchart__key">
+          <span className="lapchart__key-item lapchart__key-item--session">Session best</span>
+          <span className="lapchart__key-item lapchart__key-item--personal">Personal best when set</span>
+          <span className="lapchart__key-item lapchart__key-item--flag">Yellow flag</span>
+        </p>
+      )}
     </div>
   )
 }

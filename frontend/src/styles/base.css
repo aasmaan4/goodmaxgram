@@ -6,23 +6,43 @@
 
 html {
   font-size: 16px;
-  transition: font-size var(--d-mid) var(--ease-out-expo);
+  /* No transition on the ROOT font-size, and this is a bug fix rather than a taste call.
+     Transitioning it left a `font-size` transition permanently in flight on <html>: every
+     rem on the page resolves against this value, so each interpolated frame invalidated
+     the layout that fed it and the transition never reached its end value. Demo mode's
+     1.25x scale therefore never applied — `--s-3/4/5` moved, because they are px, while
+     the type stayed at 16px, which is the opposite of what demo mode is for. Measured:
+     with the transition, computed root font-size stays 16px indefinitely with
+     `data-demo="on"`; with it removed, 20px immediately.
+
+     Instant is also the right behaviour here for the same reason the Story Mode scroll is
+     instant (App.jsx): a 420ms reflow of the entire page is a full-frame smear on a
+     screenshare, and the toggle is a presenter action, not an animation. */
 }
 
 body {
   margin: 0;
   background: var(--bg);
   color: var(--ink);
-  font-family: var(--mono);
+  font-family: var(--ui);
   font-size: var(--t-sm);
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
-  /* Faint diagonal speed rake. Static, cheap, sits behind everything. */
-  background-image: repeating-linear-gradient(
-    115deg,
-    transparent 0 38px,
-    oklch(0.20 0.014 250 / 0.55) 38px 39px
-  );
+  /* The diagonal speed rake used to run across the whole viewport. It was constant
+     low-amplitude noise behind every chart, and on a screenshare the encoder pays for a
+     full-frame 1px grid it can never render cleanly. The racing gesture is now spent once,
+     concentrated, as a kerb along the top edge of the session bar. */
+}
+
+/* Every numeric readout is mono wherever it sits, now that the page around it is not.
+   This is the mechanism that makes the family swap safe: prose changed font, digits did
+   not, and nothing had to be restructured to keep them aligned. */
+.num,
+.tabular,
+code,
+kbd,
+samp {
+  font-family: var(--data);
 }
 
 h1,
@@ -39,6 +59,13 @@ h4 {
 /* Every numeric readout. Non-negotiable: digits must not jitter as Replay Mode advances. */
 .num,
 .tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Archivo's own digits, for the few places a number is display type rather than data —
+   the state label's neighbours, the evidence band's values. Still tabular. */
+.num--display {
+  font-family: var(--display);
   font-variant-numeric: tabular-nums;
 }
 
@@ -68,13 +95,30 @@ button {
   margin: 0 auto;
   padding: var(--s-4);
   display: grid;
-  gap: var(--s-4);
+  /* Rhythm, not a single number. The gap BETWEEN major rows is larger than the gap
+     WITHIN a column's stack, so the page groups itself: evidence / transport / verdict /
+     plots / garage / brief read as six things rather than eleven equal ones. At a uniform
+     16px everywhere nothing grouped, which is most of why a dense page read as busy. */
+  gap: var(--s-5) var(--s-4);
   grid-template-columns: repeat(12, 1fr);
   align-content: start;
   /* Panels size to their content. A short panel stretched to match a tall neighbour
      leaves hundreds of pixels of dead space — measured 450px under the context strip
      before this. Ragged column bottoms are correct here. */
   align-items: start;
+
+  /* The live quadrant chrome. `--q` is an inline style on this element, so this is the one
+     place the mixes can be declared and still track the selected clip — see the note in
+     tokens.css for why a `:root` declaration silently does not.
+
+     Mixed in oklab, not oklch. oklch interpolates the hue ANGLE along the shorter arc, and
+     the surfaces sit at hue 250: mixing 22% of papaya (62) into that travels backwards
+     through 300 and lands at 288, so the ENERGISED header rendered violet — FATIGUED's
+     hue, on the panel whose entire job is to say which state this is. oklab has no angle
+     to take the wrong way round. */
+  --q-tint: color-mix(in oklab, var(--q, var(--q-uncertain)) 12%, var(--surface));
+  --q-tint-2: color-mix(in oklab, var(--q, var(--q-uncertain)) 22%, var(--surface-2));
+  --q-edge: color-mix(in oklab, var(--q, var(--q-uncertain)) 62%, var(--line));
 }
 
 .span-12 { grid-column: span 12; }
@@ -132,6 +176,59 @@ button {
   color: var(--ink-2);
   white-space: nowrap;
 }
+
+/* --- panel tiers ------------------------------------------------------------
+   Ten panels used to carry identical chrome, so "Driver state" — the verdict this
+   product exists to deliver — ranked exactly with "Race context" and the eye had
+   nowhere to start. Three tiers, and the top one is the only place the quadrant hue
+   reaches the chrome.
+
+   Tier 1 recolours with the reading. That is the point: stepping down the tower from
+   an ENERGISED clip to a FATIGUED one visibly changes the instrument, so the state is
+   legible from across a room before a single word is read. It stays inside the hue
+   protocol — the tint is the same `--q` the label and the scatter point already use, at
+   22%, and it appears only on panels that are ABOUT that reading. */
+
+.panel[data-tier='1'] {
+  border-color: var(--q-edge);
+  /* Top edge, at full saturation. A tinted header alone was too quiet to rank anything —
+     it has to be visible from the back of the room, and this is the same gesture a timing
+     graphic uses to say "this block is about that reading". Top, never left: a coloured
+     leading stripe is the decorative habit this project does not need twice. */
+  border-top: 3px solid var(--q, var(--q-uncertain));
+}
+
+.panel[data-tier='1'] .panel__head {
+  background: var(--q-tint-2);
+  border-bottom-color: var(--q-edge);
+}
+
+/* No transition on either of the two rules above, deliberately. These colours are
+   `color-mix()` over a custom property that changes with the selection, and a transition
+   on that pins the property at its interpolated value: the chrome then keeps whatever
+   hue it had when the first transition ran and never reaches the new one. Measured —
+   every state after the first rendered the same frozen colour. The panel header sweep
+   already marks the change in this panel, so the crossfade was never load-bearing, and a
+   panel showing the wrong quadrant is a correctness bug in an instrument whose whole
+   claim is that one hue means one thing. */
+
+.panel[data-tier='1'] .panel__title {
+  font-size: var(--t-xs);
+  color: var(--ink);
+}
+
+/* The `.tower__clock` case again, one surface over: `--ink-3` clears 4.5:1 on the plain
+   header and measures 4.39–4.41 on the tinted one under the lighter quadrants (papaya,
+   cyan). `--ink-2` passes on every quadrant, so the meta does not silently fail on two
+   states out of five. */
+.panel[data-tier='1'] .panel__meta {
+  color: var(--ink-2);
+}
+
+.panel[data-tier='1'] .panel__body {
+  padding: var(--s-5);
+}
+
 
 .panel__meta {
   font-size: var(--t-3xs);
@@ -195,6 +292,22 @@ button {
   display: flex;
   flex-direction: column;
   gap: var(--s-3);
+}
+
+/* The apparatus tier. Caveats, notes and disclaimers currently arrive inside boxes, which
+   ranks them alongside the data they qualify — a footnote with a border reads as a finding.
+   They lose the frame and keep every word: an indent rule and the muted floor is what a
+   footnote looks like. */
+.aside-note {
+  margin: var(--s-3) 0 0;
+  padding-left: var(--s-3);
+  border-left: 1px solid var(--line);
+  background: none;
+  font-size: var(--t-3xs);
+  line-height: 1.7;
+  color: var(--ink-3);
+  max-width: 74ch;
+  text-wrap: pretty;
 }
 
 .scroll-x {

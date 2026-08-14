@@ -368,14 +368,14 @@ export default function App() {
               rather than about the driver. Every uncertainty degrades it to "safe to
               talk" — see the fail-safe note in backend/advisor.py. */}
           {selected.advisory && (
-            <Panel id="comms" title="Comms" meta="channel capacity, not a driver score" sweepKey={selectedId} cited={cited === 'comms'}>
+            <Panel id="comms" title="Comms" tier="1" meta="channel capacity, not a driver score" sweepKey={selectedId} cited={cited === 'comms'}>
               <Comms clip={selected} />
             </Panel>
           )}
         </div>
 
         <div className="span-5 stack">
-          <Panel id="state" title="Driver state" meta={`Lap ${identity.lap_number ?? '—'}`} sweepKey={selectedId} cited={cited === 'state' || cited === 'witnesses'}>
+          <Panel id="state" title="Driver state" tier="1" meta={`Lap ${identity.lap_number ?? '—'}`} sweepKey={selectedId} cited={cited === 'state' || cited === 'witnesses'}>
             {/* `witnesses` cites the independent-channels row inside this panel — the ring
                 goes on the panel, the scroll goes to the row (Witnesses.jsx). */}
             <StatePanel clip={selected} />
@@ -394,6 +394,7 @@ export default function App() {
           <Panel
             id="alerts"
             title="Alerts"
+            tier="1"
             meta={`${visibleSummaries.filter((c) => c.label !== 'CALM' && c.label !== 'UNCERTAIN').length} flagged of ${visibleSummaries.length} · ↑↓ to move`}
           >
             <ClipTower clips={visibleSummaries} selectedId={selectedId} onSelect={select} />

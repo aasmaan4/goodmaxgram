@@ -4,6 +4,11 @@
   /* --- surfaces: near-black with a faint blue tint (broadcast video black, not
      neutral grey) so the saturated protocol hues sit on it without vibrating --- */
   --bg: oklch(0.145 0.012 250);
+  /* The inset/recessed step. This value was pasted literally into ten rules — the
+     transcript, every tower row, the contribution track, the waveform box, the caveat,
+     the same-voice columns. It is a real rung of the elevation ramp
+     (bg -> well -> surface -> surface-2), so it gets a name and the ten copies read it. */
+  --well: oklch(0.165 0.012 250);
   --surface: oklch(0.185 0.014 250);
   --surface-2: oklch(0.225 0.016 250);
   /* Lifted from 0.30/0.42. These are 1px borders, and the demo is delivered over a Zoom
@@ -32,8 +37,27 @@
   --q-fatigued: oklch(0.68 0.17 295);
   --q-uncertain: oklch(0.62 0.02 250);
 
+  /* --- quadrant, carried into chrome. No new hue: this is the same protocol colour at low
+     saturation, doing the job a grey panel header used to do badly — saying which reading
+     the panel belongs to.
+
+     These are the NEUTRAL defaults, for chrome outside the dashboard shell. The live
+     versions are redeclared on `.shell` in base.css, where `--q` actually exists. They
+     cannot be written once here with a `var(--q, …)` fallback: a custom property's `var()`
+     references are substituted on the element that DECLARES it, not on the element that
+     uses it, so a `:root` declaration would freeze on the fallback and every panel would
+     wear the uncertain grey forever. --- */
+  --q-tint: color-mix(in oklab, var(--q-uncertain) 12%, var(--surface));
+  --q-tint-2: color-mix(in oklab, var(--q-uncertain) 22%, var(--surface-2));
+  --q-edge: color-mix(in oklab, var(--q-uncertain) 62%, var(--line));
+
   /* --- brand + protocol --- */
   --f1-red: oklch(0.58 0.235 27);
+  /* The brand red measures 4.0:1 on the panel surfaces — fine for a 2px rule or a 2.25rem
+     figure, under the floor for the 12px caveat beside the CREMA-D number. That caveat is
+     the single most important sentence in the evidence band, so it gets a lightened red
+     rather than a demotion to grey. Same hue, same meaning, legible. */
+  --f1-red-ink: oklch(0.72 0.19 27);
   --papaya: oklch(0.76 0.19 62);
   --sector-purple: oklch(0.62 0.24 305);
   --sector-green: oklch(0.76 0.20 150);
@@ -46,9 +70,24 @@
   --tyre-intermediate: oklch(0.72 0.19 150);
   --tyre-wet: oklch(0.62 0.18 250);
 
-  /* --- type --- */
+  /* --- type ---
+     Three roles, not two. `--display` and `--mono` described the two FAMILIES; they did
+     not say which text got which, and in practice `body` took mono, so a 12px explanatory
+     sentence arrived with the same typographic weight as a timing readout. Mono is now
+     scoped to what it is good at:
+
+       --display  headings, quadrant labels, panel titles      Archivo 600/700
+       --ui       prose, labels, captions, notes, buttons      Archivo 400/500
+       --data     numbers, codes, transcripts, timings         JetBrains Mono
+
+     `--ui` and `--display` are the same family at different weights, which is a legitimate
+     pairing (one family, multiple weights) rather than two similar sans fighting. The
+     contrast axis is still grotesque-vs-mono; it now falls where the DATA is, which is
+     where it means something. */
   --display: 'Archivo', 'Arial Narrow', system-ui, sans-serif;
+  --ui: 'Archivo', system-ui, -apple-system, sans-serif;
   --mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --data: var(--mono);
 
   /* The small end of the scale moved up one notch (was 0.6875/0.75/0.8125/0.875). The
      ratio and the step count are unchanged — it starts higher. 11px mono over a
@@ -76,6 +115,14 @@
   --s-7: 48px;
 
   --radius: 2px;
+
+  /* The kerb: red/white rumble strip, the racing gesture spent at the page's two edges
+     rather than tiled behind everything. See the note in components.css. */
+  --kerb: repeating-linear-gradient(
+    90deg,
+    var(--f1-red) 0 22px,
+    oklch(0.93 0.004 250) 22px 44px
+  );
 
   /* --- motion --- */
   --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);

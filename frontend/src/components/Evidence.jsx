@@ -76,7 +76,7 @@ export default function Evidence({ compact }) {
       <ul className="evidence__row">
         {tiles.map((tile) => (
           <li key={tile.key} className={`evidence__tile${tile.warn ? ' is-warn' : ''}`}>
-            <b className="evidence__value num">{tile.value}</b>
+            <b className="evidence__value num--display">{tile.value}</b>
             <span className="evidence__label">{tile.label}</span>
             <span className="evidence__caveat">{tile.caveat}</span>
           </li>
