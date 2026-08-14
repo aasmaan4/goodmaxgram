@@ -211,3 +211,5 @@ welfare decision support—not disciplinary, contractual, or performance-managem
 
 <!-- docs-note: setup steps verified for local runs -->
 
+<!-- docs-note: api/base-url examples are environment-dependent -->
+
