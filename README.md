@@ -1,4 +1,4 @@
-﻿# The Silent Co-Driver
+﻿# Slipstream - Your Silent Codriver
 
 [![CI](https://github.com/himanshufound/goodmaxgram/actions/workflows/ci.yml/badge.svg)](https://github.com/himanshufound/goodmaxgram/actions/workflows/ci.yml)
 
