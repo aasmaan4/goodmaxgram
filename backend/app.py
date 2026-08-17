@@ -155,8 +155,9 @@ def get_session(session_key: int, driver_number: int) -> dict:
 # --- live path -----------------------------------------------------------------
 
 
-# Live upload path
-ENABLE_LIVE = True
+# Live upload path. Gated by ENABLE_LIVE (line 32) rather than forced on: the Vercel
+# function ships fastapi and nothing else, so torch/transformers are absent there and
+# /analyze can only 503 honestly instead of 500 on a missing import.
 
 _LIVE_MODELS = {}
 
@@ -183,7 +184,6 @@ def get_live_models():
 
 from fastapi import UploadFile, File
 import tempfile
-import soundfile as sf
 from datetime import datetime
 
 @app.post("/analyze")

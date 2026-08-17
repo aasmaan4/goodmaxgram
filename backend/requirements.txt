@@ -8,6 +8,10 @@
 
 fastapi==0.115.6
 uvicorn[standard]==0.34.0
+# /analyze declares File(...), and FastAPI raises at ROUTE REGISTRATION — i.e. at import,
+# before ENABLE_LIVE is ever read — if this is missing. Not optional, despite the live
+# path itself being opt-in.
+python-multipart==0.0.20
 
 # The demo path is precomputed fixtures + schema validation, which needs nothing else.
 # Everything below this line is only reachable when PREFETCH_MODELS=1 at build time and

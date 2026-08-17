@@ -6,3 +6,7 @@
 # Vercel's bundle size limit and the deploy under a minute.
 
 fastapi==0.115.6
+# /analyze declares File(...), and FastAPI raises at ROUTE REGISTRATION — i.e. at import,
+# before ENABLE_LIVE is ever read — if this is missing. The endpoint can only 503 here
+# (no torch), but the module still has to import or the WHOLE API 500s.
+python-multipart==0.0.20
