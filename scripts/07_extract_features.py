@@ -224,6 +224,8 @@ def _build_audeering_model(model_name: str):
             return self.out_proj(x)
 
     class EmotionModel(Wav2Vec2PreTrainedModel):
+        all_tied_weights_keys = {}
+
         def __init__(self, config):
             super().__init__(config)
             self.config = config

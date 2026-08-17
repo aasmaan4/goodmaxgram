@@ -70,14 +70,14 @@
     }
   ],
   "text_sentiment": {
-    "score": null,
-    "model_name": "not-run"
+    "score": 0.9359,
+    "model_name": "vaderSentiment"
   },
   "fusion": {
     "arousal": -1.3573,
-    "valence": -0.2598,
-    "label": "FATIGUED",
-    "confidence": 0.476,
+    "valence": 0.0242,
+    "label": "CALM",
+    "confidence": 0.467,
     "uncertain_reason": null,
     "contributions": [
       {
@@ -128,6 +128,8 @@
     ],
     "channel_mismatch": false,
     "effort_quality": null,
+    "trend_arousal": -0.114,
+    "trend_valence": 0.2159,
     "arousal_ci": {
       "low": -1.7507,
       "high": -0.6531,
@@ -170,7 +172,7 @@
     "baseline_unstable": true,
     "insufficient_speech": false,
     "confounded": false,
-    "speaker_suspect": false
+    "speaker_probability": 0.934
   },
   "meta": {
     "schema_version": "1.0.0",
@@ -183,7 +185,7 @@
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-14T13:24:16+00:00",
+    "computed_at": "2026-08-17T00:30:22+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 1.614,

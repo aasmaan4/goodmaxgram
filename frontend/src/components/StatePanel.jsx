@@ -62,6 +62,11 @@ export default function StatePanel({ clip }) {
           <dd className="num state__axis">
             {fusion.arousal >= 0 ? '+' : ''}
             {fusion.arousal?.toFixed(2) ?? '—'}
+            {fusion.trend_arousal != null && (
+              <span title={`Session Trend: ${fusion.trend_arousal.toFixed(2)}`} style={{marginLeft: '4px'}}>
+                {fusion.trend_arousal > 0 ? '↗' : '↘'}
+              </span>
+            )}
             <em className="muted"> z vs own baseline</em>
             {/* The point estimate comes off a baseline of seven other clips. Printing it
                 alone is the false precision PRODUCT.md calls a toy. */}
@@ -79,6 +84,11 @@ export default function StatePanel({ clip }) {
           <dd className="num state__axis">
             {fusion.valence >= 0 ? '+' : ''}
             {fusion.valence?.toFixed(2) ?? '—'}
+            {fusion.trend_valence != null && (
+              <span title={`Session Trend: ${fusion.trend_valence.toFixed(2)}`} style={{marginLeft: '4px'}}>
+                {fusion.trend_valence > 0 ? '↗' : '↘'}
+              </span>
+            )}
             <em className="muted"> near-absolute</em>
           </dd>
         </div>

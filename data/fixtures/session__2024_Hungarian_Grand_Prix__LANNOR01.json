@@ -5342,8 +5342,8 @@
       "lap_number": null,
       "label": "CALM",
       "arousal": -0.6181,
-      "valence": 0.0434,
-      "confidence": 0.946,
+      "valence": 0.3165,
+      "confidence": 0.935,
       "arousal_ci": {
         "low": -1.0137,
         "high": 0.2072,
@@ -5357,7 +5357,7 @@
       "lap_number": null,
       "label": "UNCERTAIN",
       "arousal": -1.3206,
-      "valence": 0.08,
+      "valence": 0.3135,
       "confidence": 0.0,
       "arousal_ci": {
         "low": -1.6732,
@@ -5370,10 +5370,10 @@
       "clip_id": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_150346",
       "message_timestamp_utc": "2024-07-21T13:04:09.420000+00:00",
       "lap_number": 1,
-      "label": "STRESSED",
+      "label": "UNCERTAIN",
       "arousal": 1.2477,
-      "valence": -0.0465,
-      "confidence": 0.526,
+      "valence": 0.0972,
+      "confidence": 0.012,
       "arousal_ci": {
         "low": 0.6084,
         "high": 1.6489,
@@ -5390,8 +5390,8 @@
       "lap_number": 2,
       "label": "ENERGISED",
       "arousal": 0.5475,
-      "valence": 0.088,
-      "confidence": 0.99,
+      "valence": 0.3082,
+      "confidence": 0.685,
       "arousal_ci": {
         "low": -0.1801,
         "high": 0.8813,
@@ -5408,8 +5408,8 @@
       "lap_number": 3,
       "label": "ENERGISED",
       "arousal": 1.0336,
-      "valence": 0.4089,
-      "confidence": 0.825,
+      "valence": 0.4951,
+      "confidence": 0.576,
       "arousal_ci": {
         "low": 0.2737,
         "high": 1.436,
@@ -5426,7 +5426,7 @@
       "lap_number": 56,
       "label": "UNCERTAIN",
       "arousal": -1.176,
-      "valence": -0.2442,
+      "valence": 0.0037,
       "confidence": 0.0,
       "arousal_ci": {
         "low": -1.5993,
@@ -5442,10 +5442,10 @@
       "clip_id": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_162801",
       "message_timestamp_utc": "2024-07-21T14:28:17.451000+00:00",
       "lap_number": 61,
-      "label": "ENERGISED",
+      "label": "UNCERTAIN",
       "arousal": 1.6899,
-      "valence": 0.2177,
-      "confidence": 0.667,
+      "valence": 0.4427,
+      "confidence": 0.014,
       "arousal_ci": {
         "low": 1.0432,
         "high": 2.1216,
@@ -5460,10 +5460,10 @@
       "clip_id": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_164251",
       "message_timestamp_utc": "2024-07-21T14:43:14.178000+00:00",
       "lap_number": 70,
-      "label": "FATIGUED",
+      "label": "CALM",
       "arousal": -1.3573,
-      "valence": -0.2598,
-      "confidence": 0.476,
+      "valence": 0.0242,
+      "confidence": 0.467,
       "arousal_ci": {
         "low": -1.7507,
         "high": -0.6531,
@@ -6250,80 +6250,21 @@
   "correlation": {
     "lead_lag": [
       {
-        "offset_laps": -2,
-        "r": -0.483,
-        "n": 3,
-        "permutation_p": 0.8399
-      },
-      {
         "offset_laps": -1,
-        "r": -0.013,
-        "n": 4,
+        "r": 0.278,
+        "n": 3,
         "permutation_p": 1.0
-      },
-      {
-        "offset_laps": 0,
-        "r": 0.166,
-        "n": 4,
-        "permutation_p": 0.7134
-      },
-      {
-        "offset_laps": 1,
-        "r": -0.382,
-        "n": 4,
-        "permutation_p": 0.7156
-      },
-      {
-        "offset_laps": 2,
-        "r": 0.981,
-        "n": 4,
-        "permutation_p": 0.0849
-      },
-      {
-        "offset_laps": 3,
-        "r": 0.403,
-        "n": 4,
-        "permutation_p": 0.5868
       }
     ],
     "method": "Pearson r on within-stint tyre-age-adjusted lap residuals (65 comparable laps; out-laps, pit laps and non-green laps excluded), paired at lap offsets -3..3. Two-sided permutation test, 10,000 shuffles, seed 20240721. Offsets with fewer than 3 pairs are omitted rather than reported.",
-    "caveat": "r=0.981 at +2 laps, permutation p=0.0849, n=4 \u2014 suggestive, not significant. Co-occurrence, not causation. That row is the largest |r| of 6 offsets tested; no correction for multiple comparisons is applied, so its p is optimistic by roughly that factor. With n this small the permutation null is also coarse \u2014 p cannot go much below 1/n! \u2014 so treat every row here as a direction to investigate rather than a result."
+    "caveat": "r=0.278 at -1 laps, permutation p=1.0, n=3 \u2014 suggestive, not significant. Co-occurrence, not causation. That row is the largest |r| of 1 offsets tested; no correction for multiple comparisons is applied, so its p is optimistic by roughly that factor. With n this small the permutation null is also coarse \u2014 p cannot go much below 1/n! \u2014 so treat every row here as a direction to investigate rather than a result."
   },
   "cross_check": {
-    "r": 0.972,
-    "n": 5,
-    "note": "Voice arousal vs per-lap brake variance: r=0.972, n=5, permutation p=0.0235. Pre-specified channel; throttle variance gives r=0.937 on the same laps. These are independent channels \u2014 one is a microphone, the other is the car \u2014 which is what makes agreement between them non-circular. Leave-one-out r ranges 0.768 to 0.996: no single lap carries the result. Arousal also tracks lap number on its own (r=-0.441), so part of this is a time confound: voice was sampled at the start and the end of the race, where fuel, tyres and traffic all differ. At this n it is a direction to investigate, not evidence."
+    "r": 0.995,
+    "n": 3,
+    "note": "Voice arousal vs per-lap brake variance: r=0.995, n=3, permutation p=0.1664. Pre-specified channel; throttle variance gives r=0.988 on the same laps. These are independent channels \u2014 one is a microphone, the other is the car \u2014 which is what makes agreement between them non-circular. Arousal also tracks lap number on its own (r=-0.979), so part of this is a time confound: voice was sampled at the start and the end of the race, where fuel, tyres and traffic all differ. At this n it is a direction to investigate, not evidence."
   },
   "alerts": [
-    {
-      "alert_id": "stress_spike__2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_150346",
-      "kind": "STRESS_SPIKE",
-      "lap_range": [
-        1,
-        1
-      ],
-      "severity": "watch",
-      "headline": "Stress spike under pressure, lap 1",
-      "evidence": [
-        {
-          "feature": "arousal",
-          "value": 1.248,
-          "direction": "high"
-        },
-        {
-          "feature": "valence",
-          "value": -0.046,
-          "direction": "negative"
-        },
-        {
-          "feature": "gap_ahead",
-          "value": 0.436,
-          "direction": "low"
-        }
-      ],
-      "context_note": "lap 1 of a medium stint, P2",
-      "confounded": false
-    },
     {
       "alert_id": "cognitive_load__2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_150439",
       "kind": "COGNITIVE_LOAD",
@@ -6341,7 +6282,7 @@
         },
         {
           "feature": "valence",
-          "value": 0.088,
+          "value": 0.308,
           "direction": "positive"
         },
         {
@@ -6360,7 +6301,7 @@
         3,
         3
       ],
-      "severity": "attention",
+      "severity": "watch",
       "headline": "Arousal with no battle to explain it, lap 3",
       "evidence": [
         {
@@ -6370,7 +6311,7 @@
         },
         {
           "feature": "valence",
-          "value": 0.409,
+          "value": 0.495,
           "direction": "positive"
         },
         {
@@ -6381,87 +6322,23 @@
       ],
       "context_note": "lap 3 of a medium stint, P2",
       "confounded": false
-    },
-    {
-      "alert_id": "stress_spike__2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_162801",
-      "kind": "STRESS_SPIKE",
-      "lap_range": [
-        61,
-        61
-      ],
-      "severity": "attention",
-      "headline": "Stress spike under pressure, lap 61",
-      "evidence": [
-        {
-          "feature": "arousal",
-          "value": 1.69,
-          "direction": "high"
-        },
-        {
-          "feature": "valence",
-          "value": 0.218,
-          "direction": "positive"
-        },
-        {
-          "feature": "gap_ahead",
-          "value": 0.0,
-          "direction": "low"
-        }
-      ],
-      "context_note": "lap 17 of a medium stint, P2",
-      "confounded": false
-    },
-    {
-      "alert_id": "fatigue_signature__2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_164251",
-      "kind": "FATIGUE_SIGNATURE",
-      "lap_range": [
-        70,
-        70
-      ],
-      "severity": "watch",
-      "headline": "Fatigue signature, lap 70",
-      "evidence": [
-        {
-          "feature": "arousal",
-          "value": -1.357,
-          "direction": "low"
-        },
-        {
-          "feature": "valence",
-          "value": -0.26,
-          "direction": "negative"
-        },
-        {
-          "feature": "tyre_age",
-          "value": 25,
-          "direction": "high"
-        }
-      ],
-      "context_note": "lap 26 of a medium stint, DISRUPTED on this lap, P2",
-      "confounded": true
     }
   ],
   "invisible_to_pace": {
-    "total_alerts": 5,
+    "total_alerts": 2,
     "invisible": 1,
-    "no_pace_data": 1,
-    "comparable": 4,
+    "no_pace_data": 0,
+    "comparable": 2,
     "band_s": 0.623,
     "laps": [
       {
         "lap_number": 3,
         "kind": "UNEXPLAINED_AROUSAL",
-        "severity": "attention",
-        "pace_residual_s": -0.708
-      },
-      {
-        "lap_number": 70,
-        "kind": "FATIGUE_SIGNATURE",
         "severity": "watch",
-        "pace_residual_s": null
+        "pace_residual_s": -0.708
       }
     ],
-    "note": "Of 5 flagged moments, lap time could only be compared on 4: the other 1 fell on out-laps, pit laps or non-green laps that pace analysis excludes. Of those 4, 1 sat within 0.62s of this session's median tyre-age-adjusted pace \u2014 inside its own noise band, so the timing screen gave no reason to look. This says what lap time did not surface; it does not say the voice reading was right."
+    "note": "Of 2 flagged moments, lap time could only be compared on 2: the other 0 fell on out-laps, pit laps or non-green laps that pace analysis excludes. Of those 2, 1 sat within 0.62s of this session's median tyre-age-adjusted pace \u2014 inside its own noise band, so the timing screen gave no reason to look. This says what lap time did not surface; it does not say the voice reading was right."
   },
   "meta": {
     "schema_version": "1.0.0",
@@ -6474,7 +6351,7 @@
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-14T13:24:16+00:00",
+    "computed_at": "2026-08-17T00:30:21+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 10.174,

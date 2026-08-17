@@ -540,6 +540,92 @@ def build_alerts(clips: list[dict], laps: list[dict]) -> list[dict]:
     return sorted(alerts, key=lambda a: a["lap_range"][0])
 
 
+# --- temporal smoothing --------------------------------------------------------
+#
+# Each clip is scored independently. But stress and fatigue do not reset between radio
+# calls — a driver who was STRESSED two laps ago is probably still elevated. An
+# exponential moving average across the session surfaces this without adding a model or
+# giving up interpretability. Each smoothed value is exactly:
+#
+#     smoothed[i] = α × arousal[i] + (1 − α) × smoothed[i−1]
+#
+# which is still linear, still auditable, and never changes the per-clip label. It is
+# displayed ALONGSIDE the per-clip reading, not instead of it.
+SMOOTHING_ALPHA = 0.6  # how much the current clip dominates vs carry-forward
+
+
+def session_trend(clips: list[dict]) -> list[dict]:
+    """Exponentially smoothed arousal and a trend direction for each clip.
+
+    Returns one dict per input clip (same order), each with:
+      smoothed_arousal — the EMA value at this point in the session
+      trend            — "rising", "stable", or "falling" vs the session median
+
+    Clips with no usable arousal (UNCERTAIN, None) carry forward the previous
+    smoothed value unchanged and are marked trend=None — a gap in the data
+    should not manufacture a reading, nor should it reset the accumulated state.
+    """
+    if not clips:
+        return []
+
+    results = []
+    prev_smoothed = None
+
+    for clip in clips:
+        arousal = clip.get("arousal")
+        confidence = float(clip.get("confidence") or 0.0)
+        label = clip.get("label")
+
+        # Skip clips the fusion layer could not read — they carry no information.
+        usable = (
+            arousal is not None
+            and label != "UNCERTAIN"
+            and confidence > 0.0
+        )
+
+        if usable:
+            a = float(arousal)
+            if prev_smoothed is None:
+                smoothed = a  # first usable clip: no history to blend with
+            else:
+                smoothed = SMOOTHING_ALPHA * a + (1 - SMOOTHING_ALPHA) * prev_smoothed
+            prev_smoothed = smoothed
+            results.append({"smoothed_arousal": round(smoothed, 4), "trend": None})
+        else:
+            # Carry forward, but don't claim a reading.
+            results.append({
+                "smoothed_arousal": round(prev_smoothed, 4) if prev_smoothed is not None else None,
+                "trend": None,
+            })
+
+    # Derive trend relative to the session's own median smoothed arousal.
+    # "Rising" means the smoothed value at this point is above the session median;
+    # "falling" means below. This is session-relative, not absolute.
+    smoothed_values = [r["smoothed_arousal"] for r in results if r["smoothed_arousal"] is not None]
+    if len(smoothed_values) >= 2:
+        median_smoothed = statistics.median(smoothed_values)
+        threshold = statistics.median([abs(v - median_smoothed) for v in smoothed_values])
+        if threshold < 0.05:
+            threshold = 0.05  # minimum sensitivity
+
+        for i, r in enumerate(results):
+            if r["smoothed_arousal"] is None:
+                continue
+            # Only label trend for clips that had usable arousal.
+            clip_label = clips[i].get("label")
+            if clip_label == "UNCERTAIN" or float(clips[i].get("confidence") or 0) <= 0:
+                continue
+            delta = r["smoothed_arousal"] - median_smoothed
+            if delta > threshold:
+                r["trend"] = "rising"
+            elif delta < -threshold:
+                r["trend"] = "falling"
+            else:
+                r["trend"] = "stable"
+
+    return results
+
+
 def invisible_to_pace(clips: list[dict], laps: list[dict]) -> dict:
     """How many flagged moments sat on laps that looked ordinary in the timing screen.
 

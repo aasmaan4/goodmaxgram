@@ -103,10 +103,19 @@ CONFIDENCE_FLOOR = 0.35
 # MAD -> sigma for a normal distribution. Makes a robust z comparable to an ordinary one.
 MAD_TO_SIGMA = 1.4826
 
-# audeering's dimensional model emits arousal / valence / dominance in [0, 1] with 0.5 as
-# neutral — NOT on a signed [-1, 1] scale. Measured on this session: valence spans
-# 0.367-0.760, arousal 0.306-0.762, and nothing is ever negative.
-SER_NEUTRAL = 0.5
+# audeering's dimensional model emits arousal / valence / dominance in [0, 1]. The model
+# card names 0.5 as neutral, but CREMA-D measurement (eval/ser.md) shows the actual
+# neutral-class median sits at 0.370 — and even the positive class (HAP) only reaches
+# 0.445. The old value of 0.5 created a systematic positive bias: almost every clip read
+# positive-valence, making FATIGUED and STRESSED harder to reach than they should be.
+#
+# Calibrated: CREMA-D neutral median = 0.370, negative-class average ≈ 0.358, positive
+# (HAP) = 0.445. Using the neutral-class median as the zero point rather than the model
+# card default, because that is what this model actually emits for speech carrying no
+# intended emotion.
+#
+# Old value: SER_NEUTRAL = 0.5  (model card default, pre-calibration)
+SER_NEUTRAL = 0.37
 
 
 def ser_to_signed(value: float | None) -> float | None:
@@ -237,6 +246,7 @@ def compute_confidence(
     asr_agreement: float | None,
     insufficient_speech: bool,
     hnr_z: float | None = None,
+    speaker_probability: float = 1.0,
 ) -> float:
     """Agreement between the independent channels, penalised by known weaknesses.
 
@@ -273,6 +283,9 @@ def compute_confidence(
     # or badly recorded, and the audio cannot say which. Reduce, do not drop.
     if hnr_z is not None and abs(hnr_z) > HNR_MISMATCH_Z:
         confidence *= 0.85
+        
+    # Penalize confidence gracefully if the speaker is likely not the driver
+    confidence *= speaker_probability
 
     return round(max(0.0, min(1.0, confidence)), 3)
 
@@ -491,6 +504,7 @@ def fuse(
         asr_agreement=asr_agreement,
         insufficient_speech=flags.get("insufficient_speech", False),
         hnr_z=feature_z.get("hnr"),
+        speaker_probability=flags.get("speaker_probability", 1.0),
     )
 
     insufficient = flags.get("insufficient_speech", False)

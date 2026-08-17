@@ -211,7 +211,43 @@ check("with no computable offset, lead_lag is empty and the caveat explains why"
       empty["caveat"][:80])
 
 
-# --- summary --------------------------------------------------------------------
+print("\ntemporal smoothing — session_trend")
+
+check("empty clips return empty trend list", correlate.session_trend([]) == [])
+
+trend_clips = [
+    clip(1, -1.5), clip(5, -1.0), clip(10, -0.5), clip(15, 0.0),
+    clip(20, 0.5), clip(25, 1.0), clip(30, 1.5), clip(35, 2.0),
+]
+trends = correlate.session_trend(trend_clips)
+check("trend list matches clip count", len(trends) == len(trend_clips))
+check("monotonically rising arousal ends with a rising trend",
+      trends[-1]["trend"] == "rising", f"got {trends[-1]['trend']}")
+check("monotonically rising arousal starts with a falling trend",
+      trends[0]["trend"] == "falling", f"got {trends[0]['trend']}")
+
+# UNCERTAIN clips should have trend=None
+uncertain_clips = [
+    clip(1, 1.0),
+    {"arousal": None, "label": "UNCERTAIN", "confidence": 0.0, "lap_number": 5},
+    clip(10, 1.5),
+]
+uncertain_trends = correlate.session_trend(uncertain_clips)
+check("UNCERTAIN clip gets trend=None",
+      uncertain_trends[1]["trend"] is None, f"got {uncertain_trends[1]['trend']}")
+
+# Smoothing blends: second value should not be exactly the raw arousal
+two_clips = [clip(1, 0.0), clip(5, 2.0)]
+two_trends = correlate.session_trend(two_clips)
+smoothed_second = two_trends[1]["smoothed_arousal"]
+alpha = correlate.SMOOTHING_ALPHA
+expected = alpha * 2.0 + (1 - alpha) * 0.0
+check("smoothed value blends current and previous",
+      abs(smoothed_second - expected) < 0.01,
+      f"got {smoothed_second}, expected {expected}")
+
+
+
 
 print(f"\n{len(PASSED)} passed, {len(FAILED)} failed")
 if FAILED:

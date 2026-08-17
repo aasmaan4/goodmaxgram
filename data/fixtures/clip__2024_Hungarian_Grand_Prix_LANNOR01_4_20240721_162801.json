@@ -70,15 +70,15 @@
     }
   ],
   "text_sentiment": {
-    "score": null,
-    "model_name": "not-run"
+    "score": 0.5423,
+    "model_name": "vaderSentiment"
   },
   "fusion": {
     "arousal": 1.6899,
-    "valence": 0.2177,
-    "label": "ENERGISED",
-    "confidence": 0.667,
-    "uncertain_reason": null,
+    "valence": 0.4427,
+    "label": "UNCERTAIN",
+    "confidence": 0.014,
+    "uncertain_reason": "low_confidence",
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -127,7 +127,9 @@
       }
     ],
     "channel_mismatch": false,
-    "effort_quality": "clean",
+    "effort_quality": null,
+    "trend_arousal": 0.4189,
+    "trend_valence": 0.2981,
     "arousal_ci": {
       "low": 1.0432,
       "high": 2.1216,
@@ -179,7 +181,7 @@
     "baseline_unstable": true,
     "insufficient_speech": false,
     "confounded": false,
-    "speaker_suspect": true
+    "speaker_probability": 0.022
   },
   "meta": {
     "schema_version": "1.0.0",
@@ -192,7 +194,7 @@
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-14T13:24:16+00:00",
+    "computed_at": "2026-08-17T00:30:22+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 2.654,
@@ -635,7 +637,7 @@
   },
   "advisory": {
     "radio_window": "OPEN",
-    "window_reason": "No restriction from this reading: this driver's baseline is provisional, so the deviation is not reliable; this segment may not be the driver (C33). Comms stay open deliberately \u2014 restricting a call on a reading this project has already called weak is the one failure that could do harm.",
+    "window_reason": "No restriction from this reading: the state reading was refused, not produced; confidence 0.014 is below the 0.35 floor; this driver's baseline is provisional, so the deviation is not reliable. Comms stay open deliberately \u2014 restricting a call on a reading this project has already called weak is the one failure that could do harm.",
     "word_budget": 26,
     "intent": "unknown",
     "hazard_terms": [],

@@ -29,7 +29,7 @@ function loadAudioIndex() {
   return indexPromise
 }
 
-export default function Playback({ clipId, waveform, segments, separationRatio, autoPlayKey }) {
+export default function Playback({ clipId, waveform, segments, separationRatio, autoPlayKey, uploadUrl }) {
   const audioRef = useRef(null)
   const [available, setAvailable] = useState(null)
   const [playing, setPlaying] = useState(false)
@@ -56,7 +56,7 @@ export default function Playback({ clipId, waveform, segments, separationRatio, 
   }, [clipId])
 
   const has = available?.has(clipId) ?? false
-  const src = has ? `/audio/${encodeURIComponent(clipId)}.mp3` : null
+  const src = uploadUrl ?? (has ? `/audio/${encodeURIComponent(clipId)}.mp3` : null)
 
   const toggle = useCallback(() => {
     const el = audioRef.current

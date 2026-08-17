@@ -51,6 +51,36 @@ export default function App() {
   const [paletteOpen, setPaletteOpen] = useState(false)
   const route = useHashRoute()
 
+  const onUpload = useCallback(async (event) => {
+    const file = event.target.files?.[0]
+    if (!file) return
+    setData((d) => ({ ...d, status: 'loading' }))
+    const formData = new FormData()
+    formData.append('file', file)
+    try {
+      const res = await fetch(`${API_BASE || 'http://localhost:7860'}/analyze`, { method: 'POST', body: formData })
+      if (!res.ok) {
+        let msg = await res.text()
+        try { msg = JSON.parse(msg).detail || msg } catch (e) {}
+        throw new Error(msg)
+      }
+      const fixture = await res.json()
+      
+      // Inject local object URL for playback without needing the server to host it
+      if (!fixture.meta) fixture.meta = {}
+      fixture.meta.upload_url = URL.createObjectURL(file)
+      
+      setData((d) => {
+        const clips = [fixture, ...(d.clips || [])]
+        return { ...d, clips, status: 'loaded' }
+      })
+      setSelectedId(fixture.identity.clip_id)
+      setSessionId(sessionKeyOf(fixture.identity))
+    } catch (error) {
+      setData((d) => ({ ...d, status: 'error', message: error.message }))
+    }
+  }, [])
+
   useEffect(() => {
     let cancelled = false
     loadSession()
@@ -98,12 +128,23 @@ export default function App() {
   // `cited`, so beats 1 and 3, which both cite Driver state, each scroll back to it.
   useEffect(() => {
     if (!cited) return
-    // Instant, not smooth, and not because of reduced-motion. A smooth scroll across a
-    // screenshare is hundreds of milliseconds of full-frame motion for the encoder to
-    // chew through — it arrives as a smear, and the panel is unreadable until it settles.
-    // A jump costs one keyframe and lands legible. It is also the only behaviour that
-    // works in a backgrounded tab, which is what made this testable at all.
-    document.getElementById(`panel-${cited}`)?.scrollIntoView({ block: 'center', behavior: 'instant' })
+    const el = document.getElementById(`panel-${cited}`)
+    if (!el) return
+    
+    // 100% JS scroll animation to bypass Windows 'reduced-motion' snapping
+    const targetY = el.getBoundingClientRect().top + window.scrollY - window.innerHeight / 2 + el.offsetHeight / 2
+    const startY = window.scrollY
+    const distance = targetY - startY
+    let start = null
+
+    function step(timestamp) {
+      if (!start) start = timestamp
+      const progress = Math.min((timestamp - start) / 400, 1)
+      const ease = progress < 0.5 ? 4 * progress * progress * progress : 1 - Math.pow(-2 * progress + 2, 3) / 2
+      window.scrollTo(0, startY + distance * ease)
+      if (progress < 1) window.requestAnimationFrame(step)
+    }
+    window.requestAnimationFrame(step)
   }, [cited, autoPlayKey])
 
   // Keep the address bar pointing at what is on screen, so any moment can be sent as a
@@ -332,6 +373,7 @@ export default function App() {
         sessions={sessionOptions}
         sessionId={sessionId}
         onChooseSession={chooseSession}
+        onUpload={onUpload}
         demo={demo}
         onToggleDemo={() => setDemo((v) => !v)}
         blind={blind}
@@ -434,6 +476,7 @@ export default function App() {
               segments={selected.meta?.speaker_separation?.segments ?? []}
               separationRatio={selected.meta?.speaker_separation?.separation_ratio}
               autoPlayKey={autoPlayKey}
+              uploadUrl={selected.meta?.upload_url}
             />
             <blockquote className="transcript">
               <p>{selected.transcript.text || <span className="muted">No transcript.</span>}</p>
@@ -639,7 +682,7 @@ function BlindPitWall({ invisible, onReveal }) {
 }
 
 function SessionBar({ identity, source, degradedFrom, reason, clipCount, demo, onToggleDemo,
-                     blind, onToggleBlind, sessions = [], sessionId, onChooseSession }) {
+                     blind, onToggleBlind, sessions = [], sessionId, onChooseSession, onUpload }) {
   // The livery drives the header's accent. Quarantined to identity chrome — see lib/f1.js.
   const team = teamColor(identity.team_name)
   const surname = (identity.driver_full_name ?? '').split(' ').slice(1).join(' ')
@@ -671,6 +714,10 @@ function SessionBar({ identity, source, degradedFrom, reason, clipCount, demo, o
       </div>
 
       <div className="sessionbar__right">
+        <label className="demobtn" style={{ cursor: 'pointer' }}>
+          Upload Audio <kbd>U</kbd>
+          <input type="file" accept="audio/mpeg, audio/mp3" style={{ display: 'none' }} onChange={onUpload} />
+        </label>
         <span className={`srcpill srcpill--${source}`}>
           <i className="srcpill__dot" />
           {source === SOURCE.LIVE ? 'Live API' : 'Bundled fixtures'}

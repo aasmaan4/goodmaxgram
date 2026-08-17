@@ -37,6 +37,7 @@ import math
 import pathlib
 import sys
 import time
+import statistics
 import warnings
 
 import numpy as np
@@ -110,24 +111,50 @@ def speaker_suspect_f0(values: list[float | None]) -> set[int]:
     driver, and this method cannot tell — that needs a human ear (see HANDOVER §4). The
     honest move is to mark the affected clips and let every consumer decide.
     """
+def _text_score_vader(text: str) -> float | None:
+    try:
+        from vaderSentiment.vaderSentiment import SentimentIntensityAnalyzer
+        analyzer = SentimentIntensityAnalyzer()
+        return analyzer.polarity_scores(text)["compound"]
+    except ImportError:
+        return None
+
+def speaker_probability_f0(values: list[float | None]) -> dict[int, float]:
+    """Returns a continuous probability (0.0 to 1.0) of each clip being the driver."""
     usable = sorted((v, i) for i, v in enumerate(values) if v is not None and math.isfinite(v))
     if len(usable) < 4:
-        return set()
+        return {i: 1.0 for i in range(len(values))}
     lo, hi = usable[0][0], usable[-1][0]
     spread = hi - lo
     if spread <= 0:
-        return set()
+        return {i: 1.0 for i in range(len(values))}
 
     widest, cut = 0.0, None
     for (a, _), (b, _) in zip(usable, usable[1:]):
         if b - a > widest:
             widest, cut = b - a, (a + b) / 2
     if cut is None or widest / spread < BIMODAL_GAP_SHARE:
-        return set()
+        return {i: 1.0 for i in range(len(values))}
 
-    below = [i for v, i in usable if v < cut]
-    above = [i for v, i in usable if v >= cut]
-    return set(below if len(below) <= len(above) else above)
+    below = [(v, i) for v, i in usable if v < cut]
+    above = [(v, i) for v, i in usable if v >= cut]
+    
+    minority = below if len(below) <= len(above) else above
+    majority = above if len(below) <= len(above) else below
+    
+    maj_center = statistics.median([v for v, _ in majority])
+    min_center = statistics.median([v for v, _ in minority])
+    
+    probs = {i: 1.0 for i in range(len(values))}
+    for v, i in usable:
+        d_maj = abs(v - maj_center)
+        d_min = abs(v - min_center)
+        if d_maj + d_min > 0:
+            probs[i] = round(d_min / (d_maj + d_min), 3)
+        else:
+            probs[i] = 1.0
+            
+    return probs
 
 
 def parse_utc(value: str):
@@ -345,13 +372,19 @@ def main() -> None:
                             for r in driver_records) if v is not None]
     valence_baseline = float(np.median(valences)) if valences else None
 
-    # C33: which clips sit in the minority pitch cluster of this driver's own session.
-    suspect = speaker_suspect_f0(populations.get("f0_mean", []))
-    if suspect:
-        print(f"  C33: {len(suspect)}/{len(driver_records)} clips sit in the minority f0 "
-              f"cluster — driver channel likely contaminated, flagged not dropped")
+    speaker_probs = speaker_probability_f0(populations.get("f0_mean", []))
+    suspect_count = sum(1 for p in speaker_probs.values() if p < 0.5)
+    if suspect_count > 0:
+        print(f"  C33: {suspect_count}/{len(driver_records)} clips have low driver probability "
+              f"from f0 — driver channel likely contaminated, passing continuous probability to fusion")
 
     fixtures = []
+    
+    # Temporal smoothing
+    trend_arousal = None
+    trend_valence = None
+    alpha = 0.3
+    
     for index, record in enumerate(driver_records):
         clip_id = record["clip_id"]
         ctx = clip_ctx.get(clip_id, {})
@@ -378,14 +411,14 @@ def main() -> None:
             "confounded": is_confounded(lap),
             # Additive. True when this clip's pitch sits in the minority mode of its own
             # driver's session, which is evidence the segment may not be the driver at all.
-            "speaker_suspect": index in suspect,
+            "speaker_probability": speaker_probs.get(index, 1.0),
         }
 
         fused = fusion.fuse(
             feature_z=feature_z,
             ser_valence=fusion.ser_to_signed(ser.get("valence")),
             valence_baseline=valence_baseline,
-            text_score=None,          # text sentiment is issue #6
+            text_score=_text_score_vader(record.get("transcription", "")),
             ser_max_prob=None,        # dimensional model has no class probabilities
             flags=flags,
             asr_agreement=(asr.get(clip_id) or {}).get("agreement"),
@@ -398,6 +431,17 @@ def main() -> None:
         )
         flags["baseline_unstable"] = fused.pop("baseline_unstable")
         fused.pop("baseline_n")
+        
+        # Additive temporal smoothing (EMA)
+        if trend_arousal is None:
+            trend_arousal = fused["arousal"]
+            trend_valence = fused["valence"]
+        else:
+            trend_arousal = (alpha * fused["arousal"]) + ((1 - alpha) * trend_arousal)
+            trend_valence = (alpha * fused["valence"]) + ((1 - alpha) * trend_valence)
+            
+        fused["trend_arousal"] = round(trend_arousal, 4)
+        fused["trend_valence"] = round(trend_valence, 4)
 
         # Additive. The interval comes from resampling the BASELINE, not the clip: this
         # driver's pitch on this call is not a sample of anything, but "normal for this
@@ -448,7 +492,7 @@ def main() -> None:
                 "valence": ser.get("valence"),
                 "dominance": ser.get("dominance"),
             }],
-            "text_sentiment": {"score": None, "model_name": "not-run"},
+            "text_sentiment": {"score": _text_score_vader(record.get("transcription", "")), "model_name": "vaderSentiment"},
             "fusion": fused,
             "context": context_block(lap, ctx),
             "flags": flags,
