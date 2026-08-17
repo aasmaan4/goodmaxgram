@@ -1,0 +1,10 @@
+# The packed field positions are Int16Array buffers (scripts/18_fetch_field.py).
+#
+# Git's binary heuristic only looks for a NUL byte in the first 8000 bytes, and these
+# files legitimately start with long runs of non-NUL coordinate data — so some of the five
+# were detected as binary and some were not. A file classified as text is eligible for
+# end-of-line conversion, and a single byte flipped in a position buffer is a car in the
+# wrong place with nothing to indicate anything went wrong.
+#
+# Marking them explicitly also keeps `git diff` from printing 24,000 lines of mojibake.
+data/field/*.bin binary

@@ -1,0 +1,174 @@
+/* --- app shell: rail + stage ------------------------------------------------
+   Layout only. Every colour, size and duration below is a token from tokens.css;
+   nothing here introduces a new value. */
+
+.app {
+  display: grid;
+  grid-template-columns: 18rem minmax(0, 1fr);
+  gap: var(--s-4);
+  max-width: 1800px;
+  margin: 0 auto;
+  padding: var(--s-4);
+  align-items: start;
+}
+
+.rail {
+  position: sticky;
+  top: var(--s-4);
+  align-self: start;
+  max-height: calc(100dvh - var(--s-6));
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-4);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: var(--s-3);
+}
+
+.rail__modes { display: flex; flex-direction: column; gap: 2px; }
+
+.rail__mode {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  text-align: left;
+  padding: var(--s-2) var(--s-3);
+  background: transparent;
+  border: 0;
+  border-left: 3px solid transparent;
+  color: var(--ink-2);
+  cursor: pointer;
+  font-family: var(--ui);
+}
+.rail__mode:hover { background: var(--well); color: var(--ink); }
+.rail__mode.is-on { background: var(--well); color: var(--ink); border-left-color: var(--f1-red); }
+.rail__mode-label { font-family: var(--display); font-weight: 600; font-size: var(--t-sm); }
+.rail__mode-hint { font-size: var(--t-3xs); }
+
+.rail__section { display: flex; flex-direction: column; gap: var(--s-2); min-width: 0; }
+
+.rail__heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--s-2);
+  margin: 0;
+  padding-top: var(--s-3);
+  border-top: 1px solid var(--line);
+  font-family: var(--display);
+  font-size: var(--t-2xs);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+.rail__count { color: var(--ink-2); }
+.rail__empty { font-size: var(--t-2xs); }
+
+.rail__controls { gap: 2px; }
+
+.rail__toggle {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  padding: var(--s-2);
+  background: transparent;
+  border: 0;
+  color: var(--ink-2);
+  cursor: pointer;
+  font-family: var(--ui);
+  font-size: var(--t-2xs);
+  text-align: left;
+}
+.rail__toggle:hover { background: var(--well); color: var(--ink); }
+.rail__toggle.is-on { color: var(--ink); }
+.rail__toggle.is-on .rail__key {
+  background: var(--f1-red);
+  color: var(--ink);
+  border-color: transparent;
+}
+
+.rail__key {
+  font-family: var(--data);
+  font-size: var(--t-3xs);
+  min-width: 2.1em;
+  text-align: center;
+  padding: 1px 4px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--well);
+}
+
+.stage { min-width: 0; }
+
+/* The stage's dashboard mode reuses .shell verbatim, so its own max-width and padding
+   would double up inside the app grid. Neutralised here rather than edited there, so the
+   methodology route — which renders outside .app — keeps its original framing. */
+.stage > .shell { max-width: none; margin: 0; padding: 0; }
+
+/* --- command palette -------------------------------------------------------- */
+
+.palette__backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-modal);
+  background: color-mix(in oklab, var(--bg) 78%, transparent);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 12vh;
+}
+
+.palette {
+  width: min(40rem, 92vw);
+  background: var(--surface);
+  border: 1px solid var(--line-bright);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.palette__input {
+  width: 100%;
+  padding: var(--s-4);
+  background: var(--well);
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+  font-family: var(--ui);
+  font-size: var(--t-md);
+}
+.palette__input:focus { outline: none; }
+
+.palette__list { list-style: none; margin: 0; padding: 0; max-height: 52vh; overflow-y: auto; }
+
+.palette__row {
+  display: grid;
+  grid-template-columns: 5.5em 1fr auto;
+  gap: var(--s-3);
+  align-items: baseline;
+  width: 100%;
+  padding: var(--s-2) var(--s-4);
+  background: transparent;
+  border: 0;
+  color: var(--ink-2);
+  cursor: pointer;
+  text-align: left;
+  font-family: var(--ui);
+  font-size: var(--t-2xs);
+}
+.palette__row.is-cursor { background: var(--well); color: var(--ink); }
+.palette__kind { font-size: var(--t-3xs); text-transform: uppercase; letter-spacing: 0.06em; }
+.palette__none { padding: var(--s-4); }
+
+/* --- fold ------------------------------------------------------------------- */
+
+@media (max-width: 900px) {
+  .app { grid-template-columns: minmax(0, 1fr); padding: var(--s-3); }
+  .rail {
+    position: static;
+    max-height: none;
+    order: 2;                 /* the stage reads first on a phone; the rail follows */
+  }
+  .stage { order: 1; }
+}

@@ -2754,3 +2754,117 @@
 .evidence--compact .evidence__value {
   font-size: var(--t-md);
 }
+
+/* --- race simulation -------------------------------------------------------- */
+
+.racesim {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(12rem, 16rem);
+  gap: var(--s-4);
+  align-items: start;
+}
+
+.racesim__head {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: baseline;
+  gap: var(--s-5);
+  padding-bottom: var(--s-2);
+  border-bottom: 1px solid var(--line);
+}
+.racesim__clock { font-size: var(--t-xl); font-weight: 700; }
+.racesim__lap { font-size: var(--t-md); color: var(--ink-2); }
+.racesim__count { margin-left: auto; font-size: var(--t-2xs); }
+
+.racesim__svg {
+  width: 100%;
+  height: auto;
+  /* Hungaroring is taller than it is wide, so at 100% width the map ran past the fold and
+     half the grid was off-screen. The viewBox letterboxes (preserveAspectRatio defaults to
+     xMidYMid meet), so capping the height keeps the WHOLE race on screen at once — which
+     is the only reason to draw a field of twenty cars in the first place. */
+  max-height: calc(100dvh - 13rem);
+  display: block;
+  /* The sim is the only pinch-zoom target on the page; without this a touch drag scrolls
+     the document instead. */
+  touch-action: none;
+}
+
+.racesim__empty,
+.racesim__prompt {
+  grid-column: 1 / -1;
+  padding: var(--s-6);
+  text-align: center;
+}
+.racesim__prompt p { margin-top: var(--s-4); }
+
+.racesim__car { cursor: default; }
+.racesim__car.is-scored { cursor: pointer; }
+/* Cars without a scored channel are present but recessive: the grid is visible, and
+   attention still goes where there is something to read. */
+.racesim__car:not(.is-analysed) { opacity: 0.45; }
+.racesim__car.is-talking { opacity: 1; }
+.racesim__car:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+
+.racesim__ring {
+  stroke-width: 2;
+  opacity: 0.9;
+  animation: racesim-ping 1.1s var(--ease-out-expo) infinite;
+}
+
+@keyframes racesim-ping {
+  from { r: 7; opacity: 0.95; }
+  to   { r: 17; opacity: 0; }
+}
+
+.racesim__acronym {
+  font-family: var(--data);
+  font-size: 10px;
+  fill: var(--ink-2);
+  pointer-events: none;
+}
+
+.racesim__calls {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+  min-height: 8rem;
+}
+
+.racesim__call {
+  display: grid;
+  grid-template-columns: 3.2em 1fr auto;
+  gap: var(--s-2);
+  align-items: baseline;
+  padding: var(--s-2) var(--s-3);
+  background: var(--well);
+  border-left: 3px solid var(--line);
+  font-size: var(--t-2xs);
+}
+
+.racesim__call.is-scored { border-left-color: var(--q, var(--line-bright)); }
+.racesim__call-driver { font-weight: 700; }
+.racesim__call-label { color: var(--q, var(--ink-2)); font-family: var(--display); }
+.racesim__call-plain { grid-column: 2 / -1; }
+.racesim__quiet { padding: var(--s-3); font-size: var(--t-2xs); }
+
+.racesim__note { margin-top: var(--s-4); grid-column: 1 / -1; font-size: var(--t-2xs); }
+
+/* Tier 3 is context, not a reading: it recedes so the eye lands on tier 1 first. */
+.panel[data-tier='3'] { background: var(--well); }
+.panel[data-tier='3'] .panel__title { font-size: var(--t-2xs); color: var(--ink-3); }
+
+@media (max-width: 900px) {
+  .racesim { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* The simulation adds continuous motion to a page that already animates. Under reduced
+   motion the ping is removed entirely — the ring still appears and still marks the car,
+   it simply does not pulse. */
+@media (prefers-reduced-motion: reduce) {
+  .racesim__ring { animation: none; opacity: 0.9; }
+  .racesim__dot { transition: none; }
+}

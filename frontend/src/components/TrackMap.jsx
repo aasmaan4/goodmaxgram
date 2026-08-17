@@ -1,5 +1,6 @@
 import { useMemo } from 'react'
 import { QUADRANT } from '../lib/format'
+import { makeProjection, outlinePath } from '../lib/track'
 
 /**
  * Where on the circuit each radio call happened.
@@ -15,23 +16,17 @@ import { QUADRANT } from '../lib/format'
  * the whole track to a single DOM node.
  */
 
-// OpenF1 reports position in tenths of a metre, y increasing north. SVG y increases
-// downward, so the vertical axis is flipped on the way in.
-const PAD = 40
+// The projection itself lives in lib/track.js, because the Race Simulation draws cars on
+// this same circuit and the two must agree exactly. See the note at the top of that file.
 
 export default function TrackMap({ outline = [], clips = [], selectedId, onSelect }) {
-  const view = useMemo(() => {
+  const projection = useMemo(() => {
     const points = outline.length ? outline : clips.filter((c) => c.track_position)
       .map((c) => [c.track_position.x, c.track_position.y])
-    if (!points.length) return null
-    const xs = points.map((p) => (Array.isArray(p) ? p[0] : p.x))
-    const ys = points.map((p) => (Array.isArray(p) ? p[1] : p.y))
-    const x0 = Math.min(...xs), x1 = Math.max(...xs)
-    const y0 = Math.min(...ys), y1 = Math.max(...ys)
-    return { x0, x1, y0, y1, w: x1 - x0 || 1, h: y1 - y0 || 1 }
+    return makeProjection(points, 600)
   }, [outline, clips])
 
-  if (!view) {
+  if (!projection) {
     return (
       <p className="muted trackmap__empty">
         No position data for this session. The circuit is drawn from OpenF1{' '}
@@ -41,12 +36,8 @@ export default function TrackMap({ outline = [], clips = [], selectedId, onSelec
     )
   }
 
-  const W = 600
-  const H = Math.round((W * view.h) / view.w)
-  const px = (x) => PAD + ((x - view.x0) / view.w) * (W - PAD * 2)
-  const py = (y) => PAD + ((view.y1 - y) / view.h) * (H - PAD * 2)
-
-  const track = outline.map(([x, y]) => `M${px(x).toFixed(1)} ${py(y).toFixed(1)}h.01`).join('')
+  const { W, H, px, py } = projection
+  const track = outlinePath(outline, projection)
   const placed = clips.filter((c) => c.track_position)
 
   return (

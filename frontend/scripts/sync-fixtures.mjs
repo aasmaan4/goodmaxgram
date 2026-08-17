@@ -232,3 +232,33 @@ if (skipped > 0) {
       `copies in data/fixtures — delete them at the source.`
   )
 }
+
+// --- field data (Race Simulation) -------------------------------------------
+//
+// Same contract as the fixtures above: data/field/ is the source of truth, public/field/
+// is generated, and public/field/ is gitignored so the two cannot drift.
+//
+// Copied rather than imported because the .bin is fetched as an ArrayBuffer at runtime,
+// not bundled. Race Simulation is opt-in and the buffer is ~1 MB per race; putting that in
+// the dashboard's first paint would trade the thing this app is fastest at for a mode most
+// visitors never open.
+
+const fieldSource = path.join(repo, 'data', 'field')
+const fieldTarget = path.join(repo, 'frontend', 'public', 'field')
+
+await rm(fieldTarget, { recursive: true, force: true })
+if (existsSync(fieldSource)) {
+  await mkdir(fieldTarget, { recursive: true })
+  await cp(fieldSource, fieldTarget, { recursive: true })
+  const races = (await readdir(fieldTarget))
+    .filter((f) => f.startsWith('field__') && f.endsWith('.json'))
+    .map((f) => f.slice('field__'.length, -'.json'.length))
+  await writeFile(
+    path.join(fieldTarget, 'index.json'),
+    JSON.stringify({ races, generated_from: 'data/field' }, null, 2) + '\n'
+  )
+  console.log(`[field] ${races.length} race(s) -> public/field/`)
+} else {
+  console.warn('[field] data/field does not exist — run `make field`. Race Simulation shows')
+  console.warn('[field] its unavailable state rather than failing.')
+}

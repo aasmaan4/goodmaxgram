@@ -21,12 +21,15 @@ export function useHashRoute() {
   }, [])
 
   const path = hash.replace(/^#\/?/, '').split('?')[0]
-  // Only `methodology` is a page. Everything else — including a deep link — is the
+  // `methodology` and `race` are pages. Everything else — including a deep link — is the
   // dashboard, so an unrecognised hash lands on the instrument rather than nowhere.
-  return path.split('/')[0] === ROUTE.METHODOLOGY ? ROUTE.METHODOLOGY : ROUTE.HOME
+  const head = path.split('/')[0]
+  return PAGES.has(head) ? head : ROUTE.HOME
 }
 
-export const ROUTE = { HOME: '', METHODOLOGY: 'methodology' }
+export const ROUTE = { HOME: '', RACE: 'race', METHODOLOGY: 'methodology' }
+
+const PAGES = new Set([ROUTE.RACE, ROUTE.METHODOLOGY])
 
 /**
  * `#/s/<sessionKey>/c/<clipId>` — which driver-weekend and which call.

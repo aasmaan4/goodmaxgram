@@ -8,7 +8,6 @@ import Contributions from './components/Contributions'
 import Comms from './components/Comms'
 import Scatter from './components/Scatter'
 import LapChart from './components/LapChart'
-import ClipTower from './components/ClipTower'
 import ContextStrip from './components/ContextStrip'
 import TrackMap from './components/TrackMap'
 import Brief from './components/Brief'
@@ -22,6 +21,9 @@ import Evidence from './components/Evidence'
 import { teamColor } from './lib/f1'
 import { useHashRoute, go, ROUTE, readDeepLink, writeDeepLink } from './lib/route'
 import { useReplay } from './lib/useReplay'
+import Rail from './components/Rail'
+import RaceSim from './components/RaceSim'
+import Palette from './components/Palette'
 
 // The demo target. Story Mode's beats are this session's clip ids, and part0-findings
 // picked it as the densest driver-weekend in the whole 2023+ range.
@@ -46,6 +48,7 @@ export default function App() {
   // at a time, because a baseline is per-driver-per-session and mixing two of them would
   // make every z-score meaningless.
   const [sessionId, setSessionId] = useState(null)
+  const [paletteOpen, setPaletteOpen] = useState(false)
   const route = useHashRoute()
 
   useEffect(() => {
@@ -106,7 +109,10 @@ export default function App() {
   // Keep the address bar pointing at what is on screen, so any moment can be sent as a
   // link. Skipped on the methodology route, which owns the hash while it is showing.
   useEffect(() => {
-    if (route === ROUTE.METHODOLOGY) return
+    // Both non-dashboard routes own the hash while they are showing. Writing the deep link
+    // over the top would bounce the reader back to the dashboard on the next selection —
+    // and Race Simulation changes the selection every time a scored call comes in.
+    if (route === ROUTE.METHODOLOGY || route === ROUTE.RACE) return
     writeDeepLink(sessionId, selectedId)
   }, [route, sessionId, selectedId])
 
@@ -171,6 +177,27 @@ export default function App() {
     }))
   }, [session, clips])
 
+  // Every scored clip in THIS RACE, across all drivers — the Race Simulation's input.
+  // Deliberately outside the per-session filter: the sim shows a race, not a driver. Safe
+  // to cross sessions here because it carries only label/arousal/confidence, never a
+  // z-score, so no per-driver baseline is being mixed.
+  const raceClips = useMemo(() => {
+    const raceId = selected?.identity?.race_id
+    if (!raceId) return []
+    return allClips
+      .filter((c) => c.identity.race_id === raceId)
+      .map((c) => ({
+        clip_id: c.identity.clip_id,
+        driver_number: c.identity.driver_number,
+        driver_acronym: c.identity.driver_acronym,
+        message_timestamp_utc: c.identity.message_timestamp_utc,
+        lap_number: c.identity.lap_number,
+        label: c.fusion.label,
+        arousal: c.fusion.arousal,
+        confidence: c.fusion.confidence,
+      }))
+  }, [allClips, selected])
+
   const select = useCallback((id) => setSelectedId(id), [])
 
   // A Story beat lands. The panel it cites has to be on screen for the caption to mean
@@ -222,10 +249,17 @@ export default function App() {
   // already has. Skipped while typing in a field.
   useEffect(() => {
     const onKey = (event) => {
+      // Cmd/Ctrl-K is global: it is the way OUT of anywhere, so it binds before the input
+      // guard and before the route guard.
+      if (event.key === 'k' && (event.metaKey || event.ctrlKey)) {
+        event.preventDefault()
+        setPaletteOpen((v) => !v)
+        return
+      }
       if (event.target.matches?.('input, textarea, select')) return
       // The dashboard's single-letter shortcuts must not fire while the reader is on the
       // methodology page — pressing B there would silently arm Blind mode on a screen
-      // that is not showing.
+      // that is not showing. The race route keeps R and Space, which are its transport.
       if (route === ROUTE.METHODOLOGY) return
       if (event.key === 'd' && !event.metaKey && !event.ctrlKey) {
         setDemo((value) => !value)
@@ -280,6 +314,15 @@ export default function App() {
 
   return (
     <>
+      <Palette
+        open={paletteOpen}
+        onClose={() => setPaletteOpen(false)}
+        sessions={sessionOptions}
+        clips={summaries}
+        onChooseSession={chooseSession}
+        onSelect={select}
+      />
+
       <SessionBar
         identity={identity}
         source={data.source}
@@ -295,6 +338,39 @@ export default function App() {
         onToggleBlind={() => setBlind((v) => !v)}
       />
 
+      <div className="app">
+        <Rail
+          route={route}
+          clips={visibleSummaries}
+          selectedId={selectedId}
+          onSelect={select}
+          demo={demo}
+          onToggleDemo={() => setDemo((v) => !v)}
+          blind={blind}
+          onToggleBlind={() => setBlind((v) => !v)}
+          story={story}
+          onToggleStory={() => { setStory((v) => !v); setBlind(false) }}
+          replay={replay}
+          onOpenPalette={() => setPaletteOpen(true)}
+        />
+
+        <div className="stage">
+          {route === ROUTE.RACE ? (
+            <>
+              {/* The same transport the dashboard uses. Race mode has no other way to
+                  press play, and the scrub track's per-call ticks are more useful here
+                  than anywhere — they are the map of when the grid was talking. */}
+              {replay.active && <ReplayBar replay={replay} clips={raceClips} />}
+              <RaceSim
+                raceId={identity.race_id}
+                outline={session?.track_outline ?? []}
+                raceClips={raceClips}
+                replay={replay}
+                selectedId={selectedId}
+                onSelect={select}
+              />
+            </>
+          ) : (
       <main className="shell" style={{ '--q': quadrant.color }}>
         {/* First thing under the identity bar, because "why should I believe this" is the
             first question and it used to be answerable only by leaving the dashboard. */}
@@ -391,15 +467,8 @@ export default function App() {
         {/* Alerts, context and the lap chart together: three short panels against the two
             tall plots opposite, which is what keeps this row's columns level too. */}
         <div className="span-7 stack">
-          <Panel
-            id="alerts"
-            title="Alerts"
-            tier="1"
-            meta={`${visibleSummaries.filter((c) => c.label !== 'CALM' && c.label !== 'UNCERTAIN').length} flagged of ${visibleSummaries.length} · ↑↓ to move`}
-          >
-            <ClipTower clips={visibleSummaries} selectedId={selectedId} onSelect={select} />
-          </Panel>
-
+          {/* The alert tower moved to the rail — it is the product's first sentence and it
+              was rendering below the fold here. Rail.jsx owns it now. */}
           <Panel id="context" title="Race context" meta={`Lap ${identity.lap_number ?? '—'}`} sweepKey={selectedId} cited={cited === 'context'}>
             <ContextStrip
               context={selected.context}
@@ -428,7 +497,7 @@ export default function App() {
               onSelect={select}
             />
           </Panel>
-          <Panel id="scatter" title="Arousal × Valence" meta={`n=${visibleSummaries.length}`}>
+          <Panel id="scatter" title="Arousal × Valence" tier="3" meta={`n=${visibleSummaries.length}`}>
             <Scatter clips={visibleSummaries} selectedId={selectedId} onSelect={select} />
           </Panel>
         </div>
@@ -453,7 +522,7 @@ export default function App() {
             is switched off would give the whole demonstration away. */}
         {!blind && (
         <div className="span-12">
-          <Panel title="Every driver in this race" meta="routing attention between people, not moments">
+          <Panel title="Every driver in this race" tier="3" meta="routing attention between people, not moments">
             <Garage
               clips={allClips}
               activeKey={sessionId}
@@ -468,7 +537,7 @@ export default function App() {
             across drivers, so it is deliberately outside the session filter. */}
         {!blind && allClips.length > clips.length && (
           <div className="span-12">
-            <Panel title="Same voice, different normal" meta="differentiator #2, shown not claimed">
+            <Panel title="Same voice, different normal" tier="3" meta="differentiator #2, shown not claimed">
               <SameVoice clips={allClips} />
             </Panel>
           </div>
@@ -485,6 +554,9 @@ export default function App() {
 
         <Attribution />
       </main>
+          )}
+        </div>
+      </div>
     </>
   )
 }

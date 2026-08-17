@@ -1,0 +1,158 @@
+{
+  "race_id": "2023_Mexico_City_Grand_Prix",
+  "session_key": 9181,
+  "t0_utc": "2023-10-29T19:58:18.321000+00:00",
+  "t0_epoch": 1698609498321.0,
+  "hz": 2,
+  "frames": 15821,
+  "origin": [
+    -2433,
+    -9042
+  ],
+  "scale": 2,
+  "null_sentinel": -32768,
+  "max_gap_s": 5.0,
+  "drivers": [
+    {
+      "driver_number": 1,
+      "acronym": "VER",
+      "full_name": "Max VERSTAPPEN",
+      "team_name": "Red Bull Racing",
+      "analysed": false
+    },
+    {
+      "driver_number": 2,
+      "acronym": "SAR",
+      "full_name": "Logan SARGEANT",
+      "team_name": "Williams",
+      "analysed": false
+    },
+    {
+      "driver_number": 3,
+      "acronym": "RIC",
+      "full_name": "Daniel RICCIARDO",
+      "team_name": "AlphaTauri",
+      "analysed": false
+    },
+    {
+      "driver_number": 4,
+      "acronym": "NOR",
+      "full_name": "Lando NORRIS",
+      "team_name": "McLaren",
+      "analysed": false
+    },
+    {
+      "driver_number": 10,
+      "acronym": "GAS",
+      "full_name": "Pierre GASLY",
+      "team_name": "Alpine",
+      "analysed": false
+    },
+    {
+      "driver_number": 11,
+      "acronym": "PER",
+      "full_name": "Sergio PEREZ",
+      "team_name": "Red Bull Racing",
+      "analysed": false
+    },
+    {
+      "driver_number": 14,
+      "acronym": "ALO",
+      "full_name": "Fernando ALONSO",
+      "team_name": "Aston Martin",
+      "analysed": false
+    },
+    {
+      "driver_number": 16,
+      "acronym": "LEC",
+      "full_name": "Charles LECLERC",
+      "team_name": "Ferrari",
+      "analysed": false
+    },
+    {
+      "driver_number": 18,
+      "acronym": "STR",
+      "full_name": "Lance STROLL",
+      "team_name": "Aston Martin",
+      "analysed": false
+    },
+    {
+      "driver_number": 20,
+      "acronym": "MAG",
+      "full_name": "Kevin MAGNUSSEN",
+      "team_name": "Haas F1 Team",
+      "analysed": false
+    },
+    {
+      "driver_number": 22,
+      "acronym": "TSU",
+      "full_name": "Yuki TSUNODA",
+      "team_name": "AlphaTauri",
+      "analysed": false
+    },
+    {
+      "driver_number": 23,
+      "acronym": "ALB",
+      "full_name": "Alexander ALBON",
+      "team_name": "Williams",
+      "analysed": false
+    },
+    {
+      "driver_number": 24,
+      "acronym": "ZHO",
+      "full_name": "ZHOU Guanyu",
+      "team_name": "Alfa Romeo",
+      "analysed": false
+    },
+    {
+      "driver_number": 27,
+      "acronym": "HUL",
+      "full_name": "Nico HULKENBERG",
+      "team_name": "Haas F1 Team",
+      "analysed": false
+    },
+    {
+      "driver_number": 31,
+      "acronym": "OCO",
+      "full_name": "Esteban OCON",
+      "team_name": "Alpine",
+      "analysed": false
+    },
+    {
+      "driver_number": 44,
+      "acronym": "HAM",
+      "full_name": "Lewis HAMILTON",
+      "team_name": "Mercedes",
+      "analysed": false
+    },
+    {
+      "driver_number": 55,
+      "acronym": "SAI",
+      "full_name": "Carlos SAINZ",
+      "team_name": "Ferrari",
+      "analysed": false
+    },
+    {
+      "driver_number": 63,
+      "acronym": "RUS",
+      "full_name": "George RUSSELL",
+      "team_name": "Mercedes",
+      "analysed": false
+    },
+    {
+      "driver_number": 77,
+      "acronym": "BOT",
+      "full_name": "Valtteri BOTTAS",
+      "team_name": "Alfa Romeo",
+      "analysed": false
+    },
+    {
+      "driver_number": 81,
+      "acronym": "PIA",
+      "full_name": "Oscar PIASTRI",
+      "team_name": "McLaren",
+      "analysed": true
+    }
+  ],
+  "source": "OpenF1 api.openf1.org/v1 location, resampled to 2 Hz, gaps over 5.0s left null rather than interpolated"
+}

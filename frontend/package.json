@@ -9,7 +9,7 @@
     "prebuild": "node scripts/sync-fixtures.mjs",
     "build": "vite build",
     "preview": "vite preview",
-    "test": "node scripts/test-replay.mjs"
+    "test": "node scripts/test-replay.mjs && node scripts/test-field.mjs"
   },
   "dependencies": {
     "react": "^18.3.1",

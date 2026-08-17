@@ -6,7 +6,7 @@
 
 PY := .venv/bin/python
 
-.PHONY: help setup verify survey join mock validate clean-cache serve warm score eval test perturb generalise sweep audio publish channels wer priors ser
+.PHONY: help setup verify survey join mock validate clean-cache serve warm score eval test perturb generalise sweep audio field publish channels wer priors ser
 
 help:
 	@echo "make setup     create .venv on Python 3.11 and install requirements.txt"
@@ -24,6 +24,7 @@ help:
 	@echo "make generalise  the same tests on every weekend, tuned vs held-out"
 	@echo "make sweep     re-ingest and re-score the whole corpus (slow, hits OpenF1)"
 	@echo "make audio     transcode the scored clips for in-app playback"
+	@echo "make field     fetch + pack every driver's positions for Race Simulation (slow first run)"
 	@echo "make test      fusion unit tests — the four fixes must stay fixed"
 	@echo "make survey    re-run the dataset survey (cached; delete the parquet to refetch)"
 	@echo "make join      re-run the dataset<->OpenF1 join verification"
@@ -120,6 +121,12 @@ sweep:
 # Needs ffmpeg. Writes frontend/public/audio/ — the app degrades to peaks without it.
 audio:
 	$(PY) scripts/14_build_audio_assets.py
+
+# Race Simulation. Fetches every driver's position for every race in the corpus and packs
+# it to data/field/*.bin. Network-bound and rate-limited on the first run (~7 min/race),
+# free afterwards — every response is cached like the rest of the OpenF1 pulls.
+field:
+	$(PY) scripts/18_fetch_field.py --all
 
 test:
 	$(PY) eval/test_fusion.py
