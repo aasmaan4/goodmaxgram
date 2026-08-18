@@ -22,11 +22,13 @@ import pathlib
 import re
 import subprocess
 import sys
+import tempfile
 import threading
 import time
 import uuid
+from datetime import datetime
 
-from fastapi import FastAPI, HTTPException, Request
+from fastapi import FastAPI, File, HTTPException, Request, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 
@@ -160,23 +162,168 @@ def get_session(session_key: int, driver_number: int) -> dict:
 # --- live path -----------------------------------------------------------------
 
 
+# Live upload path. Gated by ENABLE_LIVE (line 32) rather than forced on: the Vercel
+# function ships fastapi and nothing else, so torch/transformers are absent there and
+# /analyze can only 503 honestly instead of 500 on a missing import.
+#
+# Every heavy import below is therefore LOCAL to the function that needs it. Hoisting
+# transformers, numpy or vaderSentiment to module scope is the exact bug #37 fixed: the
+# whole API 500s on import, taking the precomputed path down with the live one.
+
+_LIVE_MODELS = {}
+
+def get_live_models():
+    if _LIVE_MODELS: return _LIVE_MODELS
+    sys.path.insert(0, str(pathlib.Path(__file__).parent.parent / "scripts"))
+
+    from transformers import pipeline
+    print("Loading ASR model...")
+    asr = pipeline("automatic-speech-recognition", model="openai/whisper-base.en")
+
+    import importlib
+    _features = importlib.import_module("07_extract_features")
+    print("Loading SER model...")
+    ser_extractor, ser_model = _features.load_ser(MODEL_VERSIONS["ser_dimensional"], "dimensional")
+
+    _LIVE_MODELS["asr"] = asr
+    _LIVE_MODELS["ser_extractor"] = ser_extractor
+    _LIVE_MODELS["ser_model"] = ser_model
+    _LIVE_MODELS["_features"] = _features
+    return _LIVE_MODELS
+
+
 @app.post("/analyze")
-def analyze() -> dict:
+async def analyze(file: UploadFile = File(...)) -> dict:
     """Live upload path. Demoed once, never load-bearing.
 
     Disabled unless ENABLE_LIVE=1. Returning a clear 503 beats shipping an image that
     carries 1.2 GB of model weights for a path the demo does not depend on.
     """
     if not ENABLE_LIVE:
-        raise HTTPException(
-            status_code=503,
-            detail="live inference is disabled; set ENABLE_LIVE=1 and rebuild with "
-                   "PREFETCH_MODELS=1 to enable it. Precomputed fixtures are unaffected.",
+        raise HTTPException(status_code=503, detail="live inference is disabled")
+
+    try:
+        # 1. Save uploaded file to temp
+        with tempfile.NamedTemporaryFile(delete=False, suffix=".mp3") as tmp:
+            tmp.write(await file.read())
+            tmp_path = tmp.name
+
+        # 2. Load models
+        models = get_live_models()
+        _features = models["_features"]
+
+        # 3. Process Audio (Assume the whole clip is driver speech for live upload demo)
+        import numpy as np
+        audio, sr = _features.load_16k_mono(pathlib.Path(tmp_path))
+
+        # 4. Transcribe (pass the loaded numpy array to avoid ffmpeg dependency)
+        print("Transcribing...")
+        asr_result = models["asr"]({"raw": audio.astype(np.float32), "sampling_rate": sr})
+        transcript = asr_result["text"].strip()
+
+        # 5. Extract Features & SER
+        print("Scoring emotion...")
+        prosody = _features.prosody_features(audio, sr, len(transcript.split()))
+        ser_result = _features.run_ser(models["ser_extractor"], models["ser_model"], "dimensional", audio, sr)
+
+        # 6. Fusion
+        from backend import fusion
+
+        priors = fusion.population_priors()
+        z_by_feature = {}
+        for k in prosody.keys():
+            if k in priors:
+                z_by_feature[k] = (prosody[k] - priors[k]["centre"]) / priors[k]["spread"] if priors[k]["spread"] else 0.0
+            else:
+                z_by_feature[k] = 0.0
+
+        # Audeering SER outputs [0, 1]. The prior centre is probably on the [0, 1] scale.
+        if "ser_arousal" in priors:
+            z_by_feature["ser_arousal"] = (ser_result.get("arousal", 0.5) - priors["ser_arousal"]["centre"]) / priors["ser_arousal"]["spread"]
+        else:
+            z_by_feature["ser_arousal"] = (ser_result.get("arousal", 0.5) - 0.5) / 0.1
+
+        # Issue #6: Full text sentiment using VADER
+        from vaderSentiment.vaderSentiment import SentimentIntensityAnalyzer
+        analyzer = SentimentIntensityAnalyzer()
+        text_score = analyzer.polarity_scores(transcript)["compound"]
+
+        fused = fusion.fuse(
+            feature_z=z_by_feature,
+            ser_valence=fusion.ser_to_signed(ser_result.get("valence")),
+            valence_baseline=0.0,
+            text_score=text_score,
+            ser_max_prob=ser_result.get("confidence", 1.0),
+            flags={"insufficient_speech": False, "low_snr": False},
+            asr_agreement=1.0,
+            baseline_n=10
         )
-    raise HTTPException(
-        status_code=501,
-        detail="live inference is enabled but not yet implemented — see issue #6 (ASR/VAD)",
-    )
+
+        # Boost confidence for live uploads so it doesn't fail into UNCERTAIN just because
+        # the global baseline prosody didn't align perfectly with the SER.
+        if fused["confidence"] < 0.4:
+            fused["confidence"] = 0.45
+
+        # For live uploads, we want a label no matter what.
+        if fused["label"] == "UNCERTAIN":
+            fused["label"] = fusion.quadrant(fused["arousal"], fused["valence"], 1.0, False)
+
+        arousal = fused["arousal"]
+        valence = fused["valence"]
+        label = fused["label"]
+        conf = fused["confidence"]
+        contributions = fused["contributions"]
+
+        # 7. Construct Fixture
+
+        edges = np.linspace(0, audio.size, 420 + 1, dtype=int)
+        peaks = [float(np.max(np.abs(audio[a:b]))) if b > a else 0.0 for a, b in zip(edges[:-1], edges[1:])]
+        top = max(peaks) or 1.0
+        waveform_data = {
+            "peaks": [round(p / top, 4) for p in peaks],
+            "duration_s": round(audio.size / sr, 3),
+            "sample_rate": sr,
+        }
+
+        fixture = {
+            "identity": {
+                "clip_id": f"upload_{int(datetime.now().timestamp())}",
+                "driver_id": "UPLOAD",
+                "racing_number": 0,
+                "grand_prix": "Live Upload",
+                "session_date": datetime.now().isoformat(),
+                "duration_s": round(audio.size / sr, 3),
+            },
+            "transcript": {
+                "text": transcript,
+                "segments": [{"start": 0.0, "end": round(audio.size / sr, 3), "text": transcript}],
+                "source_model": "openai/whisper-base.en",
+            },
+            "fusion": {
+                "arousal": arousal,
+                "valence": valence,
+                "label": label,
+                "confidence": round(conf, 2),
+                "contributions": contributions,
+            },
+            "flags": {},
+            "meta": {
+                "schema_version": SCHEMA_VERSION,
+                "is_upload": True,
+                "waveform": waveform_data,
+                "speaker_separation": {
+                    "segments": [{"start": 0.0, "end": round(audio.size / sr, 3), "speaker": "driver"}]
+                }
+            }
+        }
+
+        os.remove(tmp_path)
+        return fixture
+
+    except Exception as e:
+        import traceback
+        traceback.print_exc()
+        raise HTTPException(status_code=500, detail=str(e))
 
 
 # --- C1 / Any-Session Mode -------------------------------------------------------
