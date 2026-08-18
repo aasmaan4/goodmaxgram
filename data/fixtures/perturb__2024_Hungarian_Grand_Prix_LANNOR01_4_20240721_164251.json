@@ -1,0 +1,1308 @@
+{
+  "clip_id": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_164251",
+  "race_id": "2024_Hungarian_Grand_Prix",
+  "driver_id": "LANNOR01",
+  "levels": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "sliders": [
+    {
+      "name": "noise",
+      "label": "Added noise",
+      "unit": "SNR",
+      "stops": [
+        "clean",
+        "18 dB",
+        "12 dB",
+        "6 dB",
+        "0 dB"
+      ],
+      "why": "an open channel with the car loud behind the driver"
+    },
+    {
+      "name": "clipping",
+      "label": "Clipping",
+      "unit": "headroom",
+      "stops": [
+        "none",
+        "-24%",
+        "-48%",
+        "-71%",
+        "-95%"
+      ],
+      "why": "shouted into a preamp with no headroom; adds harmonics, not volume"
+    },
+    {
+      "name": "bitrate",
+      "label": "Codec bitrate",
+      "unit": "MP3",
+      "stops": [
+        "none",
+        "~16 kbps",
+        "~13 kbps",
+        "~12 kbps",
+        "~12 kbps"
+      ],
+      "why": "a real MP3 round trip, the codec a broadcast feed has already been through"
+    },
+    {
+      "name": "truncation",
+      "label": "Truncation",
+      "unit": "kept",
+      "stops": [
+        "all",
+        "78%",
+        "55%",
+        "33%",
+        "10%"
+      ],
+      "why": "the transmission was cut off, or we only caught the tail"
+    }
+  ],
+  "flags": {
+    "low_snr": true,
+    "insufficient_speech": false
+  },
+  "baseline": {
+    "arousal": -1.3573,
+    "valence": -0.2598,
+    "label": "FATIGUED",
+    "confidence": 0.595,
+    "uncertain_reason": null,
+    "contributions": [
+      {
+        "feature": "ser_arousal",
+        "weight": 0.4667,
+        "z": -1.5303,
+        "signed_contribution": -0.7142
+      },
+      {
+        "feature": "f0_mean",
+        "weight": 0.2,
+        "z": -0.3953,
+        "signed_contribution": -0.0791
+      },
+      {
+        "feature": "f0_std",
+        "weight": 0.2,
+        "z": -1.5879,
+        "signed_contribution": -0.3176
+      },
+      {
+        "feature": "rms_mean",
+        "weight": 0.1333,
+        "z": -1.8483,
+        "signed_contribution": -0.2464
+      }
+    ],
+    "strain": 4.0533,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.3452,
+        "z": 4.1421,
+        "signed_contribution": 1.4299
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.3095,
+        "z": 7.8033,
+        "signed_contribution": 2.4151
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.3452,
+        "z": -0.6033,
+        "signed_contribution": 0.2083
+      }
+    ],
+    "channel_mismatch": false,
+    "effort_quality": null,
+    "baseline_n": 7,
+    "baseline_unstable": true
+  },
+  "grid": {
+    "noise": [
+      {
+        "level": 0.0,
+        "step": 0,
+        "stop": "clean",
+        "audio": null,
+        "arousal": -1.3573,
+        "valence": -0.2598,
+        "label": "FATIGUED",
+        "confidence": 0.595,
+        "uncertain_reason": null,
+        "contributions": [
+          {
+            "feature": "ser_arousal",
+            "weight": 0.4667,
+            "z": -1.5303,
+            "signed_contribution": -0.7142
+          },
+          {
+            "feature": "f0_mean",
+            "weight": 0.2,
+            "z": -0.3953,
+            "signed_contribution": -0.0791
+          },
+          {
+            "feature": "f0_std",
+            "weight": 0.2,
+            "z": -1.5879,
+            "signed_contribution": -0.3176
+          },
+          {
+            "feature": "rms_mean",
+            "weight": 0.1333,
+            "z": -1.8483,
+            "signed_contribution": -0.2464
+          }
+        ],
+        "strain": 4.0533,
+        "strain_contributions": [
+          {
+            "feature": "jitter",
+            "weight": 0.3452,
+            "z": 4.1421,
+            "signed_contribution": 1.4299
+          },
+          {
+            "feature": "shimmer",
+            "weight": 0.3095,
+            "z": 7.8033,
+            "signed_contribution": 2.4151
+          },
+          {
+            "feature": "hnr",
+            "weight": -0.3452,
+            "z": -0.6033,
+            "signed_contribution": 0.2083
+          }
+        ],
+        "channel_mismatch": false,
+        "effort_quality": null,
+        "baseline_n": 7,
+        "baseline_unstable": true
+      },
+      {
+        "level": 0.25,
+        "step": 1,
+        "stop": "18 dB",
+        "audio": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_164251__noise__1.mp3",
+        "arousal": -1.4026,
+        "valence": -0.2853,
+        "label": "FATIGUED",
+        "confidence": 0.565,
+        "uncertain_reason": null,
+        "contributions": [
+          {
+            "feature": "ser_arousal",
+            "weight": 0.4667,
+            "z": -1.6318,
+            "signed_contribution": -0.7616
+          },
+          {
+            "feature": "f0_mean",
+            "weight": 0.2,
+            "z": -0.3987,
+            "signed_contribution": -0.0797
+          },
+          {
+            "feature": "f0_std",
+            "weight": 0.2,
+            "z": -1.5819,
+            "signed_contribution": -0.3164
+          },
+          {
+            "feature": "rms_mean",
+            "weight": 0.1333,
+            "z": -1.8371,
+            "signed_contribution": -0.2449
+          }
+        ],
+        "strain": 4.1614,
+        "strain_contributions": [
+          {
+            "feature": "jitter",
+            "weight": 0.3452,
+            "z": 4.1314,
+            "signed_contribution": 1.4262
+          },
+          {
+            "feature": "shimmer",
+            "weight": 0.3095,
+            "z": 7.9848,
+            "signed_contribution": 2.4713
+          },
+          {
+            "feature": "hnr",
+            "weight": -0.3452,
+            "z": -0.7644,
+            "signed_contribution": 0.2639
+          }
+        ],
+        "channel_mismatch": false,
+        "effort_quality": null,
+        "baseline_n": 7,
+        "baseline_unstable": true
+      },
+      {
+        "level": 0.5,
+        "step": 2,
+        "stop": "12 dB",
+        "audio": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_164251__noise__2.mp3",
+        "arousal": -1.3384,
+        "valence": -0.2553,
+        "label": "FATIGUED",
+        "confidence": 0.598,
+        "uncertain_reason": null,
+        "contributions": [
+          {
+            "feature": "ser_arousal",
+            "weight": 0.4667,
+            "z": -1.5056,
+            "signed_contribution": -0.7027
+          },
+          {
+            "feature": "f0_mean",
+            "weight": 0.2,
+            "z": -0.3923,
+            "signed_contribution": -0.0785
+          },
+          {
+            "feature": "f0_std",
+            "weight": 0.2,
+            "z": -1.5888,
+            "signed_contribution": -0.3178
+          },
+          {
+            "feature": "rms_mean",
+            "weight": 0.1333,
+            "z": -1.7962,
+            "signed_contribution": -0.2394
+          }
+        ],
+        "strain": 4.2155,
+        "strain_contributions": [
+          {
+            "feature": "jitter",
+            "weight": 0.3452,
+            "z": 3.7447,
+            "signed_contribution": 1.2927
+          },
+          {
+            "feature": "shimmer",
+            "weight": 0.3095,
+            "z": 8.3065,
+            "signed_contribution": 2.5709
+          },
+          {
+            "feature": "hnr",
+            "weight": -0.3452,
+            "z": -1.0195,
+            "signed_contribution": 0.3519
+          }
+        ],
+        "channel_mismatch": false,
+        "effort_quality": null,
+        "baseline_n": 7,
+        "baseline_unstable": true
+      },
+      {
+        "level": 0.75,
+        "step": 3,
+        "stop": "6 dB",
+        "audio": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_164251__noise__3.mp3",
+        "arousal": -1.1613,
+        "valence": -0.15,
+        "label": "UNCERTAIN",
+        "confidence": 0.0,
+        "uncertain_reason": "no_speech",
+        "contributions": [
+          {
+            "feature": "ser_arousal",
+            "weight": 0.4667,
+            "z": -1.1536,
+            "signed_contribution": -0.5384
+          },
+          {
+            "feature": "f0_mean",
+            "weight": 0.2,
+            "z": -0.3454,
+            "signed_contribution": -0.0691
+          },
+          {
+            "feature": "f0_std",
+            "weight": 0.2,
+            "z": -1.6708,
+            "signed_contribution": -0.3342
+          },
+          {
+            "feature": "rms_mean",
+            "weight": 0.1333,
+            "z": -1.6471,
+            "signed_contribution": -0.2196
+          }
+        ],
+        "strain": 4.4475,
+        "strain_contributions": [
+          {
+            "feature": "jitter",
+            "weight": 0.3452,
+            "z": 3.8569,
+            "signed_contribution": 1.3314
+          },
+          {
+            "feature": "shimmer",
+            "weight": 0.3095,
+            "z": 7.15,
+            "signed_contribution": 2.2129
+          },
+          {
+            "feature": "hnr",
+            "weight": -0.3452,
+            "z": -2.6164,
+            "signed_contribution": 0.9032
+          }
+        ],
+        "channel_mismatch": true,
+        "effort_quality": null,
+        "baseline_n": 7,
+        "baseline_unstable": true
+      },
+      {
+        "level": 1.0,
+        "step": 4,
+        "stop": "0 dB",
+        "audio": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_164251__noise__4.mp3",
+        "arousal": -0.888,
+        "valence": -0.0111,
+        "label": "UNCERTAIN",
+        "confidence": 0.0,
+        "uncertain_reason": "no_speech",
+        "contributions": [
+          {
+            "feature": "ser_arousal",
+            "weight": 0.4667,
+            "z": -0.732,
+            "signed_contribution": -0.3416
+          },
+          {
+            "feature": "f0_mean",
+            "weight": 0.2,
+            "z": -0.3421,
+            "signed_contribution": -0.0684
+          },
+          {
+            "feature": "f0_std",
+            "weight": 0.2,
+            "z": -1.6227,
+            "signed_contribution": -0.3245
+          },
+          {
+            "feature": "rms_mean",
+            "weight": 0.1333,
+            "z": -1.1515,
+            "signed_contribution": -0.1535
+          }
+        ],
+        "strain": 3.4725,
+        "strain_contributions": [
+          {
+            "feature": "jitter",
+            "weight": 0.3452,
+            "z": 3.7357,
+            "signed_contribution": 1.2896
+          },
+          {
+            "feature": "shimmer",
+            "weight": 0.3095,
+            "z": 1.3801,
+            "signed_contribution": 0.4271
+          },
+          {
+            "feature": "hnr",
+            "weight": -0.3452,
+            "z": -5.0864,
+            "signed_contribution": 1.7558
+          }
+        ],
+        "channel_mismatch": true,
+        "effort_quality": null,
+        "baseline_n": 7,
+        "baseline_unstable": true
+      }
+    ],
+    "clipping": [
+      {
+        "level": 0.0,
+        "step": 0,
+        "stop": "none",
+        "audio": null,
+        "arousal": -1.3573,
+        "valence": -0.2598,
+        "label": "FATIGUED",
+        "confidence": 0.595,
+        "uncertain_reason": null,
+        "contributions": [
+          {
+            "feature": "ser_arousal",
+            "weight": 0.4667,
+            "z": -1.5303,
+            "signed_contribution": -0.7142
+          },
+          {
+            "feature": "f0_mean",
+            "weight": 0.2,
+            "z": -0.3953,
+            "signed_contribution": -0.0791
+          },
+          {
+            "feature": "f0_std",
+            "weight": 0.2,
+            "z": -1.5879,
+            "signed_contribution": -0.3176
+          },
+          {
+            "feature": "rms_mean",
+            "weight": 0.1333,
+            "z": -1.8483,
+            "signed_contribution": -0.2464
+          }
+        ],
+        "strain": 4.0533,
+        "strain_contributions": [
+          {
+            "feature": "jitter",
+            "weight": 0.3452,
+            "z": 4.1421,
+            "signed_contribution": 1.4299
+          },
+          {
+            "feature": "shimmer",
+            "weight": 0.3095,
+            "z": 7.8033,
+            "signed_contribution": 2.4151
+          },
+          {
+            "feature": "hnr",
+            "weight": -0.3452,
+            "z": -0.6033,
+            "signed_contribution": 0.2083
+          }
+        ],
+        "channel_mismatch": false,
+        "effort_quality": null,
+        "baseline_n": 7,
+        "baseline_unstable": true
+      },
+      {
+        "level": 0.25,
+        "step": 1,
+        "stop": "-24%",
+        "audio": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_164251__clipping__1.mp3",
+        "arousal": -1.2904,
+        "valence": -0.2643,
+        "label": "FATIGUED",
+        "confidence": 0.558,
+        "uncertain_reason": null,
+        "contributions": [
+          {
+            "feature": "ser_arousal",
+            "weight": 0.4667,
+            "z": -1.5317,
+            "signed_contribution": -0.7148
+          },
+          {
+            "feature": "f0_mean",
+            "weight": 0.2,
+            "z": -0.3958,
+            "signed_contribution": -0.0792
+          },
+          {
+            "feature": "f0_std",
+            "weight": 0.2,
+            "z": -1.5882,
+            "signed_contribution": -0.3176
+          },
+          {
+            "feature": "rms_mean",
+            "weight": 0.1333,
+            "z": -1.3415,
+            "signed_contribution": -0.1788
+          }
+        ],
+        "strain": 3.6251,
+        "strain_contributions": [
+          {
+            "feature": "jitter",
+            "weight": 0.3452,
+            "z": 4.1424,
+            "signed_contribution": 1.43
+          },
+          {
+            "feature": "shimmer",
+            "weight": 0.3095,
+            "z": 6.0175,
+            "signed_contribution": 1.8624
+          },
+          {
+            "feature": "hnr",
+            "weight": -0.3452,
+            "z": -0.9638,
+            "signed_contribution": 0.3327
+          }
+        ],
+        "channel_mismatch": false,
+        "effort_quality": null,
+        "baseline_n": 7,
+        "baseline_unstable": true
+      },
+      {
+        "level": 0.5,
+        "step": 2,
+        "stop": "-48%",
+        "audio": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_164251__clipping__2.mp3",
+        "arousal": -1.117,
+        "valence": -0.2576,
+        "label": "FATIGUED",
+        "confidence": 0.53,
+        "uncertain_reason": null,
+        "contributions": [
+          {
+            "feature": "ser_arousal",
+            "weight": 0.4667,
+            "z": -1.4133,
+            "signed_contribution": -0.6596
+          },
+          {
+            "feature": "f0_mean",
+            "weight": 0.2,
+            "z": -0.3981,
+            "signed_contribution": -0.0796
+          },
+          {
+            "feature": "f0_std",
+            "weight": 0.2,
+            "z": -1.5885,
+            "signed_contribution": -0.3177
+          },
+          {
+            "feature": "rms_mean",
+            "weight": 0.1333,
+            "z": -0.4509,
+            "signed_contribution": -0.0601
+          }
+        ],
+        "strain": 2.0395,
+        "strain_contributions": [
+          {
+            "feature": "jitter",
+            "weight": 0.3452,
+            "z": 4.1424,
+            "signed_contribution": 1.43
+          },
+          {
+            "feature": "shimmer",
+            "weight": 0.3095,
+            "z": 0.5778,
+            "signed_contribution": 0.1788
+          },
+          {
+            "feature": "hnr",
+            "weight": -0.3452,
+            "z": -1.2476,
+            "signed_contribution": 0.4307
+          }
+        ],
+        "channel_mismatch": false,
+        "effort_quality": null,
+        "baseline_n": 7,
+        "baseline_unstable": true
+      },
+      {
+        "level": 0.75,
+        "step": 3,
+        "stop": "-71%",
+        "audio": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_164251__clipping__3.mp3",
+        "arousal": -0.6294,
+        "valence": -0.055,
+        "label": "FATIGUED",
+        "confidence": 0.453,
+        "uncertain_reason": null,
+        "contributions": [
+          {
+            "feature": "ser_arousal",
+            "weight": 0.4667,
+            "z": -0.9201,
+            "signed_contribution": -0.4294
+          },
+          {
+            "feature": "f0_mean",
+            "weight": 0.2,
+            "z": -0.4064,
+            "signed_contribution": -0.0813
+          },
+          {
+            "feature": "f0_std",
+            "weight": 0.2,
+            "z": -1.5846,
+            "signed_contribution": -0.3169
+          },
+          {
+            "feature": "rms_mean",
+            "weight": 0.1333,
+            "z": 1.4869,
+            "signed_contribution": 0.1982
+          }
+        ],
+        "strain": 2.0908,
+        "strain_contributions": [
+          {
+            "feature": "jitter",
+            "weight": 0.3452,
+            "z": 3.7933,
+            "signed_contribution": 1.3094
+          },
+          {
+            "feature": "shimmer",
+            "weight": 0.3095,
+            "z": -0.4745,
+            "signed_contribution": -0.1469
+          },
+          {
+            "feature": "hnr",
+            "weight": -0.3452,
+            "z": -2.6892,
+            "signed_contribution": 0.9283
+          }
+        ],
+        "channel_mismatch": true,
+        "effort_quality": null,
+        "baseline_n": 7,
+        "baseline_unstable": true
+      },
+      {
+        "level": 1.0,
+        "step": 4,
+        "stop": "-95%",
+        "audio": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_164251__clipping__4.mp3",
+        "arousal": 1.0751,
+        "valence": 0.0375,
+        "label": "UNCERTAIN",
+        "confidence": 0.0,
+        "uncertain_reason": "no_speech",
+        "contributions": [
+          {
+            "feature": "ser_arousal",
+            "weight": 0.4667,
+            "z": 0.5401,
+            "signed_contribution": 0.2521
+          },
+          {
+            "feature": "f0_mean",
+            "weight": 0.2,
+            "z": -0.3928,
+            "signed_contribution": -0.0786
+          },
+          {
+            "feature": "f0_std",
+            "weight": 0.2,
+            "z": -1.7929,
+            "signed_contribution": -0.3586
+          },
+          {
+            "feature": "rms_mean",
+            "weight": 0.1333,
+            "z": 9.4541,
+            "signed_contribution": 1.2602
+          }
+        ],
+        "strain": 1.3985,
+        "strain_contributions": [
+          {
+            "feature": "jitter",
+            "weight": 0.3452,
+            "z": 0.8017,
+            "signed_contribution": 0.2767
+          },
+          {
+            "feature": "shimmer",
+            "weight": 0.3095,
+            "z": -0.2518,
+            "signed_contribution": -0.0779
+          },
+          {
+            "feature": "hnr",
+            "weight": -0.3452,
+            "z": -3.4754,
+            "signed_contribution": 1.1997
+          }
+        ],
+        "channel_mismatch": true,
+        "effort_quality": null,
+        "baseline_n": 7,
+        "baseline_unstable": true
+      }
+    ],
+    "bitrate": [
+      {
+        "level": 0.0,
+        "step": 0,
+        "stop": "none",
+        "audio": null,
+        "arousal": -1.3573,
+        "valence": -0.2598,
+        "label": "FATIGUED",
+        "confidence": 0.595,
+        "uncertain_reason": null,
+        "contributions": [
+          {
+            "feature": "ser_arousal",
+            "weight": 0.4667,
+            "z": -1.5303,
+            "signed_contribution": -0.7142
+          },
+          {
+            "feature": "f0_mean",
+            "weight": 0.2,
+            "z": -0.3953,
+            "signed_contribution": -0.0791
+          },
+          {
+            "feature": "f0_std",
+            "weight": 0.2,
+            "z": -1.5879,
+            "signed_contribution": -0.3176
+          },
+          {
+            "feature": "rms_mean",
+            "weight": 0.1333,
+            "z": -1.8483,
+            "signed_contribution": -0.2464
+          }
+        ],
+        "strain": 4.0533,
+        "strain_contributions": [
+          {
+            "feature": "jitter",
+            "weight": 0.3452,
+            "z": 4.1421,
+            "signed_contribution": 1.4299
+          },
+          {
+            "feature": "shimmer",
+            "weight": 0.3095,
+            "z": 7.8033,
+            "signed_contribution": 2.4151
+          },
+          {
+            "feature": "hnr",
+            "weight": -0.3452,
+            "z": -0.6033,
+            "signed_contribution": 0.2083
+          }
+        ],
+        "channel_mismatch": false,
+        "effort_quality": null,
+        "baseline_n": 7,
+        "baseline_unstable": true
+      },
+      {
+        "level": 0.25,
+        "step": 1,
+        "stop": "~16 kbps",
+        "audio": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_164251__bitrate__1.mp3",
+        "arousal": -1.4252,
+        "valence": -0.2666,
+        "label": "FATIGUED",
+        "confidence": 0.556,
+        "uncertain_reason": null,
+        "contributions": [
+          {
+            "feature": "ser_arousal",
+            "weight": 0.4667,
+            "z": -1.671,
+            "signed_contribution": -0.7799
+          },
+          {
+            "feature": "f0_mean",
+            "weight": 0.2,
+            "z": -0.3954,
+            "signed_contribution": -0.0791
+          },
+          {
+            "feature": "f0_std",
+            "weight": 0.2,
+            "z": -1.5888,
+            "signed_contribution": -0.3178
+          },
+          {
+            "feature": "rms_mean",
+            "weight": 0.1333,
+            "z": -1.8632,
+            "signed_contribution": -0.2484
+          }
+        ],
+        "strain": 3.8127,
+        "strain_contributions": [
+          {
+            "feature": "jitter",
+            "weight": 0.3452,
+            "z": 3.3675,
+            "signed_contribution": 1.1625
+          },
+          {
+            "feature": "shimmer",
+            "weight": 0.3095,
+            "z": 7.9242,
+            "signed_contribution": 2.4525
+          },
+          {
+            "feature": "hnr",
+            "weight": -0.3452,
+            "z": -0.5726,
+            "signed_contribution": 0.1977
+          }
+        ],
+        "channel_mismatch": false,
+        "effort_quality": null,
+        "baseline_n": 7,
+        "baseline_unstable": true
+      },
+      {
+        "level": 0.5,
+        "step": 2,
+        "stop": "~13 kbps",
+        "audio": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_164251__bitrate__2.mp3",
+        "arousal": -1.465,
+        "valence": -0.3338,
+        "label": "UNCERTAIN",
+        "confidence": 0.0,
+        "uncertain_reason": "no_speech",
+        "contributions": [
+          {
+            "feature": "ser_arousal",
+            "weight": 0.4667,
+            "z": -1.7754,
+            "signed_contribution": -0.8286
+          },
+          {
+            "feature": "f0_mean",
+            "weight": 0.2,
+            "z": -0.3741,
+            "signed_contribution": -0.0748
+          },
+          {
+            "feature": "f0_std",
+            "weight": 0.2,
+            "z": -1.5759,
+            "signed_contribution": -0.3152
+          },
+          {
+            "feature": "rms_mean",
+            "weight": 0.1333,
+            "z": -1.8483,
+            "signed_contribution": -0.2464
+          }
+        ],
+        "strain": 3.452,
+        "strain_contributions": [
+          {
+            "feature": "jitter",
+            "weight": 0.3452,
+            "z": 3.9323,
+            "signed_contribution": 1.3574
+          },
+          {
+            "feature": "shimmer",
+            "weight": 0.3095,
+            "z": 6.1054,
+            "signed_contribution": 1.8896
+          },
+          {
+            "feature": "hnr",
+            "weight": -0.3452,
+            "z": -0.5939,
+            "signed_contribution": 0.205
+          }
+        ],
+        "channel_mismatch": false,
+        "effort_quality": null,
+        "baseline_n": 7,
+        "baseline_unstable": true
+      },
+      {
+        "level": 0.75,
+        "step": 3,
+        "stop": "~12 kbps",
+        "audio": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_164251__bitrate__3.mp3",
+        "arousal": -1.4508,
+        "valence": -0.2876,
+        "label": "UNCERTAIN",
+        "confidence": 0.0,
+        "uncertain_reason": "no_speech",
+        "contributions": [
+          {
+            "feature": "ser_arousal",
+            "weight": 0.4667,
+            "z": -1.7227,
+            "signed_contribution": -0.804
+          },
+          {
+            "feature": "f0_mean",
+            "weight": 0.2,
+            "z": -0.3418,
+            "signed_contribution": -0.0684
+          },
+          {
+            "feature": "f0_std",
+            "weight": 0.2,
+            "z": -1.6648,
+            "signed_contribution": -0.333
+          },
+          {
+            "feature": "rms_mean",
+            "weight": 0.1333,
+            "z": -1.8409,
+            "signed_contribution": -0.2454
+          }
+        ],
+        "strain": 2.9256,
+        "strain_contributions": [
+          {
+            "feature": "jitter",
+            "weight": 0.3452,
+            "z": 3.7016,
+            "signed_contribution": 1.2778
+          },
+          {
+            "feature": "shimmer",
+            "weight": 0.3095,
+            "z": 4.4647,
+            "signed_contribution": 1.3818
+          },
+          {
+            "feature": "hnr",
+            "weight": -0.3452,
+            "z": -0.7707,
+            "signed_contribution": 0.266
+          }
+        ],
+        "channel_mismatch": false,
+        "effort_quality": null,
+        "baseline_n": 7,
+        "baseline_unstable": true
+      },
+      {
+        "level": 1.0,
+        "step": 4,
+        "stop": "~12 kbps",
+        "audio": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_164251__bitrate__4.mp3",
+        "arousal": -1.4044,
+        "valence": -0.2903,
+        "label": "FATIGUED",
+        "confidence": 0.556,
+        "uncertain_reason": null,
+        "contributions": [
+          {
+            "feature": "ser_arousal",
+            "weight": 0.4667,
+            "z": -1.6502,
+            "signed_contribution": -0.7701
+          },
+          {
+            "feature": "f0_mean",
+            "weight": 0.2,
+            "z": -0.3834,
+            "signed_contribution": -0.0767
+          },
+          {
+            "feature": "f0_std",
+            "weight": 0.2,
+            "z": -1.5837,
+            "signed_contribution": -0.3167
+          },
+          {
+            "feature": "rms_mean",
+            "weight": 0.1333,
+            "z": -1.8073,
+            "signed_contribution": -0.2409
+          }
+        ],
+        "strain": 3.458,
+        "strain_contributions": [
+          {
+            "feature": "jitter",
+            "weight": 0.3452,
+            "z": 3.162,
+            "signed_contribution": 1.0915
+          },
+          {
+            "feature": "shimmer",
+            "weight": 0.3095,
+            "z": 6.949,
+            "signed_contribution": 2.1507
+          },
+          {
+            "feature": "hnr",
+            "weight": -0.3452,
+            "z": -0.6251,
+            "signed_contribution": 0.2158
+          }
+        ],
+        "channel_mismatch": false,
+        "effort_quality": null,
+        "baseline_n": 7,
+        "baseline_unstable": true
+      }
+    ],
+    "truncation": [
+      {
+        "level": 0.0,
+        "step": 0,
+        "stop": "all",
+        "audio": null,
+        "arousal": -1.3573,
+        "valence": -0.2598,
+        "label": "FATIGUED",
+        "confidence": 0.595,
+        "uncertain_reason": null,
+        "contributions": [
+          {
+            "feature": "ser_arousal",
+            "weight": 0.4667,
+            "z": -1.5303,
+            "signed_contribution": -0.7142
+          },
+          {
+            "feature": "f0_mean",
+            "weight": 0.2,
+            "z": -0.3953,
+            "signed_contribution": -0.0791
+          },
+          {
+            "feature": "f0_std",
+            "weight": 0.2,
+            "z": -1.5879,
+            "signed_contribution": -0.3176
+          },
+          {
+            "feature": "rms_mean",
+            "weight": 0.1333,
+            "z": -1.8483,
+            "signed_contribution": -0.2464
+          }
+        ],
+        "strain": 4.0533,
+        "strain_contributions": [
+          {
+            "feature": "jitter",
+            "weight": 0.3452,
+            "z": 4.1421,
+            "signed_contribution": 1.4299
+          },
+          {
+            "feature": "shimmer",
+            "weight": 0.3095,
+            "z": 7.8033,
+            "signed_contribution": 2.4151
+          },
+          {
+            "feature": "hnr",
+            "weight": -0.3452,
+            "z": -0.6033,
+            "signed_contribution": 0.2083
+          }
+        ],
+        "channel_mismatch": false,
+        "effort_quality": null,
+        "baseline_n": 7,
+        "baseline_unstable": true
+      },
+      {
+        "level": 0.25,
+        "step": 1,
+        "stop": "78%",
+        "audio": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_164251__truncation__1.mp3",
+        "arousal": -1.4086,
+        "valence": -0.266,
+        "label": "UNCERTAIN",
+        "confidence": 0.0,
+        "uncertain_reason": "no_speech",
+        "contributions": [
+          {
+            "feature": "ser_arousal",
+            "weight": 0.4667,
+            "z": -1.4491,
+            "signed_contribution": -0.6763
+          },
+          {
+            "feature": "f0_mean",
+            "weight": 0.2,
+            "z": -0.4059,
+            "signed_contribution": -0.0812
+          },
+          {
+            "feature": "f0_std",
+            "weight": 0.2,
+            "z": -1.763,
+            "signed_contribution": -0.3526
+          },
+          {
+            "feature": "rms_mean",
+            "weight": 0.1333,
+            "z": -2.2396,
+            "signed_contribution": -0.2985
+          }
+        ],
+        "strain": 3.7992,
+        "strain_contributions": [
+          {
+            "feature": "jitter",
+            "weight": 0.3452,
+            "z": 2.0409,
+            "signed_contribution": 0.7045
+          },
+          {
+            "feature": "shimmer",
+            "weight": 0.3095,
+            "z": 9.3391,
+            "signed_contribution": 2.8905
+          },
+          {
+            "feature": "hnr",
+            "weight": -0.3452,
+            "z": -0.5916,
+            "signed_contribution": 0.2042
+          }
+        ],
+        "channel_mismatch": false,
+        "effort_quality": null,
+        "baseline_n": 7,
+        "baseline_unstable": true
+      },
+      {
+        "level": 0.5,
+        "step": 2,
+        "stop": "55%",
+        "audio": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_164251__truncation__2.mp3",
+        "arousal": -0.7833,
+        "valence": -0.1177,
+        "label": "UNCERTAIN",
+        "confidence": 0.0,
+        "uncertain_reason": "no_speech",
+        "contributions": [
+          {
+            "feature": "ser_arousal",
+            "weight": 0.7778,
+            "z": -0.2161,
+            "signed_contribution": -0.1681
+          },
+          {
+            "feature": "rms_mean",
+            "weight": 0.2222,
+            "z": -2.7688,
+            "signed_contribution": -0.6152
+          }
+        ],
+        "strain": 3.8226,
+        "strain_contributions": [
+          {
+            "feature": "hnr",
+            "weight": -1.0,
+            "z": -3.8226,
+            "signed_contribution": 3.8226
+          }
+        ],
+        "channel_mismatch": true,
+        "effort_quality": null,
+        "baseline_n": 7,
+        "baseline_unstable": true
+      },
+      {
+        "level": 0.75,
+        "step": 3,
+        "stop": "33%",
+        "audio": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_164251__truncation__3.mp3",
+        "arousal": -0.7526,
+        "valence": -0.1354,
+        "label": "UNCERTAIN",
+        "confidence": 0.0,
+        "uncertain_reason": "no_speech",
+        "contributions": [
+          {
+            "feature": "ser_arousal",
+            "weight": 0.7778,
+            "z": -0.2224,
+            "signed_contribution": -0.173
+          },
+          {
+            "feature": "rms_mean",
+            "weight": 0.2222,
+            "z": -2.6085,
+            "signed_contribution": -0.5796
+          }
+        ],
+        "strain": 3.1908,
+        "strain_contributions": [
+          {
+            "feature": "hnr",
+            "weight": -1.0,
+            "z": -3.1908,
+            "signed_contribution": 3.1908
+          }
+        ],
+        "channel_mismatch": true,
+        "effort_quality": null,
+        "baseline_n": 7,
+        "baseline_unstable": true
+      },
+      {
+        "level": 1.0,
+        "step": 4,
+        "stop": "10%",
+        "audio": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_164251__truncation__4.mp3",
+        "arousal": -0.7096,
+        "valence": -0.0972,
+        "label": "UNCERTAIN",
+        "confidence": 0.0,
+        "uncertain_reason": "no_speech",
+        "contributions": [
+          {
+            "feature": "ser_arousal",
+            "weight": 0.7778,
+            "z": -0.2065,
+            "signed_contribution": -0.1606
+          },
+          {
+            "feature": "rms_mean",
+            "weight": 0.2222,
+            "z": -2.4706,
+            "signed_contribution": -0.549
+          }
+        ],
+        "strain": 3.2023,
+        "strain_contributions": [
+          {
+            "feature": "hnr",
+            "weight": -1.0,
+            "z": -3.2023,
+            "signed_contribution": 3.2023
+          }
+        ],
+        "channel_mismatch": true,
+        "effort_quality": null,
+        "baseline_n": 7,
+        "baseline_unstable": true
+      }
+    ]
+  },
+  "ser": true,
+  "source": "scripts/20_perturbation_grid.py \u2014 perturbations applied to the spliced driver audio and re-scored through backend/fusion.py against the session's own untouched baseline. Precomputed: no inference at demo time."
+}

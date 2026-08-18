@@ -26,6 +26,7 @@ is not.
 
     python scripts/18_fetch_field.py --race 2024_Hungarian_Grand_Prix
     python scripts/18_fetch_field.py --all
+    python scripts/18_fetch_field.py --all --outline-only   # no network, see add_outline()
 """
 
 from __future__ import annotations
@@ -64,6 +65,13 @@ NULL = -32768
 # leaves room for rounding at the extremes.
 INT16_SAFE = 32000
 
+# Grid cell for the derived circuit outline, in metres. See derive_outline().
+#
+# 5 m because the map is ~900 px wide for a ~4 km circuit, so one pixel is about 5 m: at
+# this spacing the dots touch and read as a continuous ribbon, and going finer buys
+# nothing a viewer can see while making the SVG path string several times longer.
+OUTLINE_CELL_M = 5.0
+
 
 def _load_helpers():
     """scripts/01_verify_join.py holds openf1() and parse_utc(). Its filename starts with a
@@ -74,20 +82,40 @@ def _load_helpers():
     return module
 
 
-vj = _load_helpers()
+class _Helpers:
+    """Load 01_verify_join lazily, on first attribute access.
 
-# This script gets its OWN response cache, and that is not a detail.
-#
-# data/context/raw/ is committed on purpose: the other pulls are ~80 KB per session, and
-# committing them means nobody re-hits a rate-limited unofficial API (docs/TEAM.md 5.4).
-# The location windows here are a different size class — ten minutes of ~3.7 Hz position
-# for one driver is ~324 KB, and a race is ~220 of them, so a single weekend would add
-# ~70 MB to git history to produce an 840 KB artefact that IS committed.
-#
-# Same reasoning the repo already applies to car_data, which is gitignored for exactly this
-# reason. Splitting the directory rather than the filename pattern keeps the small
-# per-clip location windows in scripts/04 committed and untouched.
-vj.CACHE_DIR = REPO / "data" / "context" / "field_raw"
+    Importing it pulls in duckdb and the rest of the ingest stack. Everything that needs
+    that also needs the network, and --outline-only needs neither: it reads bytes that are
+    already packed and already committed. Deferring the import is what lets the outline be
+    recomputed on a checkout that has never run `make setup`.
+    """
+
+    _module = None
+
+    def __getattr__(self, name):
+        if _Helpers._module is None:
+            module = _load_helpers()
+
+            # This script gets its OWN response cache, and that is not a detail.
+            #
+            # data/context/raw/ is committed on purpose: the other pulls are ~80 KB per
+            # session, and committing them means nobody re-hits a rate-limited unofficial
+            # API (docs/TEAM.md 5.4). The location windows here are a different size class
+            # — ten minutes of ~3.7 Hz position for one driver is ~324 KB, and a race is
+            # ~220 of them, so a single weekend would add ~70 MB to git history to produce
+            # an 840 KB artefact that IS committed.
+            #
+            # Same reasoning the repo already applies to car_data, which is gitignored for
+            # exactly this reason. Splitting the directory rather than the filename pattern
+            # keeps the small per-clip location windows in scripts/04 committed and
+            # untouched.
+            module.CACHE_DIR = REPO / "data" / "context" / "field_raw"
+            _Helpers._module = module
+        return getattr(_Helpers._module, name)
+
+
+vj = _Helpers()
 
 
 # --- discovery ---------------------------------------------------------------
@@ -268,6 +296,43 @@ def pack(
     return buf
 
 
+def derive_outline(buf: array.array, driver_count: int,
+                   origin: list[int], scale: int) -> list[list[int]]:
+    """The circuit, traced from every car's position across the whole race.
+
+    The outline in the session fixtures is pooled from the +/-6 s windows around each
+    radio call, so a race with few clips draws a sparse, dotted circuit — Monaco is
+    visibly thinner than Hungary, and both are missing whatever sector nobody happened to
+    talk in. That is an artefact of which clips we scored, not of the track.
+
+    This buffer already holds every car's position for the entire race, which is the same
+    circuit sampled ~250,000 times instead of ~800. Deduplicating it onto a fixed grid
+    turns that into a complete, evenly dense outline at zero extra network cost — the data
+    was already fetched and already committed.
+
+    Grid-snapping rather than picking one driver's lap is deliberate: twenty cars over a
+    full race cover the whole width of the road, including the pit lane, so the result is
+    the area actually driven rather than one racing line. Every point is still a real
+    measured position — this only chooses which of the duplicates to keep.
+
+    Returned in world units (tenths of a metre), the same units and [x, y] shape as
+    `track_outline` in the session fixtures, so the frontend projection is unchanged.
+    """
+    cell = OUTLINE_CELL_M * 10 / scale  # metres -> native units -> stored units
+    seen: set[tuple[int, int]] = set()
+    for i in range(0, len(buf), 2):
+        qx = buf[i]
+        if qx == NULL:
+            continue
+        seen.add((int(qx // cell), int(buf[i + 1] // cell)))
+
+    # Sorted so a re-run produces a byte-identical manifest rather than a reordered diff.
+    return [
+        [round(cx * cell) * scale + origin[0], round(cy * cell) * scale + origin[1]]
+        for cx, cy in sorted(seen)
+    ]
+
+
 # --- self-check --------------------------------------------------------------
 
 
@@ -401,6 +466,9 @@ def build(race_id: str) -> None:
             }
             for n in driver_numbers
         ],
+        # The circuit, traced from this buffer rather than pooled from the clip windows.
+        # Kept last because it is ~1,500 entries and everything above it is readable.
+        "outline": derive_outline(buf, len(driver_numbers), origin, scale),
         "source": (
             f"OpenF1 api.openf1.org/v1 location, resampled to {HZ} Hz, "
             f"gaps over {MAX_GAP_S}s left null rather than interpolated"
@@ -455,17 +523,57 @@ def build(race_id: str) -> None:
     )
 
 
+def add_outline(race_id: str) -> None:
+    """Recompute the outline for a race that is already packed. No network.
+
+    The positions are already on disk and already committed, so adding the outline to an
+    existing manifest does not need the ~220 rate-limited location requests a full build
+    costs. This is the path to run after changing OUTLINE_CELL_M, and the reason the
+    change is cheap enough to be worth making at all.
+    """
+    manifest_path = OUT_DIR / f"field__{race_id}.json"
+    buffer_path = OUT_DIR / f"field__{race_id}.bin"
+    if not manifest_path.exists() or not buffer_path.exists():
+        raise SystemExit(f"{race_id} is not packed yet — run with --race {race_id} first")
+
+    manifest = json.loads(manifest_path.read_text())
+    buf = array.array("h")
+    buf.frombytes(buffer_path.read_bytes())
+
+    expected = manifest["frames"] * len(manifest["drivers"]) * 2
+    if len(buf) != expected:
+        raise SystemExit(
+            f"{race_id}: buffer is {len(buf)} shorts, manifest implies {expected} — "
+            f"the two are out of step, re-pack with --race {race_id}"
+        )
+
+    manifest["outline"] = derive_outline(
+        buf, len(manifest["drivers"]), manifest["origin"], manifest["scale"]
+    )
+    manifest_path.write_text(json.dumps(manifest, indent=2) + "\n")
+    print(f"  {race_id}: outline = {len(manifest['outline'])} points "
+          f"at {OUTLINE_CELL_M:g} m, from {len(buf) // 2} packed positions")
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--race", help="one race id, e.g. 2024_Hungarian_Grand_Prix")
     ap.add_argument("--all", action="store_true", help="every race with a session fixture")
+    ap.add_argument(
+        "--outline-only", action="store_true",
+        help="recompute the circuit outline from the packed .bin files already on disk "
+             "and rewrite the manifests. No network, no refetch.",
+    )
     args = ap.parse_args()
 
     races = races_in_corpus() if args.all else [args.race] if args.race else []
     if not races:
         raise SystemExit("pass --race <race_id> or --all")
     for race_id in races:
-        build(race_id)
+        if args.outline_only:
+            add_outline(race_id)
+        else:
+            build(race_id)
 
 
 if __name__ == "__main__":

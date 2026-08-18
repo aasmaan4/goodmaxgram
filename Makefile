@@ -128,6 +128,25 @@ audio:
 field:
 	$(PY) scripts/18_fetch_field.py --all
 
+# Recompute the circuit outline from the .bin files already on disk. No network — use this
+# after changing OUTLINE_CELL_M rather than paying for a full refetch.
+field-outline:
+	$(PY) scripts/18_fetch_field.py --all --outline-only
+
+# C5 / Adversarial Mode. Loads the SER model and scores 20 variants per Story Mode beat,
+# so it is minutes, not seconds — and it is the whole point that this happens here rather
+# than in front of a judge.
+grid:
+	$(PY) scripts/20_perturbation_grid.py
+
+# C1 / Any-Session Mode. The whole pipeline for one driver-weekend the tool has not seen.
+# Minutes: rate-limited OpenF1, a parquet pull, and the SER model.
+#   make ingest RACE=2023_Monaco_Grand_Prix DRIVER=CARSAI01
+ingest:
+	@test -n "$(RACE)"   || { echo "RACE is required:   make ingest RACE=<race_id> DRIVER=<driver_id>"; exit 1; }
+	@test -n "$(DRIVER)" || { echo "DRIVER is required: make ingest RACE=<race_id> DRIVER=<driver_id>"; exit 1; }
+	$(PY) scripts/19_ingest_session.py --race $(RACE) --driver $(DRIVER)
+
 test:
 	$(PY) eval/test_fusion.py
 	$(PY) eval/test_correlate.py

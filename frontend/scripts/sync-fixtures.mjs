@@ -262,3 +262,28 @@ if (existsSync(fieldSource)) {
   console.warn('[field] data/field does not exist — run `make field`. Race Simulation shows')
   console.warn('[field] its unavailable state rather than failing.')
 }
+
+// --- perturbed audio (C5, Adversarial Mode) ---------------------------------
+//
+// The grid JSON travels with the other fixtures above; only the audio needs copying, and
+// it goes beside the built clips in public/audio/ so one <audio src> convention covers
+// both. The perturbed files are derived from licence-sensitive source audio, so they live
+// under data/clips/ with everything else that is gitignored and are rebuilt rather than
+// committed — `python scripts/20_perturbation_grid.py`.
+//
+// Absent is not an error. Adversarial Mode renders its own "no grid for this clip" state,
+// and the dashboard is unaffected.
+
+const perturbSource = path.join(repo, 'data', 'clips', 'perturbed')
+const perturbTarget = path.join(repo, 'frontend', 'public', 'audio', 'perturbed')
+
+await rm(perturbTarget, { recursive: true, force: true })
+if (existsSync(perturbSource)) {
+  await mkdir(perturbTarget, { recursive: true })
+  await cp(perturbSource, perturbTarget, { recursive: true })
+  const count = (await readdir(perturbTarget)).filter((f) => f.endsWith('.mp3')).length
+  console.log(`[perturb] ${count} perturbed clip(s) -> public/audio/perturbed/`)
+} else {
+  console.warn('[perturb] data/clips/perturbed does not exist — run')
+  console.warn('[perturb] `python scripts/20_perturbation_grid.py` to build Adversarial Mode.')
+}

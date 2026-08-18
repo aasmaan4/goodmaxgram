@@ -224,6 +224,125 @@ def validate_clip(payload: dict, where: str = "clip") -> list[str]:
     return warnings
 
 
+def validate_perturb(payload: dict, where: str = "perturb") -> list[str]:
+    """Validate a precomputed perturbation grid (`perturb__<clip_id>.json`).
+
+    A third payload kind: not an AnalysisResult and not a SessionAnalysis, but a sweep of
+    one clip re-scored under damaged audio. The frontend fetches these as static files
+    (`Adversarial.jsx`), so a shape change here breaks the panel with no API in between —
+    which is exactly the drift this script exists to catch.
+    """
+    warnings: list[str] = []
+    _require_keys(
+        payload,
+        ["clip_id", "race_id", "driver_id", "levels", "sliders", "flags", "baseline", "grid", "source"],
+        where,
+    )
+
+    levels = payload["levels"]
+    _require(isinstance(levels, list) and levels, f"{where}.levels must be a non-empty list")
+    for i, level in enumerate(levels):
+        _num_or_none(level, f"{where}.levels[{i}]")
+        _require(level is not None, f"{where}.levels[{i}]: a level must be a number")
+
+    _require(isinstance(payload["sliders"], list) and payload["sliders"], f"{where}.sliders is empty")
+    names = []
+    for i, slider in enumerate(payload["sliders"]):
+        _require_keys(slider, ["name", "label", "unit", "stops", "why"], f"{where}.sliders[{i}]")
+        _require(
+            isinstance(slider["stops"], list) and len(slider["stops"]) == len(levels),
+            f"{where}.sliders[{i}].stops must have one entry per level ({len(levels)})",
+        )
+        names.append(slider["name"])
+    _require(len(set(names)) == len(names), f"{where}.sliders: duplicate slider name in {names}")
+
+    # StatePanel renders these beside the label, so both must be present and boolean.
+    _require_keys(payload["flags"], ["low_snr", "insufficient_speech"], f"{where}.flags")
+    for flag in ("low_snr", "insufficient_speech"):
+        _require(isinstance(payload["flags"][flag], bool), f"{where}.flags.{flag} must be a bool")
+
+    warnings += _validate_reading(payload["baseline"], f"{where}.baseline")
+
+    grid = payload["grid"]
+    _require(isinstance(grid, dict), f"{where}.grid must be an object keyed by slider name")
+    _require(
+        sorted(grid) == sorted(names),
+        f"{where}.grid keys {sorted(grid)} do not match the declared sliders {sorted(names)}",
+    )
+    for name in names:
+        points = grid[name]
+        _require(
+            isinstance(points, list) and len(points) == len(levels),
+            f"{where}.grid.{name} must hold one point per level ({len(levels)})",
+        )
+        for step, point in enumerate(points):
+            at = f"{where}.grid.{name}[{step}]"
+            _require_keys(point, ["level", "step", "stop", "audio"], at)
+            # The panel indexes the list by slider step, so the order is load-bearing.
+            _require(point["step"] == step, f"{at}.step is {point['step']}, expected {step}")
+            _require(point["level"] == levels[step], f"{at}.level does not match levels[{step}]")
+            _require(
+                point["audio"] is None or isinstance(point["audio"], str),
+                f"{at}.audio must be a filename or null",
+            )
+            # Step 0 is the untouched clip, so it must reproduce the baseline reading
+            # exactly — the panel opens on it and claims it is the clip's real value.
+            if step == 0:
+                _require(point["audio"] is None, f"{at}: the clean point must not carry damaged audio")
+                for field in ("arousal", "valence", "label", "confidence"):
+                    _require(
+                        point[field] == payload["baseline"][field],
+                        f"{at}.{field} differs from {where}.baseline.{field} — "
+                        "the clean point is the baseline, not a re-reading",
+                    )
+            else:
+                _require(point["audio"], f"{at}.audio is missing — a damaged point must be audible")
+            warnings += _validate_reading(point, at)
+    return warnings
+
+
+def _validate_reading(reading: dict, where: str) -> list[str]:
+    """Shared shape for a fused reading outside a full AnalysisResult (grid points, baseline)."""
+    warnings: list[str] = []
+    _require_keys(reading, ["arousal", "valence", "label", "confidence", "contributions"], where)
+    _require(reading["label"] in LABELS, f"{where}.label must be one of {LABELS}")
+    _num_or_none(reading["arousal"], f"{where}.arousal")
+    _num_or_none(reading["valence"], f"{where}.valence")
+    _require(0.0 <= reading["confidence"] <= 1.0, f"{where}.confidence out of [0,1]")
+    _require(isinstance(reading["contributions"], list), f"{where}.contributions must be a list")
+
+    for i, c in enumerate(reading["contributions"]):
+        _require_keys(c, ["feature", "weight", "z", "signed_contribution"], f"{where}.contributions[{i}]")
+        expected = c["weight"] * c["z"]
+        _require(
+            abs(expected - c["signed_contribution"]) < 1e-3,
+            f"{where}.contributions[{i}]: signed_contribution {c['signed_contribution']} "
+            f"!= weight*z {expected:.4f}",
+        )
+
+    # An unreadable input is recorded as a refusal with a reason, not as a gap. Either way
+    # the label and the numbers have to agree with each other.
+    if reading["label"] == "UNCERTAIN":
+        if reading["arousal"] is not None and reading["contributions"]:
+            total = sum(c["signed_contribution"] for c in reading["contributions"])
+            if abs(total - reading["arousal"]) > 1e-2:
+                warnings.append(
+                    f"{where}: contributions sum to {total:.4f} but arousal is {reading['arousal']}"
+                )
+    else:
+        _require(
+            reading["arousal"] is not None and reading["valence"] is not None,
+            f"{where}: a labelled reading must carry numbers — only UNCERTAIN may be null",
+        )
+        total = sum(c["signed_contribution"] for c in reading["contributions"])
+        if abs(total - reading["arousal"]) > 1e-2:
+            warnings.append(
+                f"{where}: contributions sum to {total:.4f} but arousal is {reading['arousal']} "
+                "— the interpretability panel will not reconcile"
+            )
+    return warnings
+
+
 def validate_session(payload: dict, where: str = "session") -> list[str]:
     warnings: list[str] = []
     _require_keys(payload, ["identity", "clips", "laps", "correlation", "alerts", "meta"], where)
@@ -272,10 +391,14 @@ def validate_session(payload: dict, where: str = "session") -> list[str]:
 
 def _validate_file(path: pathlib.Path) -> bool:
     payload = json.loads(path.read_text())
-    is_session = "clips" in payload and "correlation" in payload
-    kind = "session" if is_session else "clip"
+    if "clips" in payload and "correlation" in payload:
+        kind, validate = "session", validate_session
+    elif "grid" in payload and "sliders" in payload:
+        kind, validate = "perturb", validate_perturb
+    else:
+        kind, validate = "clip", validate_clip
     try:
-        warnings = validate_session(payload) if is_session else validate_clip(payload)
+        warnings = validate(payload)
     except SchemaError as exc:
         print(f"  FAIL  {path.name} ({kind}): {exc}")
         return False

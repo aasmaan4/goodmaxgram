@@ -222,6 +222,32 @@ All booleans, all default `false`.
 
 ---
 
+## `data/fixtures/perturb__<clip_id>.json` — the adversarial grid
+
+Not an endpoint. A third payload kind, precomputed by `scripts/20_perturbation_grid.py` and
+fetched as a static file by `Adversarial.jsx`, so nothing sits between the file and the UI to
+absorb a shape change. `scripts/03_validate_schema.py` validates it alongside the other two.
+
+| Field | Type | Notes |
+|---|---|---|
+| `clip_id` · `race_id` · `driver_id` | string | the clip the grid attacks |
+| `levels` | array of float | the damage steps, `0.0` first — the clean clip |
+| `sliders[]` | array | `{name, label, unit, stops, why}`; `stops` has one label per level |
+| `flags` | object | `{low_snr, insufficient_speech}` — properties of the recording, not of a reading |
+| `baseline` | object | the clip's undamaged reading, in `fusion` shape |
+| `grid` | object | one key per slider name, each an array of one point per level, **in step order** |
+| `source` | string | how the grid was produced, rendered as provenance |
+
+Each grid point is a `fusion` reading plus `{level, step, stop, audio}`. `audio` is the filename
+under `/audio/perturbed/` of the exact input the scorer measured, and is `null` only at step 0.
+
+> **Step 0 is the baseline, not a re-reading.** The panel opens on it and calls it the clip's real
+> value, so `grid[slider][0]` must equal `baseline` field for field. Only `UNCERTAIN` points may
+> carry a null `arousal`/`valence` — that is a refusal with a reason, which is an answer; a gap
+> in the grid is not.
+
+---
+
 ## Other endpoints
 
 | Endpoint | Returns |

@@ -2868,3 +2868,198 @@
   .racesim__ring { animation: none; opacity: 0.9; }
   .racesim__dot { transition: none; }
 }
+
+/* --- Adversarial Mode (C5) -------------------------------------------------
+   The sliders are the only controls in the product that change a reading, so they are
+   deliberately plain: no gradient fills, no value bubbles. The thing worth looking at is
+   the confidence ring collapsing, not the widget doing it. */
+
+.adv__sliders {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+  gap: var(--s-4) var(--s-5);
+  margin: 0 0 var(--s-4);
+  padding: 0;
+  list-style: none;
+}
+
+.adv__slider { display: grid; gap: var(--s-1); }
+
+.adv__label {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--s-2);
+  font-size: var(--t-2xs);
+}
+
+/* The stop reads as data, because it is: "0 dB" and "10%" are the actual settings the
+   grid was scored at, not labels for a feeling. */
+.adv__stop { font-family: var(--data); color: var(--ink-2); }
+
+.adv__slider input[type='range'] {
+  width: 100%;
+  height: 1.5rem;
+  margin: 0;
+  background: transparent;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.adv__slider input[type='range']::-webkit-slider-runnable-track {
+  height: 2px;
+  background: var(--line-bright);
+}
+
+.adv__slider input[type='range']::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 0.75rem;
+  height: 0.75rem;
+  margin-top: -0.3125rem;
+  border-radius: 50%;
+  background: var(--papaya);
+}
+
+.adv__slider input[type='range']::-moz-range-track {
+  height: 2px;
+  background: var(--line-bright);
+}
+
+.adv__slider input[type='range']::-moz-range-thumb {
+  width: 0.75rem;
+  height: 0.75rem;
+  border: none;
+  border-radius: 50%;
+  background: var(--papaya);
+}
+
+.adv__slider input[type='range']:focus-visible { outline: 2px solid var(--papaya); outline-offset: 4px; }
+
+.adv__why { font-size: var(--t-3xs); line-height: 1.4; }
+
+.adv__protocol,
+.adv__note,
+.adv__channels {
+  font-size: var(--t-3xs);
+  line-height: 1.5;
+  margin: var(--s-3) 0 0;
+}
+
+.adv__protocol {
+  margin: 0 0 var(--s-4);
+  padding-top: var(--s-3);
+  border-top: 1px solid var(--line);
+}
+
+.adv__reading { display: grid; gap: var(--s-4); }
+
+.adv__audio {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  margin-top: var(--s-4);
+  font-size: var(--t-3xs);
+}
+
+.adv__play {
+  flex: none;
+  padding: var(--s-2) var(--s-3);
+  border: 1px solid var(--line-bright);
+  border-radius: 2px;
+  background: var(--surface-2);
+  color: var(--ink);
+  font-family: var(--ui);
+  font-size: var(--t-2xs);
+  cursor: pointer;
+}
+
+.adv__play:hover:not(:disabled) { border-color: var(--papaya); color: var(--papaya); }
+.adv__play:disabled { opacity: 0.45; cursor: default; }
+
+/* The channel-difference note is an admission, so it gets the muted treatment rather than
+   a warning colour — it is not a fault, and dressing it as one would be its own distortion. */
+.adv__channels {
+  padding: var(--s-3);
+  border-left: 2px solid var(--line-bright);
+  background: var(--well);
+}
+
+/* --- Add a session (C1) ----------------------------------------------------
+   Sits at the foot of the picker, below a rule, because it is a different KIND of action
+   from choosing a row: everything above reads what exists, this one makes something new. */
+
+.racepick__add {
+  padding: var(--s-3) var(--s-4) var(--s-4);
+  border-top: 1px solid var(--line);
+  background: var(--well);
+}
+
+.racepick__addhead {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--s-3);
+  margin-bottom: var(--s-2);
+}
+
+.racepick__addtitle { font-size: var(--t-2xs); font-weight: 600; }
+
+/* The disabled state is labelled, not merely greyed: "why is this off" is answered on the
+   chip rather than left to a hover or a guess. */
+.racepick__addbadge {
+  font-size: var(--t-3xs);
+  color: var(--ink-3);
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  padding: 1px var(--s-2);
+}
+
+.racepick__add p { font-size: var(--t-3xs); line-height: 1.5; margin: 0; }
+
+.racepick__addform { display: flex; gap: var(--s-2); flex-wrap: wrap; }
+
+.racepick__addform input {
+  flex: 1 1 9rem;
+  min-width: 0;
+  padding: var(--s-2);
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--data);
+  font-size: var(--t-3xs);
+}
+
+.racepick__addform input:focus-visible { outline: 2px solid var(--papaya); outline-offset: 1px; }
+
+.racepick__addform button {
+  flex: none;
+  padding: var(--s-2) var(--s-3);
+  border: 1px solid var(--line-bright);
+  border-radius: 2px;
+  background: var(--surface-2);
+  color: var(--ink);
+  font-family: var(--ui);
+  font-size: var(--t-3xs);
+  cursor: pointer;
+}
+
+.racepick__addform button:disabled { opacity: 0.45; cursor: default; }
+
+.racepick__addjob { margin-top: var(--s-3); font-size: var(--t-3xs); }
+.racepick__addstate { text-transform: uppercase; letter-spacing: 0.04em; font-weight: 600; }
+.racepick__addstate--running { color: var(--papaya); }
+.racepick__addstate--done { color: var(--sector-green); }
+.racepick__addstate--failed { color: var(--f1-red-ink); }
+
+.racepick__addlog {
+  margin: var(--s-2) 0 0;
+  padding-left: var(--s-4);
+  color: var(--ink-3);
+  font-size: var(--t-3xs);
+  line-height: 1.45;
+}
+
+.racepick__adderror { margin-top: var(--s-2); color: var(--f1-red-ink); }

@@ -224,6 +224,13 @@ def _build_audeering_model(model_name: str):
             return self.out_proj(x)
 
     class EmotionModel(Wav2Vec2PreTrainedModel):
+        # transformers 5 reads this during from_pretrained; 4.x never looks at it. The
+        # class declares no tied weights either way — the head is a fresh Linear pair — so
+        # an empty mapping is the truthful value rather than a placate-the-loader one.
+        # Without it, 5.x raises `'EmotionModel' object has no attribute
+        # 'all_tied_weights_keys'` and the SER channel silently becomes unavailable.
+        # backend/requirements.txt pins 4.47.1 for the Space; this keeps a laptop that has
+        # already moved to 5.x working instead of making the pin a hard requirement.
         all_tied_weights_keys = {}
 
         def __init__(self, config):

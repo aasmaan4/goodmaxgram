@@ -61,6 +61,26 @@ class FixtureStore:
                 self._add_session(json.loads(MOCK_SESSION.read_text()), MOCK_SESSION.name)
         return self
 
+    def reload(self) -> "FixtureStore":
+        """Re-read the fixtures directory after something on disk changed.
+
+        C1 writes a new driver-weekend while the API is up, and `load()` cannot be called
+        twice: it appends, so the warnings list would grow a duplicate set on every call
+        and a fixture deleted on disk would linger in the dicts.
+
+        A fresh store is built first and its state swapped in only once it has loaded, so a
+        request that lands mid-reload sees the old fixtures or the new ones, never a
+        half-populated index. Every attribute assignment here is a single bytecode store,
+        which under the GIL is as atomic as this needs to be — there is one writer, and it
+        is the ingest worker.
+        """
+        fresh = FixtureStore().load()
+        self.clips = fresh.clips
+        self.sessions = fresh.sessions
+        self.source = fresh.source
+        self.warnings = fresh.warnings
+        return self
+
     def _add_clip(self, payload: dict, origin: str) -> None:
         try:
             self.warnings += [f"{origin}: {w}" for w in validate_clip(payload, origin)]

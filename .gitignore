@@ -73,5 +73,10 @@ data/labels/*.local.json
 frontend/public/fixtures/
 # Same: generated from data/field/ by the same script.
 frontend/public/field/
+# Same again, from data/clips/perturbed/ (C5). The built clips in public/audio/ ARE
+# committed, but these are derived from gitignored source audio and rebuilt by
+# `make grid`, so committing them would put a generated copy of licence-sensitive
+# audio in git to save a command.
+frontend/public/audio/perturbed/
 # note: keep ignore list minimal and project-specific
 

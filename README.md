@@ -37,9 +37,19 @@ Russell and Piastri — switchable from the session picker. The demo follows the
    confidence, exact feature contributions, lap context, and **where on the circuit the call
    happened** — a map traced from real position samples, not a stored graphic. Confounds and
    uncertainty stay visible rather than being polished away.
+5. **Try to break it.** The **Break it** panel under *Why* gives you four sliders — added noise,
+   clipping, codec bitrate, truncation — and the reading degrades as you drag. Cut a transmission
+   to a tenth of its length and it goes `UNCERTAIN` rather than guessing. Twenty scored variants
+   per clip, precomputed offline; the button plays the exact spliced audio the scorer measured.
+6. **See the whole grid.** **Race** mode puts all twenty cars on the traced circuit on real
+   position data, with the radio arriving when it actually did. A scored call rings its car in the
+   quadrant colour; every other call rings it **grey** and says `RADIO — not analysed`. Hungary had
+   144 calls and we can read 29 — showing that ratio is the point, not a shortfall.
 
-`R` runs Replay Mode, which plays the session in accelerated time; `D` scales the interface up
-for a projector. **Methodology** in the header opens `#/methodology` — the fusion formula, the
+The **rail** on the left holds the ranked queue and stays on screen while the stage beside it
+changes mode, so navigating never costs you the queue. `⌘K` opens a palette over every session,
+moment and mode. `R` runs Replay Mode, which plays the session in accelerated time; `D` scales the
+interface up for a projector. **Methodology** in the header opens `#/methodology` — the fusion formula, the
 weight table, the refusal thresholds and every eval result, in the app rather than in a Markdown
 file. Its numbers are extracted from `backend/fusion.py` and `eval/*.md` at build time, so it
 cannot drift from the model the way a doc does.
@@ -57,9 +67,12 @@ rate-limited motorsport API.
 4. `S`, then `→`. Each beat now scrolls to the panel it is arguing from and rings it, so the
    caption and its evidence are on screen together. `▶ Auto` advances on a timer if you would
    rather not drive.
-5. `B` last: the blind pit wall, and the two flagged moments lap time could not surface.
-6. Every selection is in the address bar — `#/s/<weekend>/c/<clip>` — so any single moment is a
-   link you can paste into chat or a slide.
+5. **Race mode is the one encode risk.** Twenty moving cars is now the highest-motion element in
+   the product, and a low-bitrate encode turns moving dots into mush. Check it once on the actual
+   call before you rely on it, and prefer `D` — the cars scale with everything else.
+6. `B` last: the blind pit wall, and the two flagged moments lap time could not surface.
+7. Every selection is in the address bar — `#/s/<weekend>/c/<clip>` — so any single moment is a
+   link you can paste into chat or a slide. `⌘K` gets you anywhere if a question derails the run.
 
 ## Why this is different
 
@@ -169,8 +182,22 @@ Two rules keep it honest, and both are tested rather than asserted:
 - **Real, aligned data.** The radio dataset's timestamps were verified against OpenF1 team-radio
   timestamps at **0.0s across 32/32 tested clips**. This is *verified alignment*, not a claim of
   independent cross-validation.
+- **You can break it yourself, on stage.** The known-answer tests above are ours; **Break it** is
+  yours. Four sliders damage the audio — noise down to 0 dB SNR, clipping, a real MP3 round trip
+  down to ~12 kbps, truncation to a tenth of the transmission — and the reading, the confidence and
+  the contribution bars move with them, arriving at `UNCERTAIN` rather than at a confident wrong
+  answer. It is a **lookup, not inference**: 20 variants per clip are scored offline by
+  `make grid`, because a model load on conference wifi is exactly the kind of thing that fails in
+  front of an audience. Each perturbation was swept **alone** and the panel says so — the
+  combinations were not computed, so they are not shown.
 - **A demo that cannot depend on luck.** Fixtures are validated and served from disk; the frontend
   also carries an offline fallback. No OpenF1 call happens during a demo.
+- **It runs on weekends we did not pick.** The fixture format is the contract
+  ([docs/schema.md](docs/schema.md), validated at boot), so a session that satisfies it needs
+  **zero** frontend changes. `make ingest RACE=… DRIVER=…` runs the whole pipeline for a
+  driver-weekend the tool has never seen; with the API up, the same thing is a race id and a driver
+  id at the foot of the session picker. Re-running the pipeline over the committed corpus
+  reproduces **every score byte-for-byte** — only the `computed_at` stamp moves.
 - **A product, not a chart.** The interface is designed for a three-minute projector demo as well
   as a time-pressured pit wall: broadcast-legible, keyboard-operable, and reduced-motion aware.
 - **Honest by design.** The app volunteers its limitations with the same visual weight as its
@@ -282,6 +309,21 @@ make channels   # are the two speaker channels actually two speakers?
 make audio      # build the playable clips into frontend/public/audio/
 ```
 
+Building the two data-backed modes:
+
+```bash
+make field           # Race mode: fetch, resample and pack every car's position, all 5 races
+make field-outline   # recompute the traced circuit from the packed .bin — no network
+make grid            # Break it: score 20 perturbed variants per Story Mode beat (loads the SER model)
+make ingest RACE=2023_Monaco_Grand_Prix DRIVER=CARSAI01   # a driver-weekend from scratch
+```
+
+`make field` is network-bound and rate-limited on a cold cache (~7 min/race); the packed output is
+committed, so a fresh clone runs Race mode without it. `make grid` needs the clip audio, which is
+gitignored — run `python scripts/06_fetch_audio.py` first. Ingest through the API is off unless
+`ENABLE_INGEST=1`, and the picker control renders disabled and labelled `demo build — precomputed
+only` whenever `VITE_API_BASE` is unset.
+
 ## Project guide
 
 - [Product strategy](PRODUCT.md) — the audience, product boundary, and demo philosophy
@@ -291,6 +333,7 @@ make audio      # build the playable clips into frontend/public/audio/
 - [Schema](docs/schema.md) — payload contract and uncertainty flags
 - [Handover](docs/HANDOVER.md) — current status, known traps, and task queue
 - [Getting started](docs/getting-started.md) — contributor setup
+- [5-minute demo script](docs/DEMO-SCRIPT-5MIN.md) — word for word, with stage directions
 
 ## Data, model, and attribution
 

@@ -57,10 +57,27 @@ export default function RaceSim({
     }
   }, [raceId])
 
-  const projection = useMemo(() => makeProjection(outline, 900), [outline])
+  /**
+   * The circuit, from the field buffer when it is there and the session fixture otherwise.
+   *
+   * `track_outline` in the fixture is pooled from the +/-6 s windows around each scored
+   * radio call, so it draws whatever sector the driver happened to talk in and leaves the
+   * rest of the lap dotted — a race with few clips gets a visibly thinner circuit. The
+   * field manifest carries an outline derived from every car's position across the whole
+   * race instead (scripts/18_fetch_field.py, derive_outline), which is the same track
+   * measured ~250,000 times rather than ~800, and it is already downloaded by the time
+   * this renders.
+   *
+   * The fallback matters: a race packed before the outline existed still has a manifest
+   * without one, and it should draw the old map rather than nothing.
+   */
+  const circuit = field?.outline?.length ? field.outline : outline
+  const fromField = Boolean(field?.outline?.length)
+
+  const projection = useMemo(() => makeProjection(circuit, 900), [circuit])
   const track = useMemo(
-    () => (projection ? outlinePath(outline, projection) : ''),
-    [outline, projection]
+    () => (projection ? outlinePath(circuit, projection) : ''),
+    [circuit, projection]
   )
 
   /**
@@ -274,12 +291,17 @@ export default function RaceSim({
       </ol>
 
       <p className="racesim__note muted">
-        Circuit traced from {outline.length.toLocaleString()} OpenF1 position samples. Cars are
+        Circuit traced from {circuit.length.toLocaleString()} OpenF1 position samples
+        {fromField
+          ? ', pooled from every car across the whole race'
+          : ', pooled from the windows around each scored call'}
+        . Cars are
         real <code>location</code> data resampled to {field.hz} Hz and interpolated between
         samples; where samples are more than {field.max_gap_s}s apart the car is hidden rather
-        than guessed — that is the pit lane and a retirement. {scoredCount} of {events.length}{' '}
-        radio calls in this session have a reading; the rest show that a call happened and
-        nothing more.
+        than guessed. In this corpus that happens when the position feed stops at the end of the
+        session — the pit lane stays tracked, so a stopping car slows rather than vanishing.{' '}
+        {scoredCount} of {events.length} radio calls in this session have a reading; the rest show
+        that a call happened and nothing more.
       </p>
     </div>
   )
