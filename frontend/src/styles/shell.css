@@ -1,31 +1,15 @@
-/* --- app shell: rail + stage ------------------------------------------------
+/* --- rail internals + command palette ---------------------------------------
    Layout only. Every colour, size and duration below is a token from tokens.css;
-   nothing here introduces a new value. */
+   nothing here introduces a new value.
 
-.app {
-  display: grid;
-  grid-template-columns: 18rem minmax(0, 1fr);
-  gap: var(--s-4);
-  max-width: 1800px;
-  margin: 0 auto;
-  padding: var(--s-4);
-  align-items: start;
-}
-
-.rail {
-  position: sticky;
-  top: var(--s-4);
-  align-self: start;
-  max-height: calc(100dvh - var(--s-6));
-  overflow-y: auto;
-  display: flex;
-  flex-direction: column;
-  gap: var(--s-4);
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  padding: var(--s-3);
-}
+   The app shell itself — the .app container, the main column and the rail's own box —
+   lives in components.css and is deliberately NOT repeated here. This file used to own
+   an `.app` grid whose first track was 18rem, plus a column selector written against
+   the pre-#42 markup. #42 renamed that column to .app__main and moved the shell to
+   flex in components.css, but these rules stayed and, being imported last, still won:
+   the rail kept components.css's 196px width inside a 288px grid track, leaving a 92px
+   dead strip down the left of the page. Only the rail's INTERNALS and the command
+   palette belong to this file. */
 
 .rail__modes { display: flex; flex-direction: column; gap: 2px; }
 
@@ -46,8 +30,6 @@
 .rail__mode.is-on { background: var(--well); color: var(--ink); border-left-color: var(--f1-red); }
 .rail__mode-label { font-family: var(--display); font-weight: 600; font-size: var(--t-sm); }
 .rail__mode-hint { font-size: var(--t-3xs); }
-
-.rail__section { display: flex; flex-direction: column; gap: var(--s-2); min-width: 0; }
 
 .rail__heading {
   display: flex;
@@ -99,13 +81,6 @@
   border-radius: var(--radius);
   background: var(--well);
 }
-
-.stage { min-width: 0; }
-
-/* The stage's dashboard mode reuses .shell verbatim, so its own max-width and padding
-   would double up inside the app grid. Neutralised here rather than edited there, so the
-   methodology route — which renders outside .app — keeps its original framing. */
-.stage > .shell { max-width: none; margin: 0; padding: 0; }
 
 /* --- command palette -------------------------------------------------------- */
 
@@ -161,14 +136,3 @@
 .palette__kind { font-size: var(--t-3xs); text-transform: uppercase; letter-spacing: 0.06em; }
 .palette__none { padding: var(--s-4); }
 
-/* --- fold ------------------------------------------------------------------- */
-
-@media (max-width: 900px) {
-  .app { grid-template-columns: minmax(0, 1fr); padding: var(--s-3); }
-  .rail {
-    position: static;
-    max-height: none;
-    order: 2;                 /* the stage reads first on a phone; the rail follows */
-  }
-  .stage { order: 1; }
-}

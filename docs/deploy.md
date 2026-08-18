@@ -60,9 +60,57 @@ deployed.
 | name | value |
 |---|---|
 | `VITE_API_BASE` | `/api` |
+| `VITE_LIVE_API_BASE` | *optional* — origin of a host that carries the models, e.g. `https://<user>-<space>.hf.space` |
 
 Vite inlines env vars at build time, so an existing deployment will not pick this up —
 redeploy after adding it.
+
+### Why `Upload Audio` reads `Upload (local only)` in production
+
+Not a flag anyone forgot. Scoring an upload loads torch, `whisper-base.en` and the
+audeering SER model — about **1.2 GB**. A Vercel function is capped at **250 MB
+unzipped**, so `api/` ships the web layer only and `/analyze` can nothing but `503`
+there. No amount of configuration changes that; the models have to live elsewhere.
+
+`VITE_LIVE_API_BASE` is that elsewhere. Set it and only `POST /analyze` is redirected —
+every read-only route still comes from `VITE_API_BASE`, so the fast static path is
+untouched. Leave it unset and the control keeps saying `Upload (local only)`, which is
+the truth rather than a click that always fails.
+
+To stand one up, deploy this repo's image to any host without a 250 MB ceiling.
+The Dockerfile is already written for a **Hugging Face Space, Docker SDK** — port 7860,
+uid 1000 — so that is the shortest path:
+
+1. Create a Space: **Docker** SDK, blank template. CPU basic works; it is slow but it
+   answers.
+2. Give that Space's `README.md` the frontmatter HF requires, or it will not boot:
+
+   ```yaml
+   ---
+   title: Silent Co-Driver API
+   sdk: docker
+   app_port: 7860
+   ---
+   ```
+
+3. Push this repo to the Space remote, and set **`PREFETCH_MODELS=1`** as a build arg
+   plus **`ENABLE_LIVE=1`** in Settings → Variables. Without the build arg the weights
+   are not baked in and the first upload downloads ~1.5 GB inside the request.
+4. Confirm `live_inference_enabled: true` on that Space's `/version`, then set
+   `VITE_LIVE_API_BASE` to its origin on Vercel and redeploy.
+
+Expect the first build to take 20-30 minutes; the image carries torch and ~1.5 GB of
+weights. Locally the same image is:
+
+```bash
+docker build --build-arg PREFETCH_MODELS=1 --build-arg GIT_SHA=$(git rev-parse --short HEAD) -t scd .
+```
+
+Set `ENABLE_LIVE=1` in that host's environment, confirm `live_inference_enabled: true`
+on its `/version`, then put its origin in `VITE_LIVE_API_BASE` and redeploy Vercel.
+Cross-origin is already handled: `backend/app.py` mounts `CORSMiddleware` with
+`allow_origins=["*"]`, which is why that host can serve a browser on the Vercel domain
+even though `/api`'s same-origin argument does not extend to it.
 
 ## Verify a deploy
 

@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { loadSession, loadSessionDetail, loadSessionDetailLive, SOURCE, API_BASE, sessionKeyOf } from './api'
+import { loadSession, loadSessionDetail, loadSessionDetailLive, SOURCE, API_BASE, LIVE_API_BASE, hasLiveHost, sessionKeyOf } from './api'
 import { QUADRANT, clockUTC, num } from './lib/format'
 import Panel from './components/Panel'
 import Playback from './components/Playback'
@@ -71,7 +71,7 @@ export default function App() {
     const formData = new FormData()
     formData.append('file', file)
     try {
-      const res = await fetch(`${API_BASE || 'http://localhost:7860'}/analyze`, { method: 'POST', body: formData })
+      const res = await fetch(`${LIVE_API_BASE || 'http://localhost:7860'}/analyze`, { method: 'POST', body: formData })
       if (!res.ok) {
         // The API reports errors as {error:{code,message}} (backend/app.py's handler) and
         // FastAPI's own validation uses {detail}. Read both, and never surface the raw JSON
@@ -497,7 +497,7 @@ export default function App() {
         onUpload={onUpload}
         uploading={uploading}
         uploadError={uploadError}
-        liveEnabled={data.version?.live_inference_enabled ?? !API_BASE}
+        liveEnabled={hasLiveHost || (data.version?.live_inference_enabled ?? !API_BASE)}
         onChooseSession={chooseSession}
         onIngested={() => setReloadKey((k) => k + 1)}
         demo={demo}
@@ -855,13 +855,16 @@ function SessionBar({ identity, source, degradedFrom, reason, clipCount, demo, o
         {/* Scoring an upload needs torch and the SER model, which the deployed API function
             deliberately does not ship (api/requirements.txt is the web layer only, which is
             what keeps it inside Vercel's size limit). Where that is the case the control
-            says so rather than inviting a click that always returns 503. */}
+            says so rather than inviting a click that always returns 503.
+            Point VITE_LIVE_API_BASE at a host that does carry the models and this enables
+            itself — see api.js and docs/deploy.md. */}
         <label
           className={`demobtn${uploading ? ' is-on' : ''}${liveEnabled ? '' : ' is-off'}`}
           style={{ cursor: uploading ? 'wait' : liveEnabled ? 'pointer' : 'not-allowed' }}
           title={liveEnabled
             ? 'Score your own radio clip'
-            : 'Upload needs the live inference backend — run it locally with ENABLE_LIVE=1'}
+            : 'No live inference host is configured. Run it locally with ENABLE_LIVE=1, or set '
+              + 'VITE_LIVE_API_BASE to a deployment that carries the models.'}
         >
           {uploading ? 'Uploading…' : liveEnabled ? 'Upload Audio' : 'Upload (local only)'}
           {!uploading && liveEnabled && <kbd>U</kbd>}

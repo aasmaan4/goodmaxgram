@@ -81,6 +81,21 @@ CONTEXT_FIELDS = [
     "throttle_variance",
 ]
 
+PERTURB_SLIDER_FIELDS = ["name", "label", "unit", "stops", "why"]
+
+# What every reading in a perturbation grid carries. The richer fields a full scoring pass
+# adds — strain, effort_quality, baseline_n — are absent from the refusal record
+# scripts/20_perturbation_grid.py writes when Praat cannot read a degenerate variant, so
+# requiring them here would fail a fixture that is honestly reporting a refusal.
+PERTURB_READING_FIELDS = [
+    "arousal",
+    "valence",
+    "label",
+    "confidence",
+    "uncertain_reason",
+    "contributions",
+]
+PERTURB_POINT_FIELDS = ["level", "step", "stop", "audio"] + PERTURB_READING_FIELDS
 FLAG_FIELDS = [
     "whisper_hallucination_suspected",
     "low_snr",
@@ -111,6 +126,24 @@ def _num_or_none(value, where: str) -> None:
         f"{where}: expected a number or null, got {value!r}",
     )
 
+
+def _check_contributions(rows, where: str) -> float:
+    """Hard-check a linear-fusion contributions list and return what it sums to.
+
+    The fusion layer is linear, so every row must reconstruct itself exactly; a caller
+    that has an arousal to compare against warns when the total does not match it. If
+    this drifts, the interpretability panel is lying to the judge.
+    """
+    _require(isinstance(rows, list), f"{where} must be a list")
+    for i, c in enumerate(rows):
+        _require_keys(c, ["feature", "weight", "z", "signed_contribution"], f"{where}[{i}]")
+        expected = c["weight"] * c["z"]
+        _require(
+            abs(expected - c["signed_contribution"]) < 1e-3,
+            f"{where}[{i}]: signed_contribution {c['signed_contribution']} "
+            f"!= weight*z {expected:.4f}",
+        )
+    return sum(c["signed_contribution"] for c in rows)
 
 def _utc(value, where: str) -> None:
     _require(isinstance(value, str), f"{where}: expected an ISO timestamp string")
@@ -169,19 +202,7 @@ def validate_clip(payload: dict, where: str = "clip") -> list[str]:
     _require_keys(fusion, ["arousal", "valence", "label", "confidence", "contributions"], f"{where}.fusion")
     _require(fusion["label"] in LABELS, f"{where}.fusion.label must be one of {LABELS}")
     _require(0.0 <= fusion["confidence"] <= 1.0, f"{where}.fusion.confidence out of [0,1]")
-    _require(isinstance(fusion["contributions"], list), f"{where}.fusion.contributions must be a list")
-
-    # The fusion layer is linear, so contributions must reconstruct arousal exactly.
-    # If this drifts, the interpretability panel is lying to the judge.
-    for i, c in enumerate(fusion["contributions"]):
-        _require_keys(c, ["feature", "weight", "z", "signed_contribution"], f"{where}.fusion.contributions[{i}]")
-        expected = c["weight"] * c["z"]
-        _require(
-            abs(expected - c["signed_contribution"]) < 1e-3,
-            f"{where}.fusion.contributions[{i}]: signed_contribution {c['signed_contribution']} "
-            f"!= weight*z {expected:.4f}",
-        )
-    total = sum(c["signed_contribution"] for c in fusion["contributions"])
+    total = _check_contributions(fusion["contributions"], f"{where}.fusion.contributions")
     if abs(total - fusion["arousal"]) > 1e-2:
         warnings.append(
             f"{where}.fusion: contributions sum to {total:.4f} but arousal is {fusion['arousal']} "
@@ -294,14 +315,157 @@ def validate_circuit(payload: dict) -> list[str]:
     return warnings
 
 
+def validate_perturb(payload: dict, where: str = "perturb") -> list[str]:
+    """The Adversarial Mode grid written by scripts/20_perturbation_grid.py.
+
+    Not an API payload — the frontend fetches these straight off /fixtures — so it is not
+    in docs/schema.md, but it is a contract all the same. Adversarial.jsx indexes
+    `grid[slider][step]` positionally and renders the level-0 point as the clip's real
+    reading, so the two things worth failing CI over are that every slider has exactly one
+    point per level, and that the level-0 point IS the baseline. If either drifts, the
+    panel shows a judge a reading the pipeline never produced.
+    """
+    warnings: list[str] = []
+    _require_keys(
+        payload,
+        ["clip_id", "race_id", "driver_id", "levels", "sliders", "flags", "baseline", "grid", "ser", "source"],
+        where,
+    )
+
+    levels = payload["levels"]
+    _require(isinstance(levels, list) and levels, f"{where}.levels must be a non-empty list")
+    for i, level in enumerate(levels):
+        _require(
+            isinstance(level, (int, float)) and not isinstance(level, bool),
+            f"{where}.levels[{i}] must be a number, got {level!r}",
+        )
+    # Level 0 is the identity in every transform, so the sliders all start at the truth.
+    _require(levels[0] == 0.0, f"{where}.levels[0] must be 0.0 (the untouched audio), got {levels[0]!r}")
+
+    _require(isinstance(payload["sliders"], list) and payload["sliders"], f"{where}.sliders is empty")
+    _require(isinstance(payload["grid"], dict), f"{where}.grid must be an object keyed by slider name")
+
+    _validate_perturb_reading(payload["baseline"], f"{where}.baseline", warnings)
+
+    names: list[str] = []
+    for i, slider in enumerate(payload["sliders"]):
+        _require_keys(slider, PERTURB_SLIDER_FIELDS, f"{where}.sliders[{i}]")
+        name = slider["name"]
+        _require(name not in names, f"{where}.sliders[{i}]: duplicate slider name {name!r}")
+        names.append(name)
+        _require(
+            isinstance(slider["stops"], list) and len(slider["stops"]) == len(levels),
+            f"{where}.sliders[{i}].stops must carry one label per level ({len(levels)})",
+        )
+        _require(name in payload["grid"], f"{where}.grid has no points for slider {name!r}")
+
+        points = payload["grid"][name]
+        _require(
+            isinstance(points, list) and len(points) == len(levels),
+            f"{where}.grid.{name} must have one point per level ({len(levels)}), got "
+            f"{len(points) if isinstance(points, list) else type(points).__name__}",
+        )
+        for step, point in enumerate(points):
+            at = f"{where}.grid.{name}[{step}]"
+            _require_keys(point, PERTURB_POINT_FIELDS, at)
+            _require(point["step"] == step, f"{at}.step is {point['step']}, not its index {step}")
+            _require(point["level"] == levels[step], f"{at}.level does not match levels[{step}]")
+            _require(point["stop"] == slider["stops"][step], f"{at}.stop does not match the slider's label")
+            _validate_perturb_reading(point, at, warnings)
+            if step == 0:
+                # The panel opens with every slider at rest and renders this point.
+                _require(point["audio"] is None, f"{at}.audio must be null — level 0 is the untouched clip")
+                for field in ("arousal", "valence", "label", "confidence"):
+                    _require(
+                        point[field] == payload["baseline"][field],
+                        f"{at}.{field} is {point[field]!r} but the baseline says "
+                        f"{payload['baseline'][field]!r} — level 0 must be the real reading",
+                    )
+            else:
+                _require(
+                    isinstance(point["audio"], str) and point["audio"],
+                    f"{at}.audio must name the rendered clip — a judge has to hear what was scored",
+                )
+
+    unknown = sorted(set(payload["grid"]) - set(names))
+    _require(not unknown, f"{where}.grid has points for slider(s) no slider declares: {unknown}")
+
+    _require_keys(payload["flags"], ["low_snr", "insufficient_speech"], f"{where}.flags")
+    for flag in ("low_snr", "insufficient_speech"):
+        _require(isinstance(payload["flags"][flag], bool), f"{where}.flags.{flag} must be a bool")
+
+    _require(isinstance(payload["ser"], bool), f"{where}.ser must be a bool")
+    _require(str(payload["source"]).strip(), f"{where}.source must say how the grid was built")
+    if not payload["ser"]:
+        warnings.append(
+            f"{where}: built with --no-ser, so this baseline will not match the clip fixture"
+        )
+    return warnings
+
+
+def _validate_perturb_reading(reading: dict, where: str, warnings: list[str]) -> None:
+    """One fused reading: the grid's baseline, or one point of one slider."""
+    _require_keys(reading, PERTURB_READING_FIELDS, where)
+    _require(reading["label"] in LABELS, f"{where}.label must be one of {LABELS}")
+    _num_or_none(reading["arousal"], f"{where}.arousal")
+    _num_or_none(reading["valence"], f"{where}.valence")
+    _require(
+        isinstance(reading["confidence"], (int, float))
+        and not isinstance(reading["confidence"], bool)
+        and 0.0 <= reading["confidence"] <= 1.0,
+        f"{where}.confidence out of [0,1]",
+    )
+    if reading["uncertain_reason"] is not None and reading["label"] != "UNCERTAIN":
+        warnings.append(
+            f"{where}: uncertain_reason is set but the label is {reading['label']} "
+            "— the reason is non-null only on UNCERTAIN"
+        )
+    total = _check_contributions(reading["contributions"], f"{where}.contributions")
+    if reading["arousal"] is not None and reading["contributions"]:
+        if abs(total - reading["arousal"]) > 1e-2:
+            warnings.append(
+                f"{where}: contributions sum to {total:.4f} but arousal is {reading['arousal']} "
+                "— the interpretability panel will not reconcile"
+            )
+
+
+# Dispatch by filename prefix, not by guessing the payload's shape. Shape-sniffing has an
+# implicit "else: assume clip" trap: every new fixture kind (circuit, then perturb) fell
+# into it silently and failed CI as a malformed clip instead of failing loudly as an
+# unhandled kind. Add a prefix here when a new fixture kind is introduced — with a real
+# validator: a kind mapped to a check that asserts nothing is the same silence in a
+# different place, and CI stops being able to tell you the fixture drifted.
+VALIDATORS = {
+    "clip": validate_clip,
+    "session": validate_session,
+    "circuit": validate_circuit,
+    "perturb": validate_perturb,
+    # The two mocks predate the `kind__name.json` convention, so they map under their
+    # whole stem. Explicit, like everything else in this table.
+    "mock_response": validate_clip,
+    "mock_session": validate_session,
+}
+
+
+def _kind_of(path: pathlib.Path) -> str:
+    """`perturb__2024_....json` -> `perturb`; `mock_session.json` -> `mock_session`.
+
+    Splitting on `__` alone kept the extension for the two prefix-less mocks and looked
+    them up as `mock_response.json`, which is in no table and never will be.
+    """
+    return path.name.split("__", 1)[0] if "__" in path.name else path.stem
+
+
 def _validate_file(path: pathlib.Path) -> bool:
+    kind = _kind_of(path)
+    validate = VALIDATORS.get(kind)
+    if validate is None:
+        print(
+            f"  FAIL  {path.name}: unrecognised fixture kind {kind!r} — add it to "
+            f"VALIDATORS in scripts/03_validate_schema.py. Registered: {sorted(VALIDATORS)}"
+        )
+        return False
     payload = json.loads(path.read_text())
-    if "outline" in payload and "clips" not in payload:
-        kind, validate = "circuit", validate_circuit
-    elif "clips" in payload and "correlation" in payload:
-        kind, validate = "session", validate_session
-    else:
-        kind, validate = "clip", validate_clip
     try:
         warnings = validate(payload)
     except SchemaError as exc:

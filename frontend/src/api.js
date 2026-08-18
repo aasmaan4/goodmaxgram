@@ -11,6 +11,14 @@
  */
 
 const BASE = (import.meta.env.VITE_API_BASE ?? '').replace(/\/$/, '')
+
+// Scoring an upload needs torch, transformers and ~1.2 GB of model weights (docs/deploy.md).
+// A Vercel function caps at 250 MB unzipped, so the deployed API physically cannot carry the
+// live path however it is configured — that is a platform ceiling, not a flag someone forgot.
+// VITE_LIVE_API_BASE points /analyze at a host that CAN hold the models (the repo's Dockerfile
+// built with PREFETCH_MODELS=1, on a Space/Render/Fly), while every read-only route keeps
+// coming from VITE_API_BASE. Unset, it collapses to BASE and nothing changes.
+const LIVE = (import.meta.env.VITE_LIVE_API_BASE ?? '').replace(/\/$/, '')
 const TIMEOUT_MS = 6000
 
 export const SOURCE = {
@@ -159,3 +167,11 @@ export async function loadMethodology() {
 }
 
 export const API_BASE = BASE
+
+// Where POST /analyze goes. Falls back to BASE so a single-origin deploy (or a local
+// `ENABLE_LIVE=1 uvicorn` on :7860) behaves exactly as before.
+export const LIVE_API_BASE = LIVE || BASE
+
+// Whether an upload can be scored at all. A dedicated live host is only ever configured to
+// run inference, so its presence is the answer; otherwise defer to what /version reports.
+export const hasLiveHost = Boolean(LIVE)

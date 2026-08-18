@@ -29,6 +29,13 @@ RUN pip install --no-cache-dir --upgrade pip \
 
 # Optional heavy path. Default 0 keeps the image small and the rebuild fast; the demo
 # does not depend on it. Turn on with:  --build-arg PREFETCH_MODELS=1
+#
+# This used to fetch only AutoFeatureExtractor, which is a few KB of preprocessor JSON and
+# none of the weights. backend/app.py's live path loads whisper-base.en AND the audeering
+# checkpoint through a custom regression head, so ~1.5 GB still arrived on the first
+# /analyze call — precisely the hung demo the HF_HOME comment above guards against.
+# snapshot_download warms the same cache blobs from_pretrained later reads, and needs no
+# custom EmotionModel class (scripts/ is not copied in until further down).
 ARG PREFETCH_MODELS=0
 RUN if [ "$PREFETCH_MODELS" = "1" ]; then \
       pip install --no-cache-dir \
@@ -36,8 +43,7 @@ RUN if [ "$PREFETCH_MODELS" = "1" ]; then \
       pip install --no-cache-dir \
         transformers==4.47.1 praat-parselmouth==0.4.5 soundfile==0.12.1 \
         scipy==1.14.1 numpy==2.2.1 && \
-      python -c "from transformers import AutoFeatureExtractor as F; \
-        F.from_pretrained('audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim')" ; \
+      python -c "from huggingface_hub import snapshot_download as d;  ig=['*.msgpack','*.h5','*.onnx','*tf_model*','*flax*'];  d('audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim', ignore_patterns=ig);  d('openai/whisper-base.en', ignore_patterns=ig)" ; \
     else \
       echo "skipping model prefetch (PREFETCH_MODELS=0) — fixtures-only image" ; \
     fi
