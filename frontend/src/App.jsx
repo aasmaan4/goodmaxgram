@@ -73,8 +73,14 @@ export default function App() {
     try {
       const res = await fetch(`${API_BASE || 'http://localhost:7860'}/analyze`, { method: 'POST', body: formData })
       if (!res.ok) {
+        // The API reports errors as {error:{code,message}} (backend/app.py's handler) and
+        // FastAPI's own validation uses {detail}. Read both, and never surface the raw JSON
+        // envelope — production showed viewers a literal `{"error":{"code":503,...}}` blob.
         let msg = await res.text()
-        try { msg = JSON.parse(msg).detail || msg } catch (e) {}
+        try {
+          const body = JSON.parse(msg)
+          msg = body?.error?.message ?? body?.detail ?? msg
+        } catch { /* not JSON: show the text as-is */ }
         throw new Error(msg)
       }
       const fixture = await res.json()
@@ -491,6 +497,7 @@ export default function App() {
         onUpload={onUpload}
         uploading={uploading}
         uploadError={uploadError}
+        liveEnabled={data.version?.live_inference_enabled ?? !API_BASE}
         onChooseSession={chooseSession}
         onIngested={() => setReloadKey((k) => k + 1)}
         demo={demo}
@@ -794,7 +801,8 @@ function BlindPitWall({ invisible, onReveal }) {
 
 function SessionBar({ identity, source, degradedFrom, reason, clipCount, demo, onToggleDemo,
                      blind, onToggleBlind, sessions = [], sessionId, onOpenPicker, onUpload,
-                     uploading, uploadError, onChooseSession, onIngested }) {
+                     uploading, uploadError, onChooseSession, onIngested,
+                     liveEnabled = true }) {
   // The livery drives the header's accent. Quarantined to identity chrome — see lib/f1.js.
   const team = teamColor(identity.team_name)
   const surname = (identity.driver_full_name ?? '').split(' ').slice(1).join(' ')
@@ -844,10 +852,21 @@ function SessionBar({ identity, source, degradedFrom, reason, clipCount, demo, o
       </div>
 
       <div className="sessionbar__right">
-        <label className={`demobtn${uploading ? ' is-on' : ''}`} style={{ cursor: uploading ? 'wait' : 'pointer' }}>
-          {uploading ? 'Uploading…' : 'Upload Audio'} {!uploading && <kbd>U</kbd>}
+        {/* Scoring an upload needs torch and the SER model, which the deployed API function
+            deliberately does not ship (api/requirements.txt is the web layer only, which is
+            what keeps it inside Vercel's size limit). Where that is the case the control
+            says so rather than inviting a click that always returns 503. */}
+        <label
+          className={`demobtn${uploading ? ' is-on' : ''}${liveEnabled ? '' : ' is-off'}`}
+          style={{ cursor: uploading ? 'wait' : liveEnabled ? 'pointer' : 'not-allowed' }}
+          title={liveEnabled
+            ? 'Score your own radio clip'
+            : 'Upload needs the live inference backend — run it locally with ENABLE_LIVE=1'}
+        >
+          {uploading ? 'Uploading…' : liveEnabled ? 'Upload Audio' : 'Upload (local only)'}
+          {!uploading && liveEnabled && <kbd>U</kbd>}
           <input type="file" accept="audio/mpeg, audio/mp3" style={{ display: 'none' }}
-                 onChange={onUpload} disabled={uploading} />
+                 onChange={onUpload} disabled={uploading || !liveEnabled} />
         </label>
         <span className={`srcpill srcpill--${source}`}>
           <i className="srcpill__dot" />

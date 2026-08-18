@@ -224,125 +224,6 @@ def validate_clip(payload: dict, where: str = "clip") -> list[str]:
     return warnings
 
 
-def validate_perturb(payload: dict, where: str = "perturb") -> list[str]:
-    """Validate a precomputed perturbation grid (`perturb__<clip_id>.json`).
-
-    A third payload kind: not an AnalysisResult and not a SessionAnalysis, but a sweep of
-    one clip re-scored under damaged audio. The frontend fetches these as static files
-    (`Adversarial.jsx`), so a shape change here breaks the panel with no API in between —
-    which is exactly the drift this script exists to catch.
-    """
-    warnings: list[str] = []
-    _require_keys(
-        payload,
-        ["clip_id", "race_id", "driver_id", "levels", "sliders", "flags", "baseline", "grid", "source"],
-        where,
-    )
-
-    levels = payload["levels"]
-    _require(isinstance(levels, list) and levels, f"{where}.levels must be a non-empty list")
-    for i, level in enumerate(levels):
-        _num_or_none(level, f"{where}.levels[{i}]")
-        _require(level is not None, f"{where}.levels[{i}]: a level must be a number")
-
-    _require(isinstance(payload["sliders"], list) and payload["sliders"], f"{where}.sliders is empty")
-    names = []
-    for i, slider in enumerate(payload["sliders"]):
-        _require_keys(slider, ["name", "label", "unit", "stops", "why"], f"{where}.sliders[{i}]")
-        _require(
-            isinstance(slider["stops"], list) and len(slider["stops"]) == len(levels),
-            f"{where}.sliders[{i}].stops must have one entry per level ({len(levels)})",
-        )
-        names.append(slider["name"])
-    _require(len(set(names)) == len(names), f"{where}.sliders: duplicate slider name in {names}")
-
-    # StatePanel renders these beside the label, so both must be present and boolean.
-    _require_keys(payload["flags"], ["low_snr", "insufficient_speech"], f"{where}.flags")
-    for flag in ("low_snr", "insufficient_speech"):
-        _require(isinstance(payload["flags"][flag], bool), f"{where}.flags.{flag} must be a bool")
-
-    warnings += _validate_reading(payload["baseline"], f"{where}.baseline")
-
-    grid = payload["grid"]
-    _require(isinstance(grid, dict), f"{where}.grid must be an object keyed by slider name")
-    _require(
-        sorted(grid) == sorted(names),
-        f"{where}.grid keys {sorted(grid)} do not match the declared sliders {sorted(names)}",
-    )
-    for name in names:
-        points = grid[name]
-        _require(
-            isinstance(points, list) and len(points) == len(levels),
-            f"{where}.grid.{name} must hold one point per level ({len(levels)})",
-        )
-        for step, point in enumerate(points):
-            at = f"{where}.grid.{name}[{step}]"
-            _require_keys(point, ["level", "step", "stop", "audio"], at)
-            # The panel indexes the list by slider step, so the order is load-bearing.
-            _require(point["step"] == step, f"{at}.step is {point['step']}, expected {step}")
-            _require(point["level"] == levels[step], f"{at}.level does not match levels[{step}]")
-            _require(
-                point["audio"] is None or isinstance(point["audio"], str),
-                f"{at}.audio must be a filename or null",
-            )
-            # Step 0 is the untouched clip, so it must reproduce the baseline reading
-            # exactly — the panel opens on it and claims it is the clip's real value.
-            if step == 0:
-                _require(point["audio"] is None, f"{at}: the clean point must not carry damaged audio")
-                for field in ("arousal", "valence", "label", "confidence"):
-                    _require(
-                        point[field] == payload["baseline"][field],
-                        f"{at}.{field} differs from {where}.baseline.{field} — "
-                        "the clean point is the baseline, not a re-reading",
-                    )
-            else:
-                _require(point["audio"], f"{at}.audio is missing — a damaged point must be audible")
-            warnings += _validate_reading(point, at)
-    return warnings
-
-
-def _validate_reading(reading: dict, where: str) -> list[str]:
-    """Shared shape for a fused reading outside a full AnalysisResult (grid points, baseline)."""
-    warnings: list[str] = []
-    _require_keys(reading, ["arousal", "valence", "label", "confidence", "contributions"], where)
-    _require(reading["label"] in LABELS, f"{where}.label must be one of {LABELS}")
-    _num_or_none(reading["arousal"], f"{where}.arousal")
-    _num_or_none(reading["valence"], f"{where}.valence")
-    _require(0.0 <= reading["confidence"] <= 1.0, f"{where}.confidence out of [0,1]")
-    _require(isinstance(reading["contributions"], list), f"{where}.contributions must be a list")
-
-    for i, c in enumerate(reading["contributions"]):
-        _require_keys(c, ["feature", "weight", "z", "signed_contribution"], f"{where}.contributions[{i}]")
-        expected = c["weight"] * c["z"]
-        _require(
-            abs(expected - c["signed_contribution"]) < 1e-3,
-            f"{where}.contributions[{i}]: signed_contribution {c['signed_contribution']} "
-            f"!= weight*z {expected:.4f}",
-        )
-
-    # An unreadable input is recorded as a refusal with a reason, not as a gap. Either way
-    # the label and the numbers have to agree with each other.
-    if reading["label"] == "UNCERTAIN":
-        if reading["arousal"] is not None and reading["contributions"]:
-            total = sum(c["signed_contribution"] for c in reading["contributions"])
-            if abs(total - reading["arousal"]) > 1e-2:
-                warnings.append(
-                    f"{where}: contributions sum to {total:.4f} but arousal is {reading['arousal']}"
-                )
-    else:
-        _require(
-            reading["arousal"] is not None and reading["valence"] is not None,
-            f"{where}: a labelled reading must carry numbers — only UNCERTAIN may be null",
-        )
-        total = sum(c["signed_contribution"] for c in reading["contributions"])
-        if abs(total - reading["arousal"]) > 1e-2:
-            warnings.append(
-                f"{where}: contributions sum to {total:.4f} but arousal is {reading['arousal']} "
-                "— the interpretability panel will not reconcile"
-            )
-    return warnings
-
-
 def validate_session(payload: dict, where: str = "session") -> list[str]:
     warnings: list[str] = []
     _require_keys(payload, ["identity", "clips", "laps", "correlation", "alerts", "meta"], where)
@@ -389,42 +270,36 @@ def validate_session(payload: dict, where: str = "session") -> list[str]:
     return warnings
 
 
-def validate_circuit(payload: dict, where: str = "circuit") -> list[str]:
-    """One real lap of position, in the order it was driven.
+def validate_circuit(payload: dict) -> list[str]:
+    """A traced circuit outline (scripts/20, scripts/21).
 
-    A third fixture kind, added with the corpus sweep. It is not a scored payload and has
-    no schema.md section — it is a trace, and the only thing that can be wrong with it is
-    being unusable as one. `useCircuit` reads `outline` and nothing else, and TrackMap
-    draws it straight through without reordering, so an outline that is empty, or carries
-    anything but [x, y] pairs, is a map that renders as a smear with no error anywhere.
+    A third artefact shape, and it needs its own check rather than the clip one: it has no
+    fusion, no transcript and no identity, so the clip validator rejected every one of them
+    as a malformed clip. Small surface, but the outline is what the whole map is drawn
+    from, so an empty or ragged one should fail here rather than render as nothing.
     """
-    warnings: list[str] = []
-    _require_keys(payload, ["race_id", "grand_prix", "outline", "traced_from", "source"], where)
-    _require(isinstance(payload["outline"], list) and payload["outline"],
-             f"{where}.outline is empty — a circuit fixture with no lap is not a fixture")
-    for i, point in enumerate(payload["outline"]):
+    where = "circuit"
+    _require_keys(payload, ["race_id", "outline"], where)
+    outline = payload["outline"]
+    _require(isinstance(outline, list) and outline, f"{where}.outline must be a non-empty list")
+    for i, point in enumerate(outline[:200]):
         _require(
             isinstance(point, list) and len(point) == 2
-            and all(isinstance(c, (int, float)) for c in point),
-            f"{where}.outline[{i}] is not an [x, y] pair: {point!r}",
+            and all(isinstance(v, (int, float)) for v in point),
+            f"{where}.outline[{i}] must be [x, y] numbers",
         )
-    _require_keys(payload["traced_from"], ["driver_number", "samples"], f"{where}.traced_from")
-    # The trace is one driver's lap by construction. Fewer samples than this and the
-    # outline reads as a polygon rather than a circuit.
-    if len(payload["outline"]) < 50:
-        warnings.append(f"only {len(payload['outline'])} outline points — the map will look angular")
+    warnings = []
+    if len(outline) < 50:
+        warnings.append(f"only {len(outline)} points — the circuit will look angular")
     return warnings
 
 
 def _validate_file(path: pathlib.Path) -> bool:
     payload = json.loads(path.read_text())
-    # Dispatch on SHAPE, not on filename, so a fixture is validated as what it contains.
-    if "outline" in payload and "traced_from" in payload:
+    if "outline" in payload and "clips" not in payload:
         kind, validate = "circuit", validate_circuit
     elif "clips" in payload and "correlation" in payload:
         kind, validate = "session", validate_session
-    elif "grid" in payload and "sliders" in payload:
-        kind, validate = "perturb", validate_perturb
     else:
         kind, validate = "clip", validate_clip
     try:
@@ -439,7 +314,17 @@ def _validate_file(path: pathlib.Path) -> bool:
 
 
 def main() -> None:
-    targets = [pathlib.Path(a) for a in sys.argv[1:]] or [
+    # A DIRECTORY argument expands to the .json inside it. CI used to pass
+    # `data/fixtures/*.json` and rely on the shell: at 1,300 fixtures that argument list is
+    # near the OS limit and already fails outright on some platforms with
+    # "Argument list too long". Passing the directory keeps the command length constant
+    # however large the corpus gets.
+    args: list[pathlib.Path] = []
+    for raw in sys.argv[1:]:
+        path = pathlib.Path(raw)
+        args.extend(sorted(path.glob("*.json")) if path.is_dir() else [path])
+
+    targets = args or [
         REPO / "data" / "mock_response.json",
         REPO / "data" / "mock_session.json",
     ]

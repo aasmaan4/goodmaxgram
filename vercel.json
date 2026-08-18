@@ -5,7 +5,8 @@
   "outputDirectory": "frontend/dist",
   "functions": {
     "api/index.py": {
-      "includeFiles": "{backend/**,scripts/**,data/fixtures/**,data/mock_*.json}"
+      "includeFiles": "{backend/**,scripts/**,data/fixtures/**,data/mock_*.json}",
+      "excludeFiles": "{data/grids/**,data/context/**,data/features/**,data/clips/**,frontend/**,node_env/**,caveman/**,ponytail/**,design/**,eval/**,.git/**,**/__pycache__/**}"
     }
   },
   "rewrites": [

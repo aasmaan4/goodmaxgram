@@ -214,6 +214,19 @@
   color: var(--ink);
 }
 
+/* A control that is present but genuinely unavailable in this environment — dimmed rather
+   than hidden, so the capability stays discoverable and its `title` says where it works. */
+.demobtn.is-off {
+  color: var(--ink-3);
+  border-color: var(--line);
+  opacity: 0.65;
+}
+
+.demobtn.is-off:hover {
+  border-color: var(--line);
+  color: var(--ink-3);
+}
+
 .demobtn.is-on {
   background: var(--papaya);
   border-color: var(--papaya);
@@ -3422,6 +3435,189 @@
 /* --- Add a session (C1) ----------------------------------------------------
    Sits at the foot of the picker, below a rule, because it is a different KIND of action
    from choosing a row: everything above reads what exists, this one makes something new. */
+
+/* Restored. These rules were removed when the dropdown was replaced by the
+   character-select overlay (DriverSelect.jsx), but the component came back in the
+   reconciliation without them — so it rendered as an unstyled list of every race and
+   driver in the corpus, which is what production has been showing. The picker is not
+   dead code: it also carries the add-a-race ingest below. */
+/* --- session picker ------------------------------------------------------
+   A native <select> cannot show a face, a livery or a flagged count, and those
+   three are the whole basis of the choice. Grouped by race, because two drivers
+   are only comparable inside one. */
+
+.racepick { position: relative; }
+
+.racepick__trigger {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  padding: var(--s-1) var(--s-3);
+  border: 1px solid var(--line-bright);
+  border-radius: var(--radius);
+  background: var(--surface);
+  font-family: var(--display);
+  font-size: var(--t-sm);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  transition: border-color var(--d-fast) var(--ease-out-expo),
+    background var(--d-fast) var(--ease-out-expo);
+}
+
+.racepick__trigger:hover,
+.racepick__trigger.is-open {
+  border-color: var(--f1-red);
+  background: color-mix(in oklab, var(--f1-red) 12%, var(--surface));
+}
+
+.racepick__trigger-label {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.racepick__year { color: var(--ink-3); font-family: var(--mono); font-size: var(--t-2xs); }
+.racepick__flag { font-size: var(--t-md); line-height: 1; }
+
+.racepick__chev {
+  color: var(--ink-3);
+  transition: transform var(--d-fast) var(--ease-out-expo);
+}
+
+.racepick__trigger.is-open .racepick__chev { transform: rotate(180deg); }
+
+.racepick__menu {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  min-width: 340px;
+  max-height: min(68vh, 560px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  z-index: var(--z-overlay);
+  background: var(--surface);
+  border: 1px solid var(--f1-red);
+  border-radius: var(--radius);
+  box-shadow: 0 18px 44px oklch(0.08 0.01 250 / 0.72);
+  animation: racepick-in var(--d-fast) var(--ease-out-expo);
+  text-align: left;
+}
+
+@keyframes racepick-in {
+  from { opacity: 0; transform: translateY(-6px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .racepick__menu { animation: none; }
+}
+
+.racepick__grouphead {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  padding: var(--s-2) var(--s-3);
+  position: sticky;
+  top: 0;
+  background: var(--surface-2);
+  border-bottom: 1px solid var(--line);
+  font-size: var(--t-2xs);
+}
+
+.racepick__group + .racepick__group .racepick__grouphead { border-top: 1px solid var(--line); }
+
+.racepick__gp {
+  font-family: var(--display);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.racepick__drivers {
+  margin-left: auto;
+  font-size: var(--t-3xs);
+  color: var(--ink-3);
+}
+
+.racepick__row {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  width: 100%;
+  padding: var(--s-2) var(--s-3);
+  text-align: left;
+  border: 1px solid transparent;
+  transition: background var(--d-fast) var(--ease-out-expo),
+    border-color var(--d-fast) var(--ease-out-expo);
+}
+
+/* The livery reads from the row fill and from the acronym, which is already in `--team`.
+   A stripe was a third statement of the same fact, in the one place nobody was looking. */
+.racepick__row:hover,
+.racepick__row:focus-visible {
+  background: color-mix(in oklch, var(--team) 16%, transparent);
+}
+
+.racepick__row.is-selected {
+  background: color-mix(in oklch, var(--team) 22%, transparent);
+  border-color: color-mix(in oklch, var(--team) 60%, transparent);
+}
+
+.racepick__who {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  line-height: 1.25;
+}
+
+.racepick__acr {
+  font-family: var(--display);
+  font-size: var(--t-md);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--team);
+}
+
+.racepick__team {
+  font-size: var(--t-3xs);
+  letter-spacing: 0.01em;
+  color: var(--ink-3);
+}
+
+.racepick__counts {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+  margin-left: auto;
+  font-size: var(--t-3xs);
+  white-space: nowrap;
+}
+
+/* The one reason to switch driver-weekend, so it carries the alert hue rather than
+   the livery — this is a reading, not identity. */
+.racepick__flagged {
+  padding: 1px var(--s-2);
+  border: 1px solid color-mix(in oklch, var(--q-stressed) 55%, transparent);
+  background: color-mix(in oklch, var(--q-stressed) 18%, transparent);
+  color: var(--q-stressed);
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+/* Replaces the flagged count on the row already loaded: what is on screen is not a
+   reason to switch, and leaving both would read as two competing calls to action. */
+.racepick__viewing {
+  padding: 1px var(--s-2);
+  border-radius: 999px;
+  background: var(--team);
+  color: oklch(0.16 0.01 250);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+@media (max-width: 560px) {
+  .racepick__menu { min-width: min(88vw, 340px); }
+}
 
 .racepick__add {
   padding: var(--s-3) var(--s-4) var(--s-4);
