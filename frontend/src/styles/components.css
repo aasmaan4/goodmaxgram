@@ -2554,7 +2554,7 @@
    would rank it alongside the readings it is there to qualify. */
 .evidence {
   display: flex;
-  align-items: stretch;
+  align-items: center;
   gap: var(--s-3);
   flex-wrap: wrap;
   padding: var(--s-2) var(--s-3);
@@ -2564,9 +2564,9 @@
 
 .evidence__row {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(11rem, 13rem));
   gap: 0;
-  flex: 1 1 32rem;
+  flex: 0 1 52rem;
   min-width: 0;
   padding: 0;
   list-style: none;
@@ -2868,6 +2868,7 @@
   font-weight: 500;
   display: flex;
   align-items: center;
+  margin-left: auto;
   padding: 0 var(--s-3);
   font-size: var(--t-3xs);
   letter-spacing: 0.01em;
