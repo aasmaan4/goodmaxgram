@@ -116,13 +116,9 @@
 
   --radius: 2px;
 
-  /* The kerb: red/white rumble strip, the racing gesture spent at the page's two edges
-     rather than tiled behind everything. See the note in components.css. */
-  --kerb: repeating-linear-gradient(
-    90deg,
-    var(--f1-red) 0 22px,
-    oklch(0.93 0.004 250) 22px 44px
-  );
+  /* The kerb: black/white checkered-flag rumble strip, the racing gesture spent at the
+     page's two edges rather than tiled behind everything. See the note in components.css. */
+  --kerb: conic-gradient(#000 90deg, #fff 90deg 180deg, #000 180deg 270deg, #fff 270deg);
 
   /* --- motion --- */
   --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);

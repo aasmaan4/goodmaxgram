@@ -8,7 +8,7 @@
   /* Top padding carries the 6px kerb painted as the first background layer. */
   padding: calc(var(--s-2) + 6px) var(--s-4) var(--s-2);
   background:
-    var(--kerb) top left / 100% 6px repeat-x,
+    var(--kerb) top left / 6px 6px repeat-x,
     /* The livery bleeds in from the leading edge and dies within a third of the bar, so
        the driver on screen is legible at a glance from across a room without the colour
        ever reaching the panels below, where hue means a reading. */
@@ -32,7 +32,7 @@
   display: block;
   height: 6px;
   margin-bottom: var(--s-5);
-  background: var(--kerb);
+  background: var(--kerb) top left / 6px 6px repeat-x;
 }
 
 .sessionbar__id {
@@ -1836,7 +1836,7 @@
   /* Same kerb as the dashboard's session bar — the two routes are one instrument. */
   padding: calc(var(--s-3) + 6px) var(--s-4) var(--s-3);
   background:
-    var(--kerb) top left / 100% 6px repeat-x,
+    var(--kerb) top left / 6px 6px repeat-x,
     var(--surface-2);
   border-bottom: 2px solid var(--f1-red);
 }
