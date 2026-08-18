@@ -1,0 +1,521 @@
+{
+  "race_id": "2025_Belgian_Grand_Prix",
+  "driver_id": "LANNOR01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 738.6,
+    "driver": 1698.9
+  },
+  "decision_boundary_hz": 1218.8,
+  "separation_ratio": 4.048,
+  "segments_pooled": 44,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2025_Belgian_Grand_Prix_LANNOR01_4_20250727_150211",
+      "lap_number": null,
+      "transcription": "Orlando, how are the conditions up the hill? Yeah, I mean, not ideal for the time being. I can't see a lot behind the safety car, so I can't imagine what it's like for everyone else.",
+      "segments": [
+        {
+          "start": 2.723,
+          "end": 4.323,
+          "hnr": 7.559,
+          "centroid": 692.233,
+          "channel": "engineer",
+          "duration_s": 1.6
+        },
+        {
+          "start": 4.803,
+          "end": 5.549,
+          "hnr": 10.578,
+          "centroid": 1286.1,
+          "channel": "driver",
+          "duration_s": 0.746
+        },
+        {
+          "start": 6.363,
+          "end": 6.749,
+          "hnr": 5.423,
+          "centroid": 1889.3,
+          "channel": "driver",
+          "duration_s": 0.386
+        },
+        {
+          "start": 7.629,
+          "end": 9.669,
+          "hnr": 4.887,
+          "centroid": 1763.3,
+          "channel": "driver",
+          "duration_s": 2.04
+        },
+        {
+          "start": 10.629,
+          "end": 12.256,
+          "hnr": 4.162,
+          "centroid": 1775.3,
+          "channel": "driver",
+          "duration_s": 1.627
+        }
+      ],
+      "driver_speech_s": 4.799,
+      "engineer_speech_s": 1.6,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 4.799,
+        "voiced_s": 4.64,
+        "f0_mean": 140.6592,
+        "f0_std": 11.2513,
+        "f0_range": 38.1076,
+        "voiced_fraction": 0.6316,
+        "rms_mean": 0.2128,
+        "intensity_mean": 77.5985,
+        "intensity_std": 6.3518,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6016,
+        "shimmer": 8.0586,
+        "hnr": 5.9663,
+        "word_count": 27,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3561,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      },
+      "engineer_prosody": {
+        "duration_s": 1.6,
+        "voiced_s": 1.467,
+        "f0_mean": 130.3435,
+        "f0_std": 7.4041,
+        "f0_range": 25.1331,
+        "voiced_fraction": 0.752,
+        "rms_mean": 0.2825,
+        "intensity_mean": 79.7921,
+        "intensity_std": 6.8489,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1172,
+        "shimmer": 10.5896,
+        "hnr": 7.5481,
+        "word_count": 9,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2025_Belgian_Grand_Prix_LANNOR01_4_20250727_150647",
+      "lap_number": null,
+      "transcription": "Lando, another question is it visibility or standing water? Visibility, standing water is not too bad.",
+      "segments": [
+        {
+          "start": 2.952,
+          "end": 3.485,
+          "hnr": 11.28,
+          "centroid": 757.8,
+          "channel": "engineer",
+          "duration_s": 0.533
+        },
+        {
+          "start": 3.992,
+          "end": 4.512,
+          "hnr": 7.233,
+          "centroid": 827.4,
+          "channel": "engineer",
+          "duration_s": 0.52
+        },
+        {
+          "start": 5.099,
+          "end": 6.459,
+          "hnr": 9.735,
+          "centroid": 805.5,
+          "channel": "engineer",
+          "duration_s": 1.36
+        },
+        {
+          "start": 7.792,
+          "end": 8.192,
+          "hnr": 7.023,
+          "centroid": 1717.2,
+          "channel": "driver",
+          "duration_s": 0.4
+        },
+        {
+          "start": 8.579,
+          "end": 9.245,
+          "hnr": 7.323,
+          "centroid": 1932.1,
+          "channel": "driver",
+          "duration_s": 0.666
+        }
+      ],
+      "driver_speech_s": 1.066,
+      "engineer_speech_s": 2.413,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.066,
+        "voiced_s": 0.96,
+        "f0_mean": 132.9986,
+        "f0_std": 6.2073,
+        "f0_range": 18.3615,
+        "voiced_fraction": 0.6463,
+        "rms_mean": 0.1794,
+        "intensity_mean": 76.8458,
+        "intensity_std": 4.9798,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.2894,
+        "shimmer": 13.2404,
+        "hnr": 7.0225,
+        "word_count": 5,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2663,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 2.413,
+        "voiced_s": 2.293,
+        "f0_mean": 168.7129,
+        "f0_std": 33.0842,
+        "f0_range": 108.7685,
+        "voiced_fraction": 0.7632,
+        "rms_mean": 0.3376,
+        "intensity_mean": 81.7254,
+        "intensity_std": 6.4693,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.99,
+        "shimmer": 8.416,
+        "hnr": 9.4916,
+        "word_count": 11,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3119,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2025_Belgian_Grand_Prix_LANNOR01_4_20250727_162549",
+      "lap_number": 3,
+      "transcription": "The right side of the grid is still a lot wetter than the left. Yeah, it's not side to side equal. Yeah, that's clear on the video.",
+      "segments": [
+        {
+          "start": 2.724,
+          "end": 5.124,
+          "hnr": 6.735,
+          "centroid": 1389.967,
+          "channel": "driver",
+          "duration_s": 2.4
+        },
+        {
+          "start": 5.764,
+          "end": 7.484,
+          "hnr": 4.533,
+          "centroid": 1741.833,
+          "channel": "driver",
+          "duration_s": 1.72
+        },
+        {
+          "start": 7.871,
+          "end": 9.591,
+          "hnr": 9.642,
+          "centroid": 564.575,
+          "channel": "engineer",
+          "duration_s": 1.72
+        }
+      ],
+      "driver_speech_s": 4.12,
+      "engineer_speech_s": 1.72,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 4.12,
+        "voiced_s": 3.973,
+        "f0_mean": 129.0343,
+        "f0_std": 14.1298,
+        "f0_range": 33.9583,
+        "voiced_fraction": 0.6472,
+        "rms_mean": 0.2121,
+        "intensity_mean": 77.8314,
+        "intensity_std": 6.1092,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7931,
+        "shimmer": 10.6239,
+        "hnr": 5.7164,
+        "word_count": 19,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1345,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 1.72,
+        "voiced_s": 1.507,
+        "f0_mean": 111.7053,
+        "f0_std": 4.9947,
+        "f0_range": 10.2277,
+        "voiced_fraction": 0.7463,
+        "rms_mean": 0.238,
+        "intensity_mean": 77.4097,
+        "intensity_std": 8.1411,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.2273,
+        "shimmer": 11.7571,
+        "hnr": 9.801,
+        "word_count": 8,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2025_Belgian_Grand_Prix_LANNOR01_4_20250727_164956",
+      "lap_number": 14,
+      "transcription": "What about a hard tie? We try to go to the end. What about a hard? Would you take it now? I need an answer quick.",
+      "segments": [
+        {
+          "start": 2.333,
+          "end": 3.747,
+          "hnr": 8.561,
+          "centroid": 788.05,
+          "channel": "engineer",
+          "duration_s": 1.414
+        },
+        {
+          "start": 4.013,
+          "end": 5.493,
+          "hnr": 8.204,
+          "centroid": 679.3,
+          "channel": "engineer",
+          "duration_s": 1.48
+        },
+        {
+          "start": 6.107,
+          "end": 6.72,
+          "hnr": 7.045,
+          "centroid": 947.2,
+          "channel": "engineer",
+          "duration_s": 0.613
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.507,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.507,
+        "voiced_s": 3.373,
+        "f0_mean": 148.7181,
+        "f0_std": 14.3067,
+        "f0_range": 46.0919,
+        "voiced_fraction": 0.7581,
+        "rms_mean": 0.2377,
+        "intensity_mean": 79.1078,
+        "intensity_std": 6.2389,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.7394,
+        "shimmer": 9.5067,
+        "hnr": 7.9113,
+        "word_count": 26,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2006,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2025_Belgian_Grand_Prix_LANNOR01_4_20250727_165145",
+      "lap_number": 15,
+      "transcription": "No hurry here, just keep on track.",
+      "segments": [
+        {
+          "start": 2.535,
+          "end": 4.055,
+          "hnr": 7.604,
+          "centroid": 842.3,
+          "channel": "engineer",
+          "duration_s": 1.52
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.52,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.52,
+        "voiced_s": 1.4,
+        "f0_mean": 134.8421,
+        "f0_std": 16.9741,
+        "f0_range": 65.3591,
+        "voiced_fraction": 0.7542,
+        "rms_mean": 0.3045,
+        "intensity_mean": 80.8149,
+        "intensity_std": 6.2467,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.606,
+        "shimmer": 10.4039,
+        "hnr": 7.8306,
+        "word_count": 7,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2025_Belgian_Grand_Prix_LANNOR01_4_20250727_165655",
+      "lap_number": 17,
+      "transcription": "So, Lando, as an update, both cars will try and get to the end. We think the other car might have to do some pace management to make it work. That's our opportunity.",
+      "segments": [
+        {
+          "start": 2.696,
+          "end": 3.416,
+          "hnr": 7.635,
+          "centroid": 641.0,
+          "channel": "engineer",
+          "duration_s": 0.72
+        },
+        {
+          "start": 4.136,
+          "end": 5.509,
+          "hnr": 10.245,
+          "centroid": 946.05,
+          "channel": "engineer",
+          "duration_s": 1.373
+        },
+        {
+          "start": 6.149,
+          "end": 8.363,
+          "hnr": 7.286,
+          "centroid": 774.433,
+          "channel": "engineer",
+          "duration_s": 2.214
+        },
+        {
+          "start": 8.736,
+          "end": 9.136,
+          "hnr": 8.314,
+          "centroid": 555.5,
+          "channel": "engineer",
+          "duration_s": 0.4
+        },
+        {
+          "start": 9.589,
+          "end": 9.989,
+          "hnr": 4.257,
+          "centroid": 2331.8,
+          "channel": "driver",
+          "duration_s": 0.4
+        },
+        {
+          "start": 10.269,
+          "end": 11.149,
+          "hnr": 9.354,
+          "centroid": 658.6,
+          "channel": "engineer",
+          "duration_s": 0.88
+        }
+      ],
+      "driver_speech_s": 0.4,
+      "engineer_speech_s": 5.587,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 5.587,
+        "voiced_s": 5.347,
+        "f0_mean": 143.4339,
+        "f0_std": 26.1775,
+        "f0_range": 48.0422,
+        "voiced_fraction": 0.7088,
+        "rms_mean": 0.3194,
+        "intensity_mean": 80.1595,
+        "intensity_std": 7.7704,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3139,
+        "shimmer": 9.0824,
+        "hnr": 8.4273,
+        "word_count": 31,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3391,
+        "word_count_estimated": true,
+        "segments_spliced": 5
+      }
+    },
+    {
+      "clip_id": "2025_Belgian_Grand_Prix_LANNOR01_4_20250727_172813",
+      "lap_number": 35,
+      "transcription": "So, Alana, these tyres are getting tricky. You need to keep the focus. Don't push the braking as hard as we have been. You're naturally quicker.",
+      "segments": [
+        {
+          "start": 2.563,
+          "end": 3.936,
+          "hnr": 7.902,
+          "centroid": 970.1,
+          "channel": "engineer",
+          "duration_s": 1.373
+        },
+        {
+          "start": 4.869,
+          "end": 5.443,
+          "hnr": 4.284,
+          "centroid": 1477.1,
+          "channel": "driver",
+          "duration_s": 0.574
+        },
+        {
+          "start": 6.709,
+          "end": 7.509,
+          "hnr": 9.258,
+          "centroid": 482.9,
+          "channel": "engineer",
+          "duration_s": 0.8
+        }
+      ],
+      "driver_speech_s": 0.574,
+      "engineer_speech_s": 2.173,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.173,
+        "voiced_s": 2.067,
+        "f0_mean": 136.892,
+        "f0_std": 13.9697,
+        "f0_range": 49.1088,
+        "voiced_fraction": 0.8235,
+        "rms_mean": 0.2873,
+        "intensity_mean": 81.3493,
+        "intensity_std": 4.8899,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1522,
+        "shimmer": 10.5252,
+        "hnr": 8.3528,
+        "word_count": 21,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5607,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    }
+  ]
+}

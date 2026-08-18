@@ -1,0 +1,551 @@
+{
+  "race_id": "2024_Spanish_Grand_Prix",
+  "driver_id": "CHALEC01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 1144.2,
+    "driver": 2670.8
+  },
+  "decision_boundary_hz": 1907.5,
+  "separation_ratio": 3.422,
+  "segments_pooled": 39,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2024_Spanish_Grand_Prix_CHALEC01_16_20240623_142514",
+      "lap_number": null,
+      "transcription": "And we need secondary charge position 14. Secondary charge position 14. Now, this thing is urgent. I've been told yes. I've been told yes, but we go through now the pits and do a start. Charge what? We just go through charge 14. And we pass through for a start at the end. Thank you. And you were faster everywhere except turn 7, 50 milliseconds.",
+      "segments": [
+        {
+          "start": 1.056,
+          "end": 1.523,
+          "hnr": 9.884,
+          "centroid": 1572.5,
+          "channel": "engineer",
+          "duration_s": 0.467
+        },
+        {
+          "start": 2.523,
+          "end": 3.176,
+          "hnr": 6.995,
+          "centroid": 1152.7,
+          "channel": "engineer",
+          "duration_s": 0.653
+        },
+        {
+          "start": 4.869,
+          "end": 5.456,
+          "hnr": 5.901,
+          "centroid": 1112.8,
+          "channel": "engineer",
+          "duration_s": 0.587
+        },
+        {
+          "start": 6.963,
+          "end": 7.496,
+          "hnr": 12.612,
+          "centroid": 663.8,
+          "channel": "engineer",
+          "duration_s": 0.533
+        },
+        {
+          "start": 9.123,
+          "end": 10.163,
+          "hnr": 8.517,
+          "centroid": 867.7,
+          "channel": "engineer",
+          "duration_s": 1.04
+        },
+        {
+          "start": 12.883,
+          "end": 13.363,
+          "hnr": 10.345,
+          "centroid": 759.0,
+          "channel": "engineer",
+          "duration_s": 0.48
+        },
+        {
+          "start": 13.616,
+          "end": 14.856,
+          "hnr": 10.199,
+          "centroid": 1519.1,
+          "channel": "engineer",
+          "duration_s": 1.24
+        },
+        {
+          "start": 18.643,
+          "end": 19.016,
+          "hnr": 13.371,
+          "centroid": 1141.7,
+          "channel": "engineer",
+          "duration_s": 0.373
+        },
+        {
+          "start": 20.829,
+          "end": 22.696,
+          "hnr": -2.978,
+          "centroid": 2374.0,
+          "channel": "driver",
+          "duration_s": 1.867
+        },
+        {
+          "start": 24.883,
+          "end": 25.283,
+          "hnr": 9.392,
+          "centroid": 753.4,
+          "channel": "engineer",
+          "duration_s": 0.4
+        },
+        {
+          "start": 28.843,
+          "end": 33.443,
+          "hnr": 7.416,
+          "centroid": 1498.733,
+          "channel": "engineer",
+          "duration_s": 4.6
+        }
+      ],
+      "driver_speech_s": 1.867,
+      "engineer_speech_s": 10.373,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.867,
+        "voiced_s": 1.773,
+        "f0_mean": 133.8656,
+        "f0_std": 7.5384,
+        "f0_range": 20.5202,
+        "voiced_fraction": 0.089,
+        "rms_mean": 0.0803,
+        "intensity_mean": 70.895,
+        "intensity_std": 4.0968,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.5231,
+        "shimmer": 9.1305,
+        "hnr": -2.7633,
+        "word_count": 10,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 10.373,
+        "voiced_s": 10.133,
+        "f0_mean": 148.4198,
+        "f0_std": 19.6142,
+        "f0_range": 65.1977,
+        "voiced_fraction": 0.5617,
+        "rms_mean": 0.0685,
+        "intensity_mean": 67.7194,
+        "intensity_std": 5.633,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6167,
+        "shimmer": 10.0081,
+        "hnr": 8.6254,
+        "word_count": 55,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6797,
+        "word_count_estimated": true,
+        "segments_spliced": 10
+      }
+    },
+    {
+      "clip_id": "2024_Spanish_Grand_Prix_CHALEC01_16_20240623_142624",
+      "lap_number": null,
+      "transcription": "Please, no message in corners anymore. I've lost already quite a bit between turn five and everything. So let me do it and we focus on driving later on. Just let me know if I'm faster or slower in the pit lane and then the changes that are urgent, but not in corners.",
+      "segments": [
+        {
+          "start": 0.84,
+          "end": 1.6,
+          "hnr": 9.355,
+          "centroid": 1139.5,
+          "channel": "engineer",
+          "duration_s": 0.76
+        },
+        {
+          "start": 2.427,
+          "end": 2.88,
+          "hnr": 8.957,
+          "centroid": 803.0,
+          "channel": "engineer",
+          "duration_s": 0.453
+        },
+        {
+          "start": 4.293,
+          "end": 4.787,
+          "hnr": 11.688,
+          "centroid": 764.3,
+          "channel": "engineer",
+          "duration_s": 0.494
+        },
+        {
+          "start": 7.28,
+          "end": 8.013,
+          "hnr": 7.575,
+          "centroid": 728.8,
+          "channel": "engineer",
+          "duration_s": 0.733
+        },
+        {
+          "start": 9.6,
+          "end": 10.027,
+          "hnr": 10.439,
+          "centroid": 919.0,
+          "channel": "engineer",
+          "duration_s": 0.427
+        },
+        {
+          "start": 10.307,
+          "end": 10.987,
+          "hnr": 10.902,
+          "centroid": 808.8,
+          "channel": "engineer",
+          "duration_s": 0.68
+        },
+        {
+          "start": 17.227,
+          "end": 17.92,
+          "hnr": 7.81,
+          "centroid": 881.6,
+          "channel": "engineer",
+          "duration_s": 0.693
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 4.24,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 4.24,
+        "voiced_s": 4.133,
+        "f0_mean": 124.4481,
+        "f0_std": 16.1725,
+        "f0_range": 43.9832,
+        "voiced_fraction": 0.8036,
+        "rms_mean": 0.117,
+        "intensity_mean": 72.3381,
+        "intensity_std": 6.2959,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6837,
+        "shimmer": 8.5855,
+        "hnr": 9.424,
+        "word_count": 53,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7518,
+        "word_count_estimated": true,
+        "segments_spliced": 7
+      }
+    },
+    {
+      "clip_id": "2024_Spanish_Grand_Prix_CHALEC01_16_20240623_150733",
+      "lap_number": 4,
+      "transcription": "Ah, he closed on me, Carlos.",
+      "segments": [
+        {
+          "start": 4.844,
+          "end": 6.124,
+          "hnr": 9.59,
+          "centroid": 933.4,
+          "channel": "engineer",
+          "duration_s": 1.28
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.28,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.28,
+        "voiced_s": 1.16,
+        "f0_mean": 153.3157,
+        "f0_std": 14.1794,
+        "f0_range": 43.4193,
+        "voiced_fraction": 0.7071,
+        "rms_mean": 0.1642,
+        "intensity_mean": 74.8508,
+        "intensity_std": 7.395,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5386,
+        "shimmer": 9.7242,
+        "hnr": 9.6495,
+        "word_count": 6,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Spanish_Grand_Prix_CHALEC01_16_20240623_153834",
+      "lap_number": 27,
+      "transcription": "Why are we on plan A? We are in line with everyone else. That was the choice.",
+      "segments": [
+        {
+          "start": 3.259,
+          "end": 3.939,
+          "hnr": 14.533,
+          "centroid": 806.8,
+          "channel": "engineer",
+          "duration_s": 0.68
+        },
+        {
+          "start": 5.339,
+          "end": 7.179,
+          "hnr": 11.224,
+          "centroid": 1042.45,
+          "channel": "engineer",
+          "duration_s": 1.84
+        },
+        {
+          "start": 7.619,
+          "end": 8.005,
+          "hnr": 9.13,
+          "centroid": 2163.7,
+          "channel": "driver",
+          "duration_s": 0.386
+        }
+      ],
+      "driver_speech_s": 0.386,
+      "engineer_speech_s": 2.52,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.52,
+        "voiced_s": 2.16,
+        "f0_mean": 172.3326,
+        "f0_std": 34.921,
+        "f0_range": 92.3614,
+        "voiced_fraction": 0.7677,
+        "rms_mean": 0.0906,
+        "intensity_mean": 68.2796,
+        "intensity_std": 10.1372,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 0.9573,
+        "shimmer": 8.2947,
+        "hnr": 12.2419,
+        "word_count": 15,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3571,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Spanish_Grand_Prix_CHALEC01_16_20240623_155228",
+      "lap_number": 37,
+      "transcription": "Copy, let's focus on our race now. Norris 19.5. Carlos coming in this lap.",
+      "segments": [
+        {
+          "start": 1.591,
+          "end": 2.044,
+          "hnr": 1.099,
+          "centroid": 1765.0,
+          "channel": "engineer",
+          "duration_s": 0.453
+        },
+        {
+          "start": 2.311,
+          "end": 6.391,
+          "hnr": 9.001,
+          "centroid": 1542.15,
+          "channel": "engineer",
+          "duration_s": 4.08
+        },
+        {
+          "start": 7.297,
+          "end": 8.511,
+          "hnr": 8.861,
+          "centroid": 1481.95,
+          "channel": "engineer",
+          "duration_s": 1.214
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 5.747,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 5.747,
+        "voiced_s": 5.547,
+        "f0_mean": 169.5001,
+        "f0_std": 19.7823,
+        "f0_range": 67.0995,
+        "voiced_fraction": 0.5219,
+        "rms_mean": 0.0659,
+        "intensity_mean": 67.437,
+        "intensity_std": 5.7602,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6065,
+        "shimmer": 9.3674,
+        "hnr": 7.7767,
+        "word_count": 14,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1695,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2024_Spanish_Grand_Prix_CHALEC01_16_20240623_161925",
+      "lap_number": 57,
+      "transcription": "If you can, we need to try and pick up the pace.",
+      "segments": [
+        {
+          "start": 2.655,
+          "end": 3.468,
+          "hnr": 8.169,
+          "centroid": 1420.2,
+          "channel": "engineer",
+          "duration_s": 0.813
+        },
+        {
+          "start": 3.921,
+          "end": 4.348,
+          "hnr": 8.26,
+          "centroid": 2536.9,
+          "channel": "driver",
+          "duration_s": 0.427
+        }
+      ],
+      "driver_speech_s": 0.427,
+      "engineer_speech_s": 0.813,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 0.813,
+        "voiced_s": 0.707,
+        "f0_mean": 162.0881,
+        "f0_std": 11.7366,
+        "f0_range": 32.0523,
+        "voiced_fraction": 0.7258,
+        "rms_mean": 0.0723,
+        "intensity_mean": 69.1825,
+        "intensity_std": 5.3074,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8697,
+        "shimmer": 10.357,
+        "hnr": 8.1481,
+        "word_count": 8,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Spanish_Grand_Prix_CHALEC01_16_20240623_164330",
+      "lap_number": 66,
+      "transcription": "One lap too short. I know where we lost it. Anyway, he did a good race anyway. Thank you.",
+      "segments": [
+        {
+          "start": 1.749,
+          "end": 2.109,
+          "hnr": 12.132,
+          "centroid": 1063.9,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 3.443,
+          "end": 3.989,
+          "hnr": 12.709,
+          "centroid": 727.8,
+          "channel": "engineer",
+          "duration_s": 0.546
+        },
+        {
+          "start": 6.509,
+          "end": 7.616,
+          "hnr": 6.832,
+          "centroid": 1379.55,
+          "channel": "engineer",
+          "duration_s": 1.107
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.013,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.013,
+        "voiced_s": 1.893,
+        "f0_mean": 146.1673,
+        "f0_std": 18.5659,
+        "f0_range": 59.1979,
+        "voiced_fraction": 0.6835,
+        "rms_mean": 0.0653,
+        "intensity_mean": 67.6963,
+        "intensity_std": 5.6108,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.493,
+        "shimmer": 8.7851,
+        "hnr": 9.9944,
+        "word_count": 19,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6569,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2024_Spanish_Grand_Prix_CHALEC01_16_20240623_164340",
+      "lap_number": 66,
+      "transcription": "Thank you.",
+      "segments": [
+        {
+          "start": 0.053,
+          "end": 0.467,
+          "hnr": -5.279,
+          "centroid": 3608.8,
+          "channel": "driver",
+          "duration_s": 0.414
+        }
+      ],
+      "driver_speech_s": 0.414,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Spanish_Grand_Prix_CHALEC01_16_20240623_164344",
+      "lap_number": 66,
+      "transcription": "Thank you.",
+      "segments": [
+        {
+          "start": 0.053,
+          "end": 1.52,
+          "hnr": null,
+          "centroid": null,
+          "channel": "unknown",
+          "duration_s": 1.467
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    }
+  ]
+}

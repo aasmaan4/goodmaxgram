@@ -1,0 +1,1085 @@
+{
+  "race_id": "2023_Monaco_Grand_Prix",
+  "driver_id": "MAXVER01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 1011.4,
+    "driver": 1718.2
+  },
+  "decision_boundary_hz": 1364.8,
+  "separation_ratio": 2.889,
+  "segments_pooled": 58,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_MAXVER01_1_20230528_143857",
+      "lap_number": 29,
+      "transcription": "Yeah, front left really isn't really. Understood.",
+      "segments": [
+        {
+          "start": 1.133,
+          "end": 3.16,
+          "hnr": 11.454,
+          "centroid": 1094.3,
+          "channel": "engineer",
+          "duration_s": 2.027
+        },
+        {
+          "start": 3.533,
+          "end": 3.973,
+          "hnr": 4.119,
+          "centroid": 1011.4,
+          "channel": "engineer",
+          "duration_s": 0.44
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.467,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.467,
+        "voiced_s": 2.36,
+        "f0_mean": 193.966,
+        "f0_std": 25.5745,
+        "f0_range": 96.2204,
+        "voiced_fraction": 0.5773,
+        "rms_mean": 0.1348,
+        "intensity_mean": 72.1241,
+        "intensity_std": 7.1884,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.5717,
+        "shimmer": 11.0416,
+        "hnr": 9.9169,
+        "word_count": 7,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1313,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_MAXVER01_1_20230528_143941",
+      "lap_number": 29,
+      "transcription": "We're gonna lose a lot of time in this traffic I think. Yep, understood.",
+      "segments": [
+        {
+          "start": 1.553,
+          "end": 2.38,
+          "hnr": 12.108,
+          "centroid": 979.5,
+          "channel": "engineer",
+          "duration_s": 0.827
+        },
+        {
+          "start": 2.433,
+          "end": 3.233,
+          "hnr": 7.67,
+          "centroid": 1853.8,
+          "channel": "driver",
+          "duration_s": 0.8
+        },
+        {
+          "start": 3.26,
+          "end": 4.033,
+          "hnr": 6.323,
+          "centroid": 1203.6,
+          "channel": "engineer",
+          "duration_s": 0.773
+        },
+        {
+          "start": 4.3,
+          "end": 4.993,
+          "hnr": 2.475,
+          "centroid": 1061.9,
+          "channel": "engineer",
+          "duration_s": 0.693
+        }
+      ],
+      "driver_speech_s": 0.8,
+      "engineer_speech_s": 2.293,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 0.8,
+        "voiced_s": 0.707,
+        "f0_mean": 208.5059,
+        "f0_std": 15.4019,
+        "f0_range": 47.2109,
+        "voiced_fraction": 0.7049,
+        "rms_mean": 0.1265,
+        "intensity_mean": 72.7657,
+        "intensity_std": 6.2386,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.8137,
+        "shimmer": 11.6035,
+        "hnr": 7.954,
+        "word_count": 4,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 2.293,
+        "voiced_s": 2.187,
+        "f0_mean": 204.3141,
+        "f0_std": 32.6912,
+        "f0_range": 104.4034,
+        "voiced_fraction": 0.6,
+        "rms_mean": 0.1241,
+        "intensity_mean": 72.2351,
+        "intensity_std": 6.3344,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3879,
+        "shimmer": 12.7429,
+        "hnr": 8.4656,
+        "word_count": 10,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3334,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_MAXVER01_1_20230528_144628",
+      "lap_number": 34,
+      "transcription": "I made a thumbs up drive with one out of these skins. Understood, Max. If we pit now, we fall behind Fernando. I'm sure you understand the situation.",
+      "segments": [
+        {
+          "start": 1.003,
+          "end": 3.629,
+          "hnr": 8.648,
+          "centroid": 1727.7,
+          "channel": "driver",
+          "duration_s": 2.626
+        },
+        {
+          "start": 3.976,
+          "end": 4.523,
+          "hnr": 2.623,
+          "centroid": 1080.3,
+          "channel": "engineer",
+          "duration_s": 0.547
+        },
+        {
+          "start": 4.976,
+          "end": 5.496,
+          "hnr": 2.966,
+          "centroid": 740.8,
+          "channel": "engineer",
+          "duration_s": 0.52
+        },
+        {
+          "start": 7.456,
+          "end": 7.816,
+          "hnr": 5.66,
+          "centroid": 1173.5,
+          "channel": "engineer",
+          "duration_s": 0.36
+        }
+      ],
+      "driver_speech_s": 2.626,
+      "engineer_speech_s": 1.427,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.626,
+        "voiced_s": 2.52,
+        "f0_mean": 197.7527,
+        "f0_std": 15.3056,
+        "f0_range": 44.7797,
+        "voiced_fraction": 0.6957,
+        "rms_mean": 0.1282,
+        "intensity_mean": 72.7673,
+        "intensity_std": 6.4175,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2275,
+        "shimmer": 11.5468,
+        "hnr": 8.6478,
+        "word_count": 18,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 1.427,
+        "voiced_s": 1.333,
+        "f0_mean": 125.0814,
+        "f0_std": 28.5014,
+        "f0_range": 98.0669,
+        "voiced_fraction": 0.4054,
+        "rms_mean": 0.0826,
+        "intensity_mean": 70.2153,
+        "intensity_std": 4.7592,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.4678,
+        "shimmer": 13.2942,
+        "hnr": 2.5038,
+        "word_count": 10,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6284,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_MAXVER01_1_20230528_145858",
+      "lap_number": 44,
+      "transcription": "I'm not sure how long I can keep this up though. Understood, Max, so just keep us informed.",
+      "segments": [
+        {
+          "start": 2.887,
+          "end": 4.3,
+          "hnr": 9.731,
+          "centroid": 1137.1,
+          "channel": "engineer",
+          "duration_s": 1.413
+        },
+        {
+          "start": 4.727,
+          "end": 5.287,
+          "hnr": 11.395,
+          "centroid": 988.0,
+          "channel": "engineer",
+          "duration_s": 0.56
+        },
+        {
+          "start": 6.087,
+          "end": 6.607,
+          "hnr": 3.256,
+          "centroid": 1133.6,
+          "channel": "engineer",
+          "duration_s": 0.52
+        },
+        {
+          "start": 7.113,
+          "end": 7.66,
+          "hnr": 3.212,
+          "centroid": 1460.5,
+          "channel": "driver",
+          "duration_s": 0.547
+        }
+      ],
+      "driver_speech_s": 0.547,
+      "engineer_speech_s": 2.493,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.493,
+        "voiced_s": 2.387,
+        "f0_mean": 196.836,
+        "f0_std": 49.4617,
+        "f0_range": 168.4836,
+        "voiced_fraction": 0.6122,
+        "rms_mean": 0.1135,
+        "intensity_mean": 70.8916,
+        "intensity_std": 7.2616,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3934,
+        "shimmer": 11.8309,
+        "hnr": 8.1016,
+        "word_count": 15,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3298,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_MAXVER01_1_20230528_145913",
+      "lap_number": 44,
+      "transcription": "Another four or five laps max and we could pit ahead of that train of blue flags.",
+      "segments": [
+        {
+          "start": 1.404,
+          "end": 1.857,
+          "hnr": 6.794,
+          "centroid": 683.0,
+          "channel": "engineer",
+          "duration_s": 0.453
+        },
+        {
+          "start": 2.311,
+          "end": 2.831,
+          "hnr": 2.98,
+          "centroid": 2157.9,
+          "channel": "driver",
+          "duration_s": 0.52
+        },
+        {
+          "start": 3.537,
+          "end": 4.684,
+          "hnr": 1.369,
+          "centroid": 1205.8,
+          "channel": "engineer",
+          "duration_s": 1.147
+        },
+        {
+          "start": 4.711,
+          "end": 5.337,
+          "hnr": 4.896,
+          "centroid": 1564.2,
+          "channel": "driver",
+          "duration_s": 0.626
+        }
+      ],
+      "driver_speech_s": 1.146,
+      "engineer_speech_s": 1.6,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.146,
+        "voiced_s": 1.04,
+        "f0_mean": 99.7894,
+        "f0_std": 6.3516,
+        "f0_range": 20.7262,
+        "voiced_fraction": 0.2727,
+        "rms_mean": 0.0515,
+        "intensity_mean": 65.8556,
+        "intensity_std": 5.2905,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0341,
+        "shimmer": 13.1526,
+        "hnr": 2.4775,
+        "word_count": 7,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6213,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 1.6,
+        "voiced_s": 1.507,
+        "f0_mean": 111.1756,
+        "f0_std": 11.6176,
+        "f0_range": 37.5941,
+        "voiced_fraction": 0.312,
+        "rms_mean": 0.0864,
+        "intensity_mean": 69.7595,
+        "intensity_std": 6.4504,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8795,
+        "shimmer": 8.9084,
+        "hnr": 2.4783,
+        "word_count": 10,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5122,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_MAXVER01_1_20230528_150445",
+      "lap_number": 49,
+      "transcription": "There are some pockets of rain a few kilometers away from the track we're monitoring.",
+      "segments": [
+        {
+          "start": 1.933,
+          "end": 3.32,
+          "hnr": 8.109,
+          "centroid": 1169.4,
+          "channel": "engineer",
+          "duration_s": 1.387
+        },
+        {
+          "start": 4.24,
+          "end": 4.84,
+          "hnr": 5.524,
+          "centroid": 826.2,
+          "channel": "engineer",
+          "duration_s": 0.6
+        },
+        {
+          "start": 5.44,
+          "end": 5.853,
+          "hnr": 5.178,
+          "centroid": 1354.1,
+          "channel": "engineer",
+          "duration_s": 0.413
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.4,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.4,
+        "voiced_s": 2.147,
+        "f0_mean": 127.8815,
+        "f0_std": 24.9127,
+        "f0_range": 78.0605,
+        "voiced_fraction": 0.5661,
+        "rms_mean": 0.0906,
+        "intensity_mean": 69.4823,
+        "intensity_std": 7.7812,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.5294,
+        "shimmer": 14.8167,
+        "hnr": 6.779,
+        "word_count": 15,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3878,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_MAXVER01_1_20230528_150635",
+      "lap_number": 50,
+      "transcription": "Maybe drops of rain around turn six to turn eight.",
+      "segments": [
+        {
+          "start": 1.444,
+          "end": 1.911,
+          "hnr": 8.683,
+          "centroid": 722.0,
+          "channel": "engineer",
+          "duration_s": 0.467
+        },
+        {
+          "start": 2.244,
+          "end": 2.844,
+          "hnr": 7.163,
+          "centroid": 1563.2,
+          "channel": "driver",
+          "duration_s": 0.6
+        },
+        {
+          "start": 4.177,
+          "end": 4.617,
+          "hnr": 4.519,
+          "centroid": 1510.1,
+          "channel": "driver",
+          "duration_s": 0.44
+        }
+      ],
+      "driver_speech_s": 1.04,
+      "engineer_speech_s": 0.467,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.04,
+        "voiced_s": 0.947,
+        "f0_mean": 121.6705,
+        "f0_std": 12.8017,
+        "f0_range": 33.3109,
+        "voiced_fraction": 0.575,
+        "rms_mean": 0.0912,
+        "intensity_mean": 71.2552,
+        "intensity_std": 5.2101,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4901,
+        "shimmer": 11.6437,
+        "hnr": 5.733,
+        "word_count": 7,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5617,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_MAXVER01_1_20230528_151001",
+      "lap_number": 53,
+      "transcription": "Reading. Okay, you let me know if you need to box to stay on the track, Max. It's as simple as that.",
+      "segments": [
+        {
+          "start": 2.453,
+          "end": 2.867,
+          "hnr": 9.325,
+          "centroid": 1226.1,
+          "channel": "engineer",
+          "duration_s": 0.414
+        },
+        {
+          "start": 3.387,
+          "end": 4.267,
+          "hnr": 7.174,
+          "centroid": 837.0,
+          "channel": "engineer",
+          "duration_s": 0.88
+        },
+        {
+          "start": 4.893,
+          "end": 5.507,
+          "hnr": 5.361,
+          "centroid": 2147.3,
+          "channel": "driver",
+          "duration_s": 0.614
+        }
+      ],
+      "driver_speech_s": 0.614,
+      "engineer_speech_s": 1.294,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.294,
+        "voiced_s": 1.2,
+        "f0_mean": 157.2278,
+        "f0_std": 49.2298,
+        "f0_range": 122.6288,
+        "voiced_fraction": 0.81,
+        "rms_mean": 0.1092,
+        "intensity_mean": 72.7381,
+        "intensity_std": 5.3281,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.7433,
+        "shimmer": 12.5308,
+        "hnr": 7.6846,
+        "word_count": 15,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2867,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_MAXVER01_1_20230528_151150",
+      "lap_number": 54,
+      "transcription": "Now I have to judge the system because my tires are. Understood, Max. It might just be survival in that section of track, Max, if the rest of the track is dry.",
+      "segments": [
+        {
+          "start": 3.721,
+          "end": 5.721,
+          "hnr": 48.067,
+          "centroid": 800.2,
+          "channel": "engineer",
+          "duration_s": 2.0
+        },
+        {
+          "start": 8.321,
+          "end": 8.748,
+          "hnr": 8.746,
+          "centroid": 843.9,
+          "channel": "engineer",
+          "duration_s": 0.427
+        },
+        {
+          "start": 8.788,
+          "end": 9.308,
+          "hnr": 3.121,
+          "centroid": 2152.1,
+          "channel": "driver",
+          "duration_s": 0.52
+        },
+        {
+          "start": 10.161,
+          "end": 10.561,
+          "hnr": 5.332,
+          "centroid": 1570.6,
+          "channel": "driver",
+          "duration_s": 0.4
+        }
+      ],
+      "driver_speech_s": 0.92,
+      "engineer_speech_s": 2.427,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 0.92,
+        "voiced_s": 0.827,
+        "f0_mean": 121.1114,
+        "f0_std": 7.229,
+        "f0_range": 20.8145,
+        "voiced_fraction": 0.4429,
+        "rms_mean": 0.0714,
+        "intensity_mean": 69.3504,
+        "intensity_std": 3.8855,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1765,
+        "shimmer": 12.5998,
+        "hnr": 2.7046,
+        "word_count": 9,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4811,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 2.427,
+        "voiced_s": 2.333,
+        "f0_mean": 199.0074,
+        "f0_std": 43.3854,
+        "f0_range": 134.663,
+        "voiced_fraction": 0.9005,
+        "rms_mean": 0.1483,
+        "intensity_mean": 74.9715,
+        "intensity_std": 5.76,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9326,
+        "shimmer": 6.2983,
+        "hnr": 40.1156,
+        "word_count": 23,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5172,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_MAXVER01_1_20230528_151441",
+      "lap_number": 55,
+      "transcription": "Alonso has pitted for dry tyres. Understood, Max. We need Inters, Inters. Understood, Max. We are pitting for Inters.",
+      "segments": [
+        {
+          "start": 1.243,
+          "end": 3.203,
+          "hnr": 5.822,
+          "centroid": 1278.4,
+          "channel": "engineer",
+          "duration_s": 1.96
+        },
+        {
+          "start": 3.216,
+          "end": 6.696,
+          "hnr": 5.991,
+          "centroid": 1711.4,
+          "channel": "driver",
+          "duration_s": 3.48
+        },
+        {
+          "start": 7.523,
+          "end": 7.909,
+          "hnr": 8.575,
+          "centroid": 1277.6,
+          "channel": "engineer",
+          "duration_s": 0.386
+        }
+      ],
+      "driver_speech_s": 3.48,
+      "engineer_speech_s": 2.346,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 3.48,
+        "voiced_s": 3.347,
+        "f0_mean": 190.357,
+        "f0_std": 73.129,
+        "f0_range": 184.8648,
+        "voiced_fraction": 0.5127,
+        "rms_mean": 0.0775,
+        "intensity_mean": 67.6586,
+        "intensity_std": 6.792,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.4541,
+        "shimmer": 13.2397,
+        "hnr": 5.3449,
+        "word_count": 11,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 2.346,
+        "voiced_s": 2.24,
+        "f0_mean": 160.1242,
+        "f0_std": 57.068,
+        "f0_range": 163.092,
+        "voiced_fraction": 0.5761,
+        "rms_mean": 0.0901,
+        "intensity_mean": 70.7446,
+        "intensity_std": 5.386,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3159,
+        "shimmer": 11.0018,
+        "hnr": 6.2151,
+        "word_count": 8,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6481,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_MAXVER01_1_20230528_151935",
+      "lap_number": 58,
+      "transcription": "So let me know if you're ready for extremes at any point. I'll wait for your call.",
+      "segments": [
+        {
+          "start": 1.551,
+          "end": 3.737,
+          "hnr": 7.282,
+          "centroid": 1131.7,
+          "channel": "engineer",
+          "duration_s": 2.186
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.186,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.186,
+        "voiced_s": 2.08,
+        "f0_mean": 105.7538,
+        "f0_std": 9.9822,
+        "f0_range": 33.806,
+        "voiced_fraction": 0.5614,
+        "rms_mean": 0.1176,
+        "intensity_mean": 72.4481,
+        "intensity_std": 6.6052,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9437,
+        "shimmer": 10.7718,
+        "hnr": 6.8892,
+        "word_count": 17,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_MAXVER01_1_20230528_153958",
+      "lap_number": 70,
+      "transcription": "Do you see anything other than an inter in these next nine laps? No, no. Understood. Thank you.",
+      "segments": [
+        {
+          "start": 2.565,
+          "end": 4.125,
+          "hnr": 7.049,
+          "centroid": 1204.45,
+          "channel": "engineer",
+          "duration_s": 1.56
+        },
+        {
+          "start": 6.645,
+          "end": 7.485,
+          "hnr": 8.388,
+          "centroid": 778.7,
+          "channel": "engineer",
+          "duration_s": 0.84
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.4,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.4,
+        "voiced_s": 2.24,
+        "f0_mean": 149.0658,
+        "f0_std": 62.8744,
+        "f0_range": 247.6922,
+        "voiced_fraction": 0.672,
+        "rms_mean": 0.1004,
+        "intensity_mean": 69.9466,
+        "intensity_std": 6.6684,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.9737,
+        "shimmer": 13.572,
+        "hnr": 7.0155,
+        "word_count": 18,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5122,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_MAXVER01_1_20230528_154111",
+      "lap_number": 71,
+      "transcription": "I clip them all a little bit with the right view to check matches. Okay, we'll have a look.",
+      "segments": [
+        {
+          "start": 1.283,
+          "end": 4.936,
+          "hnr": 9.529,
+          "centroid": 870.75,
+          "channel": "engineer",
+          "duration_s": 3.653
+        },
+        {
+          "start": 5.363,
+          "end": 5.963,
+          "hnr": 4.713,
+          "centroid": 574.1,
+          "channel": "engineer",
+          "duration_s": 0.6
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 4.253,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 4.253,
+        "voiced_s": 4.027,
+        "f0_mean": 208.5266,
+        "f0_std": 43.7557,
+        "f0_range": 134.3358,
+        "voiced_fraction": 0.5846,
+        "rms_mean": 0.1252,
+        "intensity_mean": 71.3902,
+        "intensity_std": 7.2818,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.6901,
+        "shimmer": 10.1196,
+        "hnr": 8.9407,
+        "word_count": 19,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.0912,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_MAXVER01_1_20230528_155826",
+      "lap_number": 79,
+      "transcription": "Fernando's bringing it home, 27 2. You are the race leader, you have nothing to prove. Let Norris through, please.",
+      "segments": [
+        {
+          "start": 1.949,
+          "end": 3.029,
+          "hnr": 7.655,
+          "centroid": 857.45,
+          "channel": "engineer",
+          "duration_s": 1.08
+        },
+        {
+          "start": 3.563,
+          "end": 3.989,
+          "hnr": 2.681,
+          "centroid": 1461.5,
+          "channel": "driver",
+          "duration_s": 0.426
+        },
+        {
+          "start": 4.083,
+          "end": 4.523,
+          "hnr": 9.995,
+          "centroid": 1339.6,
+          "channel": "engineer",
+          "duration_s": 0.44
+        },
+        {
+          "start": 5.376,
+          "end": 6.216,
+          "hnr": 6.963,
+          "centroid": 739.1,
+          "channel": "engineer",
+          "duration_s": 0.84
+        },
+        {
+          "start": 6.989,
+          "end": 7.376,
+          "hnr": 9.119,
+          "centroid": 784.5,
+          "channel": "engineer",
+          "duration_s": 0.387
+        },
+        {
+          "start": 8.296,
+          "end": 8.736,
+          "hnr": 5.981,
+          "centroid": 1240.1,
+          "channel": "engineer",
+          "duration_s": 0.44
+        }
+      ],
+      "driver_speech_s": 0.426,
+      "engineer_speech_s": 3.187,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.187,
+        "voiced_s": 3.053,
+        "f0_mean": 109.1423,
+        "f0_std": 13.9964,
+        "f0_range": 42.0924,
+        "voiced_fraction": 0.6135,
+        "rms_mean": 0.1002,
+        "intensity_mean": 71.0944,
+        "intensity_std": 6.1167,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1893,
+        "shimmer": 12.2045,
+        "hnr": 7.586,
+        "word_count": 18,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5304,
+        "word_count_estimated": true,
+        "segments_spliced": 5
+      }
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_MAXVER01_1_20230528_155839",
+      "lap_number": 79,
+      "transcription": "Come on, Parr is in behind.",
+      "segments": [
+        {
+          "start": 1.627,
+          "end": 3.293,
+          "hnr": 9.155,
+          "centroid": 1053.3,
+          "channel": "engineer",
+          "duration_s": 1.666
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.666,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.666,
+        "voiced_s": 1.56,
+        "f0_mean": 232.547,
+        "f0_std": 32.26,
+        "f0_range": 62.377,
+        "voiced_fraction": 0.5462,
+        "rms_mean": 0.1636,
+        "intensity_mean": 73.0637,
+        "intensity_std": 7.6881,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.8277,
+        "shimmer": 9.4421,
+        "hnr": 8.8856,
+        "word_count": 6,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_MAXVER01_1_20230528_155843",
+      "lap_number": 79,
+      "transcription": "Norris may be happy to sit behind you Max. Just don't take any risks.",
+      "segments": [
+        {
+          "start": 1.684,
+          "end": 2.204,
+          "hnr": 4.284,
+          "centroid": 1020.2,
+          "channel": "engineer",
+          "duration_s": 0.52
+        },
+        {
+          "start": 3.817,
+          "end": 4.257,
+          "hnr": 2.47,
+          "centroid": 1169.9,
+          "channel": "engineer",
+          "duration_s": 0.44
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.96,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 0.96,
+        "voiced_s": 0.853,
+        "f0_mean": 105.9176,
+        "f0_std": 15.5111,
+        "f0_range": 49.1553,
+        "voiced_fraction": 0.589,
+        "rms_mean": 0.116,
+        "intensity_mean": 72.9512,
+        "intensity_std": 5.5155,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.5417,
+        "shimmer": 13.1655,
+        "hnr": 3.6966,
+        "word_count": 14,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6269,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_MAXVER01_1_20230528_155916",
+      "lap_number": 79,
+      "transcription": "We are catching also the guys in front of us, okay? Okay, two laps remaining.",
+      "segments": [
+        {
+          "start": 1.872,
+          "end": 5.219,
+          "hnr": 8.485,
+          "centroid": 935.0,
+          "channel": "engineer",
+          "duration_s": 3.347
+        },
+        {
+          "start": 5.912,
+          "end": 6.632,
+          "hnr": 3.933,
+          "centroid": 1462.8,
+          "channel": "driver",
+          "duration_s": 0.72
+        }
+      ],
+      "driver_speech_s": 0.72,
+      "engineer_speech_s": 3.347,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.347,
+        "voiced_s": 3.253,
+        "f0_mean": 190.3965,
+        "f0_std": 30.542,
+        "f0_range": 103.4534,
+        "voiced_fraction": 0.6364,
+        "rms_mean": 0.1115,
+        "intensity_mean": 70.6014,
+        "intensity_std": 6.0839,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3337,
+        "shimmer": 11.3055,
+        "hnr": 8.5258,
+        "word_count": 12,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    }
+  ]
+}

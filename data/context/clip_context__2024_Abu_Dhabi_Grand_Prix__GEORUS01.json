@@ -1,0 +1,671 @@
+{
+  "meta": {
+    "race_id": "2024_Abu_Dhabi_Grand_Prix",
+    "driver_id": "GEORUS01",
+    "driver_number": 63,
+    "session_key": 9662,
+    "meeting_key": 1252,
+    "gmt_offset": "04:00:00",
+    "location": "Yas Island",
+    "meeting_name": "Abu Dhabi Grand Prix",
+    "driver_full_name": "George RUSSELL",
+    "driver_acronym": "RUS",
+    "team_name": "Mercedes",
+    "headshot_url": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/G/GEORUS01_George_Russell/georus01.png.transform/1col/image.png",
+    "source": "OpenF1 api.openf1.org/v1 (unofficial, not F1-affiliated)",
+    "track_outline": [
+      [
+        554,
+        2078
+      ],
+      [
+        681,
+        2095
+      ],
+      [
+        876,
+        2117
+      ],
+      [
+        1118,
+        2144
+      ],
+      [
+        1353,
+        2171
+      ],
+      [
+        1466,
+        2184
+      ],
+      [
+        1574,
+        -1832
+      ],
+      [
+        1575,
+        -1928
+      ],
+      [
+        1578,
+        -1748
+      ],
+      [
+        1582,
+        -2018
+      ],
+      [
+        1585,
+        -1686
+      ],
+      [
+        1595,
+        -2121
+      ],
+      [
+        1598,
+        -1616
+      ],
+      [
+        1608,
+        2200
+      ],
+      [
+        1612,
+        -2217
+      ],
+      [
+        1615,
+        -1563
+      ],
+      [
+        1624,
+        -2273
+      ],
+      [
+        1638,
+        -1516
+      ],
+      [
+        1676,
+        -1469
+      ],
+      [
+        1681,
+        -2499
+      ],
+      [
+        1726,
+        -2622
+      ],
+      [
+        1731,
+        -1433
+      ],
+      [
+        1737,
+        2214
+      ],
+      [
+        1838,
+        -2826
+      ],
+      [
+        1941,
+        2237
+      ],
+      [
+        1963,
+        -2971
+      ],
+      [
+        2000,
+        2244
+      ],
+      [
+        2108,
+        -3100
+      ],
+      [
+        2193,
+        2266
+      ],
+      [
+        2255,
+        -3209
+      ],
+      [
+        2434,
+        2293
+      ],
+      [
+        2483,
+        -3357
+      ],
+      [
+        2617,
+        2314
+      ],
+      [
+        2711,
+        -3482
+      ],
+      [
+        2724,
+        2326
+      ],
+      [
+        2847,
+        2340
+      ],
+      [
+        2904,
+        -3557
+      ],
+      [
+        3044,
+        5437
+      ],
+      [
+        3050,
+        2363
+      ],
+      [
+        3115,
+        -3602
+      ],
+      [
+        3223,
+        5375
+      ],
+      [
+        3251,
+        5366
+      ],
+      [
+        3288,
+        -3622
+      ],
+      [
+        3300,
+        2391
+      ],
+      [
+        3457,
+        2409
+      ],
+      [
+        3501,
+        5287
+      ],
+      [
+        3503,
+        -3639
+      ],
+      [
+        3620,
+        5237
+      ],
+      [
+        3644,
+        -3650
+      ],
+      [
+        3709,
+        2431
+      ],
+      [
+        3786,
+        5131
+      ],
+      [
+        3824,
+        -3664
+      ],
+      [
+        3892,
+        2451
+      ],
+      [
+        3923,
+        4983
+      ],
+      [
+        4000,
+        -3678
+      ],
+      [
+        4000,
+        4843
+      ],
+      [
+        4042,
+        4743
+      ],
+      [
+        4046,
+        2484
+      ],
+      [
+        4099,
+        2503
+      ],
+      [
+        4116,
+        4528
+      ],
+      [
+        4180,
+        4303
+      ],
+      [
+        4214,
+        -3696
+      ],
+      [
+        4233,
+        4109
+      ],
+      [
+        4238,
+        2585
+      ],
+      [
+        4260,
+        4002
+      ],
+      [
+        4292,
+        3862
+      ],
+      [
+        4313,
+        3759
+      ],
+      [
+        4331,
+        -3709
+      ],
+      [
+        4333,
+        2708
+      ],
+      [
+        4338,
+        3626
+      ],
+      [
+        4363,
+        2781
+      ],
+      [
+        4368,
+        3447
+      ],
+      [
+        4379,
+        2848
+      ],
+      [
+        4381,
+        3346
+      ],
+      [
+        4391,
+        2934
+      ],
+      [
+        4394,
+        3174
+      ],
+      [
+        4395,
+        3004
+      ],
+      [
+        4396,
+        3102
+      ],
+      [
+        4420,
+        -3722
+      ],
+      [
+        4608,
+        -3757
+      ],
+      [
+        4729,
+        -3779
+      ],
+      [
+        4968,
+        -3800
+      ],
+      [
+        5203,
+        -3843
+      ],
+      [
+        5388,
+        -3935
+      ],
+      [
+        5476,
+        -4012
+      ],
+      [
+        5528,
+        -5220
+      ],
+      [
+        5552,
+        -4097
+      ],
+      [
+        5570,
+        -4121
+      ],
+      [
+        5581,
+        -5180
+      ],
+      [
+        5654,
+        -4244
+      ],
+      [
+        5678,
+        -5077
+      ],
+      [
+        5699,
+        -4330
+      ],
+      [
+        5747,
+        -4961
+      ],
+      [
+        5773,
+        -4889
+      ],
+      [
+        5775,
+        -4550
+      ],
+      [
+        5786,
+        -4603
+      ],
+      [
+        5794,
+        -4771
+      ]
+    ]
+  },
+  "clips": [
+    {
+      "clip_id": "2024_Abu_Dhabi_Grand_Prix_GEORUS01_63_20241208_062249",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2024-12-08T12:23:06.660000+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "I was wiggling the steering wheel a bit down that back straight. Didn't feel like it's very responsive on centre.",
+      "transcription_chars": 113,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2024_Abu_Dhabi_Grand_Prix_GEORUS01_63_20241208_173751",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2024-12-08T13:38:16.597000+00:00",
+      "lap_number": 23,
+      "lap_assignment_confidence": "high",
+      "transcription": "I can maintain this pace.",
+      "transcription_chars": 25,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 3115,
+        "y": -3602
+      },
+      "context": {
+        "lap_number": 23,
+        "date_start": "2024-12-08T13:37:11.303000+00:00",
+        "lap_duration": 90.295,
+        "sector_durations": [
+          17.969,
+          38.765,
+          33.561
+        ],
+        "i1_speed": 289,
+        "i2_speed": 296,
+        "st_speed": 304,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 1,
+        "tyre_age": 23,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 31.0,
+        "air_temp": 26.6,
+        "rainfall": false,
+        "humidity": 53.0,
+        "position": 2,
+        "gap_ahead": 15.906,
+        "gap_to_leader": 19.93,
+        "under_pressure": false,
+        "samples": 340,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 38.6135,
+        "throttle_variance": 41.4399,
+        "brake_applications": 8,
+        "throttle_reversals": 25,
+        "throttle_mean": 67.8618,
+        "speed_max": 310,
+        "speed_mean": 208.8382,
+        "lap_delta": 0.35,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Abu_Dhabi_Grand_Prix_GEORUS01_63_20241208_182733",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2024-12-08T14:27:54.059000+00:00",
+      "lap_number": 57,
+      "lap_assignment_confidence": "high",
+      "transcription": "George stating the obvious, keep it super clean with Luis. Yeah, boss.",
+      "transcription_chars": 70,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": -7.1,
+        "category": "Other",
+        "flag": null,
+        "scope": null,
+        "sector": null,
+        "message": "CAR 16 (LEC) TIME 1:28.220 DELETED - TRACK LIMITS AT TURN 1 LAP 56 18:26:22"
+      },
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 4333,
+        "y": 2708
+      },
+      "context": {
+        "lap_number": 57,
+        "date_start": "2024-12-08T14:27:48.548000+00:00",
+        "lap_duration": 88.207,
+        "sector_durations": [
+          17.485,
+          38.359,
+          32.363
+        ],
+        "i1_speed": 296,
+        "i2_speed": 292,
+        "st_speed": 303,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 30,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 2,
+        "track_temp": 29.4,
+        "air_temp": 25.9,
+        "rainfall": false,
+        "humidity": 60.0,
+        "position": 5,
+        "gap_ahead": 6.025,
+        "gap_to_leader": 37.526,
+        "under_pressure": false,
+        "samples": 337,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 36.4055,
+        "throttle_variance": 40.2747,
+        "brake_applications": 7,
+        "throttle_reversals": 19,
+        "throttle_mean": 71.3917,
+        "speed_max": 312,
+        "speed_mean": 214.3531,
+        "lap_delta": 0.0,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Abu_Dhabi_Grand_Prix_GEORUS01_63_20241208_184836",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2024-12-08T14:47:11.274000+00:00",
+      "lap_number": 58,
+      "lap_assignment_confidence": "high",
+      "transcription": "Thanks for all the efforts this year. It's been a proper roller coaster. A lot of highs, a lot of lows, but what is a break now? Thanks for the hard work. Thank you very much. A lot of highs, a lot of lows, like you said. We'll come back even stronger next year. Just picking up rubber, and we'll be coming into the pit lane.",
+      "transcription_chars": 325,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": -0.3,
+        "category": "Flag",
+        "flag": "DOUBLE YELLOW",
+        "scope": "Sector",
+        "sector": 9,
+        "message": "DOUBLE YELLOW IN TRACK SECTOR 9"
+      },
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": {
+        "lap_number": 58,
+        "date_start": "2024-12-08T14:29:16.772000+00:00",
+        "lap_duration": 89.592,
+        "sector_durations": [
+          17.509,
+          38.27,
+          33.813
+        ],
+        "i1_speed": 295,
+        "i2_speed": 304,
+        "st_speed": 315,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 31,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 15,
+        "track_temp": 29.3,
+        "air_temp": 25.9,
+        "rainfall": false,
+        "humidity": 60.0,
+        "position": 5,
+        "gap_ahead": 5.936,
+        "gap_to_leader": null,
+        "under_pressure": false,
+        "samples": 1133,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 26.6254,
+        "throttle_variance": 35.5878,
+        "brake_applications": 10,
+        "throttle_reversals": 66,
+        "throttle_mean": 26.9568,
+        "speed_max": 316,
+        "speed_mean": 126.0062,
+        "lap_delta": null,
+        "excluded_reason": "non_green"
+      }
+    },
+    {
+      "clip_id": "2024_Abu_Dhabi_Grand_Prix_GEORUS01_63_20241208_184907",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2024-12-08T14:49:41.258000+00:00",
+      "lap_number": 58,
+      "lap_assignment_confidence": "high",
+      "transcription": "George, we need to find out why the car isn't so happy with that. But lots of work to do, lots to analyze, and I'm sure we're going to get on top. And thank you for sticking with what we wanted to do this weekend with setups and parts. Yeah, just.",
+      "transcription_chars": 247,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": -0.3,
+        "category": "Flag",
+        "flag": "CLEAR",
+        "scope": "Sector",
+        "sector": 9,
+        "message": "CLEAR IN TRACK SECTOR 9"
+      },
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": {
+        "lap_number": 58,
+        "date_start": "2024-12-08T14:29:16.772000+00:00",
+        "lap_duration": 89.592,
+        "sector_durations": [
+          17.509,
+          38.27,
+          33.813
+        ],
+        "i1_speed": 295,
+        "i2_speed": 304,
+        "st_speed": 315,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 31,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 15,
+        "track_temp": 29.3,
+        "air_temp": 25.9,
+        "rainfall": false,
+        "humidity": 60.0,
+        "position": 5,
+        "gap_ahead": 5.936,
+        "gap_to_leader": null,
+        "under_pressure": false,
+        "samples": 1133,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 26.6254,
+        "throttle_variance": 35.5878,
+        "brake_applications": 10,
+        "throttle_reversals": 66,
+        "throttle_mean": 26.9568,
+        "speed_max": 316,
+        "speed_mean": 126.0062,
+        "lap_delta": null,
+        "excluded_reason": "non_green"
+      }
+    }
+  ]
+}

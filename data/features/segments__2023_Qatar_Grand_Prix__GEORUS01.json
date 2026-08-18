@@ -1,0 +1,835 @@
+{
+  "race_id": "2023_Qatar_Grand_Prix",
+  "driver_id": "GEORUS01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 1170.1,
+    "driver": 1856.1
+  },
+  "decision_boundary_hz": 1513.1,
+  "separation_ratio": 2.22,
+  "segments_pooled": 49,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Qatar_Grand_Prix_GEORUS01_63_20231008_171631",
+      "lap_number": null,
+      "transcription": "Don't know why the cockpit food is very hot.",
+      "segments": [
+        {
+          "start": 1.44,
+          "end": 2.173,
+          "hnr": 5.28,
+          "centroid": 1237.9,
+          "channel": "engineer",
+          "duration_s": 0.733
+        },
+        {
+          "start": 2.96,
+          "end": 3.56,
+          "hnr": 5.98,
+          "centroid": 1137.3,
+          "channel": "engineer",
+          "duration_s": 0.6
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.333,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.333,
+        "voiced_s": 1.213,
+        "f0_mean": 134.9761,
+        "f0_std": 5.4865,
+        "f0_range": 16.9858,
+        "voiced_fraction": 0.6408,
+        "rms_mean": 0.1351,
+        "intensity_mean": 73.4869,
+        "intensity_std": 5.9861,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.1875,
+        "shimmer": 6.8037,
+        "hnr": 5.6741,
+        "word_count": 9,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3712,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Qatar_Grand_Prix_GEORUS01_63_20231008_171934",
+      "lap_number": null,
+      "transcription": "Can we just get Bell to check my helmet? I feel like I've got a ventilation coming through.",
+      "segments": [
+        {
+          "start": 1.321,
+          "end": 2.481,
+          "hnr": 7.503,
+          "centroid": 1815.6,
+          "channel": "driver",
+          "duration_s": 1.16
+        },
+        {
+          "start": 5.561,
+          "end": 7.161,
+          "hnr": 1.601,
+          "centroid": 2054.9,
+          "channel": "driver",
+          "duration_s": 1.6
+        }
+      ],
+      "driver_speech_s": 2.76,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.76,
+        "voiced_s": 2.667,
+        "f0_mean": 142.1583,
+        "f0_std": 11.8065,
+        "f0_range": 36.9784,
+        "voiced_fraction": 0.341,
+        "rms_mean": 0.0904,
+        "intensity_mean": 67.9741,
+        "intensity_std": 7.1337,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.023,
+        "shimmer": 9.0637,
+        "hnr": 5.4051,
+        "word_count": 18,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5274,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Qatar_Grand_Prix_GEORUS01_63_20231008_180658",
+      "lap_number": 2,
+      "transcription": "Come on, what the hell, guys? Come on, two races in a row.",
+      "segments": [
+        {
+          "start": 2.897,
+          "end": 7.911,
+          "hnr": 31.451,
+          "centroid": 1055.5,
+          "channel": "engineer",
+          "duration_s": 5.014
+        },
+        {
+          "start": 8.377,
+          "end": 9.604,
+          "hnr": 5.729,
+          "centroid": 1742.1,
+          "channel": "driver",
+          "duration_s": 1.227
+        },
+        {
+          "start": 9.617,
+          "end": 12.657,
+          "hnr": 20.134,
+          "centroid": 1329.2,
+          "channel": "engineer",
+          "duration_s": 3.04
+        }
+      ],
+      "driver_speech_s": 1.227,
+      "engineer_speech_s": 8.054,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.227,
+        "voiced_s": 1.133,
+        "f0_mean": 206.6171,
+        "f0_std": 35.1047,
+        "f0_range": 123.5701,
+        "voiced_fraction": 0.6211,
+        "rms_mean": 0.1324,
+        "intensity_mean": 73.6804,
+        "intensity_std": 6.1336,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0136,
+        "shimmer": 9.2062,
+        "hnr": 5.9136,
+        "word_count": 2,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 8.054,
+        "voiced_s": 7.813,
+        "f0_mean": 190.5256,
+        "f0_std": 70.784,
+        "f0_range": 238.0988,
+        "voiced_fraction": 0.7832,
+        "rms_mean": 0.1384,
+        "intensity_mean": 73.7411,
+        "intensity_std": 7.1884,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 0.7756,
+        "shimmer": 3.8688,
+        "hnr": 41.6228,
+        "word_count": 11,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1748,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Qatar_Grand_Prix_GEORUS01_63_20231008_180933",
+      "lap_number": 3,
+      "transcription": "I'm so sorry guys, I wasn't even looking behind, I was just focused ahead and just came from nowhere.",
+      "segments": [
+        {
+          "start": 3.311,
+          "end": 4.817,
+          "hnr": 4.274,
+          "centroid": 2136.8,
+          "channel": "driver",
+          "duration_s": 1.506
+        },
+        {
+          "start": 5.124,
+          "end": 5.897,
+          "hnr": 3.024,
+          "centroid": 2029.1,
+          "channel": "driver",
+          "duration_s": 0.773
+        },
+        {
+          "start": 6.884,
+          "end": 8.844,
+          "hnr": 5.339,
+          "centroid": 1832.85,
+          "channel": "driver",
+          "duration_s": 1.96
+        },
+        {
+          "start": 9.124,
+          "end": 9.991,
+          "hnr": 3.356,
+          "centroid": 1633.2,
+          "channel": "driver",
+          "duration_s": 0.867
+        },
+        {
+          "start": 10.884,
+          "end": 12.004,
+          "hnr": 2.838,
+          "centroid": 1252.8,
+          "channel": "engineer",
+          "duration_s": 1.12
+        }
+      ],
+      "driver_speech_s": 5.106,
+      "engineer_speech_s": 1.12,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 5.106,
+        "voiced_s": 4.96,
+        "f0_mean": 158.6476,
+        "f0_std": 11.736,
+        "f0_range": 39.6949,
+        "voiced_fraction": 0.5778,
+        "rms_mean": 0.145,
+        "intensity_mean": 73.8189,
+        "intensity_std": 6.9247,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.164,
+        "shimmer": 8.8226,
+        "hnr": 4.3101,
+        "word_count": 16,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2356,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      },
+      "engineer_prosody": {
+        "duration_s": 1.12,
+        "voiced_s": 1.027,
+        "f0_mean": 153.1225,
+        "f0_std": 24.7154,
+        "f0_range": 66.2941,
+        "voiced_fraction": 0.3953,
+        "rms_mean": 0.175,
+        "intensity_mean": 76.2994,
+        "intensity_std": 6.2741,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6103,
+        "shimmer": 6.5516,
+        "hnr": 2.2605,
+        "word_count": 3,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Qatar_Grand_Prix_GEORUS01_63_20231008_181139",
+      "lap_number": 4,
+      "transcription": "I lost the words, honestly. I could just send the replays on my TV screen. I couldn't do anything. I was closely sandwiched. Keep your head down. Keep it in this race. Yeah, I know, I know, I know. Lap one. George, let's race now. Let's do the best out of it.",
+      "segments": [
+        {
+          "start": 2.912,
+          "end": 4.072,
+          "hnr": 34.314,
+          "centroid": 810.2,
+          "channel": "engineer",
+          "duration_s": 1.16
+        },
+        {
+          "start": 4.099,
+          "end": 4.485,
+          "hnr": 5.799,
+          "centroid": 3002.2,
+          "channel": "driver",
+          "duration_s": 0.386
+        },
+        {
+          "start": 5.139,
+          "end": 10.632,
+          "hnr": 2.451,
+          "centroid": 1614.5,
+          "channel": "driver",
+          "duration_s": 5.493
+        },
+        {
+          "start": 11.832,
+          "end": 16.792,
+          "hnr": 4.99,
+          "centroid": 1478.8,
+          "channel": "engineer",
+          "duration_s": 4.96
+        },
+        {
+          "start": 19.992,
+          "end": 22.339,
+          "hnr": 59.252,
+          "centroid": 1393.0,
+          "channel": "engineer",
+          "duration_s": 2.347
+        },
+        {
+          "start": 23.579,
+          "end": 24.419,
+          "hnr": 8.5,
+          "centroid": 604.6,
+          "channel": "engineer",
+          "duration_s": 0.84
+        }
+      ],
+      "driver_speech_s": 5.879,
+      "engineer_speech_s": 9.307,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 5.879,
+        "voiced_s": 5.773,
+        "f0_mean": 119.3478,
+        "f0_std": 33.3411,
+        "f0_range": 85.0047,
+        "voiced_fraction": 0.5353,
+        "rms_mean": 0.0656,
+        "intensity_mean": 67.864,
+        "intensity_std": 4.6875,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5348,
+        "shimmer": 12.371,
+        "hnr": 2.6188,
+        "word_count": 20,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1001,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 9.307,
+        "voiced_s": 9.213,
+        "f0_mean": 137.8936,
+        "f0_std": 41.449,
+        "f0_range": 113.0679,
+        "voiced_fraction": 0.5587,
+        "rms_mean": 0.0924,
+        "intensity_mean": 70.2035,
+        "intensity_std": 5.8072,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.2425,
+        "shimmer": 7.5452,
+        "hnr": 15.6308,
+        "word_count": 32,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5673,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2023_Qatar_Grand_Prix_GEORUS01_63_20231008_181513",
+      "lap_number": 6,
+      "transcription": "Nice job, mate.",
+      "segments": [
+        {
+          "start": 0.964,
+          "end": 2.924,
+          "hnr": -0.047,
+          "centroid": 1560.3,
+          "channel": "driver",
+          "duration_s": 1.96
+        }
+      ],
+      "driver_speech_s": 1.96,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.96,
+        "voiced_s": 1.867,
+        "f0_mean": 81.0155,
+        "f0_std": 6.4925,
+        "f0_range": 19.7127,
+        "voiced_fraction": 0.2941,
+        "rms_mean": 0.1226,
+        "intensity_mean": 73.8027,
+        "intensity_std": 4.26,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 0.7659,
+        "shimmer": 12.2598,
+        "hnr": -0.0389,
+        "word_count": 3,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Qatar_Grand_Prix_GEORUS01_63_20231008_182605",
+      "lap_number": 13,
+      "transcription": "I feel good, I can hear one more.",
+      "segments": [
+        {
+          "start": 0.845,
+          "end": 2.325,
+          "hnr": 2.979,
+          "centroid": 1372.6,
+          "channel": "engineer",
+          "duration_s": 1.48
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.48,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.48,
+        "voiced_s": 1.373,
+        "f0_mean": 196.3052,
+        "f0_std": 9.3888,
+        "f0_range": 27.7212,
+        "voiced_fraction": 0.5652,
+        "rms_mean": 0.1355,
+        "intensity_mean": 75.2026,
+        "intensity_std": 4.1799,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.1468,
+        "shimmer": 11.1631,
+        "hnr": 2.7563,
+        "word_count": 8,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Qatar_Grand_Prix_GEORUS01_63_20231008_183830",
+      "lap_number": 21,
+      "transcription": "He is the first to show it off.",
+      "segments": [
+        {
+          "start": 1.215,
+          "end": 3.255,
+          "hnr": 1.247,
+          "centroid": 1405.8,
+          "channel": "engineer",
+          "duration_s": 2.04
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.04,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.04,
+        "voiced_s": 1.947,
+        "f0_mean": 120.6638,
+        "f0_std": 39.8534,
+        "f0_range": 93.8064,
+        "voiced_fraction": 0.5188,
+        "rms_mean": 0.1224,
+        "intensity_mean": 74.6038,
+        "intensity_std": 3.3656,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5027,
+        "shimmer": 14.183,
+        "hnr": 1.0295,
+        "word_count": 8,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Qatar_Grand_Prix_GEORUS01_63_20231008_185011",
+      "lap_number": 29,
+      "transcription": "So, George, we're currently looking at a possible P4 here. Keep on top of those track limits.",
+      "segments": [
+        {
+          "start": 3.776,
+          "end": 4.149,
+          "hnr": 5.946,
+          "centroid": 1094.7,
+          "channel": "engineer",
+          "duration_s": 0.373
+        },
+        {
+          "start": 6.989,
+          "end": 7.469,
+          "hnr": 14.583,
+          "centroid": 756.0,
+          "channel": "engineer",
+          "duration_s": 0.48
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.853,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 0.853,
+        "voiced_s": 0.747,
+        "f0_mean": 132.1147,
+        "f0_std": 8.6892,
+        "f0_range": 26.5698,
+        "voiced_fraction": 0.6615,
+        "rms_mean": 0.0989,
+        "intensity_mean": 71.0865,
+        "intensity_std": 5.6901,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.1792,
+        "shimmer": 10.4942,
+        "hnr": 9.8492,
+        "word_count": 17,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.769,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Qatar_Grand_Prix_GEORUS01_63_20231008_185859",
+      "lap_number": 35,
+      "transcription": "So you are currently P4, and everyone has one stop to the end of the race.",
+      "segments": [
+        {
+          "start": 1.363,
+          "end": 1.736,
+          "hnr": 6.561,
+          "centroid": 749.4,
+          "channel": "engineer",
+          "duration_s": 0.373
+        },
+        {
+          "start": 3.363,
+          "end": 4.176,
+          "hnr": 5.409,
+          "centroid": 1300.9,
+          "channel": "engineer",
+          "duration_s": 0.813
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.186,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.186,
+        "voiced_s": 1.08,
+        "f0_mean": 102.0064,
+        "f0_std": 9.4444,
+        "f0_range": 24.2999,
+        "voiced_fraction": 0.7582,
+        "rms_mean": 0.1108,
+        "intensity_mean": 72.4348,
+        "intensity_std": 5.205,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2676,
+        "shimmer": 13.3775,
+        "hnr": 5.9513,
+        "word_count": 16,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5784,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Qatar_Grand_Prix_GEORUS01_63_20231008_193432",
+      "lap_number": 57,
+      "transcription": "Get your ice bath ready for you.",
+      "segments": [
+        {
+          "start": 1.084,
+          "end": 2.404,
+          "hnr": 5.641,
+          "centroid": 1097.95,
+          "channel": "engineer",
+          "duration_s": 1.32
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.32,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.32,
+        "voiced_s": 1.173,
+        "f0_mean": 95.1354,
+        "f0_std": 4.9753,
+        "f0_range": 15.469,
+        "voiced_fraction": 0.4706,
+        "rms_mean": 0.1122,
+        "intensity_mean": 70.445,
+        "intensity_std": 7.5979,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5012,
+        "shimmer": 14.7374,
+        "hnr": 5.5917,
+        "word_count": 7,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Qatar_Grand_Prix_GEORUS01_63_20231008_193721",
+      "lap_number": 57,
+      "transcription": "Good job racing back there. Up to P4. A little difficult from the start. Yeah, well done, everybody. So sorry about what happened at the beginning. Takes two to come together and I'll share it. But this weekend, you guys have done a really good job processing work ethic, everything's been brilliant. So let's keep on going. It's a long old season, but we're doing alright.",
+      "segments": [
+        {
+          "start": 2.524,
+          "end": 3.164,
+          "hnr": 7.979,
+          "centroid": 1440.0,
+          "channel": "engineer",
+          "duration_s": 0.64
+        },
+        {
+          "start": 4.511,
+          "end": 5.551,
+          "hnr": -0.265,
+          "centroid": 1019.7,
+          "channel": "engineer",
+          "duration_s": 1.04
+        },
+        {
+          "start": 7.097,
+          "end": 8.817,
+          "hnr": 1.521,
+          "centroid": 1153.6,
+          "channel": "engineer",
+          "duration_s": 1.72
+        },
+        {
+          "start": 11.497,
+          "end": 13.391,
+          "hnr": 2.53,
+          "centroid": 1458.9,
+          "channel": "engineer",
+          "duration_s": 1.894
+        },
+        {
+          "start": 13.804,
+          "end": 15.071,
+          "hnr": 4.058,
+          "centroid": 1257.5,
+          "channel": "engineer",
+          "duration_s": 1.267
+        },
+        {
+          "start": 15.884,
+          "end": 17.817,
+          "hnr": 5.402,
+          "centroid": 1238.4,
+          "channel": "engineer",
+          "duration_s": 1.933
+        },
+        {
+          "start": 19.097,
+          "end": 19.871,
+          "hnr": 1.708,
+          "centroid": 1132.2,
+          "channel": "engineer",
+          "duration_s": 0.774
+        },
+        {
+          "start": 21.071,
+          "end": 22.271,
+          "hnr": 4.117,
+          "centroid": 1624.95,
+          "channel": "driver",
+          "duration_s": 1.2
+        },
+        {
+          "start": 22.284,
+          "end": 22.857,
+          "hnr": 0.345,
+          "centroid": 1453.8,
+          "channel": "engineer",
+          "duration_s": 0.573
+        },
+        {
+          "start": 23.111,
+          "end": 23.604,
+          "hnr": 1.42,
+          "centroid": 1698.8,
+          "channel": "driver",
+          "duration_s": 0.493
+        },
+        {
+          "start": 24.271,
+          "end": 25.711,
+          "hnr": 1.415,
+          "centroid": 1334.6,
+          "channel": "engineer",
+          "duration_s": 1.44
+        },
+        {
+          "start": 26.417,
+          "end": 27.231,
+          "hnr": 5.196,
+          "centroid": 1322.2,
+          "channel": "engineer",
+          "duration_s": 0.814
+        },
+        {
+          "start": 27.297,
+          "end": 27.991,
+          "hnr": 2.163,
+          "centroid": 1566.1,
+          "channel": "driver",
+          "duration_s": 0.694
+        },
+        {
+          "start": 28.044,
+          "end": 28.644,
+          "hnr": null,
+          "centroid": 969.1,
+          "channel": "engineer",
+          "duration_s": 0.6
+        },
+        {
+          "start": 28.671,
+          "end": 29.364,
+          "hnr": 3.334,
+          "centroid": 1928.0,
+          "channel": "driver",
+          "duration_s": 0.693
+        },
+        {
+          "start": 30.551,
+          "end": 30.951,
+          "hnr": 5.457,
+          "centroid": 1053.2,
+          "channel": "engineer",
+          "duration_s": 0.4
+        }
+      ],
+      "driver_speech_s": 3.08,
+      "engineer_speech_s": 13.095,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 3.08,
+        "voiced_s": 2.987,
+        "f0_mean": 160.2201,
+        "f0_std": 9.3751,
+        "f0_range": 30.9195,
+        "voiced_fraction": 0.5638,
+        "rms_mean": 0.0993,
+        "intensity_mean": 72.528,
+        "intensity_std": 4.2087,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.472,
+        "shimmer": 11.2495,
+        "hnr": 2.4725,
+        "word_count": 13,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6286,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      },
+      "engineer_prosody": {
+        "duration_s": 13.095,
+        "voiced_s": 12.92,
+        "f0_mean": 146.3491,
+        "f0_std": 28.4313,
+        "f0_range": 93.6895,
+        "voiced_fraction": 0.4531,
+        "rms_mean": 0.1069,
+        "intensity_mean": 71.797,
+        "intensity_std": 5.5776,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6394,
+        "shimmer": 10.3372,
+        "hnr": 2.9941,
+        "word_count": 53,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5393,
+        "word_count_estimated": true,
+        "segments_spliced": 12
+      }
+    }
+  ]
+}

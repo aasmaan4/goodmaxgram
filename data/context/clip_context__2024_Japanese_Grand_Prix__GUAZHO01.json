@@ -1,0 +1,534 @@
+{
+  "meta": {
+    "race_id": "2024_Japanese_Grand_Prix",
+    "driver_id": "GUAZHO01",
+    "driver_number": 24,
+    "session_key": 9496,
+    "meeting_key": 1232,
+    "gmt_offset": "09:00:00",
+    "location": "Suzuka",
+    "meeting_name": "Japanese Grand Prix",
+    "driver_full_name": "ZHOU Guanyu",
+    "driver_acronym": "ZHO",
+    "team_name": "Kick Sauber",
+    "headshot_url": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/G/GUAZHO01_Guanyu_Zhou/guazho01.png.transform/1col/image.png",
+    "source": "OpenF1 api.openf1.org/v1 (unofficial, not F1-affiliated)",
+    "track_outline": [
+      [
+        -11403,
+        1163
+      ],
+      [
+        -11336,
+        1034
+      ],
+      [
+        -11214,
+        842
+      ],
+      [
+        -11042,
+        625
+      ],
+      [
+        -10861,
+        440
+      ],
+      [
+        -10763,
+        356
+      ],
+      [
+        -10661,
+        277
+      ],
+      [
+        -10483,
+        154
+      ],
+      [
+        -10262,
+        28
+      ],
+      [
+        -10060,
+        -61
+      ],
+      [
+        -9884,
+        -132
+      ],
+      [
+        -9650,
+        -218
+      ],
+      [
+        -9534,
+        -258
+      ],
+      [
+        -9299,
+        -327
+      ],
+      [
+        -9181,
+        -356
+      ],
+      [
+        -8843,
+        -413
+      ],
+      [
+        -8596,
+        -429
+      ],
+      [
+        -8481,
+        -428
+      ],
+      [
+        -8280,
+        -416
+      ],
+      [
+        -7931,
+        -371
+      ],
+      [
+        -7877,
+        -360
+      ],
+      [
+        -7659,
+        -290
+      ],
+      [
+        -7486,
+        -195
+      ],
+      [
+        -7401,
+        -137
+      ],
+      [
+        -7310,
+        -66
+      ],
+      [
+        -7161,
+        66
+      ],
+      [
+        -7077,
+        155
+      ],
+      [
+        -6898,
+        386
+      ],
+      [
+        -6853,
+        451
+      ],
+      [
+        -6757,
+        596
+      ],
+      [
+        -6673,
+        724
+      ],
+      [
+        -6591,
+        853
+      ],
+      [
+        -6526,
+        960
+      ],
+      [
+        -6488,
+        1025
+      ],
+      [
+        -6448,
+        1096
+      ],
+      [
+        -6413,
+        1160
+      ],
+      [
+        -6384,
+        1214
+      ],
+      [
+        -6354,
+        1271
+      ],
+      [
+        -6308,
+        1360
+      ],
+      [
+        -6270,
+        1430
+      ],
+      [
+        -6236,
+        1483
+      ],
+      [
+        -6211,
+        1516
+      ],
+      [
+        -6177,
+        1553
+      ],
+      [
+        -6146,
+        1579
+      ],
+      [
+        -6101,
+        1606
+      ],
+      [
+        -6035,
+        1628
+      ],
+      [
+        2263,
+        -1727
+      ],
+      [
+        2265,
+        -1730
+      ],
+      [
+        2265,
+        -1729
+      ]
+    ]
+  },
+  "clips": [
+    {
+      "clip_id": "2024_Japanese_Grand_Prix_GUAZHO01_24_20240407_060526",
+      "driver_id": "GUAZHO01",
+      "driver_number": 24,
+      "message_timestamp_utc": "2024-04-07T05:06:03.446000+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "Yeah, it was a good start, but I was boxed in with Magnussen, so I couldn't. Sargent got me back. Just keep going.",
+      "transcription_chars": 114,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2024_Japanese_Grand_Prix_GUAZHO01_24_20240407_061011",
+      "driver_id": "GUAZHO01",
+      "driver_number": 24,
+      "message_timestamp_utc": "2024-04-07T05:10:34.186000+00:00",
+      "lap_number": 2,
+      "lap_assignment_confidence": "high",
+      "transcription": "I guess the driver is okay. Yep.",
+      "transcription_chars": 32,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 2265,
+        "y": -1730
+      },
+      "context": {
+        "lap_number": 2,
+        "date_start": "2024-04-07T05:06:57.616000+00:00",
+        "lap_duration": 1699.553,
+        "sector_durations": [
+          null,
+          46.496,
+          39.651
+        ],
+        "i1_speed": 251,
+        "i2_speed": 264,
+        "st_speed": 242,
+        "is_pit_out_lap": true,
+        "pit_duration": null,
+        "compound": "SOFT",
+        "stint_number": 2,
+        "tyre_age": 0,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 9,
+        "track_temp": 39.9,
+        "air_temp": 22.5,
+        "rainfall": false,
+        "humidity": 39.0,
+        "position": 18,
+        "gap_ahead": 1.982,
+        "gap_to_leader": 42.044,
+        "under_pressure": false,
+        "samples": 5697,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 45.9625,
+        "throttle_variance": 43.7301,
+        "brake_applications": 12,
+        "throttle_reversals": 65,
+        "throttle_mean": 25.4153,
+        "speed_max": 27,
+        "speed_mean": 0.2942,
+        "lap_delta": null,
+        "excluded_reason": "out_lap"
+      }
+    },
+    {
+      "clip_id": "2024_Japanese_Grand_Prix_GUAZHO01_24_20240407_061017",
+      "driver_id": "GUAZHO01",
+      "driver_number": 24,
+      "message_timestamp_utc": "2024-04-07T05:10:34.201171+00:00",
+      "lap_number": 2,
+      "lap_assignment_confidence": "high",
+      "transcription": "Yeah, okay, confirm with the driver, Joe.",
+      "transcription_chars": 41,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 2265,
+        "y": -1730
+      },
+      "context": {
+        "lap_number": 2,
+        "date_start": "2024-04-07T05:06:57.616000+00:00",
+        "lap_duration": 1699.553,
+        "sector_durations": [
+          null,
+          46.496,
+          39.651
+        ],
+        "i1_speed": 251,
+        "i2_speed": 264,
+        "st_speed": 242,
+        "is_pit_out_lap": true,
+        "pit_duration": null,
+        "compound": "SOFT",
+        "stint_number": 2,
+        "tyre_age": 0,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 9,
+        "track_temp": 39.9,
+        "air_temp": 22.5,
+        "rainfall": false,
+        "humidity": 39.0,
+        "position": 18,
+        "gap_ahead": 1.982,
+        "gap_to_leader": 42.044,
+        "under_pressure": false,
+        "samples": 5697,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 45.9625,
+        "throttle_variance": 43.7301,
+        "brake_applications": 12,
+        "throttle_reversals": 65,
+        "throttle_mean": 25.4153,
+        "speed_max": 27,
+        "speed_mean": 0.2942,
+        "lap_delta": null,
+        "excluded_reason": "out_lap"
+      }
+    },
+    {
+      "clip_id": "2024_Japanese_Grand_Prix_GUAZHO01_24_20240407_061132",
+      "driver_id": "GUAZHO01",
+      "driver_number": 24,
+      "message_timestamp_utc": "2024-04-07T05:11:44.374000+00:00",
+      "lap_number": 2,
+      "lap_assignment_confidence": "high",
+      "transcription": "Yeah, it was a good start, but it was boxed in with Magnussen, so I couldn't. Sargent got me back. Let's keep going.",
+      "transcription_chars": 116,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": 4.6,
+        "category": "Other",
+        "flag": null,
+        "scope": null,
+        "sector": null,
+        "message": "ORDER FOR RESTART: 1, 11, 4, 55, 14, 81, 44, 16, 63, 27, 77, 22, 31, 10, 18, 20, 2, 24"
+      },
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 2265,
+        "y": -1729
+      },
+      "context": {
+        "lap_number": 2,
+        "date_start": "2024-04-07T05:06:57.616000+00:00",
+        "lap_duration": 1699.553,
+        "sector_durations": [
+          null,
+          46.496,
+          39.651
+        ],
+        "i1_speed": 251,
+        "i2_speed": 264,
+        "st_speed": 242,
+        "is_pit_out_lap": true,
+        "pit_duration": null,
+        "compound": "SOFT",
+        "stint_number": 2,
+        "tyre_age": 0,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 9,
+        "track_temp": 39.9,
+        "air_temp": 22.5,
+        "rainfall": false,
+        "humidity": 39.0,
+        "position": 18,
+        "gap_ahead": 1.982,
+        "gap_to_leader": 42.044,
+        "under_pressure": false,
+        "samples": 5697,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 45.9625,
+        "throttle_variance": 43.7301,
+        "brake_applications": 12,
+        "throttle_reversals": 65,
+        "throttle_mean": 25.4153,
+        "speed_max": 27,
+        "speed_mean": 0.2942,
+        "lap_delta": null,
+        "excluded_reason": "out_lap"
+      }
+    },
+    {
+      "clip_id": "2024_Japanese_Grand_Prix_GUAZHO01_24_20240407_062424",
+      "driver_id": "GUAZHO01",
+      "driver_number": 24,
+      "message_timestamp_utc": "2024-04-07T05:28:37.413000+00:00",
+      "lap_number": 2,
+      "lap_assignment_confidence": "high",
+      "transcription": "It's going to be a standing restart.",
+      "transcription_chars": 36,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 2263,
+        "y": -1727
+      },
+      "context": {
+        "lap_number": 2,
+        "date_start": "2024-04-07T05:06:57.616000+00:00",
+        "lap_duration": 1699.553,
+        "sector_durations": [
+          null,
+          46.496,
+          39.651
+        ],
+        "i1_speed": 251,
+        "i2_speed": 264,
+        "st_speed": 242,
+        "is_pit_out_lap": true,
+        "pit_duration": null,
+        "compound": "SOFT",
+        "stint_number": 2,
+        "tyre_age": 0,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 9,
+        "track_temp": 39.9,
+        "air_temp": 22.5,
+        "rainfall": false,
+        "humidity": 39.0,
+        "position": 18,
+        "gap_ahead": 1.982,
+        "gap_to_leader": 42.044,
+        "under_pressure": false,
+        "samples": 5697,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 45.9625,
+        "throttle_variance": 43.7301,
+        "brake_applications": 12,
+        "throttle_reversals": 65,
+        "throttle_mean": 25.4153,
+        "speed_max": 27,
+        "speed_mean": 0.2942,
+        "lap_delta": null,
+        "excluded_reason": "out_lap"
+      }
+    },
+    {
+      "clip_id": "2024_Japanese_Grand_Prix_GUAZHO01_24_20240407_064316",
+      "driver_id": "GUAZHO01",
+      "driver_number": 24,
+      "message_timestamp_utc": "2024-04-07T05:43:24.890000+00:00",
+      "lap_number": 7,
+      "lap_assignment_confidence": "high",
+      "transcription": "I'm getting stuck out.",
+      "transcription_chars": 22,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": {
+        "seconds_after_radio": 42.7,
+        "direction": "lost",
+        "other_driver_number": 2,
+        "position": 15
+      },
+      "track_position": {
+        "x": -8280,
+        "y": -416
+      },
+      "context": {
+        "lap_number": 7,
+        "date_start": "2024-04-07T05:42:26.288000+00:00",
+        "lap_duration": 102.874,
+        "sector_durations": [
+          36.61,
+          44.661,
+          21.603
+        ],
+        "i1_speed": 268,
+        "i2_speed": 299,
+        "st_speed": 301,
+        "is_pit_out_lap": false,
+        "pit_duration": 23.9,
+        "compound": "SOFT",
+        "stint_number": 2,
+        "tyre_age": 5,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 1,
+        "track_temp": 38.7,
+        "air_temp": 22.3,
+        "rainfall": false,
+        "humidity": 40.0,
+        "position": 15,
+        "gap_ahead": 0.526,
+        "gap_to_leader": 19.224,
+        "under_pressure": true,
+        "samples": 392,
+        "drs_open_fraction": 0.0638,
+        "drs_eligible": true,
+        "brake_variance": 40.8538,
+        "throttle_variance": 42.7427,
+        "brake_applications": 12,
+        "throttle_reversals": 35,
+        "throttle_mean": 59.3316,
+        "speed_max": 321,
+        "speed_mean": 202.5612,
+        "lap_delta": null,
+        "excluded_reason": "pit"
+      }
+    }
+  ]
+}

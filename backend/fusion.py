@@ -100,6 +100,12 @@ MIN_BASELINE_N = 8
 AROUSAL_THRESHOLD = 0.5
 CONFIDENCE_FLOOR = 0.35
 
+# Above this much voiced driver speech, duration stops being a reason to doubt a reading.
+# Below it, confidence tapers (see compute_confidence). This is the old hard veto in
+# scripts/07_extract_features.py, converted from a refusal into a penalty; the refusal
+# itself now sits at MIN_VOICED_S, low enough to admit a one-word radio call.
+AMPLE_SPEECH_S = 1.5
+
 # MAD -> sigma for a normal distribution. Makes a robust z comparable to an ordinary one.
 MAD_TO_SIGMA = 1.4826
 
@@ -247,6 +253,7 @@ def compute_confidence(
     insufficient_speech: bool,
     hnr_z: float | None = None,
     speaker_probability: float = 1.0,
+    voiced_s: float | None = None,
 ) -> float:
     """Agreement between the independent channels, penalised by known weaknesses.
 
@@ -286,6 +293,14 @@ def compute_confidence(
         
     # Penalize confidence gracefully if the speaker is likely not the driver
     confidence *= speaker_probability
+
+    # A short call is readable but thinner evidence, so it is read with less confidence
+    # rather than refused. Below MIN_VOICED_S the clip never reaches here at all —
+    # `insufficient_speech` still returns 0.0 above. This taper covers the range that used
+    # to be vetoed wholesale: linear from AMPLE_SPEECH_S down, floored so that a clip which
+    # every other channel agrees on is not driven to zero by duration alone.
+    if voiced_s is not None and voiced_s < AMPLE_SPEECH_S:
+        confidence *= max(0.5, voiced_s / AMPLE_SPEECH_S)
 
     return round(max(0.0, min(1.0, confidence)), 3)
 
@@ -505,6 +520,7 @@ def fuse(
         insufficient_speech=flags.get("insufficient_speech", False),
         hnr_z=feature_z.get("hnr"),
         speaker_probability=flags.get("speaker_probability", 1.0),
+        voiced_s=flags.get("voiced_s"),
     )
 
     insufficient = flags.get("insufficient_speech", False)

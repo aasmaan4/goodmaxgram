@@ -1,0 +1,923 @@
+{
+  "race_id": "2024_Austrian_Grand_Prix",
+  "driver_id": "LEWHAM01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 1226.0,
+    "driver": 2078.7
+  },
+  "decision_boundary_hz": 1652.4,
+  "separation_ratio": 3.054,
+  "segments_pooled": 43,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2024_Austrian_Grand_Prix_LEWHAM01_44_20240630_145626",
+      "lap_number": null,
+      "transcription": "I forgot to mention Seabouts last race, so let's chat about it later.",
+      "segments": [
+        {
+          "start": 1.603,
+          "end": 3.149,
+          "hnr": 5.309,
+          "centroid": 2131.45,
+          "channel": "driver",
+          "duration_s": 1.546
+        },
+        {
+          "start": 3.163,
+          "end": 5.429,
+          "hnr": 2.155,
+          "centroid": 1091.6,
+          "channel": "engineer",
+          "duration_s": 2.266
+        }
+      ],
+      "driver_speech_s": 1.546,
+      "engineer_speech_s": 2.266,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.546,
+        "voiced_s": 1.44,
+        "f0_mean": 112.3361,
+        "f0_std": 6.2287,
+        "f0_range": 19.9739,
+        "voiced_fraction": 0.2917,
+        "rms_mean": 0.1068,
+        "intensity_mean": 72.0618,
+        "intensity_std": 5.6798,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0082,
+        "shimmer": 12.5166,
+        "hnr": 4.8484,
+        "word_count": 5,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 2.266,
+        "voiced_s": 1.933,
+        "f0_mean": 95.7867,
+        "f0_std": 12.4748,
+        "f0_range": 36.4269,
+        "voiced_fraction": 0.2584,
+        "rms_mean": 0.0689,
+        "intensity_mean": 65.8461,
+        "intensity_std": 6.8115,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 4.2072,
+        "shimmer": 19.2473,
+        "hnr": 3.848,
+        "word_count": 8,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Austrian_Grand_Prix_LEWHAM01_44_20240630_151308",
+      "lap_number": 9,
+      "transcription": "Okay, looks we're under investigation for turn one, so we need to let science pass. He's 0.9 behind.",
+      "segments": [
+        {
+          "start": 1.535,
+          "end": 2.081,
+          "hnr": 5.093,
+          "centroid": 906.5,
+          "channel": "engineer",
+          "duration_s": 0.546
+        },
+        {
+          "start": 2.108,
+          "end": 2.628,
+          "hnr": 2.138,
+          "centroid": 1948.5,
+          "channel": "driver",
+          "duration_s": 0.52
+        },
+        {
+          "start": 3.641,
+          "end": 4.055,
+          "hnr": 4.399,
+          "centroid": 1739.1,
+          "channel": "driver",
+          "duration_s": 0.414
+        },
+        {
+          "start": 4.615,
+          "end": 5.095,
+          "hnr": 5.832,
+          "centroid": 1991.6,
+          "channel": "driver",
+          "duration_s": 0.48
+        },
+        {
+          "start": 5.841,
+          "end": 6.348,
+          "hnr": 6.288,
+          "centroid": 819.1,
+          "channel": "engineer",
+          "duration_s": 0.507
+        }
+      ],
+      "driver_speech_s": 1.414,
+      "engineer_speech_s": 1.053,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.414,
+        "voiced_s": 1.32,
+        "f0_mean": 122.9085,
+        "f0_std": 27.8817,
+        "f0_range": 48.8875,
+        "voiced_fraction": 0.4091,
+        "rms_mean": 0.0815,
+        "intensity_mean": 69.575,
+        "intensity_std": 5.5787,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9504,
+        "shimmer": 13.3514,
+        "hnr": 4.0823,
+        "word_count": 10,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5266,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": {
+        "duration_s": 1.053,
+        "voiced_s": 0.947,
+        "f0_mean": 125.8789,
+        "f0_std": 19.7979,
+        "f0_range": 43.8206,
+        "voiced_fraction": 0.716,
+        "rms_mean": 0.1067,
+        "intensity_mean": 72.7336,
+        "intensity_std": 5.1414,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.5057,
+        "shimmer": 13.1249,
+        "hnr": 5.7127,
+        "word_count": 8,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7812,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Austrian_Grand_Prix_LEWHAM01_44_20240630_151521",
+      "lap_number": 11,
+      "transcription": "Yeah, the rivers are raining a little bit.",
+      "segments": [
+        {
+          "start": 0.587,
+          "end": 3.72,
+          "hnr": 1.288,
+          "centroid": 1146.1,
+          "channel": "engineer",
+          "duration_s": 3.133
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.133,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.133,
+        "voiced_s": 3.027,
+        "f0_mean": 161.4584,
+        "f0_std": 13.7856,
+        "f0_range": 47.4295,
+        "voiced_fraction": 0.2915,
+        "rms_mean": 0.1433,
+        "intensity_mean": 73.792,
+        "intensity_std": 5.4761,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1165,
+        "shimmer": 12.1544,
+        "hnr": 1.2033,
+        "word_count": 8,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Austrian_Grand_Prix_LEWHAM01_44_20240630_152601",
+      "lap_number": 20,
+      "transcription": "Looks like science might be dropping. So am I.",
+      "segments": [
+        {
+          "start": 1.177,
+          "end": 2.151,
+          "hnr": 1.314,
+          "centroid": 2031.9,
+          "channel": "driver",
+          "duration_s": 0.974
+        },
+        {
+          "start": 2.177,
+          "end": 2.564,
+          "hnr": 2.564,
+          "centroid": 949.1,
+          "channel": "engineer",
+          "duration_s": 0.387
+        },
+        {
+          "start": 3.991,
+          "end": 5.497,
+          "hnr": 2.608,
+          "centroid": 1283.4,
+          "channel": "engineer",
+          "duration_s": 1.506
+        }
+      ],
+      "driver_speech_s": 0.974,
+      "engineer_speech_s": 1.893,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 0.974,
+        "voiced_s": 0.88,
+        "f0_mean": 134.4597,
+        "f0_std": 41.1137,
+        "f0_range": 115.3862,
+        "voiced_fraction": 0.1757,
+        "rms_mean": 0.0698,
+        "intensity_mean": 68.4784,
+        "intensity_std": 5.2653,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3885,
+        "shimmer": 11.9941,
+        "hnr": 1.3596,
+        "word_count": 3,
+        "insufficient_speech": true,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 1.893,
+        "voiced_s": 1.787,
+        "f0_mean": 166.9949,
+        "f0_std": 50.2341,
+        "f0_range": 184.172,
+        "voiced_fraction": 0.2905,
+        "rms_mean": 0.1072,
+        "intensity_mean": 71.1349,
+        "intensity_std": 5.6935,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2247,
+        "shimmer": 6.2497,
+        "hnr": 2.7282,
+        "word_count": 6,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4298,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Austrian_Grand_Prix_LEWHAM01_44_20240630_152903",
+      "lap_number": 22,
+      "transcription": "Had a big snap on the way in.",
+      "segments": [
+        {
+          "start": 0.695,
+          "end": 4.975,
+          "hnr": 1.485,
+          "centroid": 1163.8,
+          "channel": "engineer",
+          "duration_s": 4.28
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 4.28,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 4.28,
+        "voiced_s": 4.187,
+        "f0_mean": 152.4513,
+        "f0_std": 19.2797,
+        "f0_range": 80.609,
+        "voiced_fraction": 0.2389,
+        "rms_mean": 0.0951,
+        "intensity_mean": 70.1666,
+        "intensity_std": 5.5047,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.7373,
+        "shimmer": 13.2738,
+        "hnr": 1.4279,
+        "word_count": 8,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Austrian_Grand_Prix_LEWHAM01_44_20240630_153322",
+      "lap_number": 26,
+      "transcription": "So we do have a five second time penalty, but we'll just get our head down and get on with it. Yeah, sorry guys. No problem, Luz.",
+      "segments": [
+        {
+          "start": 2.895,
+          "end": 3.801,
+          "hnr": 3.391,
+          "centroid": 1297.1,
+          "channel": "engineer",
+          "duration_s": 0.906
+        },
+        {
+          "start": 3.841,
+          "end": 4.335,
+          "hnr": 0.572,
+          "centroid": 2188.8,
+          "channel": "driver",
+          "duration_s": 0.494
+        },
+        {
+          "start": 4.948,
+          "end": 5.468,
+          "hnr": 4.479,
+          "centroid": 1456.5,
+          "channel": "engineer",
+          "duration_s": 0.52
+        },
+        {
+          "start": 6.001,
+          "end": 7.228,
+          "hnr": 2.802,
+          "centroid": 1309.4,
+          "channel": "engineer",
+          "duration_s": 1.227
+        },
+        {
+          "start": 7.748,
+          "end": 9.895,
+          "hnr": 2.518,
+          "centroid": 1039.6,
+          "channel": "engineer",
+          "duration_s": 2.147
+        }
+      ],
+      "driver_speech_s": 0.494,
+      "engineer_speech_s": 4.8,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 4.8,
+        "voiced_s": 4.707,
+        "f0_mean": 112.7688,
+        "f0_std": 22.8475,
+        "f0_range": 52.397,
+        "voiced_fraction": 0.4199,
+        "rms_mean": 0.1075,
+        "intensity_mean": 71.2316,
+        "intensity_std": 5.7442,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8294,
+        "shimmer": 14.8666,
+        "hnr": 2.8673,
+        "word_count": 24,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3143,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2024_Austrian_Grand_Prix_LEWHAM01_44_20240630_153437",
+      "lap_number": 27,
+      "transcription": "Louis, there's everything to play here, everything to play.",
+      "segments": [
+        {
+          "start": 4.64,
+          "end": 5.213,
+          "hnr": 8.76,
+          "centroid": 629.1,
+          "channel": "engineer",
+          "duration_s": 0.573
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.573,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Austrian_Grand_Prix_LEWHAM01_44_20240630_154157",
+      "lap_number": 33,
+      "transcription": "And yeah, Lewis may have picked up a bit of floor damage. We're just looking into it.",
+      "segments": [
+        {
+          "start": 0.459,
+          "end": 3.365,
+          "hnr": 5.587,
+          "centroid": 1330.3,
+          "channel": "engineer",
+          "duration_s": 2.906
+        },
+        {
+          "start": 4.152,
+          "end": 4.952,
+          "hnr": 6.344,
+          "centroid": 1482.2,
+          "channel": "engineer",
+          "duration_s": 0.8
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.706,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.706,
+        "voiced_s": 3.533,
+        "f0_mean": 119.3626,
+        "f0_std": 32.2215,
+        "f0_range": 75.3637,
+        "voiced_fraction": 0.4573,
+        "rms_mean": 0.0968,
+        "intensity_mean": 70.0213,
+        "intensity_std": 6.8106,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2012,
+        "shimmer": 12.6478,
+        "hnr": 5.7281,
+        "word_count": 17,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1752,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Austrian_Grand_Prix_LEWHAM01_44_20240630_154344",
+      "lap_number": 35,
+      "transcription": "So that floor damage looks like it picked up at turn 8, so right hand side.",
+      "segments": [
+        {
+          "start": 0.685,
+          "end": 2.245,
+          "hnr": 2.269,
+          "centroid": 1522.6,
+          "channel": "engineer",
+          "duration_s": 1.56
+        },
+        {
+          "start": 3.472,
+          "end": 4.499,
+          "hnr": 5.811,
+          "centroid": 2042.2,
+          "channel": "driver",
+          "duration_s": 1.027
+        }
+      ],
+      "driver_speech_s": 1.027,
+      "engineer_speech_s": 1.56,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.027,
+        "voiced_s": 0.933,
+        "f0_mean": 110.6532,
+        "f0_std": 14.4484,
+        "f0_range": 45.5511,
+        "voiced_fraction": 0.3671,
+        "rms_mean": 0.0542,
+        "intensity_mean": 65.6706,
+        "intensity_std": 5.6872,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8508,
+        "shimmer": 12.4001,
+        "hnr": 4.337,
+        "word_count": 6,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 1.56,
+        "voiced_s": 1.453,
+        "f0_mean": 111.976,
+        "f0_std": 7.1847,
+        "f0_range": 24.5693,
+        "voiced_fraction": 0.2231,
+        "rms_mean": 0.075,
+        "intensity_mean": 67.6836,
+        "intensity_std": 6.1924,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.2425,
+        "shimmer": 13.6172,
+        "hnr": 2.6553,
+        "word_count": 10,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Austrian_Grand_Prix_LEWHAM01_44_20240630_154408",
+      "lap_number": 35,
+      "transcription": "So that full damage looks like it picked up at turn 8, so right hand side.",
+      "segments": [
+        {
+          "start": 1.365,
+          "end": 2.472,
+          "hnr": 3.403,
+          "centroid": 1545.6,
+          "channel": "engineer",
+          "duration_s": 1.107
+        },
+        {
+          "start": 4.139,
+          "end": 5.112,
+          "hnr": 5.952,
+          "centroid": 1991.0,
+          "channel": "driver",
+          "duration_s": 0.973
+        }
+      ],
+      "driver_speech_s": 0.973,
+      "engineer_speech_s": 1.107,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 0.973,
+        "voiced_s": 0.867,
+        "f0_mean": 110.184,
+        "f0_std": 13.9605,
+        "f0_range": 44.3904,
+        "voiced_fraction": 0.3919,
+        "rms_mean": 0.0552,
+        "intensity_mean": 66.0482,
+        "intensity_std": 5.6674,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8097,
+        "shimmer": 11.2747,
+        "hnr": 4.576,
+        "word_count": 7,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 1.107,
+        "voiced_s": 1.013,
+        "f0_mean": 112.1625,
+        "f0_std": 7.5679,
+        "f0_range": 27.3319,
+        "voiced_fraction": 0.3176,
+        "rms_mean": 0.0821,
+        "intensity_mean": 69.2214,
+        "intensity_std": 5.6908,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.1217,
+        "shimmer": 14.7144,
+        "hnr": 3.2478,
+        "word_count": 9,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Austrian_Grand_Prix_LEWHAM01_44_20240630_154824",
+      "lap_number": 39,
+      "transcription": "Let's see if I can just do this setup.",
+      "segments": [
+        {
+          "start": 0.525,
+          "end": 2.059,
+          "hnr": 1.529,
+          "centroid": 1357.6,
+          "channel": "engineer",
+          "duration_s": 1.534
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.534,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.534,
+        "voiced_s": 1.44,
+        "f0_mean": 149.8923,
+        "f0_std": 17.1894,
+        "f0_range": 42.1826,
+        "voiced_fraction": 0.3697,
+        "rms_mean": 0.2592,
+        "intensity_mean": 80.5256,
+        "intensity_std": 4.4322,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3979,
+        "shimmer": 9.1462,
+        "hnr": 1.5675,
+        "word_count": 9,
+        "insufficient_speech": true,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Austrian_Grand_Prix_LEWHAM01_44_20240630_155836",
+      "lap_number": 47,
+      "transcription": "Yeah, I got no tires left.",
+      "segments": [
+        {
+          "start": 0.272,
+          "end": 2.552,
+          "hnr": 4.255,
+          "centroid": 1095.7,
+          "channel": "engineer",
+          "duration_s": 2.28
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.28,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.28,
+        "voiced_s": 2.187,
+        "f0_mean": 113.2919,
+        "f0_std": 25.4584,
+        "f0_range": 66.144,
+        "voiced_fraction": 0.6536,
+        "rms_mean": 0.1017,
+        "intensity_mean": 70.0115,
+        "intensity_std": 5.8988,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.2048,
+        "shimmer": 14.21,
+        "hnr": 3.9823,
+        "word_count": 6,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Austrian_Grand_Prix_LEWHAM01_44_20240630_160412",
+      "lap_number": 52,
+      "transcription": "Keep going, this place.",
+      "segments": [
+        {
+          "start": 0.444,
+          "end": 2.351,
+          "hnr": 0.579,
+          "centroid": 1223.7,
+          "channel": "engineer",
+          "duration_s": 1.907
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.907,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.907,
+        "voiced_s": 1.813,
+        "f0_mean": 162.8163,
+        "f0_std": 14.6757,
+        "f0_range": 46.3793,
+        "voiced_fraction": 0.349,
+        "rms_mean": 0.1975,
+        "intensity_mean": 77.125,
+        "intensity_std": 5.5529,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.576,
+        "shimmer": 10.3931,
+        "hnr": 0.627,
+        "word_count": 4,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Austrian_Grand_Prix_LEWHAM01_44_20240630_161154",
+      "lap_number": 58,
+      "transcription": "I've got no room anyway.",
+      "segments": [
+        {
+          "start": 0.364,
+          "end": 3.711,
+          "hnr": -0.069,
+          "centroid": 1447.1,
+          "channel": "engineer",
+          "duration_s": 3.347
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.347,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.347,
+        "voiced_s": 3.253,
+        "f0_mean": 125.0515,
+        "f0_std": 17.5252,
+        "f0_range": 51.0851,
+        "voiced_fraction": 0.2727,
+        "rms_mean": 0.1454,
+        "intensity_mean": 74.314,
+        "intensity_std": 5.1829,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3363,
+        "shimmer": 13.0541,
+        "hnr": -0.0411,
+        "word_count": 5,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Austrian_Grand_Prix_LEWHAM01_44_20240630_163156",
+      "lap_number": 71,
+      "transcription": "Real tough race there, mate, with that damage, but yeah, made it through whilst the others were playing bumper cars. So, yeah, George managed to win that one. Congratulations to the team, mate. Congratulations to everyone. Yeah, good team result, this, mate. Decent points for us as well, so that's a good job.",
+      "segments": [
+        {
+          "start": 1.748,
+          "end": 2.801,
+          "hnr": 5.815,
+          "centroid": 1223.4,
+          "channel": "engineer",
+          "duration_s": 1.053
+        },
+        {
+          "start": 4.428,
+          "end": 4.948,
+          "hnr": 6.449,
+          "centroid": 1441.2,
+          "channel": "engineer",
+          "duration_s": 0.52
+        },
+        {
+          "start": 5.668,
+          "end": 6.188,
+          "hnr": 6.348,
+          "centroid": 1574.7,
+          "channel": "engineer",
+          "duration_s": 0.52
+        },
+        {
+          "start": 6.668,
+          "end": 7.055,
+          "hnr": 7.856,
+          "centroid": 2424.6,
+          "channel": "driver",
+          "duration_s": 0.387
+        },
+        {
+          "start": 7.988,
+          "end": 8.441,
+          "hnr": 4.212,
+          "centroid": 1716.3,
+          "channel": "driver",
+          "duration_s": 0.453
+        },
+        {
+          "start": 8.561,
+          "end": 9.721,
+          "hnr": 4.955,
+          "centroid": 1105.6,
+          "channel": "engineer",
+          "duration_s": 1.16
+        },
+        {
+          "start": 10.228,
+          "end": 11.441,
+          "hnr": 5.871,
+          "centroid": 1059.7,
+          "channel": "engineer",
+          "duration_s": 1.213
+        },
+        {
+          "start": 12.748,
+          "end": 13.815,
+          "hnr": 5.193,
+          "centroid": 1036.8,
+          "channel": "engineer",
+          "duration_s": 1.067
+        },
+        {
+          "start": 15.241,
+          "end": 16.121,
+          "hnr": 3.586,
+          "centroid": 1299.4,
+          "channel": "engineer",
+          "duration_s": 0.88
+        },
+        {
+          "start": 17.348,
+          "end": 18.348,
+          "hnr": 3.003,
+          "centroid": 2343.2,
+          "channel": "driver",
+          "duration_s": 1.0
+        }
+      ],
+      "driver_speech_s": 1.84,
+      "engineer_speech_s": 6.413,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.84,
+        "voiced_s": 1.72,
+        "f0_mean": 113.1993,
+        "f0_std": 16.5936,
+        "f0_range": 54.4441,
+        "voiced_fraction": 0.3542,
+        "rms_mean": 0.0981,
+        "intensity_mean": 71.1866,
+        "intensity_std": 5.4614,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6622,
+        "shimmer": 7.3869,
+        "hnr": 3.936,
+        "word_count": 12,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.8425,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": {
+        "duration_s": 6.413,
+        "voiced_s": 6.213,
+        "f0_mean": 138.3793,
+        "f0_std": 29.7396,
+        "f0_range": 56.4181,
+        "voiced_fraction": 0.5902,
+        "rms_mean": 0.1336,
+        "intensity_mean": 73.1864,
+        "intensity_std": 5.9133,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2735,
+        "shimmer": 13.2914,
+        "hnr": 5.3248,
+        "word_count": 41,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5538,
+        "word_count_estimated": true,
+        "segments_spliced": 7
+      }
+    }
+  ]
+}

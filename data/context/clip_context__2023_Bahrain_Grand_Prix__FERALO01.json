@@ -1,0 +1,1794 @@
+{
+  "meta": {
+    "race_id": "2023_Bahrain_Grand_Prix",
+    "driver_id": "FERALO01",
+    "driver_number": 14,
+    "session_key": 7953,
+    "meeting_key": 1141,
+    "gmt_offset": "03:00:00",
+    "location": "Sakhir",
+    "meeting_name": "Bahrain Grand Prix",
+    "driver_full_name": "Fernando ALONSO",
+    "driver_acronym": "ALO",
+    "team_name": "Aston Martin",
+    "headshot_url": "https://www.formula1.com/content/dam/fom-website/drivers/F/FERALO01_Fernando_Alonso/feralo01.png.transform/1col/image.png",
+    "source": "OpenF1 api.openf1.org/v1 (unofficial, not F1-affiliated)",
+    "track_outline": [
+      [
+        -425,
+        -3175
+      ],
+      [
+        -385,
+        -3240
+      ],
+      [
+        -351,
+        1907
+      ],
+      [
+        -345,
+        2052
+      ],
+      [
+        -338,
+        2230
+      ],
+      [
+        -336,
+        -3307
+      ],
+      [
+        -332,
+        2392
+      ],
+      [
+        -322,
+        2621
+      ],
+      [
+        -315,
+        2768
+      ],
+      [
+        -303,
+        3015
+      ],
+      [
+        -294,
+        3204
+      ],
+      [
+        -283,
+        3485
+      ],
+      [
+        -275,
+        3667
+      ],
+      [
+        -274,
+        -3380
+      ],
+      [
+        -266,
+        3917
+      ],
+      [
+        -258,
+        4151
+      ],
+      [
+        -250,
+        4352
+      ],
+      [
+        -240,
+        4654
+      ],
+      [
+        -229,
+        4956
+      ],
+      [
+        -224,
+        5125
+      ],
+      [
+        -216,
+        5348
+      ],
+      [
+        -209,
+        5552
+      ],
+      [
+        -204,
+        5721
+      ],
+      [
+        -196,
+        5958
+      ],
+      [
+        -190,
+        6161
+      ],
+      [
+        -181,
+        6471
+      ],
+      [
+        -175,
+        6743
+      ],
+      [
+        -174,
+        -3458
+      ],
+      [
+        -168,
+        6980
+      ],
+      [
+        -164,
+        7115
+      ],
+      [
+        -158,
+        7293
+      ],
+      [
+        -153,
+        7451
+      ],
+      [
+        -143,
+        7678
+      ],
+      [
+        -131,
+        7892
+      ],
+      [
+        -120,
+        8019
+      ],
+      [
+        -108,
+        -3485
+      ],
+      [
+        -107,
+        8097
+      ],
+      [
+        -66,
+        8218
+      ],
+      [
+        -27,
+        8274
+      ],
+      [
+        -15,
+        -3499
+      ],
+      [
+        7,
+        8306
+      ],
+      [
+        65,
+        8338
+      ],
+      [
+        131,
+        8346
+      ],
+      [
+        144,
+        -3488
+      ],
+      [
+        180,
+        8335
+      ],
+      [
+        210,
+        8322
+      ],
+      [
+        235,
+        8308
+      ],
+      [
+        265,
+        8288
+      ],
+      [
+        291,
+        -3450
+      ],
+      [
+        303,
+        8257
+      ],
+      [
+        323,
+        8240
+      ],
+      [
+        354,
+        8210
+      ],
+      [
+        390,
+        -3410
+      ],
+      [
+        413,
+        8150
+      ],
+      [
+        519,
+        -3345
+      ],
+      [
+        653,
+        -3271
+      ],
+      [
+        756,
+        -3213
+      ],
+      [
+        929,
+        -3115
+      ],
+      [
+        1106,
+        -3014
+      ],
+      [
+        1245,
+        -2935
+      ],
+      [
+        1457,
+        -2813
+      ],
+      [
+        1517,
+        265
+      ],
+      [
+        1518,
+        116
+      ],
+      [
+        1520,
+        380
+      ],
+      [
+        1528,
+        543
+      ],
+      [
+        1530,
+        -36
+      ],
+      [
+        1536,
+        697
+      ],
+      [
+        1543,
+        822
+      ],
+      [
+        1555,
+        1042
+      ],
+      [
+        1557,
+        -183
+      ],
+      [
+        1560,
+        1136
+      ],
+      [
+        1571,
+        -237
+      ],
+      [
+        1571,
+        1355
+      ],
+      [
+        1583,
+        1588
+      ],
+      [
+        1589,
+        1713
+      ],
+      [
+        1596,
+        1868
+      ],
+      [
+        1604,
+        2022
+      ],
+      [
+        1610,
+        2144
+      ],
+      [
+        1613,
+        -2724
+      ],
+      [
+        1625,
+        2464
+      ],
+      [
+        1629,
+        -382
+      ],
+      [
+        1634,
+        2660
+      ],
+      [
+        1645,
+        2899
+      ],
+      [
+        1651,
+        3047
+      ],
+      [
+        1660,
+        3252
+      ],
+      [
+        1665,
+        3368
+      ],
+      [
+        1675,
+        -449
+      ],
+      [
+        1681,
+        3682
+      ],
+      [
+        1688,
+        3818
+      ],
+      [
+        1695,
+        3967
+      ],
+      [
+        1702,
+        4127
+      ],
+      [
+        1708,
+        4267
+      ],
+      [
+        1718,
+        4465
+      ],
+      [
+        1727,
+        -501
+      ],
+      [
+        1729,
+        4675
+      ],
+      [
+        1736,
+        4792
+      ],
+      [
+        1741,
+        4884
+      ],
+      [
+        1748,
+        5010
+      ],
+      [
+        1756,
+        5146
+      ],
+      [
+        1762,
+        5241
+      ],
+      [
+        1769,
+        5354
+      ],
+      [
+        1774,
+        5419
+      ],
+      [
+        1784,
+        5566
+      ],
+      [
+        1794,
+        5683
+      ],
+      [
+        1796,
+        -549
+      ],
+      [
+        1804,
+        5795
+      ],
+      [
+        1840,
+        -2596
+      ],
+      [
+        1886,
+        -595
+      ],
+      [
+        1904,
+        -603
+      ],
+      [
+        1939,
+        -2540
+      ],
+      [
+        1954,
+        -622
+      ],
+      [
+        1986,
+        -633
+      ],
+      [
+        2023,
+        -644
+      ],
+      [
+        2069,
+        -656
+      ],
+      [
+        2098,
+        6614
+      ],
+      [
+        2125,
+        6614
+      ],
+      [
+        2138,
+        -667
+      ],
+      [
+        2142,
+        -667
+      ],
+      [
+        2178,
+        -2406
+      ],
+      [
+        2194,
+        6601
+      ],
+      [
+        2201,
+        -670
+      ],
+      [
+        2219,
+        -671
+      ],
+      [
+        2277,
+        -667
+      ],
+      [
+        2290,
+        2888
+      ],
+      [
+        2290,
+        2953
+      ],
+      [
+        2293,
+        3011
+      ],
+      [
+        2294,
+        2826
+      ],
+      [
+        2303,
+        3111
+      ],
+      [
+        2304,
+        2764
+      ],
+      [
+        2310,
+        6546
+      ],
+      [
+        2311,
+        -664
+      ],
+      [
+        2318,
+        3223
+      ],
+      [
+        2320,
+        6539
+      ],
+      [
+        2321,
+        2699
+      ],
+      [
+        2332,
+        3306
+      ],
+      [
+        2348,
+        2632
+      ],
+      [
+        2348,
+        3386
+      ],
+      [
+        2356,
+        -657
+      ],
+      [
+        2371,
+        3499
+      ],
+      [
+        2376,
+        2577
+      ],
+      [
+        2377,
+        6495
+      ],
+      [
+        2387,
+        3572
+      ],
+      [
+        2404,
+        2534
+      ],
+      [
+        2424,
+        3738
+      ],
+      [
+        2431,
+        -2265
+      ],
+      [
+        2444,
+        3830
+      ],
+      [
+        2453,
+        -635
+      ],
+      [
+        2466,
+        6408
+      ],
+      [
+        2487,
+        2466
+      ],
+      [
+        2488,
+        4038
+      ],
+      [
+        2528,
+        4210
+      ],
+      [
+        2542,
+        -2203
+      ],
+      [
+        2551,
+        6299
+      ],
+      [
+        2561,
+        2457
+      ],
+      [
+        2565,
+        4364
+      ],
+      [
+        2590,
+        -586
+      ],
+      [
+        2590,
+        4474
+      ],
+      [
+        2617,
+        4598
+      ],
+      [
+        2634,
+        2470
+      ],
+      [
+        2635,
+        6145
+      ],
+      [
+        2660,
+        4816
+      ],
+      [
+        2668,
+        6065
+      ],
+      [
+        2696,
+        5013
+      ],
+      [
+        2705,
+        5956
+      ],
+      [
+        2709,
+        2500
+      ],
+      [
+        2709,
+        5094
+      ],
+      [
+        2710,
+        -526
+      ],
+      [
+        2728,
+        5230
+      ],
+      [
+        2736,
+        5828
+      ],
+      [
+        2752,
+        5702
+      ],
+      [
+        2754,
+        5527
+      ],
+      [
+        2768,
+        2539
+      ],
+      [
+        2790,
+        7993
+      ],
+      [
+        2826,
+        -450
+      ],
+      [
+        2895,
+        -396
+      ],
+      [
+        2896,
+        -2006
+      ],
+      [
+        2914,
+        7967
+      ],
+      [
+        2923,
+        -1991
+      ],
+      [
+        3059,
+        -232
+      ],
+      [
+        3078,
+        7934
+      ],
+      [
+        3174,
+        -76
+      ],
+      [
+        3182,
+        -1847
+      ],
+      [
+        3220,
+        7905
+      ],
+      [
+        3266,
+        89
+      ],
+      [
+        3357,
+        290
+      ],
+      [
+        3410,
+        425
+      ],
+      [
+        3448,
+        526
+      ],
+      [
+        3465,
+        -1689
+      ],
+      [
+        3489,
+        626
+      ],
+      [
+        3537,
+        7841
+      ],
+      [
+        3620,
+        881
+      ],
+      [
+        3691,
+        -1563
+      ],
+      [
+        3726,
+        7802
+      ],
+      [
+        3739,
+        1053
+      ],
+      [
+        3781,
+        7791
+      ],
+      [
+        3782,
+        1108
+      ],
+      [
+        3933,
+        1266
+      ],
+      [
+        3973,
+        7752
+      ],
+      [
+        4006,
+        -1388
+      ],
+      [
+        4034,
+        1345
+      ],
+      [
+        4134,
+        -1317
+      ],
+      [
+        4155,
+        1419
+      ],
+      [
+        4169,
+        7713
+      ],
+      [
+        4275,
+        -1239
+      ],
+      [
+        4295,
+        7688
+      ],
+      [
+        4310,
+        1493
+      ],
+      [
+        4403,
+        7666
+      ],
+      [
+        4416,
+        1534
+      ],
+      [
+        4477,
+        -1127
+      ],
+      [
+        4589,
+        7629
+      ],
+      [
+        4644,
+        -1035
+      ],
+      [
+        4703,
+        1605
+      ],
+      [
+        4835,
+        7580
+      ],
+      [
+        4910,
+        -891
+      ],
+      [
+        4922,
+        -884
+      ],
+      [
+        4929,
+        1613
+      ],
+      [
+        5029,
+        1604
+      ],
+      [
+        5076,
+        -802
+      ],
+      [
+        5128,
+        7523
+      ],
+      [
+        5155,
+        1579
+      ],
+      [
+        5188,
+        -742
+      ],
+      [
+        5249,
+        -710
+      ],
+      [
+        5300,
+        -683
+      ],
+      [
+        5345,
+        -659
+      ],
+      [
+        5359,
+        1510
+      ],
+      [
+        5371,
+        -645
+      ],
+      [
+        5379,
+        7474
+      ],
+      [
+        5401,
+        -630
+      ],
+      [
+        5470,
+        -594
+      ],
+      [
+        5472,
+        -593
+      ],
+      [
+        5553,
+        -551
+      ],
+      [
+        5564,
+        -545
+      ],
+      [
+        5570,
+        1412
+      ],
+      [
+        5573,
+        7438
+      ],
+      [
+        5589,
+        -532
+      ],
+      [
+        5618,
+        1386
+      ],
+      [
+        5664,
+        -494
+      ],
+      [
+        5684,
+        -483
+      ],
+      [
+        5685,
+        1353
+      ],
+      [
+        5745,
+        -451
+      ],
+      [
+        5765,
+        -441
+      ],
+      [
+        5807,
+        1293
+      ],
+      [
+        5814,
+        -415
+      ],
+      [
+        5827,
+        7391
+      ],
+      [
+        5828,
+        1283
+      ],
+      [
+        5872,
+        -384
+      ],
+      [
+        5885,
+        -378
+      ],
+      [
+        5900,
+        1249
+      ],
+      [
+        5911,
+        1243
+      ],
+      [
+        5958,
+        -339
+      ],
+      [
+        5972,
+        -332
+      ],
+      [
+        6025,
+        -304
+      ],
+      [
+        6044,
+        1181
+      ],
+      [
+        6052,
+        7349
+      ],
+      [
+        6064,
+        1171
+      ],
+      [
+        6110,
+        -257
+      ],
+      [
+        6127,
+        1140
+      ],
+      [
+        6177,
+        -218
+      ],
+      [
+        6201,
+        1102
+      ],
+      [
+        6214,
+        1095
+      ],
+      [
+        6230,
+        -185
+      ],
+      [
+        6305,
+        1040
+      ],
+      [
+        6315,
+        1035
+      ],
+      [
+        6327,
+        -117
+      ],
+      [
+        6369,
+        998
+      ],
+      [
+        6395,
+        -62
+      ],
+      [
+        6425,
+        954
+      ],
+      [
+        6430,
+        7280
+      ],
+      [
+        6434,
+        -28
+      ],
+      [
+        6449,
+        -11
+      ],
+      [
+        6480,
+        905
+      ],
+      [
+        6482,
+        21
+      ],
+      [
+        6488,
+        900
+      ],
+      [
+        6490,
+        28
+      ],
+      [
+        6512,
+        55
+      ],
+      [
+        6517,
+        867
+      ],
+      [
+        6546,
+        832
+      ],
+      [
+        6550,
+        7258
+      ],
+      [
+        6553,
+        106
+      ],
+      [
+        6574,
+        790
+      ],
+      [
+        6585,
+        776
+      ],
+      [
+        6598,
+        747
+      ],
+      [
+        6615,
+        5733
+      ],
+      [
+        6622,
+        229
+      ],
+      [
+        6628,
+        672
+      ],
+      [
+        6629,
+        677
+      ],
+      [
+        6634,
+        266
+      ],
+      [
+        6640,
+        277
+      ],
+      [
+        6643,
+        629
+      ],
+      [
+        6649,
+        592
+      ],
+      [
+        6653,
+        332
+      ],
+      [
+        6659,
+        369
+      ],
+      [
+        6661,
+        371
+      ],
+      [
+        6662,
+        493
+      ],
+      [
+        6662,
+        517
+      ],
+      [
+        6664,
+        430
+      ],
+      [
+        6711,
+        5804
+      ],
+      [
+        6750,
+        7222
+      ],
+      [
+        6846,
+        5901
+      ],
+      [
+        6858,
+        7202
+      ],
+      [
+        6983,
+        5995
+      ],
+      [
+        6986,
+        7177
+      ],
+      [
+        7063,
+        7157
+      ],
+      [
+        7156,
+        7126
+      ],
+      [
+        7231,
+        7094
+      ],
+      [
+        7249,
+        6205
+      ],
+      [
+        7331,
+        6291
+      ],
+      [
+        7363,
+        6328
+      ],
+      [
+        7369,
+        7008
+      ],
+      [
+        7379,
+        6352
+      ],
+      [
+        7399,
+        6981
+      ],
+      [
+        7411,
+        6402
+      ],
+      [
+        7444,
+        6470
+      ],
+      [
+        7468,
+        6884
+      ],
+      [
+        7471,
+        6544
+      ],
+      [
+        7490,
+        6630
+      ],
+      [
+        7492,
+        6794
+      ],
+      [
+        7497,
+        6732
+      ]
+    ]
+  },
+  "clips": [
+    {
+      "clip_id": "2023_Bahrain_Grand_Prix_FERALO01_14_20230305_152529",
+      "driver_id": "FERALO01",
+      "driver_number": 14,
+      "message_timestamp_utc": "2023-03-05T15:25:47.523000+00:00",
+      "lap_number": 14,
+      "lap_assignment_confidence": "high",
+      "transcription": "Fernando, how are the tyres feeling now? How are the tyres? They're actually okay. I think we should keep going.",
+      "transcription_chars": 112,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": {
+        "seconds_after_radio": -19.9,
+        "direction": "made",
+        "other_driver_number": 55,
+        "position": 4
+      },
+      "track_position": {
+        "x": 7156,
+        "y": 7126
+      },
+      "context": {
+        "lap_number": 14,
+        "date_start": "2023-03-05T15:25:22.804000+00:00",
+        "lap_duration": 102.212,
+        "sector_durations": [
+          31.869,
+          43.309,
+          27.034
+        ],
+        "i1_speed": 228,
+        "i2_speed": 248,
+        "st_speed": 302,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "SOFT",
+        "stint_number": 1,
+        "tyre_age": 16,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 30.5,
+        "air_temp": 27.1,
+        "rainfall": false,
+        "humidity": 21.0,
+        "position": 3,
+        "gap_ahead": 3.287,
+        "gap_to_leader": 26.598,
+        "under_pressure": false,
+        "samples": 382,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 41.2393,
+        "throttle_variance": 41.4202,
+        "brake_applications": 9,
+        "throttle_reversals": 27,
+        "throttle_mean": 63.0524,
+        "speed_max": 303,
+        "speed_mean": 188.7382,
+        "lap_delta": 1.575,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Bahrain_Grand_Prix_FERALO01_14_20230305_154411",
+      "driver_id": "FERALO01",
+      "driver_number": 14,
+      "message_timestamp_utc": "2023-03-05T15:44:48.924000+00:00",
+      "lap_number": 25,
+      "lap_assignment_confidence": "high",
+      "transcription": "So we are happy with your management now. Happy? This is good? Yeah, they have more tech, so let's think how to use it. Let's get closer and see what they do.",
+      "transcription_chars": 158,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 1583,
+        "y": 1588
+      },
+      "context": {
+        "lap_number": 25,
+        "date_start": "2023-03-05T15:43:47.597000+00:00",
+        "lap_duration": 98.139,
+        "sector_durations": [
+          31.315,
+          42.669,
+          24.155
+        ],
+        "i1_speed": 228,
+        "i2_speed": 250,
+        "st_speed": 304,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 10,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 2,
+        "track_temp": 29.9,
+        "air_temp": 26.7,
+        "rainfall": false,
+        "humidity": 21.0,
+        "position": 5,
+        "gap_ahead": 2.032,
+        "gap_to_leader": 32.916,
+        "under_pressure": false,
+        "samples": 365,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 40.6253,
+        "throttle_variance": 41.6644,
+        "brake_applications": 9,
+        "throttle_reversals": 21,
+        "throttle_mean": 63.0548,
+        "speed_max": 306,
+        "speed_mean": 197.2575,
+        "lap_delta": 0.012,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Bahrain_Grand_Prix_FERALO01_14_20230305_160629",
+      "driver_id": "FERALO01",
+      "driver_number": 14,
+      "message_timestamp_utc": "2023-03-05T16:07:06.087000+00:00",
+      "lap_number": 39,
+      "lap_assignment_confidence": "high",
+      "transcription": "Yes, let's go.",
+      "transcription_chars": 14,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": -1.1,
+        "category": "Flag",
+        "flag": "BLUE",
+        "scope": "Driver",
+        "sector": null,
+        "message": "WAVED BLUE FLAG FOR CAR 4 (NOR) TIMED AT 19:07:05"
+      },
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -168,
+        "y": 6980
+      },
+      "context": {
+        "lap_number": 39,
+        "date_start": "2023-03-05T16:06:59.447000+00:00",
+        "lap_duration": 97.243,
+        "sector_durations": [
+          31.244,
+          42.303,
+          23.696
+        ],
+        "i1_speed": 230,
+        "i2_speed": 255,
+        "st_speed": 304,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 3,
+        "tyre_age": 4,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 1,
+        "track_temp": 29.5,
+        "air_temp": 26.5,
+        "rainfall": false,
+        "humidity": 21.0,
+        "position": 5,
+        "gap_ahead": 2.695,
+        "gap_to_leader": 35.388,
+        "under_pressure": false,
+        "samples": 355,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 40.2097,
+        "throttle_variance": 41.4017,
+        "brake_applications": 8,
+        "throttle_reversals": 21,
+        "throttle_mean": 64.3521,
+        "speed_max": 305,
+        "speed_mean": 198.7211,
+        "lap_delta": 0.017,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Bahrain_Grand_Prix_FERALO01_14_20230305_162303",
+      "driver_id": "FERALO01",
+      "driver_number": 14,
+      "message_timestamp_utc": "2023-03-05T16:23:14.477000+00:00",
+      "lap_number": 48,
+      "lap_assignment_confidence": "high",
+      "transcription": "We are okay on fuel and all these things, no? Everything is great. Everything is good.",
+      "transcription_chars": 86,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": -12.5,
+        "category": "Flag",
+        "flag": "BLUE",
+        "scope": "Driver",
+        "sector": null,
+        "message": "WAVED BLUE FLAG FOR CAR 21 (DEV) TIMED AT 19:23:01"
+      },
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 4703,
+        "y": 1605
+      },
+      "context": {
+        "lap_number": 48,
+        "date_start": "2023-03-05T16:22:03.274000+00:00",
+        "lap_duration": 96.783,
+        "sector_durations": [
+          31.076,
+          41.97,
+          23.737
+        ],
+        "i1_speed": null,
+        "i2_speed": 259,
+        "st_speed": 292,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 3,
+        "tyre_age": 13,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 1,
+        "track_temp": 29.0,
+        "air_temp": 26.4,
+        "rainfall": false,
+        "humidity": 21.0,
+        "position": 3,
+        "gap_ahead": 26.28,
+        "gap_to_leader": 36.605,
+        "under_pressure": false,
+        "samples": 361,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 39.1004,
+        "throttle_variance": 41.7521,
+        "brake_applications": 8,
+        "throttle_reversals": 21,
+        "throttle_mean": 64.8366,
+        "speed_max": 303,
+        "speed_mean": 199.6676,
+        "lap_delta": 0.0,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Bahrain_Grand_Prix_FERALO01_14_20230305_162511",
+      "driver_id": "FERALO01",
+      "driver_number": 14,
+      "message_timestamp_utc": "2023-03-05T16:26:01.004000+00:00",
+      "lap_number": 50,
+      "lap_assignment_confidence": "high",
+      "transcription": "I'm on level seven, avoiding all the curves. Just let me know if the situation changed behind.",
+      "transcription_chars": 94,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 2444,
+        "y": 3830
+      },
+      "context": {
+        "lap_number": 50,
+        "date_start": "2023-03-05T16:25:16.802000+00:00",
+        "lap_duration": 96.331,
+        "sector_durations": [
+          30.933,
+          41.764,
+          23.634
+        ],
+        "i1_speed": null,
+        "i2_speed": 255,
+        "st_speed": 303,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 3,
+        "tyre_age": 15,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 29.0,
+        "air_temp": 26.4,
+        "rainfall": false,
+        "humidity": 21.0,
+        "position": 3,
+        "gap_ahead": 25.881,
+        "gap_to_leader": 36.234,
+        "under_pressure": false,
+        "samples": 360,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 39.142,
+        "throttle_variance": 41.9747,
+        "brake_applications": 8,
+        "throttle_reversals": 17,
+        "throttle_mean": 65.0333,
+        "speed_max": 304,
+        "speed_mean": 199.9028,
+        "lap_delta": -0.452,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Bahrain_Grand_Prix_FERALO01_14_20230305_162918",
+      "driver_id": "FERALO01",
+      "driver_number": 14,
+      "message_timestamp_utc": "2023-03-05T16:29:54.906000+00:00",
+      "lap_number": 52,
+      "lap_assignment_confidence": "high",
+      "transcription": "This is a lovely cut, Bugatti.",
+      "transcription_chars": 30,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": 0.1,
+        "category": "Flag",
+        "flag": "BLUE",
+        "scope": "Driver",
+        "sector": null,
+        "message": "WAVED BLUE FLAG FOR CAR 21 (DEV) TIMED AT 19:29:55"
+      },
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 1840,
+        "y": -2596
+      },
+      "context": {
+        "lap_number": 52,
+        "date_start": "2023-03-05T16:28:30.064000+00:00",
+        "lap_duration": 97.01,
+        "sector_durations": [
+          31.043,
+          42.243,
+          23.724
+        ],
+        "i1_speed": 236,
+        "i2_speed": 241,
+        "st_speed": 302,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 3,
+        "tyre_age": 17,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 2,
+        "track_temp": 28.9,
+        "air_temp": 26.3,
+        "rainfall": false,
+        "humidity": 21.0,
+        "position": 3,
+        "gap_ahead": 24.392,
+        "gap_to_leader": 34.848,
+        "under_pressure": false,
+        "samples": 357,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 39.2677,
+        "throttle_variance": 41.9152,
+        "brake_applications": 8,
+        "throttle_reversals": 21,
+        "throttle_mean": 61.605,
+        "speed_max": 303,
+        "speed_mean": 199.8487,
+        "lap_delta": 0.0,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Bahrain_Grand_Prix_FERALO01_14_20230305_163945",
+      "driver_id": "FERALO01",
+      "driver_number": 14,
+      "message_timestamp_utc": "2023-03-05T16:40:31.629000+00:00",
+      "lap_number": 57,
+      "lap_assignment_confidence": "high",
+      "transcription": "Yes, yes, yes, mate. Well done, that P3. Yes, what you have done, guys. What you have done. I'm so proud of you. This is amazing. That's for Jim's 60th birthday. Happy birthday! The 60s are the new 40s.",
+      "transcription_chars": 202,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": 21.4,
+        "category": "Other",
+        "flag": null,
+        "scope": null,
+        "sector": null,
+        "message": "CAR 27 (HUL) TIME 1:39.206 DELETED - TRACK LIMITS AT TURN 13 LAP 56 19:37:41"
+      },
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 6482,
+        "y": 21
+      },
+      "context": {
+        "lap_number": 57,
+        "date_start": "2023-03-05T16:36:36.884000+00:00",
+        "lap_duration": 97.422,
+        "sector_durations": [
+          31.421,
+          42.088,
+          23.913
+        ],
+        "i1_speed": 233,
+        "i2_speed": 257,
+        "st_speed": 299,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 3,
+        "tyre_age": 22,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 7,
+        "track_temp": 28.7,
+        "air_temp": 26.3,
+        "rainfall": false,
+        "humidity": 21.0,
+        "position": 3,
+        "gap_ahead": null,
+        "gap_to_leader": 37.588,
+        "under_pressure": null,
+        "samples": 1130,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": true,
+        "brake_variance": 39.699,
+        "throttle_variance": 39.404,
+        "brake_applications": 22,
+        "throttle_reversals": 95,
+        "throttle_mean": 34.4805,
+        "speed_max": 305,
+        "speed_mean": 129.4097,
+        "lap_delta": null,
+        "excluded_reason": "non_green"
+      }
+    },
+    {
+      "clip_id": "2023_Bahrain_Grand_Prix_FERALO01_14_20230305_164341",
+      "driver_id": "FERALO01",
+      "driver_number": 14,
+      "message_timestamp_utc": "2023-03-05T16:42:52.674000+00:00",
+      "lap_number": 57,
+      "lap_assignment_confidence": "high",
+      "transcription": "And by the way, Lance is my hero. Amazing performance. Well done, everyone. Absolutely, man. Absolutely.",
+      "transcription_chars": 104,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": -0.7,
+        "category": "Other",
+        "flag": null,
+        "scope": null,
+        "sector": null,
+        "message": "FIA STEWARDS: 10 SECOND TIME PENALTY FOR CAR 27 (HUL) - MULTIPLE TRACK LIMITS"
+      },
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": {
+        "lap_number": 57,
+        "date_start": "2023-03-05T16:36:36.884000+00:00",
+        "lap_duration": 97.422,
+        "sector_durations": [
+          31.421,
+          42.088,
+          23.913
+        ],
+        "i1_speed": 233,
+        "i2_speed": 257,
+        "st_speed": 299,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 3,
+        "tyre_age": 22,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 7,
+        "track_temp": 28.7,
+        "air_temp": 26.3,
+        "rainfall": false,
+        "humidity": 21.0,
+        "position": 3,
+        "gap_ahead": null,
+        "gap_to_leader": 37.588,
+        "under_pressure": null,
+        "samples": 1130,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": true,
+        "brake_variance": 39.699,
+        "throttle_variance": 39.404,
+        "brake_applications": 22,
+        "throttle_reversals": 95,
+        "throttle_mean": 34.4805,
+        "speed_max": 305,
+        "speed_mean": 129.4097,
+        "lap_delta": null,
+        "excluded_reason": "non_green"
+      }
+    }
+  ]
+}

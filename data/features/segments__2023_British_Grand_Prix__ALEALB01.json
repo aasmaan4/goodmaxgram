@@ -1,0 +1,460 @@
+{
+  "race_id": "2023_British_Grand_Prix",
+  "driver_id": "ALEALB01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 552.0,
+    "driver": 1879.4
+  },
+  "decision_boundary_hz": 1215.7,
+  "separation_ratio": 4.5,
+  "segments_pooled": 27,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_British_Grand_Prix_ALEALB01_23_20230709_141323",
+      "lap_number": null,
+      "transcription": "Remind me on the next one just to push the bit into. Coming up.",
+      "segments": [
+        {
+          "start": 0.977,
+          "end": 1.404,
+          "hnr": 5.275,
+          "centroid": 1507.4,
+          "channel": "driver",
+          "duration_s": 0.427
+        },
+        {
+          "start": 3.924,
+          "end": 4.831,
+          "hnr": 1.691,
+          "centroid": 1886.5,
+          "channel": "driver",
+          "duration_s": 0.907
+        }
+      ],
+      "driver_speech_s": 1.334,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.334,
+        "voiced_s": 1.24,
+        "f0_mean": 137.1146,
+        "f0_std": 42.7054,
+        "f0_range": 119.986,
+        "voiced_fraction": 0.301,
+        "rms_mean": 0.1179,
+        "intensity_mean": 71.8121,
+        "intensity_std": 5.871,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.8109,
+        "shimmer": 11.6094,
+        "hnr": 2.5436,
+        "word_count": 14,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6539,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_British_Grand_Prix_ALEALB01_23_20230709_150719",
+      "lap_number": 3,
+      "transcription": "I need to stop it quickly.",
+      "segments": [
+        {
+          "start": 1.293,
+          "end": 3.587,
+          "hnr": 0.482,
+          "centroid": 1971.5,
+          "channel": "driver",
+          "duration_s": 2.294
+        }
+      ],
+      "driver_speech_s": 2.294,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.294,
+        "voiced_s": 2.067,
+        "f0_mean": 166.2843,
+        "f0_std": 27.2125,
+        "f0_range": 81.2912,
+        "voiced_fraction": 0.2167,
+        "rms_mean": 0.1282,
+        "intensity_mean": 71.2248,
+        "intensity_std": 7.2391,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.4008,
+        "shimmer": 13.1148,
+        "hnr": 0.0861,
+        "word_count": 6,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_British_Grand_Prix_ALEALB01_23_20230709_150724",
+      "lap_number": 3,
+      "transcription": "Quite hard to manage right now with this race. Copy that. There's a bit of wind noise on the radio. Copy the last one.",
+      "segments": [
+        {
+          "start": 2.735,
+          "end": 3.215,
+          "hnr": 0.735,
+          "centroid": 2730.6,
+          "channel": "driver",
+          "duration_s": 0.48
+        },
+        {
+          "start": 5.441,
+          "end": 6.055,
+          "hnr": 9.584,
+          "centroid": 523.2,
+          "channel": "engineer",
+          "duration_s": 0.614
+        }
+      ],
+      "driver_speech_s": 0.48,
+      "engineer_speech_s": 0.614,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_British_Grand_Prix_ALEALB01_23_20230709_152502",
+      "lap_number": 15,
+      "transcription": "Fun left, did it not feel very good?",
+      "segments": [
+        {
+          "start": 1.148,
+          "end": 3.108,
+          "hnr": 2.362,
+          "centroid": 1593.4,
+          "channel": "driver",
+          "duration_s": 1.96
+        }
+      ],
+      "driver_speech_s": 1.96,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.96,
+        "voiced_s": 1.867,
+        "f0_mean": 188.28,
+        "f0_std": 21.8023,
+        "f0_range": 48.6802,
+        "voiced_fraction": 0.5033,
+        "rms_mean": 0.2753,
+        "intensity_mean": 79.4944,
+        "intensity_std": 6.2406,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9126,
+        "shimmer": 10.5949,
+        "hnr": 2.4083,
+        "word_count": 8,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_British_Grand_Prix_ALEALB01_23_20230709_161642",
+      "lap_number": 45,
+      "transcription": "I need an empty way you can get behind a 1.6 to pair it, look like.",
+      "segments": [
+        {
+          "start": 1.365,
+          "end": 2.019,
+          "hnr": 3.319,
+          "centroid": 1399.0,
+          "channel": "driver",
+          "duration_s": 0.654
+        },
+        {
+          "start": 2.032,
+          "end": 2.885,
+          "hnr": 7.401,
+          "centroid": 462.05,
+          "channel": "engineer",
+          "duration_s": 0.853
+        },
+        {
+          "start": 3.272,
+          "end": 3.712,
+          "hnr": 6.594,
+          "centroid": 376.3,
+          "channel": "engineer",
+          "duration_s": 0.44
+        },
+        {
+          "start": 6.445,
+          "end": 7.019,
+          "hnr": 0.185,
+          "centroid": 1883.6,
+          "channel": "driver",
+          "duration_s": 0.574
+        }
+      ],
+      "driver_speech_s": 1.228,
+      "engineer_speech_s": 1.293,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.228,
+        "voiced_s": 1.133,
+        "f0_mean": 90.8825,
+        "f0_std": 9.5425,
+        "f0_range": 26.7808,
+        "voiced_fraction": 0.2211,
+        "rms_mean": 0.0828,
+        "intensity_mean": 70.9203,
+        "intensity_std": 3.5528,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 5.0299,
+        "shimmer": 18.515,
+        "hnr": -0.0372,
+        "word_count": 8,
+        "insufficient_speech": true,
+        "low_snr": true,
+        "pause_ratio_timeline": 0.7828,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 1.293,
+        "voiced_s": 1.093,
+        "f0_mean": 96.2713,
+        "f0_std": 4.9946,
+        "f0_range": 14.5198,
+        "voiced_fraction": 0.68,
+        "rms_mean": 0.1675,
+        "intensity_mean": 74.9339,
+        "intensity_std": 7.9487,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.7055,
+        "shimmer": 12.6111,
+        "hnr": 7.5724,
+        "word_count": 8,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2304,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_British_Grand_Prix_ALEALB01_23_20230709_163551",
+      "lap_number": 52,
+      "transcription": "Oh, good lad. P eight, P eight. Yes.",
+      "segments": [
+        {
+          "start": 1.653,
+          "end": 2.733,
+          "hnr": 4.502,
+          "centroid": 531.3,
+          "channel": "engineer",
+          "duration_s": 1.08
+        },
+        {
+          "start": 3.587,
+          "end": 3.947,
+          "hnr": 8.809,
+          "centroid": 444.7,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 5.987,
+          "end": 6.493,
+          "hnr": 5.579,
+          "centroid": 964.9,
+          "channel": "engineer",
+          "duration_s": 0.506
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.946,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.946,
+        "voiced_s": 1.707,
+        "f0_mean": 174.9724,
+        "f0_std": 88.1897,
+        "f0_range": 256.6092,
+        "voiced_fraction": 0.5921,
+        "rms_mean": 0.201,
+        "intensity_mean": 74.9501,
+        "intensity_std": 7.8574,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.8796,
+        "shimmer": 12.7918,
+        "hnr": 5.9782,
+        "word_count": 8,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5979,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_British_Grand_Prix_ALEALB01_23_20230709_163559",
+      "lap_number": 52,
+      "transcription": "Yes boys! Lovely jump, lovely.",
+      "segments": [
+        {
+          "start": 1.587,
+          "end": 2.4,
+          "hnr": 9.811,
+          "centroid": 698.5,
+          "channel": "engineer",
+          "duration_s": 0.813
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.813,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 0.813,
+        "voiced_s": 0.707,
+        "f0_mean": 229.2907,
+        "f0_std": 60.6919,
+        "f0_range": 165.5859,
+        "voiced_fraction": 0.7419,
+        "rms_mean": 0.3806,
+        "intensity_mean": 82.3478,
+        "intensity_std": 6.7786,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4332,
+        "shimmer": 4.7006,
+        "hnr": 9.6474,
+        "word_count": 5,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_British_Grand_Prix_ALEALB01_23_20230709_163606",
+      "lap_number": 52,
+      "transcription": "I got a bit worried in the last lap there.",
+      "segments": [
+        {
+          "start": 1.723,
+          "end": 3.856,
+          "hnr": 8.453,
+          "centroid": 791.15,
+          "channel": "engineer",
+          "duration_s": 2.133
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.133,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.133,
+        "voiced_s": 2.027,
+        "f0_mean": 149.621,
+        "f0_std": 39.739,
+        "f0_range": 155.7073,
+        "voiced_fraction": 0.8024,
+        "rms_mean": 0.1387,
+        "intensity_mean": 73.5808,
+        "intensity_std": 5.9871,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.5266,
+        "shimmer": 12.973,
+        "hnr": 8.5262,
+        "word_count": 10,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_British_Grand_Prix_ALEALB01_23_20230709_163610",
+      "lap_number": 52,
+      "transcription": "Well done, Alex. I couldn't think of anyone better to represent this team to celebrate the 800 foot race. Well done. Incredible, incredible drive, and on merit, finishing in front of Ferrari. Well done.",
+      "segments": [
+        {
+          "start": 1.416,
+          "end": 3.403,
+          "hnr": 7.193,
+          "centroid": 480.467,
+          "channel": "engineer",
+          "duration_s": 1.987
+        },
+        {
+          "start": 4.829,
+          "end": 6.629,
+          "hnr": 6.138,
+          "centroid": 505.3,
+          "channel": "engineer",
+          "duration_s": 1.8
+        },
+        {
+          "start": 7.096,
+          "end": 7.736,
+          "hnr": 4.532,
+          "centroid": 402.8,
+          "channel": "engineer",
+          "duration_s": 0.64
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 4.427,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 4.427,
+        "voiced_s": 4.213,
+        "f0_mean": 111.5132,
+        "f0_std": 15.2877,
+        "f0_range": 44.1484,
+        "voiced_fraction": 0.6581,
+        "rms_mean": 0.2245,
+        "intensity_mean": 77.5544,
+        "intensity_std": 6.7326,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.8453,
+        "shimmer": 11.3595,
+        "hnr": 6.3894,
+        "word_count": 34,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2995,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    }
+  ]
+}

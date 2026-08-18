@@ -1,0 +1,905 @@
+{
+  "meta": {
+    "race_id": "2024_Austrian_Grand_Prix",
+    "driver_id": "PIEGAS01",
+    "driver_number": 10,
+    "session_key": 9550,
+    "meeting_key": 1239,
+    "gmt_offset": "02:00:00",
+    "location": "Spielberg",
+    "meeting_name": "Austrian Grand Prix",
+    "driver_full_name": "Pierre GASLY",
+    "driver_acronym": "GAS",
+    "team_name": "Alpine",
+    "headshot_url": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/P/PIEGAS01_Pierre_Gasly/piegas01.png.transform/1col/image.png",
+    "source": "OpenF1 api.openf1.org/v1 (unofficial, not F1-affiliated)",
+    "track_outline": [
+      [
+        -8232,
+        5356
+      ],
+      [
+        -8231,
+        5396
+      ],
+      [
+        -8226,
+        5317
+      ],
+      [
+        -8215,
+        5449
+      ],
+      [
+        -8214,
+        5281
+      ],
+      [
+        -8200,
+        5474
+      ],
+      [
+        -8196,
+        5240
+      ],
+      [
+        -8171,
+        5508
+      ],
+      [
+        -8153,
+        5523
+      ],
+      [
+        -8152,
+        5174
+      ],
+      [
+        -8105,
+        5123
+      ],
+      [
+        -8096,
+        5557
+      ],
+      [
+        -8063,
+        5082
+      ],
+      [
+        -8016,
+        5586
+      ],
+      [
+        -7989,
+        5012
+      ],
+      [
+        -7968,
+        5597
+      ],
+      [
+        -7918,
+        4945
+      ],
+      [
+        -7890,
+        5610
+      ],
+      [
+        -7841,
+        4871
+      ],
+      [
+        -7711,
+        4748
+      ],
+      [
+        -7627,
+        4669
+      ],
+      [
+        -7537,
+        4581
+      ],
+      [
+        -7311,
+        4362
+      ],
+      [
+        -7189,
+        4242
+      ],
+      [
+        -7073,
+        4126
+      ],
+      [
+        -6829,
+        3874
+      ],
+      [
+        -6650,
+        3678
+      ],
+      [
+        -6617,
+        3638
+      ],
+      [
+        -6498,
+        3486
+      ],
+      [
+        -6367,
+        3299
+      ],
+      [
+        -6334,
+        5651
+      ],
+      [
+        -6243,
+        3105
+      ],
+      [
+        -6187,
+        5636
+      ],
+      [
+        -6170,
+        2985
+      ],
+      [
+        -6137,
+        5631
+      ],
+      [
+        -6049,
+        2754
+      ],
+      [
+        -5950,
+        2550
+      ],
+      [
+        -5946,
+        5608
+      ],
+      [
+        -5847,
+        2331
+      ],
+      [
+        -5796,
+        2222
+      ],
+      [
+        -5736,
+        5578
+      ],
+      [
+        -5702,
+        2022
+      ],
+      [
+        -5621,
+        1852
+      ],
+      [
+        -5563,
+        5551
+      ],
+      [
+        -5469,
+        1537
+      ],
+      [
+        -5386,
+        5521
+      ],
+      [
+        -5351,
+        1302
+      ],
+      [
+        -5256,
+        1114
+      ],
+      [
+        -5147,
+        900
+      ],
+      [
+        -5051,
+        719
+      ],
+      [
+        -4975,
+        583
+      ],
+      [
+        -4897,
+        451
+      ],
+      [
+        -4836,
+        5415
+      ],
+      [
+        -4798,
+        290
+      ],
+      [
+        -4720,
+        5392
+      ],
+      [
+        -4677,
+        101
+      ],
+      [
+        -4574,
+        5362
+      ],
+      [
+        -4397,
+        5327
+      ],
+      [
+        -4277,
+        5303
+      ],
+      [
+        -4118,
+        5271
+      ],
+      [
+        -4011,
+        5250
+      ],
+      [
+        -3782,
+        5205
+      ],
+      [
+        -3627,
+        5178
+      ],
+      [
+        -3419,
+        -1813
+      ],
+      [
+        -3407,
+        5144
+      ],
+      [
+        -3373,
+        -1899
+      ],
+      [
+        -3336,
+        -1970
+      ],
+      [
+        -3311,
+        -2012
+      ],
+      [
+        -3264,
+        5124
+      ],
+      [
+        -3231,
+        -2106
+      ],
+      [
+        -3191,
+        -2138
+      ],
+      [
+        -3106,
+        5102
+      ],
+      [
+        -3084,
+        -2200
+      ],
+      [
+        -2947,
+        -2237
+      ],
+      [
+        -2883,
+        5071
+      ],
+      [
+        -2876,
+        -2243
+      ],
+      [
+        -2770,
+        -2240
+      ],
+      [
+        -2755,
+        5054
+      ],
+      [
+        -2655,
+        -2223
+      ],
+      [
+        -2628,
+        5037
+      ],
+      [
+        -2555,
+        -2201
+      ],
+      [
+        -2399,
+        -2160
+      ],
+      [
+        -2376,
+        5010
+      ],
+      [
+        -2232,
+        4998
+      ],
+      [
+        -2218,
+        -2112
+      ],
+      [
+        -1955,
+        4982
+      ],
+      [
+        -1898,
+        -2024
+      ],
+      [
+        -1778,
+        4976
+      ],
+      [
+        -1632,
+        -1950
+      ],
+      [
+        -1617,
+        4970
+      ],
+      [
+        -1334,
+        -1867
+      ],
+      [
+        -1305,
+        4961
+      ],
+      [
+        -1199,
+        4959
+      ],
+      [
+        -1135,
+        -1812
+      ],
+      [
+        -1036,
+        4955
+      ],
+      [
+        -853,
+        -1735
+      ],
+      [
+        -836,
+        4950
+      ],
+      [
+        -719,
+        4946
+      ],
+      [
+        -638,
+        -1678
+      ],
+      [
+        -607,
+        4934
+      ],
+      [
+        -531,
+        4916
+      ],
+      [
+        -490,
+        -1638
+      ],
+      [
+        -444,
+        4880
+      ],
+      [
+        -402,
+        4164
+      ],
+      [
+        -369,
+        4834
+      ],
+      [
+        -357,
+        4230
+      ],
+      [
+        -321,
+        4791
+      ],
+      [
+        -296,
+        4343
+      ],
+      [
+        -294,
+        -1585
+      ],
+      [
+        -270,
+        4705
+      ],
+      [
+        -264,
+        4423
+      ],
+      [
+        -252,
+        4629
+      ],
+      [
+        -247,
+        4497
+      ],
+      [
+        -245,
+        4554
+      ],
+      [
+        -99,
+        -1532
+      ],
+      [
+        108,
+        -1476
+      ],
+      [
+        347,
+        -1411
+      ],
+      [
+        442,
+        -1386
+      ],
+      [
+        676,
+        -1323
+      ],
+      [
+        1014,
+        -1232
+      ],
+      [
+        1150,
+        -1195
+      ],
+      [
+        1270,
+        -1162
+      ],
+      [
+        1373,
+        -1134
+      ],
+      [
+        1578,
+        -1079
+      ],
+      [
+        1612,
+        -906
+      ],
+      [
+        1723,
+        -1040
+      ],
+      [
+        1964,
+        -975
+      ],
+      [
+        2143,
+        -927
+      ],
+      [
+        2252,
+        -897
+      ],
+      [
+        2360,
+        -868
+      ],
+      [
+        2531,
+        -821
+      ],
+      [
+        2635,
+        -794
+      ],
+      [
+        2800,
+        -752
+      ],
+      [
+        2899,
+        -726
+      ],
+      [
+        3020,
+        -694
+      ],
+      [
+        3160,
+        -654
+      ],
+      [
+        3229,
+        -633
+      ],
+      [
+        3383,
+        -583
+      ],
+      [
+        3540,
+        -523
+      ],
+      [
+        3639,
+        -480
+      ]
+    ]
+  },
+  "clips": [
+    {
+      "clip_id": "2024_Austrian_Grand_Prix_PIEGAS01_10_20240630_142728",
+      "driver_id": "PIEGAS01",
+      "driver_number": 10,
+      "message_timestamp_utc": "2024-06-30T12:27:59.623233+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "Yeah, see you there. Felt a bit low on power out of turn 6. I don't know if we had the deployment.",
+      "transcription_chars": 98,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2024_Austrian_Grand_Prix_PIEGAS01_10_20240630_152454",
+      "driver_id": "PIEGAS01",
+      "driver_number": 10,
+      "message_timestamp_utc": "2024-06-30T13:25:14.054000+00:00",
+      "lap_number": 19,
+      "lap_assignment_confidence": "high",
+      "transcription": "And the steel 9 and 10 is increasing massively.",
+      "transcription_chars": 47,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": -21.1,
+        "category": "Flag",
+        "flag": "BLUE",
+        "scope": "Driver",
+        "sector": null,
+        "message": "WAVED BLUE FLAG FOR CAR 2 (SAR) TIMED AT 15:24:52"
+      },
+      "overtake_nearby": {
+        "seconds_after_radio": 39.3,
+        "direction": "made",
+        "other_driver_number": 31,
+        "position": 8
+      },
+      "track_position": {
+        "x": -1955,
+        "y": 4982
+      },
+      "context": {
+        "lap_number": 19,
+        "date_start": "2024-06-30T13:24:41.114000+00:00",
+        "lap_duration": 72.472,
+        "sector_durations": [
+          18.028,
+          32.337,
+          22.107
+        ],
+        "i1_speed": null,
+        "i2_speed": 222,
+        "st_speed": 290,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 1,
+        "tyre_age": 18,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 2,
+        "track_temp": 47.8,
+        "air_temp": 29.8,
+        "rainfall": false,
+        "humidity": 34.0,
+        "position": 8,
+        "gap_ahead": 1.597,
+        "gap_to_leader": 27.713,
+        "under_pressure": false,
+        "samples": 268,
+        "drs_open_fraction": 0.041,
+        "drs_eligible": true,
+        "brake_variance": 40.3865,
+        "throttle_variance": 42.5467,
+        "brake_applications": 7,
+        "throttle_reversals": 17,
+        "throttle_mean": 68.7276,
+        "speed_max": 299,
+        "speed_mean": 212.1343,
+        "lap_delta": 0.023,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Austrian_Grand_Prix_PIEGAS01_10_20240630_154232",
+      "driver_id": "PIEGAS01",
+      "driver_number": 10,
+      "message_timestamp_utc": "2024-06-30T13:43:11.173000+00:00",
+      "lap_number": 34,
+      "lap_assignment_confidence": "high",
+      "transcription": "It's got a fast one on the faster music channel. Copy that.",
+      "transcription_chars": 59,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": 4.8,
+        "category": "Other",
+        "flag": null,
+        "scope": null,
+        "sector": null,
+        "message": "FIA STEWARDS: INCIDENT INVOLVING CARS 1 (VER) AND 4 (NOR) NO FURTHER ACTION - UNSAFE RELEASE"
+      },
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -7311,
+        "y": 4362
+      },
+      "context": {
+        "lap_number": 34,
+        "date_start": "2024-06-30T13:42:53.828000+00:00",
+        "lap_duration": 71.91,
+        "sector_durations": [
+          17.473,
+          32.396,
+          22.041
+        ],
+        "i1_speed": null,
+        "i2_speed": 222,
+        "st_speed": 308,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 13,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 2,
+        "track_temp": 44.2,
+        "air_temp": 29.6,
+        "rainfall": false,
+        "humidity": 37.0,
+        "position": 12,
+        "gap_ahead": 0.603,
+        "gap_to_leader": 46.055,
+        "under_pressure": true,
+        "samples": 286,
+        "drs_open_fraction": 0.3007,
+        "drs_eligible": true,
+        "brake_variance": 42.1325,
+        "throttle_variance": 43.5277,
+        "brake_applications": 9,
+        "throttle_reversals": 15,
+        "throttle_mean": 65.6608,
+        "speed_max": 318,
+        "speed_mean": 214.1154,
+        "lap_delta": 0.0,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Austrian_Grand_Prix_PIEGAS01_10_20240630_154616",
+      "driver_id": "PIEGAS01",
+      "driver_number": 10,
+      "message_timestamp_utc": "2024-06-30T13:46:32.494000+00:00",
+      "lap_number": 37,
+      "lap_assignment_confidence": "high",
+      "transcription": "What the f***? What was that? Why did you see it just run me off the truck?",
+      "transcription_chars": 75,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -638,
+        "y": -1678
+      },
+      "context": {
+        "lap_number": 37,
+        "date_start": "2024-06-30T13:46:30.271000+00:00",
+        "lap_duration": 71.641,
+        "sector_durations": [
+          17.564,
+          32.28,
+          21.797
+        ],
+        "i1_speed": 311,
+        "i2_speed": 221,
+        "st_speed": 307,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 16,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 1,
+        "track_temp": 46.0,
+        "air_temp": 29.8,
+        "rainfall": false,
+        "humidity": 34.0,
+        "position": 11,
+        "gap_ahead": 0.865,
+        "gap_to_leader": 53.164,
+        "under_pressure": true,
+        "samples": 276,
+        "drs_open_fraction": 0.2971,
+        "drs_eligible": true,
+        "brake_variance": 40.4809,
+        "throttle_variance": 42.9424,
+        "brake_applications": 7,
+        "throttle_reversals": 13,
+        "throttle_mean": 67.4312,
+        "speed_max": 315,
+        "speed_mean": 217.1739,
+        "lap_delta": 0.0,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Austrian_Grand_Prix_PIEGAS01_10_20240630_163500",
+      "driver_id": "PIEGAS01",
+      "driver_number": 10,
+      "message_timestamp_utc": "2024-06-30T14:31:29.261000+00:00",
+      "lap_number": 71,
+      "lap_assignment_confidence": "high",
+      "transcription": "It was tight there at the end, but yeah. Yeah, there's no tire at the end, but we tried.",
+      "transcription_chars": 88,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 1612,
+        "y": -906
+      },
+      "context": {
+        "lap_number": 71,
+        "date_start": "2024-06-30T14:27:16.012000+00:00",
+        "lap_duration": 71.15,
+        "sector_durations": [
+          17.41,
+          31.952,
+          21.788
+        ],
+        "i1_speed": 310,
+        "i2_speed": 226,
+        "st_speed": 316,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 3,
+        "tyre_age": 28,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 3,
+        "track_temp": 43.8,
+        "air_temp": 29.6,
+        "rainfall": false,
+        "humidity": 34.0,
+        "position": 10,
+        "gap_ahead": 0.827,
+        "gap_to_leader": 60.809,
+        "under_pressure": true,
+        "samples": 910,
+        "drs_open_fraction": 0.0978,
+        "drs_eligible": true,
+        "brake_variance": 38.5656,
+        "throttle_variance": 38.8215,
+        "brake_applications": 15,
+        "throttle_reversals": 55,
+        "throttle_mean": 37.0154,
+        "speed_max": 319,
+        "speed_mean": 128.2747,
+        "lap_delta": null,
+        "excluded_reason": "non_green"
+      }
+    },
+    {
+      "clip_id": "2024_Austrian_Grand_Prix_PIEGAS01_10_20240630_163945",
+      "driver_id": "PIEGAS01",
+      "driver_number": 10,
+      "message_timestamp_utc": "2024-06-30T14:31:29.261000+00:00",
+      "lap_number": 71,
+      "lap_assignment_confidence": "high",
+      "transcription": "And that's P10 for us. Yeah. So it was tight there at the end, but yeah. Yeah, there's no tire. No tire at the end. We tried. Yeah, tricky race out there, but with P10, we had Hockenberg, Perez, Magnussen, Ricardo, and yourself. Hockenberg P6. Yeah, that's not good.",
+      "transcription_chars": 266,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 1612,
+        "y": -906
+      },
+      "context": {
+        "lap_number": 71,
+        "date_start": "2024-06-30T14:27:16.012000+00:00",
+        "lap_duration": 71.15,
+        "sector_durations": [
+          17.41,
+          31.952,
+          21.788
+        ],
+        "i1_speed": 310,
+        "i2_speed": 226,
+        "st_speed": 316,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 3,
+        "tyre_age": 28,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 3,
+        "track_temp": 43.8,
+        "air_temp": 29.6,
+        "rainfall": false,
+        "humidity": 34.0,
+        "position": 10,
+        "gap_ahead": 0.827,
+        "gap_to_leader": 60.809,
+        "under_pressure": true,
+        "samples": 910,
+        "drs_open_fraction": 0.0978,
+        "drs_eligible": true,
+        "brake_variance": 38.5656,
+        "throttle_variance": 38.8215,
+        "brake_applications": 15,
+        "throttle_reversals": 55,
+        "throttle_mean": 37.0154,
+        "speed_max": 319,
+        "speed_mean": 128.2747,
+        "lap_delta": null,
+        "excluded_reason": "non_green"
+      }
+    }
+  ]
+}

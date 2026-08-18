@@ -43,58 +43,93 @@ function sessionKeyOfFilename(name) {
   return name.replace(/^session__/, '').replace(/\.json$/, '')
 }
 
-async function fromBundle() {
-  const index = await fetchJson('/fixtures/index.json')
-  const clips = await Promise.all(
-    index.clips.map((name) => fetchJson(`/fixtures/${name}`))
-  )
-  // Every session, not just the first. The corpus sweep took this from one session to
-  // five, and loading `sessions[0]` while showing every clip put three different races on
-  // one screen: a Norris header, a 47-clip list spanning five drivers, and a lap chart
-  // belonging to Piastri at Mexico City.
-  const sessions = await Promise.all(
-    (index.sessions ?? []).map(async (name) => ({
-      key: sessionKeyOfFilename(name),
-      payload: await fetchJson(`/fixtures/${name}`),
-    }))
-  )
-  return { clips, sessions, source: SOURCE.BUNDLED }
+/**
+ * Run `jobs` with at most `limit` in flight.
+ *
+ * A browser will not open 900 sockets: `Promise.all` over the whole corpus returned
+ * ERR_INSUFFICIENT_RESOURCES and the app showed its error state. Everything that fans out
+ * over the corpus goes through here.
+ */
+async function pooled(items, limit, worker) {
+  const out = new Array(items.length)
+  let next = 0
+  const runners = Array.from({ length: Math.min(limit, items.length) }, async () => {
+    while (next < items.length) {
+      const i = next++
+      out[i] = await worker(items[i], i)
+    }
+  })
+  await Promise.all(runners)
+  return out
 }
 
+/**
+ * The corpus, as summaries. One request, whatever the corpus size.
+ *
+ * `catalog.json` is written by scripts/sync-fixtures.mjs and its entries are clip-shaped,
+ * so everything that reads across the corpus keeps working on `identity` / `fusion`.
+ * Full fixtures for the session on screen arrive later, via `loadSessionDetail`.
+ */
+async function fromBundle() {
+  const clips = await fetchJson('/fixtures/catalog.json', { timeout: 20000 })
+  return { clips, sessions: [], source: SOURCE.BUNDLED }
+}
+
+/** Everything the dashboard needs for ONE driver-weekend: the session, and its clips. */
+export async function loadSessionDetail(key, { base = BASE } = {}) {
+  if (base) {
+    // The live API keys sessions by (session_key, driver_number), not by our filename key,
+    // so the caller passes the identity it already has from the catalog.
+    throw new Error('loadSessionDetail: live path uses loadSessionDetailLive')
+  }
+  const payload = await fetchJson(`/fixtures/session__${key}.json`, { timeout: 20000 })
+  const ids = (payload.clips ?? []).map((c) => c.clip_id).filter(Boolean)
+  const clips = (
+    await pooled(ids, 8, async (id) => {
+      try {
+        return await fetchJson(`/fixtures/clip__${encodeURIComponent(id)}.json`)
+      } catch {
+        // One unreadable clip must not take the session down with it.
+        return null
+      }
+    })
+  ).filter(Boolean)
+  return { key, payload, clips }
+}
+
+/**
+ * The live API's own index is already a list of summaries, so it plays the part
+ * `catalog.json` plays offline: one request for the corpus, details on demand.
+ */
 async function fromBackend() {
   const version = await fetchJson(`${BASE}/version`)
-  const index = await fetchJson(`${BASE}/clips`)
-  const clips = await Promise.all(
-    index.map((row) => fetchJson(`${BASE}/clips/${encodeURIComponent(row.clip_id)}`))
-  )
+  const index = await fetchJson(`${BASE}/clips`, { timeout: 20000 })
+  return { clips: index, sessions: [], version, source: SOURCE.LIVE }
+}
 
-  // One request per distinct (session_key, driver_number) the clips actually reference,
-  // deduped — the backend serves a session per driver, and the corpus now spans several.
-  const pairs = new Map()
-  for (const clip of clips) {
-    const { session_key, driver_number } = clip.identity ?? {}
-    if (session_key == null || driver_number == null) continue
-    pairs.set(`${session_key}/${driver_number}`, { session_key, driver_number, identity: clip.identity })
+/** `loadSessionDetail` for the live API, which keys sessions by session_key/driver_number. */
+export async function loadSessionDetailLive(key, identity) {
+  const { session_key, driver_number } = identity ?? {}
+  let payload = null
+  if (session_key != null && driver_number != null) {
+    try {
+      payload = await fetchJson(`${BASE}/session/${session_key}/${driver_number}`, { timeout: 20000 })
+    } catch {
+      // Survivable: every panel except the lap chart reads from the clips.
+      payload = null
+    }
   }
-
-  const sessions = (
-    await Promise.all(
-      [...pairs.values()].map(async ({ session_key, driver_number, identity }) => {
-        try {
-          return {
-            key: sessionKeyOf(identity),
-            payload: await fetchJson(`${BASE}/session/${session_key}/${driver_number}`),
-          }
-        } catch {
-          // A missing session fixture is survivable — every panel except the lap chart
-          // reads from the clips. Degrade, don't fail.
-          return null
-        }
-      })
-    )
+  const ids = (payload?.clips ?? []).map((c) => c.clip_id).filter(Boolean)
+  const clips = (
+    await pooled(ids, 8, async (id) => {
+      try {
+        return await fetchJson(`${BASE}/clips/${encodeURIComponent(id)}`)
+      } catch {
+        return null
+      }
+    })
   ).filter(Boolean)
-
-  return { clips, sessions, version, source: SOURCE.LIVE }
+  return { key, payload, clips }
 }
 
 export async function loadSession() {

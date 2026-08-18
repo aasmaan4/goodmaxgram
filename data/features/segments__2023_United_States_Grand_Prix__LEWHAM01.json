@@ -1,0 +1,897 @@
+{
+  "race_id": "2023_United_States_Grand_Prix",
+  "driver_id": "LEWHAM01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 1003.2,
+    "driver": 1860.1
+  },
+  "decision_boundary_hz": 1431.6,
+  "separation_ratio": 2.944,
+  "segments_pooled": 40,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_United_States_Grand_Prix_LEWHAM01_44_20231022_203411",
+      "lap_number": 18,
+      "transcription": "And, Lewis, do you think you've got another five laps on this tyre? Do you reckon you could handle it? No, I'm not sure, man. It's pretty tough. Okay.",
+      "segments": [
+        {
+          "start": 4.885,
+          "end": 8.605,
+          "hnr": -0.659,
+          "centroid": 1734.1,
+          "channel": "driver",
+          "duration_s": 3.72
+        }
+      ],
+      "driver_speech_s": 3.72,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 3.72,
+        "voiced_s": 3.627,
+        "f0_mean": 141.1266,
+        "f0_std": 37.9485,
+        "f0_range": 130.6236,
+        "voiced_fraction": 0.1735,
+        "rms_mean": 0.2121,
+        "intensity_mean": 78.4231,
+        "intensity_std": 4.162,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.2513,
+        "shimmer": 10.3839,
+        "hnr": -0.5977,
+        "word_count": 29,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_LEWHAM01_44_20231022_203531",
+      "lap_number": 19,
+      "transcription": "And Lewis, do you think you've got another five laps on this tyre? Do you reckon you could handle it? No, I'm not sure, man. It's pretty tough. Okay.",
+      "segments": [
+        {
+          "start": 2.843,
+          "end": 3.443,
+          "hnr": 5.421,
+          "centroid": 1240.0,
+          "channel": "engineer",
+          "duration_s": 0.6
+        },
+        {
+          "start": 6.736,
+          "end": 10.083,
+          "hnr": -0.224,
+          "centroid": 1738.8,
+          "channel": "driver",
+          "duration_s": 3.347
+        }
+      ],
+      "driver_speech_s": 3.347,
+      "engineer_speech_s": 0.6,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 3.347,
+        "voiced_s": 3.253,
+        "f0_mean": 151.42,
+        "f0_std": 28.971,
+        "f0_range": 92.673,
+        "voiced_fraction": 0.1705,
+        "rms_mean": 0.1335,
+        "intensity_mean": 74.5857,
+        "intensity_std": 4.0208,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.4423,
+        "shimmer": 8.8769,
+        "hnr": -0.7632,
+        "word_count": 25,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_LEWHAM01_44_20231022_203804",
+      "lap_number": 20,
+      "transcription": "So the staff are now inside our pit window. No sh** man! I'm struggling out here!",
+      "segments": [
+        {
+          "start": 6.259,
+          "end": 9.325,
+          "hnr": 12.386,
+          "centroid": 1108.7,
+          "channel": "engineer",
+          "duration_s": 3.066
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.066,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.066,
+        "voiced_s": 2.96,
+        "f0_mean": 141.3371,
+        "f0_std": 52.2065,
+        "f0_range": 139.0024,
+        "voiced_fraction": 0.7066,
+        "rms_mean": 0.1408,
+        "intensity_mean": 73.9817,
+        "intensity_std": 5.4927,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5172,
+        "shimmer": 8.3076,
+        "hnr": 10.4171,
+        "word_count": 16,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_LEWHAM01_44_20231022_204020",
+      "lap_number": 22,
+      "transcription": "We're coming out so far, am I? Yeah, it could be, we are just offsetting.",
+      "segments": [
+        {
+          "start": 4.308,
+          "end": 5.668,
+          "hnr": 2.593,
+          "centroid": 1303.2,
+          "channel": "engineer",
+          "duration_s": 1.36
+        },
+        {
+          "start": 7.481,
+          "end": 8.055,
+          "hnr": 1.897,
+          "centroid": 1265.9,
+          "channel": "engineer",
+          "duration_s": 0.574
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.934,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.934,
+        "voiced_s": 1.84,
+        "f0_mean": 134.2734,
+        "f0_std": 40.8734,
+        "f0_range": 133.9296,
+        "voiced_fraction": 0.4967,
+        "rms_mean": 0.1159,
+        "intensity_mean": 71.7222,
+        "intensity_std": 6.2755,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2961,
+        "shimmer": 9.9223,
+        "hnr": 2.4727,
+        "word_count": 15,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4839,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_LEWHAM01_44_20231022_204339",
+      "lap_number": 24,
+      "transcription": "Sector 1 looks better last time, so neutral to Norris and the Staffan. Norris was a 41-4.",
+      "segments": [
+        {
+          "start": 0.427,
+          "end": 1.253,
+          "hnr": 2.761,
+          "centroid": 1967.6,
+          "channel": "driver",
+          "duration_s": 0.826
+        },
+        {
+          "start": 1.56,
+          "end": 2.32,
+          "hnr": 5.647,
+          "centroid": 1421.1,
+          "channel": "engineer",
+          "duration_s": 0.76
+        },
+        {
+          "start": 2.347,
+          "end": 3.053,
+          "hnr": 4.314,
+          "centroid": 1676.3,
+          "channel": "driver",
+          "duration_s": 0.706
+        },
+        {
+          "start": 3.613,
+          "end": 4.413,
+          "hnr": 3.128,
+          "centroid": 1775.3,
+          "channel": "driver",
+          "duration_s": 0.8
+        },
+        {
+          "start": 5.507,
+          "end": 5.96,
+          "hnr": 4.836,
+          "centroid": 1845.3,
+          "channel": "driver",
+          "duration_s": 0.453
+        },
+        {
+          "start": 6.0,
+          "end": 6.387,
+          "hnr": 8.67,
+          "centroid": 529.7,
+          "channel": "engineer",
+          "duration_s": 0.387
+        }
+      ],
+      "driver_speech_s": 2.785,
+      "engineer_speech_s": 1.147,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.785,
+        "voiced_s": 2.64,
+        "f0_mean": 117.2571,
+        "f0_std": 13.8915,
+        "f0_range": 40.1738,
+        "voiced_fraction": 0.3333,
+        "rms_mean": 0.0953,
+        "intensity_mean": 70.0014,
+        "intensity_std": 6.0924,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9024,
+        "shimmer": 13.8534,
+        "hnr": 3.4504,
+        "word_count": 12,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4967,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      },
+      "engineer_prosody": {
+        "duration_s": 1.147,
+        "voiced_s": 1.053,
+        "f0_mean": 124.4375,
+        "f0_std": 23.9686,
+        "f0_range": 47.9801,
+        "voiced_fraction": 0.6591,
+        "rms_mean": 0.0907,
+        "intensity_mean": 70.3905,
+        "intensity_std": 5.7591,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9096,
+        "shimmer": 11.3469,
+        "hnr": 5.5703,
+        "word_count": 5,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7624,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_LEWHAM01_44_20231022_204750",
+      "lap_number": 26,
+      "transcription": "So we can use these tyres, Norris pushing more in.",
+      "segments": [
+        {
+          "start": 2.779,
+          "end": 3.232,
+          "hnr": 4.902,
+          "centroid": 1148.5,
+          "channel": "engineer",
+          "duration_s": 0.453
+        },
+        {
+          "start": 3.285,
+          "end": 4.325,
+          "hnr": 4.064,
+          "centroid": 2140.8,
+          "channel": "driver",
+          "duration_s": 1.04
+        },
+        {
+          "start": 5.485,
+          "end": 7.339,
+          "hnr": -0.957,
+          "centroid": 1738.2,
+          "channel": "driver",
+          "duration_s": 1.854
+        }
+      ],
+      "driver_speech_s": 2.894,
+      "engineer_speech_s": 0.453,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.894,
+        "voiced_s": 2.8,
+        "f0_mean": 119.3072,
+        "f0_std": 28.3778,
+        "f0_range": 97.0846,
+        "voiced_fraction": 0.2325,
+        "rms_mean": 0.1664,
+        "intensity_mean": 75.8828,
+        "intensity_std": 5.3546,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9862,
+        "shimmer": 9.0446,
+        "hnr": 0.6668,
+        "word_count": 9,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": 0.2861,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_LEWHAM01_44_20231022_204853",
+      "lap_number": 27,
+      "transcription": "Give me a hell of a gap close.",
+      "segments": [
+        {
+          "start": 1.027,
+          "end": 2.613,
+          "hnr": 2.615,
+          "centroid": 1255.5,
+          "channel": "engineer",
+          "duration_s": 1.586
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.586,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.586,
+        "voiced_s": 1.48,
+        "f0_mean": 133.2242,
+        "f0_std": 33.948,
+        "f0_range": 84.2566,
+        "voiced_fraction": 0.6504,
+        "rms_mean": 0.1939,
+        "intensity_mean": 76.2621,
+        "intensity_std": 7.0563,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0192,
+        "shimmer": 10.7923,
+        "hnr": 2.4736,
+        "word_count": 8,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_LEWHAM01_44_20231022_205003",
+      "lap_number": 27,
+      "transcription": "Give me a hell of a gap, close. Yeah, copy loose. Let's just see what we can do.",
+      "segments": [
+        {
+          "start": 3.001,
+          "end": 4.455,
+          "hnr": 2.457,
+          "centroid": 1263.5,
+          "channel": "engineer",
+          "duration_s": 1.454
+        },
+        {
+          "start": 5.628,
+          "end": 6.535,
+          "hnr": 5.337,
+          "centroid": 339.2,
+          "channel": "engineer",
+          "duration_s": 0.907
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.361,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.361,
+        "voiced_s": 2.267,
+        "f0_mean": 156.4346,
+        "f0_std": 44.7934,
+        "f0_range": 133.1088,
+        "voiced_fraction": 0.6324,
+        "rms_mean": 0.1634,
+        "intensity_mean": 74.4548,
+        "intensity_std": 6.5495,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.1949,
+        "shimmer": 13.8848,
+        "hnr": 3.7695,
+        "word_count": 18,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3319,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_LEWHAM01_44_20231022_205214",
+      "lap_number": 29,
+      "transcription": "So Captain Norris now down to 5.8 with the Stappen is through. Norris was 43 1 when they're battling.",
+      "segments": [
+        {
+          "start": 0.725,
+          "end": 1.739,
+          "hnr": 5.62,
+          "centroid": 1176.85,
+          "channel": "engineer",
+          "duration_s": 1.014
+        },
+        {
+          "start": 4.085,
+          "end": 5.085,
+          "hnr": 6.345,
+          "centroid": 2170.2,
+          "channel": "driver",
+          "duration_s": 1.0
+        },
+        {
+          "start": 5.272,
+          "end": 5.685,
+          "hnr": 5.496,
+          "centroid": 1117.7,
+          "channel": "engineer",
+          "duration_s": 0.413
+        }
+      ],
+      "driver_speech_s": 1.0,
+      "engineer_speech_s": 1.427,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.0,
+        "voiced_s": 0.747,
+        "f0_mean": 136.8211,
+        "f0_std": 11.1719,
+        "f0_range": 38.0618,
+        "voiced_fraction": 0.3553,
+        "rms_mean": 0.1013,
+        "intensity_mean": 67.8141,
+        "intensity_std": 11.0142,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6351,
+        "shimmer": 10.3291,
+        "hnr": 5.9693,
+        "word_count": 8,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 1.427,
+        "voiced_s": 1.333,
+        "f0_mean": 144.4012,
+        "f0_std": 48.1601,
+        "f0_range": 123.7474,
+        "voiced_fraction": 0.5315,
+        "rms_mean": 0.0626,
+        "intensity_mean": 67.2587,
+        "intensity_std": 5.0484,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.9439,
+        "shimmer": 17.4602,
+        "hnr": 4.6836,
+        "word_count": 11,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7123,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_LEWHAM01_44_20231022_205511",
+      "lap_number": 31,
+      "transcription": "Let me know where I'll stop.",
+      "segments": [
+        {
+          "start": 0.483,
+          "end": 2.109,
+          "hnr": 4.169,
+          "centroid": 1160.1,
+          "channel": "engineer",
+          "duration_s": 1.626
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.626,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.626,
+        "voiced_s": 1.52,
+        "f0_mean": 134.3116,
+        "f0_std": 37.6862,
+        "f0_range": 93.7448,
+        "voiced_fraction": 0.7008,
+        "rms_mean": 0.1857,
+        "intensity_mean": 75.0045,
+        "intensity_std": 7.1606,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2373,
+        "shimmer": 10.9758,
+        "hnr": 4.1689,
+        "word_count": 6,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_LEWHAM01_44_20231022_210212",
+      "lap_number": 35,
+      "transcription": "Massive thrown away. Okay, it's more like Norris is coming to you.",
+      "segments": [
+        {
+          "start": 2.643,
+          "end": 3.963,
+          "hnr": 1.917,
+          "centroid": 1264.4,
+          "channel": "engineer",
+          "duration_s": 1.32
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.32,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.32,
+        "voiced_s": 1.227,
+        "f0_mean": 152.4088,
+        "f0_std": 11.7639,
+        "f0_range": 22.4449,
+        "voiced_fraction": 0.3627,
+        "rms_mean": 0.2847,
+        "intensity_mean": 81.7143,
+        "intensity_std": 3.8212,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1996,
+        "shimmer": 7.2944,
+        "hnr": 2.1045,
+        "word_count": 12,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_LEWHAM01_44_20231022_210215",
+      "lap_number": 35,
+      "transcription": "I'm a bit confident, but this thing's freaking dusty stuff.",
+      "segments": [
+        {
+          "start": 0.525,
+          "end": 5.059,
+          "hnr": 1.697,
+          "centroid": 1693.3,
+          "channel": "driver",
+          "duration_s": 4.534
+        }
+      ],
+      "driver_speech_s": 4.534,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 4.534,
+        "voiced_s": 4.44,
+        "f0_mean": 163.9131,
+        "f0_std": 63.9521,
+        "f0_range": 185.6394,
+        "voiced_fraction": 0.4095,
+        "rms_mean": 0.2241,
+        "intensity_mean": 79.0852,
+        "intensity_std": 3.9665,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.3668,
+        "shimmer": 8.2118,
+        "hnr": 1.7652,
+        "word_count": 10,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_LEWHAM01_44_20231022_211842",
+      "lap_number": 44,
+      "transcription": "Thank you.",
+      "segments": [
+        {
+          "start": 0.059,
+          "end": 2.259,
+          "hnr": null,
+          "centroid": null,
+          "channel": "unknown",
+          "duration_s": 2.2
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_LEWHAM01_44_20231022_211848",
+      "lap_number": 44,
+      "transcription": "Sir, we got the match! Yeah, you're pulling him, mate. You're pulling him in. So, forecast P2 may be the win.",
+      "segments": [
+        {
+          "start": 4.416,
+          "end": 6.109,
+          "hnr": 3.693,
+          "centroid": 1332.6,
+          "channel": "engineer",
+          "duration_s": 1.693
+        },
+        {
+          "start": 6.643,
+          "end": 7.096,
+          "hnr": 8.048,
+          "centroid": 620.9,
+          "channel": "engineer",
+          "duration_s": 0.453
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.146,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.146,
+        "voiced_s": 2.04,
+        "f0_mean": 147.9429,
+        "f0_std": 60.112,
+        "f0_range": 139.4238,
+        "voiced_fraction": 0.6429,
+        "rms_mean": 0.1693,
+        "intensity_mean": 75.6681,
+        "intensity_std": 5.5687,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.7831,
+        "shimmer": 9.1012,
+        "hnr": 4.0774,
+        "word_count": 21,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1993,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_LEWHAM01_44_20231022_212217",
+      "lap_number": 47,
+      "transcription": "These guys are quick working on the hard. Yeah, you're still chipping away, mate. You're still chipping away.",
+      "segments": [
+        {
+          "start": 0.576,
+          "end": 2.989,
+          "hnr": 2.984,
+          "centroid": 993.8,
+          "channel": "engineer",
+          "duration_s": 2.413
+        },
+        {
+          "start": 3.923,
+          "end": 4.589,
+          "hnr": 3.434,
+          "centroid": 1551.6,
+          "channel": "driver",
+          "duration_s": 0.666
+        },
+        {
+          "start": 4.616,
+          "end": 5.083,
+          "hnr": 9.52,
+          "centroid": 712.4,
+          "channel": "engineer",
+          "duration_s": 0.467
+        }
+      ],
+      "driver_speech_s": 0.666,
+      "engineer_speech_s": 2.88,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.88,
+        "voiced_s": 2.787,
+        "f0_mean": 145.935,
+        "f0_std": 45.1323,
+        "f0_range": 118.0633,
+        "voiced_fraction": 0.6564,
+        "rms_mean": 0.2215,
+        "intensity_mean": 78.3234,
+        "intensity_std": 5.3306,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.984,
+        "shimmer": 9.8925,
+        "hnr": 3.8918,
+        "word_count": 15,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.361,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_LEWHAM01_44_20231022_212741",
+      "lap_number": 50,
+      "transcription": "Nice work, Lewis. We've got Verstappen, he is five seconds ahead. He is managing a brakes issue, though.",
+      "segments": [
+        {
+          "start": 4.605,
+          "end": 5.072,
+          "hnr": 5.677,
+          "centroid": 2485.1,
+          "channel": "driver",
+          "duration_s": 0.467
+        },
+        {
+          "start": 6.152,
+          "end": 7.579,
+          "hnr": 4.616,
+          "centroid": 1625.9,
+          "channel": "driver",
+          "duration_s": 1.427
+        }
+      ],
+      "driver_speech_s": 1.894,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.894,
+        "voiced_s": 1.773,
+        "f0_mean": 128.3858,
+        "f0_std": 20.1374,
+        "f0_range": 34.4563,
+        "voiced_fraction": 0.3919,
+        "rms_mean": 0.0891,
+        "intensity_mean": 69.8251,
+        "intensity_std": 5.9798,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6569,
+        "shimmer": 12.4857,
+        "hnr": 4.8941,
+        "word_count": 18,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3631,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_LEWHAM01_44_20231022_214250",
+      "lap_number": 56,
+      "transcription": "Lois, really well done. We could have done a few things better, but your driving was great and nice to see that we did it real fast. The pace of the car was there to win it. Your driving was amazing. Congratulations.",
+      "segments": [
+        {
+          "start": 1.725,
+          "end": 2.419,
+          "hnr": 9.885,
+          "centroid": 575.5,
+          "channel": "engineer",
+          "duration_s": 0.694
+        },
+        {
+          "start": 7.685,
+          "end": 8.139,
+          "hnr": 8.432,
+          "centroid": 2057.7,
+          "channel": "driver",
+          "duration_s": 0.454
+        },
+        {
+          "start": 9.099,
+          "end": 9.539,
+          "hnr": 3.013,
+          "centroid": 610.4,
+          "channel": "engineer",
+          "duration_s": 0.44
+        },
+        {
+          "start": 11.059,
+          "end": 11.512,
+          "hnr": 6.195,
+          "centroid": 857.5,
+          "channel": "engineer",
+          "duration_s": 0.453
+        },
+        {
+          "start": 13.765,
+          "end": 14.312,
+          "hnr": 8.214,
+          "centroid": 598.3,
+          "channel": "engineer",
+          "duration_s": 0.547
+        }
+      ],
+      "driver_speech_s": 0.454,
+      "engineer_speech_s": 2.134,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.134,
+        "voiced_s": 2.04,
+        "f0_mean": 121.8561,
+        "f0_std": 14.6396,
+        "f0_range": 40.4465,
+        "voiced_fraction": 0.6826,
+        "rms_mean": 0.1508,
+        "intensity_mean": 74.5348,
+        "intensity_std": 6.2569,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7514,
+        "shimmer": 12.5251,
+        "hnr": 7.6847,
+        "word_count": 35,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.8305,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    }
+  ]
+}

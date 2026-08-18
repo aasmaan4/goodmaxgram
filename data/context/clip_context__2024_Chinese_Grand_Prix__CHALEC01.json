@@ -1,0 +1,996 @@
+{
+  "meta": {
+    "race_id": "2024_Chinese_Grand_Prix",
+    "driver_id": "CHALEC01",
+    "driver_number": 16,
+    "session_key": 9673,
+    "meeting_key": 1233,
+    "gmt_offset": "08:00:00",
+    "location": "Shanghai",
+    "meeting_name": "Chinese Grand Prix",
+    "driver_full_name": "Charles LECLERC",
+    "driver_acronym": "LEC",
+    "team_name": "Ferrari",
+    "headshot_url": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/C/CHALEC01_Charles_Leclerc/chalec01.png.transform/1col/image.png",
+    "source": "OpenF1 api.openf1.org/v1 (unofficial, not F1-affiliated)",
+    "track_outline": [
+      [
+        -6333,
+        3615
+      ],
+      [
+        -6297,
+        3600
+      ],
+      [
+        -6167,
+        3527
+      ],
+      [
+        -6091,
+        3469
+      ],
+      [
+        -6005,
+        3393
+      ],
+      [
+        -5915,
+        3303
+      ],
+      [
+        -5838,
+        3215
+      ],
+      [
+        -5782,
+        3146
+      ],
+      [
+        -5731,
+        3078
+      ],
+      [
+        -5676,
+        2999
+      ],
+      [
+        -5629,
+        -1592
+      ],
+      [
+        -5627,
+        -1681
+      ],
+      [
+        -5617,
+        2905
+      ],
+      [
+        -5616,
+        -1764
+      ],
+      [
+        -5611,
+        -1453
+      ],
+      [
+        -5592,
+        -1866
+      ],
+      [
+        -5568,
+        -1321
+      ],
+      [
+        -5559,
+        2807
+      ],
+      [
+        -5551,
+        -1286
+      ],
+      [
+        -5546,
+        -1988
+      ],
+      [
+        -5508,
+        -1215
+      ],
+      [
+        -5474,
+        -1169
+      ],
+      [
+        -5470,
+        -2116
+      ],
+      [
+        -5456,
+        2610
+      ],
+      [
+        -5425,
+        2549
+      ],
+      [
+        -5379,
+        -2227
+      ],
+      [
+        -5369,
+        -1070
+      ],
+      [
+        -5322,
+        2323
+      ],
+      [
+        -5313,
+        -1035
+      ],
+      [
+        -5260,
+        -2335
+      ],
+      [
+        -5256,
+        -1009
+      ],
+      [
+        -5239,
+        2133
+      ],
+      [
+        -5188,
+        2018
+      ],
+      [
+        -5170,
+        -2396
+      ],
+      [
+        -5147,
+        -982
+      ],
+      [
+        -5131,
+        1888
+      ],
+      [
+        -5107,
+        -980
+      ],
+      [
+        -5075,
+        1769
+      ],
+      [
+        -5022,
+        1661
+      ],
+      [
+        -5009,
+        -990
+      ],
+      [
+        -4997,
+        -2480
+      ],
+      [
+        -4962,
+        -1005
+      ],
+      [
+        -4961,
+        1543
+      ],
+      [
+        -4922,
+        -1024
+      ],
+      [
+        -4846,
+        1354
+      ],
+      [
+        -4818,
+        -1107
+      ],
+      [
+        -4776,
+        -2542
+      ],
+      [
+        -4776,
+        -1172
+      ],
+      [
+        -4767,
+        -1565
+      ],
+      [
+        -4757,
+        -1216
+      ],
+      [
+        -4749,
+        -1479
+      ],
+      [
+        -4741,
+        -1439
+      ],
+      [
+        -4741,
+        -1271
+      ],
+      [
+        -4734,
+        -1371
+      ],
+      [
+        -4711,
+        1175
+      ],
+      [
+        -4604,
+        1062
+      ],
+      [
+        -4537,
+        -2561
+      ],
+      [
+        -4462,
+        941
+      ],
+      [
+        -4397,
+        -2555
+      ],
+      [
+        -4281,
+        825
+      ],
+      [
+        -4162,
+        -2523
+      ],
+      [
+        -4139,
+        758
+      ],
+      [
+        -3991,
+        709
+      ],
+      [
+        -3958,
+        -2481
+      ],
+      [
+        -3896,
+        687
+      ],
+      [
+        -3608,
+        -2397
+      ],
+      [
+        -3604,
+        665
+      ],
+      [
+        -3453,
+        679
+      ],
+      [
+        -3405,
+        -2348
+      ],
+      [
+        -3317,
+        708
+      ],
+      [
+        -3144,
+        -2284
+      ],
+      [
+        -3073,
+        804
+      ],
+      [
+        -3037,
+        -2259
+      ],
+      [
+        -2966,
+        866
+      ],
+      [
+        -2843,
+        956
+      ],
+      [
+        -2687,
+        1111
+      ],
+      [
+        -2679,
+        -2172
+      ],
+      [
+        -2626,
+        1187
+      ],
+      [
+        -2563,
+        1279
+      ],
+      [
+        -2521,
+        -2132
+      ],
+      [
+        -2478,
+        1426
+      ],
+      [
+        -2421,
+        1540
+      ],
+      [
+        -2364,
+        -2093
+      ],
+      [
+        -2344,
+        1709
+      ],
+      [
+        -2251,
+        1892
+      ],
+      [
+        -2145,
+        -2039
+      ],
+      [
+        -2075,
+        2136
+      ],
+      [
+        -1938,
+        2259
+      ],
+      [
+        -1867,
+        2307
+      ],
+      [
+        -1731,
+        2377
+      ],
+      [
+        388,
+        4495
+      ],
+      [
+        484,
+        4341
+      ],
+      [
+        582,
+        4186
+      ],
+      [
+        712,
+        3978
+      ],
+      [
+        785,
+        3862
+      ],
+      [
+        900,
+        3678
+      ],
+      [
+        993,
+        3532
+      ],
+      [
+        1119,
+        3332
+      ],
+      [
+        1279,
+        3078
+      ],
+      [
+        1407,
+        2874
+      ],
+      [
+        1511,
+        2710
+      ],
+      [
+        1598,
+        2574
+      ],
+      [
+        1702,
+        2408
+      ],
+      [
+        1770,
+        2302
+      ],
+      [
+        1833,
+        2202
+      ],
+      [
+        1893,
+        2108
+      ],
+      [
+        1936,
+        2039
+      ],
+      [
+        1955,
+        2007
+      ],
+      [
+        2024,
+        1899
+      ],
+      [
+        2060,
+        1841
+      ],
+      [
+        2142,
+        1712
+      ],
+      [
+        2257,
+        1530
+      ],
+      [
+        2279,
+        1495
+      ],
+      [
+        2343,
+        1396
+      ],
+      [
+        2403,
+        1302
+      ],
+      [
+        2416,
+        1280
+      ],
+      [
+        2529,
+        1104
+      ],
+      [
+        2532,
+        1100
+      ],
+      [
+        2597,
+        993
+      ],
+      [
+        2608,
+        976
+      ],
+      [
+        2743,
+        763
+      ],
+      [
+        2756,
+        744
+      ],
+      [
+        2848,
+        600
+      ],
+      [
+        2852,
+        595
+      ],
+      [
+        2972,
+        408
+      ],
+      [
+        3020,
+        335
+      ],
+      [
+        3052,
+        284
+      ],
+      [
+        3123,
+        174
+      ],
+      [
+        3188,
+        71
+      ],
+      [
+        3211,
+        36
+      ],
+      [
+        3296,
+        -93
+      ],
+      [
+        3355,
+        -186
+      ],
+      [
+        3421,
+        -288
+      ],
+      [
+        3462,
+        -353
+      ],
+      [
+        3583,
+        -537
+      ],
+      [
+        3625,
+        -605
+      ],
+      [
+        3682,
+        -690
+      ],
+      [
+        3742,
+        -787
+      ],
+      [
+        3833,
+        -928
+      ],
+      [
+        3842,
+        -940
+      ],
+      [
+        4065,
+        -1288
+      ],
+      [
+        4089,
+        -1323
+      ],
+      [
+        4206,
+        -1503
+      ],
+      [
+        4210,
+        -1512
+      ],
+      [
+        4302,
+        -1652
+      ],
+      [
+        4406,
+        -1814
+      ],
+      [
+        4407,
+        -1814
+      ],
+      [
+        4496,
+        -1950
+      ],
+      [
+        4550,
+        -2032
+      ],
+      [
+        4575,
+        -2071
+      ],
+      [
+        4650,
+        -2184
+      ],
+      [
+        4656,
+        -2193
+      ],
+      [
+        4704,
+        -2266
+      ],
+      [
+        4738,
+        -2315
+      ],
+      [
+        4876,
+        -2520
+      ],
+      [
+        4896,
+        -2549
+      ],
+      [
+        4987,
+        -2687
+      ],
+      [
+        5030,
+        -2751
+      ],
+      [
+        5080,
+        -3603
+      ],
+      [
+        5119,
+        -3615
+      ],
+      [
+        5145,
+        -2921
+      ],
+      [
+        5153,
+        -3621
+      ],
+      [
+        5162,
+        -2945
+      ],
+      [
+        5171,
+        -3623
+      ],
+      [
+        5215,
+        -3624
+      ],
+      [
+        5244,
+        -3622
+      ],
+      [
+        5250,
+        -3080
+      ],
+      [
+        5283,
+        -3613
+      ],
+      [
+        5292,
+        -3146
+      ],
+      [
+        5297,
+        -3609
+      ],
+      [
+        5305,
+        -3167
+      ],
+      [
+        5329,
+        -3207
+      ],
+      [
+        5344,
+        -3581
+      ],
+      [
+        5368,
+        -3279
+      ],
+      [
+        5371,
+        -3551
+      ],
+      [
+        5381,
+        -3310
+      ],
+      [
+        5387,
+        -3517
+      ],
+      [
+        5398,
+        -3474
+      ],
+      [
+        5400,
+        -3390
+      ]
+    ]
+  },
+  "clips": [
+    {
+      "clip_id": "2024_Chinese_Grand_Prix_CHALEC01_16_20240421_073048",
+      "driver_id": "CHALEC01",
+      "driver_number": 16,
+      "message_timestamp_utc": "2024-04-21T06:30:58.469000+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "And this last lap, we're quicker everywhere.",
+      "transcription_chars": 44,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2024_Chinese_Grand_Prix_CHALEC01_16_20240421_082521",
+      "driver_id": "CHALEC01",
+      "driver_number": 16,
+      "message_timestamp_utc": "2024-04-21T07:25:29.529000+00:00",
+      "lap_number": 13,
+      "lap_assignment_confidence": "high",
+      "transcription": "Happy to go longer if we need to, but the pace is decent.",
+      "transcription_chars": 57,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": {
+        "seconds_after_radio": 25.0,
+        "direction": "made",
+        "other_driver_number": 11,
+        "position": 3
+      },
+      "track_position": {
+        "x": 3123,
+        "y": 174
+      },
+      "context": {
+        "lap_number": 13,
+        "date_start": "2024-04-21T07:24:08.290000+00:00",
+        "lap_duration": 102.079,
+        "sector_durations": [
+          27.348,
+          30.754,
+          43.977
+        ],
+        "i1_speed": 271,
+        "i2_speed": 263,
+        "st_speed": 308,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 1,
+        "tyre_age": 12,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 30.5,
+        "air_temp": 18.8,
+        "rainfall": false,
+        "humidity": 66.0,
+        "position": 4,
+        "gap_ahead": 6.665,
+        "gap_to_leader": 18.703,
+        "under_pressure": false,
+        "samples": 376,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 39.5544,
+        "throttle_variance": 40.0485,
+        "brake_applications": 11,
+        "throttle_reversals": 31,
+        "throttle_mean": 62.8803,
+        "speed_max": 310,
+        "speed_mean": 188.891,
+        "lap_delta": 0.14,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Chinese_Grand_Prix_CHALEC01_16_20240421_090457",
+      "driver_id": "CHALEC01",
+      "driver_number": 16,
+      "message_timestamp_utc": "2024-04-21T08:05:28.179000+00:00",
+      "lap_number": 33,
+      "lap_assignment_confidence": "high",
+      "transcription": "In \"Suggestion Sock Five\".",
+      "transcription_chars": 26,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": 11.8,
+        "category": "Other",
+        "flag": null,
+        "scope": null,
+        "sector": null,
+        "message": "FIA STEWARDS: TURN 6 INCIDENT INVOLVING CARS 20 (MAG) AND 22 (TSU) UNDER INVESTIGATION - CAUSING A COLLISION"
+      },
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -4711,
+        "y": 1175
+      },
+      "context": {
+        "lap_number": 33,
+        "date_start": "2024-04-21T08:04:51.035000+00:00",
+        "lap_duration": 99.384,
+        "sector_durations": [
+          26.529,
+          29.829,
+          43.026
+        ],
+        "i1_speed": 275,
+        "i2_speed": 268,
+        "st_speed": 309,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 11,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 4,
+        "track_temp": 28.8,
+        "air_temp": 18.3,
+        "rainfall": false,
+        "humidity": 67.0,
+        "position": 4,
+        "gap_ahead": 1.249,
+        "gap_to_leader": 2.415,
+        "under_pressure": false,
+        "samples": 384,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 40.039,
+        "throttle_variance": 40.6224,
+        "brake_applications": 10,
+        "throttle_reversals": 25,
+        "throttle_mean": 64.0026,
+        "speed_max": 311,
+        "speed_mean": 196.8464,
+        "lap_delta": null,
+        "excluded_reason": "non_green"
+      }
+    },
+    {
+      "clip_id": "2024_Chinese_Grand_Prix_CHALEC01_16_20240421_092439",
+      "driver_id": "CHALEC01",
+      "driver_number": 16,
+      "message_timestamp_utc": "2024-04-21T08:24:58.805000+00:00",
+      "lap_number": 45,
+      "lap_assignment_confidence": "high",
+      "transcription": "And we need secondary KC position two, KC position two.",
+      "transcription_chars": 55,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -5551,
+        "y": -1286
+      },
+      "context": {
+        "lap_number": 45,
+        "date_start": "2024-04-21T08:24:49.349000+00:00",
+        "lap_duration": 100.025,
+        "sector_durations": [
+          26.729,
+          30.136,
+          43.16
+        ],
+        "i1_speed": 277,
+        "i2_speed": 268,
+        "st_speed": 311,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 23,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 27.8,
+        "air_temp": 18.4,
+        "rainfall": false,
+        "humidity": 67.0,
+        "position": 4,
+        "gap_ahead": 1.717,
+        "gap_to_leader": 14.141,
+        "under_pressure": false,
+        "samples": 382,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 40.3107,
+        "throttle_variance": 40.2907,
+        "brake_applications": 12,
+        "throttle_reversals": 29,
+        "throttle_mean": 62.4188,
+        "speed_max": 312,
+        "speed_mean": 192.788,
+        "lap_delta": 0.0,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Chinese_Grand_Prix_CHALEC01_16_20240421_092928",
+      "driver_id": "CHALEC01",
+      "driver_number": 16,
+      "message_timestamp_utc": "2024-04-21T08:29:32.115000+00:00",
+      "lap_number": 47,
+      "lap_assignment_confidence": "high",
+      "transcription": "Good job at turns one, two, three, this lap.",
+      "transcription_chars": 44,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 4550,
+        "y": -2032
+      },
+      "context": {
+        "lap_number": 47,
+        "date_start": "2024-04-21T08:28:09.575000+00:00",
+        "lap_duration": 100.316,
+        "sector_durations": [
+          26.713,
+          30.036,
+          43.567
+        ],
+        "i1_speed": 276,
+        "i2_speed": 269,
+        "st_speed": 310,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 25,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 27.6,
+        "air_temp": 18.2,
+        "rainfall": false,
+        "humidity": 67.0,
+        "position": 4,
+        "gap_ahead": 2.151,
+        "gap_to_leader": 15.741,
+        "under_pressure": false,
+        "samples": 389,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 40.2295,
+        "throttle_variance": 39.7185,
+        "brake_applications": 11,
+        "throttle_reversals": 25,
+        "throttle_mean": 63.7121,
+        "speed_max": 312,
+        "speed_mean": 193.8792,
+        "lap_delta": 0.092,
+        "excluded_reason": null
+      }
+    }
+  ]
+}

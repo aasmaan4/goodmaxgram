@@ -1,0 +1,471 @@
+{
+  "race_id": "2023_Hungarian_Grand_Prix",
+  "driver_id": "GEORUS01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 1261.9,
+    "driver": 2256.6
+  },
+  "decision_boundary_hz": 1759.2,
+  "separation_ratio": 3.173,
+  "segments_pooled": 23,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Hungarian_Grand_Prix_GEORUS01_63_20230723_131921",
+      "lap_number": null,
+      "transcription": "Brakes are quite hot on the front. Probably need a fan. Yeah, it could be way on it.",
+      "segments": [
+        {
+          "start": 1.951,
+          "end": 2.364,
+          "hnr": 4.063,
+          "centroid": 993.5,
+          "channel": "engineer",
+          "duration_s": 0.413
+        },
+        {
+          "start": 3.151,
+          "end": 3.777,
+          "hnr": 9.909,
+          "centroid": 1371.1,
+          "channel": "engineer",
+          "duration_s": 0.626
+        },
+        {
+          "start": 5.551,
+          "end": 5.937,
+          "hnr": 3.46,
+          "centroid": 971.0,
+          "channel": "engineer",
+          "duration_s": 0.386
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.425,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.425,
+        "voiced_s": 1.32,
+        "f0_mean": 133.2727,
+        "f0_std": 20.0517,
+        "f0_range": 57.1876,
+        "voiced_fraction": 0.5586,
+        "rms_mean": 0.0962,
+        "intensity_mean": 69.281,
+        "intensity_std": 6.8779,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5719,
+        "shimmer": 11.1533,
+        "hnr": 6.0009,
+        "word_count": 18,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6425,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Hungarian_Grand_Prix_GEORUS01_63_20230723_140952",
+      "lap_number": 5,
+      "transcription": "Any other advice to get these temps down? We're still looking at it.",
+      "segments": [
+        {
+          "start": 1.591,
+          "end": 2.057,
+          "hnr": 3.127,
+          "centroid": 1746.5,
+          "channel": "engineer",
+          "duration_s": 0.466
+        },
+        {
+          "start": 2.084,
+          "end": 2.457,
+          "hnr": 5.66,
+          "centroid": 2117.8,
+          "channel": "driver",
+          "duration_s": 0.373
+        },
+        {
+          "start": 6.404,
+          "end": 6.791,
+          "hnr": 9.495,
+          "centroid": 1829.0,
+          "channel": "driver",
+          "duration_s": 0.387
+        }
+      ],
+      "driver_speech_s": 0.76,
+      "engineer_speech_s": 0.466,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Hungarian_Grand_Prix_GEORUS01_63_20230723_143801",
+      "lap_number": 26,
+      "transcription": "Okay, so if we let Lewis through this map.",
+      "segments": [
+        {
+          "start": 1.069,
+          "end": 1.789,
+          "hnr": 4.834,
+          "centroid": 1466.9,
+          "channel": "engineer",
+          "duration_s": 0.72
+        },
+        {
+          "start": 2.216,
+          "end": 3.363,
+          "hnr": 6.236,
+          "centroid": 1538.3,
+          "channel": "engineer",
+          "duration_s": 1.147
+        },
+        {
+          "start": 3.376,
+          "end": 4.229,
+          "hnr": 6.188,
+          "centroid": 2725.5,
+          "channel": "driver",
+          "duration_s": 0.853
+        }
+      ],
+      "driver_speech_s": 0.853,
+      "engineer_speech_s": 1.867,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 0.853,
+        "voiced_s": 0.747,
+        "f0_mean": 117.0497,
+        "f0_std": 7.4587,
+        "f0_range": 16.5394,
+        "voiced_fraction": 0.1385,
+        "rms_mean": 0.0459,
+        "intensity_mean": 63.8334,
+        "intensity_std": 4.0287,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 0.9725,
+        "shimmer": 9.8244,
+        "hnr": 0.1481,
+        "word_count": 3,
+        "insufficient_speech": true,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 1.867,
+        "voiced_s": 1.773,
+        "f0_mean": 114.2574,
+        "f0_std": 10.6938,
+        "f0_range": 31.6852,
+        "voiced_fraction": 0.4041,
+        "rms_mean": 0.1186,
+        "intensity_mean": 71.5985,
+        "intensity_std": 6.063,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5146,
+        "shimmer": 10.5916,
+        "hnr": 5.7115,
+        "word_count": 6,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1861,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Hungarian_Grand_Prix_GEORUS01_63_20230723_153128",
+      "lap_number": 63,
+      "transcription": "Seriously, I need to consider boxing, it's dropping big time. We're guaranteed to lose position if we do that.",
+      "segments": [
+        {
+          "start": 3.615,
+          "end": 4.001,
+          "hnr": 1.859,
+          "centroid": 1391.4,
+          "channel": "engineer",
+          "duration_s": 0.386
+        },
+        {
+          "start": 5.455,
+          "end": 5.921,
+          "hnr": 5.442,
+          "centroid": 1378.1,
+          "channel": "engineer",
+          "duration_s": 0.466
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.852,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 0.852,
+        "voiced_s": 0.747,
+        "f0_mean": 159.5087,
+        "f0_std": 43.0643,
+        "f0_range": 123.4297,
+        "voiced_fraction": 0.6462,
+        "rms_mean": 0.1406,
+        "intensity_mean": 73.6013,
+        "intensity_std": 5.6651,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3073,
+        "shimmer": 9.5776,
+        "hnr": 3.837,
+        "word_count": 19,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6305,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Hungarian_Grand_Prix_GEORUS01_63_20230723_153440",
+      "lap_number": 65,
+      "transcription": "Yeah, baby.",
+      "segments": [
+        {
+          "start": 3.552,
+          "end": 4.539,
+          "hnr": 10.215,
+          "centroid": 1260.2,
+          "channel": "engineer",
+          "duration_s": 0.987
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.987,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 0.987,
+        "voiced_s": 0.893,
+        "f0_mean": 204.6613,
+        "f0_std": 45.7663,
+        "f0_range": 136.4306,
+        "voiced_fraction": 0.96,
+        "rms_mean": 0.1547,
+        "intensity_mean": 77.0083,
+        "intensity_std": 3.4686,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.2613,
+        "shimmer": 7.4168,
+        "hnr": 10.1849,
+        "word_count": 2,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Hungarian_Grand_Prix_GEORUS01_63_20230723_155006",
+      "lap_number": 70,
+      "transcription": "Okay, good job, good race, P6.",
+      "segments": [
+        {
+          "start": 2.536,
+          "end": 3.056,
+          "hnr": 4.683,
+          "centroid": 2460.0,
+          "channel": "driver",
+          "duration_s": 0.52
+        },
+        {
+          "start": 3.363,
+          "end": 3.723,
+          "hnr": 5.196,
+          "centroid": 2150.6,
+          "channel": "driver",
+          "duration_s": 0.36
+        }
+      ],
+      "driver_speech_s": 0.88,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 0.88,
+        "voiced_s": 0.773,
+        "f0_mean": 149.7366,
+        "f0_std": 7.1273,
+        "f0_range": 21.7626,
+        "voiced_fraction": 0.403,
+        "rms_mean": 0.1167,
+        "intensity_mean": 71.8812,
+        "intensity_std": 4.8564,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.6697,
+        "shimmer": 11.6136,
+        "hnr": 4.4085,
+        "word_count": 6,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2586,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Hungarian_Grand_Prix_GEORUS01_63_20230723_155011",
+      "lap_number": 70,
+      "transcription": "Shame about yesterday, but good recovery drive today, well done. Nice overtakes in there as well.",
+      "segments": [
+        {
+          "start": 0.989,
+          "end": 2.043,
+          "hnr": 3.772,
+          "centroid": 1612.9,
+          "channel": "engineer",
+          "duration_s": 1.054
+        },
+        {
+          "start": 3.669,
+          "end": 4.963,
+          "hnr": 6.618,
+          "centroid": 697.0,
+          "channel": "engineer",
+          "duration_s": 1.294
+        },
+        {
+          "start": 5.616,
+          "end": 6.803,
+          "hnr": 6.949,
+          "centroid": 1298.3,
+          "channel": "engineer",
+          "duration_s": 1.187
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.535,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.535,
+        "voiced_s": 3.373,
+        "f0_mean": 110.5968,
+        "f0_std": 45.1758,
+        "f0_range": 28.2751,
+        "voiced_fraction": 0.5412,
+        "rms_mean": 0.1317,
+        "intensity_mean": 72.6802,
+        "intensity_std": 6.5028,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8332,
+        "shimmer": 11.1212,
+        "hnr": 5.774,
+        "word_count": 16,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.392,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Hungarian_Grand_Prix_GEORUS01_63_20230723_155018",
+      "lap_number": 70,
+      "transcription": "Okay, I'm all on team. Good recovery.",
+      "segments": [
+        {
+          "start": 1.016,
+          "end": 1.496,
+          "hnr": 7.676,
+          "centroid": 1474.3,
+          "channel": "engineer",
+          "duration_s": 0.48
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.48,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Hungarian_Grand_Prix_GEORUS01_63_20230723_155022",
+      "lap_number": 70,
+      "transcription": "George, well done, a super recovery, and sorry we messed it up yesterday, but the drive was really good. Really good. Thanks, Joseph.",
+      "segments": [
+        {
+          "start": 2.273,
+          "end": 3.073,
+          "hnr": 7.399,
+          "centroid": 1288.1,
+          "channel": "engineer",
+          "duration_s": 0.8
+        },
+        {
+          "start": 3.38,
+          "end": 3.913,
+          "hnr": 11.598,
+          "centroid": 635.2,
+          "channel": "engineer",
+          "duration_s": 0.533
+        },
+        {
+          "start": 4.713,
+          "end": 5.513,
+          "hnr": 10.817,
+          "centroid": 744.9,
+          "channel": "engineer",
+          "duration_s": 0.8
+        },
+        {
+          "start": 10.18,
+          "end": 10.54,
+          "hnr": 1.637,
+          "centroid": 1547.5,
+          "channel": "engineer",
+          "duration_s": 0.36
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.493,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.493,
+        "voiced_s": 2.387,
+        "f0_mean": 122.3249,
+        "f0_std": 18.2253,
+        "f0_range": 49.791,
+        "voiced_fraction": 0.7245,
+        "rms_mean": 0.0993,
+        "intensity_mean": 72.1892,
+        "intensity_std": 4.4864,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7502,
+        "shimmer": 10.2732,
+        "hnr": 8.4004,
+        "word_count": 23,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6984,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    }
+  ]
+}

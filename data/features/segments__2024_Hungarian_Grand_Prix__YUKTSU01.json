@@ -1,0 +1,296 @@
+{
+  "race_id": "2024_Hungarian_Grand_Prix",
+  "driver_id": "YUKTSU01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 652.8,
+    "driver": 2787.4
+  },
+  "decision_boundary_hz": 1720.1,
+  "separation_ratio": 6.979,
+  "segments_pooled": 22,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_YUKTSU01_22_20240721_142532",
+      "lap_number": null,
+      "transcription": "Check the fail to fail. I think I did okay. I corrected well but just to confirm.",
+      "segments": [
+        {
+          "start": 3.191,
+          "end": 4.551,
+          "hnr": 13.471,
+          "centroid": 414.067,
+          "channel": "engineer",
+          "duration_s": 1.36
+        },
+        {
+          "start": 8.351,
+          "end": 8.764,
+          "hnr": 3.773,
+          "centroid": 490.8,
+          "channel": "engineer",
+          "duration_s": 0.413
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.773,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.773,
+        "voiced_s": 1.467,
+        "f0_mean": 135.1108,
+        "f0_std": 35.8422,
+        "f0_range": 46.9267,
+        "voiced_fraction": 0.6594,
+        "rms_mean": 0.1489,
+        "intensity_mean": 71.9246,
+        "intensity_std": 10.191,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.742,
+        "shimmer": 7.519,
+        "hnr": 10.6138,
+        "word_count": 17,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6819,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_YUKTSU01_22_20240721_151857",
+      "lap_number": 12,
+      "transcription": "The front is going away, offset too, for tyres.",
+      "segments": [
+        {
+          "start": 0.844,
+          "end": 2.524,
+          "hnr": 7.909,
+          "centroid": 911.85,
+          "channel": "engineer",
+          "duration_s": 1.68
+        },
+        {
+          "start": 3.524,
+          "end": 3.924,
+          "hnr": 3.005,
+          "centroid": 2442.5,
+          "channel": "driver",
+          "duration_s": 0.4
+        }
+      ],
+      "driver_speech_s": 0.4,
+      "engineer_speech_s": 1.68,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.68,
+        "voiced_s": 1.52,
+        "f0_mean": 141.0269,
+        "f0_std": 8.5423,
+        "f0_range": 26.5321,
+        "voiced_fraction": 0.5802,
+        "rms_mean": 0.1659,
+        "intensity_mean": 74.4729,
+        "intensity_std": 7.4057,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9626,
+        "shimmer": 10.0437,
+        "hnr": 7.0678,
+        "word_count": 7,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_YUKTSU01_22_20240721_155200",
+      "lap_number": 35,
+      "transcription": "Check the roller lock in, make sure everything's okay.",
+      "segments": [
+        {
+          "start": 3.871,
+          "end": 5.417,
+          "hnr": 10.305,
+          "centroid": 593.3,
+          "channel": "engineer",
+          "duration_s": 1.546
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.546,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.546,
+        "voiced_s": 1.373,
+        "f0_mean": 187.1845,
+        "f0_std": 19.6259,
+        "f0_range": 66.1348,
+        "voiced_fraction": 0.75,
+        "rms_mean": 0.1633,
+        "intensity_mean": 74.7501,
+        "intensity_std": 7.3324,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.617,
+        "shimmer": 10.1821,
+        "hnr": 9.6867,
+        "word_count": 9,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_YUKTSU01_22_20240721_160150",
+      "lap_number": 42,
+      "transcription": "I don't think I can overtake him. Yeah, good. Mantine this gap.",
+      "segments": [
+        {
+          "start": 1.773,
+          "end": 2.813,
+          "hnr": 11.006,
+          "centroid": 606.2,
+          "channel": "engineer",
+          "duration_s": 1.04
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.04,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.04,
+        "voiced_s": 0.893,
+        "f0_mean": 201.2627,
+        "f0_std": 13.7819,
+        "f0_range": 41.2531,
+        "voiced_fraction": 0.8375,
+        "rms_mean": 0.1786,
+        "intensity_mean": 75.9986,
+        "intensity_std": 7.9394,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9763,
+        "shimmer": 6.6592,
+        "hnr": 11.2876,
+        "word_count": 12,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_YUKTSU01_22_20240721_164655",
+      "lap_number": 70,
+      "transcription": "Jack and Flag Yuki, yes, P9! Yes! Good job, mate! Oh, yes! Yes, yes, yes! Well done, man! Well done, guys! Thank you for repairing the car. Glad that it was worth it. Good job, mate. Fantastic.",
+      "segments": [
+        {
+          "start": 2.227,
+          "end": 2.747,
+          "hnr": 6.915,
+          "centroid": 3132.3,
+          "channel": "driver",
+          "duration_s": 0.52
+        },
+        {
+          "start": 3.227,
+          "end": 3.64,
+          "hnr": 4.737,
+          "centroid": 1308.0,
+          "channel": "engineer",
+          "duration_s": 0.413
+        },
+        {
+          "start": 6.36,
+          "end": 7.493,
+          "hnr": 11.147,
+          "centroid": 1166.8,
+          "channel": "engineer",
+          "duration_s": 1.133
+        },
+        {
+          "start": 8.56,
+          "end": 10.773,
+          "hnr": 45.522,
+          "centroid": 518.75,
+          "channel": "engineer",
+          "duration_s": 2.213
+        },
+        {
+          "start": 11.28,
+          "end": 11.707,
+          "hnr": 13.551,
+          "centroid": 667.7,
+          "channel": "engineer",
+          "duration_s": 0.427
+        },
+        {
+          "start": 14.013,
+          "end": 14.587,
+          "hnr": 15.805,
+          "centroid": 600.7,
+          "channel": "engineer",
+          "duration_s": 0.574
+        },
+        {
+          "start": 16.2,
+          "end": 17.253,
+          "hnr": 12.599,
+          "centroid": 607.4,
+          "channel": "engineer",
+          "duration_s": 1.053
+        },
+        {
+          "start": 17.707,
+          "end": 18.2,
+          "hnr": 16.794,
+          "centroid": 511.8,
+          "channel": "engineer",
+          "duration_s": 0.493
+        }
+      ],
+      "driver_speech_s": 0.52,
+      "engineer_speech_s": 6.306,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 6.306,
+        "voiced_s": 5.88,
+        "f0_mean": 241.3263,
+        "f0_std": 58.9567,
+        "f0_range": 191.8904,
+        "voiced_fraction": 0.7844,
+        "rms_mean": 0.2182,
+        "intensity_mean": 77.1801,
+        "intensity_std": 8.3131,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.3057,
+        "shimmer": 3.9813,
+        "hnr": 23.9329,
+        "word_count": 34,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5788,
+        "word_count_estimated": true,
+        "segments_spliced": 7
+      }
+    }
+  ]
+}

@@ -1,0 +1,844 @@
+{
+  "meta": {
+    "race_id": "2023_United_States_Grand_Prix",
+    "driver_id": "PIEGAS01",
+    "driver_number": 10,
+    "session_key": 9213,
+    "meeting_key": 1222,
+    "gmt_offset": "-05:00:00",
+    "location": "Austin",
+    "meeting_name": "United States Grand Prix",
+    "driver_full_name": "Pierre GASLY",
+    "driver_acronym": "GAS",
+    "team_name": "Alpine",
+    "headshot_url": "https://www.formula1.com/content/dam/fom-website/drivers/P/PIEGAS01_Pierre_Gasly/piegas01.png.transform/1col/image.png",
+    "source": "OpenF1 api.openf1.org/v1 (unofficial, not F1-affiliated)",
+    "track_outline": [
+      [
+        -2553,
+        691
+      ],
+      [
+        -2549,
+        737
+      ],
+      [
+        -2548,
+        634
+      ],
+      [
+        -2522,
+        818
+      ],
+      [
+        -2521,
+        551
+      ],
+      [
+        -2493,
+        866
+      ],
+      [
+        -2468,
+        460
+      ],
+      [
+        -2464,
+        903
+      ],
+      [
+        -2427,
+        943
+      ],
+      [
+        -2382,
+        983
+      ],
+      [
+        -2374,
+        345
+      ],
+      [
+        -2341,
+        310
+      ],
+      [
+        -2297,
+        1044
+      ],
+      [
+        -2203,
+        196
+      ],
+      [
+        -2186,
+        1105
+      ],
+      [
+        -2105,
+        1142
+      ],
+      [
+        -2082,
+        110
+      ],
+      [
+        -2024,
+        1178
+      ],
+      [
+        -1997,
+        53
+      ],
+      [
+        -1963,
+        1204
+      ],
+      [
+        -1819,
+        1264
+      ],
+      [
+        -1579,
+        1361
+      ],
+      [
+        -1455,
+        1411
+      ],
+      [
+        -1368,
+        1447
+      ],
+      [
+        -1230,
+        1507
+      ],
+      [
+        -1147,
+        1545
+      ],
+      [
+        -948,
+        1639
+      ],
+      [
+        -842,
+        1688
+      ],
+      [
+        -630,
+        1789
+      ],
+      [
+        -468,
+        1859
+      ],
+      [
+        -366,
+        1888
+      ],
+      [
+        -176,
+        1910
+      ],
+      [
+        -11,
+        1901
+      ],
+      [
+        181,
+        1832
+      ],
+      [
+        356,
+        1717
+      ],
+      [
+        500,
+        1581
+      ],
+      [
+        541,
+        1534
+      ],
+      [
+        642,
+        1410
+      ],
+      [
+        732,
+        1285
+      ],
+      [
+        837,
+        1109
+      ],
+      [
+        896,
+        1007
+      ],
+      [
+        990,
+        840
+      ],
+      [
+        1052,
+        724
+      ],
+      [
+        1143,
+        596
+      ],
+      [
+        6497,
+        1127
+      ],
+      [
+        6616,
+        1292
+      ],
+      [
+        6673,
+        1402
+      ],
+      [
+        6710,
+        1503
+      ],
+      [
+        6731,
+        1585
+      ],
+      [
+        6759,
+        1703
+      ],
+      [
+        6789,
+        1831
+      ],
+      [
+        6816,
+        1936
+      ],
+      [
+        6854,
+        2035
+      ],
+      [
+        6912,
+        2154
+      ],
+      [
+        7063,
+        2356
+      ],
+      [
+        7165,
+        2449
+      ],
+      [
+        7280,
+        2536
+      ],
+      [
+        7372,
+        2595
+      ],
+      [
+        7448,
+        2637
+      ],
+      [
+        7609,
+        2708
+      ],
+      [
+        7777,
+        2750
+      ],
+      [
+        7809,
+        2753
+      ],
+      [
+        7998,
+        2748
+      ],
+      [
+        8053,
+        2740
+      ],
+      [
+        8157,
+        2714
+      ],
+      [
+        8195,
+        2701
+      ],
+      [
+        8283,
+        2668
+      ],
+      [
+        8303,
+        2660
+      ],
+      [
+        8390,
+        2625
+      ],
+      [
+        8487,
+        2579
+      ],
+      [
+        8505,
+        2569
+      ],
+      [
+        8608,
+        2512
+      ],
+      [
+        8633,
+        2498
+      ],
+      [
+        8716,
+        2453
+      ],
+      [
+        8816,
+        2408
+      ],
+      [
+        8898,
+        2381
+      ],
+      [
+        8920,
+        2375
+      ],
+      [
+        8937,
+        2370
+      ],
+      [
+        9037,
+        2347
+      ],
+      [
+        9049,
+        2345
+      ],
+      [
+        9154,
+        2330
+      ],
+      [
+        9182,
+        2329
+      ],
+      [
+        9263,
+        2338
+      ],
+      [
+        9297,
+        2347
+      ],
+      [
+        9371,
+        2377
+      ],
+      [
+        9520,
+        2464
+      ],
+      [
+        9559,
+        2491
+      ],
+      [
+        9589,
+        2511
+      ],
+      [
+        9632,
+        2542
+      ],
+      [
+        9694,
+        2592
+      ],
+      [
+        9731,
+        2628
+      ],
+      [
+        9783,
+        2687
+      ],
+      [
+        9849,
+        2766
+      ],
+      [
+        9887,
+        2817
+      ],
+      [
+        9943,
+        2887
+      ],
+      [
+        9981,
+        2930
+      ],
+      [
+        10012,
+        2965
+      ],
+      [
+        10054,
+        3012
+      ],
+      [
+        10073,
+        3032
+      ],
+      [
+        10121,
+        3085
+      ],
+      [
+        10148,
+        3114
+      ],
+      [
+        10167,
+        3131
+      ],
+      [
+        10237,
+        3183
+      ],
+      [
+        10330,
+        3233
+      ],
+      [
+        10342,
+        3237
+      ],
+      [
+        10409,
+        3258
+      ],
+      [
+        10483,
+        3268
+      ],
+      [
+        10528,
+        3269
+      ],
+      [
+        10588,
+        3265
+      ],
+      [
+        10657,
+        3254
+      ],
+      [
+        10659,
+        3253
+      ],
+      [
+        10727,
+        3233
+      ],
+      [
+        10752,
+        3222
+      ],
+      [
+        10799,
+        3200
+      ],
+      [
+        10834,
+        3179
+      ],
+      [
+        10862,
+        3162
+      ],
+      [
+        10936,
+        3105
+      ],
+      [
+        10980,
+        3069
+      ],
+      [
+        11006,
+        3046
+      ],
+      [
+        11024,
+        3028
+      ],
+      [
+        11027,
+        3024
+      ],
+      [
+        11083,
+        2961
+      ],
+      [
+        11133,
+        2914
+      ],
+      [
+        11204,
+        2868
+      ],
+      [
+        11268,
+        2842
+      ],
+      [
+        11353,
+        2821
+      ],
+      [
+        11388,
+        2816
+      ],
+      [
+        11488,
+        2813
+      ],
+      [
+        11591,
+        2820
+      ],
+      [
+        11734,
+        2836
+      ],
+      [
+        11814,
+        2846
+      ],
+      [
+        11978,
+        2878
+      ],
+      [
+        12170,
+        2927
+      ],
+      [
+        12326,
+        2968
+      ],
+      [
+        12511,
+        3016
+      ],
+      [
+        12664,
+        3061
+      ],
+      [
+        12804,
+        3114
+      ],
+      [
+        12923,
+        3167
+      ]
+    ]
+  },
+  "clips": [
+    {
+      "clip_id": "2023_United_States_Grand_Prix_PIEGAS01_10_20231022_195954",
+      "driver_id": "PIEGAS01",
+      "driver_number": 10,
+      "message_timestamp_utc": "2023-10-22T19:00:30.546000+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "You were on target on the second start on map to the grid. Doing the formation map, let's repeat what you did yesterday. It was very good for the front tires, bringing them up to temperature. Watch out with overslipping the rear stope. In terms of burnout, so rechargeable before the burnout. You would like to do two longer burnouts coming out of the last corner. So, two longer burnouts coming out of the last corner and a static bike run run before the start.",
+      "transcription_chars": 462,
+      "is_compilation": true,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_PIEGAS01_10_20231022_200137",
+      "driver_id": "PIEGAS01",
+      "driver_number": 10,
+      "message_timestamp_utc": "2023-10-22T19:01:37.545000+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "Anthony Joshua here. I'm just wishing you well. God bless you. We're all behind you. Thanks, Chimp.",
+      "transcription_chars": 99,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_PIEGAS01_10_20231022_200919",
+      "driver_id": "PIEGAS01",
+      "driver_number": 10,
+      "message_timestamp_utc": "2023-10-22T19:09:32.739000+00:00",
+      "lap_number": 4,
+      "lap_assignment_confidence": "high",
+      "transcription": "That is the one not to make me lose time.",
+      "transcription_chars": 41,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": {
+        "seconds_after_radio": -24.6,
+        "direction": "made",
+        "other_driver_number": 31,
+        "position": 9
+      },
+      "track_position": {
+        "x": 10588,
+        "y": 3265
+      },
+      "context": {
+        "lap_number": 4,
+        "date_start": "2023-10-22T19:09:00.724000+00:00",
+        "lap_duration": 102.408,
+        "sector_durations": [
+          27.58,
+          41.018,
+          33.81
+        ],
+        "i1_speed": 214,
+        "i2_speed": 175,
+        "st_speed": 291,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 1,
+        "tyre_age": 3,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 40.7,
+        "air_temp": 29.9,
+        "rainfall": false,
+        "humidity": 42.0,
+        "position": 9,
+        "gap_ahead": 0.36,
+        "gap_to_leader": 12.906,
+        "under_pressure": true,
+        "samples": 388,
+        "drs_open_fraction": 0.0619,
+        "drs_eligible": false,
+        "brake_variance": 38.6658,
+        "throttle_variance": 42.8464,
+        "brake_applications": 9,
+        "throttle_reversals": 31,
+        "throttle_mean": 62.6624,
+        "speed_max": 304,
+        "speed_mean": 191.3222,
+        "lap_delta": -0.369,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_PIEGAS01_10_20231022_201719",
+      "driver_id": "PIEGAS01",
+      "driver_number": 10,
+      "message_timestamp_utc": "2023-10-22T19:17:27.981000+00:00",
+      "lap_number": 8,
+      "lap_assignment_confidence": "high",
+      "transcription": "Okay, what's your status at the moment? 100. Copy.",
+      "transcription_chars": 50,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -2024,
+        "y": 1178
+      },
+      "context": {
+        "lap_number": 8,
+        "date_start": "2023-10-22T19:15:51.233000+00:00",
+        "lap_duration": 103.377,
+        "sector_durations": [
+          27.861,
+          41.242,
+          34.274
+        ],
+        "i1_speed": 212,
+        "i2_speed": 177,
+        "st_speed": 292,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 1,
+        "tyre_age": 7,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 2,
+        "track_temp": 40.5,
+        "air_temp": 30.0,
+        "rainfall": false,
+        "humidity": 40.0,
+        "position": 8,
+        "gap_ahead": 2.126,
+        "gap_to_leader": 13.295,
+        "under_pressure": false,
+        "samples": 390,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 39.0056,
+        "throttle_variance": 43.6866,
+        "brake_applications": 9,
+        "throttle_reversals": 31,
+        "throttle_mean": 60.541,
+        "speed_max": 296,
+        "speed_mean": 190.9385,
+        "lap_delta": 0.237,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_PIEGAS01_10_20231022_204000",
+      "driver_id": "PIEGAS01",
+      "driver_number": 10,
+      "message_timestamp_utc": "2023-10-22T19:40:40.331000+00:00",
+      "lap_number": 22,
+      "lap_assignment_confidence": "high",
+      "transcription": "Feel some over a tick already. Check my phone's left side. Yeah, copy. There's already some upgrades.",
+      "transcription_chars": 101,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": -8.3,
+        "category": "Other",
+        "flag": null,
+        "scope": null,
+        "sector": null,
+        "message": "CAR 23 (ALB) TIME 1:42.679 DELETED - TRACK LIMITS AT TURN 20 (NEXT LAP)"
+      },
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 9049,
+        "y": 2345
+      },
+      "context": {
+        "lap_number": 22,
+        "date_start": "2023-10-22T19:40:12.113000+00:00",
+        "lap_duration": 102.598,
+        "sector_durations": [
+          27.751,
+          40.81,
+          34.037
+        ],
+        "i1_speed": 205,
+        "i2_speed": 170,
+        "st_speed": 323,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 2,
+        "tyre_age": 3,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 1,
+        "track_temp": 40.9,
+        "air_temp": 30.2,
+        "rainfall": false,
+        "humidity": 39.0,
+        "position": 9,
+        "gap_ahead": 3.569,
+        "gap_to_leader": 27.503,
+        "under_pressure": false,
+        "samples": 382,
+        "drs_open_fraction": 0.0969,
+        "drs_eligible": true,
+        "brake_variance": 39.521,
+        "throttle_variance": 42.0959,
+        "brake_applications": 9,
+        "throttle_reversals": 39,
+        "throttle_mean": 62.4136,
+        "speed_max": 324,
+        "speed_mean": 192.699,
+        "lap_delta": 0.635,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_PIEGAS01_10_20231022_215027",
+      "driver_id": "PIEGAS01",
+      "driver_number": 10,
+      "message_timestamp_utc": "2023-10-22T20:49:42.320000+00:00",
+      "lap_number": 56,
+      "lap_assignment_confidence": "high",
+      "transcription": "I think we definitely made the best out of the weekend. I think it was a very clean and very good last weekend. So I'm pleased we finished on a strong weekend with some good couple of points. Thanks, Carol. It was a pleasure.",
+      "transcription_chars": 225,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": {
+        "lap_number": 56,
+        "date_start": "2023-10-22T20:38:09.817000+00:00",
+        "lap_duration": 101.399,
+        "sector_durations": [
+          27.21,
+          40.355,
+          33.834
+        ],
+        "i1_speed": 214,
+        "i2_speed": 184,
+        "st_speed": 308,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 3,
+        "tyre_age": 18,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 14,
+        "track_temp": 40.2,
+        "air_temp": 30.8,
+        "rainfall": false,
+        "humidity": 41.0,
+        "position": 8,
+        "gap_ahead": 22.392,
+        "gap_to_leader": 46.934,
+        "under_pressure": false,
+        "samples": 1073,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": true,
+        "brake_variance": 32.9526,
+        "throttle_variance": 37.01,
+        "brake_applications": 19,
+        "throttle_reversals": 122,
+        "throttle_mean": 45.4995,
+        "speed_max": 309,
+        "speed_mean": 134.5284,
+        "lap_delta": null,
+        "excluded_reason": "non_green"
+      }
+    }
+  ]
+}

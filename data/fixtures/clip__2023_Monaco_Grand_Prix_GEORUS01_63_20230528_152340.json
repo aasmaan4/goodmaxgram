@@ -64,27 +64,27 @@
       "model_name": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
       "kind": "dimensional",
       "class_probs": null,
-      "arousal": 0.6604,
+      "arousal": 0.6605,
       "valence": 0.6106,
       "dominance": 0.5775
     }
   ],
   "text_sentiment": {
-    "score": null,
-    "model_name": "not-run"
+    "score": -0.2023,
+    "model_name": "vaderSentiment"
   },
   "fusion": {
-    "arousal": -0.5586,
-    "valence": 0.0544,
-    "label": "UNCERTAIN",
-    "confidence": 0.0,
-    "uncertain_reason": "no_speech",
+    "arousal": -0.5582,
+    "valence": 0.1677,
+    "label": "CALM",
+    "confidence": 0.364,
+    "uncertain_reason": null,
     "contributions": [
       {
         "feature": "ser_arousal",
         "weight": 0.4118,
-        "z": -1.2939,
-        "signed_contribution": -0.5328
+        "z": -1.2928,
+        "signed_contribution": -0.5324
       },
       {
         "feature": "f0_mean",
@@ -140,9 +140,11 @@
     ],
     "channel_mismatch": false,
     "effort_quality": null,
+    "trend_arousal": 0.3033,
+    "trend_valence": 0.4194,
     "arousal_ci": {
-      "low": -0.9419,
-      "high": -0.1877,
+      "low": -0.9414,
+      "high": -0.1872,
       "draws": 1000
     }
   },
@@ -189,9 +191,10 @@
     "whisper_hallucination_suspected": false,
     "low_snr": false,
     "baseline_unstable": false,
-    "insufficient_speech": true,
+    "insufficient_speech": false,
     "confounded": true,
-    "speaker_suspect": false
+    "speaker_probability": 0.885,
+    "voiced_s": 1.213
   },
   "meta": {
     "schema_version": "1.0.0",
@@ -204,7 +207,7 @@
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-14T13:23:40+00:00",
+    "computed_at": "2026-08-18T11:17:47+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 1.333,
@@ -662,17 +665,15 @@
   },
   "advisory": {
     "radio_window": "OPEN",
-    "window_reason": "No restriction from this reading: there was not enough readable speech in this transmission; the state reading was refused, not produced; confidence 0.0 is below the 0.35 floor. Comms stay open deliberately \u2014 restricting a call on a reading this project has already called weak is the one failure that could do harm.",
+    "window_reason": "Close to this driver's normal. Good window for a full briefing.",
     "word_budget": 26,
     "intent": "unknown",
     "hazard_terms": [],
     "downplay_terms": [],
-    "overrides": [
-      "degraded"
-    ],
+    "overrides": [],
     "action": {
-      "headline": "No comms call from this clip \u2014 listen to it yourself.",
-      "rationale": "This is what the tool is for: it has surfaced a moment and declined to draw a conclusion from it. The audio and the transcript are on screen for exactly this case."
+      "headline": "Normal comms.",
+      "rationale": "Nothing in this transmission changes how you would already be working."
     },
     "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }

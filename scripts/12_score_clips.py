@@ -165,12 +165,25 @@ def parse_utc(value: str):
 # --- SER on driver-spliced audio ------------------------------------------------
 
 
+# Loaded at most once per PROCESS, not once per session. A corpus-wide re-score is 269
+# sessions, and at ~30s to construct the model that was over two hours of pure loading
+# before anything was scored — longer than the scoring itself.
+_SER_CACHE: dict = {}
+
+
+def load_ser_once():
+    if not _SER_CACHE:
+        print(f"loading {SER_MODEL} ...")
+        started = time.time()
+        extractor, model = _features.load_ser(SER_MODEL, "dimensional")
+        print(f"  loaded in {time.time() - started:.1f}s")
+        _SER_CACHE["pair"] = (extractor, model)
+    return _SER_CACHE["pair"]
+
+
 def run_ser_on_driver_audio(records: list[dict]) -> dict[str, dict]:
-    """Load the model ONCE, score every driver clip's spliced audio."""
-    print(f"loading {SER_MODEL} ...")
-    started = time.time()
-    extractor, model = _features.load_ser(SER_MODEL, "dimensional")
-    print(f"  loaded in {time.time() - started:.1f}s")
+    """Score every driver clip's spliced audio, reusing the process-wide model."""
+    extractor, model = load_ser_once()
 
     out: dict[str, dict] = {}
     targets = [r for r in records if r["has_driver_speech"]]
@@ -304,6 +317,24 @@ def context_block(lap: dict | None, clip_ctx: dict | None = None) -> dict:
     }
 
 
+def _insufficient(prosody: dict) -> bool:
+    """Is there too little readable driver speech to score this clip at all?
+
+    The same three conditions 07_extract_features.py applies, evaluated against the CURRENT
+    thresholds. Duration below MIN_VOICED_S is a refusal; between there and
+    fusion.AMPLE_SPEECH_S it is a confidence penalty instead (see compute_confidence).
+    """
+    voiced_s = prosody.get("voiced_s")
+    fraction = prosody.get("voiced_fraction")
+    if voiced_s is None:
+        return bool(prosody.get("insufficient_speech", False))
+    return bool(
+        voiced_s < _features.MIN_VOICED_S
+        or voiced_s <= 0
+        or (fraction is not None and fraction < _features.MIN_VOICED_FRACTION)
+    )
+
+
 def is_confounded(lap: dict | None) -> bool:
     """Safety car, red flag, rain or a pit stop means the lap delta is not attributable."""
     if not lap:
@@ -322,7 +353,33 @@ def main() -> None:
     ap.add_argument("--race", default="2024_Hungarian_Grand_Prix")
     ap.add_argument("--driver", default="LANNOR01")
     ap.add_argument("--no-ser", action="store_true", help="skip the model load; SER is then null")
+    ap.add_argument("--all", action="store_true",
+                    help="re-score every session that has segments, in one process")
     args = ap.parse_args()
+
+    if args.all:
+        pairs = sorted(
+            tuple(p.name[len("segments__"):-len(".json")].split("__"))
+            for p in FEATURES_DIR.glob("segments__*.json")
+        )
+        print(f"re-scoring {len(pairs)} session(s) with one model load\n")
+        ok = failed = 0
+        for i, (race, driver) in enumerate(pairs, 1):
+            print(f"[{i}/{len(pairs)}] {race} / {driver}", flush=True)
+            try:
+                score_session(race, driver, no_ser=args.no_ser, quiet=True)
+                ok += 1
+            except Exception as exc:  # noqa: BLE001 — one bad session must not stop the rest
+                failed += 1
+                print(f"      FAILED — {str(exc)[:100]}", flush=True)
+        print(f"\n{ok} session(s) re-scored, {failed} failed")
+        return
+
+    score_session(args.race, args.driver, no_ser=args.no_ser, quiet=False)
+
+
+def score_session(race: str, driver: str, no_ser: bool = False, quiet: bool = False) -> None:
+    args = argparse.Namespace(race=race, driver=driver, no_ser=no_ser, quiet=quiet)
 
     seg_path = FEATURES_DIR / f"segments__{args.race}__{args.driver}.json"
     if not seg_path.exists():
@@ -407,11 +464,21 @@ def main() -> None:
             "whisper_hallucination_suspected": bool((asr.get(clip_id) or {}).get("degenerate")),
             "low_snr": bool(prosody.get("low_snr", False)),
             "baseline_unstable": len(driver_records) < fusion.MIN_BASELINE_N,
-            "insufficient_speech": bool(prosody.get("insufficient_speech", False)),
+            # Recomputed here rather than trusted from the segments file.
+            #
+            # 09 stored this flag when it ran, against whatever floor was current then, so
+            # a change to the floor would otherwise need the whole segmentation pass
+            # re-run to take effect. Every input it needs — voiced seconds and voiced
+            # fraction — is already in that file, so the decision is made where the
+            # threshold lives and the two can never disagree.
+            "insufficient_speech": _insufficient(prosody),
             "confounded": is_confounded(lap),
             # Additive. True when this clip's pitch sits in the minority mode of its own
             # driver's session, which is evidence the segment may not be the driver at all.
             "speaker_probability": speaker_probs.get(index, 1.0),
+            # How much voiced driver speech the reading rests on. Carried so the fusion can
+            # taper confidence for a short call instead of the old all-or-nothing veto.
+            "voiced_s": prosody.get("voiced_s"),
         }
 
         fused = fusion.fuse(
@@ -594,6 +661,22 @@ def main() -> None:
         "invisible_to_pace": correlate.invisible_to_pace(session_clips, laps_doc["laps"]),
         "meta": fixtures[0]["meta"] if fixtures else {"schema_version": SCHEMA_VERSION},
     }
+    # A session with no scored clips has no identity to carry — `ordered` is empty, so the
+    # block above leaves `identity` as {}. Writing that file anyway is not a harmless
+    # no-op: `FixtureStore._add_session` keys on identity.session_key and raises KeyError,
+    # so one silently-skipped weekend takes the whole API down at boot. Nineteen of these
+    # shipped in the corpus sweep. Say so and write nothing.
+    if not ordered:
+        print(f"\nno scored clips for {args.race}/{args.driver} — no session fixture written")
+        stale = FIXTURES_DIR / f"session__{args.race}__{args.driver}.json"
+        if stale.exists():
+            stale.unlink()
+            print(f"  removed stale {stale.name}")
+        print(f"\nwrote {written}/{len(fixtures)} clip fixtures to {FIXTURES_DIR.relative_to(REPO)}")
+        for w in warnings_seen:
+            print(f"  warning: {w}")
+        return
+
     try:
         warnings_seen += validator.validate_session(session, "session")
         (FIXTURES_DIR / f"session__{args.race}__{args.driver}.json").write_text(

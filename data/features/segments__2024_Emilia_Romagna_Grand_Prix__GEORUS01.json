@@ -1,0 +1,300 @@
+{
+  "race_id": "2024_Emilia_Romagna_Grand_Prix",
+  "driver_id": "GEORUS01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 1205.8,
+    "driver": 2242.2
+  },
+  "decision_boundary_hz": 1724.0,
+  "separation_ratio": 5.485,
+  "segments_pooled": 15,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2024_Emilia_Romagna_Grand_Prix_GEORUS01_63_20240519_151717",
+      "lap_number": 11,
+      "transcription": "So George, we are happy with suspension. Everything is good.",
+      "segments": [
+        {
+          "start": 1.455,
+          "end": 2.135,
+          "hnr": 6.958,
+          "centroid": 1110.1,
+          "channel": "engineer",
+          "duration_s": 0.68
+        },
+        {
+          "start": 2.175,
+          "end": 2.601,
+          "hnr": 4.027,
+          "centroid": 2102.8,
+          "channel": "driver",
+          "duration_s": 0.426
+        }
+      ],
+      "driver_speech_s": 0.426,
+      "engineer_speech_s": 0.68,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Emilia_Romagna_Grand_Prix_GEORUS01_63_20240519_151806",
+      "lap_number": 11,
+      "transcription": "Just a rear left is very weak.",
+      "segments": [
+        {
+          "start": 0.867,
+          "end": 3.133,
+          "hnr": 6.105,
+          "centroid": 1189.9,
+          "channel": "engineer",
+          "duration_s": 2.266
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.266,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.266,
+        "voiced_s": 2.16,
+        "f0_mean": 201.5071,
+        "f0_std": 20.3663,
+        "f0_range": 54.1391,
+        "voiced_fraction": 0.6854,
+        "rms_mean": 0.1236,
+        "intensity_mean": 74.1372,
+        "intensity_std": 4.7681,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6708,
+        "shimmer": 7.5816,
+        "hnr": 5.5539,
+        "word_count": 7,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Emilia_Romagna_Grand_Prix_GEORUS01_63_20240519_152748",
+      "lap_number": 19,
+      "transcription": "Potentially some gravel entry turn 18. Perez has been off.",
+      "segments": [
+        {
+          "start": 3.953,
+          "end": 4.713,
+          "hnr": 4.142,
+          "centroid": 2451.2,
+          "channel": "driver",
+          "duration_s": 0.76
+        }
+      ],
+      "driver_speech_s": 0.76,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Emilia_Romagna_Grand_Prix_GEORUS01_63_20240519_154554",
+      "lap_number": 32,
+      "transcription": "Terrace came up that last corner like a rocket. Surprising. Understood.",
+      "segments": [
+        {
+          "start": 1.472,
+          "end": 4.085,
+          "hnr": 5.436,
+          "centroid": 1042.0,
+          "channel": "engineer",
+          "duration_s": 2.613
+        },
+        {
+          "start": 4.819,
+          "end": 6.845,
+          "hnr": 2.215,
+          "centroid": 1585.4,
+          "channel": "engineer",
+          "duration_s": 2.026
+        },
+        {
+          "start": 7.525,
+          "end": 7.952,
+          "hnr": 5.102,
+          "centroid": 1428.8,
+          "channel": "engineer",
+          "duration_s": 0.427
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 5.066,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 5.066,
+        "voiced_s": 4.96,
+        "f0_mean": 179.0932,
+        "f0_std": 34.3134,
+        "f0_range": 134.3402,
+        "voiced_fraction": 0.3806,
+        "rms_mean": 0.1034,
+        "intensity_mean": 70.1674,
+        "intensity_std": 6.5689,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.756,
+        "shimmer": 7.5882,
+        "hnr": 4.7756,
+        "word_count": 11,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2182,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2024_Emilia_Romagna_Grand_Prix_GEORUS01_63_20240519_160530",
+      "lap_number": 46,
+      "transcription": "Football inconsistent. Slider front and rear.",
+      "segments": [
+        {
+          "start": 1.229,
+          "end": 2.109,
+          "hnr": 4.702,
+          "centroid": 1402.9,
+          "channel": "engineer",
+          "duration_s": 0.88
+        },
+        {
+          "start": 2.483,
+          "end": 2.896,
+          "hnr": 4.451,
+          "centroid": 2383.7,
+          "channel": "driver",
+          "duration_s": 0.413
+        },
+        {
+          "start": 3.856,
+          "end": 4.256,
+          "hnr": 3.827,
+          "centroid": 2031.0,
+          "channel": "driver",
+          "duration_s": 0.4
+        },
+        {
+          "start": 4.523,
+          "end": 5.083,
+          "hnr": 10.802,
+          "centroid": 975.5,
+          "channel": "engineer",
+          "duration_s": 0.56
+        }
+      ],
+      "driver_speech_s": 0.813,
+      "engineer_speech_s": 1.44,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 0.813,
+        "voiced_s": 0.693,
+        "f0_mean": 178.3007,
+        "f0_std": 24.2312,
+        "f0_range": 67.727,
+        "voiced_fraction": 0.5484,
+        "rms_mean": 0.1454,
+        "intensity_mean": 75.0887,
+        "intensity_std": 5.5266,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.8676,
+        "shimmer": 10.5315,
+        "hnr": 4.0516,
+        "word_count": 2,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5415,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 1.44,
+        "voiced_s": 1.333,
+        "f0_mean": 177.5127,
+        "f0_std": 7.9582,
+        "f0_range": 29.2949,
+        "voiced_fraction": 0.6339,
+        "rms_mean": 0.1434,
+        "intensity_mean": 74.1134,
+        "intensity_std": 6.3318,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9617,
+        "shimmer": 7.2161,
+        "hnr": 6.5456,
+        "word_count": 4,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6264,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Emilia_Romagna_Grand_Prix_GEORUS01_63_20240519_160757",
+      "lap_number": 48,
+      "transcription": "Yeah, it's nice, I just feel pretty poor now with this tyre.",
+      "segments": [
+        {
+          "start": 1.497,
+          "end": 3.111,
+          "hnr": 5.181,
+          "centroid": 1347.2,
+          "channel": "engineer",
+          "duration_s": 1.614
+        },
+        {
+          "start": 3.364,
+          "end": 4.511,
+          "hnr": 10.372,
+          "centroid": 996.3,
+          "channel": "engineer",
+          "duration_s": 1.147
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.761,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.761,
+        "voiced_s": 2.6,
+        "f0_mean": 204.1038,
+        "f0_std": 16.106,
+        "f0_range": 56.0166,
+        "voiced_fraction": 0.4839,
+        "rms_mean": 0.1165,
+        "intensity_mean": 70.548,
+        "intensity_std": 8.0296,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6099,
+        "shimmer": 5.3724,
+        "hnr": 7.4678,
+        "word_count": 12,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.0839,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { loadSession, SOURCE, API_BASE, sessionKeyOf } from './api'
+import { loadSession, loadSessionDetail, loadSessionDetailLive, SOURCE, API_BASE, sessionKeyOf } from './api'
 import { QUADRANT, clockUTC, num } from './lib/format'
 import Panel from './components/Panel'
 import Playback from './components/Playback'
@@ -16,15 +16,16 @@ import Garage from './components/Garage'
 import ReplayBar from './components/ReplayBar'
 import StoryBar from './components/StoryBar'
 import SessionPicker, { Headshot } from './components/SessionPicker'
+import DriverSelect from './components/DriverSelect'
+import RaceMode from './components/RaceMode'
+import { useGridAvailability, useGridFixture, useCircuit } from './lib/useGrid'
+import NavRail from './components/NavRail'
 import Methodology from './components/Methodology'
 import Evidence from './components/Evidence'
 import Adversarial from './components/Adversarial'
 import { teamColor } from './lib/f1'
 import { useHashRoute, go, ROUTE, readDeepLink, writeDeepLink } from './lib/route'
 import { useReplay } from './lib/useReplay'
-import Rail from './components/Rail'
-import RaceSim from './components/RaceSim'
-import Palette from './components/Palette'
 
 // The demo target. Story Mode's beats are this session's clip ids, and part0-findings
 // picked it as the densest driver-weekend in the whole 2023+ range.
@@ -49,9 +50,59 @@ export default function App() {
   // at a time, because a baseline is per-driver-per-session and mixing two of them would
   // make every z-score meaningless.
   const [sessionId, setSessionId] = useState(null)
-  const [paletteOpen, setPaletteOpen] = useState(false)
   const route = useHashRoute()
 
+  // Upload has its own status, deliberately not folded into `data.status`. That field
+  // also gates whether the WHOLE app renders <LoadingShell>/<ErrorShell> instead of the
+  // dashboard (see the early returns below) — it exists for "can we even boot a
+  // session", and reusing it here meant a rejected or slow upload replaced the entire
+  // dashboard, SessionBar included, with a full-page error the retry button lived
+  // inside of. An upload failing is a normal, recoverable event; it should not be able
+  // to tear down a session that was already loaded and working.
+  const [uploading, setUploading] = useState(false)
+  const [uploadError, setUploadError] = useState(null)
+
+  const onUpload = useCallback(async (event) => {
+    const file = event.target.files?.[0]
+    if (!file) return
+    setUploadError(null)
+    setUploading(true)
+    const formData = new FormData()
+    formData.append('file', file)
+    try {
+      const res = await fetch(`${API_BASE || 'http://localhost:7860'}/analyze`, { method: 'POST', body: formData })
+      if (!res.ok) {
+        let msg = await res.text()
+        try { msg = JSON.parse(msg).detail || msg } catch (e) {}
+        throw new Error(msg)
+      }
+      const fixture = await res.json()
+
+      // Inject local object URL for playback without needing the server to host it
+      if (!fixture.meta) fixture.meta = {}
+      fixture.meta.upload_url = URL.createObjectURL(file)
+
+      const key = sessionKeyOf(fixture.identity)
+      setData((d) => {
+        const clips = [fixture, ...(d.clips || [])]
+        return { ...d, clips, status: 'loaded' }
+      })
+      // An upload has no session fixture on disk to fetch, so it IS its own detail. Set it
+      // directly, or the loader below would look for session__live_upload.json, fail, and
+      // leave the dashboard with a selected clip it has no full payload for.
+      setDetail((prev) => ({
+        key,
+        payload: null,
+        clips: [fixture, ...(prev?.key === key ? prev.clips : [])],
+      }))
+      setSelectedId(fixture.identity.clip_id)
+      setSessionId(key)
+    } catch (error) {
+      setUploadError(error.message)
+    } finally {
+      setUploading(false)
+    }
+  }, [])
   // C1 bumps this to re-read the session list after an ingest writes new fixtures. The
   // selection is held in refs rather than in the effect's deps so that reloading does not
   // re-run every time someone clicks a different clip.
@@ -173,14 +224,42 @@ export default function App() {
     return [...seen.values()].sort((a, b) => b.count - a.count)
   }, [allClips])
 
-  const session = useMemo(
-    () => (data.sessions ?? []).find((s) => s.key === sessionId)?.payload ?? null,
-    [data.sessions, sessionId]
-  )
+  // The session on screen, fetched when it is chosen rather than with the corpus. `data`
+  // now carries only summaries (api.js), so this is where the waveform, the contributions,
+  // the laps and the track outline actually arrive.
+  const [detail, setDetail] = useState(null)
+  const [detailKey, setDetailKey] = useState(null)
+  // Read inside the loader without making `detail` a dependency of it — that would
+  // re-enter the effect on every successful load.
+  const detailRef = useRef(null)
+  useEffect(() => { detailRef.current = detail }, [detail])
+
+  useEffect(() => {
+    if (!sessionId) return undefined
+    // An upload sets `detail` itself and has nothing on disk to fetch.
+    if (detailRef.current?.key === sessionId && detailRef.current.payload === null
+        && detailRef.current.clips.length) return undefined
+    let cancelled = false
+    setDetailKey(sessionId)
+    const identity = allClips.find((c) => sessionKeyOf(c.identity) === sessionId)?.identity
+    const load = API_BASE
+      ? loadSessionDetailLive(sessionId, identity)
+      : loadSessionDetail(sessionId)
+    load
+      .then((result) => { if (!cancelled && result.key === sessionId) setDetail(result) })
+      .catch(() => { if (!cancelled) setDetail({ key: sessionId, payload: null, clips: [] }) })
+    return () => { cancelled = true }
+  }, [sessionId, allClips])
+
+  const ready = detail?.key === sessionId
+  const session = ready ? detail.payload : null
+  // Full fixtures for the session on screen; the corpus-wide `allClips` are summaries and
+  // must never feed the detail panels, which read waveforms and contributions.
+  const detailClips = ready ? detail.clips : []
 
   const selected = useMemo(
-    () => clips.find((c) => c.identity.clip_id === selectedId) ?? clips[0] ?? null,
-    [clips, selectedId]
+    () => detailClips.find((c) => c.identity.clip_id === selectedId) ?? detailClips[0] ?? null,
+    [detailClips, selectedId]
   )
 
   // Summaries for the plots: prefer the session fixture, fall back to deriving them from
@@ -199,26 +278,6 @@ export default function App() {
     }))
   }, [session, clips])
 
-  // Every scored clip in THIS RACE, across all drivers — the Race Simulation's input.
-  // Deliberately outside the per-session filter: the sim shows a race, not a driver. Safe
-  // to cross sessions here because it carries only label/arousal/confidence, never a
-  // z-score, so no per-driver baseline is being mixed.
-  const raceClips = useMemo(() => {
-    const raceId = selected?.identity?.race_id
-    if (!raceId) return []
-    return allClips
-      .filter((c) => c.identity.race_id === raceId)
-      .map((c) => ({
-        clip_id: c.identity.clip_id,
-        driver_number: c.identity.driver_number,
-        driver_acronym: c.identity.driver_acronym,
-        message_timestamp_utc: c.identity.message_timestamp_utc,
-        lap_number: c.identity.lap_number,
-        label: c.fusion.label,
-        arousal: c.fusion.arousal,
-        confidence: c.fusion.confidence,
-      }))
-  }, [allClips, selected])
 
   const select = useCallback((id) => setSelectedId(id), [])
 
@@ -244,6 +303,33 @@ export default function App() {
       .sort((x, y) => Math.abs(y.fusion.arousal) - Math.abs(x.fusion.arousal))
     setSelectedId(ranked[0]?.identity?.clip_id ?? null)
   }, [allClips])
+
+  // The character-select overlay (DriverSelect.jsx) opens once on first load — but only
+  // when nobody sent this exact link. A shared link points at a specific moment on
+  // purpose (same reasoning as the deep-link precedence above); opening a picker over it
+  // would bury the thing the link was for. Read once, via useState's lazy initializer,
+  // which runs before anything else on mount: reading it later would race the app's own
+  // deep-link-WRITING effect below, which fires the instant `sessionId` is set and fills
+  // in the very hash this is trying to check was empty.
+  const [initialLink] = useState(() => readDeepLink())
+  const [pickerOpen, setPickerOpen] = useState(false)
+  const pickerDecided = useRef(false)
+  useEffect(() => {
+    if (pickerDecided.current || !sessionOptions.length) return
+    pickerDecided.current = true
+    if (!initialLink.sessionId && !initialLink.clipId && sessionOptions.length > 1) setPickerOpen(true)
+  }, [sessionOptions, initialLink])
+
+  // Continuous whole-grid position for Race Mode, and the circuit traced from one real
+  // lap of it. Both are per-race and both are optional: a race the fetch has not been run
+  // for still renders everywhere else, so these must never gate the dashboard.
+  const availability = useGridAvailability()
+  const activeRaceId = useMemo(
+    () => allClips.find((c) => sessionKeyOf(c.identity) === sessionId)?.identity?.race_id ?? null,
+    [allClips, sessionId]
+  )
+  const { grid, status: gridStatus } = useGridFixture(activeRaceId, availability.grids)
+  const circuit = useCircuit(activeRaceId, availability.circuits)
 
   // Replay Mode (#11). It owns a clock and nothing else: every panel below keeps
   // rendering exactly what it already rendered, from a list that is now filtered to
@@ -272,10 +358,11 @@ export default function App() {
   useEffect(() => {
     const onKey = (event) => {
       // Cmd/Ctrl-K is global: it is the way OUT of anywhere, so it binds before the input
-      // guard and before the route guard.
+      // guard and before the route guard. It now opens the driver overlay, which is where
+      // switching sessions lives since the rail replaced the command palette.
       if (event.key === 'k' && (event.metaKey || event.ctrlKey)) {
         event.preventDefault()
-        setPaletteOpen((v) => !v)
+        setPickerOpen((v) => !v)
         return
       }
       if (event.target.matches?.('input, textarea, select')) return
@@ -327,7 +414,44 @@ export default function App() {
 
   if (data.status === 'loading') return <LoadingShell />
   if (data.status === 'error') return <ErrorShell message={data.message} />
-  if (!clips.length) return <EmptyShell />
+  // `allClips` empty means the corpus really is empty; `clips` empty only means this
+  // driver-weekend has none. Gating on the latter used to be equivalent and is not any
+  // more, now that the corpus arrives as summaries and details arrive per session.
+  if (!allClips.length) return <EmptyShell />
+
+  // Race mode reads the same `allClips`/`data.sessions` the dashboard does, filtered to
+  // whichever race the on-screen driver belongs to — after the loading gates above,
+  // unlike Methodology, because it has nothing to show before fixtures exist.
+  if (route === ROUTE.RACE) {
+    return (
+      <>
+        {pickerOpen && (
+          <DriverSelect
+            sessions={sessionOptions}
+            currentKey={sessionId}
+            onChoose={chooseSession}
+            onClose={() => setPickerOpen(false)}
+          />
+        )}
+        <RaceMode
+          identity={selected?.identity ?? allClips.find((c) => sessionKeyOf(c.identity) === sessionId)?.identity}
+          clips={allClips}
+          sessions={data.sessions ?? []}
+          activeKey={sessionId}
+          sessionKeyOf={sessionKeyOf}
+          onChoose={(key) => { chooseSession(key); go(ROUTE.HOME) }}
+          onOpenPicker={() => setPickerOpen(true)}
+          grid={grid}
+          gridStatus={gridStatus}
+          circuit={circuit}
+          laps={allLaps}
+        />
+      </>
+    )
+  }
+
+  // The corpus is loaded but this weekend's full fixtures are still in flight.
+  if (!selected) return <LoadingShell />
 
   const identity = selected.identity
   const quadrant = QUADRANT[selected.fusion.label] ?? QUADRANT.UNCERTAIN
@@ -336,15 +460,24 @@ export default function App() {
 
   return (
     <>
-      <Palette
-        open={paletteOpen}
-        onClose={() => setPaletteOpen(false)}
-        sessions={sessionOptions}
-        clips={summaries}
-        onChooseSession={chooseSession}
+      {pickerOpen && (
+        <DriverSelect
+          sessions={sessionOptions}
+          currentKey={sessionId}
+          onChoose={chooseSession}
+          onClose={() => setPickerOpen(false)}
+        />
+      )}
+      <div className="app">
+      <NavRail
+        identity={identity}
+        active=""
+        clips={visibleSummaries}
+        selectedId={selectedId}
         onSelect={select}
+        onOpenPicker={() => setPickerOpen(true)}
       />
-
+      <div className="app__main">
       <SessionBar
         identity={identity}
         source={data.source}
@@ -353,46 +486,18 @@ export default function App() {
         clipCount={clips.length}
         sessions={sessionOptions}
         sessionId={sessionId}
+        onOpenPicker={() => setPickerOpen(true)}
+        onUpload={onUpload}
+        uploading={uploading}
+        uploadError={uploadError}
         onChooseSession={chooseSession}
+        onIngested={() => setReloadKey((k) => k + 1)}
         demo={demo}
         onToggleDemo={() => setDemo((v) => !v)}
         blind={blind}
         onToggleBlind={() => setBlind((v) => !v)}
       />
 
-      <div className="app">
-        <Rail
-          route={route}
-          clips={visibleSummaries}
-          selectedId={selectedId}
-          onSelect={select}
-          demo={demo}
-          onToggleDemo={() => setDemo((v) => !v)}
-          blind={blind}
-          onToggleBlind={() => setBlind((v) => !v)}
-          story={story}
-          onToggleStory={() => { setStory((v) => !v); setBlind(false) }}
-          replay={replay}
-          onOpenPalette={() => setPaletteOpen(true)}
-        />
-
-        <div className="stage">
-          {route === ROUTE.RACE ? (
-            <>
-              {/* The same transport the dashboard uses. Race mode has no other way to
-                  press play, and the scrub track's per-call ticks are more useful here
-                  than anywhere — they are the map of when the grid was talking. */}
-              {replay.active && <ReplayBar replay={replay} clips={raceClips} />}
-              <RaceSim
-                raceId={identity.race_id}
-                outline={session?.track_outline ?? []}
-                raceClips={raceClips}
-                replay={replay}
-                selectedId={selectedId}
-                onSelect={select}
-              />
-            </>
-          ) : (
       <main className="shell" style={{ '--q': quadrant.color }}>
         {/* First thing under the identity bar, because "why should I believe this" is the
             first question and it used to be answerable only by leaving the dashboard. */}
@@ -400,7 +505,10 @@ export default function App() {
           <Evidence />
         </div>
 
-        <div className="span-12">
+        {/* One row, not two. Each of these was a full-width bar carrying a button and a
+            sentence, so together they spent ~120px of vertical space to offer two
+            controls — most of the "empty page" feeling above the fold. */}
+        <div className="span-12 toolbar">
           <StoryBar
             clips={summaries}
             onSelect={select}
@@ -409,9 +517,6 @@ export default function App() {
             onEnter={() => { setStory(true); setBlind(false) }}
             onExit={() => { setStory(false); setCited(null) }}
           />
-        </div>
-
-        <div className="span-12">
           <ReplayBar replay={replay} clips={summaries} />
         </div>
 
@@ -470,6 +575,19 @@ export default function App() {
               <Comms clip={selected} />
             </Panel>
           )}
+
+          {/* Alerts sits in THIS column, not the row below, because Comms is absent on most
+              clips and without it the left column ended a few hundred pixels above the
+              right — the gap the dashboard was being judged for. The tower is also the
+              thing you reach for straight after hearing a clip, so it earns the position. */}
+          <Panel
+            id="alerts"
+            title="Alerts"
+            tier="1"
+            meta={`${visibleSummaries.filter((c) => c.label !== 'CALM' && c.label !== 'UNCERTAIN').length} flagged of ${visibleSummaries.length} · ↑↓ to move`}
+          >
+            <ClipTower clips={visibleSummaries} selectedId={selectedId} onSelect={select} />
+          </Panel>
         </div>
 
         <div className="span-5 stack">
@@ -496,11 +614,9 @@ export default function App() {
           </Panel>
         </div>
 
-        {/* Alerts, context and the lap chart together: three short panels against the two
-            tall plots opposite, which is what keeps this row's columns level too. */}
+        {/* Context and the lap chart against the two plots opposite, which is what keeps
+            this row's columns level too. */}
         <div className="span-7 stack">
-          {/* The alert tower moved to the rail — it is the product's first sentence and it
-              was rendering below the fold here. Rail.jsx owns it now. */}
           <Panel id="context" title="Race context" meta={`Lap ${identity.lap_number ?? '—'}`} sweepKey={selectedId} cited={cited === 'context'}>
             <ContextStrip
               context={selected.context}
@@ -518,15 +634,32 @@ export default function App() {
             blind={false}
             cited={cited === 'lapchart'}
           />
+
+          {/* Moved up out of its own full-width row: this column ran ~320px short of the
+              plots opposite, and the garage is exactly the height that closes it. It also
+              belongs beside the lap chart — both answer "who else, and how does this
+              compare" rather than anything about the selected clip. */}
+          {!blind && (
+            <Panel title="Every driver in this race" meta="routing attention between people, not moments">
+              <Garage
+                clips={allClips}
+                activeKey={sessionId}
+                onChoose={chooseSession}
+                sessionKeyOf={sessionKeyOf}
+              />
+            </Panel>
+          )}
         </div>
 
         <div className="span-5 stack">
           <Panel id="track" title="Where on track" meta={`${visibleSummaries.filter((c) => c.track_position).length} located`}>
             <TrackMap
               outline={session?.track_outline ?? []}
+              circuit={circuit}
               clips={visibleSummaries}
               selectedId={selectedId}
               onSelect={select}
+              live={replay.active && replay.playing}
             />
           </Panel>
           <Panel id="scatter" title="Arousal × Valence" tier="3" meta={`n=${visibleSummaries.length}`}>
@@ -549,21 +682,10 @@ export default function App() {
           </div>
         )}
 
-        {/* Both of these read voice labels, so both belong behind the Blind Pit Wall.
-            Leaving a strip coloured by quadrant on screen while claiming the voice channel
+        {/* The garage moved into the lap-chart column above; Same voice stays full-width
+            below. Both read voice labels, so both belong behind the Blind Pit Wall —
+            leaving a strip coloured by quadrant on screen while claiming the voice channel
             is switched off would give the whole demonstration away. */}
-        {!blind && (
-        <div className="span-12">
-          <Panel title="Every driver in this race" tier="3" meta="routing attention between people, not moments">
-            <Garage
-              clips={allClips}
-              activeKey={sessionId}
-              onChoose={chooseSession}
-              sessionKeyOf={sessionKeyOf}
-            />
-          </Panel>
-        </div>
-        )}
 
         {/* Reads the WHOLE corpus, not the selected session: the comparison only exists
             across drivers, so it is deliberately outside the session filter. */}
@@ -580,14 +702,13 @@ export default function App() {
             identity={identity}
             clips={summaries}
             session={session}
-            clipsById={Object.fromEntries(clips.map((c) => [c.identity.clip_id, c]))}
+            clipsById={Object.fromEntries(detailClips.map((c) => [c.identity.clip_id, c]))}
           />
         </div>
 
         <Attribution />
       </main>
-          )}
-        </div>
+      </div>
       </div>
     </>
   )
@@ -671,15 +792,29 @@ function BlindPitWall({ invisible, onReveal }) {
 }
 
 function SessionBar({ identity, source, degradedFrom, reason, clipCount, demo, onToggleDemo,
-                     blind, onToggleBlind, sessions = [], sessionId, onChooseSession }) {
+                     blind, onToggleBlind, sessions = [], sessionId, onOpenPicker, onUpload,
+                     uploading, uploadError, onChooseSession, onIngested }) {
   // The livery drives the header's accent. Quarantined to identity chrome — see lib/f1.js.
   const team = teamColor(identity.team_name)
   const surname = (identity.driver_full_name ?? '').split(' ').slice(1).join(' ')
   const first = (identity.driver_full_name ?? identity.driver_id ?? '').split(' ')[0]
+  const pickable = sessions.length > 1
 
   return (
     <header className="sessionbar" style={{ '--team': team }}>
-      <div className="sessionbar__id">
+      {/* Was a static identity block; now the entry point back into the character-select
+          overlay (DriverSelect.jsx) that replaced the racepick dropdown below. Only
+          clickable when there is more than one driver-weekend to switch between —
+          role="button" over a real <button> because it wraps other elements the way
+          TrackMap's plotted calls already do for the same reason. */}
+      <div
+        className={`sessionbar__id${pickable ? ' is-pickable' : ''}`}
+        role={pickable ? 'button' : undefined}
+        tabIndex={pickable ? 0 : undefined}
+        title={pickable ? 'Change driver' : undefined}
+        onClick={pickable ? onOpenPicker : undefined}
+        onKeyDown={pickable ? (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onOpenPicker() } } : undefined}
+      >
         <Headshot src={identity.headshot_url} acronym={identity.driver_acronym}
                   className="shot--lg" />
         <i className="sessionbar__num num">{identity.driver_number}</i>
@@ -697,7 +832,7 @@ function SessionBar({ identity, source, degradedFrom, reason, clipCount, demo, o
             sessions={sessions}
             sessionId={sessionId}
             onChoose={onChooseSession}
-            onIngested={() => setReloadKey((k) => k + 1)}
+            onIngested={onIngested}
           />
         ) : (
           <strong>{identity.grand_prix}</strong>
@@ -708,6 +843,11 @@ function SessionBar({ identity, source, degradedFrom, reason, clipCount, demo, o
       </div>
 
       <div className="sessionbar__right">
+        <label className={`demobtn${uploading ? ' is-on' : ''}`} style={{ cursor: uploading ? 'wait' : 'pointer' }}>
+          {uploading ? 'Uploading…' : 'Upload Audio'} {!uploading && <kbd>U</kbd>}
+          <input type="file" accept="audio/mpeg, audio/mp3" style={{ display: 'none' }}
+                 onChange={onUpload} disabled={uploading} />
+        </label>
         <span className={`srcpill srcpill--${source}`}>
           <i className="srcpill__dot" />
           {source === SOURCE.LIVE ? 'Live API' : 'Bundled fixtures'}
@@ -720,12 +860,9 @@ function SessionBar({ identity, source, degradedFrom, reason, clipCount, demo, o
                 onClick={onToggleDemo} aria-pressed={demo}>
           Demo mode <kbd>D</kbd>
         </button>
-        {/* Not a mode toggle, so it does not get a toggle's affordance — it navigates,
-            and it sits last because it leads away from the instrument. */}
-        <a className="demobtn demobtn--link" href="#/methodology"
-           onClick={(event) => { event.preventDefault(); go(ROUTE.METHODOLOGY) }}>
-          Methodology
-        </a>
+        {/* Route links used to sit here, which made them read as peers of the mode
+            toggles beside them. They live in the rail now (NavRail.jsx) and this bar
+            keeps only what acts on the session in front of you. */}
       </div>
 
       {degradedFrom && (
@@ -738,6 +875,12 @@ function SessionBar({ identity, source, degradedFrom, reason, clipCount, demo, o
         <p className="sessionbar__degraded">
           <code>VITE_API_BASE</code> is not set, so this is reading bundled fixtures. Same data
           the API serves.
+        </p>
+      )}
+      {uploadError && (
+        <p className="sessionbar__degraded sessionbar__degraded--error">
+          Upload failed: <code>{uploadError}</code>. The rest of the session is unaffected —
+          pick a file to try again.
         </p>
       )}
     </header>

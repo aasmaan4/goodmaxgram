@@ -1,0 +1,341 @@
+{
+  "race_id": "2024_Dutch_Grand_Prix",
+  "driver_id": "GEORUS01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 1110.9,
+    "driver": 2578.4
+  },
+  "decision_boundary_hz": 1844.6,
+  "separation_ratio": 2.203,
+  "segments_pooled": 18,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2024_Dutch_Grand_Prix_GEORUS01_63_20240825_151359",
+      "lap_number": 9,
+      "transcription": "All good on my gaps, just shout, if it's left on 1.1. Yeah, 8-5, I got it.",
+      "segments": [
+        {
+          "start": 0.561,
+          "end": 4.241,
+          "hnr": 3.669,
+          "centroid": 1479.9,
+          "channel": "engineer",
+          "duration_s": 3.68
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.68,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.68,
+        "voiced_s": 3.573,
+        "f0_mean": 152.5065,
+        "f0_std": 41.8932,
+        "f0_range": 106.6476,
+        "voiced_fraction": 0.4124,
+        "rms_mean": 0.1107,
+        "intensity_mean": 71.0322,
+        "intensity_std": 6.3997,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1179,
+        "shimmer": 12.8084,
+        "hnr": 2.7442,
+        "word_count": 17,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Dutch_Grand_Prix_GEORUS01_63_20240825_154202",
+      "lap_number": 31,
+      "transcription": "So, Piastri at last lap, he's done 16 1. He's just going to build a tyre offset to us. We just need to have these tyres in a good window for the end of the race.",
+      "segments": [
+        {
+          "start": 1.447,
+          "end": 1.9,
+          "hnr": 9.043,
+          "centroid": 872.3,
+          "channel": "engineer",
+          "duration_s": 0.453
+        },
+        {
+          "start": 2.42,
+          "end": 2.82,
+          "hnr": 1.915,
+          "centroid": 3974.6,
+          "channel": "driver",
+          "duration_s": 0.4
+        },
+        {
+          "start": 4.487,
+          "end": 5.1,
+          "hnr": 6.186,
+          "centroid": 1280.6,
+          "channel": "engineer",
+          "duration_s": 0.613
+        },
+        {
+          "start": 5.967,
+          "end": 6.38,
+          "hnr": 4.624,
+          "centroid": 1915.8,
+          "channel": "driver",
+          "duration_s": 0.413
+        },
+        {
+          "start": 8.087,
+          "end": 8.633,
+          "hnr": 7.132,
+          "centroid": 1806.3,
+          "channel": "engineer",
+          "duration_s": 0.546
+        }
+      ],
+      "driver_speech_s": 0.813,
+      "engineer_speech_s": 1.612,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 0.813,
+        "voiced_s": 0.707,
+        "f0_mean": 97.1254,
+        "f0_std": 7.6176,
+        "f0_range": 20.0571,
+        "voiced_fraction": 0.2097,
+        "rms_mean": 0.0802,
+        "intensity_mean": 69.0018,
+        "intensity_std": 6.1428,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0794,
+        "shimmer": 8.3084,
+        "hnr": 2.4105,
+        "word_count": 12,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7947,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 1.612,
+        "voiced_s": 1.507,
+        "f0_mean": 103.3545,
+        "f0_std": 34.6927,
+        "f0_range": 75.3617,
+        "voiced_fraction": 0.584,
+        "rms_mean": 0.0864,
+        "intensity_mean": 70.4199,
+        "intensity_std": 5.3629,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3644,
+        "shimmer": 9.7386,
+        "hnr": 6.3848,
+        "word_count": 24,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7757,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2024_Dutch_Grand_Prix_GEORUS01_63_20240825_160401",
+      "lap_number": 48,
+      "transcription": "Keep doing what you're doing, mate. This is good. Lap times are looking better now than Leclerc and Perez.",
+      "segments": [
+        {
+          "start": 0.721,
+          "end": 1.561,
+          "hnr": 8.752,
+          "centroid": 433.8,
+          "channel": "engineer",
+          "duration_s": 0.84
+        },
+        {
+          "start": 3.228,
+          "end": 3.681,
+          "hnr": 5.267,
+          "centroid": 980.9,
+          "channel": "engineer",
+          "duration_s": 0.453
+        },
+        {
+          "start": 4.655,
+          "end": 5.081,
+          "hnr": 8.251,
+          "centroid": 1844.7,
+          "channel": "driver",
+          "duration_s": 0.426
+        }
+      ],
+      "driver_speech_s": 0.426,
+      "engineer_speech_s": 1.293,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.293,
+        "voiced_s": 1.187,
+        "f0_mean": 115.6552,
+        "f0_std": 18.8777,
+        "f0_range": 42.5227,
+        "voiced_fraction": 0.75,
+        "rms_mean": 0.1576,
+        "intensity_mean": 74.9661,
+        "intensity_std": 6.1367,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.4337,
+        "shimmer": 13.2089,
+        "hnr": 8.1859,
+        "word_count": 14,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5632,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Dutch_Grand_Prix_GEORUS01_63_20240825_162542",
+      "lap_number": 66,
+      "transcription": "George Lewis has been given a target of 13.8, but he can't achieve similar. So Lewis has been given a lap time target of 13.8, he's done a 13.9, and then he's been in traffic.",
+      "segments": [
+        {
+          "start": 6.644,
+          "end": 7.017,
+          "hnr": 4.787,
+          "centroid": 1086.6,
+          "channel": "engineer",
+          "duration_s": 0.373
+        },
+        {
+          "start": 8.617,
+          "end": 9.257,
+          "hnr": 11.155,
+          "centroid": 985.9,
+          "channel": "engineer",
+          "duration_s": 0.64
+        },
+        {
+          "start": 9.604,
+          "end": 10.564,
+          "hnr": 4.734,
+          "centroid": 932.1,
+          "channel": "engineer",
+          "duration_s": 0.96
+        },
+        {
+          "start": 11.044,
+          "end": 11.577,
+          "hnr": 0.42,
+          "centroid": 1152.2,
+          "channel": "engineer",
+          "duration_s": 0.533
+        },
+        {
+          "start": 12.151,
+          "end": 12.537,
+          "hnr": 8.486,
+          "centroid": 1451.4,
+          "channel": "engineer",
+          "duration_s": 0.386
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.892,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.892,
+        "voiced_s": 2.787,
+        "f0_mean": 122.1405,
+        "f0_std": 40.8134,
+        "f0_range": 148.7637,
+        "voiced_fraction": 0.5965,
+        "rms_mean": 0.0919,
+        "intensity_mean": 69.7641,
+        "intensity_std": 5.586,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2373,
+        "shimmer": 13.2627,
+        "hnr": 6.457,
+        "word_count": 35,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5092,
+        "word_count_estimated": true,
+        "segments_spliced": 5
+      }
+    },
+    {
+      "clip_id": "2024_Dutch_Grand_Prix_GEORUS01_63_20240825_164029",
+      "lap_number": 72,
+      "transcription": "Okay, not quite the afternoon we were looking for. P7. Yeah, very, very tough afternoon. A lot to look into and understand. Yeah, AFEM. It's the tough ones that we learn the most from.",
+      "segments": [
+        {
+          "start": 6.191,
+          "end": 6.551,
+          "hnr": 8.342,
+          "centroid": 1170.8,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 8.844,
+          "end": 9.711,
+          "hnr": 12.339,
+          "centroid": 916.6,
+          "channel": "engineer",
+          "duration_s": 0.867
+        },
+        {
+          "start": 11.884,
+          "end": 12.244,
+          "hnr": 6.73,
+          "centroid": 633.5,
+          "channel": "engineer",
+          "duration_s": 0.36
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.587,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.587,
+        "voiced_s": 1.493,
+        "f0_mean": 139.1925,
+        "f0_std": 23.8067,
+        "f0_range": 71.9346,
+        "voiced_fraction": 0.7317,
+        "rms_mean": 0.0923,
+        "intensity_mean": 71.2811,
+        "intensity_std": 5.1975,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6888,
+        "shimmer": 9.1658,
+        "hnr": 8.7452,
+        "word_count": 34,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7378,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    }
+  ]
+}

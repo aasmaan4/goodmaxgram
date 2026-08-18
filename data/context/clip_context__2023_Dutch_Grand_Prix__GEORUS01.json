@@ -1,0 +1,1863 @@
+{
+  "meta": {
+    "race_id": "2023_Dutch_Grand_Prix",
+    "driver_id": "GEORUS01",
+    "driver_number": 63,
+    "session_key": 9149,
+    "meeting_key": 1217,
+    "gmt_offset": "02:00:00",
+    "location": "Zandvoort",
+    "meeting_name": "Dutch Grand Prix",
+    "driver_full_name": "George RUSSELL",
+    "driver_acronym": "RUS",
+    "team_name": "Mercedes",
+    "headshot_url": "https://www.formula1.com/content/dam/fom-website/drivers/G/GEORUS01_George_Russell/georus01.png.transform/1col/image.png",
+    "source": "OpenF1 api.openf1.org/v1 (unofficial, not F1-affiliated)",
+    "track_outline": [
+      [
+        -1014,
+        -375
+      ],
+      [
+        -1014,
+        -338
+      ],
+      [
+        -1012,
+        -413
+      ],
+      [
+        -1003,
+        -191
+      ],
+      [
+        -988,
+        -104
+      ],
+      [
+        -982,
+        -74
+      ],
+      [
+        -976,
+        -604
+      ],
+      [
+        -952,
+        -670
+      ],
+      [
+        -932,
+        93
+      ],
+      [
+        -902,
+        166
+      ],
+      [
+        -900,
+        -786
+      ],
+      [
+        -879,
+        216
+      ],
+      [
+        -837,
+        306
+      ],
+      [
+        -787,
+        433
+      ],
+      [
+        -735,
+        -1033
+      ],
+      [
+        -731,
+        580
+      ],
+      [
+        -690,
+        686
+      ],
+      [
+        -687,
+        692
+      ],
+      [
+        -660,
+        762
+      ],
+      [
+        -654,
+        -1121
+      ],
+      [
+        -616,
+        876
+      ],
+      [
+        -547,
+        -1217
+      ],
+      [
+        -489,
+        1205
+      ],
+      [
+        -433,
+        1349
+      ],
+      [
+        -420,
+        -1308
+      ],
+      [
+        -382,
+        -1331
+      ],
+      [
+        -332,
+        1611
+      ],
+      [
+        -315,
+        1654
+      ],
+      [
+        -257,
+        -1397
+      ],
+      [
+        -236,
+        1860
+      ],
+      [
+        -220,
+        -1414
+      ],
+      [
+        -215,
+        1917
+      ],
+      [
+        -191,
+        1977
+      ],
+      [
+        -134,
+        2125
+      ],
+      [
+        -89,
+        2241
+      ],
+      [
+        -86,
+        -1466
+      ],
+      [
+        -68,
+        2297
+      ],
+      [
+        -43,
+        2360
+      ],
+      [
+        -22,
+        -1488
+      ],
+      [
+        2,
+        2480
+      ],
+      [
+        3,
+        2483
+      ],
+      [
+        54,
+        2614
+      ],
+      [
+        86,
+        2698
+      ],
+      [
+        106,
+        -1525
+      ],
+      [
+        118,
+        2779
+      ],
+      [
+        134,
+        2821
+      ],
+      [
+        183,
+        2945
+      ],
+      [
+        189,
+        -1544
+      ],
+      [
+        203,
+        2998
+      ],
+      [
+        211,
+        2565
+      ],
+      [
+        229,
+        3066
+      ],
+      [
+        278,
+        3192
+      ],
+      [
+        288,
+        3217
+      ],
+      [
+        324,
+        3310
+      ],
+      [
+        339,
+        3349
+      ],
+      [
+        389,
+        -1574
+      ],
+      [
+        395,
+        3493
+      ],
+      [
+        398,
+        -1575
+      ],
+      [
+        398,
+        3503
+      ],
+      [
+        451,
+        3637
+      ],
+      [
+        456,
+        3651
+      ],
+      [
+        494,
+        -1583
+      ],
+      [
+        513,
+        3789
+      ],
+      [
+        554,
+        3890
+      ],
+      [
+        575,
+        3940
+      ],
+      [
+        580,
+        -1588
+      ],
+      [
+        612,
+        4031
+      ],
+      [
+        631,
+        4077
+      ],
+      [
+        687,
+        4215
+      ],
+      [
+        701,
+        -1594
+      ],
+      [
+        739,
+        4343
+      ],
+      [
+        766,
+        -1597
+      ],
+      [
+        781,
+        4444
+      ],
+      [
+        792,
+        4472
+      ],
+      [
+        841,
+        -1601
+      ],
+      [
+        880,
+        4686
+      ],
+      [
+        912,
+        4765
+      ],
+      [
+        926,
+        4801
+      ],
+      [
+        959,
+        -1604
+      ],
+      [
+        969,
+        -1606
+      ],
+      [
+        983,
+        4940
+      ],
+      [
+        1025,
+        5041
+      ],
+      [
+        1034,
+        -1603
+      ],
+      [
+        1036,
+        5070
+      ],
+      [
+        1100,
+        5225
+      ],
+      [
+        1106,
+        -1597
+      ],
+      [
+        1125,
+        5290
+      ],
+      [
+        1135,
+        5128
+      ],
+      [
+        1177,
+        5424
+      ],
+      [
+        1179,
+        5431
+      ],
+      [
+        1221,
+        -1574
+      ],
+      [
+        1230,
+        5582
+      ],
+      [
+        1245,
+        5635
+      ],
+      [
+        1289,
+        5791
+      ],
+      [
+        1342,
+        -1519
+      ],
+      [
+        1370,
+        -1500
+      ],
+      [
+        1399,
+        6179
+      ],
+      [
+        1461,
+        6352
+      ],
+      [
+        1462,
+        -1416
+      ],
+      [
+        1475,
+        -165
+      ],
+      [
+        1479,
+        -191
+      ],
+      [
+        1489,
+        -246
+      ],
+      [
+        1494,
+        6422
+      ],
+      [
+        1513,
+        -383
+      ],
+      [
+        1526,
+        -1324
+      ],
+      [
+        1526,
+        6479
+      ],
+      [
+        1530,
+        -482
+      ],
+      [
+        1540,
+        -538
+      ],
+      [
+        1550,
+        -596
+      ],
+      [
+        1557,
+        6522
+      ],
+      [
+        1563,
+        -1245
+      ],
+      [
+        1563,
+        -672
+      ],
+      [
+        1574,
+        -734
+      ],
+      [
+        1576,
+        6545
+      ],
+      [
+        1577,
+        -1200
+      ],
+      [
+        1587,
+        -822
+      ],
+      [
+        1592,
+        -1134
+      ],
+      [
+        1598,
+        -914
+      ],
+      [
+        1601,
+        -1060
+      ],
+      [
+        1602,
+        -978
+      ],
+      [
+        1670,
+        6631
+      ],
+      [
+        1723,
+        6661
+      ],
+      [
+        1798,
+        1728
+      ],
+      [
+        1798,
+        6688
+      ],
+      [
+        1839,
+        6696
+      ],
+      [
+        1869,
+        1673
+      ],
+      [
+        1890,
+        6700
+      ],
+      [
+        1922,
+        1624
+      ],
+      [
+        1995,
+        1569
+      ],
+      [
+        2000,
+        6687
+      ],
+      [
+        2093,
+        6651
+      ],
+      [
+        2112,
+        1547
+      ],
+      [
+        2151,
+        6608
+      ],
+      [
+        2159,
+        1555
+      ],
+      [
+        2185,
+        6571
+      ],
+      [
+        2209,
+        6539
+      ],
+      [
+        2233,
+        1581
+      ],
+      [
+        2240,
+        6487
+      ],
+      [
+        2259,
+        6446
+      ],
+      [
+        2278,
+        6387
+      ],
+      [
+        2293,
+        6294
+      ],
+      [
+        2305,
+        1614
+      ],
+      [
+        2361,
+        1643
+      ],
+      [
+        2436,
+        1680
+      ],
+      [
+        2557,
+        1738
+      ],
+      [
+        2696,
+        1800
+      ],
+      [
+        2834,
+        1857
+      ],
+      [
+        3109,
+        1960
+      ],
+      [
+        3297,
+        2022
+      ],
+      [
+        3408,
+        2056
+      ],
+      [
+        3549,
+        2099
+      ],
+      [
+        3731,
+        2158
+      ],
+      [
+        3918,
+        2228
+      ],
+      [
+        3999,
+        2258
+      ],
+      [
+        4202,
+        2332
+      ],
+      [
+        4305,
+        2366
+      ],
+      [
+        4324,
+        2372
+      ],
+      [
+        4466,
+        2415
+      ],
+      [
+        4473,
+        2416
+      ],
+      [
+        4674,
+        2472
+      ],
+      [
+        4747,
+        2491
+      ],
+      [
+        4781,
+        2499
+      ],
+      [
+        4888,
+        2524
+      ],
+      [
+        4920,
+        2531
+      ],
+      [
+        5025,
+        2553
+      ],
+      [
+        5086,
+        2564
+      ],
+      [
+        5216,
+        2585
+      ],
+      [
+        5272,
+        2594
+      ],
+      [
+        5371,
+        2606
+      ],
+      [
+        5424,
+        2612
+      ],
+      [
+        5461,
+        2616
+      ],
+      [
+        5510,
+        830
+      ],
+      [
+        5518,
+        757
+      ],
+      [
+        5525,
+        737
+      ],
+      [
+        5529,
+        918
+      ],
+      [
+        5534,
+        711
+      ],
+      [
+        5535,
+        711
+      ],
+      [
+        5570,
+        643
+      ],
+      [
+        5572,
+        993
+      ],
+      [
+        5575,
+        2626
+      ],
+      [
+        5576,
+        632
+      ],
+      [
+        5608,
+        588
+      ],
+      [
+        5618,
+        1054
+      ],
+      [
+        5624,
+        567
+      ],
+      [
+        5656,
+        1094
+      ],
+      [
+        5673,
+        2633
+      ],
+      [
+        5688,
+        499
+      ],
+      [
+        5699,
+        2634
+      ],
+      [
+        5723,
+        1154
+      ],
+      [
+        5765,
+        429
+      ],
+      [
+        5770,
+        2638
+      ],
+      [
+        5771,
+        426
+      ],
+      [
+        5781,
+        1197
+      ],
+      [
+        5809,
+        2639
+      ],
+      [
+        5828,
+        381
+      ],
+      [
+        5836,
+        376
+      ],
+      [
+        5838,
+        1235
+      ],
+      [
+        5841,
+        1236
+      ],
+      [
+        5877,
+        2641
+      ],
+      [
+        5916,
+        322
+      ],
+      [
+        5918,
+        1279
+      ],
+      [
+        5937,
+        310
+      ],
+      [
+        5940,
+        1290
+      ],
+      [
+        5972,
+        1305
+      ],
+      [
+        6009,
+        272
+      ],
+      [
+        6016,
+        1324
+      ],
+      [
+        6036,
+        1332
+      ],
+      [
+        6042,
+        1334
+      ],
+      [
+        6082,
+        2638
+      ],
+      [
+        6097,
+        231
+      ],
+      [
+        6119,
+        221
+      ],
+      [
+        6127,
+        1364
+      ],
+      [
+        6160,
+        1374
+      ],
+      [
+        6189,
+        194
+      ],
+      [
+        6208,
+        1387
+      ],
+      [
+        6211,
+        1388
+      ],
+      [
+        6224,
+        2630
+      ],
+      [
+        6232,
+        1395
+      ],
+      [
+        6294,
+        2624
+      ],
+      [
+        6301,
+        1409
+      ],
+      [
+        6328,
+        2620
+      ],
+      [
+        6352,
+        1419
+      ],
+      [
+        6353,
+        142
+      ],
+      [
+        6355,
+        1419
+      ],
+      [
+        6361,
+        140
+      ],
+      [
+        6464,
+        2605
+      ],
+      [
+        6477,
+        2603
+      ],
+      [
+        6496,
+        109
+      ],
+      [
+        6501,
+        1441
+      ],
+      [
+        6521,
+        104
+      ],
+      [
+        6549,
+        1448
+      ],
+      [
+        6563,
+        1450
+      ],
+      [
+        6604,
+        2587
+      ],
+      [
+        6616,
+        89
+      ],
+      [
+        6626,
+        2584
+      ],
+      [
+        6635,
+        86
+      ],
+      [
+        6672,
+        2577
+      ],
+      [
+        6714,
+        2571
+      ],
+      [
+        6775,
+        2563
+      ],
+      [
+        6781,
+        72
+      ],
+      [
+        6797,
+        2560
+      ],
+      [
+        6802,
+        1490
+      ],
+      [
+        6860,
+        67
+      ],
+      [
+        6869,
+        2548
+      ],
+      [
+        6899,
+        1513
+      ],
+      [
+        6899,
+        2543
+      ],
+      [
+        6959,
+        67
+      ],
+      [
+        6961,
+        67
+      ],
+      [
+        6990,
+        1538
+      ],
+      [
+        7036,
+        2513
+      ],
+      [
+        7061,
+        72
+      ],
+      [
+        7067,
+        2504
+      ],
+      [
+        7069,
+        72
+      ],
+      [
+        7106,
+        77
+      ],
+      [
+        7118,
+        2486
+      ],
+      [
+        7133,
+        1589
+      ],
+      [
+        7156,
+        82
+      ],
+      [
+        7162,
+        2467
+      ],
+      [
+        7220,
+        2434
+      ],
+      [
+        7257,
+        2409
+      ],
+      [
+        7265,
+        105
+      ],
+      [
+        7273,
+        106
+      ],
+      [
+        7285,
+        1670
+      ],
+      [
+        7304,
+        2367
+      ],
+      [
+        7327,
+        2344
+      ],
+      [
+        7369,
+        2290
+      ],
+      [
+        7376,
+        142
+      ],
+      [
+        7384,
+        2267
+      ],
+      [
+        7396,
+        2246
+      ],
+      [
+        7399,
+        155
+      ],
+      [
+        7406,
+        2227
+      ],
+      [
+        7408,
+        1802
+      ],
+      [
+        7432,
+        2164
+      ],
+      [
+        7435,
+        1861
+      ],
+      [
+        7435,
+        2156
+      ],
+      [
+        7453,
+        2078
+      ],
+      [
+        7454,
+        2075
+      ],
+      [
+        7456,
+        2052
+      ],
+      [
+        7457,
+        1959
+      ],
+      [
+        7470,
+        194
+      ],
+      [
+        7477,
+        201
+      ],
+      [
+        7537,
+        250
+      ],
+      [
+        7573,
+        287
+      ],
+      [
+        7625,
+        357
+      ],
+      [
+        7668,
+        427
+      ],
+      [
+        7675,
+        441
+      ],
+      [
+        7755,
+        603
+      ],
+      [
+        7757,
+        607
+      ],
+      [
+        7797,
+        696
+      ],
+      [
+        7807,
+        718
+      ],
+      [
+        7875,
+        874
+      ],
+      [
+        7882,
+        889
+      ],
+      [
+        7937,
+        1010
+      ],
+      [
+        7946,
+        1028
+      ],
+      [
+        8014,
+        1166
+      ],
+      [
+        8027,
+        1189
+      ],
+      [
+        8054,
+        1239
+      ],
+      [
+        8123,
+        1357
+      ],
+      [
+        8133,
+        1374
+      ],
+      [
+        8181,
+        1452
+      ],
+      [
+        8194,
+        1473
+      ],
+      [
+        8215,
+        3462
+      ],
+      [
+        8250,
+        1564
+      ],
+      [
+        8309,
+        3400
+      ],
+      [
+        8344,
+        1713
+      ],
+      [
+        8368,
+        1751
+      ],
+      [
+        8395,
+        3328
+      ],
+      [
+        8436,
+        1859
+      ],
+      [
+        8477,
+        3240
+      ],
+      [
+        8489,
+        1943
+      ],
+      [
+        8517,
+        1989
+      ],
+      [
+        8600,
+        3051
+      ],
+      [
+        8601,
+        2143
+      ],
+      [
+        8650,
+        2932
+      ],
+      [
+        8653,
+        2273
+      ],
+      [
+        8671,
+        2339
+      ],
+      [
+        8675,
+        2850
+      ],
+      [
+        8697,
+        2499
+      ],
+      [
+        8698,
+        2710
+      ]
+    ]
+  },
+  "clips": [
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_GEORUS01_63_20230827_132300",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2023-08-27T12:23:27.808914+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "Just let me know on the grid how that flap tallyed up versus V2 after that.",
+      "transcription_chars": 75,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_GEORUS01_63_20230827_140742",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2023-08-27T13:08:16.218000+00:00",
+      "lap_number": 4,
+      "lap_assignment_confidence": "high",
+      "transcription": "Rain intensity reducing in the pit lane now. Still wet here and here, very wet. Take a press behind on the inter. So press alongside.",
+      "transcription_chars": 133,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": 3.8,
+        "category": "CarEvent",
+        "flag": null,
+        "scope": null,
+        "sector": null,
+        "message": "CAR 16 (LEC) OFF TRACK AND CONTINUED AT TURN 11"
+      },
+      "overtake_nearby": {
+        "seconds_after_radio": 8.4,
+        "direction": "lost",
+        "other_driver_number": 24,
+        "position": 2
+      },
+      "track_position": {
+        "x": 1289,
+        "y": 5791
+      },
+      "context": {
+        "lap_number": 4,
+        "date_start": "2023-08-27T13:08:12.937000+00:00",
+        "lap_duration": 109.781,
+        "sector_durations": [
+          35.709,
+          37.155,
+          36.917
+        ],
+        "i1_speed": 217,
+        "i2_speed": 198,
+        "st_speed": 208,
+        "is_pit_out_lap": false,
+        "pit_duration": 21.2,
+        "compound": "SOFT",
+        "stint_number": 1,
+        "tyre_age": 3,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 1,
+        "track_temp": 26.2,
+        "air_temp": 16.9,
+        "rainfall": true,
+        "humidity": 70.0,
+        "position": 3,
+        "gap_ahead": 10.434,
+        "gap_to_leader": 10.434,
+        "under_pressure": false,
+        "samples": 411,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 43.4754,
+        "throttle_variance": 30.2785,
+        "brake_applications": 14,
+        "throttle_reversals": 79,
+        "throttle_mean": 32.1679,
+        "speed_max": 278,
+        "speed_mean": 137.4647,
+        "lap_delta": null,
+        "excluded_reason": "pit"
+      }
+    },
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_GEORUS01_63_20230827_151656",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2023-08-27T13:16:41.614911+00:00",
+      "lap_number": 9,
+      "lap_assignment_confidence": "high",
+      "transcription": "This rain is coming. It's going to be lighter than before, two or three minutes out.",
+      "transcription_chars": 84,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": 8.4,
+        "category": "Flag",
+        "flag": "BLUE",
+        "scope": "Driver",
+        "sector": null,
+        "message": "WAVED BLUE FLAG FOR CAR 2 (SAR) TIMED AT 15:16:49"
+      },
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 7537,
+        "y": 250
+      },
+      "context": {
+        "lap_number": 9,
+        "date_start": "2023-08-27T13:16:04.132000+00:00",
+        "lap_duration": 84.61,
+        "sector_durations": [
+          29.153,
+          29.791,
+          25.666
+        ],
+        "i1_speed": 274,
+        "i2_speed": 259,
+        "st_speed": 269,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "INTERMEDIATE",
+        "stint_number": 2,
+        "tyre_age": 4,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 1,
+        "track_temp": 24.1,
+        "air_temp": 16.5,
+        "rainfall": false,
+        "humidity": 73.0,
+        "position": 13,
+        "gap_ahead": 3.447,
+        "gap_to_leader": 57.763,
+        "under_pressure": false,
+        "samples": 330,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 42.2953,
+        "throttle_variance": 43.405,
+        "brake_applications": 10,
+        "throttle_reversals": 19,
+        "throttle_mean": 55.0485,
+        "speed_max": 292,
+        "speed_mean": 178.9879,
+        "lap_delta": -0.236,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_GEORUS01_63_20230827_152401",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2023-08-27T13:24:03.170000+00:00",
+      "lap_number": 14,
+      "lap_assignment_confidence": "high",
+      "transcription": "I was broadcasting the podium. How do we miss this up?",
+      "transcription_chars": 54,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 4674,
+        "y": 2472
+      },
+      "context": {
+        "lap_number": 14,
+        "date_start": "2023-08-27T13:23:11.718000+00:00",
+        "lap_duration": 77.104,
+        "sector_durations": [
+          26.502,
+          26.985,
+          23.617
+        ],
+        "i1_speed": null,
+        "i2_speed": 263,
+        "st_speed": 296,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "SOFT",
+        "stint_number": 3,
+        "tyre_age": 3,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 1,
+        "track_temp": 24.6,
+        "air_temp": 16.5,
+        "rainfall": true,
+        "humidity": 66.0,
+        "position": 17,
+        "gap_ahead": 3.377,
+        "gap_to_leader": 48.372,
+        "under_pressure": false,
+        "samples": 285,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 41.2575,
+        "throttle_variance": 43.0373,
+        "brake_applications": 11,
+        "throttle_reversals": 21,
+        "throttle_mean": 62.5719,
+        "speed_max": 299,
+        "speed_mean": 197.0807,
+        "lap_delta": 0.027,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_GEORUS01_63_20230827_143825",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2023-08-27T13:38:42.842000+00:00",
+      "lap_number": 23,
+      "lap_assignment_confidence": "high",
+      "transcription": "Got a lot of vibration on this man. Copy that. Gabriel head 0.7 to Hulk, 0.8 behind to Lawson.",
+      "transcription_chars": 94,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 5765,
+        "y": 429
+      },
+      "context": {
+        "lap_number": 23,
+        "date_start": "2023-08-27T13:38:04.921000+00:00",
+        "lap_duration": 77.874,
+        "sector_durations": [
+          26.895,
+          27.199,
+          23.78
+        ],
+        "i1_speed": 285,
+        "i2_speed": 265,
+        "st_speed": 290,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 4,
+        "tyre_age": 6,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 29.5,
+        "air_temp": 17.4,
+        "rainfall": false,
+        "humidity": 64.0,
+        "position": 17,
+        "gap_ahead": 0.75,
+        "gap_to_leader": 10.628,
+        "under_pressure": true,
+        "samples": 296,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 41.1663,
+        "throttle_variance": 43.4853,
+        "brake_applications": 11,
+        "throttle_reversals": 23,
+        "throttle_mean": 61.7973,
+        "speed_max": 304,
+        "speed_mean": 197.375,
+        "lap_delta": -0.005,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_GEORUS01_63_20230827_145957",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2023-08-27T14:00:43.193000+00:00",
+      "lap_number": 40,
+      "lap_assignment_confidence": "high",
+      "transcription": "So, currently got up to the P6 in our pit window, but we are looking at points.",
+      "transcription_chars": 79,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 7304,
+        "y": 2367
+      },
+      "context": {
+        "lap_number": 40,
+        "date_start": "2023-08-27T13:59:57.632000+00:00",
+        "lap_duration": 75.562,
+        "sector_durations": [
+          26.039,
+          26.736,
+          22.787
+        ],
+        "i1_speed": 283,
+        "i2_speed": 264,
+        "st_speed": 300,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 4,
+        "tyre_age": 23,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 24.9,
+        "air_temp": 16.8,
+        "rainfall": false,
+        "humidity": 68.0,
+        "position": 12,
+        "gap_ahead": 1.497,
+        "gap_to_leader": 40.575,
+        "under_pressure": false,
+        "samples": 279,
+        "drs_open_fraction": 0.1219,
+        "drs_eligible": true,
+        "brake_variance": 39.7833,
+        "throttle_variance": 41.2033,
+        "brake_applications": 13,
+        "throttle_reversals": 19,
+        "throttle_mean": 66.3405,
+        "speed_max": 317,
+        "speed_mean": 205.3692,
+        "lap_delta": -0.627,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_GEORUS01_63_20230827_150702",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2023-08-27T14:07:29.139000+00:00",
+      "lap_number": 45,
+      "lap_assignment_confidence": "high",
+      "transcription": "It's been 27 to go end of this lap.",
+      "transcription_chars": 35,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": {
+        "seconds_after_radio": 5.7,
+        "direction": "made",
+        "other_driver_number": 44,
+        "position": 8
+      },
+      "track_position": {
+        "x": -489,
+        "y": 1205
+      },
+      "context": {
+        "lap_number": 45,
+        "date_start": "2023-08-27T14:06:17.141000+00:00",
+        "lap_duration": 75.466,
+        "sector_durations": [
+          25.806,
+          26.843,
+          22.817
+        ],
+        "i1_speed": null,
+        "i2_speed": 262,
+        "st_speed": 299,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 4,
+        "tyre_age": 28,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 25.1,
+        "air_temp": 17.3,
+        "rainfall": false,
+        "humidity": 68.0,
+        "position": 9,
+        "gap_ahead": 4.516,
+        "gap_to_leader": 43.417,
+        "under_pressure": false,
+        "samples": 271,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 39.3781,
+        "throttle_variance": 41.0815,
+        "brake_applications": 12,
+        "throttle_reversals": 21,
+        "throttle_mean": 65.7269,
+        "speed_max": 300,
+        "speed_mean": 202.2694,
+        "lap_delta": -0.193,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_GEORUS01_63_20230827_160817",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2023-08-27T15:08:41.011000+00:00",
+      "lap_number": 64,
+      "lap_assignment_confidence": "high",
+      "transcription": "Currently expecting two laps behind the safety car and we have the inter tyre fitted. That was mandatory from the FIA.",
+      "transcription_chars": 118,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 1135,
+        "y": 5128
+      },
+      "context": {
+        "lap_number": 64,
+        "date_start": "2023-08-27T14:31:34.848000+00:00",
+        "lap_duration": 2547.8,
+        "sector_durations": [
+          null,
+          31.13,
+          37.448
+        ],
+        "i1_speed": 252,
+        "i2_speed": 255,
+        "st_speed": null,
+        "is_pit_out_lap": true,
+        "pit_duration": 39.8,
+        "compound": "INTERMEDIATE",
+        "stint_number": 6,
+        "tyre_age": 5,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 4,
+        "track_temp": 22.8,
+        "air_temp": 17.0,
+        "rainfall": true,
+        "humidity": 76.0,
+        "position": 8,
+        "gap_ahead": 3.162,
+        "gap_to_leader": 64.186,
+        "under_pressure": false,
+        "samples": 9450,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 11.1969,
+        "throttle_variance": 10.6579,
+        "brake_applications": 15,
+        "throttle_reversals": 67,
+        "throttle_mean": 1.5323,
+        "speed_max": 258,
+        "speed_mean": 5.815,
+        "lap_delta": null,
+        "excluded_reason": "pit"
+      }
+    },
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_GEORUS01_63_20230827_161817",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2023-08-27T15:18:51.173000+00:00",
+      "lap_number": 66,
+      "lap_assignment_confidence": "high",
+      "transcription": "And for info, there is more light rain on the radar, five minutes out. So it will be a rolling start procedure, and the safety car will enter the pit lane, end of this lap. Copy. Could you put the Norris on board on your screen? Just let me know if he's inside or out. Down the south straight. I think it's going to be too delayed to be of any use to you. I'll try and keep an eye on GPS and let you know.",
+      "transcription_chars": 405,
+      "is_compilation": true,
+      "race_control_nearby": null,
+      "overtake_nearby": {
+        "seconds_after_radio": 37.0,
+        "direction": "made",
+        "other_driver_number": 4,
+        "position": 7
+      },
+      "track_position": {
+        "x": 701,
+        "y": -1594
+      },
+      "context": {
+        "lap_number": 66,
+        "date_start": "2023-08-27T15:16:49.768000+00:00",
+        "lap_duration": 131.489,
+        "sector_durations": [
+          44.403,
+          44.723,
+          42.363
+        ],
+        "i1_speed": 186,
+        "i2_speed": 177,
+        "st_speed": 171,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "INTERMEDIATE",
+        "stint_number": 7,
+        "tyre_age": 1,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 1,
+        "track_temp": 19.9,
+        "air_temp": 16.1,
+        "rainfall": false,
+        "humidity": 81.0,
+        "position": 7,
+        "gap_ahead": 2.623,
+        "gap_to_leader": 10.646,
+        "under_pressure": false,
+        "samples": 499,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 38.112,
+        "throttle_variance": 33.064,
+        "brake_applications": 16,
+        "throttle_reversals": 104,
+        "throttle_mean": 29.5992,
+        "speed_max": 293,
+        "speed_mean": 115.493,
+        "lap_delta": null,
+        "excluded_reason": "non_green"
+      }
+    },
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_GEORUS01_63_20230827_173520",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2023-08-27T15:30:38.926000+00:00",
+      "lap_number": 72,
+      "lap_assignment_confidence": "high",
+      "transcription": "Yeah, big missed opportunity today. That's been very quick for a weekend.",
+      "transcription_chars": 73,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 211,
+        "y": 2565
+      },
+      "context": {
+        "lap_number": 72,
+        "date_start": "2023-08-27T15:26:45.133000+00:00",
+        "lap_duration": 80.769,
+        "sector_durations": [
+          27.959,
+          27.849,
+          24.961
+        ],
+        "i1_speed": 279,
+        "i2_speed": 261,
+        "st_speed": null,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "INTERMEDIATE",
+        "stint_number": 8,
+        "tyre_age": 19,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 4,
+        "track_temp": 19.1,
+        "air_temp": 15.8,
+        "rainfall": true,
+        "humidity": 77.0,
+        "position": 17,
+        "gap_ahead": 30.627,
+        "gap_to_leader": 55.9,
+        "under_pressure": false,
+        "samples": 862,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 44.879,
+        "throttle_variance": 43.2228,
+        "brake_applications": 21,
+        "throttle_reversals": 51,
+        "throttle_mean": 44.9002,
+        "speed_max": 294,
+        "speed_mean": 128.08,
+        "lap_delta": null,
+        "excluded_reason": "non_green"
+      }
+    }
+  ]
+}

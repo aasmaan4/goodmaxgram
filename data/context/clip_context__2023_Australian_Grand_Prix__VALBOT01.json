@@ -1,0 +1,885 @@
+{
+  "meta": {
+    "race_id": "2023_Australian_Grand_Prix",
+    "driver_id": "VALBOT01",
+    "driver_number": 77,
+    "session_key": 7787,
+    "meeting_key": 1143,
+    "gmt_offset": "10:00:00",
+    "location": "Melbourne",
+    "meeting_name": "Australian Grand Prix",
+    "driver_full_name": "Valtteri BOTTAS",
+    "driver_acronym": "BOT",
+    "team_name": "Alfa Romeo",
+    "headshot_url": "https://www.formula1.com/content/dam/fom-website/drivers/V/VALBOT01_Valtteri_Bottas/valbot01.png.transform/1col/image.png",
+    "source": "OpenF1 api.openf1.org/v1 (unofficial, not F1-affiliated)",
+    "track_outline": [
+      [
+        -5946,
+        9179
+      ],
+      [
+        -5944,
+        9281
+      ],
+      [
+        -5938,
+        9007
+      ],
+      [
+        -5938,
+        9357
+      ],
+      [
+        -5932,
+        9412
+      ],
+      [
+        -5929,
+        8919
+      ],
+      [
+        -5921,
+        9480
+      ],
+      [
+        -5915,
+        8822
+      ],
+      [
+        -5904,
+        9562
+      ],
+      [
+        -5902,
+        8739
+      ],
+      [
+        -5889,
+        9616
+      ],
+      [
+        -5853,
+        9716
+      ],
+      [
+        -5805,
+        9814
+      ],
+      [
+        -5754,
+        9896
+      ],
+      [
+        -5703,
+        9964
+      ],
+      [
+        -5656,
+        10019
+      ],
+      [
+        -5559,
+        10114
+      ],
+      [
+        -5493,
+        10172
+      ],
+      [
+        -5390,
+        10256
+      ],
+      [
+        -5310,
+        10319
+      ],
+      [
+        -5186,
+        10411
+      ],
+      [
+        -5123,
+        10456
+      ],
+      [
+        -4950,
+        10575
+      ],
+      [
+        -4855,
+        10637
+      ],
+      [
+        -4714,
+        10720
+      ],
+      [
+        -4510,
+        10829
+      ],
+      [
+        -4443,
+        3384
+      ],
+      [
+        -4329,
+        10915
+      ],
+      [
+        -4276,
+        3239
+      ],
+      [
+        -4152,
+        10994
+      ],
+      [
+        -4131,
+        3115
+      ],
+      [
+        -4056,
+        11035
+      ],
+      [
+        -4041,
+        3034
+      ],
+      [
+        -3886,
+        11109
+      ],
+      [
+        -3877,
+        2862
+      ],
+      [
+        -3805,
+        2771
+      ],
+      [
+        -3720,
+        2646
+      ],
+      [
+        -3714,
+        11185
+      ],
+      [
+        -3670,
+        1250
+      ],
+      [
+        -3670,
+        1327
+      ],
+      [
+        -3662,
+        2538
+      ],
+      [
+        -3661,
+        1407
+      ],
+      [
+        -3657,
+        1169
+      ],
+      [
+        -3635,
+        1540
+      ],
+      [
+        -3616,
+        1059
+      ],
+      [
+        -3595,
+        2349
+      ],
+      [
+        -3586,
+        1733
+      ],
+      [
+        -3573,
+        2247
+      ],
+      [
+        -3556,
+        1889
+      ],
+      [
+        -3553,
+        2068
+      ],
+      [
+        -3552,
+        951
+      ],
+      [
+        -3550,
+        1992
+      ],
+      [
+        -3515,
+        11272
+      ],
+      [
+        -3463,
+        836
+      ],
+      [
+        -3356,
+        720
+      ],
+      [
+        -3289,
+        654
+      ],
+      [
+        -3282,
+        11378
+      ],
+      [
+        -3203,
+        572
+      ],
+      [
+        -3113,
+        11458
+      ],
+      [
+        -3067,
+        444
+      ],
+      [
+        -3009,
+        11510
+      ],
+      [
+        -2942,
+        326
+      ],
+      [
+        -2913,
+        11562
+      ],
+      [
+        -2783,
+        11638
+      ],
+      [
+        -2759,
+        152
+      ],
+      [
+        -2696,
+        11693
+      ],
+      [
+        -2621,
+        22
+      ],
+      [
+        -2612,
+        11747
+      ],
+      [
+        -2527,
+        11795
+      ],
+      [
+        -2501,
+        -92
+      ],
+      [
+        -2334,
+        -250
+      ],
+      [
+        -2203,
+        -375
+      ],
+      [
+        -2112,
+        11817
+      ],
+      [
+        -2095,
+        -478
+      ],
+      [
+        -2012,
+        11769
+      ],
+      [
+        -1955,
+        11733
+      ],
+      [
+        -1903,
+        -660
+      ],
+      [
+        -1759,
+        -797
+      ],
+      [
+        -1652,
+        -899
+      ],
+      [
+        -1510,
+        -1034
+      ],
+      [
+        -1451,
+        -1091
+      ],
+      [
+        -1321,
+        -1214
+      ],
+      [
+        -1157,
+        -1370
+      ],
+      [
+        -1063,
+        -1459
+      ],
+      [
+        -990,
+        -1528
+      ],
+      [
+        -828,
+        -1682
+      ],
+      [
+        -713,
+        -1792
+      ],
+      [
+        -531,
+        -1965
+      ],
+      [
+        -398,
+        -1901
+      ],
+      [
+        -339,
+        -2148
+      ],
+      [
+        -141,
+        -2342
+      ],
+      [
+        42,
+        -2522
+      ],
+      [
+        2503,
+        954
+      ],
+      [
+        2670,
+        858
+      ],
+      [
+        2801,
+        812
+      ],
+      [
+        2893,
+        797
+      ],
+      [
+        3078,
+        801
+      ],
+      [
+        3209,
+        817
+      ],
+      [
+        3436,
+        848
+      ],
+      [
+        3561,
+        861
+      ],
+      [
+        3728,
+        870
+      ],
+      [
+        3835,
+        870
+      ],
+      [
+        3984,
+        854
+      ],
+      [
+        4084,
+        828
+      ],
+      [
+        4234,
+        758
+      ],
+      [
+        4369,
+        665
+      ],
+      [
+        4585,
+        484
+      ],
+      [
+        4753,
+        339
+      ],
+      [
+        4992,
+        141
+      ],
+      [
+        5141,
+        17
+      ],
+      [
+        5237,
+        -64
+      ],
+      [
+        5388,
+        -194
+      ],
+      [
+        5432,
+        -231
+      ],
+      [
+        5542,
+        -325
+      ],
+      [
+        5675,
+        -439
+      ],
+      [
+        5874,
+        -623
+      ],
+      [
+        5968,
+        -720
+      ],
+      [
+        6135,
+        -914
+      ],
+      [
+        6217,
+        -1025
+      ],
+      [
+        6294,
+        -1139
+      ],
+      [
+        6376,
+        -1270
+      ],
+      [
+        6429,
+        -1365
+      ],
+      [
+        6594,
+        -1702
+      ],
+      [
+        6659,
+        -1863
+      ],
+      [
+        6704,
+        -1981
+      ],
+      [
+        6795,
+        -2233
+      ],
+      [
+        6837,
+        -2353
+      ],
+      [
+        6893,
+        -2517
+      ],
+      [
+        6949,
+        -2682
+      ],
+      [
+        7003,
+        -2848
+      ],
+      [
+        7051,
+        -2998
+      ],
+      [
+        7099,
+        -3147
+      ],
+      [
+        7151,
+        -3312
+      ],
+      [
+        7239,
+        -3579
+      ],
+      [
+        7277,
+        -3698
+      ],
+      [
+        7358,
+        -3963
+      ],
+      [
+        7391,
+        -4087
+      ],
+      [
+        7428,
+        -4264
+      ],
+      [
+        7441,
+        -4334
+      ]
+    ]
+  },
+  "clips": [
+    {
+      "clip_id": "2023_Australian_Grand_Prix_VALBOT01_77_20230402_065025",
+      "driver_id": "VALBOT01",
+      "driver_number": 77,
+      "message_timestamp_utc": "2023-04-02T05:50:44.792000+00:00",
+      "lap_number": 19,
+      "lap_assignment_confidence": "high",
+      "transcription": "So far, pretty good. Tricky to sail, there's now a bit of traffic, so it's a bit turbulent, but it feels okay.",
+      "transcription_chars": 110,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": -6.8,
+        "category": "SafetyCar",
+        "flag": null,
+        "scope": null,
+        "sector": null,
+        "message": "VIRTUAL SAFETY CAR ENDING"
+      },
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -4510,
+        "y": 10829
+      },
+      "context": {
+        "lap_number": 19,
+        "date_start": "2023-04-02T05:50:07.417000+00:00",
+        "lap_duration": 96.697,
+        "sector_durations": [
+          39.232,
+          20.99,
+          36.475
+        ],
+        "i1_speed": 243,
+        "i2_speed": 287,
+        "st_speed": 154,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 3,
+        "tyre_age": 18,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 2,
+        "track_temp": 32.3,
+        "air_temp": 18.0,
+        "rainfall": false,
+        "humidity": 51.0,
+        "position": 16,
+        "gap_ahead": 1.652,
+        "gap_to_leader": 29.555,
+        "under_pressure": false,
+        "samples": 374,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 41.7318,
+        "throttle_variance": 42.8762,
+        "brake_applications": 10,
+        "throttle_reversals": 32,
+        "throttle_mean": 60.4385,
+        "speed_max": 299,
+        "speed_mean": 195.5882,
+        "lap_delta": null,
+        "excluded_reason": "non_green"
+      }
+    },
+    {
+      "clip_id": "2023_Australian_Grand_Prix_VALBOT01_77_20230402_065336",
+      "driver_id": "VALBOT01",
+      "driver_number": 77,
+      "message_timestamp_utc": "2023-04-02T05:54:05.117000+00:00",
+      "lap_number": 21,
+      "lap_assignment_confidence": "high",
+      "transcription": "I had no different level of those straits.",
+      "transcription_chars": 42,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": -3.1,
+        "category": "Other",
+        "flag": null,
+        "scope": null,
+        "sector": null,
+        "message": "FIA STEWARDS: TURN 1 INCIDENT INVOLVING CARS 22 (TSU) AND 81 (PIA) REVIEWED NO FURTHER INVESTIGATION - CAUSING A COLLISION"
+      },
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 5675,
+        "y": -439
+      },
+      "context": {
+        "lap_number": 21,
+        "date_start": "2023-04-02T05:53:09.993000+00:00",
+        "lap_duration": 84.504,
+        "sector_durations": [
+          29.468,
+          18.653,
+          36.383
+        ],
+        "i1_speed": 265,
+        "i2_speed": 289,
+        "st_speed": 297,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 3,
+        "tyre_age": 20,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 2,
+        "track_temp": 31.7,
+        "air_temp": 17.8,
+        "rainfall": false,
+        "humidity": 54.0,
+        "position": 17,
+        "gap_ahead": 0.859,
+        "gap_to_leader": 25.911,
+        "under_pressure": true,
+        "samples": 313,
+        "drs_open_fraction": 0.0703,
+        "drs_eligible": true,
+        "brake_variance": 39.111,
+        "throttle_variance": 40.4957,
+        "brake_applications": 9,
+        "throttle_reversals": 21,
+        "throttle_mean": 72.2364,
+        "speed_max": 312,
+        "speed_mean": 222.3546,
+        "lap_delta": 0.376,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Australian_Grand_Prix_VALBOT01_77_20230402_065418",
+      "driver_id": "VALBOT01",
+      "driver_number": 77,
+      "message_timestamp_utc": "2023-04-02T05:54:38.039000+00:00",
+      "lap_number": 22,
+      "lap_assignment_confidence": "high",
+      "transcription": "Now it seems to be stable.",
+      "transcription_chars": 26,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -3289,
+        "y": 654
+      },
+      "context": {
+        "lap_number": 22,
+        "date_start": "2023-04-02T05:54:34.476000+00:00",
+        "lap_duration": 83.753,
+        "sector_durations": [
+          29.206,
+          18.567,
+          35.98
+        ],
+        "i1_speed": 268,
+        "i2_speed": 292,
+        "st_speed": 290,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 3,
+        "tyre_age": 21,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 31.7,
+        "air_temp": 17.9,
+        "rainfall": false,
+        "humidity": 54.0,
+        "position": 17,
+        "gap_ahead": 1.571,
+        "gap_to_leader": 28.305,
+        "under_pressure": false,
+        "samples": 322,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 37.3601,
+        "throttle_variance": 38.6117,
+        "brake_applications": 9,
+        "throttle_reversals": 25,
+        "throttle_mean": 75.7671,
+        "speed_max": 304,
+        "speed_mean": 225.6118,
+        "lap_delta": -0.402,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Australian_Grand_Prix_VALBOT01_77_20230402_072205",
+      "driver_id": "VALBOT01",
+      "driver_number": 77,
+      "message_timestamp_utc": "2023-04-02T07:22:36.557000+00:00",
+      "lap_number": 57,
+      "lap_assignment_confidence": "high",
+      "transcription": "Beautiful driver. As it is the last lap, it's going to be a lap behind the safety car to finish the race. How come I go back to 12? This was the last point, the timing was established. Yeah, but if somebody will go off, they shouldn't be able to get back.",
+      "transcription_chars": 255,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": -4.6,
+        "category": "Other",
+        "flag": null,
+        "scope": null,
+        "sector": null,
+        "message": "RACE WILL RESUME AT 17:33"
+      },
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -398,
+        "y": -1901
+      },
+      "context": {
+        "lap_number": 57,
+        "date_start": "2023-04-02T07:00:04.806000+00:00",
+        "lap_duration": 2004.625,
+        "sector_durations": [
+          50.384,
+          31.658,
+          null
+        ],
+        "i1_speed": 106,
+        "i2_speed": 180,
+        "st_speed": 256,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "SOFT",
+        "stint_number": 6,
+        "tyre_age": 4,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 6,
+        "track_temp": 27.2,
+        "air_temp": 17.2,
+        "rainfall": false,
+        "humidity": 58.0,
+        "position": 12,
+        "gap_ahead": 0.255,
+        "gap_to_leader": 41.35,
+        "under_pressure": true,
+        "samples": 7444,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 15.3193,
+        "throttle_variance": 12.7017,
+        "brake_applications": 35,
+        "throttle_reversals": 85,
+        "throttle_mean": 2.5433,
+        "speed_max": 268,
+        "speed_mean": 9.7516,
+        "lap_delta": null,
+        "excluded_reason": "non_green"
+      }
+    },
+    {
+      "clip_id": "2023_Australian_Grand_Prix_VALBOT01_77_20230402_084438",
+      "driver_id": "VALBOT01",
+      "driver_number": 77,
+      "message_timestamp_utc": "2023-04-02T07:42:42.308000+00:00",
+      "lap_number": 58,
+      "lap_assignment_confidence": "high",
+      "transcription": "Okay, Valtry, so Sainz had a 5 second penalty and we got ahead of him. We finished in P11, Joe in P9. Copy.",
+      "transcription_chars": 107,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": {
+        "lap_number": 58,
+        "date_start": "2023-04-02T07:33:29.049000+00:00",
+        "lap_duration": 154.815,
+        "sector_durations": [
+          48.39,
+          50.379,
+          56.046
+        ],
+        "i1_speed": 117,
+        "i2_speed": 118,
+        "st_speed": 200,
+        "is_pit_out_lap": true,
+        "pit_duration": null,
+        "compound": "SOFT",
+        "stint_number": 7,
+        "tyre_age": 5,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 18,
+        "track_temp": 24.3,
+        "air_temp": 16.9,
+        "rainfall": false,
+        "humidity": 59.0,
+        "position": 12,
+        "gap_ahead": 2.532,
+        "gap_to_leader": 20.252,
+        "under_pressure": false,
+        "samples": 1113,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 42.4807,
+        "throttle_variance": 28.6311,
+        "brake_applications": 49,
+        "throttle_reversals": 154,
+        "throttle_mean": 23.4223,
+        "speed_max": 293,
+        "speed_mean": 116.9982,
+        "lap_delta": null,
+        "excluded_reason": "out_lap"
+      }
+    }
+  ]
+}

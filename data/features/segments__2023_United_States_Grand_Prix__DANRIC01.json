@@ -1,0 +1,263 @@
+{
+  "race_id": "2023_United_States_Grand_Prix",
+  "driver_id": "DANRIC01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 904.1,
+    "driver": 2343.1
+  },
+  "decision_boundary_hz": 1623.6,
+  "separation_ratio": 3.456,
+  "segments_pooled": 16,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_United_States_Grand_Prix_DANRIC01_3_20231022_200234",
+      "lap_number": null,
+      "transcription": "Okay, good job on the brakes. Back to offset one. I keep you posted on tire warming.",
+      "segments": [
+        {
+          "start": 1.005,
+          "end": 1.632,
+          "hnr": 7.484,
+          "centroid": 1252.8,
+          "channel": "engineer",
+          "duration_s": 0.627
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.627,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_DANRIC01_3_20231022_201840",
+      "lap_number": 9,
+      "transcription": "On update on tires on plan A versus plan B when you can. Yeah, it's all pretty stable at the moment.",
+      "segments": [
+        {
+          "start": 1.307,
+          "end": 1.76,
+          "hnr": 12.749,
+          "centroid": 760.6,
+          "channel": "engineer",
+          "duration_s": 0.453
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.453,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_DANRIC01_3_20231022_202814",
+      "lap_number": 15,
+      "transcription": "And only place Alonso is gaining is sector one high speed, one and a half tenths.",
+      "segments": [
+        {
+          "start": 1.121,
+          "end": 3.255,
+          "hnr": 10.958,
+          "centroid": 954.133,
+          "channel": "engineer",
+          "duration_s": 2.134
+        },
+        {
+          "start": 3.988,
+          "end": 4.455,
+          "hnr": 12.216,
+          "centroid": 643.4,
+          "channel": "engineer",
+          "duration_s": 0.467
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.601,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.601,
+        "voiced_s": 2.4,
+        "f0_mean": 182.7276,
+        "f0_std": 18.5402,
+        "f0_range": 66.334,
+        "voiced_fraction": 0.7756,
+        "rms_mean": 0.122,
+        "intensity_mean": 71.9226,
+        "intensity_std": 8.1759,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7952,
+        "shimmer": 10.6922,
+        "hnr": 11.0496,
+        "word_count": 16,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2199,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_DANRIC01_3_20231022_205609",
+      "lap_number": 31,
+      "transcription": "Just following, we lose so much. Okay, copy that. So, other Karin Freire is doing 42.3.",
+      "segments": [
+        {
+          "start": 1.509,
+          "end": 1.896,
+          "hnr": 13.454,
+          "centroid": 456.6,
+          "channel": "engineer",
+          "duration_s": 0.387
+        },
+        {
+          "start": 2.176,
+          "end": 2.923,
+          "hnr": 12.453,
+          "centroid": 525.55,
+          "channel": "engineer",
+          "duration_s": 0.747
+        },
+        {
+          "start": 4.789,
+          "end": 5.189,
+          "hnr": 8.344,
+          "centroid": 1413.0,
+          "channel": "engineer",
+          "duration_s": 0.4
+        },
+        {
+          "start": 5.563,
+          "end": 5.976,
+          "hnr": 14.621,
+          "centroid": 804.2,
+          "channel": "engineer",
+          "duration_s": 0.413
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.947,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.947,
+        "voiced_s": 1.827,
+        "f0_mean": 173.0874,
+        "f0_std": 22.2814,
+        "f0_range": 61.8602,
+        "voiced_fraction": 0.8026,
+        "rms_mean": 0.1833,
+        "intensity_mean": 75.8556,
+        "intensity_std": 6.776,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7014,
+        "shimmer": 9.2394,
+        "hnr": 12.4876,
+        "word_count": 16,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5641,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_DANRIC01_3_20231022_210744",
+      "lap_number": 37,
+      "transcription": "On the last lap we lost three-tenths turn one minimum speed.",
+      "segments": [
+        {
+          "start": 1.217,
+          "end": 2.137,
+          "hnr": 9.143,
+          "centroid": 2343.1,
+          "channel": "driver",
+          "duration_s": 0.92
+        },
+        {
+          "start": 2.324,
+          "end": 3.284,
+          "hnr": 10.979,
+          "centroid": 978.0,
+          "channel": "engineer",
+          "duration_s": 0.96
+        }
+      ],
+      "driver_speech_s": 0.92,
+      "engineer_speech_s": 0.96,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 0.92,
+        "voiced_s": 0.8,
+        "f0_mean": 187.6072,
+        "f0_std": 20.1471,
+        "f0_range": 53.5475,
+        "voiced_fraction": 0.5286,
+        "rms_mean": 0.0884,
+        "intensity_mean": 68.0656,
+        "intensity_std": 7.9025,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6375,
+        "shimmer": 13.9295,
+        "hnr": 7.7635,
+        "word_count": 5,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 0.96,
+        "voiced_s": 0.787,
+        "f0_mean": 187.6496,
+        "f0_std": 30.6378,
+        "f0_range": 43.5292,
+        "voiced_fraction": 0.863,
+        "rms_mean": 0.0849,
+        "intensity_mean": 67.0395,
+        "intensity_std": 8.1058,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.552,
+        "shimmer": 16.9747,
+        "hnr": 10.6057,
+        "word_count": 6,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_DANRIC01_3_20231022_210820",
+      "lap_number": 38,
+      "transcription": "I'm trying. Sid's got nothing more at the moment.",
+      "segments": [
+        {
+          "start": 2.832,
+          "end": 3.192,
+          "hnr": 11.262,
+          "centroid": 1456.6,
+          "channel": "engineer",
+          "duration_s": 0.36
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.36,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    }
+  ]
+}

@@ -1,0 +1,962 @@
+{
+  "race_id": "2023_Japanese_Grand_Prix",
+  "driver_id": "LANNOR01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 1022.2,
+    "driver": 2570.7
+  },
+  "decision_boundary_hz": 1796.5,
+  "separation_ratio": 3.16,
+  "segments_pooled": 63,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Japanese_Grand_Prix_LANNOR01_4_20230924_062346",
+      "lap_number": 10,
+      "transcription": "And Lando suggests consistent use of red button into turn fifteen for tyres.",
+      "segments": [
+        {
+          "start": 1.059,
+          "end": 1.539,
+          "hnr": 5.554,
+          "centroid": 1514.7,
+          "channel": "engineer",
+          "duration_s": 0.48
+        },
+        {
+          "start": 1.845,
+          "end": 2.259,
+          "hnr": 3.415,
+          "centroid": 2808.0,
+          "channel": "driver",
+          "duration_s": 0.414
+        },
+        {
+          "start": 2.499,
+          "end": 3.472,
+          "hnr": 7.637,
+          "centroid": 718.0,
+          "channel": "engineer",
+          "duration_s": 0.973
+        },
+        {
+          "start": 4.365,
+          "end": 4.885,
+          "hnr": 7.225,
+          "centroid": 1259.6,
+          "channel": "engineer",
+          "duration_s": 0.52
+        }
+      ],
+      "driver_speech_s": 0.414,
+      "engineer_speech_s": 1.973,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.973,
+        "voiced_s": 1.8,
+        "f0_mean": 124.0159,
+        "f0_std": 15.0971,
+        "f0_range": 55.4605,
+        "voiced_fraction": 0.5779,
+        "rms_mean": 0.0912,
+        "intensity_mean": 68.9051,
+        "intensity_std": 7.0008,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.4132,
+        "shimmer": 13.5459,
+        "hnr": 7.0025,
+        "word_count": 11,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4843,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Japanese_Grand_Prix_LANNOR01_4_20230924_062552",
+      "lap_number": 12,
+      "transcription": "And I know cars are beginning to pit. How's the tyres? Yeah, as expected, really, just a little bit every lap, but okay.",
+      "segments": [
+        {
+          "start": 1.672,
+          "end": 2.219,
+          "hnr": 13.249,
+          "centroid": 963.0,
+          "channel": "engineer",
+          "duration_s": 0.547
+        },
+        {
+          "start": 3.592,
+          "end": 4.032,
+          "hnr": 12.736,
+          "centroid": 1253.0,
+          "channel": "engineer",
+          "duration_s": 0.44
+        },
+        {
+          "start": 5.152,
+          "end": 9.325,
+          "hnr": 5.54,
+          "centroid": 1535.8,
+          "channel": "engineer",
+          "duration_s": 4.173
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 5.16,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 5.16,
+        "voiced_s": 5.027,
+        "f0_mean": 166.5502,
+        "f0_std": 20.2248,
+        "f0_range": 68.0643,
+        "voiced_fraction": 0.6308,
+        "rms_mean": 0.0942,
+        "intensity_mean": 69.8261,
+        "intensity_std": 6.4238,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6718,
+        "shimmer": 8.9706,
+        "hnr": 7.1578,
+        "word_count": 23,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3258,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Japanese_Grand_Prix_LANNOR01_4_20230924_062807",
+      "lap_number": 13,
+      "transcription": "Lando, can you repeat? Sorry, you said down one. Up one? No, I said up one.",
+      "segments": [
+        {
+          "start": 3.453,
+          "end": 4.667,
+          "hnr": -0.927,
+          "centroid": 2868.5,
+          "channel": "driver",
+          "duration_s": 1.214
+        },
+        {
+          "start": 5.427,
+          "end": 6.373,
+          "hnr": 3.398,
+          "centroid": 1620.9,
+          "channel": "engineer",
+          "duration_s": 0.946
+        }
+      ],
+      "driver_speech_s": 1.214,
+      "engineer_speech_s": 0.946,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.214,
+        "voiced_s": 1.12,
+        "f0_mean": 306.5552,
+        "f0_std": 29.4449,
+        "f0_range": 80.1558,
+        "voiced_fraction": 0.0638,
+        "rms_mean": 0.1173,
+        "intensity_mean": 74.1137,
+        "intensity_std": 3.1004,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.9032,
+        "shimmer": 5.6232,
+        "hnr": -0.9273,
+        "word_count": 9,
+        "insufficient_speech": true,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 0.946,
+        "voiced_s": 0.84,
+        "f0_mean": 150.3381,
+        "f0_std": 13.6932,
+        "f0_range": 34.1031,
+        "voiced_fraction": 0.2778,
+        "rms_mean": 0.0542,
+        "intensity_mean": 65.3464,
+        "intensity_std": 5.4621,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.6094,
+        "shimmer": 9.2706,
+        "hnr": 2.3155,
+        "word_count": 7,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Japanese_Grand_Prix_LANNOR01_4_20230924_062824",
+      "lap_number": 13,
+      "transcription": "Mano track is slippery from turn ten to turn twelve.",
+      "segments": [
+        {
+          "start": 1.629,
+          "end": 3.149,
+          "hnr": 4.855,
+          "centroid": 970.2,
+          "channel": "engineer",
+          "duration_s": 1.52
+        },
+        {
+          "start": 4.096,
+          "end": 4.763,
+          "hnr": 5.248,
+          "centroid": 790.4,
+          "channel": "engineer",
+          "duration_s": 0.667
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.187,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.187,
+        "voiced_s": 2.0,
+        "f0_mean": 131.1446,
+        "f0_std": 29.9708,
+        "f0_range": 92.7937,
+        "voiced_fraction": 0.4444,
+        "rms_mean": 0.0965,
+        "intensity_mean": 69.128,
+        "intensity_std": 6.8566,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.5139,
+        "shimmer": 12.5821,
+        "hnr": 5.1711,
+        "word_count": 10,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3022,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Japanese_Grand_Prix_LANNOR01_4_20230924_063251",
+      "lap_number": 16,
+      "transcription": "Does the car does Perez have a problem because he's going very very slowly He's had multiple problems and another stop Yes, but I need to know if I can pass him Check him. I'm five seconds down. He's just holding me up now. Yeah, he must have a problem Yeah, but he can't be going this slowly Lando if the safety car is not Yes, I need to know if I can pass him. I know, I'm on it.",
+      "segments": [
+        {
+          "start": 1.483,
+          "end": 3.096,
+          "hnr": 10.513,
+          "centroid": 1241.9,
+          "channel": "engineer",
+          "duration_s": 1.613
+        },
+        {
+          "start": 6.616,
+          "end": 6.976,
+          "hnr": 9.421,
+          "centroid": 930.5,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 8.456,
+          "end": 9.523,
+          "hnr": 9.377,
+          "centroid": 1269.7,
+          "channel": "engineer",
+          "duration_s": 1.067
+        },
+        {
+          "start": 11.843,
+          "end": 12.749,
+          "hnr": 8.329,
+          "centroid": 1402.1,
+          "channel": "engineer",
+          "duration_s": 0.906
+        },
+        {
+          "start": 13.096,
+          "end": 14.056,
+          "hnr": 9.354,
+          "centroid": 1335.45,
+          "channel": "engineer",
+          "duration_s": 0.96
+        },
+        {
+          "start": 16.909,
+          "end": 17.283,
+          "hnr": 10.728,
+          "centroid": 1667.8,
+          "channel": "engineer",
+          "duration_s": 0.374
+        },
+        {
+          "start": 19.629,
+          "end": 20.229,
+          "hnr": 7.128,
+          "centroid": 935.8,
+          "channel": "engineer",
+          "duration_s": 0.6
+        },
+        {
+          "start": 23.083,
+          "end": 25.443,
+          "hnr": 1.693,
+          "centroid": 2815.9,
+          "channel": "driver",
+          "duration_s": 2.36
+        },
+        {
+          "start": 28.616,
+          "end": 31.709,
+          "hnr": 7.942,
+          "centroid": 1134.4,
+          "channel": "engineer",
+          "duration_s": 3.093
+        },
+        {
+          "start": 34.323,
+          "end": 36.549,
+          "hnr": 7.592,
+          "centroid": 1027.15,
+          "channel": "engineer",
+          "duration_s": 2.226
+        },
+        {
+          "start": 37.043,
+          "end": 38.189,
+          "hnr": 10.411,
+          "centroid": 1199.55,
+          "channel": "engineer",
+          "duration_s": 1.146
+        }
+      ],
+      "driver_speech_s": 2.36,
+      "engineer_speech_s": 12.345,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.36,
+        "voiced_s": 2.267,
+        "f0_mean": 130.7756,
+        "f0_std": 12.5818,
+        "f0_range": 47.5122,
+        "voiced_fraction": 0.1081,
+        "rms_mean": 0.0488,
+        "intensity_mean": 65.3604,
+        "intensity_std": 3.9756,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.3896,
+        "shimmer": 16.8726,
+        "hnr": 2.861,
+        "word_count": 13,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 12.345,
+        "voiced_s": 11.84,
+        "f0_mean": 162.5465,
+        "f0_std": 36.3517,
+        "f0_range": 148.3091,
+        "voiced_fraction": 0.5335,
+        "rms_mean": 0.0774,
+        "intensity_mean": 66.8852,
+        "intensity_std": 6.9751,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0403,
+        "shimmer": 9.9891,
+        "hnr": 9.1117,
+        "word_count": 67,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6637,
+        "word_count_estimated": true,
+        "segments_spliced": 10
+      }
+    },
+    {
+      "clip_id": "2023_Japanese_Grand_Prix_LANNOR01_4_20230924_064002",
+      "lap_number": 20,
+      "transcription": "Later, stint 2. Orlando, this is still plan A, target lap, still a long way to go. It'll come back to us later, stint 2.",
+      "segments": [
+        {
+          "start": 1.499,
+          "end": 2.832,
+          "hnr": 8.711,
+          "centroid": 1016.75,
+          "channel": "engineer",
+          "duration_s": 1.333
+        },
+        {
+          "start": 3.859,
+          "end": 4.392,
+          "hnr": 13.134,
+          "centroid": 427.1,
+          "channel": "engineer",
+          "duration_s": 0.533
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.866,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.866,
+        "voiced_s": 1.707,
+        "f0_mean": 128.0368,
+        "f0_std": 26.4349,
+        "f0_range": 99.9336,
+        "voiced_fraction": 0.6849,
+        "rms_mean": 0.0727,
+        "intensity_mean": 68.0096,
+        "intensity_std": 6.3301,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5742,
+        "shimmer": 9.7222,
+        "hnr": 10.7126,
+        "word_count": 25,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.355,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Japanese_Grand_Prix_LANNOR01_4_20230924_064106",
+      "lap_number": 21,
+      "transcription": "Orlando, look after the tires. We don't need to do it all now. No, I'm not.",
+      "segments": [
+        {
+          "start": 2.001,
+          "end": 2.841,
+          "hnr": 9.459,
+          "centroid": 679.15,
+          "channel": "engineer",
+          "duration_s": 0.84
+        },
+        {
+          "start": 3.788,
+          "end": 4.281,
+          "hnr": 12.59,
+          "centroid": 443.3,
+          "channel": "engineer",
+          "duration_s": 0.493
+        },
+        {
+          "start": 5.868,
+          "end": 7.055,
+          "hnr": 2.507,
+          "centroid": 1765.4,
+          "channel": "engineer",
+          "duration_s": 1.187
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.52,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.52,
+        "voiced_s": 2.413,
+        "f0_mean": 134.095,
+        "f0_std": 19.811,
+        "f0_range": 55.7881,
+        "voiced_fraction": 0.3939,
+        "rms_mean": 0.0778,
+        "intensity_mean": 67.2341,
+        "intensity_std": 6.3356,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9205,
+        "shimmer": 10.8476,
+        "hnr": 6.9556,
+        "word_count": 16,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5014,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Japanese_Grand_Prix_LANNOR01_4_20230924_064255",
+      "lap_number": 22,
+      "transcription": "Orlando: If you catch Oscar because of the tire difference, he will not make it difficult.",
+      "segments": [
+        {
+          "start": 1.028,
+          "end": 1.921,
+          "hnr": 5.227,
+          "centroid": 1277.1,
+          "channel": "engineer",
+          "duration_s": 0.893
+        },
+        {
+          "start": 2.601,
+          "end": 2.961,
+          "hnr": 10.91,
+          "centroid": 737.3,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 3.735,
+          "end": 4.135,
+          "hnr": 10.093,
+          "centroid": 448.7,
+          "channel": "engineer",
+          "duration_s": 0.4
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.653,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.653,
+        "voiced_s": 1.547,
+        "f0_mean": 150.4084,
+        "f0_std": 14.8059,
+        "f0_range": 44.8681,
+        "voiced_fraction": 0.5736,
+        "rms_mean": 0.1195,
+        "intensity_mean": 71.8753,
+        "intensity_std": 6.3281,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6322,
+        "shimmer": 10.8957,
+        "hnr": 7.7507,
+        "word_count": 16,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.468,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Japanese_Grand_Prix_LANNOR01_4_20230924_064418",
+      "lap_number": 22,
+      "transcription": "So, Lando, we think Russell will try and do the one stop. Therefore, he is only a threat if we abuse our tyres.",
+      "segments": [
+        {
+          "start": 1.547,
+          "end": 3.48,
+          "hnr": 12.675,
+          "centroid": 578.333,
+          "channel": "engineer",
+          "duration_s": 1.933
+        },
+        {
+          "start": 4.613,
+          "end": 6.253,
+          "hnr": 8.88,
+          "centroid": 733.05,
+          "channel": "engineer",
+          "duration_s": 1.64
+        },
+        {
+          "start": 6.613,
+          "end": 7.453,
+          "hnr": 10.755,
+          "centroid": 559.8,
+          "channel": "engineer",
+          "duration_s": 0.84
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 4.413,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 4.413,
+        "voiced_s": 4.053,
+        "f0_mean": 143.7671,
+        "f0_std": 14.333,
+        "f0_range": 46.971,
+        "voiced_fraction": 0.6486,
+        "rms_mean": 0.1063,
+        "intensity_mean": 70.5664,
+        "intensity_std": 6.8689,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7279,
+        "shimmer": 10.0672,
+        "hnr": 10.8543,
+        "word_count": 23,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2528,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Japanese_Grand_Prix_LANNOR01_4_20230924_064542",
+      "lap_number": 23,
+      "transcription": "So, Lando, we think Russell will try and do the one stop. Therefore, he is only a threat if we abuse our tyres.",
+      "segments": [
+        {
+          "start": 3.241,
+          "end": 5.175,
+          "hnr": 12.615,
+          "centroid": 605.633,
+          "channel": "engineer",
+          "duration_s": 1.934
+        },
+        {
+          "start": 6.308,
+          "end": 7.948,
+          "hnr": 8.674,
+          "centroid": 762.4,
+          "channel": "engineer",
+          "duration_s": 1.64
+        },
+        {
+          "start": 8.308,
+          "end": 9.148,
+          "hnr": 10.178,
+          "centroid": 572.05,
+          "channel": "engineer",
+          "duration_s": 0.84
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 4.414,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 4.414,
+        "voiced_s": 4.12,
+        "f0_mean": 143.8145,
+        "f0_std": 14.3078,
+        "f0_range": 47.1171,
+        "voiced_fraction": 0.6514,
+        "rms_mean": 0.1058,
+        "intensity_mean": 70.5545,
+        "intensity_std": 6.81,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8071,
+        "shimmer": 10.3307,
+        "hnr": 10.6168,
+        "word_count": 23,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2528,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Japanese_Grand_Prix_LANNOR01_4_20230924_064756",
+      "lap_number": 25,
+      "transcription": "The longer I spend behind now, the worse you're gonna make the race for me.",
+      "segments": [
+        {
+          "start": 1.003,
+          "end": 5.416,
+          "hnr": 4.343,
+          "centroid": 1703.5,
+          "channel": "engineer",
+          "duration_s": 4.413
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 4.413,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 4.413,
+        "voiced_s": 4.307,
+        "f0_mean": 161.1,
+        "f0_std": 32.0527,
+        "f0_range": 93.9791,
+        "voiced_fraction": 0.4771,
+        "rms_mean": 0.0781,
+        "intensity_mean": 68.41,
+        "intensity_std": 6.3013,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8906,
+        "shimmer": 9.1753,
+        "hnr": 4.2515,
+        "word_count": 15,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Japanese_Grand_Prix_LANNOR01_4_20230924_064850",
+      "lap_number": 25,
+      "transcription": "The longer I spend behind now, the worse you're going to make the race for me. Understood.",
+      "segments": [
+        {
+          "start": 2.151,
+          "end": 6.244,
+          "hnr": 4.823,
+          "centroid": 1418.3,
+          "channel": "engineer",
+          "duration_s": 4.093
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 4.093,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 4.093,
+        "voiced_s": 3.987,
+        "f0_mean": 160.485,
+        "f0_std": 32.5193,
+        "f0_range": 95.4143,
+        "voiced_fraction": 0.5154,
+        "rms_mean": 0.0759,
+        "intensity_mean": 67.9141,
+        "intensity_std": 6.4169,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9077,
+        "shimmer": 8.9942,
+        "hnr": 4.9592,
+        "word_count": 17,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Japanese_Grand_Prix_LANNOR01_4_20230924_065025",
+      "lap_number": 26,
+      "transcription": "What are you all see doing?",
+      "segments": [
+        {
+          "start": 1.428,
+          "end": 3.455,
+          "hnr": 4.897,
+          "centroid": 1675.4,
+          "channel": "engineer",
+          "duration_s": 2.027
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.027,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.027,
+        "voiced_s": 1.933,
+        "f0_mean": 129.7244,
+        "f0_std": 21.0084,
+        "f0_range": 63.3834,
+        "voiced_fraction": 0.478,
+        "rms_mean": 0.0871,
+        "intensity_mean": 70.0807,
+        "intensity_std": 4.6826,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8749,
+        "shimmer": 12.6852,
+        "hnr": 5.1322,
+        "word_count": 6,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Japanese_Grand_Prix_LANNOR01_4_20230924_065108",
+      "lap_number": 26,
+      "transcription": "It's just ruining the race now, or do you want George to beat us then? I'm working on it.",
+      "segments": [
+        {
+          "start": 2.468,
+          "end": 3.441,
+          "hnr": 2.285,
+          "centroid": 2065.0,
+          "channel": "driver",
+          "duration_s": 0.973
+        },
+        {
+          "start": 3.495,
+          "end": 5.961,
+          "hnr": 7.684,
+          "centroid": 1547.3,
+          "channel": "engineer",
+          "duration_s": 2.466
+        }
+      ],
+      "driver_speech_s": 0.973,
+      "engineer_speech_s": 2.466,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 0.973,
+        "voiced_s": 0.867,
+        "f0_mean": 153.5459,
+        "f0_std": 9.2507,
+        "f0_range": 32.5393,
+        "voiced_fraction": 0.4459,
+        "rms_mean": 0.1093,
+        "intensity_mean": 72.3864,
+        "intensity_std": 5.0936,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1123,
+        "shimmer": 12.8929,
+        "hnr": 2.272,
+        "word_count": 5,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 2.466,
+        "voiced_s": 2.36,
+        "f0_mean": 151.8436,
+        "f0_std": 16.7308,
+        "f0_range": 51.5581,
+        "voiced_fraction": 0.5515,
+        "rms_mean": 0.0884,
+        "intensity_mean": 69.6221,
+        "intensity_std": 6.0134,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.3261,
+        "shimmer": 8.4471,
+        "hnr": 7.0177,
+        "word_count": 14,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Japanese_Grand_Prix_LANNOR01_4_20230924_065131",
+      "lap_number": 27,
+      "transcription": "I'm way quicker, I'm just in the dirty air. We're going to swap positions.",
+      "segments": [
+        {
+          "start": 1.56,
+          "end": 6.427,
+          "hnr": 2.853,
+          "centroid": 2051.0,
+          "channel": "driver",
+          "duration_s": 4.867
+        }
+      ],
+      "driver_speech_s": 4.867,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 4.867,
+        "voiced_s": 4.773,
+        "f0_mean": 161.6062,
+        "f0_std": 25.0343,
+        "f0_range": 84.6759,
+        "voiced_fraction": 0.285,
+        "rms_mean": 0.091,
+        "intensity_mean": 69.1498,
+        "intensity_std": 5.5295,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8886,
+        "shimmer": 11.2384,
+        "hnr": 2.8394,
+        "word_count": 14,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Japanese_Grand_Prix_LANNOR01_4_20230924_072229",
+      "lap_number": 46,
+      "transcription": "The car behind Oscar now is Leclerc, currently 17.7.",
+      "segments": [
+        {
+          "start": 2.175,
+          "end": 2.988,
+          "hnr": 6.036,
+          "centroid": 1076.0,
+          "channel": "engineer",
+          "duration_s": 0.813
+        },
+        {
+          "start": 5.721,
+          "end": 8.655,
+          "hnr": 3.097,
+          "centroid": 1780.4,
+          "channel": "engineer",
+          "duration_s": 2.934
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.747,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.747,
+        "voiced_s": 3.653,
+        "f0_mean": 166.1575,
+        "f0_std": 23.4391,
+        "f0_range": 61.4593,
+        "voiced_fraction": 0.3784,
+        "rms_mean": 0.0633,
+        "intensity_mean": 66.3972,
+        "intensity_std": 5.6912,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9839,
+        "shimmer": 10.6834,
+        "hnr": 3.922,
+        "word_count": 9,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4218,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    }
+  ]
+}

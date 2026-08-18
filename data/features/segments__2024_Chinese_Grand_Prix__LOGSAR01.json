@@ -1,0 +1,393 @@
+{
+  "race_id": "2024_Chinese_Grand_Prix",
+  "driver_id": "LOGSAR01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 744.9,
+    "driver": 1461.6
+  },
+  "decision_boundary_hz": 1103.2,
+  "separation_ratio": 3.14,
+  "segments_pooled": 19,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2024_Chinese_Grand_Prix_LOGSAR01_2_20240421_072234",
+      "lap_number": null,
+      "transcription": "I think he's five.",
+      "segments": [],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Chinese_Grand_Prix_LOGSAR01_2_20240421_072238",
+      "lap_number": null,
+      "transcription": "Break migration feels a little bit aggressive. What's the, where should I go?",
+      "segments": [
+        {
+          "start": 2.921,
+          "end": 3.295,
+          "hnr": 8.357,
+          "centroid": 2003.9,
+          "channel": "driver",
+          "duration_s": 0.374
+        },
+        {
+          "start": 4.735,
+          "end": 5.188,
+          "hnr": 14.623,
+          "centroid": 640.2,
+          "channel": "engineer",
+          "duration_s": 0.453
+        }
+      ],
+      "driver_speech_s": 0.374,
+      "engineer_speech_s": 0.453,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Chinese_Grand_Prix_LOGSAR01_2_20240421_073001",
+      "lap_number": null,
+      "transcription": "I can't push up, something wrong with my settings. Alright. Green 11 position 6. Green 11 position 6.",
+      "segments": [
+        {
+          "start": 1.977,
+          "end": 2.471,
+          "hnr": 10.992,
+          "centroid": 929.6,
+          "channel": "engineer",
+          "duration_s": 0.494
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.494,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Chinese_Grand_Prix_LOGSAR01_2_20240421_073117",
+      "lap_number": null,
+      "transcription": "Sorry, I just fought my beatmaker rotary too much.",
+      "segments": [
+        {
+          "start": 1.365,
+          "end": 1.939,
+          "hnr": 11.025,
+          "centroid": 1490.7,
+          "channel": "driver",
+          "duration_s": 0.574
+        },
+        {
+          "start": 2.565,
+          "end": 3.139,
+          "hnr": 11.554,
+          "centroid": 899.3,
+          "channel": "engineer",
+          "duration_s": 0.574
+        }
+      ],
+      "driver_speech_s": 0.574,
+      "engineer_speech_s": 0.574,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Chinese_Grand_Prix_LOGSAR01_2_20240421_073122",
+      "lap_number": null,
+      "transcription": "Yeah, I'm happy. Some good Tesla.",
+      "segments": [
+        {
+          "start": 2.841,
+          "end": 3.295,
+          "hnr": 7.727,
+          "centroid": 1952.8,
+          "channel": "driver",
+          "duration_s": 0.454
+        }
+      ],
+      "driver_speech_s": 0.454,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Chinese_Grand_Prix_LOGSAR01_2_20240421_081032",
+      "lap_number": 4,
+      "transcription": "Alright, open up front.",
+      "segments": [
+        {
+          "start": 1.041,
+          "end": 1.895,
+          "hnr": 8.087,
+          "centroid": 1142.9,
+          "channel": "driver",
+          "duration_s": 0.854
+        }
+      ],
+      "driver_speech_s": 0.854,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 0.854,
+        "voiced_s": 0.76,
+        "f0_mean": 185.6736,
+        "f0_std": 15.722,
+        "f0_range": 47.9025,
+        "voiced_fraction": 0.9385,
+        "rms_mean": 0.2235,
+        "intensity_mean": 79.6716,
+        "intensity_std": 5.1968,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0908,
+        "shimmer": 5.773,
+        "hnr": 8.0869,
+        "word_count": 4,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Chinese_Grand_Prix_LOGSAR01_2_20240421_083032",
+      "lap_number": 16,
+      "transcription": "This tire is much better.",
+      "segments": [
+        {
+          "start": 1.285,
+          "end": 1.819,
+          "hnr": 7.389,
+          "centroid": 1245.2,
+          "channel": "driver",
+          "duration_s": 0.534
+        }
+      ],
+      "driver_speech_s": 0.534,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Chinese_Grand_Prix_LOGSAR01_2_20240421_083816",
+      "lap_number": 21,
+      "transcription": "The tires are okay, I just need some clean air.",
+      "segments": [
+        {
+          "start": 1.853,
+          "end": 3.253,
+          "hnr": 8.636,
+          "centroid": 1293.9,
+          "channel": "driver",
+          "duration_s": 1.4
+        }
+      ],
+      "driver_speech_s": 1.4,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.4,
+        "voiced_s": 1.213,
+        "f0_mean": 195.0034,
+        "f0_std": 14.4872,
+        "f0_range": 47.6787,
+        "voiced_fraction": 0.789,
+        "rms_mean": 0.2223,
+        "intensity_mean": 75.7746,
+        "intensity_std": 9.521,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5571,
+        "shimmer": 6.5996,
+        "hnr": 8.5546,
+        "word_count": 10,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Chinese_Grand_Prix_LOGSAR01_2_20240421_092300",
+      "lap_number": 43,
+      "transcription": "Mate, the front tire's gone.",
+      "segments": [],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Chinese_Grand_Prix_LOGSAR01_2_20240421_092418",
+      "lap_number": 44,
+      "transcription": "Bought eleven, bought eleven, select forty one, five, you were doing forty one, eight.",
+      "segments": [
+        {
+          "start": 1.205,
+          "end": 2.459,
+          "hnr": 10.674,
+          "centroid": 1438.75,
+          "channel": "driver",
+          "duration_s": 1.254
+        }
+      ],
+      "driver_speech_s": 1.254,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.254,
+        "voiced_s": 1.067,
+        "f0_mean": 160.0256,
+        "f0_std": 12.6641,
+        "f0_range": 36.8449,
+        "voiced_fraction": 0.8969,
+        "rms_mean": 0.1524,
+        "intensity_mean": 72.7412,
+        "intensity_std": 10.533,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 0.982,
+        "shimmer": 9.9841,
+        "hnr": 10.6469,
+        "word_count": 14,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Chinese_Grand_Prix_LOGSAR01_2_20240421_093446",
+      "lap_number": 50,
+      "transcription": "That's not existent, right?",
+      "segments": [
+        {
+          "start": 1.859,
+          "end": 2.552,
+          "hnr": 5.144,
+          "centroid": 1574.0,
+          "channel": "driver",
+          "duration_s": 0.693
+        }
+      ],
+      "driver_speech_s": 0.693,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Chinese_Grand_Prix_LOGSAR01_2_20240421_095124",
+      "lap_number": 56,
+      "transcription": "Hello, good workout. We're here together. It was a good race for Gasly today, and it's difficult circumstances, but lots of learning, which is mainly what we need. Let's come back stronger in Miami together.",
+      "segments": [
+        {
+          "start": 1.323,
+          "end": 1.896,
+          "hnr": 8.464,
+          "centroid": 499.2,
+          "channel": "engineer",
+          "duration_s": 0.573
+        },
+        {
+          "start": 8.323,
+          "end": 8.749,
+          "hnr": 9.134,
+          "centroid": 1202.8,
+          "channel": "driver",
+          "duration_s": 0.426
+        }
+      ],
+      "driver_speech_s": 0.426,
+      "engineer_speech_s": 0.573,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Chinese_Grand_Prix_LOGSAR01_2_20240421_095238",
+      "lap_number": 56,
+      "transcription": "Why would we stick with that time? I didn't talk to you because it was not really relevant, but we had a 10 second time penalty. So. For what? For an unsafety car, we overtook Guggenberg. I don't have all the details. No, I didn't. Okay, copy, we can review, but I think that's why we got the 10 second. Well, I passed the line ahead of him, so.",
+      "segments": [
+        {
+          "start": 7.747,
+          "end": 8.253,
+          "hnr": 13.997,
+          "centroid": 1019.5,
+          "channel": "engineer",
+          "duration_s": 0.506
+        },
+        {
+          "start": 12.573,
+          "end": 13.0,
+          "hnr": 13.082,
+          "centroid": 620.1,
+          "channel": "engineer",
+          "duration_s": 0.427
+        },
+        {
+          "start": 13.587,
+          "end": 13.947,
+          "hnr": null,
+          "centroid": 542.6,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 25.653,
+          "end": 26.2,
+          "hnr": 9.463,
+          "centroid": 808.3,
+          "channel": "engineer",
+          "duration_s": 0.547
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.84,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.84,
+        "voiced_s": 1.747,
+        "f0_mean": 134.9392,
+        "f0_std": 11.8866,
+        "f0_range": 36.0076,
+        "voiced_fraction": 0.9583,
+        "rms_mean": 0.0792,
+        "intensity_mean": 68.8056,
+        "intensity_std": 5.3114,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.1815,
+        "shimmer": 7.5944,
+        "hnr": 14.0277,
+        "word_count": 69,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.9003,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    }
+  ]
+}

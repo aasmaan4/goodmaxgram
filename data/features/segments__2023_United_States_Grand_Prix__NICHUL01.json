@@ -1,0 +1,574 @@
+{
+  "race_id": "2023_United_States_Grand_Prix",
+  "driver_id": "NICHUL01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 960.4,
+    "driver": 2070.6
+  },
+  "decision_boundary_hz": 1515.5,
+  "separation_ratio": 2.701,
+  "segments_pooled": 41,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_United_States_Grand_Prix_NICHUL01_27_20231022_200301",
+      "lap_number": null,
+      "transcription": "Where is the first car now? First car is approaching the grid. Last car, Sergeant, is at pit entry.",
+      "segments": [
+        {
+          "start": 2.819,
+          "end": 3.245,
+          "hnr": 11.346,
+          "centroid": 690.6,
+          "channel": "engineer",
+          "duration_s": 0.426
+        },
+        {
+          "start": 4.725,
+          "end": 5.232,
+          "hnr": 8.418,
+          "centroid": 1780.0,
+          "channel": "driver",
+          "duration_s": 0.507
+        }
+      ],
+      "driver_speech_s": 0.507,
+      "engineer_speech_s": 0.426,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_NICHUL01_27_20231022_202515",
+      "lap_number": 13,
+      "transcription": "Tony Lab, any suggestions there, please? Copy that, we'll take a look, and we're thinking about plan B. Copy on your deck. If we went plan B, would you take flap? Yeah, I think so. Well, obviously, lab tire is coming down a bit. Yeah, copy, Nico. Let's see where this tire goes as the temps come down. We definitely need to stay ahead of the medium guys. The longer we go on this, the better.",
+      "segments": [
+        {
+          "start": 29.667,
+          "end": 30.107,
+          "hnr": 9.699,
+          "centroid": 498.4,
+          "channel": "engineer",
+          "duration_s": 0.44
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.44,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_NICHUL01_27_20231022_203007",
+      "lap_number": 16,
+      "transcription": "Last lap, Joe was 43.5. How's the tire now? Yeah, it's tricky. It's tricky. It's very fragile. Yep, understood.",
+      "segments": [
+        {
+          "start": 2.481,
+          "end": 2.895,
+          "hnr": 12.918,
+          "centroid": 1222.2,
+          "channel": "engineer",
+          "duration_s": 0.414
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.414,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_NICHUL01_27_20231022_204619",
+      "lap_number": 25,
+      "transcription": "Last corner feels terrible. Jenny Lapland in the last corner. Worst. Copy, we'll check it. Go mode F1 when you can, mode F1.",
+      "segments": [
+        {
+          "start": 2.18,
+          "end": 2.593,
+          "hnr": 8.563,
+          "centroid": 552.2,
+          "channel": "engineer",
+          "duration_s": 0.413
+        },
+        {
+          "start": 3.46,
+          "end": 3.847,
+          "hnr": 5.876,
+          "centroid": 912.2,
+          "channel": "engineer",
+          "duration_s": 0.387
+        },
+        {
+          "start": 8.14,
+          "end": 8.58,
+          "hnr": 7.803,
+          "centroid": 449.8,
+          "channel": "engineer",
+          "duration_s": 0.44
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.24,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.24,
+        "voiced_s": 1.12,
+        "f0_mean": 123.7749,
+        "f0_std": 11.2972,
+        "f0_range": 23.25,
+        "voiced_fraction": 0.7396,
+        "rms_mean": 0.1518,
+        "intensity_mean": 74.7835,
+        "intensity_std": 6.0687,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.9895,
+        "shimmer": 9.0967,
+        "hnr": 7.4014,
+        "word_count": 23,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.8063,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_NICHUL01_27_20231022_205027",
+      "lap_number": 28,
+      "transcription": "The front of that group, Albon P11, is on 16 lap old hard. So Albon's reporting his tires are done. Next car, Bottas, is also on 16 laps. Also on hard. The guys on hard are struggling.",
+      "segments": [
+        {
+          "start": 2.192,
+          "end": 3.219,
+          "hnr": 10.623,
+          "centroid": 1513.3,
+          "channel": "engineer",
+          "duration_s": 1.027
+        },
+        {
+          "start": 3.605,
+          "end": 4.099,
+          "hnr": 11.08,
+          "centroid": 612.1,
+          "channel": "engineer",
+          "duration_s": 0.494
+        },
+        {
+          "start": 6.685,
+          "end": 7.099,
+          "hnr": 11.985,
+          "centroid": 913.4,
+          "channel": "engineer",
+          "duration_s": 0.414
+        },
+        {
+          "start": 8.485,
+          "end": 8.952,
+          "hnr": 9.273,
+          "centroid": 1428.4,
+          "channel": "engineer",
+          "duration_s": 0.467
+        },
+        {
+          "start": 8.979,
+          "end": 9.459,
+          "hnr": 8.873,
+          "centroid": 2484.0,
+          "channel": "driver",
+          "duration_s": 0.48
+        },
+        {
+          "start": 9.592,
+          "end": 9.965,
+          "hnr": 8.902,
+          "centroid": 568.1,
+          "channel": "engineer",
+          "duration_s": 0.373
+        },
+        {
+          "start": 12.299,
+          "end": 14.205,
+          "hnr": 9.364,
+          "centroid": 955.3,
+          "channel": "engineer",
+          "duration_s": 1.906
+        }
+      ],
+      "driver_speech_s": 0.48,
+      "engineer_speech_s": 4.681,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 4.681,
+        "voiced_s": 4.56,
+        "f0_mean": 117.4482,
+        "f0_std": 9.7871,
+        "f0_range": 29.9993,
+        "voiced_fraction": 0.7116,
+        "rms_mean": 0.0896,
+        "intensity_mean": 70.2798,
+        "intensity_std": 6.0018,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5813,
+        "shimmer": 11.3719,
+        "hnr": 9.7881,
+        "word_count": 34,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6103,
+        "word_count_estimated": true,
+        "segments_spliced": 6
+      }
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_NICHUL01_27_20231022_210726",
+      "lap_number": 37,
+      "transcription": "I don't understand why we... We know the tire problem, he sent me out right to push. Yeah, understood, Nico, understood. Yeah, understood, it's too late.",
+      "segments": [
+        {
+          "start": 1.08,
+          "end": 1.573,
+          "hnr": 9.838,
+          "centroid": 634.6,
+          "channel": "engineer",
+          "duration_s": 0.493
+        },
+        {
+          "start": 1.827,
+          "end": 2.187,
+          "hnr": 12.357,
+          "centroid": 557.6,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 2.987,
+          "end": 3.347,
+          "hnr": 5.885,
+          "centroid": 1033.3,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 3.64,
+          "end": 4.16,
+          "hnr": 6.177,
+          "centroid": 1922.4,
+          "channel": "driver",
+          "duration_s": 0.52
+        },
+        {
+          "start": 4.213,
+          "end": 4.64,
+          "hnr": 3.412,
+          "centroid": 1284.1,
+          "channel": "engineer",
+          "duration_s": 0.427
+        },
+        {
+          "start": 6.133,
+          "end": 6.96,
+          "hnr": 8.305,
+          "centroid": 1454.7,
+          "channel": "engineer",
+          "duration_s": 0.827
+        }
+      ],
+      "driver_speech_s": 0.52,
+      "engineer_speech_s": 2.467,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.467,
+        "voiced_s": 2.373,
+        "f0_mean": 141.2275,
+        "f0_std": 16.5088,
+        "f0_range": 52.6555,
+        "voiced_fraction": 0.7062,
+        "rms_mean": 0.1367,
+        "intensity_mean": 73.2359,
+        "intensity_std": 6.5705,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1069,
+        "shimmer": 9.264,
+        "hnr": 7.85,
+        "word_count": 21,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5804,
+        "word_count_estimated": true,
+        "segments_spliced": 5
+      }
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_NICHUL01_27_20231022_215232",
+      "lap_number": 56,
+      "transcription": "Okay, Nico, you finished P13. You were within 10 seconds of Albon, so he should have a penalty. So that will be P12. Sunoda was P10. He was like 10 seconds up the road, but he did an extra stop to get the fastest lap at the end.",
+      "segments": [
+        {
+          "start": 1.552,
+          "end": 2.219,
+          "hnr": 5.082,
+          "centroid": 1853.1,
+          "channel": "driver",
+          "duration_s": 0.667
+        },
+        {
+          "start": 2.739,
+          "end": 3.379,
+          "hnr": 9.623,
+          "centroid": 1070.0,
+          "channel": "engineer",
+          "duration_s": 0.64
+        },
+        {
+          "start": 4.032,
+          "end": 4.472,
+          "hnr": 3.905,
+          "centroid": 1566.6,
+          "channel": "driver",
+          "duration_s": 0.44
+        },
+        {
+          "start": 5.019,
+          "end": 5.752,
+          "hnr": 4.861,
+          "centroid": 1773.4,
+          "channel": "driver",
+          "duration_s": 0.733
+        },
+        {
+          "start": 6.632,
+          "end": 7.819,
+          "hnr": 7.967,
+          "centroid": 986.5,
+          "channel": "engineer",
+          "duration_s": 1.187
+        },
+        {
+          "start": 8.539,
+          "end": 9.165,
+          "hnr": 7.358,
+          "centroid": 1770.8,
+          "channel": "driver",
+          "duration_s": 0.626
+        },
+        {
+          "start": 11.059,
+          "end": 11.485,
+          "hnr": 3.962,
+          "centroid": 2419.8,
+          "channel": "driver",
+          "duration_s": 0.426
+        },
+        {
+          "start": 11.872,
+          "end": 12.259,
+          "hnr": 5.838,
+          "centroid": 614.3,
+          "channel": "engineer",
+          "duration_s": 0.387
+        },
+        {
+          "start": 12.272,
+          "end": 12.725,
+          "hnr": 1.555,
+          "centroid": 2999.5,
+          "channel": "driver",
+          "duration_s": 0.453
+        },
+        {
+          "start": 13.259,
+          "end": 13.845,
+          "hnr": 3.317,
+          "centroid": 2998.8,
+          "channel": "driver",
+          "duration_s": 0.586
+        }
+      ],
+      "driver_speech_s": 3.931,
+      "engineer_speech_s": 2.214,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 3.931,
+        "voiced_s": 3.827,
+        "f0_mean": 120.5597,
+        "f0_std": 12.8873,
+        "f0_range": 25.8036,
+        "voiced_fraction": 0.4598,
+        "rms_mean": 0.1224,
+        "intensity_mean": 73.6477,
+        "intensity_std": 5.2029,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.27,
+        "shimmer": 15.2141,
+        "hnr": 4.6479,
+        "word_count": 31,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6802,
+        "word_count_estimated": true,
+        "segments_spliced": 7
+      },
+      "engineer_prosody": {
+        "duration_s": 2.214,
+        "voiced_s": 2.08,
+        "f0_mean": 118.3539,
+        "f0_std": 7.319,
+        "f0_range": 17.4314,
+        "voiced_fraction": 0.5517,
+        "rms_mean": 0.111,
+        "intensity_mean": 71.7071,
+        "intensity_std": 6.8535,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6085,
+        "shimmer": 13.796,
+        "hnr": 7.3222,
+        "word_count": 17,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7674,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_NICHUL01_27_20231022_215509",
+      "lap_number": 56,
+      "transcription": "Okay, Nico, you finished P13. You were within 10 seconds of Albon, so he should have a penalty. So that would be P12. Sonoda was P10. He was like 10 seconds up the road, but he did an extra stop to get the fastest lap at the end.",
+      "segments": [
+        {
+          "start": 1.364,
+          "end": 1.897,
+          "hnr": 9.985,
+          "centroid": 544.3,
+          "channel": "engineer",
+          "duration_s": 0.533
+        },
+        {
+          "start": 1.911,
+          "end": 2.311,
+          "hnr": 5.42,
+          "centroid": 1899.8,
+          "channel": "driver",
+          "duration_s": 0.4
+        },
+        {
+          "start": 2.844,
+          "end": 3.471,
+          "hnr": 12.296,
+          "centroid": 911.2,
+          "channel": "engineer",
+          "duration_s": 0.627
+        },
+        {
+          "start": 3.951,
+          "end": 4.564,
+          "hnr": 4.756,
+          "centroid": 1480.7,
+          "channel": "engineer",
+          "duration_s": 0.613
+        },
+        {
+          "start": 5.124,
+          "end": 5.844,
+          "hnr": 6.256,
+          "centroid": 1386.3,
+          "channel": "engineer",
+          "duration_s": 0.72
+        },
+        {
+          "start": 6.737,
+          "end": 7.137,
+          "hnr": 5.523,
+          "centroid": 1275.2,
+          "channel": "engineer",
+          "duration_s": 0.4
+        },
+        {
+          "start": 8.644,
+          "end": 9.257,
+          "hnr": 9.518,
+          "centroid": 1400.3,
+          "channel": "engineer",
+          "duration_s": 0.613
+        },
+        {
+          "start": 11.177,
+          "end": 11.577,
+          "hnr": 5.409,
+          "centroid": 1597.8,
+          "channel": "driver",
+          "duration_s": 0.4
+        },
+        {
+          "start": 12.177,
+          "end": 12.804,
+          "hnr": 5.39,
+          "centroid": 1852.1,
+          "channel": "driver",
+          "duration_s": 0.627
+        }
+      ],
+      "driver_speech_s": 1.427,
+      "engineer_speech_s": 3.506,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.427,
+        "voiced_s": 1.333,
+        "f0_mean": 121.1021,
+        "f0_std": 8.0354,
+        "f0_range": 23.8925,
+        "voiced_fraction": 0.4505,
+        "rms_mean": 0.1094,
+        "intensity_mean": 71.4084,
+        "intensity_std": 6.2132,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3255,
+        "shimmer": 15.1532,
+        "hnr": 5.2259,
+        "word_count": 14,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.869,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": {
+        "duration_s": 3.506,
+        "voiced_s": 3.373,
+        "f0_mean": 120.7333,
+        "f0_std": 12.1335,
+        "f0_range": 23.6497,
+        "voiced_fraction": 0.6101,
+        "rms_mean": 0.1355,
+        "intensity_mean": 73.7992,
+        "intensity_std": 5.9801,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8967,
+        "shimmer": 13.0128,
+        "hnr": 8.1934,
+        "word_count": 34,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5558,
+        "word_count_estimated": true,
+        "segments_spliced": 6
+      }
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "race_id": "2023_Bahrain_Grand_Prix",
+  "driver_id": "ESTOCO01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 1454.7,
+    "driver": 3915.8
+  },
+  "decision_boundary_hz": 2685.2,
+  "separation_ratio": 17.341,
+  "segments_pooled": 7,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Bahrain_Grand_Prix_ESTOCO01_31_20230305_154224",
+      "lap_number": 23,
+      "transcription": "you",
+      "segments": [],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Bahrain_Grand_Prix_ESTOCO01_31_20230305_154227",
+      "lap_number": 23,
+      "transcription": "Thank you.",
+      "segments": [
+        {
+          "start": 0.06,
+          "end": 0.673,
+          "hnr": -6.231,
+          "centroid": 3949.8,
+          "channel": "driver",
+          "duration_s": 0.613
+        }
+      ],
+      "driver_speech_s": 0.613,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Bahrain_Grand_Prix_ESTOCO01_31_20230305_154233",
+      "lap_number": 24,
+      "transcription": "It is a very important part of the story.",
+      "segments": [
+        {
+          "start": 0.056,
+          "end": 2.429,
+          "hnr": -6.19,
+          "centroid": 3881.8,
+          "channel": "driver",
+          "duration_s": 2.373
+        }
+      ],
+      "driver_speech_s": 2.373,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.373,
+        "voiced_s": 2.267,
+        "f0_mean": null,
+        "f0_std": null,
+        "f0_range": null,
+        "voiced_fraction": 0.0,
+        "rms_mean": 0.2348,
+        "intensity_mean": 81.3872,
+        "intensity_std": 0.2287,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": null,
+        "shimmer": null,
+        "hnr": -6.2242,
+        "word_count": 9,
+        "insufficient_speech": true,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Bahrain_Grand_Prix_ESTOCO01_31_20230305_155746",
+      "lap_number": 33,
+      "transcription": "Esteban, we're going to box this lap, please. We have another time penalty to serve. It's 15 seconds.",
+      "segments": [
+        {
+          "start": 1.884,
+          "end": 2.257,
+          "hnr": 4.172,
+          "centroid": 1313.4,
+          "channel": "engineer",
+          "duration_s": 0.373
+        },
+        {
+          "start": 5.324,
+          "end": 5.737,
+          "hnr": 8.258,
+          "centroid": 1878.8,
+          "channel": "engineer",
+          "duration_s": 0.413
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.786,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Bahrain_Grand_Prix_ESTOCO01_31_20230305_160907",
+      "lap_number": 39,
+      "transcription": "In testing, in practice, I don't know. I want to be doing these things. Why open up it now? Yeah, it's very frustrating. Let's stick with it. Come on.",
+      "segments": [
+        {
+          "start": 2.673,
+          "end": 8.927,
+          "hnr": 1.735,
+          "centroid": 1530.6,
+          "channel": "engineer",
+          "duration_s": 6.254
+        },
+        {
+          "start": 9.62,
+          "end": 10.287,
+          "hnr": 5.601,
+          "centroid": 1420.6,
+          "channel": "engineer",
+          "duration_s": 0.667
+        },
+        {
+          "start": 10.873,
+          "end": 11.38,
+          "hnr": 5.148,
+          "centroid": 1130.1,
+          "channel": "engineer",
+          "duration_s": 0.507
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 7.428,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 7.428,
+        "voiced_s": 7.333,
+        "f0_mean": 169.2993,
+        "f0_std": 38.5292,
+        "f0_range": 114.0896,
+        "voiced_fraction": 0.3858,
+        "rms_mean": 0.0965,
+        "intensity_mean": 71.0217,
+        "intensity_std": 4.8822,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8038,
+        "shimmer": 11.0465,
+        "hnr": 2.2771,
+        "word_count": 29,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1469,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    }
+  ]
+}

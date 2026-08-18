@@ -1,0 +1,856 @@
+{
+  "race_id": "2024_Chinese_Grand_Prix",
+  "driver_id": "LANNOR01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 855.9,
+    "driver": 2885.0
+  },
+  "decision_boundary_hz": 1870.5,
+  "separation_ratio": 3.035,
+  "segments_pooled": 50,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2024_Chinese_Grand_Prix_LANNOR01_4_20240421_081222",
+      "lap_number": 6,
+      "transcription": "And Lando, how are the tyres and who are we racing? I think who we expect for now? Hard to know as a Ferrari.",
+      "segments": [
+        {
+          "start": 3.327,
+          "end": 3.9,
+          "hnr": 13.729,
+          "centroid": 879.9,
+          "channel": "engineer",
+          "duration_s": 0.573
+        },
+        {
+          "start": 4.793,
+          "end": 5.94,
+          "hnr": 8.603,
+          "centroid": 1126.0,
+          "channel": "engineer",
+          "duration_s": 1.147
+        },
+        {
+          "start": 6.22,
+          "end": 6.62,
+          "hnr": 7.4,
+          "centroid": 989.7,
+          "channel": "engineer",
+          "duration_s": 0.4
+        },
+        {
+          "start": 7.113,
+          "end": 8.007,
+          "hnr": 7.617,
+          "centroid": 1257.55,
+          "channel": "engineer",
+          "duration_s": 0.894
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.014,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.014,
+        "voiced_s": 2.827,
+        "f0_mean": 161.0548,
+        "f0_std": 18.7304,
+        "f0_range": 56.9724,
+        "voiced_fraction": 0.6975,
+        "rms_mean": 0.0934,
+        "intensity_mean": 68.5971,
+        "intensity_std": 8.1708,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1385,
+        "shimmer": 9.1429,
+        "hnr": 9.407,
+        "word_count": 24,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.356,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2024_Chinese_Grand_Prix_LANNOR01_4_20240421_081725",
+      "lap_number": 9,
+      "transcription": "Lando suggests left-hand paddle, turn nine, left-hand paddle, turn nine.",
+      "segments": [
+        {
+          "start": 1.44,
+          "end": 2.0,
+          "hnr": 9.938,
+          "centroid": 1404.5,
+          "channel": "engineer",
+          "duration_s": 0.56
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.56,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Chinese_Grand_Prix_LANNOR01_4_20240421_082418",
+      "lap_number": 13,
+      "transcription": "Yeah, pace is good, but pacing is rough. Let's maximize our race. Let's not get too hung up on the people who box.",
+      "segments": [
+        {
+          "start": 6.001,
+          "end": 6.495,
+          "hnr": 11.449,
+          "centroid": 691.2,
+          "channel": "engineer",
+          "duration_s": 0.494
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.494,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Chinese_Grand_Prix_LANNOR01_4_20240421_082522",
+      "lap_number": 13,
+      "transcription": "And Lando, we agree the pace looks good. Last lap, Leclerc did a 41-9.",
+      "segments": [
+        {
+          "start": 1.416,
+          "end": 2.216,
+          "hnr": 13.53,
+          "centroid": 562.65,
+          "channel": "engineer",
+          "duration_s": 0.8
+        },
+        {
+          "start": 4.376,
+          "end": 5.296,
+          "hnr": 10.866,
+          "centroid": 611.4,
+          "channel": "engineer",
+          "duration_s": 0.92
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.72,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.72,
+        "voiced_s": 1.56,
+        "f0_mean": 155.5627,
+        "f0_std": 19.9167,
+        "f0_range": 44.9588,
+        "voiced_fraction": 0.8881,
+        "rms_mean": 0.0945,
+        "intensity_mean": 69.8468,
+        "intensity_std": 7.3719,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4617,
+        "shimmer": 7.5662,
+        "hnr": 11.6973,
+        "word_count": 14,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5567,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Chinese_Grand_Prix_LANNOR01_4_20240421_083121",
+      "lap_number": 17,
+      "transcription": "I have the text there, you better. I'm just kidding.",
+      "segments": [],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Chinese_Grand_Prix_LANNOR01_4_20240421_083350",
+      "lap_number": 18,
+      "transcription": "Leclerc and Science are incentivized to go long. Leclerc might even try the one stop.",
+      "segments": [
+        {
+          "start": 3.591,
+          "end": 3.964,
+          "hnr": 11.143,
+          "centroid": 601.2,
+          "channel": "engineer",
+          "duration_s": 0.373
+        },
+        {
+          "start": 5.431,
+          "end": 5.831,
+          "hnr": 12.831,
+          "centroid": 552.5,
+          "channel": "engineer",
+          "duration_s": 0.4
+        },
+        {
+          "start": 7.177,
+          "end": 7.564,
+          "hnr": 9.606,
+          "centroid": 871.1,
+          "channel": "engineer",
+          "duration_s": 0.387
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.16,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.16,
+        "voiced_s": 1.053,
+        "f0_mean": 148.1217,
+        "f0_std": 20.0422,
+        "f0_range": 67.6435,
+        "voiced_fraction": 0.8315,
+        "rms_mean": 0.131,
+        "intensity_mean": 74.1553,
+        "intensity_std": 4.6584,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4208,
+        "shimmer": 9.9854,
+        "hnr": 11.3462,
+        "word_count": 15,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.708,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2024_Chinese_Grand_Prix_LANNOR01_4_20240421_083728",
+      "lap_number": 21,
+      "transcription": "Would you be happy behind one car? Would you be happy behind two cars? I think I'd overtake both.",
+      "segments": [
+        {
+          "start": 6.453,
+          "end": 6.827,
+          "hnr": 6.011,
+          "centroid": 1010.6,
+          "channel": "engineer",
+          "duration_s": 0.374
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.374,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Chinese_Grand_Prix_LANNOR01_4_20240421_084104",
+      "lap_number": 22,
+      "transcription": "You're joking me. Tell me about it. Oh, you're mute.",
+      "segments": [
+        {
+          "start": 1.431,
+          "end": 1.924,
+          "hnr": 75.893,
+          "centroid": 428.7,
+          "channel": "engineer",
+          "duration_s": 0.493
+        },
+        {
+          "start": 2.351,
+          "end": 3.391,
+          "hnr": 7.725,
+          "centroid": 1263.7,
+          "channel": "engineer",
+          "duration_s": 1.04
+        },
+        {
+          "start": 4.684,
+          "end": 5.831,
+          "hnr": 40.396,
+          "centroid": 628.5,
+          "channel": "engineer",
+          "duration_s": 1.147
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.68,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.68,
+        "voiced_s": 2.587,
+        "f0_mean": 190.0935,
+        "f0_std": 32.669,
+        "f0_range": 99.3431,
+        "voiced_fraction": 0.7773,
+        "rms_mean": 0.1627,
+        "intensity_mean": 74.193,
+        "intensity_std": 7.1882,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 0.7823,
+        "shimmer": 3.0881,
+        "hnr": 39.4587,
+        "word_count": 10,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3909,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2024_Chinese_Grand_Prix_LANNOR01_4_20240421_084822",
+      "lap_number": 25,
+      "transcription": "Everyone will go to the or try and get to the end on a hard apart from Alonso.",
+      "segments": [
+        {
+          "start": 1.293,
+          "end": 1.76,
+          "hnr": 12.54,
+          "centroid": 546.8,
+          "channel": "engineer",
+          "duration_s": 0.467
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.467,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Chinese_Grand_Prix_LANNOR01_4_20240421_085008",
+      "lap_number": 26,
+      "transcription": "And Lando, think about brake balance. Think about brake balance.",
+      "segments": [],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Chinese_Grand_Prix_LANNOR01_4_20240421_090952",
+      "lap_number": 36,
+      "transcription": "For low speed understeer, suggest engine braking. Those things do. Understood.",
+      "segments": [
+        {
+          "start": 0.205,
+          "end": 1.125,
+          "hnr": 11.155,
+          "centroid": 609.55,
+          "channel": "engineer",
+          "duration_s": 0.92
+        },
+        {
+          "start": 3.979,
+          "end": 4.605,
+          "hnr": 8.299,
+          "centroid": 843.1,
+          "channel": "engineer",
+          "duration_s": 0.626
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.546,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.546,
+        "voiced_s": 1.4,
+        "f0_mean": 157.791,
+        "f0_std": 24.247,
+        "f0_range": 83.9332,
+        "voiced_fraction": 0.6917,
+        "rms_mean": 0.086,
+        "intensity_mean": 67.7458,
+        "intensity_std": 7.3598,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3921,
+        "shimmer": 8.9519,
+        "hnr": 10.0275,
+        "word_count": 11,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6486,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Chinese_Grand_Prix_LANNOR01_4_20240421_091000",
+      "lap_number": 36,
+      "transcription": "Thank you.",
+      "segments": [
+        {
+          "start": 0.056,
+          "end": 1.109,
+          "hnr": null,
+          "centroid": null,
+          "channel": "unknown",
+          "duration_s": 1.053
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Chinese_Grand_Prix_LANNOR01_4_20240421_091249",
+      "lap_number": 37,
+      "transcription": "Although Opportunity, the wider line, Kern three, might be better for pace and rears.",
+      "segments": [
+        {
+          "start": 2.415,
+          "end": 3.188,
+          "hnr": 12.568,
+          "centroid": 567.1,
+          "channel": "engineer",
+          "duration_s": 0.773
+        },
+        {
+          "start": 3.695,
+          "end": 4.081,
+          "hnr": 11.798,
+          "centroid": 488.6,
+          "channel": "engineer",
+          "duration_s": 0.386
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.159,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.159,
+        "voiced_s": 1.053,
+        "f0_mean": 161.3668,
+        "f0_std": 18.4569,
+        "f0_range": 61.6915,
+        "voiced_fraction": 0.9775,
+        "rms_mean": 0.1336,
+        "intensity_mean": 72.9952,
+        "intensity_std": 5.7137,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.501,
+        "shimmer": 9.6702,
+        "hnr": 12.179,
+        "word_count": 14,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3043,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Chinese_Grand_Prix_LANNOR01_4_20240421_091636",
+      "lap_number": 40,
+      "transcription": "If there was a safety car, we would lose two places to Perez and Leclerc. Therefore, we would be keen to take it. What do you think? Probably after lap 44 or something, yes.",
+      "segments": [
+        {
+          "start": 1.364,
+          "end": 2.711,
+          "hnr": 9.693,
+          "centroid": 861.8,
+          "channel": "engineer",
+          "duration_s": 1.347
+        },
+        {
+          "start": 5.377,
+          "end": 5.897,
+          "hnr": 14.613,
+          "centroid": 425.6,
+          "channel": "engineer",
+          "duration_s": 0.52
+        },
+        {
+          "start": 8.084,
+          "end": 8.511,
+          "hnr": 11.05,
+          "centroid": 999.5,
+          "channel": "engineer",
+          "duration_s": 0.427
+        },
+        {
+          "start": 9.257,
+          "end": 9.711,
+          "hnr": 7.091,
+          "centroid": 1065.0,
+          "channel": "engineer",
+          "duration_s": 0.454
+        },
+        {
+          "start": 11.404,
+          "end": 11.831,
+          "hnr": 10.353,
+          "centroid": 1566.0,
+          "channel": "engineer",
+          "duration_s": 0.427
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.175,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.175,
+        "voiced_s": 2.947,
+        "f0_mean": 161.613,
+        "f0_std": 42.1346,
+        "f0_range": 130.6584,
+        "voiced_fraction": 0.7849,
+        "rms_mean": 0.1049,
+        "intensity_mean": 69.5406,
+        "intensity_std": 7.8855,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9164,
+        "shimmer": 7.3228,
+        "hnr": 10.3975,
+        "word_count": 34,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6967,
+        "word_count_estimated": true,
+        "segments_spliced": 5
+      }
+    },
+    {
+      "clip_id": "2024_Chinese_Grand_Prix_LANNOR01_4_20240421_091752",
+      "lap_number": 41,
+      "transcription": "And Lando suggests yellow g3, yellow g3 for late understanding.",
+      "segments": [
+        {
+          "start": 1.507,
+          "end": 1.88,
+          "hnr": 10.777,
+          "centroid": 2094.3,
+          "channel": "driver",
+          "duration_s": 0.373
+        },
+        {
+          "start": 2.253,
+          "end": 2.68,
+          "hnr": 14.463,
+          "centroid": 491.8,
+          "channel": "engineer",
+          "duration_s": 0.427
+        },
+        {
+          "start": 3.093,
+          "end": 3.707,
+          "hnr": 10.942,
+          "centroid": 486.2,
+          "channel": "engineer",
+          "duration_s": 0.614
+        }
+      ],
+      "driver_speech_s": 0.373,
+      "engineer_speech_s": 1.041,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.041,
+        "voiced_s": 0.947,
+        "f0_mean": 145.7915,
+        "f0_std": 15.3785,
+        "f0_range": 49.4028,
+        "voiced_fraction": 0.975,
+        "rms_mean": 0.1287,
+        "intensity_mean": 73.6301,
+        "intensity_std": 6.1285,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.0285,
+        "shimmer": 9.4122,
+        "hnr": 12.5443,
+        "word_count": 7,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.284,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Chinese_Grand_Prix_LANNOR01_4_20240421_093429",
+      "lap_number": 51,
+      "transcription": "Okay Lando, be careful with that. Six laps to go after this one. Full concentration.",
+      "segments": [
+        {
+          "start": 3.776,
+          "end": 4.283,
+          "hnr": 12.145,
+          "centroid": 545.7,
+          "channel": "engineer",
+          "duration_s": 0.507
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.507,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Chinese_Grand_Prix_LANNOR01_4_20240421_093755",
+      "lap_number": 53,
+      "transcription": "And Lando, just confirming if there was a safety car, we would stay out by default.",
+      "segments": [
+        {
+          "start": 2.299,
+          "end": 2.739,
+          "hnr": 15.145,
+          "centroid": 472.3,
+          "channel": "engineer",
+          "duration_s": 0.44
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.44,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Chinese_Grand_Prix_LANNOR01_4_20240421_093922",
+      "lap_number": 54,
+      "transcription": "Has the wind changed a bit? I feel like it has. And that looks. Jet or radio, directionally similar, potentially calm down a little bit.",
+      "segments": [
+        {
+          "start": 1.564,
+          "end": 2.377,
+          "hnr": 5.217,
+          "centroid": 1604.6,
+          "channel": "engineer",
+          "duration_s": 0.813
+        },
+        {
+          "start": 2.551,
+          "end": 8.124,
+          "hnr": 0.945,
+          "centroid": 3026.067,
+          "channel": "driver",
+          "duration_s": 5.573
+        },
+        {
+          "start": 8.164,
+          "end": 8.884,
+          "hnr": 5.101,
+          "centroid": 1716.4,
+          "channel": "engineer",
+          "duration_s": 0.72
+        },
+        {
+          "start": 10.577,
+          "end": 11.617,
+          "hnr": 5.338,
+          "centroid": 1619.0,
+          "channel": "engineer",
+          "duration_s": 1.04
+        }
+      ],
+      "driver_speech_s": 5.573,
+      "engineer_speech_s": 2.573,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 5.573,
+        "voiced_s": 5.44,
+        "f0_mean": 156.089,
+        "f0_std": 34.799,
+        "f0_range": 128.191,
+        "voiced_fraction": 0.1199,
+        "rms_mean": 0.0783,
+        "intensity_mean": 69.9833,
+        "intensity_std": 4.3054,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.4625,
+        "shimmer": 14.8152,
+        "hnr": 0.2383,
+        "word_count": 17,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 2.573,
+        "voiced_s": 2.467,
+        "f0_mean": 171.2793,
+        "f0_std": 31.5539,
+        "f0_range": 106.4328,
+        "voiced_fraction": 0.5248,
+        "rms_mean": 0.0783,
+        "intensity_mean": 68.6151,
+        "intensity_std": 5.2512,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.5591,
+        "shimmer": 13.6091,
+        "hnr": 5.2664,
+        "word_count": 8,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7441,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2024_Chinese_Grand_Prix_LANNOR01_4_20240421_094005",
+      "lap_number": 54,
+      "transcription": "Full concentration, you know.",
+      "segments": [],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Chinese_Grand_Prix_LANNOR01_4_20240421_094109",
+      "lap_number": 55,
+      "transcription": "And Lando, the only thing we're getting worried about is locking up, so be conservative, turn six breaking. Yeah, I feel. I got it.",
+      "segments": [
+        {
+          "start": 2.055,
+          "end": 2.735,
+          "hnr": 11.712,
+          "centroid": 604.3,
+          "channel": "engineer",
+          "duration_s": 0.68
+        },
+        {
+          "start": 5.815,
+          "end": 6.255,
+          "hnr": 10.229,
+          "centroid": 773.2,
+          "channel": "engineer",
+          "duration_s": 0.44
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.12,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.12,
+        "voiced_s": 1.027,
+        "f0_mean": 153.5285,
+        "f0_std": 20.5649,
+        "f0_range": 59.9802,
+        "voiced_fraction": 0.8721,
+        "rms_mean": 0.1557,
+        "intensity_mean": 73.8885,
+        "intensity_std": 6.9923,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4947,
+        "shimmer": 6.7446,
+        "hnr": 11.1813,
+        "word_count": 24,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7333,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Chinese_Grand_Prix_LANNOR01_4_20240421_095207",
+      "lap_number": 56,
+      "transcription": "Yes, Will. Should be on the grid. My bad. It's too busy to concentrate. Concentrate, Will. Concentrate. Breathe, Will.",
+      "segments": [
+        {
+          "start": 1.499,
+          "end": 2.192,
+          "hnr": 7.05,
+          "centroid": 3252.7,
+          "channel": "driver",
+          "duration_s": 0.693
+        },
+        {
+          "start": 2.205,
+          "end": 2.712,
+          "hnr": 10.18,
+          "centroid": 898.7,
+          "channel": "engineer",
+          "duration_s": 0.507
+        },
+        {
+          "start": 4.632,
+          "end": 5.605,
+          "hnr": 8.151,
+          "centroid": 600.7,
+          "channel": "engineer",
+          "duration_s": 0.973
+        },
+        {
+          "start": 6.845,
+          "end": 9.139,
+          "hnr": 4.726,
+          "centroid": 1145.167,
+          "channel": "engineer",
+          "duration_s": 2.294
+        },
+        {
+          "start": 10.685,
+          "end": 11.325,
+          "hnr": 15.419,
+          "centroid": 521.7,
+          "channel": "engineer",
+          "duration_s": 0.64
+        }
+      ],
+      "driver_speech_s": 0.693,
+      "engineer_speech_s": 4.414,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 4.414,
+        "voiced_s": 4.16,
+        "f0_mean": 118.4905,
+        "f0_std": 13.2854,
+        "f0_range": 41.9641,
+        "voiced_fraction": 0.5286,
+        "rms_mean": 0.0705,
+        "intensity_mean": 67.3913,
+        "intensity_std": 6.1811,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6124,
+        "shimmer": 11.9856,
+        "hnr": 8.2939,
+        "word_count": 16,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.516,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    }
+  ]
+}

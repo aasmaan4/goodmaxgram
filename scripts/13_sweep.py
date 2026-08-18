@@ -33,6 +33,8 @@ its own commit with its own tests.
     python scripts/13_sweep.py --list
     python scripts/13_sweep.py --only 2023_Monaco_Grand_Prix
     python scripts/13_sweep.py --skip-audio      # if clips are already fetched
+    python scripts/13_sweep.py --all             # every race/driver combo in the dataset,
+                                                   # not just the curated TARGETS below
 """
 
 from __future__ import annotations
@@ -43,8 +45,11 @@ import subprocess
 import sys
 import time
 
+import duckdb
+
 REPO = pathlib.Path(__file__).resolve().parent.parent
 PY = sys.executable
+CLIP_INDEX = REPO / "data" / "context" / "clip_index.parquet"
 
 # The top driver-weekends by clip count, from docs/part0-findings.md section 3.
 # 2024 Hungarian / LANNOR01 is the primary demo target and is listed first so a full run
@@ -68,12 +73,35 @@ TARGETS = [
     ("2024_Hungarian_Grand_Prix", "OSCPIA01"),   # 10
 ]
 
+def all_targets(min_clips: int) -> list[tuple[str, str]]:
+    """Every (race_id, driver_id) pair in the full dataset with at least min_clips clips —
+    the same >=5 threshold docs/improving-the-model.md uses as "worth processing"."""
+    if not CLIP_INDEX.exists():
+        raise SystemExit(f"missing {CLIP_INDEX.relative_to(REPO)} — run scripts/00_survey_dataset.py first")
+    con = duckdb.connect()
+    rows = con.execute(
+        f"""SELECT race_id, driver_id
+            FROM '{CLIP_INDEX}'
+            GROUP BY race_id, driver_id
+            HAVING count(*) >= {min_clips}
+            ORDER BY count(*) DESC"""
+    ).fetchall()
+    return [(r, d) for r, d in rows]
+
+
 STAGES = [
     ("ingest", "04_ingest_context.py", []),
     ("audio", "06_fetch_audio.py", []),
     ("segment", "09_segment_speakers.py", []),
     ("score", "12_score_clips.py", []),
 ]
+
+# Runs ONCE after every weekend, not per weekend: 15_publish_fixtures.py has no --race
+# flag and rewrites the whole fixture directory in a second. Without it the Comms panel —
+# the only thing in the product that tells an engineer what to SAY — never renders, because
+# `advisory` is derived there and nowhere else. The corpus sweep shipped 963 clips without
+# one before this was noticed.
+FINALISE = "15_publish_fixtures.py"
 
 
 def run_stage(script: str, race: str, driver: str, extra: list[str], timeout: int) -> tuple[bool, str]:
@@ -98,14 +126,27 @@ def main() -> None:
     ap.add_argument("--no-ser", action="store_true", help="skip the SER model load when scoring")
     ap.add_argument("--list", action="store_true", help="print the target list and exit")
     ap.add_argument("--timeout", type=int, default=1800, help="per-stage timeout in seconds")
+    ap.add_argument("--all", action="store_true", help="every race/driver combo in the dataset, not just TARGETS")
+    ap.add_argument("--min-clips", type=int, default=5, help="with --all, minimum clips for a combo to be worth processing")
+    ap.add_argument("--skip-done", action="store_true", help="skip weekends that already have a session fixture")
+    ap.add_argument("--shard", help="'i/n' — process only the i-th of n interleaved slices, so n copies "
+                                    "can run at once. Slices interleave rather than split the list in "
+                                    "blocks: targets are ordered by clip count, so a block split would "
+                                    "hand one worker every big weekend and another every small one.")
     args = ap.parse_args()
 
-    targets = TARGETS
+    targets = all_targets(args.min_clips) if args.all else TARGETS
     if args.only:
         needle = args.only.lower()
-        targets = [t for t in TARGETS if needle in t[0].lower() or needle in t[1].lower()]
+        targets = [t for t in targets if needle in t[0].lower() or needle in t[1].lower()]
+    if args.skip_done:
+        fixtures = REPO / "data" / "fixtures"
+        targets = [t for t in targets if not (fixtures / f"session__{t[0]}__{t[1]}.json").exists()]
+    if args.shard:
+        i, n = (int(part) for part in args.shard.split("/"))
+        targets = [t for k, t in enumerate(targets) if k % n == i - 1]
     if args.list or not targets:
-        for race, driver in TARGETS:
+        for race, driver in targets:
             print(f"  {race:<34} {driver}")
         if not targets:
             print(f"\nnothing matched --only {args.only!r}")
@@ -154,6 +195,13 @@ def main() -> None:
         mark = "ok  " if r["failed_at"] is None else "FAIL"
         note = "" if r["failed_at"] is None else f"  ({r['failed_at']}: {r['reason']})"
         print(f"  {mark} {r['race']:<34} {r['driver']}  {r['seconds']:.0f}s{note}")
+
+    # Derive the comms block into everything that landed. Cheap, and skipping it ships
+    # clips the Comms panel cannot render.
+    if done:
+        proc = subprocess.run([PY, str(REPO / "scripts" / FINALISE)],
+                              cwd=REPO, capture_output=True, text=True)
+        print(f"\n{(proc.stdout or proc.stderr).strip().splitlines()[-1] if (proc.stdout or proc.stderr).strip() else 'advisory pass produced no output'}")
 
     fixtures = sorted((REPO / "data" / "fixtures").glob("clip__*.json"))
     sessions = sorted((REPO / "data" / "fixtures").glob("session__*.json"))

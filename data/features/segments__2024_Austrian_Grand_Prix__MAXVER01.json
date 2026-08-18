@@ -1,0 +1,1259 @@
+{
+  "race_id": "2024_Austrian_Grand_Prix",
+  "driver_id": "MAXVER01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 1171.5,
+    "driver": 2367.4
+  },
+  "decision_boundary_hz": 1769.5,
+  "separation_ratio": 2.687,
+  "segments_pooled": 71,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2024_Austrian_Grand_Prix_MAXVER01_1_20240630_142800",
+      "lap_number": null,
+      "transcription": "Can we just double check my headrest? You know, just to be sure, the back of it. Yes, we'll have a look.",
+      "segments": [
+        {
+          "start": 0.88,
+          "end": 1.28,
+          "hnr": 12.477,
+          "centroid": 2033.3,
+          "channel": "driver",
+          "duration_s": 0.4
+        },
+        {
+          "start": 1.947,
+          "end": 2.307,
+          "hnr": 9.493,
+          "centroid": 3564.4,
+          "channel": "driver",
+          "duration_s": 0.36
+        },
+        {
+          "start": 5.813,
+          "end": 6.8,
+          "hnr": 3.631,
+          "centroid": 1649.6,
+          "channel": "engineer",
+          "duration_s": 0.987
+        }
+      ],
+      "driver_speech_s": 0.76,
+      "engineer_speech_s": 0.987,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 0.987,
+        "voiced_s": 0.893,
+        "f0_mean": 120.8111,
+        "f0_std": 24.1445,
+        "f0_range": 70.031,
+        "voiced_fraction": 0.4133,
+        "rms_mean": 0.0614,
+        "intensity_mean": 68.1909,
+        "intensity_std": 4.2966,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.3375,
+        "shimmer": 12.981,
+        "hnr": 2.7849,
+        "word_count": 12,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Austrian_Grand_Prix_MAXVER01_1_20240630_150853",
+      "lap_number": 6,
+      "transcription": "Okay, Max. So, Landon complaining of a lack of front end. Could well come to him through this in, so just manage it.",
+      "segments": [
+        {
+          "start": 3.297,
+          "end": 5.684,
+          "hnr": 3.626,
+          "centroid": 1297.5,
+          "channel": "engineer",
+          "duration_s": 2.387
+        },
+        {
+          "start": 6.057,
+          "end": 6.497,
+          "hnr": 3.307,
+          "centroid": 662.7,
+          "channel": "engineer",
+          "duration_s": 0.44
+        },
+        {
+          "start": 7.111,
+          "end": 7.737,
+          "hnr": 3.577,
+          "centroid": 1956.0,
+          "channel": "driver",
+          "duration_s": 0.626
+        }
+      ],
+      "driver_speech_s": 0.626,
+      "engineer_speech_s": 2.827,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.827,
+        "voiced_s": 2.733,
+        "f0_mean": 132.3211,
+        "f0_std": 33.8871,
+        "f0_range": 117.2675,
+        "voiced_fraction": 0.5291,
+        "rms_mean": 0.1047,
+        "intensity_mean": 71.186,
+        "intensity_std": 6.4185,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.8438,
+        "shimmer": 14.9836,
+        "hnr": 3.5465,
+        "word_count": 19,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1166,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Austrian_Grand_Prix_MAXVER01_1_20240630_151622",
+      "lap_number": 12,
+      "transcription": "Just checking in from me up there please Max. Yeah, I still have one or two clicks. Understood.",
+      "segments": [
+        {
+          "start": 0.324,
+          "end": 3.364,
+          "hnr": 0.932,
+          "centroid": 3022.6,
+          "channel": "driver",
+          "duration_s": 3.04
+        },
+        {
+          "start": 3.751,
+          "end": 6.097,
+          "hnr": 8.427,
+          "centroid": 1857.7,
+          "channel": "driver",
+          "duration_s": 2.346
+        },
+        {
+          "start": 6.497,
+          "end": 7.711,
+          "hnr": 0.967,
+          "centroid": 3259.5,
+          "channel": "driver",
+          "duration_s": 1.214
+        }
+      ],
+      "driver_speech_s": 6.6,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 6.6,
+        "voiced_s": 6.507,
+        "f0_mean": 200.3038,
+        "f0_std": 50.5252,
+        "f0_range": 157.9581,
+        "voiced_fraction": 0.261,
+        "rms_mean": 0.0923,
+        "intensity_mean": 69.8543,
+        "intensity_std": 5.8919,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3852,
+        "shimmer": 8.868,
+        "hnr": 3.7766,
+        "word_count": 18,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1065,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Austrian_Grand_Prix_MAXVER01_1_20240630_151630",
+      "lap_number": 12,
+      "transcription": "you",
+      "segments": [],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Austrian_Grand_Prix_MAXVER01_1_20240630_152411",
+      "lap_number": 19,
+      "transcription": "I'm losing time with this now here, this traffic.",
+      "segments": [
+        {
+          "start": 0.773,
+          "end": 3.533,
+          "hnr": 8.508,
+          "centroid": 1482.4,
+          "channel": "engineer",
+          "duration_s": 2.76
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.76,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.76,
+        "voiced_s": 2.667,
+        "f0_mean": 209.1177,
+        "f0_std": 14.209,
+        "f0_range": 50.5088,
+        "voiced_fraction": 0.5899,
+        "rms_mean": 0.1458,
+        "intensity_mean": 74.0202,
+        "intensity_std": 6.4928,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.5565,
+        "shimmer": 9.7524,
+        "hnr": 8.7212,
+        "word_count": 9,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Austrian_Grand_Prix_MAXVER01_1_20240630_153628",
+      "lap_number": 29,
+      "transcription": "You have to let me know when I have to upshift on the end of the straight. Anderson, gear 7 still fine, Max. Gear 7 still fine.",
+      "segments": [
+        {
+          "start": 3.109,
+          "end": 7.283,
+          "hnr": 8.204,
+          "centroid": 1198.267,
+          "channel": "engineer",
+          "duration_s": 4.174
+        },
+        {
+          "start": 7.669,
+          "end": 9.616,
+          "hnr": 2.379,
+          "centroid": 2749.85,
+          "channel": "driver",
+          "duration_s": 1.947
+        },
+        {
+          "start": 9.829,
+          "end": 10.243,
+          "hnr": 2.262,
+          "centroid": 1204.2,
+          "channel": "engineer",
+          "duration_s": 0.414
+        },
+        {
+          "start": 10.736,
+          "end": 11.123,
+          "hnr": 2.602,
+          "centroid": 2214.7,
+          "channel": "driver",
+          "duration_s": 0.387
+        }
+      ],
+      "driver_speech_s": 2.334,
+      "engineer_speech_s": 4.588,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.334,
+        "voiced_s": 2.013,
+        "f0_mean": 107.1724,
+        "f0_std": 13.1407,
+        "f0_range": 37.6193,
+        "voiced_fraction": 0.2022,
+        "rms_mean": 0.0762,
+        "intensity_mean": 67.9145,
+        "intensity_std": 8.5098,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9759,
+        "shimmer": 12.1696,
+        "hnr": 2.5916,
+        "word_count": 9,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3243,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 4.588,
+        "voiced_s": 4.44,
+        "f0_mean": 193.1546,
+        "f0_std": 39.2928,
+        "f0_range": 134.8033,
+        "voiced_fraction": 0.6099,
+        "rms_mean": 0.1414,
+        "intensity_mean": 73.8117,
+        "intensity_std": 6.472,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.4082,
+        "shimmer": 9.9171,
+        "hnr": 7.9115,
+        "word_count": 18,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3569,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Austrian_Grand_Prix_MAXVER01_1_20240630_154453",
+      "lap_number": 36,
+      "transcription": "Suddenly, I don't have to be there on all that script. Really, really weird. Understood, Max.",
+      "segments": [
+        {
+          "start": 0.256,
+          "end": 4.843,
+          "hnr": 8.189,
+          "centroid": 1070.3,
+          "channel": "engineer",
+          "duration_s": 4.587
+        },
+        {
+          "start": 5.243,
+          "end": 5.616,
+          "hnr": null,
+          "centroid": 3302.3,
+          "channel": "driver",
+          "duration_s": 0.373
+        }
+      ],
+      "driver_speech_s": 0.373,
+      "engineer_speech_s": 4.587,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 4.587,
+        "voiced_s": 4.48,
+        "f0_mean": 193.8341,
+        "f0_std": 13.2187,
+        "f0_range": 39.4712,
+        "voiced_fraction": 0.562,
+        "rms_mean": 0.182,
+        "intensity_mean": 74.9999,
+        "intensity_std": 7.5161,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0727,
+        "shimmer": 7.5956,
+        "hnr": 8.4425,
+        "word_count": 15,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Austrian_Grand_Prix_MAXVER01_1_20240630_154921",
+      "lap_number": 40,
+      "transcription": "I don't know what's happening. Clouds are so limited. Copy.",
+      "segments": [
+        {
+          "start": 4.099,
+          "end": 4.739,
+          "hnr": 9.059,
+          "centroid": 1373.6,
+          "channel": "engineer",
+          "duration_s": 0.64
+        },
+        {
+          "start": 5.152,
+          "end": 6.205,
+          "hnr": 11.492,
+          "centroid": 1115.8,
+          "channel": "engineer",
+          "duration_s": 1.053
+        },
+        {
+          "start": 7.565,
+          "end": 8.192,
+          "hnr": 3.233,
+          "centroid": 1744.7,
+          "channel": "engineer",
+          "duration_s": 0.627
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.32,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.32,
+        "voiced_s": 2.227,
+        "f0_mean": 193.3657,
+        "f0_std": 39.6879,
+        "f0_range": 96.2722,
+        "voiced_fraction": 0.6703,
+        "rms_mean": 0.1469,
+        "intensity_mean": 73.9514,
+        "intensity_std": 6.9485,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3683,
+        "shimmer": 12.5946,
+        "hnr": 9.67,
+        "word_count": 10,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4332,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2024_Austrian_Grand_Prix_MAXVER01_1_20240630_155908",
+      "lap_number": 48,
+      "transcription": "I can't hold this much longer, maybe I'm behind. Yeah, on the simmer.",
+      "segments": [
+        {
+          "start": 2.987,
+          "end": 5.707,
+          "hnr": 9.534,
+          "centroid": 926.2,
+          "channel": "engineer",
+          "duration_s": 2.72
+        },
+        {
+          "start": 6.24,
+          "end": 7.44,
+          "hnr": 3.441,
+          "centroid": 2595.2,
+          "channel": "driver",
+          "duration_s": 1.2
+        }
+      ],
+      "driver_speech_s": 1.2,
+      "engineer_speech_s": 2.72,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.2,
+        "voiced_s": 1.093,
+        "f0_mean": 121.137,
+        "f0_std": 44.9296,
+        "f0_range": 141.4005,
+        "voiced_fraction": 0.2717,
+        "rms_mean": 0.0596,
+        "intensity_mean": 65.701,
+        "intensity_std": 6.2089,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.5044,
+        "shimmer": 7.7488,
+        "hnr": 1.6192,
+        "word_count": 4,
+        "insufficient_speech": true,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 2.72,
+        "voiced_s": 2.627,
+        "f0_mean": 200.9693,
+        "f0_std": 43.5195,
+        "f0_range": 140.079,
+        "voiced_fraction": 0.6869,
+        "rms_mean": 0.1309,
+        "intensity_mean": 72.6589,
+        "intensity_std": 7.1167,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8174,
+        "shimmer": 8.6335,
+        "hnr": 9.8329,
+        "word_count": 9,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Austrian_Grand_Prix_MAXVER01_1_20240630_160103",
+      "lap_number": 50,
+      "transcription": "Good luck, Max. Gap is up to 7.1. Lando, I think, struggling in the wake of the blue flag cars. Yeah, but the Bruno is behind me. I understand, Max, but there's quite a train of cars that we would fit into, so we're fine for now.",
+      "segments": [
+        {
+          "start": 2.241,
+          "end": 3.921,
+          "hnr": 3.344,
+          "centroid": 2373.9,
+          "channel": "driver",
+          "duration_s": 1.68
+        },
+        {
+          "start": 6.081,
+          "end": 6.575,
+          "hnr": 5.048,
+          "centroid": 1887.9,
+          "channel": "driver",
+          "duration_s": 0.494
+        },
+        {
+          "start": 6.641,
+          "end": 7.095,
+          "hnr": 6.974,
+          "centroid": 1036.0,
+          "channel": "engineer",
+          "duration_s": 0.454
+        },
+        {
+          "start": 8.948,
+          "end": 10.321,
+          "hnr": 10.093,
+          "centroid": 877.9,
+          "channel": "engineer",
+          "duration_s": 1.373
+        },
+        {
+          "start": 10.375,
+          "end": 11.001,
+          "hnr": 8.545,
+          "centroid": 1850.5,
+          "channel": "driver",
+          "duration_s": 0.626
+        },
+        {
+          "start": 12.855,
+          "end": 15.708,
+          "hnr": 5.111,
+          "centroid": 1521.9,
+          "channel": "engineer",
+          "duration_s": 2.853
+        }
+      ],
+      "driver_speech_s": 2.8,
+      "engineer_speech_s": 4.68,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.8,
+        "voiced_s": 2.707,
+        "f0_mean": 132.7401,
+        "f0_std": 14.9445,
+        "f0_range": 53.7273,
+        "voiced_fraction": 0.3529,
+        "rms_mean": 0.0953,
+        "intensity_mean": 69.4634,
+        "intensity_std": 7.0967,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6123,
+        "shimmer": 9.9676,
+        "hnr": 3.8635,
+        "word_count": 18,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6804,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": {
+        "duration_s": 4.68,
+        "voiced_s": 4.573,
+        "f0_mean": 160.0134,
+        "f0_std": 44.3049,
+        "f0_range": 126.9832,
+        "voiced_fraction": 0.6092,
+        "rms_mean": 0.1084,
+        "intensity_mean": 71.7408,
+        "intensity_std": 5.9992,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9773,
+        "shimmer": 10.7258,
+        "hnr": 6.4027,
+        "word_count": 29,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4838,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2024_Austrian_Grand_Prix_MAXVER01_1_20240630_160241",
+      "lap_number": 52,
+      "transcription": "Understood.",
+      "segments": [
+        {
+          "start": 2.552,
+          "end": 4.219,
+          "hnr": 38.377,
+          "centroid": 876.2,
+          "channel": "engineer",
+          "duration_s": 1.667
+        },
+        {
+          "start": 4.939,
+          "end": 5.445,
+          "hnr": 3.163,
+          "centroid": 1597.9,
+          "channel": "engineer",
+          "duration_s": 0.506
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.173,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.173,
+        "voiced_s": 2.067,
+        "f0_mean": 183.9611,
+        "f0_std": 43.1048,
+        "f0_range": 134.2704,
+        "voiced_fraction": 0.5412,
+        "rms_mean": 0.1196,
+        "intensity_mean": 71.9161,
+        "intensity_std": 6.5497,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4944,
+        "shimmer": 5.3121,
+        "hnr": 32.1725,
+        "word_count": 1,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2489,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Austrian_Grand_Prix_MAXVER01_1_20240630_160351",
+      "lap_number": 52,
+      "transcription": "Oh my god. Alright, it's fine. While on the exit.",
+      "segments": [
+        {
+          "start": 2.373,
+          "end": 3.307,
+          "hnr": 10.838,
+          "centroid": 740.6,
+          "channel": "engineer",
+          "duration_s": 0.934
+        },
+        {
+          "start": 3.32,
+          "end": 4.947,
+          "hnr": 7.271,
+          "centroid": 1932.2,
+          "channel": "driver",
+          "duration_s": 1.627
+        },
+        {
+          "start": 5.227,
+          "end": 6.213,
+          "hnr": 6.45,
+          "centroid": 1410.1,
+          "channel": "engineer",
+          "duration_s": 0.986
+        }
+      ],
+      "driver_speech_s": 1.627,
+      "engineer_speech_s": 1.92,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.627,
+        "voiced_s": 1.533,
+        "f0_mean": 121.8854,
+        "f0_std": 20.8411,
+        "f0_range": 53.5928,
+        "voiced_fraction": 0.3858,
+        "rms_mean": 0.114,
+        "intensity_mean": 70.4231,
+        "intensity_std": 6.9521,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7154,
+        "shimmer": 6.9613,
+        "hnr": 6.5428,
+        "word_count": 5,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 1.92,
+        "voiced_s": 1.8,
+        "f0_mean": 143.3371,
+        "f0_std": 27.5883,
+        "f0_range": 90.7585,
+        "voiced_fraction": 0.7133,
+        "rms_mean": 0.1566,
+        "intensity_mean": 75.1533,
+        "intensity_std": 6.3412,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.0948,
+        "shimmer": 6.898,
+        "hnr": 8.9181,
+        "word_count": 5,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Austrian_Grand_Prix_MAXVER01_1_20240630_160926",
+      "lap_number": 57,
+      "transcription": "It's like there's something wrong with the car, man. I have no grip.",
+      "segments": [
+        {
+          "start": 2.455,
+          "end": 5.015,
+          "hnr": 11.24,
+          "centroid": 1106.1,
+          "channel": "engineer",
+          "duration_s": 2.56
+        },
+        {
+          "start": 5.121,
+          "end": 5.628,
+          "hnr": null,
+          "centroid": 1994.4,
+          "channel": "driver",
+          "duration_s": 0.507
+        }
+      ],
+      "driver_speech_s": 0.507,
+      "engineer_speech_s": 2.56,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.56,
+        "voiced_s": 2.467,
+        "f0_mean": 217.7453,
+        "f0_std": 25.9042,
+        "f0_range": 86.0767,
+        "voiced_fraction": 0.806,
+        "rms_mean": 0.1716,
+        "intensity_mean": 76.0852,
+        "intensity_std": 6.4073,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2545,
+        "shimmer": 8.347,
+        "hnr": 11.0497,
+        "word_count": 11,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Austrian_Grand_Prix_MAXVER01_1_20240630_161025",
+      "lap_number": 58,
+      "transcription": "Also, mid six, if you'd prefer mid six. No.",
+      "segments": [
+        {
+          "start": 2.428,
+          "end": 5.481,
+          "hnr": 1.855,
+          "centroid": 2974.4,
+          "channel": "driver",
+          "duration_s": 3.053
+        },
+        {
+          "start": 5.828,
+          "end": 6.428,
+          "hnr": 10.643,
+          "centroid": 799.3,
+          "channel": "engineer",
+          "duration_s": 0.6
+        }
+      ],
+      "driver_speech_s": 3.053,
+      "engineer_speech_s": 0.6,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 3.053,
+        "voiced_s": 2.947,
+        "f0_mean": 129.8388,
+        "f0_std": 38.0927,
+        "f0_range": 130.0989,
+        "voiced_fraction": 0.2075,
+        "rms_mean": 0.0759,
+        "intensity_mean": 68.774,
+        "intensity_std": 5.5071,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.7641,
+        "shimmer": 14.2776,
+        "hnr": 1.4622,
+        "word_count": 8,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Austrian_Grand_Prix_MAXVER01_1_20240630_161225",
+      "lap_number": 59,
+      "transcription": "Yeah, we took right side the track.",
+      "segments": [
+        {
+          "start": 4.333,
+          "end": 4.947,
+          "hnr": 13.254,
+          "centroid": 842.9,
+          "channel": "engineer",
+          "duration_s": 0.614
+        },
+        {
+          "start": 5.56,
+          "end": 5.947,
+          "hnr": 10.079,
+          "centroid": 1660.2,
+          "channel": "engineer",
+          "duration_s": 0.387
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.001,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.001,
+        "voiced_s": 0.907,
+        "f0_mean": 201.5843,
+        "f0_std": 46.8035,
+        "f0_range": 141.7599,
+        "voiced_fraction": 0.7662,
+        "rms_mean": 0.1728,
+        "intensity_mean": 75.3524,
+        "intensity_std": 7.2825,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0977,
+        "shimmer": 7.625,
+        "hnr": 12.2693,
+        "word_count": 7,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3798,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Austrian_Grand_Prix_MAXVER01_1_20240630_161450",
+      "lap_number": 61,
+      "transcription": "I'm not entirely sure how he thinks you forced him off, Max. As in, Lando went straight up the inside and went too far.",
+      "segments": [
+        {
+          "start": 3.939,
+          "end": 5.592,
+          "hnr": 6.862,
+          "centroid": 1540.3,
+          "channel": "engineer",
+          "duration_s": 1.653
+        },
+        {
+          "start": 6.059,
+          "end": 6.579,
+          "hnr": 6.112,
+          "centroid": 1870.6,
+          "channel": "driver",
+          "duration_s": 0.52
+        },
+        {
+          "start": 7.565,
+          "end": 11.032,
+          "hnr": 3.095,
+          "centroid": 2506.15,
+          "channel": "driver",
+          "duration_s": 3.467
+        }
+      ],
+      "driver_speech_s": 3.987,
+      "engineer_speech_s": 1.653,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 3.987,
+        "voiced_s": 3.88,
+        "f0_mean": 119.8938,
+        "f0_std": 12.9821,
+        "f0_range": 41.0245,
+        "voiced_fraction": 0.3556,
+        "rms_mean": 0.0727,
+        "intensity_mean": 67.5284,
+        "intensity_std": 6.17,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7935,
+        "shimmer": 11.4335,
+        "hnr": 3.8625,
+        "word_count": 17,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1983,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 1.653,
+        "voiced_s": 1.547,
+        "f0_mean": 136.0268,
+        "f0_std": 13.7087,
+        "f0_range": 48.7889,
+        "voiced_fraction": 0.5426,
+        "rms_mean": 0.1034,
+        "intensity_mean": 71.5296,
+        "intensity_std": 6.5631,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5251,
+        "shimmer": 6.2483,
+        "hnr": 6.8113,
+        "word_count": 7,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Austrian_Grand_Prix_MAXVER01_1_20240630_161721",
+      "lap_number": 64,
+      "transcription": "He forced me off again! Not clever, is it? He's just dive bombing, like, that's not how you overtake.",
+      "segments": [
+        {
+          "start": 4.363,
+          "end": 5.549,
+          "hnr": 9.915,
+          "centroid": 885.6,
+          "channel": "engineer",
+          "duration_s": 1.186
+        },
+        {
+          "start": 6.869,
+          "end": 7.629,
+          "hnr": 7.699,
+          "centroid": 899.1,
+          "channel": "engineer",
+          "duration_s": 0.76
+        },
+        {
+          "start": 8.323,
+          "end": 9.016,
+          "hnr": 6.683,
+          "centroid": 2008.9,
+          "channel": "driver",
+          "duration_s": 0.693
+        },
+        {
+          "start": 9.283,
+          "end": 9.696,
+          "hnr": 8.273,
+          "centroid": 810.7,
+          "channel": "engineer",
+          "duration_s": 0.413
+        },
+        {
+          "start": 9.723,
+          "end": 10.243,
+          "hnr": 0.241,
+          "centroid": 1901.1,
+          "channel": "driver",
+          "duration_s": 0.52
+        },
+        {
+          "start": 10.536,
+          "end": 11.723,
+          "hnr": 10.465,
+          "centroid": 1380.9,
+          "channel": "engineer",
+          "duration_s": 1.187
+        }
+      ],
+      "driver_speech_s": 1.213,
+      "engineer_speech_s": 3.546,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.213,
+        "voiced_s": 1.107,
+        "f0_mean": 233.4458,
+        "f0_std": 17.8473,
+        "f0_range": 50.3565,
+        "voiced_fraction": 0.3936,
+        "rms_mean": 0.1322,
+        "intensity_mean": 71.9462,
+        "intensity_std": 7.4877,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2999,
+        "shimmer": 7.1583,
+        "hnr": 5.5759,
+        "word_count": 5,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3682,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 3.546,
+        "voiced_s": 3.44,
+        "f0_mean": 192.9206,
+        "f0_std": 40.8286,
+        "f0_range": 130.0765,
+        "voiced_fraction": 0.7464,
+        "rms_mean": 0.1541,
+        "intensity_mean": 75.4833,
+        "intensity_std": 5.5714,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3754,
+        "shimmer": 8.5661,
+        "hnr": 9.3643,
+        "word_count": 14,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5182,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2024_Austrian_Grand_Prix_MAXVER01_1_20240630_161836",
+      "lap_number": 64,
+      "transcription": "Nice. Oh, my God.",
+      "segments": [
+        {
+          "start": 4.432,
+          "end": 4.885,
+          "hnr": 4.512,
+          "centroid": 2792.5,
+          "channel": "driver",
+          "duration_s": 0.453
+        },
+        {
+          "start": 5.059,
+          "end": 5.899,
+          "hnr": 9.551,
+          "centroid": 713.9,
+          "channel": "engineer",
+          "duration_s": 0.84
+        }
+      ],
+      "driver_speech_s": 0.453,
+      "engineer_speech_s": 0.84,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 0.84,
+        "voiced_s": 0.733,
+        "f0_mean": 145.1547,
+        "f0_std": 34.612,
+        "f0_range": 115.1868,
+        "voiced_fraction": 0.8594,
+        "rms_mean": 0.1133,
+        "intensity_mean": 73.1672,
+        "intensity_std": 5.9375,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4973,
+        "shimmer": 11.7232,
+        "hnr": 9.1802,
+        "word_count": 3,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Austrian_Grand_Prix_MAXVER01_1_20240630_163814",
+      "lap_number": 71,
+      "transcription": "Max, heads up, you were given a 10 second penalty for that incident with Lando. Just in case you were a quiz about that after the race. Of course. Yeah, sure. That's just ridiculous. You can just send it left and right. What do you want me to do? Yeah, he didn't behave correctly there, Max. So, yeah, we're desperately unlucky, especially here, but you did your very best.",
+      "segments": [
+        {
+          "start": 2.72,
+          "end": 3.867,
+          "hnr": 3.762,
+          "centroid": 2073.6,
+          "channel": "driver",
+          "duration_s": 1.147
+        },
+        {
+          "start": 3.973,
+          "end": 4.8,
+          "hnr": 6.635,
+          "centroid": 1233.3,
+          "channel": "engineer",
+          "duration_s": 0.827
+        },
+        {
+          "start": 5.16,
+          "end": 5.973,
+          "hnr": 3.783,
+          "centroid": 1946.7,
+          "channel": "driver",
+          "duration_s": 0.813
+        },
+        {
+          "start": 8.067,
+          "end": 10.333,
+          "hnr": 6.128,
+          "centroid": 1729.6,
+          "channel": "engineer",
+          "duration_s": 2.266
+        },
+        {
+          "start": 13.547,
+          "end": 14.547,
+          "hnr": 7.028,
+          "centroid": 2469.3,
+          "channel": "driver",
+          "duration_s": 1.0
+        },
+        {
+          "start": 16.187,
+          "end": 17.707,
+          "hnr": 10.73,
+          "centroid": 1003.9,
+          "channel": "engineer",
+          "duration_s": 1.52
+        },
+        {
+          "start": 18.027,
+          "end": 19.173,
+          "hnr": 14.529,
+          "centroid": 524.65,
+          "channel": "engineer",
+          "duration_s": 1.146
+        },
+        {
+          "start": 20.32,
+          "end": 20.733,
+          "hnr": 6.667,
+          "centroid": 1617.4,
+          "channel": "engineer",
+          "duration_s": 0.413
+        },
+        {
+          "start": 21.693,
+          "end": 22.227,
+          "hnr": 6.15,
+          "centroid": 1553.2,
+          "channel": "engineer",
+          "duration_s": 0.534
+        },
+        {
+          "start": 22.627,
+          "end": 23.547,
+          "hnr": 8.812,
+          "centroid": 1316.7,
+          "channel": "engineer",
+          "duration_s": 0.92
+        },
+        {
+          "start": 23.867,
+          "end": 24.28,
+          "hnr": 3.829,
+          "centroid": 1281.5,
+          "channel": "engineer",
+          "duration_s": 0.413
+        },
+        {
+          "start": 25.173,
+          "end": 25.613,
+          "hnr": 4.75,
+          "centroid": 1845.5,
+          "channel": "driver",
+          "duration_s": 0.44
+        }
+      ],
+      "driver_speech_s": 3.4,
+      "engineer_speech_s": 8.039,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 3.4,
+        "voiced_s": 3.28,
+        "f0_mean": 123.5459,
+        "f0_std": 20.8078,
+        "f0_range": 69.566,
+        "voiced_fraction": 0.4796,
+        "rms_mean": 0.0912,
+        "intensity_mean": 70.1774,
+        "intensity_std": 5.6504,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.009,
+        "shimmer": 11.0649,
+        "hnr": 4.8216,
+        "word_count": 21,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.8515,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      },
+      "engineer_prosody": {
+        "duration_s": 8.039,
+        "voiced_s": 7.813,
+        "f0_mean": 155.0158,
+        "f0_std": 52.813,
+        "f0_range": 146.3443,
+        "voiced_fraction": 0.7438,
+        "rms_mean": 0.1021,
+        "intensity_mean": 71.0225,
+        "intensity_std": 6.1096,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0993,
+        "shimmer": 10.0436,
+        "hnr": 8.4314,
+        "word_count": 48,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6041,
+        "word_count_estimated": true,
+        "segments_spliced": 8
+      }
+    }
+  ]
+}

@@ -1,0 +1,611 @@
+{
+  "race_id": "2024_Qatar_Grand_Prix",
+  "driver_id": "MAXVER01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 1124.8,
+    "driver": 2474.0
+  },
+  "decision_boundary_hz": 1799.4,
+  "separation_ratio": 2.772,
+  "segments_pooled": 35,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2024_Qatar_Grand_Prix_MAXVER01_1_20241201_101435",
+      "lap_number": 6,
+      "transcription": "You need to let me know if I have to update to 8 on the main straight.",
+      "segments": [
+        {
+          "start": 1.44,
+          "end": 5.0,
+          "hnr": 6.535,
+          "centroid": 1380.5,
+          "channel": "engineer",
+          "duration_s": 3.56
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.56,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.56,
+        "voiced_s": 3.467,
+        "f0_mean": 226.1712,
+        "f0_std": 25.6418,
+        "f0_range": 64.8244,
+        "voiced_fraction": 0.5623,
+        "rms_mean": 0.2061,
+        "intensity_mean": 76.5423,
+        "intensity_std": 6.7404,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2539,
+        "shimmer": 11.3172,
+        "hnr": 6.559,
+        "word_count": 17,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Qatar_Grand_Prix_MAXVER01_1_20241201_195047",
+      "lap_number": 32,
+      "transcription": "Check if he lifted for the yellow. There was a yellow in the middle of the straight. Yeah, there was. We'll have a look. Make sure he lifted. Lando did not lift, folks. Oh, you report that then.",
+      "segments": [
+        {
+          "start": 3.175,
+          "end": 3.788,
+          "hnr": 2.379,
+          "centroid": 1899.1,
+          "channel": "driver",
+          "duration_s": 0.613
+        },
+        {
+          "start": 4.175,
+          "end": 4.921,
+          "hnr": 13.334,
+          "centroid": 704.3,
+          "channel": "engineer",
+          "duration_s": 0.746
+        },
+        {
+          "start": 6.121,
+          "end": 9.481,
+          "hnr": 6.732,
+          "centroid": 1243.9,
+          "channel": "engineer",
+          "duration_s": 3.36
+        },
+        {
+          "start": 9.735,
+          "end": 10.295,
+          "hnr": 6.096,
+          "centroid": 1119.2,
+          "channel": "engineer",
+          "duration_s": 0.56
+        },
+        {
+          "start": 12.255,
+          "end": 13.788,
+          "hnr": 2.796,
+          "centroid": 2307.2,
+          "channel": "driver",
+          "duration_s": 1.533
+        },
+        {
+          "start": 14.455,
+          "end": 15.495,
+          "hnr": 9.803,
+          "centroid": 810.1,
+          "channel": "engineer",
+          "duration_s": 1.04
+        }
+      ],
+      "driver_speech_s": 2.146,
+      "engineer_speech_s": 5.706,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.146,
+        "voiced_s": 2.04,
+        "f0_mean": 169.7822,
+        "f0_std": 43.2916,
+        "f0_range": 115.5486,
+        "voiced_fraction": 0.1786,
+        "rms_mean": 0.0978,
+        "intensity_mean": 68.0461,
+        "intensity_std": 7.0673,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.7509,
+        "shimmer": 10.8121,
+        "hnr": 2.9198,
+        "word_count": 10,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7978,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 5.706,
+        "voiced_s": 5.507,
+        "f0_mean": 176.0461,
+        "f0_std": 46.6272,
+        "f0_range": 124.1001,
+        "voiced_fraction": 0.638,
+        "rms_mean": 0.1509,
+        "intensity_mean": 73.2901,
+        "intensity_std": 7.5294,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9946,
+        "shimmer": 9.0664,
+        "hnr": 8.3007,
+        "word_count": 28,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4959,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2024_Qatar_Grand_Prix_MAXVER01_1_20241201_105405",
+      "lap_number": 34,
+      "transcription": "That's a purple lap max gap 2.4. This is excellent so far.",
+      "segments": [
+        {
+          "start": 0.989,
+          "end": 2.456,
+          "hnr": 2.872,
+          "centroid": 1459.0,
+          "channel": "engineer",
+          "duration_s": 1.467
+        },
+        {
+          "start": 2.483,
+          "end": 4.416,
+          "hnr": 2.206,
+          "centroid": 2039.3,
+          "channel": "driver",
+          "duration_s": 1.933
+        },
+        {
+          "start": 5.923,
+          "end": 6.336,
+          "hnr": 2.183,
+          "centroid": 1682.6,
+          "channel": "engineer",
+          "duration_s": 0.413
+        }
+      ],
+      "driver_speech_s": 1.933,
+      "engineer_speech_s": 1.88,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.933,
+        "voiced_s": 1.827,
+        "f0_mean": 110.0742,
+        "f0_std": 11.7475,
+        "f0_range": 34.7027,
+        "voiced_fraction": 0.2649,
+        "rms_mean": 0.1079,
+        "intensity_mean": 70.521,
+        "intensity_std": 6.5645,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0113,
+        "shimmer": 9.3254,
+        "hnr": 1.8757,
+        "word_count": 6,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 1.88,
+        "voiced_s": 1.787,
+        "f0_mean": 140.1767,
+        "f0_std": 58.1953,
+        "f0_range": 151.9757,
+        "voiced_fraction": 0.2993,
+        "rms_mean": 0.1036,
+        "intensity_mean": 70.607,
+        "intensity_std": 6.2187,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.4048,
+        "shimmer": 15.7042,
+        "hnr": 2.7695,
+        "word_count": 6,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6484,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Qatar_Grand_Prix_MAXVER01_1_20241201_105830",
+      "lap_number": 36,
+      "transcription": "How did the heartrunners get on? Pace, nice. Yeah, it's a bit difficult as some of them pitted into traffic, but it doesn't look any worse in the medium.",
+      "segments": [
+        {
+          "start": 1.001,
+          "end": 1.641,
+          "hnr": 8.762,
+          "centroid": 941.9,
+          "channel": "engineer",
+          "duration_s": 0.64
+        },
+        {
+          "start": 2.588,
+          "end": 3.255,
+          "hnr": 8.954,
+          "centroid": 2088.9,
+          "channel": "driver",
+          "duration_s": 0.667
+        },
+        {
+          "start": 4.295,
+          "end": 6.268,
+          "hnr": 3.689,
+          "centroid": 1562.35,
+          "channel": "engineer",
+          "duration_s": 1.973
+        },
+        {
+          "start": 8.455,
+          "end": 8.855,
+          "hnr": 4.043,
+          "centroid": 1839.2,
+          "channel": "driver",
+          "duration_s": 0.4
+        }
+      ],
+      "driver_speech_s": 1.067,
+      "engineer_speech_s": 2.613,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.067,
+        "voiced_s": 0.973,
+        "f0_mean": 168.8552,
+        "f0_std": 44.6008,
+        "f0_range": 116.8967,
+        "voiced_fraction": 0.5854,
+        "rms_mean": 0.1161,
+        "intensity_mean": 71.8322,
+        "intensity_std": 6.1671,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6524,
+        "shimmer": 11.6064,
+        "hnr": 6.6426,
+        "word_count": 8,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.8297,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 2.613,
+        "voiced_s": 2.4,
+        "f0_mean": 155.9817,
+        "f0_std": 36.5785,
+        "f0_range": 88.7176,
+        "voiced_fraction": 0.4951,
+        "rms_mean": 0.1246,
+        "intensity_mean": 72.0034,
+        "intensity_std": 7.0637,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.467,
+        "shimmer": 13.6349,
+        "hnr": 5.3414,
+        "word_count": 21,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5039,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Qatar_Grand_Prix_MAXVER01_1_20241201_200130",
+      "lap_number": 37,
+      "transcription": "Anything on that yellow flag? Or you can just go flat out to a yellow? Literally just speaking about it now, Max. Stand by.",
+      "segments": [
+        {
+          "start": 3.031,
+          "end": 4.177,
+          "hnr": 10.607,
+          "centroid": 690.25,
+          "channel": "engineer",
+          "duration_s": 1.146
+        },
+        {
+          "start": 5.404,
+          "end": 6.497,
+          "hnr": 12.564,
+          "centroid": 686.25,
+          "channel": "engineer",
+          "duration_s": 1.093
+        },
+        {
+          "start": 6.991,
+          "end": 7.497,
+          "hnr": 13.98,
+          "centroid": 493.6,
+          "channel": "engineer",
+          "duration_s": 0.506
+        },
+        {
+          "start": 7.857,
+          "end": 8.271,
+          "hnr": 5.014,
+          "centroid": 1469.1,
+          "channel": "engineer",
+          "duration_s": 0.414
+        },
+        {
+          "start": 8.697,
+          "end": 9.737,
+          "hnr": 3.929,
+          "centroid": 1716.1,
+          "channel": "engineer",
+          "duration_s": 1.04
+        },
+        {
+          "start": 9.777,
+          "end": 10.177,
+          "hnr": -0.693,
+          "centroid": 3499.6,
+          "channel": "driver",
+          "duration_s": 0.4
+        }
+      ],
+      "driver_speech_s": 0.4,
+      "engineer_speech_s": 4.199,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 4.199,
+        "voiced_s": 4.027,
+        "f0_mean": 157.9284,
+        "f0_std": 33.9855,
+        "f0_range": 104.0443,
+        "voiced_fraction": 0.7048,
+        "rms_mean": 0.1337,
+        "intensity_mean": 73.4409,
+        "intensity_std": 6.4823,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9126,
+        "shimmer": 9.6303,
+        "hnr": 9.5253,
+        "word_count": 22,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3738,
+        "word_count_estimated": true,
+        "segments_spliced": 5
+      }
+    },
+    {
+      "clip_id": "2024_Qatar_Grand_Prix_MAXVER01_1_20241201_110659",
+      "lap_number": 39,
+      "transcription": "There are still some lights on. I don't know. That's.",
+      "segments": [
+        {
+          "start": 2.403,
+          "end": 3.469,
+          "hnr": 8.33,
+          "centroid": 1592.6,
+          "channel": "engineer",
+          "duration_s": 1.066
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.066,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.066,
+        "voiced_s": 0.96,
+        "f0_mean": 193.2445,
+        "f0_std": 24.0765,
+        "f0_range": 69.9953,
+        "voiced_fraction": 0.7317,
+        "rms_mean": 0.1527,
+        "intensity_mean": 75.0589,
+        "intensity_std": 6.2136,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.4125,
+        "shimmer": 11.2703,
+        "hnr": 8.3298,
+        "word_count": 10,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Qatar_Grand_Prix_MAXVER01_1_20241201_110705",
+      "lap_number": 40,
+      "transcription": "Look. Yep, okay.",
+      "segments": [
+        {
+          "start": 1.32,
+          "end": 1.693,
+          "hnr": 8.955,
+          "centroid": 511.6,
+          "channel": "engineer",
+          "duration_s": 0.373
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.373,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Qatar_Grand_Prix_MAXVER01_1_20241201_110710",
+      "lap_number": 40,
+      "transcription": "I don't know what to do.",
+      "segments": [
+        {
+          "start": 1.205,
+          "end": 2.272,
+          "hnr": 7.023,
+          "centroid": 827.2,
+          "channel": "engineer",
+          "duration_s": 1.067
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.067,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.067,
+        "voiced_s": 0.973,
+        "f0_mean": 163.2294,
+        "f0_std": 43.0256,
+        "f0_range": 103.5068,
+        "voiced_fraction": 0.8415,
+        "rms_mean": 0.1518,
+        "intensity_mean": 75.5211,
+        "intensity_std": 5.5576,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.885,
+        "shimmer": 15.0768,
+        "hnr": 7.4805,
+        "word_count": 6,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Qatar_Grand_Prix_MAXVER01_1_20241201_201716",
+      "lap_number": 45,
+      "transcription": "Lando has been given a 10 second stop and go penalty, 10 second stop and go penalty, which he needs to serve within two laps.",
+      "segments": [
+        {
+          "start": 3.045,
+          "end": 4.099,
+          "hnr": 4.931,
+          "centroid": 1339.2,
+          "channel": "engineer",
+          "duration_s": 1.054
+        },
+        {
+          "start": 5.392,
+          "end": 5.805,
+          "hnr": 6.315,
+          "centroid": 1557.9,
+          "channel": "engineer",
+          "duration_s": 0.413
+        },
+        {
+          "start": 5.832,
+          "end": 6.299,
+          "hnr": 1.345,
+          "centroid": 2465.0,
+          "channel": "driver",
+          "duration_s": 0.467
+        },
+        {
+          "start": 6.885,
+          "end": 7.245,
+          "hnr": 0.382,
+          "centroid": 3300.4,
+          "channel": "driver",
+          "duration_s": 0.36
+        },
+        {
+          "start": 7.859,
+          "end": 8.272,
+          "hnr": 0.011,
+          "centroid": 2372.5,
+          "channel": "driver",
+          "duration_s": 0.413
+        },
+        {
+          "start": 8.739,
+          "end": 10.899,
+          "hnr": 1.669,
+          "centroid": 2928.4,
+          "channel": "driver",
+          "duration_s": 2.16
+        }
+      ],
+      "driver_speech_s": 3.4,
+      "engineer_speech_s": 1.467,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 3.4,
+        "voiced_s": 3.307,
+        "f0_mean": 102.2392,
+        "f0_std": 9.8013,
+        "f0_range": 31.9819,
+        "voiced_fraction": 0.119,
+        "rms_mean": 0.081,
+        "intensity_mean": 68.87,
+        "intensity_std": 5.9954,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.512,
+        "shimmer": 14.2886,
+        "hnr": 1.2495,
+        "word_count": 17,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": 0.329,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      },
+      "engineer_prosody": {
+        "duration_s": 1.467,
+        "voiced_s": 1.32,
+        "f0_mean": 123.5141,
+        "f0_std": 13.1696,
+        "f0_range": 42.1076,
+        "voiced_fraction": 0.5526,
+        "rms_mean": 0.0894,
+        "intensity_mean": 68.1697,
+        "intensity_std": 8.6896,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.785,
+        "shimmer": 14.6418,
+        "hnr": 5.3709,
+        "word_count": 8,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4685,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    }
+  ]
+}

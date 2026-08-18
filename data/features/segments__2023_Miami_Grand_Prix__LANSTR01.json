@@ -1,0 +1,489 @@
+{
+  "race_id": "2023_Miami_Grand_Prix",
+  "driver_id": "LANSTR01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 1062.3,
+    "driver": 2056.9
+  },
+  "decision_boundary_hz": 1559.6,
+  "separation_ratio": 3.769,
+  "segments_pooled": 31,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Miami_Grand_Prix_LANSTR01_18_20230507_205224",
+      "lap_number": 13,
+      "transcription": "Copy that, Lance. So, others that boxed onto hard early are struggling, so don't push too hard. We're happy with what you're doing.",
+      "segments": [
+        {
+          "start": 1.243,
+          "end": 1.856,
+          "hnr": 11.242,
+          "centroid": 626.0,
+          "channel": "engineer",
+          "duration_s": 0.613
+        },
+        {
+          "start": 1.869,
+          "end": 2.469,
+          "hnr": 5.96,
+          "centroid": 2151.7,
+          "channel": "driver",
+          "duration_s": 0.6
+        },
+        {
+          "start": 3.256,
+          "end": 5.696,
+          "hnr": 7.887,
+          "centroid": 1481.6,
+          "channel": "engineer",
+          "duration_s": 2.44
+        },
+        {
+          "start": 6.869,
+          "end": 7.336,
+          "hnr": 9.411,
+          "centroid": 947.9,
+          "channel": "engineer",
+          "duration_s": 0.467
+        },
+        {
+          "start": 7.736,
+          "end": 8.456,
+          "hnr": 10.841,
+          "centroid": 578.8,
+          "channel": "engineer",
+          "duration_s": 0.72
+        }
+      ],
+      "driver_speech_s": 0.6,
+      "engineer_speech_s": 4.24,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 4.24,
+        "voiced_s": 4.12,
+        "f0_mean": 170.5315,
+        "f0_std": 30.6207,
+        "f0_range": 93.0413,
+        "voiced_fraction": 0.6667,
+        "rms_mean": 0.1076,
+        "intensity_mean": 71.8594,
+        "intensity_std": 5.8429,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1971,
+        "shimmer": 9.9917,
+        "hnr": 9.657,
+        "word_count": 20,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4122,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2023_Miami_Grand_Prix_LANSTR01_18_20230507_211258",
+      "lap_number": 26,
+      "transcription": "So, give me an update on what's happening in the race, man. Like, how's our pace? What's it looking like? What do I have to do?",
+      "segments": [
+        {
+          "start": 1.628,
+          "end": 9.895,
+          "hnr": 4.687,
+          "centroid": 2122.2,
+          "channel": "driver",
+          "duration_s": 8.267
+        }
+      ],
+      "driver_speech_s": 8.267,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 8.267,
+        "voiced_s": 8.173,
+        "f0_mean": 222.5956,
+        "f0_std": 45.8363,
+        "f0_range": 154.504,
+        "voiced_fraction": 0.3085,
+        "rms_mean": 0.0792,
+        "intensity_mean": 67.2942,
+        "intensity_std": 6.4225,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0699,
+        "shimmer": 8.7225,
+        "hnr": 4.6735,
+        "word_count": 26,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Miami_Grand_Prix_LANSTR01_18_20230507_211414",
+      "lap_number": 26,
+      "transcription": "So give me an update on what's happening in the race man. Like how's our pace? What's it looking like? Working? What do I have to do? Pace is good relative to the hard runners that are still out so we just need to keep pushing on the tyres now. Your pace is good.",
+      "segments": [
+        {
+          "start": 3.632,
+          "end": 11.312,
+          "hnr": 4.741,
+          "centroid": 2143.5,
+          "channel": "driver",
+          "duration_s": 7.68
+        },
+        {
+          "start": 11.645,
+          "end": 12.032,
+          "hnr": 6.128,
+          "centroid": 1748.8,
+          "channel": "driver",
+          "duration_s": 0.387
+        },
+        {
+          "start": 12.725,
+          "end": 13.165,
+          "hnr": 13.719,
+          "centroid": 825.0,
+          "channel": "engineer",
+          "duration_s": 0.44
+        },
+        {
+          "start": 13.259,
+          "end": 13.832,
+          "hnr": 7.287,
+          "centroid": 1820.4,
+          "channel": "driver",
+          "duration_s": 0.573
+        },
+        {
+          "start": 15.379,
+          "end": 15.739,
+          "hnr": 10.366,
+          "centroid": 1055.7,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 16.592,
+          "end": 16.965,
+          "hnr": 5.165,
+          "centroid": 1982.8,
+          "channel": "driver",
+          "duration_s": 0.373
+        }
+      ],
+      "driver_speech_s": 9.013,
+      "engineer_speech_s": 0.8,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 9.013,
+        "voiced_s": 8.907,
+        "f0_mean": 215.2463,
+        "f0_std": 46.4372,
+        "f0_range": 158.8417,
+        "voiced_fraction": 0.3733,
+        "rms_mean": 0.0784,
+        "intensity_mean": 67.5295,
+        "intensity_std": 6.2363,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1972,
+        "shimmer": 9.3792,
+        "hnr": 5.0763,
+        "word_count": 50,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.324,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      },
+      "engineer_prosody": {
+        "duration_s": 0.8,
+        "voiced_s": 0.707,
+        "f0_mean": 188.1633,
+        "f0_std": 6.4639,
+        "f0_range": 19.439,
+        "voiced_fraction": 0.6721,
+        "rms_mean": 0.057,
+        "intensity_mean": 67.7078,
+        "intensity_std": 4.3847,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.2527,
+        "shimmer": 11.3318,
+        "hnr": 9.4468,
+        "word_count": 4,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7346,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Miami_Grand_Prix_LANSTR01_18_20230507_212924",
+      "lap_number": 36,
+      "transcription": "So Lance, both safety car windows are open.",
+      "segments": [
+        {
+          "start": 1.285,
+          "end": 3.565,
+          "hnr": 8.51,
+          "centroid": 1142.633,
+          "channel": "engineer",
+          "duration_s": 2.28
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.28,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.28,
+        "voiced_s": 2.12,
+        "f0_mean": 173.4937,
+        "f0_std": 21.816,
+        "f0_range": 49.0659,
+        "voiced_fraction": 0.6145,
+        "rms_mean": 0.1361,
+        "intensity_mean": 73.3451,
+        "intensity_std": 7.3593,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8604,
+        "shimmer": 11.269,
+        "hnr": 8.7289,
+        "word_count": 8,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Miami_Grand_Prix_LANSTR01_18_20230507_213756",
+      "lap_number": 42,
+      "transcription": "Okay Lance, this is good pace. Leclerc's still two behind.",
+      "segments": [
+        {
+          "start": 1.325,
+          "end": 4.219,
+          "hnr": 6.051,
+          "centroid": 1843.767,
+          "channel": "driver",
+          "duration_s": 2.894
+        }
+      ],
+      "driver_speech_s": 2.894,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.894,
+        "voiced_s": 2.76,
+        "f0_mean": 164.4786,
+        "f0_std": 23.2144,
+        "f0_range": 65.8985,
+        "voiced_fraction": 0.386,
+        "rms_mean": 0.0834,
+        "intensity_mean": 68.3675,
+        "intensity_std": 6.5587,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.8689,
+        "shimmer": 12.1503,
+        "hnr": 6.0772,
+        "word_count": 10,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Miami_Grand_Prix_LANSTR01_18_20230507_221434",
+      "lap_number": 57,
+      "transcription": "Came out, I'm afraid that's P12, that's P12, but you've done a great job managing those tyres. Yeah, we've got to look through it. I think that was just not the right strategy.",
+      "segments": [
+        {
+          "start": 3.548,
+          "end": 4.468,
+          "hnr": 7.498,
+          "centroid": 1011.15,
+          "channel": "engineer",
+          "duration_s": 0.92
+        },
+        {
+          "start": 5.655,
+          "end": 7.081,
+          "hnr": 6.512,
+          "centroid": 1507.4,
+          "channel": "engineer",
+          "duration_s": 1.426
+        },
+        {
+          "start": 8.468,
+          "end": 8.855,
+          "hnr": 6.873,
+          "centroid": 2501.9,
+          "channel": "driver",
+          "duration_s": 0.387
+        },
+        {
+          "start": 9.321,
+          "end": 10.055,
+          "hnr": 4.417,
+          "centroid": 2192.6,
+          "channel": "driver",
+          "duration_s": 0.734
+        }
+      ],
+      "driver_speech_s": 1.121,
+      "engineer_speech_s": 2.346,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.121,
+        "voiced_s": 1.027,
+        "f0_mean": 135.9899,
+        "f0_std": 5.0764,
+        "f0_range": 15.459,
+        "voiced_fraction": 0.6163,
+        "rms_mean": 0.0685,
+        "intensity_mean": 69.7618,
+        "intensity_std": 3.6844,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.0157,
+        "shimmer": 10.2583,
+        "hnr": 4.6731,
+        "word_count": 11,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2936,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 2.346,
+        "voiced_s": 2.213,
+        "f0_mean": 145.6842,
+        "f0_std": 16.4802,
+        "f0_range": 35.9191,
+        "voiced_fraction": 0.6793,
+        "rms_mean": 0.0874,
+        "intensity_mean": 70.2341,
+        "intensity_std": 5.3941,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9729,
+        "shimmer": 11.2308,
+        "hnr": 7.0522,
+        "word_count": 22,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.336,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Miami_Grand_Prix_LANSTR01_18_20230507_221445",
+      "lap_number": 57,
+      "transcription": "That was just not good enough. Yeah, we'll talk about it, mate. You manage those ties well. Good overtakes at the end. We'll come back stronger. Take the pick up. So, Fernando P3, Fernando P3.",
+      "segments": [
+        {
+          "start": 1.259,
+          "end": 4.605,
+          "hnr": 4.666,
+          "centroid": 2488.2,
+          "channel": "driver",
+          "duration_s": 3.346
+        },
+        {
+          "start": 5.845,
+          "end": 7.725,
+          "hnr": 9.466,
+          "centroid": 909.967,
+          "channel": "engineer",
+          "duration_s": 1.88
+        },
+        {
+          "start": 8.325,
+          "end": 8.685,
+          "hnr": 6.625,
+          "centroid": 1166.5,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 11.712,
+          "end": 12.965,
+          "hnr": 8.348,
+          "centroid": 1166.35,
+          "channel": "engineer",
+          "duration_s": 1.253
+        }
+      ],
+      "driver_speech_s": 3.346,
+      "engineer_speech_s": 3.493,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 3.346,
+        "voiced_s": 3.24,
+        "f0_mean": 121.076,
+        "f0_std": 16.8715,
+        "f0_range": 14.8557,
+        "voiced_fraction": 0.1402,
+        "rms_mean": 0.0271,
+        "intensity_mean": 59.9043,
+        "intensity_std": 4.1809,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.1191,
+        "shimmer": 10.8255,
+        "hnr": 1.6068,
+        "word_count": 17,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 3.493,
+        "voiced_s": 3.253,
+        "f0_mean": 144.7453,
+        "f0_std": 15.6208,
+        "f0_range": 28.8352,
+        "voiced_fraction": 0.5543,
+        "rms_mean": 0.0641,
+        "intensity_mean": 66.1739,
+        "intensity_std": 7.0524,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2948,
+        "shimmer": 12.0294,
+        "hnr": 8.6721,
+        "word_count": 18,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5094,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "race_id": "2023_Japanese_Grand_Prix",
+  "driver_id": "SERPER01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 778.3,
+    "driver": 1918.0
+  },
+  "decision_boundary_hz": 1348.2,
+  "separation_ratio": 6.624,
+  "segments_pooled": 7,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Japanese_Grand_Prix_SERPER01_11_20230924_051401",
+      "lap_number": null,
+      "transcription": "So wind, all as expected. How's the ballot?",
+      "segments": [
+        {
+          "start": 1.24,
+          "end": 1.613,
+          "hnr": 6.54,
+          "centroid": 783.0,
+          "channel": "engineer",
+          "duration_s": 0.373
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.373,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Japanese_Grand_Prix_SERPER01_11_20230924_055927",
+      "lap_number": null,
+      "transcription": "We should have been on that fun boat. Podium's definitely on today. We know these guys are fun, cook their rear tyres.",
+      "segments": [
+        {
+          "start": 4.9,
+          "end": 5.393,
+          "hnr": 3.507,
+          "centroid": 1033.3,
+          "channel": "engineer",
+          "duration_s": 0.493
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.493,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Japanese_Grand_Prix_SERPER01_11_20230924_060633",
+      "lap_number": 2,
+      "transcription": "Then that might be debris three four five",
+      "segments": [
+        {
+          "start": 0.96,
+          "end": 1.72,
+          "hnr": 3.619,
+          "centroid": 1723.2,
+          "channel": "driver",
+          "duration_s": 0.76
+        }
+      ],
+      "driver_speech_s": 0.76,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Japanese_Grand_Prix_SERPER01_11_20230924_062750",
+      "lap_number": 12,
+      "transcription": "I have a problem with damage again.",
+      "segments": [
+        {
+          "start": 1.76,
+          "end": 2.96,
+          "hnr": 60.83,
+          "centroid": 573.6,
+          "channel": "engineer",
+          "duration_s": 1.2
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.2,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.2,
+        "voiced_s": 1.093,
+        "f0_mean": 190.4249,
+        "f0_std": 24.5288,
+        "f0_range": 38.34,
+        "voiced_fraction": 0.7935,
+        "rms_mean": 0.2432,
+        "intensity_mean": 77.3119,
+        "intensity_std": 8.3452,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 0.9034,
+        "shimmer": 1.2271,
+        "hnr": 49.5776,
+        "word_count": 7,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Japanese_Grand_Prix_SERPER01_11_20230924_063031",
+      "lap_number": 13,
+      "transcription": "The car doesn't feel right. Okay, copy.",
+      "segments": [
+        {
+          "start": 4.093,
+          "end": 4.493,
+          "hnr": 7.607,
+          "centroid": 789.7,
+          "channel": "engineer",
+          "duration_s": 0.4
+        },
+        {
+          "start": 5.4,
+          "end": 6.027,
+          "hnr": 9.282,
+          "centroid": 712.0,
+          "channel": "engineer",
+          "duration_s": 0.627
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.027,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.027,
+        "voiced_s": 0.933,
+        "f0_mean": 143.4804,
+        "f0_std": 15.1987,
+        "f0_range": 52.3353,
+        "voiced_fraction": 0.7595,
+        "rms_mean": 0.1227,
+        "intensity_mean": 71.7144,
+        "intensity_std": 6.8027,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3729,
+        "shimmer": 14.3844,
+        "hnr": 8.7837,
+        "word_count": 7,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.469,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Japanese_Grand_Prix_SERPER01_11_20230924_071702",
+      "lap_number": 15,
+      "transcription": "Okay, so box and we will tie the car.",
+      "segments": [
+        {
+          "start": 2.533,
+          "end": 2.893,
+          "hnr": 4.971,
+          "centroid": 2112.8,
+          "channel": "driver",
+          "duration_s": 0.36
+        }
+      ],
+      "driver_speech_s": 0.36,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    }
+  ]
+}

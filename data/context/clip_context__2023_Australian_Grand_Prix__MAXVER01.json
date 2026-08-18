@@ -1,0 +1,1864 @@
+{
+  "meta": {
+    "race_id": "2023_Australian_Grand_Prix",
+    "driver_id": "MAXVER01",
+    "driver_number": 1,
+    "session_key": 7787,
+    "meeting_key": 1143,
+    "gmt_offset": "10:00:00",
+    "location": "Melbourne",
+    "meeting_name": "Australian Grand Prix",
+    "driver_full_name": "Max VERSTAPPEN",
+    "driver_acronym": "VER",
+    "team_name": "Red Bull Racing",
+    "headshot_url": "https://www.formula1.com/content/dam/fom-website/drivers/M/MAXVER01_Max_Verstappen/maxver01.png.transform/1col/image.png",
+    "source": "OpenF1 api.openf1.org/v1 (unofficial, not F1-affiliated)",
+    "track_outline": [
+      [
+        -2981,
+        11527
+      ],
+      [
+        -2938,
+        11549
+      ],
+      [
+        -2831,
+        11610
+      ],
+      [
+        -2789,
+        11636
+      ],
+      [
+        -2747,
+        11662
+      ],
+      [
+        -2644,
+        11727
+      ],
+      [
+        -2553,
+        11781
+      ],
+      [
+        -2512,
+        11802
+      ],
+      [
+        -2416,
+        11836
+      ],
+      [
+        -2315,
+        11849
+      ],
+      [
+        -2257,
+        11847
+      ],
+      [
+        -2215,
+        11842
+      ],
+      [
+        -2153,
+        11828
+      ],
+      [
+        -2074,
+        11798
+      ],
+      [
+        -2006,
+        11763
+      ],
+      [
+        -1946,
+        11724
+      ],
+      [
+        -1832,
+        11640
+      ],
+      [
+        -1777,
+        11600
+      ],
+      [
+        -1703,
+        11552
+      ],
+      [
+        -1583,
+        11491
+      ],
+      [
+        -1495,
+        11457
+      ],
+      [
+        -1416,
+        11431
+      ],
+      [
+        -1333,
+        11408
+      ],
+      [
+        -1273,
+        11393
+      ],
+      [
+        -1156,
+        11367
+      ],
+      [
+        -1077,
+        11350
+      ],
+      [
+        -1061,
+        -1262
+      ],
+      [
+        -982,
+        11332
+      ],
+      [
+        -920,
+        11320
+      ],
+      [
+        -817,
+        11300
+      ],
+      [
+        -761,
+        11289
+      ],
+      [
+        -681,
+        11272
+      ],
+      [
+        -649,
+        11264
+      ],
+      [
+        -568,
+        11243
+      ],
+      [
+        -497,
+        11223
+      ],
+      [
+        -425,
+        11201
+      ],
+      [
+        -368,
+        11183
+      ],
+      [
+        -291,
+        11155
+      ],
+      [
+        -232,
+        11132
+      ],
+      [
+        -157,
+        11100
+      ],
+      [
+        -102,
+        11074
+      ],
+      [
+        -86,
+        11066
+      ],
+      [
+        -35,
+        11039
+      ],
+      [
+        -7,
+        11024
+      ],
+      [
+        36,
+        10998
+      ],
+      [
+        81,
+        10969
+      ],
+      [
+        106,
+        10952
+      ],
+      [
+        137,
+        10930
+      ],
+      [
+        171,
+        10904
+      ],
+      [
+        260,
+        4853
+      ],
+      [
+        263,
+        4603
+      ],
+      [
+        267,
+        4528
+      ],
+      [
+        281,
+        4358
+      ],
+      [
+        282,
+        4341
+      ],
+      [
+        284,
+        5116
+      ],
+      [
+        299,
+        4173
+      ],
+      [
+        307,
+        5247
+      ],
+      [
+        311,
+        4078
+      ],
+      [
+        315,
+        4049
+      ],
+      [
+        337,
+        5376
+      ],
+      [
+        356,
+        3819
+      ],
+      [
+        366,
+        3769
+      ],
+      [
+        375,
+        5501
+      ],
+      [
+        391,
+        3671
+      ],
+      [
+        394,
+        3656
+      ],
+      [
+        421,
+        3565
+      ],
+      [
+        444,
+        3488
+      ],
+      [
+        446,
+        3481
+      ],
+      [
+        477,
+        3390
+      ],
+      [
+        489,
+        5770
+      ],
+      [
+        522,
+        3271
+      ],
+      [
+        537,
+        3232
+      ],
+      [
+        538,
+        5875
+      ],
+      [
+        555,
+        3190
+      ],
+      [
+        623,
+        3036
+      ],
+      [
+        665,
+        2945
+      ],
+      [
+        686,
+        2900
+      ],
+      [
+        697,
+        2880
+      ],
+      [
+        723,
+        2825
+      ],
+      [
+        757,
+        2762
+      ],
+      [
+        767,
+        2742
+      ],
+      [
+        794,
+        2694
+      ],
+      [
+        807,
+        6612
+      ],
+      [
+        815,
+        2654
+      ],
+      [
+        822,
+        2642
+      ],
+      [
+        831,
+        2626
+      ],
+      [
+        851,
+        2590
+      ],
+      [
+        862,
+        2575
+      ],
+      [
+        888,
+        2529
+      ],
+      [
+        903,
+        2507
+      ],
+      [
+        911,
+        2490
+      ],
+      [
+        913,
+        2490
+      ],
+      [
+        940,
+        2445
+      ],
+      [
+        971,
+        2402
+      ],
+      [
+        999,
+        2359
+      ],
+      [
+        1013,
+        2342
+      ],
+      [
+        1032,
+        2312
+      ],
+      [
+        1068,
+        2267
+      ],
+      [
+        1076,
+        2254
+      ],
+      [
+        1091,
+        2234
+      ],
+      [
+        1139,
+        2178
+      ],
+      [
+        1198,
+        2108
+      ],
+      [
+        1203,
+        2100
+      ],
+      [
+        1227,
+        2072
+      ],
+      [
+        1255,
+        2044
+      ],
+      [
+        1304,
+        1989
+      ],
+      [
+        1330,
+        1963
+      ],
+      [
+        1339,
+        1953
+      ],
+      [
+        1383,
+        1906
+      ],
+      [
+        1404,
+        1887
+      ],
+      [
+        1468,
+        1821
+      ],
+      [
+        1486,
+        1804
+      ],
+      [
+        1543,
+        1748
+      ],
+      [
+        1548,
+        1743
+      ],
+      [
+        1551,
+        1742
+      ],
+      [
+        1594,
+        1701
+      ],
+      [
+        1670,
+        1631
+      ],
+      [
+        1683,
+        1617
+      ],
+      [
+        1708,
+        1596
+      ],
+      [
+        1718,
+        1585
+      ],
+      [
+        1759,
+        1549
+      ],
+      [
+        1760,
+        1549
+      ],
+      [
+        1798,
+        1514
+      ],
+      [
+        1802,
+        1510
+      ],
+      [
+        1867,
+        1453
+      ],
+      [
+        1874,
+        1447
+      ],
+      [
+        1891,
+        1434
+      ],
+      [
+        1982,
+        1355
+      ],
+      [
+        1989,
+        1350
+      ],
+      [
+        2021,
+        1322
+      ],
+      [
+        2093,
+        1263
+      ],
+      [
+        2115,
+        1244
+      ],
+      [
+        2118,
+        1242
+      ],
+      [
+        2154,
+        1214
+      ],
+      [
+        2215,
+        1166
+      ],
+      [
+        2230,
+        1153
+      ],
+      [
+        2237,
+        1148
+      ],
+      [
+        2256,
+        1134
+      ],
+      [
+        2263,
+        1127
+      ],
+      [
+        2313,
+        1090
+      ],
+      [
+        2331,
+        1076
+      ],
+      [
+        2349,
+        1062
+      ],
+      [
+        2367,
+        1049
+      ],
+      [
+        2397,
+        1029
+      ],
+      [
+        2414,
+        1015
+      ],
+      [
+        2450,
+        992
+      ],
+      [
+        2527,
+        939
+      ],
+      [
+        2534,
+        936
+      ],
+      [
+        2541,
+        931
+      ],
+      [
+        2571,
+        912
+      ],
+      [
+        2586,
+        905
+      ],
+      [
+        2633,
+        877
+      ],
+      [
+        2649,
+        869
+      ],
+      [
+        2652,
+        868
+      ],
+      [
+        2653,
+        869
+      ],
+      [
+        2692,
+        848
+      ],
+      [
+        2761,
+        826
+      ],
+      [
+        2790,
+        815
+      ],
+      [
+        2829,
+        808
+      ],
+      [
+        2840,
+        808
+      ],
+      [
+        2852,
+        802
+      ],
+      [
+        2858,
+        800
+      ],
+      [
+        2883,
+        803
+      ],
+      [
+        2936,
+        796
+      ],
+      [
+        2941,
+        800
+      ],
+      [
+        2992,
+        794
+      ],
+      [
+        3021,
+        799
+      ],
+      [
+        3025,
+        802
+      ],
+      [
+        3046,
+        798
+      ],
+      [
+        3098,
+        804
+      ],
+      [
+        3106,
+        808
+      ],
+      [
+        3151,
+        813
+      ],
+      [
+        3179,
+        813
+      ],
+      [
+        3207,
+        818
+      ],
+      [
+        3222,
+        821
+      ],
+      [
+        3295,
+        829
+      ],
+      [
+        3297,
+        831
+      ],
+      [
+        3308,
+        830
+      ],
+      [
+        3334,
+        834
+      ],
+      [
+        3367,
+        839
+      ],
+      [
+        3400,
+        844
+      ],
+      [
+        3423,
+        846
+      ],
+      [
+        3426,
+        846
+      ],
+      [
+        3428,
+        847
+      ],
+      [
+        3451,
+        850
+      ],
+      [
+        3519,
+        857
+      ],
+      [
+        3546,
+        860
+      ],
+      [
+        3559,
+        861
+      ],
+      [
+        3585,
+        863
+      ],
+      [
+        3590,
+        864
+      ],
+      [
+        3669,
+        869
+      ],
+      [
+        3729,
+        871
+      ],
+      [
+        3748,
+        871
+      ],
+      [
+        3796,
+        871
+      ],
+      [
+        3840,
+        869
+      ],
+      [
+        3863,
+        868
+      ],
+      [
+        3891,
+        866
+      ],
+      [
+        3955,
+        858
+      ],
+      [
+        3958,
+        859
+      ],
+      [
+        4040,
+        842
+      ],
+      [
+        4052,
+        838
+      ],
+      [
+        4064,
+        834
+      ],
+      [
+        4089,
+        827
+      ],
+      [
+        4146,
+        804
+      ],
+      [
+        4148,
+        804
+      ],
+      [
+        4170,
+        793
+      ],
+      [
+        4192,
+        783
+      ],
+      [
+        4256,
+        745
+      ],
+      [
+        4314,
+        706
+      ],
+      [
+        4321,
+        702
+      ],
+      [
+        4363,
+        670
+      ],
+      [
+        4419,
+        625
+      ],
+      [
+        4440,
+        608
+      ],
+      [
+        4442,
+        607
+      ],
+      [
+        4574,
+        493
+      ],
+      [
+        4593,
+        477
+      ],
+      [
+        4607,
+        464
+      ],
+      [
+        4635,
+        440
+      ],
+      [
+        4666,
+        414
+      ],
+      [
+        4747,
+        344
+      ],
+      [
+        4787,
+        310
+      ],
+      [
+        4799,
+        300
+      ],
+      [
+        4814,
+        287
+      ],
+      [
+        4885,
+        229
+      ],
+      [
+        4994,
+        139
+      ],
+      [
+        5006,
+        129
+      ],
+      [
+        5106,
+        46
+      ],
+      [
+        5152,
+        7
+      ],
+      [
+        5239,
+        -66
+      ],
+      [
+        5278,
+        -99
+      ],
+      [
+        5371,
+        -179
+      ],
+      [
+        5407,
+        -210
+      ],
+      [
+        5462,
+        -256
+      ],
+      [
+        5541,
+        -323
+      ],
+      [
+        5543,
+        -326
+      ],
+      [
+        5708,
+        -468
+      ],
+      [
+        5711,
+        -472
+      ],
+      [
+        5758,
+        -514
+      ],
+      [
+        5804,
+        -556
+      ],
+      [
+        5907,
+        -656
+      ],
+      [
+        5917,
+        -666
+      ],
+      [
+        5963,
+        -714
+      ],
+      [
+        6036,
+        -795
+      ],
+      [
+        6072,
+        -837
+      ],
+      [
+        6125,
+        -902
+      ],
+      [
+        6167,
+        -957
+      ],
+      [
+        6169,
+        -959
+      ],
+      [
+        6292,
+        -1137
+      ],
+      [
+        6294,
+        -1138
+      ],
+      [
+        6326,
+        -1190
+      ],
+      [
+        6336,
+        -1205
+      ],
+      [
+        6370,
+        -1263
+      ],
+      [
+        6384,
+        -1285
+      ],
+      [
+        6385,
+        -1286
+      ],
+      [
+        6401,
+        -1316
+      ],
+      [
+        6446,
+        -1396
+      ],
+      [
+        6450,
+        -1404
+      ],
+      [
+        6501,
+        -1504
+      ],
+      [
+        6504,
+        -1508
+      ],
+      [
+        6511,
+        -1521
+      ],
+      [
+        6531,
+        -1565
+      ],
+      [
+        6549,
+        -1603
+      ],
+      [
+        6562,
+        -1630
+      ],
+      [
+        6581,
+        -1675
+      ],
+      [
+        6597,
+        -1712
+      ],
+      [
+        6597,
+        -1711
+      ],
+      [
+        6610,
+        -1740
+      ],
+      [
+        6617,
+        -1759
+      ],
+      [
+        6634,
+        -1799
+      ],
+      [
+        6644,
+        -1825
+      ],
+      [
+        6653,
+        -1846
+      ],
+      [
+        6658,
+        -1862
+      ],
+      [
+        6676,
+        -1909
+      ],
+      [
+        6689,
+        -1942
+      ],
+      [
+        6696,
+        -1961
+      ],
+      [
+        6725,
+        -2040
+      ],
+      [
+        6738,
+        -2074
+      ],
+      [
+        6751,
+        -2111
+      ],
+      [
+        6752,
+        -2114
+      ],
+      [
+        6784,
+        -2203
+      ],
+      [
+        6794,
+        -2231
+      ],
+      [
+        6803,
+        -2257
+      ],
+      [
+        6820,
+        -2305
+      ],
+      [
+        6827,
+        -2326
+      ],
+      [
+        6831,
+        -2334
+      ],
+      [
+        6863,
+        -2427
+      ],
+      [
+        6865,
+        -2435
+      ],
+      [
+        6891,
+        -2511
+      ],
+      [
+        6896,
+        -2525
+      ],
+      [
+        6907,
+        -2557
+      ],
+      [
+        6915,
+        -2581
+      ],
+      [
+        6923,
+        -2605
+      ],
+      [
+        6944,
+        -2667
+      ],
+      [
+        6959,
+        -2715
+      ],
+      [
+        6979,
+        -2773
+      ],
+      [
+        6983,
+        -2787
+      ],
+      [
+        7007,
+        -2860
+      ],
+      [
+        7026,
+        -2921
+      ],
+      [
+        7041,
+        -2967
+      ],
+      [
+        7058,
+        -3021
+      ],
+      [
+        7077,
+        -3079
+      ],
+      [
+        7098,
+        -3144
+      ],
+      [
+        7116,
+        -3199
+      ],
+      [
+        7131,
+        -3246
+      ],
+      [
+        7152,
+        -3313
+      ],
+      [
+        7167,
+        -3359
+      ],
+      [
+        7190,
+        -3429
+      ],
+      [
+        7207,
+        -3480
+      ],
+      [
+        7242,
+        -3588
+      ],
+      [
+        7260,
+        -3645
+      ],
+      [
+        7281,
+        -3708
+      ],
+      [
+        7310,
+        -3801
+      ],
+      [
+        7328,
+        -3860
+      ],
+      [
+        7341,
+        -3905
+      ],
+      [
+        7369,
+        -4002
+      ],
+      [
+        7392,
+        -4093
+      ],
+      [
+        7403,
+        -4141
+      ],
+      [
+        7417,
+        -4209
+      ]
+    ]
+  },
+  "clips": [
+    {
+      "clip_id": "2023_Australian_Grand_Prix_MAXVER01_1_20230402_060841",
+      "driver_id": "MAXVER01",
+      "driver_number": 1,
+      "message_timestamp_utc": "2023-04-02T05:08:53.231602+00:00",
+      "lap_number": 3,
+      "lap_assignment_confidence": "high",
+      "transcription": "you",
+      "transcription_chars": 3,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": 18.8,
+        "category": "Flag",
+        "flag": "CLEAR",
+        "scope": "Track",
+        "sector": null,
+        "message": "TRACK CLEAR"
+      },
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 6944,
+        "y": -2667
+      },
+      "context": {
+        "lap_number": 3,
+        "date_start": "2023-04-02T05:07:12.697000+00:00",
+        "lap_duration": 130.657,
+        "sector_durations": [
+          46.836,
+          29.178,
+          54.643
+        ],
+        "i1_speed": 204,
+        "i2_speed": 162,
+        "st_speed": 133,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 1,
+        "tyre_age": 2,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 3,
+        "track_temp": 34.2,
+        "air_temp": 17.6,
+        "rainfall": false,
+        "humidity": 53.0,
+        "position": 3,
+        "gap_ahead": 1.16,
+        "gap_to_leader": 2.524,
+        "under_pressure": false,
+        "samples": 481,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 44.7271,
+        "throttle_variance": 40.2036,
+        "brake_applications": 25,
+        "throttle_reversals": 64,
+        "throttle_mean": 41.9439,
+        "speed_max": 293,
+        "speed_mean": 144.4137,
+        "lap_delta": null,
+        "excluded_reason": "non_green"
+      }
+    },
+    {
+      "clip_id": "2023_Australian_Grand_Prix_MAXVER01_1_20230402_060842",
+      "driver_id": "MAXVER01",
+      "driver_number": 1,
+      "message_timestamp_utc": "2023-04-02T05:08:53.618000+00:00",
+      "lap_number": 3,
+      "lap_assignment_confidence": "high",
+      "transcription": "He pushed me off the track. I was ahead of the Apex. He pushed me off. Understood.",
+      "transcription_chars": 82,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": 18.4,
+        "category": "Flag",
+        "flag": "CLEAR",
+        "scope": "Track",
+        "sector": null,
+        "message": "TRACK CLEAR"
+      },
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 6983,
+        "y": -2787
+      },
+      "context": {
+        "lap_number": 3,
+        "date_start": "2023-04-02T05:07:12.697000+00:00",
+        "lap_duration": 130.657,
+        "sector_durations": [
+          46.836,
+          29.178,
+          54.643
+        ],
+        "i1_speed": 204,
+        "i2_speed": 162,
+        "st_speed": 133,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 1,
+        "tyre_age": 2,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 3,
+        "track_temp": 34.2,
+        "air_temp": 17.6,
+        "rainfall": false,
+        "humidity": 53.0,
+        "position": 3,
+        "gap_ahead": 1.16,
+        "gap_to_leader": 2.524,
+        "under_pressure": false,
+        "samples": 481,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 44.7271,
+        "throttle_variance": 40.2036,
+        "brake_applications": 25,
+        "throttle_reversals": 64,
+        "throttle_mean": 41.9439,
+        "speed_max": 293,
+        "speed_mean": 144.4137,
+        "lap_delta": null,
+        "excluded_reason": "non_green"
+      }
+    },
+    {
+      "clip_id": "2023_Australian_Grand_Prix_MAXVER01_1_20230402_053426",
+      "driver_id": "MAXVER01",
+      "driver_number": 1,
+      "message_timestamp_utc": "2023-04-02T05:35:03.412000+00:00",
+      "lap_number": 9,
+      "lap_assignment_confidence": "high",
+      "transcription": "Wait, this is more than 10 callings? Look, check it.",
+      "transcription_chars": 52,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 5371,
+        "y": -179
+      },
+      "context": {
+        "lap_number": 9,
+        "date_start": "2023-04-02T05:33:08.679000+00:00",
+        "lap_duration": 221.774,
+        "sector_durations": [
+          54.215,
+          52.945,
+          null
+        ],
+        "i1_speed": 117,
+        "i2_speed": 144,
+        "st_speed": 179,
+        "is_pit_out_lap": true,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 1,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 5,
+        "track_temp": 32.9,
+        "air_temp": 17.6,
+        "rainfall": false,
+        "humidity": 51.0,
+        "position": 1,
+        "gap_ahead": 1.548,
+        "gap_to_leader": 1.548,
+        "under_pressure": false,
+        "samples": 814,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 48.5892,
+        "throttle_variance": 34.2774,
+        "brake_applications": 28,
+        "throttle_reversals": 114,
+        "throttle_mean": 24.0332,
+        "speed_max": 244,
+        "speed_mean": 86.4754,
+        "lap_delta": null,
+        "excluded_reason": "out_lap"
+      }
+    },
+    {
+      "clip_id": "2023_Australian_Grand_Prix_MAXVER01_1_20230402_065015",
+      "driver_id": "MAXVER01",
+      "driver_number": 1,
+      "message_timestamp_utc": "2023-04-02T05:50:44.792000+00:00",
+      "lap_number": 19,
+      "lap_assignment_confidence": "high",
+      "transcription": "That's okay. I could have used a little bit more, like two, three clicks, I think. Okay, understood. Thanks.",
+      "transcription_chars": 108,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": -6.8,
+        "category": "SafetyCar",
+        "flag": null,
+        "scope": null,
+        "sector": null,
+        "message": "VIRTUAL SAFETY CAR ENDING"
+      },
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 2237,
+        "y": 1148
+      },
+      "context": {
+        "lap_number": 19,
+        "date_start": "2023-04-02T05:49:37.933000+00:00",
+        "lap_duration": 103.75,
+        "sector_durations": [
+          39.394,
+          26.616,
+          37.74
+        ],
+        "i1_speed": 239,
+        "i2_speed": 250,
+        "st_speed": 194,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 11,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 2,
+        "track_temp": 32.3,
+        "air_temp": 18.0,
+        "rainfall": false,
+        "humidity": 51.0,
+        "position": 1,
+        "gap_ahead": 0.0,
+        "gap_to_leader": 0.0,
+        "under_pressure": true,
+        "samples": 401,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 43.2652,
+        "throttle_variance": 42.3491,
+        "brake_applications": 13,
+        "throttle_reversals": 36,
+        "throttle_mean": 55.0224,
+        "speed_max": 288,
+        "speed_mean": 181.6883,
+        "lap_delta": null,
+        "excluded_reason": "non_green"
+      }
+    },
+    {
+      "clip_id": "2023_Australian_Grand_Prix_MAXVER01_1_20230402_065257",
+      "driver_id": "MAXVER01",
+      "driver_number": 1,
+      "message_timestamp_utc": "2023-04-02T05:53:30.915000+00:00",
+      "lap_number": 21,
+      "lap_assignment_confidence": "high",
+      "transcription": "Can I have a bit less drift walking only for like high speed?",
+      "transcription_chars": 61,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": -28.9,
+        "category": "Other",
+        "flag": null,
+        "scope": null,
+        "sector": null,
+        "message": "PIT LANE ENTRY OPEN"
+      },
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 1683,
+        "y": 1617
+      },
+      "context": {
+        "lap_number": 21,
+        "date_start": "2023-04-02T05:52:44.009000+00:00",
+        "lap_duration": 82.11,
+        "sector_durations": [
+          28.596,
+          18.437,
+          35.077
+        ],
+        "i1_speed": 274,
+        "i2_speed": 285,
+        "st_speed": 285,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 13,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 2,
+        "track_temp": 31.7,
+        "air_temp": 17.9,
+        "rainfall": false,
+        "humidity": 51.0,
+        "position": 1,
+        "gap_ahead": 0.0,
+        "gap_to_leader": 0.0,
+        "under_pressure": true,
+        "samples": 308,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 34.6582,
+        "throttle_variance": 39.3218,
+        "brake_applications": 8,
+        "throttle_reversals": 21,
+        "throttle_mean": 75.3636,
+        "speed_max": 299,
+        "speed_mean": 228.9286,
+        "lap_delta": -0.121,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Australian_Grand_Prix_MAXVER01_1_20230402_062952",
+      "driver_id": "MAXVER01",
+      "driver_number": 1,
+      "message_timestamp_utc": "2023-04-02T06:30:21.264000+00:00",
+      "lap_number": 48,
+      "lap_assignment_confidence": "high",
+      "transcription": "I keep front locking there, really. Okay, understood.",
+      "transcription_chars": 53,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": -13.3,
+        "category": "CarEvent",
+        "flag": null,
+        "scope": null,
+        "sector": null,
+        "message": "CAR 1 (VER) OFF TRACK AND CONTINUED AT TURN 13"
+      },
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 4440,
+        "y": 608
+      },
+      "context": {
+        "lap_number": 48,
+        "date_start": "2023-04-02T06:29:30.765000+00:00",
+        "lap_duration": 81.073,
+        "sector_durations": [
+          28.373,
+          18.133,
+          34.567
+        ],
+        "i1_speed": null,
+        "i2_speed": 289,
+        "st_speed": 294,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 40,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 4,
+        "track_temp": 29.2,
+        "air_temp": 17.5,
+        "rainfall": false,
+        "humidity": 57.0,
+        "position": 1,
+        "gap_ahead": 0.0,
+        "gap_to_leader": 0.0,
+        "under_pressure": true,
+        "samples": 305,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 35.1355,
+        "throttle_variance": 38.4365,
+        "brake_applications": 8,
+        "throttle_reversals": 21,
+        "throttle_mean": 76.223,
+        "speed_max": 302,
+        "speed_mean": 231.482,
+        "lap_delta": 0.37,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Australian_Grand_Prix_MAXVER01_1_20230402_074439",
+      "driver_id": "MAXVER01",
+      "driver_number": 1,
+      "message_timestamp_utc": "2023-04-02T06:44:52.090331+00:00",
+      "lap_number": 56,
+      "lap_assignment_confidence": "high",
+      "transcription": "Red flag, red flag drive directly to the pits, do not stop in the box, stay in the fast lane. What the f***? He needs red flag!",
+      "transcription_chars": 127,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -1061,
+        "y": -1262
+      },
+      "context": {
+        "lap_number": 56,
+        "date_start": "2023-04-02T06:41:54.616000+00:00",
+        "lap_duration": 1048.831,
+        "sector_durations": [
+          null,
+          45.715,
+          81.729
+        ],
+        "i1_speed": 73,
+        "i2_speed": 152,
+        "st_speed": 124,
+        "is_pit_out_lap": true,
+        "pit_duration": null,
+        "compound": "SOFT",
+        "stint_number": 3,
+        "tyre_age": 3,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 6,
+        "track_temp": 28.4,
+        "air_temp": 17.5,
+        "rainfall": false,
+        "humidity": 56.0,
+        "position": 1,
+        "gap_ahead": 0.0,
+        "gap_to_leader": 0.0,
+        "under_pressure": true,
+        "samples": 3923,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 23.4449,
+        "throttle_variance": 14.9997,
+        "brake_applications": 36,
+        "throttle_reversals": 151,
+        "throttle_mean": 4.3982,
+        "speed_max": 217,
+        "speed_mean": 17.9434,
+        "lap_delta": null,
+        "excluded_reason": "out_lap"
+      }
+    },
+    {
+      "clip_id": "2023_Australian_Grand_Prix_MAXVER01_1_20230402_073336",
+      "driver_id": "MAXVER01",
+      "driver_number": 1,
+      "message_timestamp_utc": "2023-04-02T07:34:14.258712+00:00",
+      "lap_number": 58,
+      "lap_assignment_confidence": "high",
+      "transcription": "Okay Max, so plan is safety car will enter the pit lane at the end of this lap. You will then take the checkered flag. It's a rolling start, i.e. just take the checkered flag. There is no overtaking until the line.",
+      "transcription_chars": 214,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": -8.3,
+        "category": "Other",
+        "flag": null,
+        "scope": null,
+        "sector": null,
+        "message": "SAFETY CAR WILL ENTER PITS: ROLLING START PROCEDURE"
+      },
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -1333,
+        "y": 11408
+      },
+      "context": {
+        "lap_number": 58,
+        "date_start": "2023-04-02T07:02:23.180000+00:00",
+        "lap_duration": 2014.652,
+        "sector_durations": [
+          null,
+          50.715,
+          59.872
+        ],
+        "i1_speed": 127,
+        "i2_speed": 119,
+        "st_speed": 81,
+        "is_pit_out_lap": true,
+        "pit_duration": null,
+        "compound": "SOFT",
+        "stint_number": 4,
+        "tyre_age": 5,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 18,
+        "track_temp": 27.1,
+        "air_temp": 17.2,
+        "rainfall": false,
+        "humidity": 57.0,
+        "position": 1,
+        "gap_ahead": 0.0,
+        "gap_to_leader": 0.0,
+        "under_pressure": true,
+        "samples": 7466,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 11.2663,
+        "throttle_variance": 8.1441,
+        "brake_applications": 14,
+        "throttle_reversals": 84,
+        "throttle_mean": 1.6788,
+        "speed_max": 285,
+        "speed_mean": 9.3114,
+        "lap_delta": null,
+        "excluded_reason": "out_lap"
+      }
+    },
+    {
+      "clip_id": "2023_Australian_Grand_Prix_MAXVER01_1_20230402_073653",
+      "driver_id": "MAXVER01",
+      "driver_number": 1,
+      "message_timestamp_utc": "2023-04-02T07:37:34.187000+00:00",
+      "lap_number": 59,
+      "lap_assignment_confidence": "high",
+      "transcription": "And well done. Yeah, well, it took a while, but the win is the win. We take it. Good weekend. Yeah, no, well done, mate. That was a bit of a lengthy one, but well navigated. Our first win here since 2011, and your first, obviously. So well done and enjoy it. Yeah, that's a really good weekend for us. Really happy with that.",
+      "transcription_chars": 325,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": -28.2,
+        "category": "Flag",
+        "flag": "RED",
+        "scope": "Track",
+        "sector": null,
+        "message": "RED FLAG"
+      },
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 2093,
+        "y": 1263
+      },
+      "context": {
+        "lap_number": 59,
+        "date_start": "2023-04-02T07:35:57.391000+00:00",
+        "lap_duration": null,
+        "sector_durations": [
+          null,
+          null,
+          null
+        ],
+        "i1_speed": null,
+        "i2_speed": null,
+        "st_speed": null,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": null,
+        "stint_number": null,
+        "tyre_age": null,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 24.0,
+        "air_temp": 16.9,
+        "rainfall": false,
+        "humidity": 58.0,
+        "position": 1,
+        "gap_ahead": 0.0,
+        "gap_to_leader": 0.0,
+        "under_pressure": true,
+        "samples": 1105,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 43.5412,
+        "throttle_variance": 34.44,
+        "brake_applications": 14,
+        "throttle_reversals": 45,
+        "throttle_mean": 22.6851,
+        "speed_max": 288,
+        "speed_mean": 63.4905,
+        "lap_delta": null,
+        "excluded_reason": "no_lap_time"
+      }
+    }
+  ]
+}

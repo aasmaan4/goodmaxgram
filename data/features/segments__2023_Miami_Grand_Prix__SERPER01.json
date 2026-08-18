@@ -1,0 +1,534 @@
+{
+  "race_id": "2023_Miami_Grand_Prix",
+  "driver_id": "SERPER01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 879.1,
+    "driver": 1699.5
+  },
+  "decision_boundary_hz": 1289.3,
+  "separation_ratio": 3.805,
+  "segments_pooled": 27,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Miami_Grand_Prix_SERPER01_11_20230507_202834",
+      "lap_number": null,
+      "transcription": "Okay, thank you, sir. Everyone around us on the medium.",
+      "segments": [
+        {
+          "start": 1.188,
+          "end": 2.308,
+          "hnr": 5.216,
+          "centroid": 1228.3,
+          "channel": "engineer",
+          "duration_s": 1.12
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.12,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.12,
+        "voiced_s": 1.027,
+        "f0_mean": 107.2971,
+        "f0_std": 6.2415,
+        "f0_range": 21.9221,
+        "voiced_fraction": 0.4419,
+        "rms_mean": 0.1032,
+        "intensity_mean": 71.4336,
+        "intensity_std": 5.6649,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9971,
+        "shimmer": 11.8182,
+        "hnr": 5.216,
+        "word_count": 10,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Miami_Grand_Prix_SERPER01_11_20230507_202847",
+      "lap_number": null,
+      "transcription": "Oak Honor and M-Max, first cars on the hard.",
+      "segments": [],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Miami_Grand_Prix_SERPER01_11_20230507_204238",
+      "lap_number": 7,
+      "transcription": "Yeah, generally okay. You're having to look after us on right for now.",
+      "segments": [
+        {
+          "start": 0.952,
+          "end": 2.472,
+          "hnr": 7.982,
+          "centroid": 812.15,
+          "channel": "engineer",
+          "duration_s": 1.52
+        },
+        {
+          "start": 4.459,
+          "end": 7.459,
+          "hnr": 6.312,
+          "centroid": 768.65,
+          "channel": "engineer",
+          "duration_s": 3.0
+        },
+        {
+          "start": 7.499,
+          "end": 7.979,
+          "hnr": null,
+          "centroid": 1790.0,
+          "channel": "driver",
+          "duration_s": 0.48
+        }
+      ],
+      "driver_speech_s": 0.48,
+      "engineer_speech_s": 4.52,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 4.52,
+        "voiced_s": 4.2,
+        "f0_mean": 159.9187,
+        "f0_std": 20.2634,
+        "f0_range": 49.3056,
+        "voiced_fraction": 0.4525,
+        "rms_mean": 0.1015,
+        "intensity_mean": 67.4555,
+        "intensity_std": 7.8072,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2968,
+        "shimmer": 10.679,
+        "hnr": 6.8536,
+        "word_count": 12,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3054,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Miami_Grand_Prix_SERPER01_11_20230507_205653",
+      "lap_number": 16,
+      "transcription": "Car behind is now Max.",
+      "segments": [
+        {
+          "start": 1.413,
+          "end": 1.933,
+          "hnr": 4.392,
+          "centroid": 882.8,
+          "channel": "engineer",
+          "duration_s": 0.52
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.52,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Miami_Grand_Prix_SERPER01_11_20230507_195913",
+      "lap_number": 17,
+      "transcription": "My front right started to give up a bit.",
+      "segments": [
+        {
+          "start": 2.324,
+          "end": 2.911,
+          "hnr": 3.039,
+          "centroid": 1763.4,
+          "channel": "driver",
+          "duration_s": 0.587
+        }
+      ],
+      "driver_speech_s": 0.587,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Miami_Grand_Prix_SERPER01_11_20230507_211116",
+      "lap_number": 25,
+      "transcription": "Yeah, I'm missing that. I'm from right in the limitation, but at the same time in the traction.",
+      "segments": [
+        {
+          "start": 1.201,
+          "end": 1.815,
+          "hnr": 11.179,
+          "centroid": 801.4,
+          "channel": "engineer",
+          "duration_s": 0.614
+        },
+        {
+          "start": 2.575,
+          "end": 2.935,
+          "hnr": 9.59,
+          "centroid": 930.6,
+          "channel": "engineer",
+          "duration_s": 0.36
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.974,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 0.974,
+        "voiced_s": 0.867,
+        "f0_mean": 192.4777,
+        "f0_std": 12.968,
+        "f0_range": 42.6456,
+        "voiced_fraction": 0.5541,
+        "rms_mean": 0.1236,
+        "intensity_mean": 70.7655,
+        "intensity_std": 7.0785,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6923,
+        "shimmer": 8.3588,
+        "hnr": 10.2612,
+        "word_count": 18,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4383,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Miami_Grand_Prix_SERPER01_11_20230507_211745",
+      "lap_number": 29,
+      "transcription": "What is the base for Max? Thirty one point eight.",
+      "segments": [
+        {
+          "start": 3.379,
+          "end": 3.779,
+          "hnr": 6.11,
+          "centroid": 811.2,
+          "channel": "engineer",
+          "duration_s": 0.4
+        },
+        {
+          "start": 4.885,
+          "end": 5.459,
+          "hnr": 4.581,
+          "centroid": 950.0,
+          "channel": "engineer",
+          "duration_s": 0.574
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.974,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 0.974,
+        "voiced_s": 0.88,
+        "f0_mean": 138.5091,
+        "f0_std": 14.0835,
+        "f0_range": 37.1497,
+        "voiced_fraction": 0.4595,
+        "rms_mean": 0.137,
+        "intensity_mean": 71.1909,
+        "intensity_std": 7.9957,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.8984,
+        "shimmer": 14.7377,
+        "hnr": 5.1641,
+        "word_count": 10,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5317,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Miami_Grand_Prix_SERPER01_11_20230507_212621",
+      "lap_number": 34,
+      "transcription": "Yeah, my take's good.",
+      "segments": [
+        {
+          "start": 1.245,
+          "end": 1.899,
+          "hnr": 2.544,
+          "centroid": 930.6,
+          "channel": "engineer",
+          "duration_s": 0.654
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.654,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Miami_Grand_Prix_SERPER01_11_20230507_213544",
+      "lap_number": 41,
+      "transcription": "Well, Max doing a larger lifting post.",
+      "segments": [
+        {
+          "start": 1.348,
+          "end": 2.308,
+          "hnr": 5.263,
+          "centroid": 1383.0,
+          "channel": "driver",
+          "duration_s": 0.96
+        }
+      ],
+      "driver_speech_s": 0.96,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 0.96,
+        "voiced_s": 0.853,
+        "f0_mean": 124.8964,
+        "f0_std": 10.5587,
+        "f0_range": 42.3817,
+        "voiced_fraction": 0.6164,
+        "rms_mean": 0.0837,
+        "intensity_mean": 68.9485,
+        "intensity_std": 6.0894,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4898,
+        "shimmer": 11.5859,
+        "hnr": 5.263,
+        "word_count": 7,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Miami_Grand_Prix_SERPER01_11_20230507_214308",
+      "lap_number": 45,
+      "transcription": "And this is the ridge to the middle sector.",
+      "segments": [
+        {
+          "start": 1.255,
+          "end": 2.361,
+          "hnr": 6.533,
+          "centroid": 670.6,
+          "channel": "engineer",
+          "duration_s": 1.106
+        },
+        {
+          "start": 3.561,
+          "end": 4.468,
+          "hnr": 6.195,
+          "centroid": 747.5,
+          "channel": "engineer",
+          "duration_s": 0.907
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.013,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.013,
+        "voiced_s": 1.907,
+        "f0_mean": 157.8399,
+        "f0_std": 27.8302,
+        "f0_range": 95.2206,
+        "voiced_fraction": 0.6709,
+        "rms_mean": 0.1063,
+        "intensity_mean": 70.2157,
+        "intensity_std": 6.7025,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.0057,
+        "shimmer": 19.2168,
+        "hnr": 6.412,
+        "word_count": 9,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3735,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Miami_Grand_Prix_SERPER01_11_20230507_215141",
+      "lap_number": 51,
+      "transcription": "It's running? Just managing it, sector one.",
+      "segments": [
+        {
+          "start": 3.296,
+          "end": 3.843,
+          "hnr": 8.275,
+          "centroid": 1214.5,
+          "channel": "engineer",
+          "duration_s": 0.547
+        },
+        {
+          "start": 5.909,
+          "end": 6.363,
+          "hnr": 4.997,
+          "centroid": 1903.8,
+          "channel": "driver",
+          "duration_s": 0.454
+        }
+      ],
+      "driver_speech_s": 0.454,
+      "engineer_speech_s": 0.547,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Miami_Grand_Prix_SERPER01_11_20230507_220458",
+      "lap_number": 57,
+      "transcription": "Tough weekend, but good points. Well done, Checo. Well done, you gave it everything there and great points today. Great points today. Well done. Yeah, well done to the team. Brilliant, thanks for being fair with the racing. You guys were very good today. Thank you. Good job, guys.",
+      "segments": [
+        {
+          "start": 5.604,
+          "end": 6.044,
+          "hnr": 9.21,
+          "centroid": 1392.7,
+          "channel": "driver",
+          "duration_s": 0.44
+        },
+        {
+          "start": 7.071,
+          "end": 11.271,
+          "hnr": 4.716,
+          "centroid": 1677.0,
+          "channel": "driver",
+          "duration_s": 4.2
+        },
+        {
+          "start": 14.164,
+          "end": 17.111,
+          "hnr": 2.888,
+          "centroid": 1625.65,
+          "channel": "driver",
+          "duration_s": 2.947
+        },
+        {
+          "start": 19.017,
+          "end": 19.617,
+          "hnr": 9.267,
+          "centroid": 858.0,
+          "channel": "engineer",
+          "duration_s": 0.6
+        }
+      ],
+      "driver_speech_s": 7.587,
+      "engineer_speech_s": 0.6,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 7.587,
+        "voiced_s": 7.493,
+        "f0_mean": 130.7694,
+        "f0_std": 38.0718,
+        "f0_range": 52.8927,
+        "voiced_fraction": 0.5075,
+        "rms_mean": 0.0549,
+        "intensity_mean": 66.2059,
+        "intensity_std": 4.9989,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.215,
+        "shimmer": 11.9514,
+        "hnr": 3.6723,
+        "word_count": 45,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3407,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Miami_Grand_Prix_SERPER01_11_20230507_220539",
+      "lap_number": 57,
+      "transcription": "That's great team points, points all around. And Ollie's coming up on the podium today, so give him plenty up there.",
+      "segments": [
+        {
+          "start": 2.441,
+          "end": 3.108,
+          "hnr": 9.103,
+          "centroid": 1587.0,
+          "channel": "driver",
+          "duration_s": 0.667
+        },
+        {
+          "start": 4.775,
+          "end": 5.215,
+          "hnr": 6.583,
+          "centroid": 1358.2,
+          "channel": "driver",
+          "duration_s": 0.44
+        },
+        {
+          "start": 5.615,
+          "end": 6.095,
+          "hnr": 6.403,
+          "centroid": 2404.0,
+          "channel": "driver",
+          "duration_s": 0.48
+        },
+        {
+          "start": 6.588,
+          "end": 6.988,
+          "hnr": 7.443,
+          "centroid": 1883.1,
+          "channel": "driver",
+          "duration_s": 0.4
+        }
+      ],
+      "driver_speech_s": 1.987,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.987,
+        "voiced_s": 1.893,
+        "f0_mean": 117.4729,
+        "f0_std": 10.5233,
+        "f0_range": 31.9886,
+        "voiced_fraction": 0.7935,
+        "rms_mean": 0.0708,
+        "intensity_mean": 68.913,
+        "intensity_std": 4.8674,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.2634,
+        "shimmer": 9.9326,
+        "hnr": 6.8758,
+        "word_count": 21,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.563,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      },
+      "engineer_prosody": null
+    }
+  ]
+}

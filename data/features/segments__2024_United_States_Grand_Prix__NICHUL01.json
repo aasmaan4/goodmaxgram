@@ -1,0 +1,465 @@
+{
+  "race_id": "2024_United_States_Grand_Prix",
+  "driver_id": "NICHUL01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 1399.6,
+    "driver": 2464.4
+  },
+  "decision_boundary_hz": 1932.0,
+  "separation_ratio": 3.401,
+  "segments_pooled": 19,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2024_United_States_Grand_Prix_NICHUL01_27_20241020_140949",
+      "lap_number": 4,
+      "transcription": "So, Nico, when we go back to racing, we only need 50 meters lifting coast for cooling, otherwise, whatever you need for tires, everything else is okay.",
+      "segments": [
+        {
+          "start": 0.765,
+          "end": 7.432,
+          "hnr": 7.474,
+          "centroid": 1115.9,
+          "channel": "engineer",
+          "duration_s": 6.667
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 6.667,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 6.667,
+        "voiced_s": 6.573,
+        "f0_mean": 120.2445,
+        "f0_std": 11.7618,
+        "f0_range": 36.8615,
+        "voiced_fraction": 0.6415,
+        "rms_mean": 0.1209,
+        "intensity_mean": 73.9023,
+        "intensity_std": 4.7245,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5555,
+        "shimmer": 10.1741,
+        "hnr": 7.5719,
+        "word_count": 27,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_United_States_Grand_Prix_NICHUL01_27_20241020_142350",
+      "lap_number": 11,
+      "transcription": "Copy that, Nico. Safety car window is open.",
+      "segments": [
+        {
+          "start": 3.392,
+          "end": 4.205,
+          "hnr": 10.105,
+          "centroid": 660.0,
+          "channel": "engineer",
+          "duration_s": 0.813
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.813,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 0.813,
+        "voiced_s": 0.707,
+        "f0_mean": 107.5969,
+        "f0_std": 3.4931,
+        "f0_range": 12.2476,
+        "voiced_fraction": 0.8065,
+        "rms_mean": 0.1655,
+        "intensity_mean": 77.1595,
+        "intensity_std": 4.2562,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.2431,
+        "shimmer": 10.8566,
+        "hnr": 9.8676,
+        "word_count": 8,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_United_States_Grand_Prix_NICHUL01_27_20241020_143700",
+      "lap_number": 19,
+      "transcription": "If we're not on a threat, there's no point boxing now. Because we're just going to lose out.",
+      "segments": [
+        {
+          "start": 1.245,
+          "end": 2.099,
+          "hnr": 6.174,
+          "centroid": 1200.2,
+          "channel": "engineer",
+          "duration_s": 0.854
+        },
+        {
+          "start": 2.805,
+          "end": 6.019,
+          "hnr": 4.317,
+          "centroid": 1634.65,
+          "channel": "engineer",
+          "duration_s": 3.214
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 4.068,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 4.068,
+        "voiced_s": 3.947,
+        "f0_mean": 129.1765,
+        "f0_std": 39.0431,
+        "f0_range": 60.4663,
+        "voiced_fraction": 0.3851,
+        "rms_mean": 0.0935,
+        "intensity_mean": 67.6743,
+        "intensity_std": 7.4112,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8261,
+        "shimmer": 11.1992,
+        "hnr": 4.3006,
+        "word_count": 18,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1479,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_United_States_Grand_Prix_NICHUL01_27_20241020_144146",
+      "lap_number": 22,
+      "transcription": "Anyway, it's going really good, Nico. Your pace is the same as Perez. You're in a great situation.",
+      "segments": [
+        {
+          "start": 1.256,
+          "end": 5.669,
+          "hnr": 8.176,
+          "centroid": 1499.2,
+          "channel": "engineer",
+          "duration_s": 4.413
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 4.413,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 4.413,
+        "voiced_s": 4.307,
+        "f0_mean": 125.6884,
+        "f0_std": 22.3311,
+        "f0_range": 26.9312,
+        "voiced_fraction": 0.5514,
+        "rms_mean": 0.108,
+        "intensity_mean": 72.0644,
+        "intensity_std": 6.0217,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5741,
+        "shimmer": 9.3381,
+        "hnr": 8.0897,
+        "word_count": 18,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_United_States_Grand_Prix_NICHUL01_27_20241020_145131",
+      "lap_number": 28,
+      "transcription": "These combs are not good. Is this P or Witchthread?",
+      "segments": [
+        {
+          "start": 1.135,
+          "end": 4.481,
+          "hnr": 3.074,
+          "centroid": 2187.3,
+          "channel": "driver",
+          "duration_s": 3.346
+        }
+      ],
+      "driver_speech_s": 3.346,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 3.346,
+        "voiced_s": 3.24,
+        "f0_mean": 138.328,
+        "f0_std": 32.1581,
+        "f0_range": 96.3126,
+        "voiced_fraction": 0.3636,
+        "rms_mean": 0.0842,
+        "intensity_mean": 67.4459,
+        "intensity_std": 6.8915,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3644,
+        "shimmer": 12.7218,
+        "hnr": 2.9004,
+        "word_count": 10,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_United_States_Grand_Prix_NICHUL01_27_20241020_145136",
+      "lap_number": 28,
+      "transcription": "Which strategy are we on? We can do C, we can do C, it's looking good. So we'll box now, Nico, box now.",
+      "segments": [
+        {
+          "start": 0.844,
+          "end": 2.111,
+          "hnr": 6.927,
+          "centroid": 1605.5,
+          "channel": "engineer",
+          "duration_s": 1.267
+        },
+        {
+          "start": 2.697,
+          "end": 3.311,
+          "hnr": null,
+          "centroid": 2911.2,
+          "channel": "driver",
+          "duration_s": 0.614
+        },
+        {
+          "start": 3.977,
+          "end": 8.124,
+          "hnr": 9.864,
+          "centroid": 1696.833,
+          "channel": "engineer",
+          "duration_s": 4.147
+        },
+        {
+          "start": 8.324,
+          "end": 8.924,
+          "hnr": 6.475,
+          "centroid": 2647.9,
+          "channel": "driver",
+          "duration_s": 0.6
+        }
+      ],
+      "driver_speech_s": 1.214,
+      "engineer_speech_s": 5.414,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.214,
+        "voiced_s": 1.12,
+        "f0_mean": 119.8883,
+        "f0_std": 1.9527,
+        "f0_range": 5.5625,
+        "voiced_fraction": 0.1596,
+        "rms_mean": 0.0486,
+        "intensity_mean": 63.1546,
+        "intensity_std": 6.1191,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.1761,
+        "shimmer": 12.5216,
+        "hnr": 3.5841,
+        "word_count": 4,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.805,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 5.414,
+        "voiced_s": 5.2,
+        "f0_mean": 139.2338,
+        "f0_std": 14.5329,
+        "f0_range": 40.2897,
+        "voiced_fraction": 0.5302,
+        "rms_mean": 0.1046,
+        "intensity_mean": 70.6899,
+        "intensity_std": 7.0939,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7098,
+        "shimmer": 8.0594,
+        "hnr": 9.0284,
+        "word_count": 19,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2563,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_United_States_Grand_Prix_NICHUL01_27_20241020_154511",
+      "lap_number": 56,
+      "transcription": "P8. Awesome drive.",
+      "segments": [
+        {
+          "start": 1.124,
+          "end": 1.484,
+          "hnr": 7.718,
+          "centroid": 1020.9,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 1.737,
+          "end": 3.644,
+          "hnr": 4.237,
+          "centroid": 2111.4,
+          "channel": "driver",
+          "duration_s": 1.907
+        }
+      ],
+      "driver_speech_s": 1.907,
+      "engineer_speech_s": 0.36,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.907,
+        "voiced_s": 1.813,
+        "f0_mean": 136.6046,
+        "f0_std": 25.7649,
+        "f0_range": 76.5479,
+        "voiced_fraction": 0.2416,
+        "rms_mean": 0.0794,
+        "intensity_mean": 67.5811,
+        "intensity_std": 6.3142,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6534,
+        "shimmer": 6.4317,
+        "hnr": 4.1738,
+        "word_count": 3,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_United_States_Grand_Prix_NICHUL01_27_20241020_154515",
+      "lap_number": 56,
+      "transcription": "That's brilliant. P8.",
+      "segments": [
+        {
+          "start": 0.893,
+          "end": 1.947,
+          "hnr": 7.273,
+          "centroid": 1300.1,
+          "channel": "engineer",
+          "duration_s": 1.054
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.054,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.054,
+        "voiced_s": 0.96,
+        "f0_mean": 143.4658,
+        "f0_std": 23.2053,
+        "f0_range": 82.1978,
+        "voiced_fraction": 0.4938,
+        "rms_mean": 0.1403,
+        "intensity_mean": 71.6713,
+        "intensity_std": 8.2947,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7687,
+        "shimmer": 8.0876,
+        "hnr": 7.2733,
+        "word_count": 3,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_United_States_Grand_Prix_NICHUL01_27_20241020_154518",
+      "lap_number": 56,
+      "transcription": "Good waking up from yesterday. Good job team. Thank you very much.",
+      "segments": [
+        {
+          "start": 1.14,
+          "end": 1.527,
+          "hnr": 7.079,
+          "centroid": 1449.5,
+          "channel": "engineer",
+          "duration_s": 0.387
+        },
+        {
+          "start": 1.793,
+          "end": 3.207,
+          "hnr": 4.444,
+          "centroid": 1386.2,
+          "channel": "engineer",
+          "duration_s": 1.414
+        },
+        {
+          "start": 4.127,
+          "end": 5.94,
+          "hnr": 2.544,
+          "centroid": 1397.3,
+          "channel": "engineer",
+          "duration_s": 1.813
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.614,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.614,
+        "voiced_s": 3.52,
+        "f0_mean": 126.904,
+        "f0_std": 6.9061,
+        "f0_range": 20.1679,
+        "voiced_fraction": 0.3741,
+        "rms_mean": 0.111,
+        "intensity_mean": 70.201,
+        "intensity_std": 7.2831,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9858,
+        "shimmer": 10.7594,
+        "hnr": 3.851,
+        "word_count": 12,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2471,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    }
+  ]
+}

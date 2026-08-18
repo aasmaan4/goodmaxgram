@@ -1,0 +1,395 @@
+{
+  "race_id": "2024_Belgian_Grand_Prix",
+  "driver_id": "PIEGAS01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 940.8,
+    "driver": 1980.2
+  },
+  "decision_boundary_hz": 1460.5,
+  "separation_ratio": 3.883,
+  "segments_pooled": 16,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2024_Belgian_Grand_Prix_PIEGAS01_10_20240728_142346",
+      "lap_number": null,
+      "transcription": "How's the balance? Balance is good, but my steering is not straight.",
+      "segments": [
+        {
+          "start": 1.388,
+          "end": 6.855,
+          "hnr": 6.46,
+          "centroid": 1718.7,
+          "channel": "driver",
+          "duration_s": 5.467
+        }
+      ],
+      "driver_speech_s": 5.467,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 5.467,
+        "voiced_s": 5.373,
+        "f0_mean": 184.9026,
+        "f0_std": 27.8524,
+        "f0_range": 84.2547,
+        "voiced_fraction": 0.3756,
+        "rms_mean": 0.0828,
+        "intensity_mean": 66.8909,
+        "intensity_std": 7.6458,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6216,
+        "shimmer": 7.1281,
+        "hnr": 6.47,
+        "word_count": 12,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Belgian_Grand_Prix_PIEGAS01_10_20240728_142354",
+      "lap_number": null,
+      "transcription": "So we're going to drive through the pit lane, no start this time.",
+      "segments": [
+        {
+          "start": 1.203,
+          "end": 4.043,
+          "hnr": 6.156,
+          "centroid": 1267.4,
+          "channel": "engineer",
+          "duration_s": 2.84
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.84,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.84,
+        "voiced_s": 2.72,
+        "f0_mean": 107.7354,
+        "f0_std": 10.9247,
+        "f0_range": 35.8991,
+        "voiced_fraction": 0.4777,
+        "rms_mean": 0.0977,
+        "intensity_mean": 70.7441,
+        "intensity_std": 6.1078,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9705,
+        "shimmer": 10.2673,
+        "hnr": 5.8957,
+        "word_count": 13,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Belgian_Grand_Prix_PIEGAS01_10_20240728_145602",
+      "lap_number": null,
+      "transcription": "Let's use our pace to pass these guys.",
+      "segments": [
+        {
+          "start": 1.179,
+          "end": 1.619,
+          "hnr": 14.167,
+          "centroid": 562.8,
+          "channel": "engineer",
+          "duration_s": 0.44
+        },
+        {
+          "start": 2.045,
+          "end": 2.632,
+          "hnr": 13.291,
+          "centroid": 459.8,
+          "channel": "engineer",
+          "duration_s": 0.587
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.027,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.027,
+        "voiced_s": 0.933,
+        "f0_mean": 135.1661,
+        "f0_std": 5.0384,
+        "f0_range": 15.655,
+        "voiced_fraction": 0.8481,
+        "rms_mean": 0.2026,
+        "intensity_mean": 78.095,
+        "intensity_std": 5.6363,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 0.9723,
+        "shimmer": 6.3349,
+        "hnr": 13.751,
+        "word_count": 8,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2932,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Belgian_Grand_Prix_PIEGAS01_10_20240728_150240",
+      "lap_number": null,
+      "transcription": "Can you make sure my pack is fully charged up?",
+      "segments": [
+        {
+          "start": 1.107,
+          "end": 5.293,
+          "hnr": 4.584,
+          "centroid": 1425.9,
+          "channel": "engineer",
+          "duration_s": 4.186
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 4.186,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 4.186,
+        "voiced_s": 4.08,
+        "f0_mean": 183.6538,
+        "f0_std": 18.6311,
+        "f0_range": 67.274,
+        "voiced_fraction": 0.4048,
+        "rms_mean": 0.1378,
+        "intensity_mean": 71.9195,
+        "intensity_std": 7.2177,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8578,
+        "shimmer": 6.0011,
+        "hnr": 4.5562,
+        "word_count": 10,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Belgian_Grand_Prix_PIEGAS01_10_20240728_150255",
+      "lap_number": null,
+      "transcription": "Okay, Pierre, we've got no concerns on battery. We will be fully charged.",
+      "segments": [
+        {
+          "start": 1.309,
+          "end": 2.123,
+          "hnr": 9.01,
+          "centroid": 535.4,
+          "channel": "engineer",
+          "duration_s": 0.814
+        },
+        {
+          "start": 2.149,
+          "end": 2.843,
+          "hnr": 8.162,
+          "centroid": 2281.4,
+          "channel": "driver",
+          "duration_s": 0.694
+        },
+        {
+          "start": 3.336,
+          "end": 3.696,
+          "hnr": 8.776,
+          "centroid": 848.1,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 4.029,
+          "end": 4.669,
+          "hnr": 8.243,
+          "centroid": 715.9,
+          "channel": "engineer",
+          "duration_s": 0.64
+        }
+      ],
+      "driver_speech_s": 0.694,
+      "engineer_speech_s": 1.814,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.814,
+        "voiced_s": 1.72,
+        "f0_mean": 112.4479,
+        "f0_std": 9.9834,
+        "f0_range": 27.9663,
+        "voiced_fraction": 0.6056,
+        "rms_mean": 0.1302,
+        "intensity_mean": 73.284,
+        "intensity_std": 6.3612,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.028,
+        "shimmer": 7.4174,
+        "hnr": 8.4006,
+        "word_count": 9,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4601,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2024_Belgian_Grand_Prix_PIEGAS01_10_20240728_152508",
+      "lap_number": 12,
+      "transcription": "At the same point you went straight, even in the slips.",
+      "segments": [
+        {
+          "start": 1.108,
+          "end": 5.161,
+          "hnr": 0.506,
+          "centroid": 1960.35,
+          "channel": "driver",
+          "duration_s": 4.053
+        }
+      ],
+      "driver_speech_s": 4.053,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 4.053,
+        "voiced_s": 3.893,
+        "f0_mean": 217.037,
+        "f0_std": 32.9168,
+        "f0_range": 107.5958,
+        "voiced_fraction": 0.4299,
+        "rms_mean": 0.1403,
+        "intensity_mean": 73.0168,
+        "intensity_std": 7.6007,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2326,
+        "shimmer": 7.8546,
+        "hnr": 2.1562,
+        "word_count": 11,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Belgian_Grand_Prix_PIEGAS01_10_20240728_162059",
+      "lap_number": 42,
+      "transcription": "I lost maximum soak!",
+      "segments": [
+        {
+          "start": 1.175,
+          "end": 2.348,
+          "hnr": 2.016,
+          "centroid": 1254.6,
+          "channel": "engineer",
+          "duration_s": 1.173
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.173,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.173,
+        "voiced_s": 1.067,
+        "f0_mean": 199.271,
+        "f0_std": 17.8512,
+        "f0_range": 54.2127,
+        "voiced_fraction": 0.5556,
+        "rms_mean": 0.1802,
+        "intensity_mean": 76.2353,
+        "intensity_std": 5.7803,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.2048,
+        "shimmer": 8.3263,
+        "hnr": 1.9057,
+        "word_count": 4,
+        "insufficient_speech": true,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Belgian_Grand_Prix_PIEGAS01_10_20240728_163254",
+      "lap_number": 44,
+      "transcription": "Alright, tough race out there mate. That's P14 for us. S1 finished P10. Yeah, many problems out there. Really not happy. Really not happy.",
+      "segments": [
+        {
+          "start": 2.177,
+          "end": 2.991,
+          "hnr": 4.701,
+          "centroid": 1002.3,
+          "channel": "engineer",
+          "duration_s": 0.814
+        },
+        {
+          "start": 3.431,
+          "end": 6.484,
+          "hnr": 3.701,
+          "centroid": 1219.9,
+          "channel": "engineer",
+          "duration_s": 3.053
+        },
+        {
+          "start": 7.484,
+          "end": 7.844,
+          "hnr": 12.48,
+          "centroid": 730.4,
+          "channel": "engineer",
+          "duration_s": 0.36
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 4.227,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 4.227,
+        "voiced_s": 4.133,
+        "f0_mean": 112.3286,
+        "f0_std": 8.3513,
+        "f0_range": 20.2468,
+        "voiced_fraction": 0.391,
+        "rms_mean": 0.0916,
+        "intensity_mean": 69.4656,
+        "intensity_std": 5.8803,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8079,
+        "shimmer": 9.3626,
+        "hnr": 4.9891,
+        "word_count": 24,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2541,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    }
+  ]
+}

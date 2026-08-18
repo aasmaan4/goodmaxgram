@@ -130,12 +130,10 @@ const methodology = {
     },
     gate: {
       min_voiced_fraction: constant(featuresPy, 'MIN_VOICED_FRACTION', 'scripts/07_extract_features.py'),
-      // The 1.5s of voiced time is written inline in the insufficient_speech expression
-      // rather than as a named constant, so it is matched where it lives.
-      min_voiced_s: Number(
-        (featuresPy.match(/voiced_time\s*<\s*([\d.]+)/) ?? [])[1]
-          ?? (() => { throw new Error('[methodology] voiced-time floor not found') })()
-      ),
+      // The voiced-time floor is a named constant now that fusion tapers confidence above
+      // it instead of vetoing wholesale — it is read the same way as every other threshold
+      // rather than regexed out of the insufficient_speech expression it used to be inline in.
+      min_voiced_s: constant(featuresPy, 'MIN_VOICED_S', 'scripts/07_extract_features.py'),
     },
     bootstrap: {
       draws: constant(fusionPy, 'BOOTSTRAP_DRAWS', 'backend/fusion.py'),
@@ -200,7 +198,12 @@ if (!existsSync(source)) {
   process.exit(0)
 }
 
-await cp(source, target, { recursive: true })
+// Only .json is copied. A plain recursive copy also swept up the sweep/fetch logs that
+// long runs leave in data/fixtures, and shipped them into the built site.
+await cp(source, target, {
+  recursive: true,
+  filter: (from) => !from.endsWith('.log'),
+})
 
 // An index so the client can discover what exists without a directory listing.
 //
@@ -220,12 +223,74 @@ const skipped = all.length - files.length
 
 const clips = files.filter((f) => f.startsWith('clip__'))
 const sessions = files.filter((f) => f.startsWith('session__'))
+// Race Mode's two extra fixture families, indexed by race_id rather than listed as files:
+// both are per-RACE, not per-driver-weekend, and the client looks them up by the race the
+// on-screen session belongs to. `grid__` is continuous whole-grid position (19), `circuit__`
+// is the traced outline (20). Both are optional — a race without them still renders, it
+// just cannot animate, so their absence must never fail a build.
+const raceIds = (prefix) =>
+  files.filter((f) => f.startsWith(prefix))
+    .map((f) => f.slice(prefix.length, -'.json'.length))
+const grids = raceIds('grid__')
+const circuits = raceIds('circuit__')
+
 await writeFile(
   path.join(target, 'index.json'),
-  JSON.stringify({ clips, sessions, generated_from: 'data/fixtures' }, null, 2) + '\n'
+  JSON.stringify({ clips, sessions, grids, circuits, generated_from: 'data/fixtures' }, null, 2) + '\n'
 )
 
-console.log(`[fixtures] ${clips.length} clips, ${sessions.length} sessions -> public/fixtures/`)
+// --- the catalog ------------------------------------------------------------
+//
+// The client used to fetch every clip AND every session fixture up front. At 8 sessions
+// that was 80 requests and nobody noticed; at 254 sessions it is 1,197 requests and 24 MB,
+// and the browser gives up with ERR_INSUFFICIENT_RESOURCES before any of it arrives — the
+// dashboard died completely the first time the corpus got large.
+//
+// So the corpus-wide views (the driver picker, the garage, race mode, the methodology
+// counts) read ONE file of summaries instead. Entries are deliberately CLIP-SHAPED —
+// `identity` / `fusion` / `context`, the same field paths a real fixture uses — so those
+// components did not have to learn a second data shape.
+//
+// What is NOT here is what makes a fixture big: the waveform, the contributions, the
+// per-lap arrays and the track outline. Those are fetched for the one session on screen.
+const catalog = []
+for (const name of clips) {
+  const payload = JSON.parse(await readFile(path.join(target, name), 'utf8'))
+  const id = payload.identity ?? {}
+  catalog.push({
+    identity: {
+      clip_id: id.clip_id,
+      driver_id: id.driver_id,
+      driver_number: id.driver_number,
+      driver_acronym: id.driver_acronym,
+      driver_full_name: id.driver_full_name,
+      team_name: id.team_name,
+      headshot_url: id.headshot_url,
+      grand_prix: id.grand_prix,
+      race_id: id.race_id,
+      session_key: id.session_key,
+      session_date: id.session_date,
+      message_timestamp_utc: id.message_timestamp_utc,
+      lap_number: id.lap_number,
+    },
+    fusion: {
+      label: payload.fusion?.label,
+      arousal: payload.fusion?.arousal,
+      valence: payload.fusion?.valence,
+      confidence: payload.fusion?.confidence,
+    },
+    context: { track_position: payload.context?.track_position ?? null },
+  })
+}
+
+await writeFile(path.join(target, 'catalog.json'), JSON.stringify(catalog))
+const catalogKb = Math.round(Buffer.byteLength(JSON.stringify(catalog)) / 1024)
+console.log(`[catalog] ${catalog.length} clip summaries -> public/fixtures/catalog.json (${catalogKb} KB)`)
+
+console.log(
+  `[fixtures] ${clips.length} clips, ${sessions.length} sessions, ` +
+    `${grids.length} grid(s), ${circuits.length} circuit(s) -> public/fixtures/`
+)
 if (skipped > 0) {
   console.warn(
     `[fixtures] skipped ${skipped} duplicate "name N.json" file(s). They are Finder/iCloud ` +

@@ -1,0 +1,1029 @@
+{
+  "race_id": "2024_Australian_Grand_Prix",
+  "driver_id": "CARSAI01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 814.8,
+    "driver": 1672.6
+  },
+  "decision_boundary_hz": 1243.7,
+  "separation_ratio": 3.346,
+  "segments_pooled": 69,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2024_Australian_Grand_Prix_CARSAI01_55_20240324_032743",
+      "lap_number": null,
+      "transcription": "And all clear in front, and will be some Lyco into 11. Can push 9 and 10.",
+      "segments": [
+        {
+          "start": 2.605,
+          "end": 2.979,
+          "hnr": 13.085,
+          "centroid": 512.9,
+          "channel": "engineer",
+          "duration_s": 0.374
+        },
+        {
+          "start": 4.312,
+          "end": 4.779,
+          "hnr": 9.882,
+          "centroid": 764.1,
+          "channel": "engineer",
+          "duration_s": 0.467
+        },
+        {
+          "start": 5.805,
+          "end": 6.499,
+          "hnr": 6.32,
+          "centroid": 1150.7,
+          "channel": "engineer",
+          "duration_s": 0.694
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.535,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.535,
+        "voiced_s": 1.44,
+        "f0_mean": 124.7814,
+        "f0_std": 13.0486,
+        "f0_range": 45.5079,
+        "voiced_fraction": 0.8067,
+        "rms_mean": 0.1073,
+        "intensity_mean": 71.6916,
+        "intensity_std": 6.3306,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5062,
+        "shimmer": 11.2622,
+        "hnr": 9.2675,
+        "word_count": 17,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6058,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2024_Australian_Grand_Prix_CARSAI01_55_20240324_035936",
+      "lap_number": null,
+      "transcription": "Thirty seconds, focus on the lights.",
+      "segments": [],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Australian_Grand_Prix_CARSAI01_55_20240324_040608",
+      "lap_number": 3,
+      "transcription": "Sock eight, sock eight to the same, the one, that's the 10.6 behind.",
+      "segments": [
+        {
+          "start": 2.617,
+          "end": 3.097,
+          "hnr": 10.266,
+          "centroid": 527.7,
+          "channel": "engineer",
+          "duration_s": 0.48
+        },
+        {
+          "start": 4.751,
+          "end": 5.151,
+          "hnr": 5.668,
+          "centroid": 1637.6,
+          "channel": "driver",
+          "duration_s": 0.4
+        }
+      ],
+      "driver_speech_s": 0.4,
+      "engineer_speech_s": 0.48,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Australian_Grand_Prix_CARSAI01_55_20240324_040732",
+      "lap_number": 4,
+      "transcription": "0.8 behind. We are doing good with tires. Good job.",
+      "segments": [
+        {
+          "start": 2.068,
+          "end": 2.455,
+          "hnr": 10.589,
+          "centroid": 793.1,
+          "channel": "engineer",
+          "duration_s": 0.387
+        },
+        {
+          "start": 2.868,
+          "end": 3.335,
+          "hnr": 5.128,
+          "centroid": 1840.3,
+          "channel": "driver",
+          "duration_s": 0.467
+        }
+      ],
+      "driver_speech_s": 0.467,
+      "engineer_speech_s": 0.387,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Australian_Grand_Prix_CARSAI01_55_20240324_041222",
+      "lap_number": 8,
+      "transcription": "Good call for Modex, Lando 2.2 behind, struggling with graining, also Piastri struggling with front graining.",
+      "segments": [
+        {
+          "start": 1.923,
+          "end": 2.389,
+          "hnr": 8.215,
+          "centroid": 588.3,
+          "channel": "engineer",
+          "duration_s": 0.466
+        },
+        {
+          "start": 2.776,
+          "end": 3.149,
+          "hnr": 11.457,
+          "centroid": 510.0,
+          "channel": "engineer",
+          "duration_s": 0.373
+        },
+        {
+          "start": 3.603,
+          "end": 5.256,
+          "hnr": 9.589,
+          "centroid": 738.033,
+          "channel": "engineer",
+          "duration_s": 1.653
+        },
+        {
+          "start": 6.403,
+          "end": 7.376,
+          "hnr": 12.002,
+          "centroid": 600.25,
+          "channel": "engineer",
+          "duration_s": 0.973
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.465,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.465,
+        "voiced_s": 2.933,
+        "f0_mean": 130.295,
+        "f0_std": 17.0256,
+        "f0_range": 48.0984,
+        "voiced_fraction": 0.7774,
+        "rms_mean": 0.1142,
+        "intensity_mean": 69.3717,
+        "intensity_std": 10.5246,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5354,
+        "shimmer": 10.2337,
+        "hnr": 10.2778,
+        "word_count": 16,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3646,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2024_Australian_Grand_Prix_CARSAI01_55_20240324_041830",
+      "lap_number": 11,
+      "transcription": "They're doing a mega job out there.",
+      "segments": [
+        {
+          "start": 2.552,
+          "end": 3.245,
+          "hnr": 6.661,
+          "centroid": 854.5,
+          "channel": "engineer",
+          "duration_s": 0.693
+        },
+        {
+          "start": 3.499,
+          "end": 3.952,
+          "hnr": 8.344,
+          "centroid": 837.8,
+          "channel": "engineer",
+          "duration_s": 0.453
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.146,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.146,
+        "voiced_s": 1.027,
+        "f0_mean": 125.2231,
+        "f0_std": 13.16,
+        "f0_range": 41.9537,
+        "voiced_fraction": 0.8182,
+        "rms_mean": 0.1316,
+        "intensity_mean": 73.9352,
+        "intensity_std": 6.3347,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7143,
+        "shimmer": 8.8145,
+        "hnr": 7.5751,
+        "word_count": 7,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1814,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Australian_Grand_Prix_CARSAI01_55_20240324_041823",
+      "lap_number": 12,
+      "transcription": "Behind. They're targeting Plan B, Plan B, and SOC 6. I would say, Lando 5 seconds behind.",
+      "segments": [
+        {
+          "start": 2.043,
+          "end": 3.283,
+          "hnr": 8.76,
+          "centroid": 660.35,
+          "channel": "engineer",
+          "duration_s": 1.24
+        },
+        {
+          "start": 4.563,
+          "end": 5.056,
+          "hnr": 9.205,
+          "centroid": 1012.7,
+          "channel": "engineer",
+          "duration_s": 0.493
+        },
+        {
+          "start": 5.709,
+          "end": 6.123,
+          "hnr": 3.831,
+          "centroid": 1661.4,
+          "channel": "driver",
+          "duration_s": 0.414
+        }
+      ],
+      "driver_speech_s": 0.414,
+      "engineer_speech_s": 1.733,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.733,
+        "voiced_s": 1.48,
+        "f0_mean": 128.5022,
+        "f0_std": 18.9776,
+        "f0_range": 52.4384,
+        "voiced_fraction": 0.7481,
+        "rms_mean": 0.1171,
+        "intensity_mean": 69.2741,
+        "intensity_std": 11.5042,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7877,
+        "shimmer": 9.1687,
+        "hnr": 9.159,
+        "word_count": 14,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4248,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Australian_Grand_Prix_CARSAI01_55_20240324_041831",
+      "lap_number": 12,
+      "transcription": "They're targeting Plan B, Plan B and Sock Six, I would say, Lando five seconds behind.",
+      "segments": [
+        {
+          "start": 1.792,
+          "end": 3.019,
+          "hnr": 8.691,
+          "centroid": 665.55,
+          "channel": "engineer",
+          "duration_s": 1.227
+        },
+        {
+          "start": 4.312,
+          "end": 4.792,
+          "hnr": 9.166,
+          "centroid": 1114.0,
+          "channel": "engineer",
+          "duration_s": 0.48
+        },
+        {
+          "start": 5.445,
+          "end": 5.872,
+          "hnr": 4.153,
+          "centroid": 1571.1,
+          "channel": "driver",
+          "duration_s": 0.427
+        }
+      ],
+      "driver_speech_s": 0.427,
+      "engineer_speech_s": 1.707,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.707,
+        "voiced_s": 1.453,
+        "f0_mean": 128.5098,
+        "f0_std": 18.7414,
+        "f0_range": 51.0475,
+        "voiced_fraction": 0.7519,
+        "rms_mean": 0.1182,
+        "intensity_mean": 69.3882,
+        "intensity_std": 11.5318,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7994,
+        "shimmer": 9.0698,
+        "hnr": 8.6427,
+        "word_count": 13,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.431,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Australian_Grand_Prix_CARSAI01_55_20240324_042333",
+      "lap_number": 15,
+      "transcription": "We can do one more lap. We can clear Alonso, shock four. Yeah, let's do.",
+      "segments": [
+        {
+          "start": 1.565,
+          "end": 2.232,
+          "hnr": 11.697,
+          "centroid": 705.8,
+          "channel": "engineer",
+          "duration_s": 0.667
+        },
+        {
+          "start": 2.685,
+          "end": 3.499,
+          "hnr": 10.209,
+          "centroid": 1149.6,
+          "channel": "engineer",
+          "duration_s": 0.814
+        },
+        {
+          "start": 5.832,
+          "end": 6.299,
+          "hnr": 10.467,
+          "centroid": 679.9,
+          "channel": "engineer",
+          "duration_s": 0.467
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.948,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.948,
+        "voiced_s": 1.853,
+        "f0_mean": 151.1682,
+        "f0_std": 39.5748,
+        "f0_range": 48.9092,
+        "voiced_fraction": 0.8816,
+        "rms_mean": 0.1436,
+        "intensity_mean": 74.299,
+        "intensity_std": 6.189,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6804,
+        "shimmer": 8.9654,
+        "hnr": 10.8663,
+        "word_count": 15,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5885,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2024_Australian_Grand_Prix_CARSAI01_55_20240324_044429",
+      "lap_number": 30,
+      "transcription": "And Charles lap time 22.3. His tyres are going. And McCartney has walked the cars, so he's landed on our car behind Charles. He's three seconds behind Charles on fresher tyres.",
+      "segments": [
+        {
+          "start": 1.415,
+          "end": 1.908,
+          "hnr": 8.107,
+          "centroid": 1127.2,
+          "channel": "engineer",
+          "duration_s": 0.493
+        },
+        {
+          "start": 3.668,
+          "end": 4.361,
+          "hnr": 7.941,
+          "centroid": 1108.5,
+          "channel": "engineer",
+          "duration_s": 0.693
+        },
+        {
+          "start": 5.028,
+          "end": 5.681,
+          "hnr": 10.947,
+          "centroid": 940.6,
+          "channel": "engineer",
+          "duration_s": 0.653
+        },
+        {
+          "start": 5.961,
+          "end": 7.561,
+          "hnr": 10.255,
+          "centroid": 1048.0,
+          "channel": "engineer",
+          "duration_s": 1.6
+        },
+        {
+          "start": 8.148,
+          "end": 8.641,
+          "hnr": 8.04,
+          "centroid": 2279.6,
+          "channel": "driver",
+          "duration_s": 0.493
+        },
+        {
+          "start": 9.281,
+          "end": 9.788,
+          "hnr": 9.658,
+          "centroid": 1334.4,
+          "channel": "driver",
+          "duration_s": 0.507
+        },
+        {
+          "start": 10.561,
+          "end": 11.281,
+          "hnr": 7.758,
+          "centroid": 1595.6,
+          "channel": "driver",
+          "duration_s": 0.72
+        },
+        {
+          "start": 12.081,
+          "end": 12.535,
+          "hnr": 10.342,
+          "centroid": 1792.8,
+          "channel": "driver",
+          "duration_s": 0.454
+        }
+      ],
+      "driver_speech_s": 2.174,
+      "engineer_speech_s": 3.439,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.174,
+        "voiced_s": 2.08,
+        "f0_mean": 127.5832,
+        "f0_std": 15.7887,
+        "f0_range": 44.1125,
+        "voiced_fraction": 0.5529,
+        "rms_mean": 0.0963,
+        "intensity_mean": 70.9142,
+        "intensity_std": 5.5032,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.638,
+        "shimmer": 8.7108,
+        "hnr": 8.6738,
+        "word_count": 12,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5044,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      },
+      "engineer_prosody": {
+        "duration_s": 3.439,
+        "voiced_s": 3.32,
+        "f0_mean": 123.2681,
+        "f0_std": 18.9165,
+        "f0_range": 47.9373,
+        "voiced_fraction": 0.7463,
+        "rms_mean": 0.1124,
+        "intensity_mean": 72.1763,
+        "intensity_std": 6.0302,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7277,
+        "shimmer": 8.4822,
+        "hnr": 9.7334,
+        "word_count": 19,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4404,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2024_Australian_Grand_Prix_CARSAI01_55_20240324_045538",
+      "lap_number": 39,
+      "transcription": "Don't put me on the brace here, we just went through there. No, no, no problem. G4 was fired.",
+      "segments": [
+        {
+          "start": 3.952,
+          "end": 4.379,
+          "hnr": 11.806,
+          "centroid": 660.1,
+          "channel": "engineer",
+          "duration_s": 0.427
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.427,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Australian_Grand_Prix_CARSAI01_55_20240324_045618",
+      "lap_number": 39,
+      "transcription": "The sliding is still under control. Randall uptime 21.5.",
+      "segments": [
+        {
+          "start": 1.216,
+          "end": 2.616,
+          "hnr": 8.209,
+          "centroid": 938.1,
+          "channel": "engineer",
+          "duration_s": 1.4
+        },
+        {
+          "start": 3.269,
+          "end": 3.709,
+          "hnr": 8.536,
+          "centroid": 641.9,
+          "channel": "engineer",
+          "duration_s": 0.44
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.84,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.84,
+        "voiced_s": 1.707,
+        "f0_mean": 116.9501,
+        "f0_std": 4.1602,
+        "f0_range": 12.742,
+        "voiced_fraction": 0.8542,
+        "rms_mean": 0.1315,
+        "intensity_mean": 73.9957,
+        "intensity_std": 6.4364,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5902,
+        "shimmer": 11.2896,
+        "hnr": 8.2155,
+        "word_count": 9,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2619,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Australian_Grand_Prix_CARSAI01_55_20240324_051941",
+      "lap_number": 56,
+      "transcription": "I would have booked for safety card now. Now it's closed. It's closed.",
+      "segments": [
+        {
+          "start": 1.445,
+          "end": 1.819,
+          "hnr": 9.873,
+          "centroid": 747.1,
+          "channel": "engineer",
+          "duration_s": 0.374
+        },
+        {
+          "start": 2.232,
+          "end": 2.645,
+          "hnr": 11.041,
+          "centroid": 727.7,
+          "channel": "engineer",
+          "duration_s": 0.413
+        },
+        {
+          "start": 6.205,
+          "end": 6.579,
+          "hnr": 11.421,
+          "centroid": 769.5,
+          "channel": "engineer",
+          "duration_s": 0.374
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.161,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.161,
+        "voiced_s": 1.067,
+        "f0_mean": 138.0708,
+        "f0_std": 11.8932,
+        "f0_range": 33.9127,
+        "voiced_fraction": 0.8315,
+        "rms_mean": 0.1337,
+        "intensity_mean": 74.2317,
+        "intensity_std": 5.4759,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6909,
+        "shimmer": 8.0486,
+        "hnr": 10.7222,
+        "word_count": 13,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7739,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2024_Australian_Grand_Prix_CARSAI01_55_20240324_052055",
+      "lap_number": 56,
+      "transcription": "Fire is something great now.",
+      "segments": [
+        {
+          "start": 1.653,
+          "end": 2.173,
+          "hnr": 6.827,
+          "centroid": 1203.5,
+          "channel": "engineer",
+          "duration_s": 0.52
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.52,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Australian_Grand_Prix_CARSAI01_55_20240324_052429",
+      "lap_number": 58,
+      "transcription": "Tell Charles to come close to me and we celebrate this one together.",
+      "segments": [
+        {
+          "start": 2.001,
+          "end": 2.641,
+          "hnr": 12.634,
+          "centroid": 845.1,
+          "channel": "engineer",
+          "duration_s": 0.64
+        },
+        {
+          "start": 3.895,
+          "end": 4.388,
+          "hnr": 11.327,
+          "centroid": 783.2,
+          "channel": "engineer",
+          "duration_s": 0.493
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.133,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.133,
+        "voiced_s": 1.027,
+        "f0_mean": 124.9526,
+        "f0_std": 5.9642,
+        "f0_range": 15.3452,
+        "voiced_fraction": 0.954,
+        "rms_mean": 0.0867,
+        "intensity_mean": 71.2277,
+        "intensity_std": 4.0334,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.0862,
+        "shimmer": 7.9036,
+        "hnr": 11.9484,
+        "word_count": 13,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5253,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Australian_Grand_Prix_CARSAI01_55_20240324_052635",
+      "lap_number": 58,
+      "transcription": "Tell me, we have it. Yes, we have it. P1, baby. P1. So, baby, sharpo. Good job, Carlos. This is amazing. Thank you, guys. Thank you. Unbelievable. Life is a roller coaster. Life is incredible. Sometimes. Anyway, thank you, Ricky. Thank you, Ferrari. Forza!",
+      "segments": [
+        {
+          "start": 3.539,
+          "end": 4.445,
+          "hnr": 6.861,
+          "centroid": 2232.0,
+          "channel": "driver",
+          "duration_s": 0.906
+        },
+        {
+          "start": 4.792,
+          "end": 5.512,
+          "hnr": 8.61,
+          "centroid": 1277.6,
+          "channel": "driver",
+          "duration_s": 0.72
+        },
+        {
+          "start": 5.979,
+          "end": 9.179,
+          "hnr": 6.995,
+          "centroid": 1940.25,
+          "channel": "driver",
+          "duration_s": 3.2
+        },
+        {
+          "start": 9.779,
+          "end": 11.392,
+          "hnr": 9.598,
+          "centroid": 985.3,
+          "channel": "engineer",
+          "duration_s": 1.613
+        },
+        {
+          "start": 12.779,
+          "end": 13.419,
+          "hnr": 15.558,
+          "centroid": 1578.8,
+          "channel": "driver",
+          "duration_s": 0.64
+        },
+        {
+          "start": 17.312,
+          "end": 17.712,
+          "hnr": 11.305,
+          "centroid": 795.2,
+          "channel": "engineer",
+          "duration_s": 0.4
+        },
+        {
+          "start": 21.952,
+          "end": 22.632,
+          "hnr": 9.506,
+          "centroid": 737.9,
+          "channel": "engineer",
+          "duration_s": 0.68
+        },
+        {
+          "start": 23.845,
+          "end": 24.525,
+          "hnr": 4.721,
+          "centroid": 1480.9,
+          "channel": "driver",
+          "duration_s": 0.68
+        },
+        {
+          "start": 24.859,
+          "end": 25.219,
+          "hnr": 7.336,
+          "centroid": 1475.1,
+          "channel": "driver",
+          "duration_s": 0.36
+        },
+        {
+          "start": 25.512,
+          "end": 26.112,
+          "hnr": 8.673,
+          "centroid": 1337.5,
+          "channel": "driver",
+          "duration_s": 0.6
+        },
+        {
+          "start": 27.485,
+          "end": 28.205,
+          "hnr": 7.09,
+          "centroid": 1150.0,
+          "channel": "engineer",
+          "duration_s": 0.72
+        },
+        {
+          "start": 29.419,
+          "end": 29.779,
+          "hnr": 12.04,
+          "centroid": 666.3,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 35.859,
+          "end": 36.219,
+          "hnr": 5.16,
+          "centroid": 1516.1,
+          "channel": "driver",
+          "duration_s": 0.36
+        }
+      ],
+      "driver_speech_s": 7.466,
+      "engineer_speech_s": 3.773,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 7.466,
+        "voiced_s": 7.293,
+        "f0_mean": 170.596,
+        "f0_std": 52.4764,
+        "f0_range": 148.6266,
+        "voiced_fraction": 0.5791,
+        "rms_mean": 0.119,
+        "intensity_mean": 71.5483,
+        "intensity_std": 6.9517,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.3329,
+        "shimmer": 6.9073,
+        "hnr": 8.181,
+        "word_count": 29,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7715,
+        "word_count_estimated": true,
+        "segments_spliced": 8
+      },
+      "engineer_prosody": {
+        "duration_s": 3.773,
+        "voiced_s": 3.667,
+        "f0_mean": 137.4723,
+        "f0_std": 29.5928,
+        "f0_range": 68.5252,
+        "voiced_fraction": 0.6678,
+        "rms_mean": 0.115,
+        "intensity_mean": 70.8627,
+        "intensity_std": 7.4289,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7986,
+        "shimmer": 9.8056,
+        "hnr": 9.4962,
+        "word_count": 15,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.8114,
+        "word_count_estimated": true,
+        "segments_spliced": 5
+      }
+    },
+    {
+      "clip_id": "2024_Australian_Grand_Prix_CARSAI01_55_20240324_052820",
+      "lap_number": 58,
+      "transcription": "Was a smooth operator. I forgot.",
+      "segments": [
+        {
+          "start": 1.244,
+          "end": 4.217,
+          "hnr": 12.729,
+          "centroid": 929.4,
+          "channel": "engineer",
+          "duration_s": 2.973
+        },
+        {
+          "start": 6.724,
+          "end": 7.617,
+          "hnr": 21.34,
+          "centroid": 491.3,
+          "channel": "engineer",
+          "duration_s": 0.893
+        },
+        {
+          "start": 9.057,
+          "end": 9.964,
+          "hnr": 12.327,
+          "centroid": 800.35,
+          "channel": "engineer",
+          "duration_s": 0.907
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 4.773,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 4.773,
+        "voiced_s": 4.573,
+        "f0_mean": 169.0071,
+        "f0_std": 24.3584,
+        "f0_range": 66.2672,
+        "voiced_fraction": 0.8995,
+        "rms_mean": 0.175,
+        "intensity_mean": 75.8265,
+        "intensity_std": 6.918,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.113,
+        "shimmer": 4.3267,
+        "hnr": 14.2479,
+        "word_count": 6,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4526,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2024_Australian_Grand_Prix_CARSAI01_55_20240324_053244",
+      "lap_number": 58,
+      "transcription": "The appendix is just one, not two. Can repeat. Yeah, maybe I operate again. See if there's another one out there. Now I need to get out of here.",
+      "segments": [
+        {
+          "start": 1.508,
+          "end": 1.868,
+          "hnr": 7.276,
+          "centroid": 1101.6,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 2.948,
+          "end": 4.508,
+          "hnr": 6.245,
+          "centroid": 1036.5,
+          "channel": "engineer",
+          "duration_s": 1.56
+        },
+        {
+          "start": 5.988,
+          "end": 6.655,
+          "hnr": 1.339,
+          "centroid": 1614.9,
+          "channel": "driver",
+          "duration_s": 0.667
+        },
+        {
+          "start": 7.508,
+          "end": 7.908,
+          "hnr": 12.257,
+          "centroid": 637.7,
+          "channel": "engineer",
+          "duration_s": 0.4
+        },
+        {
+          "start": 9.721,
+          "end": 10.548,
+          "hnr": 3.872,
+          "centroid": 691.1,
+          "channel": "engineer",
+          "duration_s": 0.827
+        }
+      ],
+      "driver_speech_s": 0.667,
+      "engineer_speech_s": 3.147,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.147,
+        "voiced_s": 3.053,
+        "f0_mean": 133.9795,
+        "f0_std": 21.246,
+        "f0_range": 67.3174,
+        "voiced_fraction": 0.746,
+        "rms_mean": 0.1038,
+        "intensity_mean": 71.4767,
+        "intensity_std": 6.0,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3519,
+        "shimmer": 11.1335,
+        "hnr": 6.4344,
+        "word_count": 24,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6519,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    }
+  ]
+}

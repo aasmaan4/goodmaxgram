@@ -1,0 +1,963 @@
+{
+  "meta": {
+    "race_id": "2024_Saudi_Arabian_Grand_Prix",
+    "driver_id": "ALEALB01",
+    "driver_number": 23,
+    "session_key": 9480,
+    "meeting_key": 1230,
+    "gmt_offset": "03:00:00",
+    "location": "Jeddah",
+    "meeting_name": "Saudi Arabian Grand Prix",
+    "driver_full_name": "Alexander ALBON",
+    "driver_acronym": "ALB",
+    "team_name": "Williams",
+    "headshot_url": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/A/ALEALB01_Alexander_Albon/alealb01.png.transform/1col/image.png",
+    "source": "OpenF1 api.openf1.org/v1 (unofficial, not F1-affiliated)",
+    "track_outline": [
+      [
+        -5794,
+        14233
+      ],
+      [
+        -5794,
+        14495
+      ],
+      [
+        -5793,
+        14569
+      ],
+      [
+        -5785,
+        14713
+      ],
+      [
+        -5783,
+        13983
+      ],
+      [
+        -5771,
+        14876
+      ],
+      [
+        -5756,
+        14979
+      ],
+      [
+        -5744,
+        13659
+      ],
+      [
+        -5729,
+        15107
+      ],
+      [
+        -5707,
+        15182
+      ],
+      [
+        -5706,
+        13466
+      ],
+      [
+        -5659,
+        13286
+      ],
+      [
+        -5657,
+        15303
+      ],
+      [
+        -5615,
+        13147
+      ],
+      [
+        -5576,
+        15431
+      ],
+      [
+        -5565,
+        13008
+      ],
+      [
+        -5463,
+        12758
+      ],
+      [
+        -5441,
+        15563
+      ],
+      [
+        -5343,
+        15604
+      ],
+      [
+        -5213,
+        15626
+      ],
+      [
+        -5019,
+        15679
+      ],
+      [
+        -4996,
+        15692
+      ],
+      [
+        -4899,
+        15774
+      ],
+      [
+        -4844,
+        15849
+      ],
+      [
+        -4813,
+        15911
+      ],
+      [
+        -4763,
+        16071
+      ],
+      [
+        -4747,
+        16164
+      ],
+      [
+        -4722,
+        16321
+      ],
+      [
+        -4684,
+        16520
+      ],
+      [
+        -4656,
+        16631
+      ],
+      [
+        -4588,
+        16839
+      ],
+      [
+        -4491,
+        17072
+      ],
+      [
+        -4424,
+        17216
+      ],
+      [
+        -4333,
+        17414
+      ],
+      [
+        -4307,
+        19618
+      ],
+      [
+        -4285,
+        17529
+      ],
+      [
+        -4228,
+        19428
+      ],
+      [
+        -4218,
+        17718
+      ],
+      [
+        -4191,
+        19307
+      ],
+      [
+        -4155,
+        17955
+      ],
+      [
+        -4136,
+        19026
+      ],
+      [
+        -4130,
+        18090
+      ],
+      [
+        -4114,
+        18822
+      ],
+      [
+        -4110,
+        18778
+      ],
+      [
+        -4101,
+        18407
+      ],
+      [
+        -4100,
+        18600
+      ],
+      [
+        -3514,
+        5010
+      ],
+      [
+        -3512,
+        5085
+      ],
+      [
+        -3511,
+        4953
+      ],
+      [
+        -3510,
+        5123
+      ],
+      [
+        -3504,
+        5194
+      ],
+      [
+        -3502,
+        4915
+      ],
+      [
+        -3493,
+        5278
+      ],
+      [
+        -3488,
+        4876
+      ],
+      [
+        -3486,
+        5326
+      ],
+      [
+        -3469,
+        5423
+      ],
+      [
+        -3457,
+        5486
+      ],
+      [
+        -3433,
+        5598
+      ],
+      [
+        -3432,
+        4798
+      ],
+      [
+        -3398,
+        5756
+      ],
+      [
+        -3383,
+        5829
+      ],
+      [
+        -3368,
+        5904
+      ],
+      [
+        -3366,
+        4760
+      ],
+      [
+        -3356,
+        5982
+      ],
+      [
+        -3346,
+        6064
+      ],
+      [
+        -3332,
+        6259
+      ],
+      [
+        -3327,
+        4750
+      ],
+      [
+        -3226,
+        4750
+      ],
+      [
+        -3190,
+        4755
+      ],
+      [
+        -3077,
+        4778
+      ],
+      [
+        -3027,
+        4785
+      ],
+      [
+        -2947,
+        4773
+      ],
+      [
+        -2865,
+        4730
+      ],
+      [
+        -2820,
+        4689
+      ],
+      [
+        -2781,
+        4638
+      ],
+      [
+        -2751,
+        4590
+      ],
+      [
+        -2717,
+        4520
+      ],
+      [
+        -2691,
+        4459
+      ],
+      [
+        -2654,
+        4357
+      ],
+      [
+        -2580,
+        4105
+      ],
+      [
+        -2553,
+        4009
+      ],
+      [
+        -2501,
+        3819
+      ],
+      [
+        -2456,
+        3654
+      ],
+      [
+        -2379,
+        3375
+      ],
+      [
+        -2317,
+        3145
+      ],
+      [
+        -2231,
+        2820
+      ],
+      [
+        -2131,
+        2506
+      ],
+      [
+        -2029,
+        2228
+      ],
+      [
+        -2029,
+        2230
+      ],
+      [
+        -1930,
+        1958
+      ],
+      [
+        -1927,
+        1950
+      ],
+      [
+        -1886,
+        1840
+      ],
+      [
+        -1851,
+        1744
+      ],
+      [
+        -1801,
+        1607
+      ],
+      [
+        -1768,
+        1517
+      ],
+      [
+        -1720,
+        1385
+      ],
+      [
+        -1688,
+        1298
+      ],
+      [
+        -1664,
+        1232
+      ],
+      [
+        -1614,
+        1097
+      ],
+      [
+        -1523,
+        847
+      ],
+      [
+        -1402,
+        518
+      ],
+      [
+        -1336,
+        339
+      ],
+      [
+        -1283,
+        193
+      ],
+      [
+        -1199,
+        -49
+      ],
+      [
+        -1144,
+        -210
+      ],
+      [
+        -1037,
+        -541
+      ],
+      [
+        -1037,
+        -540
+      ],
+      [
+        -1036,
+        -542
+      ],
+      [
+        -996,
+        -669
+      ],
+      [
+        -952,
+        -811
+      ],
+      [
+        -914,
+        -937
+      ],
+      [
+        -861,
+        -1125
+      ],
+      [
+        -821,
+        -1280
+      ],
+      [
+        -769,
+        -1496
+      ],
+      [
+        -734,
+        -1650
+      ],
+      [
+        -721,
+        -1711
+      ],
+      [
+        -674,
+        -1922
+      ],
+      [
+        -641,
+        -2079
+      ],
+      [
+        -594,
+        -2299
+      ],
+      [
+        -581,
+        -2357
+      ],
+      [
+        -530,
+        -2584
+      ],
+      [
+        -501,
+        -2710
+      ],
+      [
+        -476,
+        -2820
+      ],
+      [
+        -445,
+        -2956
+      ],
+      [
+        -418,
+        -3077
+      ],
+      [
+        -382,
+        -3236
+      ],
+      [
+        -339,
+        -3429
+      ],
+      [
+        -305,
+        -3579
+      ],
+      [
+        -281,
+        -3689
+      ],
+      [
+        -220,
+        -3970
+      ],
+      [
+        -182,
+        -4155
+      ],
+      [
+        -155,
+        -4302
+      ],
+      [
+        -145,
+        -4353
+      ],
+      [
+        -129,
+        -4432
+      ],
+      [
+        -110,
+        -4518
+      ],
+      [
+        -84,
+        -4637
+      ],
+      [
+        -65,
+        -4722
+      ],
+      [
+        -42,
+        -4830
+      ],
+      [
+        -29,
+        -5437
+      ],
+      [
+        -14,
+        -4952
+      ],
+      [
+        -5,
+        -5387
+      ],
+      [
+        5,
+        -5045
+      ],
+      [
+        15,
+        -5316
+      ],
+      [
+        23,
+        -5164
+      ],
+      [
+        24,
+        -5251
+      ]
+    ]
+  },
+  "clips": [
+    {
+      "clip_id": "2024_Saudi_Arabian_Grand_Prix_ALEALB01_23_20240309_172336",
+      "driver_id": "ALEALB01",
+      "driver_number": 23,
+      "message_timestamp_utc": "2024-03-09T17:23:53.602000+00:00",
+      "lap_number": 11,
+      "lap_assignment_confidence": "high",
+      "transcription": "What is he doing?",
+      "transcription_chars": 17,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": 12.4,
+        "category": "Other",
+        "flag": null,
+        "scope": null,
+        "sector": null,
+        "message": "INCIDENT INVOLVING CAR 4 (NOR) NOTED - INCORRECT STARTING LOCATION"
+      },
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -5019,
+        "y": 15679
+      },
+      "context": {
+        "lap_number": 11,
+        "date_start": "2024-03-09T17:23:01.096000+00:00",
+        "lap_duration": 96.232,
+        "sector_durations": [
+          36.04,
+          30.082,
+          30.11
+        ],
+        "i1_speed": 287,
+        "i2_speed": 320,
+        "st_speed": 328,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 3,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 4,
+        "track_temp": 31.5,
+        "air_temp": 25.4,
+        "rainfall": false,
+        "humidity": 62.0,
+        "position": 15,
+        "gap_ahead": 0.518,
+        "gap_to_leader": 9.389,
+        "under_pressure": true,
+        "samples": 372,
+        "drs_open_fraction": 0.172,
+        "drs_eligible": true,
+        "brake_variance": 39.715,
+        "throttle_variance": 41.3029,
+        "brake_applications": 8,
+        "throttle_reversals": 31,
+        "throttle_mean": 67.8306,
+        "speed_max": 332,
+        "speed_mean": 229.586,
+        "lap_delta": 0.395,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Saudi_Arabian_Grand_Prix_ALEALB01_23_20240309_172545",
+      "driver_id": "ALEALB01",
+      "driver_number": 23,
+      "message_timestamp_utc": "2024-03-09T17:26:09.010000+00:00",
+      "lap_number": 12,
+      "lap_assignment_confidence": "high",
+      "transcription": "Oh, you didn't give me enough space, so I would say you could just be curious about it. Yeah, so he got squeezed into the wall.",
+      "transcription_chars": 127,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": -4.0,
+        "category": "Other",
+        "flag": null,
+        "scope": null,
+        "sector": null,
+        "message": "TURN 4 INCIDENT INVOLVING CARS 20 (MAG) AND 23 (ALB) NOTED - CAUSING A COLLISION"
+      },
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -530,
+        "y": -2584
+      },
+      "context": {
+        "lap_number": 12,
+        "date_start": "2024-03-09T17:24:37.335000+00:00",
+        "lap_duration": 95.441,
+        "sector_durations": [
+          35.514,
+          29.964,
+          29.963
+        ],
+        "i1_speed": 286,
+        "i2_speed": 314,
+        "st_speed": 326,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 4,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 1,
+        "track_temp": 31.7,
+        "air_temp": 25.5,
+        "rainfall": false,
+        "humidity": 62.0,
+        "position": 15,
+        "gap_ahead": 0.781,
+        "gap_to_leader": 11.947,
+        "under_pressure": true,
+        "samples": 361,
+        "drs_open_fraction": 0.1994,
+        "drs_eligible": true,
+        "brake_variance": 39.1004,
+        "throttle_variance": 42.6459,
+        "brake_applications": 8,
+        "throttle_reversals": 27,
+        "throttle_mean": 65.9695,
+        "speed_max": 332,
+        "speed_mean": 229.8061,
+        "lap_delta": 0.0,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Saudi_Arabian_Grand_Prix_ALEALB01_23_20240309_175521",
+      "driver_id": "ALEALB01",
+      "driver_number": 23,
+      "message_timestamp_utc": "2024-03-09T17:55:04.673000+00:00",
+      "lap_number": 31,
+      "lap_assignment_confidence": "high",
+      "transcription": "So, Chief.",
+      "transcription_chars": 10,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -3226,
+        "y": 4750
+      },
+      "context": {
+        "lap_number": 31,
+        "date_start": "2024-03-09T17:54:57.185000+00:00",
+        "lap_duration": 95.84,
+        "sector_durations": [
+          36.024,
+          29.855,
+          29.961
+        ],
+        "i1_speed": null,
+        "i2_speed": 314,
+        "st_speed": 332,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 23,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 1,
+        "track_temp": 31.1,
+        "air_temp": 25.5,
+        "rainfall": false,
+        "humidity": 63.0,
+        "position": 14,
+        "gap_ahead": 0.428,
+        "gap_to_leader": 64.699,
+        "under_pressure": true,
+        "samples": 365,
+        "drs_open_fraction": 0.2027,
+        "drs_eligible": true,
+        "brake_variance": 38.4871,
+        "throttle_variance": 41.6412,
+        "brake_applications": 9,
+        "throttle_reversals": 27,
+        "throttle_mean": 66.9507,
+        "speed_max": 335,
+        "speed_mean": 229.2301,
+        "lap_delta": 0.153,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Saudi_Arabian_Grand_Prix_ALEALB01_23_20240309_183213",
+      "driver_id": "ALEALB01",
+      "driver_number": 23,
+      "message_timestamp_utc": "2024-03-09T18:29:26.558000+00:00",
+      "lap_number": 50,
+      "lap_assignment_confidence": "high",
+      "transcription": "I mean, 'cause the pace was so low, yeah, but um.",
+      "transcription_chars": 49,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -1037,
+        "y": -541
+      },
+      "context": {
+        "lap_number": 50,
+        "date_start": "2024-03-09T18:24:38.827000+00:00",
+        "lap_duration": 92.307,
+        "sector_durations": [
+          33.975,
+          28.993,
+          29.339
+        ],
+        "i1_speed": 291,
+        "i2_speed": 309,
+        "st_speed": 317,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 42,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 3,
+        "track_temp": 30.0,
+        "air_temp": 25.3,
+        "rainfall": false,
+        "humidity": 66.0,
+        "position": 11,
+        "gap_ahead": 4.913,
+        "gap_to_leader": 87.82,
+        "under_pressure": false,
+        "samples": 1102,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 32.1492,
+        "throttle_variance": 37.8251,
+        "brake_applications": 15,
+        "throttle_reversals": 54,
+        "throttle_mean": 35.8848,
+        "speed_max": 317,
+        "speed_mean": 152.7414,
+        "lap_delta": null,
+        "excluded_reason": "non_green"
+      }
+    },
+    {
+      "clip_id": "2024_Saudi_Arabian_Grand_Prix_ALEALB01_23_20240309_183255",
+      "driver_id": "ALEALB01",
+      "driver_number": 23,
+      "message_timestamp_utc": "2024-03-09T18:29:26.558000+00:00",
+      "lap_number": 50,
+      "lap_assignment_confidence": "high",
+      "transcription": "Tough day, Alex. There was a point available today, but still a lot of learning that we can take, and we need to find you some more pace in the car.",
+      "transcription_chars": 148,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -1037,
+        "y": -541
+      },
+      "context": {
+        "lap_number": 50,
+        "date_start": "2024-03-09T18:24:38.827000+00:00",
+        "lap_duration": 92.307,
+        "sector_durations": [
+          33.975,
+          28.993,
+          29.339
+        ],
+        "i1_speed": 291,
+        "i2_speed": 309,
+        "st_speed": 317,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 42,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 3,
+        "track_temp": 30.0,
+        "air_temp": 25.3,
+        "rainfall": false,
+        "humidity": 66.0,
+        "position": 11,
+        "gap_ahead": 4.913,
+        "gap_to_leader": 87.82,
+        "under_pressure": false,
+        "samples": 1102,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 32.1492,
+        "throttle_variance": 37.8251,
+        "brake_applications": 15,
+        "throttle_reversals": 54,
+        "throttle_mean": 35.8848,
+        "speed_max": 317,
+        "speed_mean": 152.7414,
+        "lap_delta": null,
+        "excluded_reason": "non_green"
+      }
+    },
+    {
+      "clip_id": "2024_Saudi_Arabian_Grand_Prix_ALEALB01_23_20240309_183305",
+      "driver_id": "ALEALB01",
+      "driver_number": 23,
+      "message_timestamp_utc": "2024-03-09T18:29:26.558000+00:00",
+      "lap_number": 50,
+      "lap_assignment_confidence": "high",
+      "transcription": "We should have done a bit more than that. I feel like, to be honest, smart with Hax, what they did, but that was a pain for A for them.",
+      "transcription_chars": 135,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -1037,
+        "y": -541
+      },
+      "context": {
+        "lap_number": 50,
+        "date_start": "2024-03-09T18:24:38.827000+00:00",
+        "lap_duration": 92.307,
+        "sector_durations": [
+          33.975,
+          28.993,
+          29.339
+        ],
+        "i1_speed": 291,
+        "i2_speed": 309,
+        "st_speed": 317,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 42,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 3,
+        "track_temp": 30.0,
+        "air_temp": 25.3,
+        "rainfall": false,
+        "humidity": 66.0,
+        "position": 11,
+        "gap_ahead": 4.913,
+        "gap_to_leader": 87.82,
+        "under_pressure": false,
+        "samples": 1102,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 32.1492,
+        "throttle_variance": 37.8251,
+        "brake_applications": 15,
+        "throttle_reversals": 54,
+        "throttle_mean": 35.8848,
+        "speed_max": 317,
+        "speed_mean": 152.7414,
+        "lap_delta": null,
+        "excluded_reason": "non_green"
+      }
+    }
+  ]
+}

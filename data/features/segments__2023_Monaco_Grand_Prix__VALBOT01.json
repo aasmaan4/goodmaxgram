@@ -1,0 +1,351 @@
+{
+  "race_id": "2023_Monaco_Grand_Prix",
+  "driver_id": "VALBOT01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 1142.2,
+    "driver": 2695.2
+  },
+  "decision_boundary_hz": 1918.7,
+  "separation_ratio": 4.967,
+  "segments_pooled": 15,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_VALBOT01_77_20230528_141921",
+      "lap_number": 13,
+      "transcription": "The Williams in front of me is having some rear left craning.",
+      "segments": [
+        {
+          "start": 2.019,
+          "end": 2.619,
+          "hnr": 6.035,
+          "centroid": 1152.2,
+          "channel": "engineer",
+          "duration_s": 0.6
+        },
+        {
+          "start": 3.352,
+          "end": 3.925,
+          "hnr": 4.325,
+          "centroid": 2261.5,
+          "channel": "driver",
+          "duration_s": 0.573
+        },
+        {
+          "start": 4.845,
+          "end": 5.232,
+          "hnr": 8.89,
+          "centroid": 978.6,
+          "channel": "engineer",
+          "duration_s": 0.387
+        }
+      ],
+      "driver_speech_s": 0.573,
+      "engineer_speech_s": 0.987,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 0.987,
+        "voiced_s": 0.893,
+        "f0_mean": 130.8171,
+        "f0_std": 16.5305,
+        "f0_range": 53.2653,
+        "voiced_fraction": 0.88,
+        "rms_mean": 0.1627,
+        "intensity_mean": 77.0644,
+        "intensity_std": 4.7564,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2828,
+        "shimmer": 9.1371,
+        "hnr": 6.9215,
+        "word_count": 8,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6928,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_VALBOT01_77_20230528_143248",
+      "lap_number": 23,
+      "transcription": "How are your ties? All good.",
+      "segments": [
+        {
+          "start": 3.803,
+          "end": 4.496,
+          "hnr": 2.093,
+          "centroid": 1264.9,
+          "channel": "engineer",
+          "duration_s": 0.693
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.693,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_VALBOT01_77_20230528_144356",
+      "lap_number": 31,
+      "transcription": "Okay, Valtry, we really need to get De Vries if we can. Try to use the blue flag to your advantage.",
+      "segments": [
+        {
+          "start": 1.245,
+          "end": 1.739,
+          "hnr": 4.645,
+          "centroid": 950.4,
+          "channel": "engineer",
+          "duration_s": 0.494
+        },
+        {
+          "start": 3.845,
+          "end": 4.859,
+          "hnr": 3.824,
+          "centroid": 1154.1,
+          "channel": "engineer",
+          "duration_s": 1.014
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.508,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.508,
+        "voiced_s": 1.347,
+        "f0_mean": 127.1657,
+        "f0_std": 79.976,
+        "f0_range": 284.0491,
+        "voiced_fraction": 0.4188,
+        "rms_mean": 0.0889,
+        "intensity_mean": 68.7259,
+        "intensity_std": 6.7923,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.6548,
+        "shimmer": 20.6259,
+        "hnr": 3.9777,
+        "word_count": 21,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5827,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_VALBOT01_77_20230528_144921",
+      "lap_number": 36,
+      "transcription": "This is getting frustrating. It's so slow.",
+      "segments": [
+        {
+          "start": 1.232,
+          "end": 2.885,
+          "hnr": 3.574,
+          "centroid": 2455.8,
+          "channel": "driver",
+          "duration_s": 1.653
+        }
+      ],
+      "driver_speech_s": 1.653,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.653,
+        "voiced_s": 1.547,
+        "f0_mean": 125.864,
+        "f0_std": 14.3192,
+        "f0_range": 37.1702,
+        "voiced_fraction": 0.3333,
+        "rms_mean": 0.0963,
+        "intensity_mean": 69.6838,
+        "intensity_std": 6.5074,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3324,
+        "shimmer": 13.1679,
+        "hnr": 3.6832,
+        "word_count": 7,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_VALBOT01_77_20230528_150047",
+      "lap_number": 44,
+      "transcription": "Quite consistent, but I can't keep up with the freeze anymore. Copy, copy. This is the place, so. Copy, understood.",
+      "segments": [
+        {
+          "start": 1.52,
+          "end": 1.893,
+          "hnr": 1.48,
+          "centroid": 3425.9,
+          "channel": "driver",
+          "duration_s": 0.373
+        },
+        {
+          "start": 3.533,
+          "end": 4.107,
+          "hnr": 3.801,
+          "centroid": 1502.8,
+          "channel": "engineer",
+          "duration_s": 0.574
+        },
+        {
+          "start": 5.987,
+          "end": 7.173,
+          "hnr": 2.046,
+          "centroid": 2589.8,
+          "channel": "driver",
+          "duration_s": 1.186
+        }
+      ],
+      "driver_speech_s": 1.559,
+      "engineer_speech_s": 0.574,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.559,
+        "voiced_s": 1.453,
+        "f0_mean": 133.574,
+        "f0_std": 15.7258,
+        "f0_range": 27.8121,
+        "voiced_fraction": 0.157,
+        "rms_mean": 0.0758,
+        "intensity_mean": 68.1722,
+        "intensity_std": 6.043,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.255,
+        "shimmer": 13.6931,
+        "hnr": 1.4522,
+        "word_count": 15,
+        "insufficient_speech": true,
+        "low_snr": true,
+        "pause_ratio_timeline": 0.7242,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_VALBOT01_77_20230528_150337",
+      "lap_number": 46,
+      "transcription": "Thank you.",
+      "segments": [
+        {
+          "start": 0.055,
+          "end": 1.135,
+          "hnr": null,
+          "centroid": null,
+          "channel": "unknown",
+          "duration_s": 1.08
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_VALBOT01_77_20230528_150344",
+      "lap_number": 47,
+      "transcription": "Okay, Baldry, we're now looking at Plan B. Confirm you're happy with that. Plan B.",
+      "segments": [
+        {
+          "start": 0.507,
+          "end": 0.933,
+          "hnr": 3.179,
+          "centroid": 973.0,
+          "channel": "engineer",
+          "duration_s": 0.426
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.426,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_VALBOT01_77_20230528_150738",
+      "lap_number": 49,
+      "transcription": "Oil button, oil button.",
+      "segments": [],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_VALBOT01_77_20230528_150813",
+      "lap_number": 50,
+      "transcription": "Suggest special two for turn six through eight.",
+      "segments": [
+        {
+          "start": 1.08,
+          "end": 1.573,
+          "hnr": 3.477,
+          "centroid": 2743.1,
+          "channel": "driver",
+          "duration_s": 0.493
+        },
+        {
+          "start": 1.827,
+          "end": 2.547,
+          "hnr": 2.97,
+          "centroid": 1395.9,
+          "channel": "engineer",
+          "duration_s": 0.72
+        },
+        {
+          "start": 3.453,
+          "end": 3.867,
+          "hnr": 6.93,
+          "centroid": 895.6,
+          "channel": "engineer",
+          "duration_s": 0.414
+        }
+      ],
+      "driver_speech_s": 0.493,
+      "engineer_speech_s": 1.134,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.134,
+        "voiced_s": 1.04,
+        "f0_mean": 140.8814,
+        "f0_std": 92.3071,
+        "f0_range": 270.8756,
+        "voiced_fraction": 0.4023,
+        "rms_mean": 0.1034,
+        "intensity_mean": 71.1177,
+        "intensity_std": 5.8254,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 4.3564,
+        "shimmer": 21.1995,
+        "hnr": 4.2756,
+        "word_count": 6,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4441,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    }
+  ]
+}

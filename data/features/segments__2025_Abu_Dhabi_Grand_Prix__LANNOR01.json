@@ -1,0 +1,349 @@
+{
+  "race_id": "2025_Abu_Dhabi_Grand_Prix",
+  "driver_id": "LANNOR01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 853.5,
+    "driver": 2620.9
+  },
+  "decision_boundary_hz": 1737.2,
+  "separation_ratio": 4.775,
+  "segments_pooled": 27,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2025_Abu_Dhabi_Grand_Prix_LANNOR01_4_20251207_170931",
+      "lap_number": 5,
+      "transcription": "And Linda, we're happy with this as long as you're comfortable. This will be Plan A, target lap, Plan A, target lap.",
+      "segments": [
+        {
+          "start": 2.695,
+          "end": 4.321,
+          "hnr": 8.648,
+          "centroid": 590.1,
+          "channel": "engineer",
+          "duration_s": 1.626
+        },
+        {
+          "start": 4.641,
+          "end": 5.188,
+          "hnr": 7.119,
+          "centroid": 439.7,
+          "channel": "engineer",
+          "duration_s": 0.547
+        },
+        {
+          "start": 5.761,
+          "end": 8.108,
+          "hnr": 7.144,
+          "centroid": 583.7,
+          "channel": "engineer",
+          "duration_s": 2.347
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 4.52,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 4.52,
+        "voiced_s": 4.413,
+        "f0_mean": 125.4019,
+        "f0_std": 32.9585,
+        "f0_range": 57.5087,
+        "voiced_fraction": 0.7067,
+        "rms_mean": 0.3354,
+        "intensity_mean": 81.8166,
+        "intensity_std": 6.0177,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3769,
+        "shimmer": 11.0509,
+        "hnr": 7.1735,
+        "word_count": 22,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.165,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2025_Abu_Dhabi_Grand_Prix_LANNOR01_4_20251207_172651",
+      "lap_number": 16,
+      "transcription": "And keep building this gap in Leclerc, it gives us choices.",
+      "segments": [
+        {
+          "start": 3.081,
+          "end": 4.681,
+          "hnr": 4.284,
+          "centroid": 819.0,
+          "channel": "engineer",
+          "duration_s": 1.6
+        },
+        {
+          "start": 5.135,
+          "end": 5.921,
+          "hnr": 9.953,
+          "centroid": 518.9,
+          "channel": "engineer",
+          "duration_s": 0.786
+        },
+        {
+          "start": 6.241,
+          "end": 6.775,
+          "hnr": 6.923,
+          "centroid": 871.5,
+          "channel": "engineer",
+          "duration_s": 0.534
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.92,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.92,
+        "voiced_s": 2.733,
+        "f0_mean": 135.4297,
+        "f0_std": 15.5556,
+        "f0_range": 51.1328,
+        "voiced_fraction": 0.6087,
+        "rms_mean": 0.3405,
+        "intensity_mean": 80.4079,
+        "intensity_std": 7.9715,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.6589,
+        "shimmer": 9.1007,
+        "hnr": 6.2345,
+        "word_count": 11,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2095,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2025_Abu_Dhabi_Grand_Prix_LANNOR01_4_20251207_175455",
+      "lap_number": 35,
+      "transcription": "Orlando is doing a great job compared to Leclerc. He might pit soon and go on a two, in which case we cover him the next lap.",
+      "segments": [
+        {
+          "start": 2.8,
+          "end": 3.587,
+          "hnr": 10.414,
+          "centroid": 484.5,
+          "channel": "engineer",
+          "duration_s": 0.787
+        },
+        {
+          "start": 3.933,
+          "end": 5.32,
+          "hnr": 3.487,
+          "centroid": 880.8,
+          "channel": "engineer",
+          "duration_s": 1.387
+        },
+        {
+          "start": 5.8,
+          "end": 6.493,
+          "hnr": 5.616,
+          "centroid": 608.7,
+          "channel": "engineer",
+          "duration_s": 0.693
+        },
+        {
+          "start": 6.76,
+          "end": 7.827,
+          "hnr": 8.28,
+          "centroid": 1212.6,
+          "channel": "engineer",
+          "duration_s": 1.067
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.934,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.934,
+        "voiced_s": 3.84,
+        "f0_mean": 139.1067,
+        "f0_std": 19.5443,
+        "f0_range": 56.0893,
+        "voiced_fraction": 0.6527,
+        "rms_mean": 0.3496,
+        "intensity_mean": 81.3676,
+        "intensity_std": 6.7899,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0178,
+        "shimmer": 8.4597,
+        "hnr": 6.5826,
+        "word_count": 27,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2174,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2025_Abu_Dhabi_Grand_Prix_LANNOR01_4_20251207_181844",
+      "lap_number": 51,
+      "transcription": "So, Lando is doing a fantastic job here, mate. Everything's looking good. There's five racing laps, including this one, we think. What are your thoughts on soft or staying out on this hard? I mean, I think a soft would be better. It's just, you know, safety car gets delayed or something becomes an issue.",
+      "segments": [
+        {
+          "start": 2.296,
+          "end": 4.909,
+          "hnr": 7.342,
+          "centroid": 969.05,
+          "channel": "engineer",
+          "duration_s": 2.613
+        },
+        {
+          "start": 5.576,
+          "end": 7.856,
+          "hnr": 7.589,
+          "centroid": 955.4,
+          "channel": "engineer",
+          "duration_s": 2.28
+        },
+        {
+          "start": 8.696,
+          "end": 11.296,
+          "hnr": 6.967,
+          "centroid": 1068.3,
+          "channel": "engineer",
+          "duration_s": 2.6
+        },
+        {
+          "start": 11.816,
+          "end": 12.216,
+          "hnr": 6.95,
+          "centroid": 1338.3,
+          "channel": "engineer",
+          "duration_s": 0.4
+        },
+        {
+          "start": 13.816,
+          "end": 14.403,
+          "hnr": 5.546,
+          "centroid": 1461.4,
+          "channel": "engineer",
+          "duration_s": 0.587
+        },
+        {
+          "start": 15.723,
+          "end": 19.309,
+          "hnr": 2.225,
+          "centroid": 2658.78,
+          "channel": "driver",
+          "duration_s": 3.586
+        }
+      ],
+      "driver_speech_s": 3.586,
+      "engineer_speech_s": 8.48,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 3.586,
+        "voiced_s": 3.44,
+        "f0_mean": 140.9822,
+        "f0_std": 28.3033,
+        "f0_range": 95.5973,
+        "voiced_fraction": 0.3004,
+        "rms_mean": 0.0828,
+        "intensity_mean": 69.2032,
+        "intensity_std": 5.9807,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.5997,
+        "shimmer": 13.9276,
+        "hnr": 2.22,
+        "word_count": 16,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 8.48,
+        "voiced_s": 8.16,
+        "f0_mean": 134.4319,
+        "f0_std": 27.9785,
+        "f0_range": 72.715,
+        "voiced_fraction": 0.6281,
+        "rms_mean": 0.1802,
+        "intensity_mean": 75.8611,
+        "intensity_std": 7.1491,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.5139,
+        "shimmer": 9.6374,
+        "hnr": 6.9436,
+        "word_count": 39,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2996,
+        "word_count_estimated": true,
+        "segments_spliced": 5
+      }
+    },
+    {
+      "clip_id": "2025_Abu_Dhabi_Grand_Prix_LANNOR01_4_20251207_182444",
+      "lap_number": 55,
+      "transcription": "Is he struggling with Brady? For Oscar, it's more the rears.",
+      "segments": [
+        {
+          "start": 3.456,
+          "end": 4.096,
+          "hnr": 1.675,
+          "centroid": 2431.7,
+          "channel": "driver",
+          "duration_s": 0.64
+        },
+        {
+          "start": 5.363,
+          "end": 7.123,
+          "hnr": 7.309,
+          "centroid": 840.25,
+          "channel": "engineer",
+          "duration_s": 1.76
+        }
+      ],
+      "driver_speech_s": 0.64,
+      "engineer_speech_s": 1.76,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.76,
+        "voiced_s": 1.627,
+        "f0_mean": 128.4202,
+        "f0_std": 9.1334,
+        "f0_range": 31.2478,
+        "voiced_fraction": 0.5255,
+        "rms_mean": 0.3365,
+        "intensity_mean": 81.3559,
+        "intensity_std": 6.7649,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2795,
+        "shimmer": 8.6141,
+        "hnr": 7.8448,
+        "word_count": 8,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    }
+  ]
+}

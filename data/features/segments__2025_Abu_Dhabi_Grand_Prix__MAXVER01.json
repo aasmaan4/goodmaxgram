@@ -1,0 +1,460 @@
+{
+  "race_id": "2025_Abu_Dhabi_Grand_Prix",
+  "driver_id": "MAXVER01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 1186.9,
+    "driver": 2235.8
+  },
+  "decision_boundary_hz": 1711.4,
+  "separation_ratio": 2.453,
+  "segments_pooled": 40,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2025_Abu_Dhabi_Grand_Prix_MAXVER01_1_20251207_171228",
+      "lap_number": 7,
+      "transcription": "This is good for now, Max. We may wish to be going longer, so just keep on top.",
+      "segments": [
+        {
+          "start": 3.175,
+          "end": 4.081,
+          "hnr": 3.449,
+          "centroid": 1437.2,
+          "channel": "engineer",
+          "duration_s": 0.906
+        },
+        {
+          "start": 4.361,
+          "end": 6.881,
+          "hnr": 2.887,
+          "centroid": 1082.95,
+          "channel": "engineer",
+          "duration_s": 2.52
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.426,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.426,
+        "voiced_s": 3.307,
+        "f0_mean": 109.8564,
+        "f0_std": 10.4891,
+        "f0_range": 30.8607,
+        "voiced_fraction": 0.5424,
+        "rms_mean": 0.1607,
+        "intensity_mean": 75.7346,
+        "intensity_std": 5.4655,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.4648,
+        "shimmer": 13.3828,
+        "hnr": 3.5878,
+        "word_count": 18,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.0756,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2025_Abu_Dhabi_Grand_Prix_MAXVER01_1_20251207_175342",
+      "lap_number": 34,
+      "transcription": "Basically, we need our fastest to the N max. We don't want to give away too much race time to Castry, who will undoubtedly be relatively quick on his medium.",
+      "segments": [
+        {
+          "start": 2.765,
+          "end": 5.059,
+          "hnr": 2.308,
+          "centroid": 2370.4,
+          "channel": "driver",
+          "duration_s": 2.294
+        },
+        {
+          "start": 6.005,
+          "end": 7.339,
+          "hnr": 2.419,
+          "centroid": 1643.3,
+          "channel": "engineer",
+          "duration_s": 1.334
+        },
+        {
+          "start": 7.645,
+          "end": 8.085,
+          "hnr": 1.963,
+          "centroid": 1778.6,
+          "channel": "driver",
+          "duration_s": 0.44
+        },
+        {
+          "start": 8.712,
+          "end": 9.605,
+          "hnr": 3.481,
+          "centroid": 1477.9,
+          "channel": "engineer",
+          "duration_s": 0.893
+        },
+        {
+          "start": 10.459,
+          "end": 12.312,
+          "hnr": 2.819,
+          "centroid": 2188.8,
+          "channel": "driver",
+          "duration_s": 1.853
+        }
+      ],
+      "driver_speech_s": 4.587,
+      "engineer_speech_s": 2.227,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 4.587,
+        "voiced_s": 4.467,
+        "f0_mean": 110.2987,
+        "f0_std": 13.188,
+        "f0_range": 41.0633,
+        "voiced_fraction": 0.4215,
+        "rms_mean": 0.1585,
+        "intensity_mean": 74.4657,
+        "intensity_std": 6.7558,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.8095,
+        "shimmer": 13.5894,
+        "hnr": 2.4621,
+        "word_count": 20,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5195,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": {
+        "duration_s": 2.227,
+        "voiced_s": 2.133,
+        "f0_mean": 94.2435,
+        "f0_std": 9.515,
+        "f0_range": 33.1423,
+        "voiced_fraction": 0.52,
+        "rms_mean": 0.1523,
+        "intensity_mean": 75.642,
+        "intensity_std": 5.2998,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7398,
+        "shimmer": 17.31,
+        "hnr": 3.071,
+        "word_count": 10,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3814,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2025_Abu_Dhabi_Grand_Prix_MAXVER01_1_20251207_180801",
+      "lap_number": 44,
+      "transcription": "He's going to need to be 1.5 seconds quicker than you, Emily. I'll keep you posted.",
+      "segments": [
+        {
+          "start": 2.579,
+          "end": 3.659,
+          "hnr": 5.044,
+          "centroid": 1523.3,
+          "channel": "engineer",
+          "duration_s": 1.08
+        },
+        {
+          "start": 3.965,
+          "end": 5.312,
+          "hnr": 2.999,
+          "centroid": 1784.3,
+          "channel": "driver",
+          "duration_s": 1.347
+        },
+        {
+          "start": 5.685,
+          "end": 6.832,
+          "hnr": 1.255,
+          "centroid": 2316.9,
+          "channel": "driver",
+          "duration_s": 1.147
+        }
+      ],
+      "driver_speech_s": 2.494,
+      "engineer_speech_s": 1.08,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.494,
+        "voiced_s": 2.4,
+        "f0_mean": 100.753,
+        "f0_std": 12.7818,
+        "f0_range": 37.9354,
+        "voiced_fraction": 0.2908,
+        "rms_mean": 0.1576,
+        "intensity_mean": 74.8694,
+        "intensity_std": 6.2076,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8728,
+        "shimmer": 8.3481,
+        "hnr": 2.5024,
+        "word_count": 11,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1301,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 1.08,
+        "voiced_s": 0.987,
+        "f0_mean": 120.672,
+        "f0_std": 5.0038,
+        "f0_range": 16.1572,
+        "voiced_fraction": 0.6747,
+        "rms_mean": 0.1908,
+        "intensity_mean": 78.4,
+        "intensity_std": 4.146,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1048,
+        "shimmer": 14.5439,
+        "hnr": 4.8123,
+        "word_count": 5,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2025_Abu_Dhabi_Grand_Prix_MAXVER01_1_20251207_181313",
+      "lap_number": 48,
+      "transcription": "Fairly equal pace, Max, between them. Last lap was a couple of tenths quicker, but nothing drastic.",
+      "segments": [
+        {
+          "start": 2.725,
+          "end": 3.845,
+          "hnr": 4.311,
+          "centroid": 2630.1,
+          "channel": "driver",
+          "duration_s": 1.12
+        },
+        {
+          "start": 3.859,
+          "end": 4.632,
+          "hnr": 7.015,
+          "centroid": 1271.3,
+          "channel": "engineer",
+          "duration_s": 0.773
+        },
+        {
+          "start": 4.645,
+          "end": 5.379,
+          "hnr": -1.453,
+          "centroid": 3671.6,
+          "channel": "driver",
+          "duration_s": 0.734
+        },
+        {
+          "start": 5.472,
+          "end": 5.992,
+          "hnr": 6.135,
+          "centroid": 1525.7,
+          "channel": "engineer",
+          "duration_s": 0.52
+        },
+        {
+          "start": 6.232,
+          "end": 6.765,
+          "hnr": 1.984,
+          "centroid": 2166.9,
+          "channel": "driver",
+          "duration_s": 0.533
+        },
+        {
+          "start": 7.152,
+          "end": 7.805,
+          "hnr": 2.947,
+          "centroid": 1320.0,
+          "channel": "engineer",
+          "duration_s": 0.653
+        },
+        {
+          "start": 8.245,
+          "end": 8.645,
+          "hnr": 3.405,
+          "centroid": 2041.6,
+          "channel": "driver",
+          "duration_s": 0.4
+        },
+        {
+          "start": 8.659,
+          "end": 9.792,
+          "hnr": 1.955,
+          "centroid": 1392.8,
+          "channel": "engineer",
+          "duration_s": 1.133
+        },
+        {
+          "start": 10.525,
+          "end": 10.912,
+          "hnr": 0.938,
+          "centroid": 1893.7,
+          "channel": "driver",
+          "duration_s": 0.387
+        }
+      ],
+      "driver_speech_s": 3.174,
+      "engineer_speech_s": 3.079,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 3.174,
+        "voiced_s": 3.08,
+        "f0_mean": 161.7481,
+        "f0_std": 71.0844,
+        "f0_range": 176.7553,
+        "voiced_fraction": 0.312,
+        "rms_mean": 0.2113,
+        "intensity_mean": 78.4504,
+        "intensity_std": 4.9898,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.9184,
+        "shimmer": 10.2594,
+        "hnr": 2.0555,
+        "word_count": 9,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6123,
+        "word_count_estimated": true,
+        "segments_spliced": 5
+      },
+      "engineer_prosody": {
+        "duration_s": 3.079,
+        "voiced_s": 2.973,
+        "f0_mean": 137.3546,
+        "f0_std": 55.3472,
+        "f0_range": 150.966,
+        "voiced_fraction": 0.6337,
+        "rms_mean": 0.2059,
+        "intensity_mean": 77.9622,
+        "intensity_std": 5.4522,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.0121,
+        "shimmer": 10.4587,
+        "hnr": 4.2777,
+        "word_count": 8,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.481,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2025_Abu_Dhabi_Grand_Prix_MAXVER01_1_20251207_183223",
+      "lap_number": 58,
+      "transcription": "Max, you have given everything. You can be proud of it, mate. Hold your head up high. We showed up one final time in this pass. I'm glad Sky is wonderful back in that second half this season. We can be really, really proud of that. So don't be disappointed. I'm definitely not disappointed. I'm really proud of everyone. We never give up.",
+      "segments": [
+        {
+          "start": 2.613,
+          "end": 3.747,
+          "hnr": 4.167,
+          "centroid": 2132.75,
+          "channel": "driver",
+          "duration_s": 1.134
+        },
+        {
+          "start": 3.76,
+          "end": 20.347,
+          "hnr": 6.712,
+          "centroid": 1107.983,
+          "channel": "engineer",
+          "duration_s": 16.587
+        },
+        {
+          "start": 20.88,
+          "end": 21.573,
+          "hnr": 7.265,
+          "centroid": 899.3,
+          "channel": "engineer",
+          "duration_s": 0.693
+        },
+        {
+          "start": 21.947,
+          "end": 22.413,
+          "hnr": 6.324,
+          "centroid": 1822.9,
+          "channel": "driver",
+          "duration_s": 0.466
+        },
+        {
+          "start": 22.587,
+          "end": 25.213,
+          "hnr": 7.358,
+          "centroid": 968.967,
+          "channel": "engineer",
+          "duration_s": 2.626
+        }
+      ],
+      "driver_speech_s": 1.6,
+      "engineer_speech_s": 19.906,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.6,
+        "voiced_s": 1.507,
+        "f0_mean": 129.6923,
+        "f0_std": 20.3344,
+        "f0_range": 54.4563,
+        "voiced_fraction": 0.504,
+        "rms_mean": 0.2248,
+        "intensity_mean": 78.6461,
+        "intensity_std": 5.9373,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5742,
+        "shimmer": 12.0626,
+        "hnr": 5.4079,
+        "word_count": 5,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.9192,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 19.906,
+        "voiced_s": 18.92,
+        "f0_mean": 159.4527,
+        "f0_std": 40.1404,
+        "f0_range": 124.2351,
+        "voiced_fraction": 0.511,
+        "rms_mean": 0.2094,
+        "intensity_mean": 75.796,
+        "intensity_std": 7.9671,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.5339,
+        "shimmer": 11.6736,
+        "hnr": 6.4746,
+        "word_count": 58,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.0721,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    }
+  ]
+}

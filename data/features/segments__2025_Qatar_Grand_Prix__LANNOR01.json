@@ -1,0 +1,600 @@
+{
+  "race_id": "2025_Qatar_Grand_Prix",
+  "driver_id": "LANNOR01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 877.2,
+    "driver": 2310.3
+  },
+  "decision_boundary_hz": 1593.7,
+  "separation_ratio": 4.019,
+  "segments_pooled": 44,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2025_Qatar_Grand_Prix_LANNOR01_4_20251130_191703",
+      "lap_number": 9,
+      "transcription": "We should have just followed him in now. If you knew the car ahead was staying out, they have lost all their flexibility for the remainder of the race.",
+      "segments": [
+        {
+          "start": 2.896,
+          "end": 3.523,
+          "hnr": 4.425,
+          "centroid": 2139.8,
+          "channel": "driver",
+          "duration_s": 0.627
+        },
+        {
+          "start": 3.536,
+          "end": 4.136,
+          "hnr": 13.085,
+          "centroid": 1026.1,
+          "channel": "engineer",
+          "duration_s": 0.6
+        },
+        {
+          "start": 4.176,
+          "end": 5.069,
+          "hnr": 3.682,
+          "centroid": 2091.4,
+          "channel": "driver",
+          "duration_s": 0.893
+        },
+        {
+          "start": 6.483,
+          "end": 7.056,
+          "hnr": 6.196,
+          "centroid": 1552.6,
+          "channel": "engineer",
+          "duration_s": 0.573
+        },
+        {
+          "start": 8.083,
+          "end": 11.376,
+          "hnr": 8.9,
+          "centroid": 836.733,
+          "channel": "engineer",
+          "duration_s": 3.293
+        }
+      ],
+      "driver_speech_s": 1.52,
+      "engineer_speech_s": 4.466,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.52,
+        "voiced_s": 1.427,
+        "f0_mean": 132.9633,
+        "f0_std": 10.5858,
+        "f0_range": 34.8972,
+        "voiced_fraction": 0.5593,
+        "rms_mean": 0.1563,
+        "intensity_mean": 75.7607,
+        "intensity_std": 5.0701,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.1972,
+        "shimmer": 11.0379,
+        "hnr": 3.605,
+        "word_count": 7,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3005,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 4.466,
+        "voiced_s": 4.173,
+        "f0_mean": 135.9619,
+        "f0_std": 17.0424,
+        "f0_range": 50.38,
+        "voiced_fraction": 0.7373,
+        "rms_mean": 0.2464,
+        "intensity_mean": 77.6949,
+        "intensity_std": 7.6238,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6231,
+        "shimmer": 8.8539,
+        "hnr": 8.3408,
+        "word_count": 22,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4304,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2025_Qatar_Grand_Prix_LANNOR01_4_20251130_191954",
+      "lap_number": 10,
+      "transcription": "So, Lando, the goal here now is really good pace to lap 25. Basically, everyone else will be stopping on lap 32. We know that now.",
+      "segments": [
+        {
+          "start": 2.549,
+          "end": 10.429,
+          "hnr": 6.671,
+          "centroid": 689.443,
+          "channel": "engineer",
+          "duration_s": 7.88
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 7.88,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 7.88,
+        "voiced_s": 7.387,
+        "f0_mean": 127.1097,
+        "f0_std": 12.0666,
+        "f0_range": 38.2842,
+        "voiced_fraction": 0.6571,
+        "rms_mean": 0.3164,
+        "intensity_mean": 80.1579,
+        "intensity_std": 8.343,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1392,
+        "shimmer": 10.0654,
+        "hnr": 7.5723,
+        "word_count": 26,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2025_Qatar_Grand_Prix_LANNOR01_4_20251130_192026",
+      "lap_number": 10,
+      "transcription": "Reminder, get close.",
+      "segments": [
+        {
+          "start": 2.936,
+          "end": 3.616,
+          "hnr": 9.861,
+          "centroid": 500.3,
+          "channel": "engineer",
+          "duration_s": 0.68
+        },
+        {
+          "start": 4.149,
+          "end": 4.629,
+          "hnr": 4.253,
+          "centroid": 1489.8,
+          "channel": "engineer",
+          "duration_s": 0.48
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.16,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.16,
+        "voiced_s": 1.053,
+        "f0_mean": 131.4923,
+        "f0_std": 27.9765,
+        "f0_range": 36.0915,
+        "voiced_fraction": 0.6517,
+        "rms_mean": 0.337,
+        "intensity_mean": 81.6442,
+        "intensity_std": 6.4565,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9448,
+        "shimmer": 7.632,
+        "hnr": 7.5392,
+        "word_count": 3,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3148,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2025_Qatar_Grand_Prix_LANNOR01_4_20251130_193851",
+      "lap_number": 23,
+      "transcription": "And Lando, for the next tyre, we come down one. Happy? Yeah, I think so. I feel struggling.",
+      "segments": [
+        {
+          "start": 3.883,
+          "end": 6.029,
+          "hnr": 9.707,
+          "centroid": 947.65,
+          "channel": "engineer",
+          "duration_s": 2.146
+        },
+        {
+          "start": 6.483,
+          "end": 7.776,
+          "hnr": 8.483,
+          "centroid": 715.8,
+          "channel": "engineer",
+          "duration_s": 1.293
+        },
+        {
+          "start": 8.229,
+          "end": 10.109,
+          "hnr": 2.346,
+          "centroid": 2206.7,
+          "channel": "driver",
+          "duration_s": 1.88
+        }
+      ],
+      "driver_speech_s": 1.88,
+      "engineer_speech_s": 3.439,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.88,
+        "voiced_s": 1.773,
+        "f0_mean": 152.091,
+        "f0_std": 24.8854,
+        "f0_range": 83.4598,
+        "voiced_fraction": 0.4286,
+        "rms_mean": 0.2051,
+        "intensity_mean": 77.5147,
+        "intensity_std": 5.8781,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.7797,
+        "shimmer": 9.2817,
+        "hnr": 2.3526,
+        "word_count": 6,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 3.439,
+        "voiced_s": 3.093,
+        "f0_mean": 144.5031,
+        "f0_std": 22.6959,
+        "f0_range": 50.2914,
+        "voiced_fraction": 0.7243,
+        "rms_mean": 0.3515,
+        "intensity_mean": 80.7088,
+        "intensity_std": 8.4699,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.2623,
+        "shimmer": 7.4192,
+        "hnr": 8.8837,
+        "word_count": 12,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1166,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2025_Qatar_Grand_Prix_LANNOR01_4_20251130_194358",
+      "lap_number": 27,
+      "transcription": "Ideally, this is outlap two, stint two. We want to do 25 laps on this tyre.",
+      "segments": [
+        {
+          "start": 2.949,
+          "end": 4.083,
+          "hnr": 6.138,
+          "centroid": 965.6,
+          "channel": "engineer",
+          "duration_s": 1.134
+        },
+        {
+          "start": 4.336,
+          "end": 4.749,
+          "hnr": 7.267,
+          "centroid": 2257.3,
+          "channel": "driver",
+          "duration_s": 0.413
+        },
+        {
+          "start": 5.029,
+          "end": 7.016,
+          "hnr": 8.343,
+          "centroid": 968.1,
+          "channel": "engineer",
+          "duration_s": 1.987
+        }
+      ],
+      "driver_speech_s": 0.413,
+      "engineer_speech_s": 3.121,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.121,
+        "voiced_s": 3.027,
+        "f0_mean": 136.496,
+        "f0_std": 11.2961,
+        "f0_range": 29.581,
+        "voiced_fraction": 0.7195,
+        "rms_mean": 0.352,
+        "intensity_mean": 82.8413,
+        "intensity_std": 5.2027,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.325,
+        "shimmer": 11.5445,
+        "hnr": 7.6876,
+        "word_count": 14,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2326,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2025_Qatar_Grand_Prix_LANNOR01_4_20251130_195507",
+      "lap_number": 34,
+      "transcription": "This is a bit of a race where we need to be quicker than Max.",
+      "segments": [
+        {
+          "start": 4.027,
+          "end": 5.587,
+          "hnr": 6.612,
+          "centroid": 731.4,
+          "channel": "engineer",
+          "duration_s": 1.56
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.56,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.56,
+        "voiced_s": 1.467,
+        "f0_mean": 136.3895,
+        "f0_std": 11.7125,
+        "f0_range": 38.8981,
+        "voiced_fraction": 0.7107,
+        "rms_mean": 0.371,
+        "intensity_mean": 83.1014,
+        "intensity_std": 5.5067,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.9705,
+        "shimmer": 9.6009,
+        "hnr": 6.4945,
+        "word_count": 15,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2025_Qatar_Grand_Prix_LANNOR01_4_20251130_195652",
+      "lap_number": 36,
+      "transcription": "I've had a reminder on turn 7 throttle shape. You've gone back to what you were doing before. I'm trying. I just. I need my help then, because I can't do it.",
+      "segments": [
+        {
+          "start": 2.843,
+          "end": 4.029,
+          "hnr": 7.999,
+          "centroid": 661.55,
+          "channel": "engineer",
+          "duration_s": 1.186
+        },
+        {
+          "start": 5.016,
+          "end": 5.403,
+          "hnr": 6.329,
+          "centroid": 1197.2,
+          "channel": "engineer",
+          "duration_s": 0.387
+        },
+        {
+          "start": 6.283,
+          "end": 8.003,
+          "hnr": 6.497,
+          "centroid": 947.9,
+          "channel": "engineer",
+          "duration_s": 1.72
+        },
+        {
+          "start": 8.176,
+          "end": 9.963,
+          "hnr": 1.354,
+          "centroid": 1915.5,
+          "channel": "driver",
+          "duration_s": 1.787
+        },
+        {
+          "start": 10.909,
+          "end": 12.296,
+          "hnr": 2.542,
+          "centroid": 2619.35,
+          "channel": "driver",
+          "duration_s": 1.387
+        }
+      ],
+      "driver_speech_s": 3.174,
+      "engineer_speech_s": 3.293,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 3.174,
+        "voiced_s": 3.067,
+        "f0_mean": 151.2789,
+        "f0_std": 32.5892,
+        "f0_range": 127.2157,
+        "voiced_fraction": 0.152,
+        "rms_mean": 0.0871,
+        "intensity_mean": 69.1085,
+        "intensity_std": 5.9856,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.1588,
+        "shimmer": 14.5284,
+        "hnr": 1.3143,
+        "word_count": 16,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": 0.2296,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 3.293,
+        "voiced_s": 3.16,
+        "f0_mean": 157.6939,
+        "f0_std": 40.729,
+        "f0_range": 142.8682,
+        "voiced_fraction": 0.6615,
+        "rms_mean": 0.1843,
+        "intensity_mean": 76.1417,
+        "intensity_std": 6.679,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5255,
+        "shimmer": 11.8339,
+        "hnr": 7.1296,
+        "word_count": 16,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3618,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2025_Qatar_Grand_Prix_LANNOR01_4_20251130_195854",
+      "lap_number": 37,
+      "transcription": "Checked the car, couldn't be pretty damaged. I ran off.",
+      "segments": [
+        {
+          "start": 3.376,
+          "end": 3.869,
+          "hnr": -0.999,
+          "centroid": 2867.2,
+          "channel": "driver",
+          "duration_s": 0.493
+        },
+        {
+          "start": 3.896,
+          "end": 4.416,
+          "hnr": 5.44,
+          "centroid": 1027.4,
+          "channel": "engineer",
+          "duration_s": 0.52
+        },
+        {
+          "start": 4.709,
+          "end": 5.789,
+          "hnr": 0.665,
+          "centroid": 2179.9,
+          "channel": "driver",
+          "duration_s": 1.08
+        },
+        {
+          "start": 6.069,
+          "end": 6.589,
+          "hnr": 4.232,
+          "centroid": 1177.9,
+          "channel": "engineer",
+          "duration_s": 0.52
+        }
+      ],
+      "driver_speech_s": 1.573,
+      "engineer_speech_s": 1.04,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.573,
+        "voiced_s": 1.467,
+        "f0_mean": 173.9355,
+        "f0_std": 27.0322,
+        "f0_range": 92.0371,
+        "voiced_fraction": 0.2049,
+        "rms_mean": 0.1457,
+        "intensity_mean": 73.0242,
+        "intensity_std": 6.4743,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.1563,
+        "shimmer": 12.3673,
+        "hnr": 0.0929,
+        "word_count": 6,
+        "insufficient_speech": true,
+        "low_snr": true,
+        "pause_ratio_timeline": 0.3481,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 1.04,
+        "voiced_s": 0.947,
+        "f0_mean": 162.6236,
+        "f0_std": 25.0929,
+        "f0_range": 64.558,
+        "voiced_fraction": 0.55,
+        "rms_mean": 0.2148,
+        "intensity_mean": 76.3613,
+        "intensity_std": 7.9237,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.041,
+        "shimmer": 7.6114,
+        "hnr": 5.3279,
+        "word_count": 4,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6138,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2025_Qatar_Grand_Prix_LANNOR01_4_20251130_195950",
+      "lap_number": 38,
+      "transcription": "So, Lando, we're seeing very hot carcass temperatures, 130 in the high speed. So, we need to give up a little bit in high speed to help in the low speed.",
+      "segments": [
+        {
+          "start": 3.351,
+          "end": 9.951,
+          "hnr": 8.165,
+          "centroid": 893.286,
+          "channel": "engineer",
+          "duration_s": 6.6
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 6.6,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 6.6,
+        "voiced_s": 6.333,
+        "f0_mean": 139.5207,
+        "f0_std": 19.4855,
+        "f0_range": 54.3716,
+        "voiced_fraction": 0.739,
+        "rms_mean": 0.3567,
+        "intensity_mean": 81.8488,
+        "intensity_std": 7.2493,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3159,
+        "shimmer": 9.4793,
+        "hnr": 8.0901,
+        "word_count": 31,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    }
+  ]
+}

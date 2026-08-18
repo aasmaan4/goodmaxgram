@@ -35,6 +35,11 @@ import subprocess
 import sys
 
 REPO = pathlib.Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from importlib import import_module  # noqa: E402
+
+_features = import_module("07_extract_features")
+
 CLIPS_DIR = REPO / "data" / "clips"
 FIXTURES_DIR = REPO / "data" / "fixtures"
 OUT_DIR = REPO / "frontend" / "public" / "audio"
@@ -59,21 +64,46 @@ def scored_clip_ids() -> list[str]:
     )
 
 
+def transcode(source: pathlib.Path, target: pathlib.Path) -> None:
+    """mp3 -> mono 16 kHz mp3, with libsndfile doing the work instead of ffmpeg.
+
+    Resampling reuses `07_extract_features.load_16k_mono` rather than a second
+    implementation: that function already defines what 16 kHz mono means for this project
+    (polyphase resample, peak-normalised), and the audio a listener hears should be the
+    audio the model was given.
+    """
+    import numpy as np
+    import soundfile as sf
+
+    audio, sr = _features.load_16k_mono(source)
+    # load_16k_mono peak-normalises to 1.0; back off slightly so the mp3 encoder has
+    # headroom and does not clip on the loudest frames.
+    sf.write(target, (audio * 0.89).astype(np.float32), sr,
+             format="MP3", subtype="MPEG_LAYER_III")
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--force", action="store_true", help="rebuild even if the file exists")
     args = ap.parse_args()
 
-    if not shutil.which("ffmpeg"):
-        raise SystemExit("ffmpeg not found on PATH — install it, or skip: the app degrades "
-                         "to peaks-only and says so.")
+    # ffmpeg when it is there, libsndfile when it is not.
+    #
+    # This used to hard-exit without ffmpeg, and the app then showed a waveform with no way
+    # to play it — "there is a peak but no recording", which is the one thing a panel built
+    # around listening must not do. soundfile already ships with the pipeline (it is how
+    # every clip is read in the first place) and writes MPEG Layer III, so the fallback
+    # needs no new dependency and produces the same mono 16 kHz mp3 the client asks for.
+    use_ffmpeg = bool(shutil.which("ffmpeg"))
+    if not use_ffmpeg:
+        print("ffmpeg not on PATH — transcoding with libsndfile instead.")
 
     clip_ids = scored_clip_ids()
     if not clip_ids:
         raise SystemExit("no clip fixtures — run `make score` first")
 
     OUT_DIR.mkdir(parents=True, exist_ok=True)
-    built, skipped, missing = [], 0, []
+    built, skipped, missing, failed = [], 0, [], []
     total = 0
 
     for clip_id in clip_ids:
@@ -87,11 +117,19 @@ def main() -> None:
             total += target.stat().st_size
             built.append(clip_id)
             continue
-        subprocess.run(
-            ["ffmpeg", "-y", "-loglevel", "error", "-i", str(source),
-             "-ac", "1", "-ar", str(SAMPLE_RATE), "-b:a", BITRATE, str(target)],
-            check=True,
-        )
+        try:
+            if use_ffmpeg:
+                subprocess.run(
+                    ["ffmpeg", "-y", "-loglevel", "error", "-i", str(source),
+                     "-ac", "1", "-ar", str(SAMPLE_RATE), "-b:a", BITRATE, str(target)],
+                    check=True,
+                )
+            else:
+                transcode(source, target)
+        except Exception as exc:  # noqa: BLE001 — one bad clip must not stop the build
+            target.unlink(missing_ok=True)
+            failed.append((clip_id, str(exc)[:80]))
+            continue
         total += target.stat().st_size
         built.append(clip_id)
 
@@ -112,12 +150,19 @@ def main() -> None:
         + "\n"
     )
 
-    print(f"built {len(built) - skipped}, reused {skipped}  ({total / 1e3:.0f} KB total)")
+    print(f"built {len(built) - skipped}, reused {skipped}  ({total / 1e6:.1f} MB total)")
     print(f"-> {OUT_DIR.relative_to(REPO)}")
+    if failed:
+        print(f"\n{len(failed)} clip(s) failed to transcode:")
+        for clip_id, why in failed[:10]:
+            print(f"  {clip_id}: {why}")
     if missing:
-        print(f"\n{len(missing)} clip(s) had no local audio — run scripts/06_fetch_audio.py:")
-        for clip_id in missing:
-            print(f"  {clip_id}")
+        print(f"\n{len(missing)} clip(s) had no local audio — run scripts/06_fetch_audio.py "
+              f"for their weekend. The client falls back to peaks-only for these.")
+    # Missing source audio is a normal state now that the corpus spans hundreds of
+    # weekends — the index below already tells the client what exists, so this reports
+    # rather than fails. Only a total wipeout is worth a non-zero exit.
+    if not built:
         sys.exit(1)
 
 

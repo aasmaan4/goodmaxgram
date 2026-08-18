@@ -1,0 +1,576 @@
+{
+  "meta": {
+    "race_id": "2025_Bahrain_Grand_Prix",
+    "driver_id": "GEORUS01",
+    "driver_number": 63,
+    "session_key": 10014,
+    "meeting_key": 1257,
+    "gmt_offset": "03:00:00",
+    "location": "Sakhir",
+    "meeting_name": "Bahrain Grand Prix",
+    "driver_full_name": "George RUSSELL",
+    "driver_acronym": "RUS",
+    "team_name": "Mercedes",
+    "headshot_url": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/G/GEORUS01_George_Russell/georus01.png.transform/1col/image.png",
+    "source": "OpenF1 api.openf1.org/v1 (unofficial, not F1-affiliated)",
+    "track_outline": [
+      [
+        -5506,
+        -5208
+      ],
+      [
+        1952,
+        6522
+      ],
+      [
+        1981,
+        6557
+      ],
+      [
+        2002,
+        6575
+      ],
+      [
+        2027,
+        6591
+      ],
+      [
+        2066,
+        6607
+      ],
+      [
+        2118,
+        6613
+      ],
+      [
+        2152,
+        6610
+      ],
+      [
+        2193,
+        6600
+      ],
+      [
+        2243,
+        6581
+      ],
+      [
+        2286,
+        6558
+      ],
+      [
+        2340,
+        3349
+      ],
+      [
+        2349,
+        6516
+      ],
+      [
+        2363,
+        3458
+      ],
+      [
+        2377,
+        3524
+      ],
+      [
+        2386,
+        3563
+      ],
+      [
+        2402,
+        3639
+      ],
+      [
+        2411,
+        6462
+      ],
+      [
+        2416,
+        3702
+      ],
+      [
+        2441,
+        3818
+      ],
+      [
+        2459,
+        3903
+      ],
+      [
+        2481,
+        6388
+      ],
+      [
+        2485,
+        4025
+      ],
+      [
+        2500,
+        4093
+      ],
+      [
+        2508,
+        6354
+      ],
+      [
+        2516,
+        4158
+      ],
+      [
+        2523,
+        4188
+      ],
+      [
+        2536,
+        4242
+      ],
+      [
+        2541,
+        6310
+      ],
+      [
+        2553,
+        4313
+      ],
+      [
+        2567,
+        6271
+      ],
+      [
+        2579,
+        4428
+      ],
+      [
+        2580,
+        4431
+      ],
+      [
+        2581,
+        6248
+      ],
+      [
+        2603,
+        4534
+      ],
+      [
+        2608,
+        6198
+      ],
+      [
+        2617,
+        4600
+      ],
+      [
+        2628,
+        6155
+      ],
+      [
+        2632,
+        4675
+      ],
+      [
+        2636,
+        4691
+      ],
+      [
+        2650,
+        4761
+      ],
+      [
+        2653,
+        6098
+      ],
+      [
+        2665,
+        4839
+      ],
+      [
+        2669,
+        4860
+      ],
+      [
+        2684,
+        6016
+      ],
+      [
+        2697,
+        5020
+      ],
+      [
+        2697,
+        5021
+      ],
+      [
+        2701,
+        5962
+      ],
+      [
+        2714,
+        5129
+      ],
+      [
+        2724,
+        5204
+      ],
+      [
+        2726,
+        5219
+      ],
+      [
+        2732,
+        5840
+      ],
+      [
+        2734,
+        5294
+      ],
+      [
+        2739,
+        5332
+      ],
+      [
+        2744,
+        5769
+      ],
+      [
+        2753,
+        5667
+      ],
+      [
+        2754,
+        5522
+      ],
+      [
+        2755,
+        5569
+      ]
+    ]
+  },
+  "clips": [
+    {
+      "clip_id": "2025_Bahrain_Grand_Prix_GEORUS01_63_20250413_171157",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2025-04-13T14:12:22.011000+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "Thank you.",
+      "transcription_chars": 10,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2025_Bahrain_Grand_Prix_GEORUS01_63_20250413_190030",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2025-04-13T16:00:37.546000+00:00",
+      "lap_number": 34,
+      "lap_assignment_confidence": "high",
+      "transcription": "24 laps on a soft is pretty audacious.",
+      "transcription_chars": 38,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": -24.5,
+        "category": "Other",
+        "flag": null,
+        "scope": null,
+        "sector": null,
+        "message": "TURN 1 INCIDENT INVOLVING CARS 22 (TSU) AND 55 (SAI) NOTED - CAUSING A COLLISION"
+      },
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 2701,
+        "y": 5962
+      },
+      "context": {
+        "lap_number": 34,
+        "date_start": "2025-04-13T15:59:28.186000+00:00",
+        "lap_duration": 140.52,
+        "sector_durations": [
+          44.861,
+          61.138,
+          34.521
+        ],
+        "i1_speed": 188,
+        "i2_speed": 157,
+        "st_speed": 213,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "SOFT",
+        "stint_number": 3,
+        "tyre_age": 4,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 1,
+        "track_temp": 30.8,
+        "air_temp": 26.8,
+        "rainfall": false,
+        "humidity": 46.0,
+        "position": 3,
+        "gap_ahead": 1.223,
+        "gap_to_leader": 1.223,
+        "under_pressure": false,
+        "samples": 503,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 37.119,
+        "throttle_variance": 31.4638,
+        "brake_applications": 9,
+        "throttle_reversals": 40,
+        "throttle_mean": 32.67,
+        "speed_max": 279,
+        "speed_mean": 136.6501,
+        "lap_delta": 22.501,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2025_Bahrain_Grand_Prix_GEORUS01_63_20250413_191901",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2025-04-13T16:19:31.657000+00:00",
+      "lap_number": 45,
+      "lap_assignment_confidence": "high",
+      "transcription": "Sir George, we have an issue affecting DRS. It's a timing issue only. I can give you a default to override it. Yeah, once we do it, you have to wait until I tell you you can use DRS.",
+      "transcription_chars": 182,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 2734,
+        "y": 5294
+      },
+      "context": {
+        "lap_number": 45,
+        "date_start": "2025-04-13T16:18:41.422000+00:00",
+        "lap_duration": 96.746,
+        "sector_durations": [
+          null,
+          null,
+          null
+        ],
+        "i1_speed": null,
+        "i2_speed": null,
+        "st_speed": null,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "SOFT",
+        "stint_number": 3,
+        "tyre_age": 15,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 1,
+        "track_temp": 30.7,
+        "air_temp": 26.8,
+        "rainfall": false,
+        "humidity": 45.0,
+        "position": 2,
+        "gap_ahead": 3.105,
+        "gap_to_leader": 3.105,
+        "under_pressure": false,
+        "samples": 358,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": true,
+        "brake_variance": 49.4015,
+        "throttle_variance": 37.387,
+        "brake_applications": 5,
+        "throttle_reversals": 9,
+        "throttle_mean": 81.9916,
+        "speed_max": 305,
+        "speed_mean": 165.6564,
+        "lap_delta": 0.038,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2025_Bahrain_Grand_Prix_GEORUS01_63_20250413_192725",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2025-04-13T16:27:42.696000+00:00",
+      "lap_number": 50,
+      "lap_assignment_confidence": "high",
+      "transcription": "And, George, there is a chance we lose the dash. Just keep driving as normal if that happens. As long as the steering wheel doesn't fall off. I think you'll be alright.",
+      "transcription_chars": 168,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -5506,
+        "y": -5208
+      },
+      "context": {
+        "lap_number": 50,
+        "date_start": "2025-04-13T16:26:45.583000+00:00",
+        "lap_duration": 96.973,
+        "sector_durations": [
+          null,
+          null,
+          null
+        ],
+        "i1_speed": null,
+        "i2_speed": null,
+        "st_speed": null,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "SOFT",
+        "stint_number": 3,
+        "tyre_age": 20,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 2,
+        "track_temp": 30.7,
+        "air_temp": 26.8,
+        "rainfall": false,
+        "humidity": 45.0,
+        "position": 2,
+        "gap_ahead": 5.881,
+        "gap_to_leader": 5.881,
+        "under_pressure": false,
+        "samples": 353,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": true,
+        "brake_variance": 0.0,
+        "throttle_variance": 0.0,
+        "brake_applications": 1,
+        "throttle_reversals": 0,
+        "throttle_mean": 104.0,
+        "speed_max": 151,
+        "speed_mean": 151.0,
+        "lap_delta": -0.308,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2025_Bahrain_Grand_Prix_GEORUS01_63_20250413_193002",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2025-04-13T16:30:16.548000+00:00",
+      "lap_number": 52,
+      "lap_assignment_confidence": "high",
+      "transcription": "What's going on? Blue default ten.",
+      "transcription_chars": 34,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": -4.5,
+        "category": "Other",
+        "flag": null,
+        "scope": null,
+        "sector": null,
+        "message": "INCIDENT INVOLVING CAR 63 (RUS) NOTED - DRS INFRINGEMENT"
+      },
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -5506,
+        "y": -5208
+      },
+      "context": {
+        "lap_number": 52,
+        "date_start": "2025-04-13T16:29:59.581000+00:00",
+        "lap_duration": 97.281,
+        "sector_durations": [
+          null,
+          null,
+          null
+        ],
+        "i1_speed": null,
+        "i2_speed": null,
+        "st_speed": null,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "SOFT",
+        "stint_number": 3,
+        "tyre_age": 22,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 1,
+        "track_temp": 30.4,
+        "air_temp": 26.9,
+        "rainfall": false,
+        "humidity": 44.0,
+        "position": 3,
+        "gap_ahead": 7.863,
+        "gap_to_leader": 7.863,
+        "under_pressure": false,
+        "samples": 361,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": true,
+        "brake_variance": 0.0,
+        "throttle_variance": 0.0,
+        "brake_applications": 1,
+        "throttle_reversals": 0,
+        "throttle_mean": 104.0,
+        "speed_max": 151,
+        "speed_mean": 151.0,
+        "lap_delta": -0.088,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2025_Bahrain_Grand_Prix_GEORUS01_63_20250413_200442",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2025-04-13T16:53:28.263000+00:00",
+      "lap_number": 57,
+      "lap_assignment_confidence": "high",
+      "transcription": "Get in there, yes, well done, mate. Three wheels on my wagon. P2, brilliant driving, brilliant job. Great job. George, great move to bring that car over the line with soft tires and with basically the BB brake by wire going passive. Really great, great, great, great. Great job. Thank you. That was not easy. Even got my heart rate going down. No brakes, no steering wheel. What more do we need? At least it stayed on though. Yeah. Yeah. Happy, happy, happy.",
+      "transcription_chars": 458,
+      "is_compilation": true,
+      "race_control_nearby": {
+        "offset_s": -0.3,
+        "category": "Flag",
+        "flag": "CLEAR",
+        "scope": "Sector",
+        "sector": 1,
+        "message": "CLEAR IN TRACK SECTOR 1"
+      },
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": {
+        "lap_number": 57,
+        "date_start": "2025-04-13T16:38:06.934000+00:00",
+        "lap_duration": 97.956,
+        "sector_durations": [
+          null,
+          null,
+          null
+        ],
+        "i1_speed": null,
+        "i2_speed": null,
+        "st_speed": null,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "SOFT",
+        "stint_number": 3,
+        "tyre_age": 27,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 11,
+        "track_temp": 30.4,
+        "air_temp": 26.9,
+        "rainfall": false,
+        "humidity": 43.0,
+        "position": 2,
+        "gap_ahead": 14.131,
+        "gap_to_leader": 14.131,
+        "under_pressure": false,
+        "samples": 1118,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": true,
+        "brake_variance": 0.0,
+        "throttle_variance": 0.0,
+        "brake_applications": 1,
+        "throttle_reversals": 0,
+        "throttle_mean": 104.0,
+        "speed_max": 151,
+        "speed_mean": 151.0,
+        "lap_delta": null,
+        "excluded_reason": "non_green"
+      }
+    }
+  ]
+}

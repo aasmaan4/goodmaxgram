@@ -1,0 +1,965 @@
+{
+  "meta": {
+    "race_id": "2023_Azerbaijan_Grand_Prix",
+    "driver_id": "GEORUS01",
+    "driver_number": 63,
+    "session_key": 9070,
+    "meeting_key": 1207,
+    "gmt_offset": "04:00:00",
+    "location": "Baku",
+    "meeting_name": "Azerbaijan Grand Prix",
+    "driver_full_name": "George RUSSELL",
+    "driver_acronym": "RUS",
+    "team_name": "Mercedes",
+    "headshot_url": "https://www.formula1.com/content/dam/fom-website/drivers/G/GEORUS01_George_Russell/georus01.png.transform/1col/image.png",
+    "source": "OpenF1 api.openf1.org/v1 (unofficial, not F1-affiliated)",
+    "track_outline": [
+      [
+        -11073,
+        -5547
+      ],
+      [
+        -11038,
+        -5668
+      ],
+      [
+        -11007,
+        -5768
+      ],
+      [
+        -10992,
+        -5817
+      ],
+      [
+        -10955,
+        -5930
+      ],
+      [
+        -10931,
+        -5995
+      ],
+      [
+        -10911,
+        -6045
+      ],
+      [
+        -10890,
+        -6091
+      ],
+      [
+        -10867,
+        -6133
+      ],
+      [
+        -10824,
+        -6190
+      ],
+      [
+        -10795,
+        -7257
+      ],
+      [
+        -10782,
+        -6223
+      ],
+      [
+        -10758,
+        -7114
+      ],
+      [
+        -10729,
+        -6238
+      ],
+      [
+        -10689,
+        -6793
+      ],
+      [
+        -10688,
+        -6236
+      ],
+      [
+        -10650,
+        -6225
+      ],
+      [
+        -10622,
+        -6213
+      ],
+      [
+        -10592,
+        -6468
+      ],
+      [
+        -10586,
+        -6195
+      ],
+      [
+        -10546,
+        -6171
+      ],
+      [
+        -10508,
+        -6145
+      ],
+      [
+        -10408,
+        -6068
+      ],
+      [
+        -10365,
+        -6151
+      ],
+      [
+        -10337,
+        -6010
+      ],
+      [
+        -10291,
+        -5973
+      ],
+      [
+        -10236,
+        -6039
+      ],
+      [
+        -10225,
+        -5920
+      ],
+      [
+        -10114,
+        -5835
+      ],
+      [
+        -10101,
+        -5825
+      ],
+      [
+        -10058,
+        -5906
+      ],
+      [
+        -9972,
+        -5729
+      ],
+      [
+        -9910,
+        -5682
+      ],
+      [
+        -9892,
+        -5789
+      ],
+      [
+        -9801,
+        -5600
+      ],
+      [
+        -9731,
+        -5669
+      ],
+      [
+        -9729,
+        -5545
+      ],
+      [
+        -9574,
+        -5427
+      ],
+      [
+        -9545,
+        -5524
+      ],
+      [
+        -9467,
+        -5346
+      ],
+      [
+        -9290,
+        -5329
+      ],
+      [
+        -9272,
+        -5197
+      ],
+      [
+        -9183,
+        -5129
+      ],
+      [
+        -9114,
+        -5195
+      ],
+      [
+        -9105,
+        -5070
+      ],
+      [
+        -8934,
+        -4940
+      ],
+      [
+        -8894,
+        -5027
+      ],
+      [
+        -8865,
+        -4887
+      ],
+      [
+        -8701,
+        -4879
+      ],
+      [
+        -8696,
+        -4760
+      ],
+      [
+        -8585,
+        -4676
+      ],
+      [
+        -8561,
+        -4774
+      ],
+      [
+        -8518,
+        -4626
+      ],
+      [
+        -8468,
+        -4588
+      ],
+      [
+        -8445,
+        -4570
+      ],
+      [
+        -8393,
+        -4530
+      ],
+      [
+        -8351,
+        -4496
+      ],
+      [
+        -8323,
+        -4474
+      ],
+      [
+        -8296,
+        -4571
+      ],
+      [
+        -8269,
+        -4430
+      ],
+      [
+        -8219,
+        -4391
+      ],
+      [
+        -8188,
+        -4367
+      ],
+      [
+        -8163,
+        -4348
+      ],
+      [
+        -7594,
+        -4119
+      ],
+      [
+        -7413,
+        -4040
+      ],
+      [
+        -7263,
+        -3980
+      ],
+      [
+        -7079,
+        -3909
+      ],
+      [
+        -6881,
+        -3830
+      ],
+      [
+        -6683,
+        -3750
+      ],
+      [
+        -6402,
+        -3636
+      ],
+      [
+        -6121,
+        -3521
+      ],
+      [
+        -5972,
+        -3460
+      ],
+      [
+        -5789,
+        -3385
+      ],
+      [
+        -5521,
+        -3273
+      ],
+      [
+        -5370,
+        -3211
+      ],
+      [
+        -5169,
+        -3127
+      ],
+      [
+        -4934,
+        -3030
+      ],
+      [
+        -4665,
+        -2916
+      ],
+      [
+        -4413,
+        -2809
+      ],
+      [
+        -4245,
+        -2738
+      ],
+      [
+        -3992,
+        -2631
+      ],
+      [
+        -3655,
+        -2488
+      ],
+      [
+        -3520,
+        -2431
+      ],
+      [
+        -3368,
+        -2367
+      ],
+      [
+        -3047,
+        -2231
+      ],
+      [
+        -2928,
+        -2181
+      ],
+      [
+        -2655,
+        -2065
+      ],
+      [
+        -2570,
+        -2029
+      ],
+      [
+        -2381,
+        -1949
+      ],
+      [
+        626,
+        -649
+      ],
+      [
+        1837,
+        3530
+      ],
+      [
+        1907,
+        3558
+      ],
+      [
+        2008,
+        3598
+      ],
+      [
+        2066,
+        3620
+      ],
+      [
+        2180,
+        3658
+      ],
+      [
+        2238,
+        3674
+      ],
+      [
+        2274,
+        3682
+      ],
+      [
+        2327,
+        3690
+      ],
+      [
+        2401,
+        3685
+      ],
+      [
+        2560,
+        3534
+      ],
+      [
+        2607,
+        3433
+      ],
+      [
+        2636,
+        3368
+      ],
+      [
+        2664,
+        3306
+      ],
+      [
+        2717,
+        3186
+      ],
+      [
+        2755,
+        3101
+      ],
+      [
+        2773,
+        126
+      ],
+      [
+        2786,
+        3030
+      ],
+      [
+        2834,
+        2920
+      ],
+      [
+        2925,
+        2717
+      ],
+      [
+        2929,
+        194
+      ],
+      [
+        2976,
+        2600
+      ],
+      [
+        3049,
+        2436
+      ],
+      [
+        3109,
+        263
+      ],
+      [
+        3120,
+        2275
+      ],
+      [
+        3175,
+        2151
+      ],
+      [
+        3210,
+        2074
+      ],
+      [
+        3274,
+        1934
+      ],
+      [
+        3286,
+        325
+      ],
+      [
+        3311,
+        1852
+      ],
+      [
+        3354,
+        350
+      ],
+      [
+        3357,
+        1748
+      ],
+      [
+        3405,
+        1637
+      ],
+      [
+        3425,
+        1587
+      ],
+      [
+        3448,
+        394
+      ],
+      [
+        3477,
+        1462
+      ],
+      [
+        3530,
+        1336
+      ],
+      [
+        3534,
+        446
+      ],
+      [
+        3560,
+        1268
+      ],
+      [
+        3595,
+        500
+      ],
+      [
+        3624,
+        1128
+      ],
+      [
+        3639,
+        547
+      ],
+      [
+        3663,
+        1039
+      ],
+      [
+        3671,
+        594
+      ],
+      [
+        3702,
+        928
+      ],
+      [
+        3704,
+        664
+      ],
+      [
+        3725,
+        778
+      ],
+      [
+        3725,
+        797
+      ]
+    ]
+  },
+  "clips": [
+    {
+      "clip_id": "2023_Azerbaijan_Grand_Prix_GEORUS01_63_20230430_111314",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2023-04-30T10:13:46.559140+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "There's a lot of cars here.",
+      "transcription_chars": 27,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2023_Azerbaijan_Grand_Prix_GEORUS01_63_20230430_115446",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2023-04-30T10:55:22.455000+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "Track tent now has dropped to sort of 42, 43 degrees.",
+      "transcription_chars": 53,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2023_Azerbaijan_Grand_Prix_GEORUS01_63_20230430_122555",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2023-04-30T11:26:05.770064+00:00",
+      "lap_number": 12,
+      "lap_assignment_confidence": "high",
+      "transcription": "Stroll is going very slow. They'll be racing stroke. Nice one, nice one.",
+      "transcription_chars": 72,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -10337,
+        "y": -6010
+      },
+      "context": {
+        "lap_number": 12,
+        "date_start": "2023-04-30T11:24:43.908000+00:00",
+        "lap_duration": 161.322,
+        "sector_durations": [
+          65.678,
+          59.672,
+          35.972
+        ],
+        "i1_speed": 113,
+        "i2_speed": 182,
+        "st_speed": 243,
+        "is_pit_out_lap": true,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 0,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 1,
+        "track_temp": 40.9,
+        "air_temp": 25.0,
+        "rainfall": false,
+        "humidity": 50.0,
+        "position": 5,
+        "gap_ahead": 1.15,
+        "gap_to_leader": 20.861,
+        "under_pressure": false,
+        "samples": 633,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 40.3973,
+        "throttle_variance": 43.1294,
+        "brake_applications": 15,
+        "throttle_reversals": 53,
+        "throttle_mean": 43.842,
+        "speed_max": 291,
+        "speed_mean": 133.8041,
+        "lap_delta": null,
+        "excluded_reason": "out_lap"
+      }
+    },
+    {
+      "clip_id": "2023_Azerbaijan_Grand_Prix_GEORUS01_63_20230430_123317",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2023-04-30T11:33:52.132000+00:00",
+      "lap_number": 16,
+      "lap_assignment_confidence": "high",
+      "transcription": "Ocon and Halkenberg have not stopped.",
+      "transcription_chars": 37,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": 11.9,
+        "category": "Other",
+        "flag": null,
+        "scope": null,
+        "sector": null,
+        "message": "FIA STEWARDS: PIT LANE INCIDENT INVOLVING CAR 11 (PER) REVIEWED NO FURTHER INVESTIGATION - UNSAFE RELEASE"
+      },
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 3274,
+        "y": 1934
+      },
+      "context": {
+        "lap_number": 16,
+        "date_start": "2023-04-30T11:33:44.289000+00:00",
+        "lap_duration": 107.401,
+        "sector_durations": [
+          38.215,
+          43.765,
+          25.421
+        ],
+        "i1_speed": 195,
+        "i2_speed": 213,
+        "st_speed": 320,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 4,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 2,
+        "track_temp": 43.0,
+        "air_temp": 25.0,
+        "rainfall": false,
+        "humidity": 48.0,
+        "position": 8,
+        "gap_ahead": 0.959,
+        "gap_to_leader": 8.455,
+        "under_pressure": true,
+        "samples": 416,
+        "drs_open_fraction": 0.0673,
+        "drs_eligible": true,
+        "brake_variance": 39.9639,
+        "throttle_variance": 44.0589,
+        "brake_applications": 10,
+        "throttle_reversals": 23,
+        "throttle_mean": 64.2284,
+        "speed_max": 327,
+        "speed_mean": 196.6106,
+        "lap_delta": 0.0,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Azerbaijan_Grand_Prix_GEORUS01_63_20230430_113343",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2023-04-30T11:33:52.492000+00:00",
+      "lap_number": 16,
+      "lap_assignment_confidence": "high",
+      "transcription": "Well that was a restart, sorry guys.",
+      "transcription_chars": 36,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": 11.5,
+        "category": "Other",
+        "flag": null,
+        "scope": null,
+        "sector": null,
+        "message": "FIA STEWARDS: PIT LANE INCIDENT INVOLVING CAR 11 (PER) REVIEWED NO FURTHER INVESTIGATION - UNSAFE RELEASE"
+      },
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 3175,
+        "y": 2151
+      },
+      "context": {
+        "lap_number": 16,
+        "date_start": "2023-04-30T11:33:44.289000+00:00",
+        "lap_duration": 107.401,
+        "sector_durations": [
+          38.215,
+          43.765,
+          25.421
+        ],
+        "i1_speed": 195,
+        "i2_speed": 213,
+        "st_speed": 320,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 4,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 2,
+        "track_temp": 43.0,
+        "air_temp": 25.0,
+        "rainfall": false,
+        "humidity": 48.0,
+        "position": 8,
+        "gap_ahead": 0.959,
+        "gap_to_leader": 8.455,
+        "under_pressure": true,
+        "samples": 416,
+        "drs_open_fraction": 0.0673,
+        "drs_eligible": true,
+        "brake_variance": 39.9639,
+        "throttle_variance": 44.0589,
+        "brake_applications": 10,
+        "throttle_reversals": 23,
+        "throttle_mean": 64.2284,
+        "speed_max": 327,
+        "speed_mean": 196.6106,
+        "lap_delta": 0.0,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Azerbaijan_Grand_Prix_GEORUS01_63_20230430_124816",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2023-04-30T11:47:51.289000+00:00",
+      "lap_number": 23,
+      "lap_assignment_confidence": "high",
+      "transcription": "I'm going to consider plan B. Copy. Control is really struggling with the rear. I don't think you'll make it to the end. Yeah, A firm.",
+      "transcription_chars": 134,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -7079,
+        "y": -3909
+      },
+      "context": {
+        "lap_number": 23,
+        "date_start": "2023-04-30T11:46:14.338000+00:00",
+        "lap_duration": 106.615,
+        "sector_durations": [
+          38.034,
+          43.529,
+          25.052
+        ],
+        "i1_speed": 189,
+        "i2_speed": 209,
+        "st_speed": 326,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 11,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 41.4,
+        "air_temp": 25.4,
+        "rainfall": false,
+        "humidity": 47.0,
+        "position": 8,
+        "gap_ahead": 0.82,
+        "gap_to_leader": 19.27,
+        "under_pressure": true,
+        "samples": 398,
+        "drs_open_fraction": 0.1281,
+        "drs_eligible": true,
+        "brake_variance": 41.0023,
+        "throttle_variance": 44.0598,
+        "brake_applications": 12,
+        "throttle_reversals": 23,
+        "throttle_mean": 63.8317,
+        "speed_max": 344,
+        "speed_mean": 198.5779,
+        "lap_delta": -0.467,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Azerbaijan_Grand_Prix_GEORUS01_63_20230430_134612",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2023-04-30T12:40:45.232000+00:00",
+      "lap_number": 51,
+      "lap_assignment_confidence": "high",
+      "transcription": "Thank you.",
+      "transcription_chars": 10,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 626,
+        "y": -649
+      },
+      "context": {
+        "lap_number": 51,
+        "date_start": "2023-04-30T12:36:16.940000+00:00",
+        "lap_duration": 103.37,
+        "sector_durations": [
+          36.397,
+          41.715,
+          25.258
+        ],
+        "i1_speed": 214,
+        "i2_speed": 223,
+        "st_speed": 316,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "SOFT",
+        "stint_number": 3,
+        "tyre_age": 1,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 4,
+        "track_temp": 35.1,
+        "air_temp": 24.7,
+        "rainfall": false,
+        "humidity": 51.0,
+        "position": 8,
+        "gap_ahead": 25.833,
+        "gap_to_leader": 75.79599999999999,
+        "under_pressure": false,
+        "samples": 1010,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 40.7243,
+        "throttle_variance": 43.2006,
+        "brake_applications": 26,
+        "throttle_reversals": 63,
+        "throttle_mean": 45.0455,
+        "speed_max": 321,
+        "speed_mean": 159.7792,
+        "lap_delta": null,
+        "excluded_reason": "non_green"
+      }
+    },
+    {
+      "clip_id": "2023_Azerbaijan_Grand_Prix_GEORUS01_63_20230430_134710",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2023-04-30T12:46:47.725000+00:00",
+      "lap_number": 51,
+      "lap_assignment_confidence": "high",
+      "transcription": "Okay, nice work. P8, fastest lap there at the end. Yeah, not good enough. I've got to be caught out by Fernando at turn one. And then there's a scrappy lap one after that safety car. I think P5 was possible. Okay, we get to do it all again next week.",
+      "transcription_chars": 250,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": 0.3,
+        "category": "Flag",
+        "flag": "CLEAR",
+        "scope": "Sector",
+        "sector": 18,
+        "message": "CLEAR IN TRACK SECTOR 18"
+      },
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": {
+        "lap_number": 51,
+        "date_start": "2023-04-30T12:36:16.940000+00:00",
+        "lap_duration": 103.37,
+        "sector_durations": [
+          36.397,
+          41.715,
+          25.258
+        ],
+        "i1_speed": 214,
+        "i2_speed": 223,
+        "st_speed": 316,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "SOFT",
+        "stint_number": 3,
+        "tyre_age": 1,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 4,
+        "track_temp": 35.1,
+        "air_temp": 24.7,
+        "rainfall": false,
+        "humidity": 51.0,
+        "position": 8,
+        "gap_ahead": 25.833,
+        "gap_to_leader": 75.79599999999999,
+        "under_pressure": false,
+        "samples": 1010,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 40.7243,
+        "throttle_variance": 43.2006,
+        "brake_applications": 26,
+        "throttle_reversals": 63,
+        "throttle_mean": 45.0455,
+        "speed_max": 321,
+        "speed_mean": 159.7792,
+        "lap_delta": null,
+        "excluded_reason": "non_green"
+      }
+    }
+  ]
+}

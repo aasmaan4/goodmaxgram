@@ -1,0 +1,818 @@
+{
+  "meta": {
+    "race_id": "2023_Dutch_Grand_Prix",
+    "driver_id": "VALBOT01",
+    "driver_number": 77,
+    "session_key": 9149,
+    "meeting_key": 1217,
+    "gmt_offset": "02:00:00",
+    "location": "Zandvoort",
+    "meeting_name": "Dutch Grand Prix",
+    "driver_full_name": "Valtteri BOTTAS",
+    "driver_acronym": "BOT",
+    "team_name": "Alfa Romeo",
+    "headshot_url": "https://www.formula1.com/content/dam/fom-website/drivers/V/VALBOT01_Valtteri_Bottas/valbot01.png.transform/1col/image.png",
+    "source": "OpenF1 api.openf1.org/v1 (unofficial, not F1-affiliated)",
+    "track_outline": [
+      [
+        -1013,
+        -403
+      ],
+      [
+        -1005,
+        -202
+      ],
+      [
+        -1000,
+        -511
+      ],
+      [
+        -968,
+        -19
+      ],
+      [
+        -958,
+        -655
+      ],
+      [
+        -938,
+        76
+      ],
+      [
+        -883,
+        209
+      ],
+      [
+        -850,
+        -874
+      ],
+      [
+        -766,
+        -996
+      ],
+      [
+        -732,
+        575
+      ],
+      [
+        -658,
+        768
+      ],
+      [
+        -577,
+        977
+      ],
+      [
+        -563,
+        -1205
+      ],
+      [
+        -506,
+        1161
+      ],
+      [
+        -459,
+        -1283
+      ],
+      [
+        -389,
+        1462
+      ],
+      [
+        -295,
+        -1379
+      ],
+      [
+        -283,
+        1738
+      ],
+      [
+        -210,
+        1928
+      ],
+      [
+        -151,
+        -1443
+      ],
+      [
+        -148,
+        2090
+      ],
+      [
+        -85,
+        2253
+      ],
+      [
+        -68,
+        -1473
+      ],
+      [
+        24,
+        2536
+      ],
+      [
+        105,
+        2746
+      ],
+      [
+        106,
+        -1526
+      ],
+      [
+        109,
+        -1526
+      ],
+      [
+        148,
+        2455
+      ],
+      [
+        175,
+        -1542
+      ],
+      [
+        216,
+        -1550
+      ],
+      [
+        290,
+        -1562
+      ],
+      [
+        292,
+        3229
+      ],
+      [
+        332,
+        3332
+      ],
+      [
+        349,
+        -1570
+      ],
+      [
+        403,
+        -1576
+      ],
+      [
+        454,
+        3645
+      ],
+      [
+        504,
+        -1584
+      ],
+      [
+        521,
+        -1585
+      ],
+      [
+        584,
+        3963
+      ],
+      [
+        593,
+        -1589
+      ],
+      [
+        634,
+        -1591
+      ],
+      [
+        646,
+        4115
+      ],
+      [
+        703,
+        -1594
+      ],
+      [
+        739,
+        -1596
+      ],
+      [
+        879,
+        -1602
+      ],
+      [
+        902,
+        -1604
+      ],
+      [
+        949,
+        -1604
+      ],
+      [
+        971,
+        2590
+      ],
+      [
+        991,
+        -1605
+      ],
+      [
+        1018,
+        -1604
+      ],
+      [
+        1036,
+        2586
+      ],
+      [
+        1067,
+        -1602
+      ],
+      [
+        1104,
+        2592
+      ],
+      [
+        1133,
+        -1594
+      ],
+      [
+        1174,
+        2606
+      ],
+      [
+        1208,
+        1406
+      ],
+      [
+        1208,
+        1495
+      ],
+      [
+        1211,
+        1518
+      ],
+      [
+        1217,
+        -1577
+      ],
+      [
+        1220,
+        1306
+      ],
+      [
+        1233,
+        1228
+      ],
+      [
+        1239,
+        1606
+      ],
+      [
+        1249,
+        1129
+      ],
+      [
+        1262,
+        1055
+      ],
+      [
+        1269,
+        2632
+      ],
+      [
+        1271,
+        1658
+      ],
+      [
+        1284,
+        -1551
+      ],
+      [
+        1286,
+        918
+      ],
+      [
+        1305,
+        810
+      ],
+      [
+        1308,
+        1699
+      ],
+      [
+        1312,
+        -1538
+      ],
+      [
+        1323,
+        705
+      ],
+      [
+        1333,
+        646
+      ],
+      [
+        1337,
+        -1523
+      ],
+      [
+        1356,
+        1736
+      ],
+      [
+        1372,
+        427
+      ],
+      [
+        1382,
+        -1493
+      ],
+      [
+        1392,
+        2668
+      ],
+      [
+        1400,
+        261
+      ],
+      [
+        1401,
+        1760
+      ],
+      [
+        1403,
+        -1475
+      ],
+      [
+        1418,
+        158
+      ],
+      [
+        1455,
+        -1424
+      ],
+      [
+        1455,
+        -53
+      ],
+      [
+        1475,
+        1785
+      ],
+      [
+        1479,
+        -188
+      ],
+      [
+        1482,
+        -1394
+      ],
+      [
+        1502,
+        -1367
+      ],
+      [
+        1503,
+        -324
+      ],
+      [
+        1544,
+        -1293
+      ],
+      [
+        1545,
+        1795
+      ],
+      [
+        1548,
+        -586
+      ],
+      [
+        1577,
+        -754
+      ],
+      [
+        1586,
+        2730
+      ],
+      [
+        1591,
+        -1145
+      ],
+      [
+        1592,
+        -859
+      ],
+      [
+        1601,
+        -1074
+      ],
+      [
+        1642,
+        1789
+      ],
+      [
+        1671,
+        2763
+      ],
+      [
+        1878,
+        2840
+      ],
+      [
+        1961,
+        2868
+      ],
+      [
+        2102,
+        2913
+      ],
+      [
+        2344,
+        2979
+      ],
+      [
+        2515,
+        3010
+      ],
+      [
+        2680,
+        3028
+      ],
+      [
+        2784,
+        3035
+      ],
+      [
+        2877,
+        3037
+      ],
+      [
+        3037,
+        3034
+      ],
+      [
+        3296,
+        3010
+      ],
+      [
+        3421,
+        2990
+      ],
+      [
+        3574,
+        2963
+      ],
+      [
+        3751,
+        2928
+      ],
+      [
+        3950,
+        2891
+      ],
+      [
+        4526,
+        2859
+      ],
+      [
+        4881,
+        2939
+      ],
+      [
+        4982,
+        2978
+      ],
+      [
+        5327,
+        3157
+      ],
+      [
+        5394,
+        3198
+      ],
+      [
+        5541,
+        3288
+      ],
+      [
+        5870,
+        3466
+      ],
+      [
+        6118,
+        3554
+      ],
+      [
+        6333,
+        3596
+      ],
+      [
+        6498,
+        3612
+      ],
+      [
+        6637,
+        3620
+      ],
+      [
+        6950,
+        3627
+      ],
+      [
+        7123,
+        3628
+      ],
+      [
+        7279,
+        3626
+      ],
+      [
+        7622,
+        3613
+      ],
+      [
+        7865,
+        3586
+      ],
+      [
+        8033,
+        3545
+      ],
+      [
+        8278,
+        3423
+      ],
+      [
+        8393,
+        3331
+      ]
+    ]
+  },
+  "clips": [
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_VALBOT01_77_20230827_132122",
+      "driver_id": "VALBOT01",
+      "driver_number": 77,
+      "message_timestamp_utc": "2023-08-27T12:21:46.454496+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "40 minutes ago, 40 minutes, all cars on grid except Magnussen. The race start will be dry.",
+      "transcription_chars": 90,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": -13.5,
+        "category": "Flag",
+        "flag": "CLEAR",
+        "scope": "Sector",
+        "sector": 11,
+        "message": "CLEAR IN TRACK SECTOR 11"
+      },
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_VALBOT01_77_20230827_133545",
+      "driver_id": "VALBOT01",
+      "driver_number": 77,
+      "message_timestamp_utc": "2023-08-27T12:36:18.205000+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "25 minutes to go. 25. There is a shower west of to the circuit which is closing in and should pass the circuit, but we might feel some drops.",
+      "transcription_chars": 141,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_VALBOT01_77_20230827_141958",
+      "driver_id": "VALBOT01",
+      "driver_number": 77,
+      "message_timestamp_utc": "2023-08-27T13:20:04.752000+00:00",
+      "lap_number": 11,
+      "lap_assignment_confidence": "high",
+      "transcription": "Givati, there could be a few drops of rain, but nothing major.",
+      "transcription_chars": 62,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 1548,
+        "y": -586
+      },
+      "context": {
+        "lap_number": 11,
+        "date_start": "2023-08-27T13:18:58.816000+00:00",
+        "lap_duration": 78.942,
+        "sector_durations": [
+          26.83,
+          28.041,
+          24.071
+        ],
+        "i1_speed": null,
+        "i2_speed": 260,
+        "st_speed": 285,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "SOFT",
+        "stint_number": 1,
+        "tyre_age": 10,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 24.2,
+        "air_temp": 16.5,
+        "rainfall": false,
+        "humidity": 69.0,
+        "position": 14,
+        "gap_ahead": 1.032,
+        "gap_to_leader": 63.464,
+        "under_pressure": false,
+        "samples": 295,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 42.7495,
+        "throttle_variance": 43.3969,
+        "brake_applications": 10,
+        "throttle_reversals": 19,
+        "throttle_mean": 63.7288,
+        "speed_max": 293,
+        "speed_mean": 194.9458,
+        "lap_delta": 0.0,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_VALBOT01_77_20230827_150250",
+      "driver_id": "VALBOT01",
+      "driver_number": 77,
+      "message_timestamp_utc": "2023-08-27T14:02:58.050000+00:00",
+      "lap_number": 42,
+      "lap_assignment_confidence": "high",
+      "transcription": "Couple of drops here of water was the forecast thing.",
+      "transcription_chars": 53,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 4526,
+        "y": 2859
+      },
+      "context": {
+        "lap_number": 42,
+        "date_start": "2023-08-27T14:02:35.410000+00:00",
+        "lap_duration": 76.494,
+        "sector_durations": [
+          26.169,
+          27.203,
+          23.122
+        ],
+        "i1_speed": 283,
+        "i2_speed": 261,
+        "st_speed": 294,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 2,
+        "tyre_age": 25,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 24.9,
+        "air_temp": 16.9,
+        "rainfall": false,
+        "humidity": 69.0,
+        "position": 13,
+        "gap_ahead": 5.516,
+        "gap_to_leader": 47.903,
+        "under_pressure": false,
+        "samples": 280,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 41.0326,
+        "throttle_variance": 42.899,
+        "brake_applications": 12,
+        "throttle_reversals": 19,
+        "throttle_mean": 63.8679,
+        "speed_max": 299,
+        "speed_mean": 198.1607,
+        "lap_delta": -0.139,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_VALBOT01_77_20230827_162551",
+      "driver_id": "VALBOT01",
+      "driver_number": 77,
+      "message_timestamp_utc": "2023-08-27T15:26:09.962000+00:00",
+      "lap_number": 71,
+      "lap_assignment_confidence": "high",
+      "transcription": "Okay, that's how you saw. I'll study the work.",
+      "transcription_chars": 46,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -732,
+        "y": 575
+      },
+      "context": {
+        "lap_number": 71,
+        "date_start": "2023-08-27T15:24:51.635000+00:00",
+        "lap_duration": 82.873,
+        "sector_durations": [
+          28.725,
+          28.481,
+          25.667
+        ],
+        "i1_speed": 282,
+        "i2_speed": 263,
+        "st_speed": 282,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "INTERMEDIATE",
+        "stint_number": 6,
+        "tyre_age": 6,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 19.0,
+        "air_temp": 15.7,
+        "rainfall": false,
+        "humidity": 79.0,
+        "position": 15,
+        "gap_ahead": 2.537,
+        "gap_to_leader": 23.424,
+        "under_pressure": false,
+        "samples": 314,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 43.926,
+        "throttle_variance": 43.1765,
+        "brake_applications": 12,
+        "throttle_reversals": 21,
+        "throttle_mean": 55.7293,
+        "speed_max": 298,
+        "speed_mean": 183.8344,
+        "lap_delta": -0.458,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_VALBOT01_77_20230827_163733",
+      "driver_id": "VALBOT01",
+      "driver_number": 77,
+      "message_timestamp_utc": "2023-08-27T15:30:38.926000+00:00",
+      "lap_number": 72,
+      "lap_assignment_confidence": "high",
+      "transcription": "Okay, so that was P17 for us in the end. Yeah, copy. Just really struggled with it. Warm up again and faction. It's only getting better at the last two laps. But yeah, like I said, we missed a bigger opportunity today in the beginning. Yep, understood. Okay, that was your correction. It was P15. Sunoda had a penalty and there was Russell behind him.",
+      "transcription_chars": 351,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 148,
+        "y": 2455
+      },
+      "context": {
+        "lap_number": 72,
+        "date_start": "2023-08-27T15:26:14.493000+00:00",
+        "lap_duration": 83.03,
+        "sector_durations": [
+          28.882,
+          28.443,
+          25.705
+        ],
+        "i1_speed": null,
+        "i2_speed": 262,
+        "st_speed": 277,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "INTERMEDIATE",
+        "stint_number": 6,
+        "tyre_age": 7,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 4,
+        "track_temp": 19.0,
+        "air_temp": 15.7,
+        "rainfall": true,
+        "humidity": 79.0,
+        "position": 15,
+        "gap_ahead": 1.498,
+        "gap_to_leader": 25.273,
+        "under_pressure": false,
+        "samples": 960,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 42.6353,
+        "throttle_variance": 37.3381,
+        "brake_applications": 18,
+        "throttle_reversals": 57,
+        "throttle_mean": 28.6885,
+        "speed_max": 302,
+        "speed_mean": 111.7167,
+        "lap_delta": null,
+        "excluded_reason": "non_green"
+      }
+    }
+  ]
+}

@@ -1,0 +1,513 @@
+{
+  "race_id": "2024_Dutch_Grand_Prix",
+  "driver_id": "MAXVER01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 1237.0,
+    "driver": 2093.3
+  },
+  "decision_boundary_hz": 1665.2,
+  "separation_ratio": 2.532,
+  "segments_pooled": 28,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2024_Dutch_Grand_Prix_MAXVER01_1_20240825_142709",
+      "lap_number": null,
+      "transcription": "I think the front wing is okay. Understood. Let us know if you'd like to evaluate any other diff option. No, it's just the two corners that are really wind sensitive. You just have a bit of a different balance with the rest. I'm okay. Copy that.",
+      "segments": [
+        {
+          "start": 0.699,
+          "end": 3.165,
+          "hnr": 5.246,
+          "centroid": 1206.3,
+          "channel": "engineer",
+          "duration_s": 2.466
+        },
+        {
+          "start": 3.699,
+          "end": 4.845,
+          "hnr": 2.559,
+          "centroid": 2127.7,
+          "channel": "driver",
+          "duration_s": 1.146
+        },
+        {
+          "start": 5.179,
+          "end": 6.539,
+          "hnr": 5.961,
+          "centroid": 1535.45,
+          "channel": "engineer",
+          "duration_s": 1.36
+        },
+        {
+          "start": 8.872,
+          "end": 9.912,
+          "hnr": 9.887,
+          "centroid": 1644.8,
+          "channel": "engineer",
+          "duration_s": 1.04
+        },
+        {
+          "start": 9.952,
+          "end": 11.939,
+          "hnr": 7.237,
+          "centroid": 2269.8,
+          "channel": "driver",
+          "duration_s": 1.987
+        },
+        {
+          "start": 15.699,
+          "end": 16.619,
+          "hnr": 5.942,
+          "centroid": 2132.7,
+          "channel": "driver",
+          "duration_s": 0.92
+        },
+        {
+          "start": 16.632,
+          "end": 17.219,
+          "hnr": 8.953,
+          "centroid": 756.8,
+          "channel": "engineer",
+          "duration_s": 0.587
+        }
+      ],
+      "driver_speech_s": 4.053,
+      "engineer_speech_s": 5.453,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 4.053,
+        "voiced_s": 3.733,
+        "f0_mean": 156.5366,
+        "f0_std": 30.326,
+        "f0_range": 97.0968,
+        "voiced_fraction": 0.5327,
+        "rms_mean": 0.1053,
+        "intensity_mean": 69.2126,
+        "intensity_std": 7.777,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.7006,
+        "shimmer": 13.4596,
+        "hnr": 5.5523,
+        "word_count": 20,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6863,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": {
+        "duration_s": 5.453,
+        "voiced_s": 5.307,
+        "f0_mean": 152.3561,
+        "f0_std": 35.7437,
+        "f0_range": 96.9697,
+        "voiced_fraction": 0.5266,
+        "rms_mean": 0.1222,
+        "intensity_mean": 72.1764,
+        "intensity_std": 6.3883,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.4501,
+        "shimmer": 11.4116,
+        "hnr": 6.4481,
+        "word_count": 27,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6699,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2024_Dutch_Grand_Prix_MAXVER01_1_20240825_151143",
+      "lap_number": 8,
+      "transcription": "It's good Max, keep it up. Just watch that rear left sliding.",
+      "segments": [
+        {
+          "start": 4.587,
+          "end": 5.427,
+          "hnr": 2.178,
+          "centroid": 1540.0,
+          "channel": "engineer",
+          "duration_s": 0.84
+        },
+        {
+          "start": 5.587,
+          "end": 6.827,
+          "hnr": 2.984,
+          "centroid": 1776.4,
+          "channel": "driver",
+          "duration_s": 1.24
+        }
+      ],
+      "driver_speech_s": 1.24,
+      "engineer_speech_s": 0.84,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.24,
+        "voiced_s": 1.133,
+        "f0_mean": 116.1678,
+        "f0_std": 11.3255,
+        "f0_range": 37.0959,
+        "voiced_fraction": 0.3958,
+        "rms_mean": 0.1292,
+        "intensity_mean": 74.2056,
+        "intensity_std": 5.2042,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1325,
+        "shimmer": 12.1947,
+        "hnr": 2.9541,
+        "word_count": 7,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 0.84,
+        "voiced_s": 0.733,
+        "f0_mean": 132.1566,
+        "f0_std": 57.232,
+        "f0_range": 138.8584,
+        "voiced_fraction": 0.2969,
+        "rms_mean": 0.0963,
+        "intensity_mean": 71.0719,
+        "intensity_std": 5.9457,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.867,
+        "shimmer": 14.5214,
+        "hnr": 2.0884,
+        "word_count": 5,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Dutch_Grand_Prix_MAXVER01_1_20240825_152020",
+      "lap_number": 14,
+      "transcription": "Card doesn't turn at all in turn. Understood.",
+      "segments": [
+        {
+          "start": 3.736,
+          "end": 5.736,
+          "hnr": 10.812,
+          "centroid": 1190.5,
+          "channel": "engineer",
+          "duration_s": 2.0
+        },
+        {
+          "start": 6.296,
+          "end": 6.776,
+          "hnr": 4.102,
+          "centroid": 1149.3,
+          "channel": "engineer",
+          "duration_s": 0.48
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.48,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.48,
+        "voiced_s": 2.387,
+        "f0_mean": 200.3082,
+        "f0_std": 18.6506,
+        "f0_range": 44.3002,
+        "voiced_fraction": 0.5846,
+        "rms_mean": 0.1387,
+        "intensity_mean": 73.5107,
+        "intensity_std": 7.0172,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0678,
+        "shimmer": 11.3955,
+        "hnr": 9.2364,
+        "word_count": 8,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1842,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Dutch_Grand_Prix_MAXVER01_1_20240825_152414",
+      "lap_number": 17,
+      "transcription": "My tires are just numb, they don't drift. Copy that, Mac.",
+      "segments": [
+        {
+          "start": 3.059,
+          "end": 5.819,
+          "hnr": 9.564,
+          "centroid": 1522.5,
+          "channel": "engineer",
+          "duration_s": 2.76
+        },
+        {
+          "start": 6.139,
+          "end": 6.872,
+          "hnr": 1.949,
+          "centroid": 1484.1,
+          "channel": "engineer",
+          "duration_s": 0.733
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.493,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.493,
+        "voiced_s": 3.373,
+        "f0_mean": 183.4766,
+        "f0_std": 32.721,
+        "f0_range": 106.9369,
+        "voiced_fraction": 0.5399,
+        "rms_mean": 0.1363,
+        "intensity_mean": 72.5451,
+        "intensity_std": 7.4196,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.943,
+        "shimmer": 10.0338,
+        "hnr": 8.3942,
+        "word_count": 11,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.0839,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Dutch_Grand_Prix_MAXVER01_1_20240825_153254",
+      "lap_number": 24,
+      "transcription": "I can't go faster. The car doesn't respond to my inputs.",
+      "segments": [
+        {
+          "start": 2.376,
+          "end": 2.789,
+          "hnr": 10.248,
+          "centroid": 2068.4,
+          "channel": "driver",
+          "duration_s": 0.413
+        },
+        {
+          "start": 4.309,
+          "end": 5.589,
+          "hnr": 9.633,
+          "centroid": 1801.6,
+          "channel": "driver",
+          "duration_s": 1.28
+        }
+      ],
+      "driver_speech_s": 1.693,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.693,
+        "voiced_s": 1.587,
+        "f0_mean": 198.2436,
+        "f0_std": 21.0717,
+        "f0_range": 31.3052,
+        "voiced_fraction": 0.5076,
+        "rms_mean": 0.1119,
+        "intensity_mean": 69.5918,
+        "intensity_std": 7.3759,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5705,
+        "shimmer": 11.6502,
+        "hnr": 9.7666,
+        "word_count": 11,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4731,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Dutch_Grand_Prix_MAXVER01_1_20240825_153745",
+      "lap_number": 28,
+      "transcription": "Box and Pitconfirm acts Box Pitconfirm, be Strat Twelve in pit lane.",
+      "segments": [
+        {
+          "start": 0.588,
+          "end": 5.135,
+          "hnr": -1.17,
+          "centroid": 2576.5,
+          "channel": "driver",
+          "duration_s": 4.547
+        }
+      ],
+      "driver_speech_s": 4.547,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 4.547,
+        "voiced_s": 4.453,
+        "f0_mean": 121.2113,
+        "f0_std": 30.8597,
+        "f0_range": 80.9471,
+        "voiced_fraction": 0.1361,
+        "rms_mean": 0.1154,
+        "intensity_mean": 73.223,
+        "intensity_std": 4.6688,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0245,
+        "shimmer": 9.237,
+        "hnr": -1.1531,
+        "word_count": 12,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Dutch_Grand_Prix_MAXVER01_1_20240825_163606",
+      "lap_number": 72,
+      "transcription": "So good job, Max. We got what we thought we were today, so head down. Nice job. Yeah, difficult race, sad, but it's okay. Yeah, good drive, Max. We weren't quick enough today, but you got everything that there was in the car, so well done, damage limitation.",
+      "segments": [
+        {
+          "start": 3.031,
+          "end": 4.377,
+          "hnr": 2.296,
+          "centroid": 2274.9,
+          "channel": "driver",
+          "duration_s": 1.346
+        },
+        {
+          "start": 4.591,
+          "end": 7.951,
+          "hnr": 2.827,
+          "centroid": 1565.9,
+          "channel": "engineer",
+          "duration_s": 3.36
+        },
+        {
+          "start": 8.684,
+          "end": 9.137,
+          "hnr": 11.88,
+          "centroid": 589.1,
+          "channel": "engineer",
+          "duration_s": 0.453
+        },
+        {
+          "start": 9.511,
+          "end": 9.884,
+          "hnr": 14.901,
+          "centroid": 461.1,
+          "channel": "engineer",
+          "duration_s": 0.373
+        },
+        {
+          "start": 11.111,
+          "end": 11.577,
+          "hnr": 10.521,
+          "centroid": 1966.1,
+          "channel": "driver",
+          "duration_s": 0.466
+        },
+        {
+          "start": 13.777,
+          "end": 14.631,
+          "hnr": 12.053,
+          "centroid": 1466.4,
+          "channel": "engineer",
+          "duration_s": 0.854
+        },
+        {
+          "start": 15.391,
+          "end": 16.271,
+          "hnr": 5.941,
+          "centroid": 2582.5,
+          "channel": "driver",
+          "duration_s": 0.88
+        },
+        {
+          "start": 16.284,
+          "end": 16.937,
+          "hnr": 10.536,
+          "centroid": 907.6,
+          "channel": "engineer",
+          "duration_s": 0.653
+        },
+        {
+          "start": 16.951,
+          "end": 21.151,
+          "hnr": 4.822,
+          "centroid": 1754.4,
+          "channel": "driver",
+          "duration_s": 4.2
+        }
+      ],
+      "driver_speech_s": 6.892,
+      "engineer_speech_s": 5.693,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 6.892,
+        "voiced_s": 6.693,
+        "f0_mean": 112.5733,
+        "f0_std": 20.2509,
+        "f0_range": 69.2916,
+        "voiced_fraction": 0.4945,
+        "rms_mean": 0.0727,
+        "intensity_mean": 67.9991,
+        "intensity_std": 5.7244,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6931,
+        "shimmer": 10.3774,
+        "hnr": 4.8251,
+        "word_count": 26,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6196,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      },
+      "engineer_prosody": {
+        "duration_s": 5.693,
+        "voiced_s": 5.56,
+        "f0_mean": 121.0297,
+        "f0_std": 29.468,
+        "f0_range": 81.1285,
+        "voiced_fraction": 0.4934,
+        "rms_mean": 0.0953,
+        "intensity_mean": 69.5936,
+        "intensity_std": 6.9196,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7238,
+        "shimmer": 9.1677,
+        "hnr": 7.0552,
+        "word_count": 22,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5389,
+        "word_count_estimated": true,
+        "segments_spliced": 5
+      }
+    }
+  ]
+}

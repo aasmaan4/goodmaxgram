@@ -1,0 +1,278 @@
+{
+  "race_id": "2023_Qatar_Grand_Prix",
+  "driver_id": "ESTOCO01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 885.0,
+    "driver": 1716.1
+  },
+  "decision_boundary_hz": 1300.6,
+  "separation_ratio": 3.142,
+  "segments_pooled": 14,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Qatar_Grand_Prix_ESTOCO01_31_20231008_171747",
+      "lap_number": null,
+      "transcription": "Okay, mate, we are going to the grid now. The last two starts have been spot on. Very, very good.",
+      "segments": [
+        {
+          "start": 1.389,
+          "end": 1.776,
+          "hnr": 6.874,
+          "centroid": 619.8,
+          "channel": "engineer",
+          "duration_s": 0.387
+        },
+        {
+          "start": 2.696,
+          "end": 3.069,
+          "hnr": 9.785,
+          "centroid": 472.5,
+          "channel": "engineer",
+          "duration_s": 0.373
+        },
+        {
+          "start": 7.016,
+          "end": 7.403,
+          "hnr": 9.645,
+          "centroid": 466.1,
+          "channel": "engineer",
+          "duration_s": 0.387
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.147,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.147,
+        "voiced_s": 1.053,
+        "f0_mean": 115.0352,
+        "f0_std": 12.5615,
+        "f0_range": 42.2683,
+        "voiced_fraction": 0.7159,
+        "rms_mean": 0.129,
+        "intensity_mean": 73.6265,
+        "intensity_std": 5.8853,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9973,
+        "shimmer": 12.6772,
+        "hnr": 8.3067,
+        "word_count": 20,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.8093,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Qatar_Grand_Prix_ESTOCO01_31_20231008_175617",
+      "lap_number": null,
+      "transcription": "Yep. All right.",
+      "segments": [],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Qatar_Grand_Prix_ESTOCO01_31_20231008_181607",
+      "lap_number": 7,
+      "transcription": "Okay, so now we have lap time deleted, turn 12 track limits.",
+      "segments": [
+        {
+          "start": 1.64,
+          "end": 2.373,
+          "hnr": 8.787,
+          "centroid": 809.5,
+          "channel": "engineer",
+          "duration_s": 0.733
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.733,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Qatar_Grand_Prix_ESTOCO01_31_20231008_192635",
+      "lap_number": 54,
+      "transcription": "Real ability concern or no?",
+      "segments": [
+        {
+          "start": 1.709,
+          "end": 2.309,
+          "hnr": 9.871,
+          "centroid": 1411.4,
+          "channel": "driver",
+          "duration_s": 0.6
+        }
+      ],
+      "driver_speech_s": 0.6,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Qatar_Grand_Prix_ESTOCO01_31_20231008_192638",
+      "lap_number": 54,
+      "transcription": "No, it's just to help SOC control, but keep doing it, please.",
+      "segments": [
+        {
+          "start": 1.493,
+          "end": 2.347,
+          "hnr": 5.49,
+          "centroid": 1202.35,
+          "channel": "engineer",
+          "duration_s": 0.854
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.854,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 0.854,
+        "voiced_s": 0.747,
+        "f0_mean": 125.6828,
+        "f0_std": 9.1102,
+        "f0_range": 27.7397,
+        "voiced_fraction": 0.4,
+        "rms_mean": 0.0743,
+        "intensity_mean": 67.5921,
+        "intensity_std": 6.7188,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.5342,
+        "shimmer": 13.3863,
+        "hnr": 4.9664,
+        "word_count": 12,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Qatar_Grand_Prix_ESTOCO01_31_20231008_194100",
+      "lap_number": 57,
+      "transcription": "I didn't tell you I threw up by lap 15, so yeah. Good job, guys. Okay, mate, you alright in there? Better at the end, less pushing. Yeah, copy that. Okay, nice and steady on the way in. Sergeant stopped actually for feeling unwell as well. Yeah, excellent race, guys. The car was on rail on that last run.",
+      "segments": [
+        {
+          "start": 2.219,
+          "end": 2.912,
+          "hnr": 10.724,
+          "centroid": 1089.3,
+          "channel": "engineer",
+          "duration_s": 0.693
+        },
+        {
+          "start": 6.739,
+          "end": 7.259,
+          "hnr": 8.407,
+          "centroid": 1204.2,
+          "channel": "engineer",
+          "duration_s": 0.52
+        },
+        {
+          "start": 8.539,
+          "end": 8.899,
+          "hnr": 13.884,
+          "centroid": 521.5,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 10.779,
+          "end": 11.205,
+          "hnr": 7.811,
+          "centroid": 1922.9,
+          "channel": "driver",
+          "duration_s": 0.426
+        },
+        {
+          "start": 13.072,
+          "end": 13.485,
+          "hnr": 7.773,
+          "centroid": 1814.0,
+          "channel": "driver",
+          "duration_s": 0.413
+        },
+        {
+          "start": 19.979,
+          "end": 20.885,
+          "hnr": 9.775,
+          "centroid": 882.9,
+          "channel": "engineer",
+          "duration_s": 0.906
+        },
+        {
+          "start": 21.245,
+          "end": 21.605,
+          "hnr": 8.732,
+          "centroid": 1264.8,
+          "channel": "engineer",
+          "duration_s": 0.36
+        }
+      ],
+      "driver_speech_s": 0.839,
+      "engineer_speech_s": 2.839,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 0.839,
+        "voiced_s": 0.733,
+        "f0_mean": 130.2193,
+        "f0_std": 16.5348,
+        "f0_range": 43.9782,
+        "voiced_fraction": 0.6094,
+        "rms_mean": 0.0833,
+        "intensity_mean": 67.6856,
+        "intensity_std": 6.2559,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5466,
+        "shimmer": 10.911,
+        "hnr": 7.502,
+        "word_count": 13,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6899,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 2.839,
+        "voiced_s": 2.733,
+        "f0_mean": 127.2925,
+        "f0_std": 12.7064,
+        "f0_range": 39.1657,
+        "voiced_fraction": 0.8304,
+        "rms_mean": 0.0904,
+        "intensity_mean": 69.377,
+        "intensity_std": 6.0325,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.2466,
+        "shimmer": 8.8454,
+        "hnr": 10.2169,
+        "word_count": 46,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.8536,
+        "word_count_estimated": true,
+        "segments_spliced": 5
+      }
+    }
+  ]
+}

@@ -1,0 +1,973 @@
+{
+  "race_id": "2023_Saudi_Arabian_Grand_Prix",
+  "driver_id": "MAXVER01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 994.8,
+    "driver": 1920.7
+  },
+  "decision_boundary_hz": 1457.8,
+  "separation_ratio": 2.765,
+  "segments_pooled": 67,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Saudi_Arabian_Grand_Prix_MAXVER01_1_20230319_162444",
+      "lap_number": null,
+      "transcription": "I keep sliding off my heel rest on the brake pedal. Maybe we need to clean it. It's really slippery. Understood. Thank you.",
+      "segments": [
+        {
+          "start": 2.749,
+          "end": 3.336,
+          "hnr": 8.161,
+          "centroid": 1577.4,
+          "channel": "driver",
+          "duration_s": 0.587
+        },
+        {
+          "start": 3.403,
+          "end": 5.229,
+          "hnr": 10.348,
+          "centroid": 894.8,
+          "channel": "engineer",
+          "duration_s": 1.826
+        },
+        {
+          "start": 6.243,
+          "end": 7.229,
+          "hnr": 12.147,
+          "centroid": 395.9,
+          "channel": "engineer",
+          "duration_s": 0.986
+        },
+        {
+          "start": 8.109,
+          "end": 8.549,
+          "hnr": 8.132,
+          "centroid": 1845.1,
+          "channel": "driver",
+          "duration_s": 0.44
+        },
+        {
+          "start": 11.416,
+          "end": 12.149,
+          "hnr": 3.129,
+          "centroid": 1241.8,
+          "channel": "engineer",
+          "duration_s": 0.733
+        }
+      ],
+      "driver_speech_s": 1.027,
+      "engineer_speech_s": 3.545,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.027,
+        "voiced_s": 0.933,
+        "f0_mean": 171.1564,
+        "f0_std": 15.3486,
+        "f0_range": 40.1636,
+        "voiced_fraction": 0.7089,
+        "rms_mean": 0.1591,
+        "intensity_mean": 76.1208,
+        "intensity_std": 4.6837,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.0977,
+        "shimmer": 11.9427,
+        "hnr": 8.165,
+        "word_count": 5,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.8229,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 3.545,
+        "voiced_s": 3.387,
+        "f0_mean": 152.4272,
+        "f0_std": 32.148,
+        "f0_range": 121.6509,
+        "voiced_fraction": 0.6929,
+        "rms_mean": 0.1537,
+        "intensity_mean": 74.6132,
+        "intensity_std": 6.6946,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.5765,
+        "shimmer": 11.3102,
+        "hnr": 9.2154,
+        "word_count": 18,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5947,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Saudi_Arabian_Grand_Prix_MAXVER01_1_20230319_171820",
+      "lap_number": 10,
+      "transcription": "I'm a lot of oversight entry to the corner.",
+      "segments": [
+        {
+          "start": 1.709,
+          "end": 4.656,
+          "hnr": 9.532,
+          "centroid": 1038.2,
+          "channel": "engineer",
+          "duration_s": 2.947
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.947,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.947,
+        "voiced_s": 2.853,
+        "f0_mean": 214.3303,
+        "f0_std": 42.628,
+        "f0_range": 165.701,
+        "voiced_fraction": 0.6767,
+        "rms_mean": 0.1845,
+        "intensity_mean": 75.3723,
+        "intensity_std": 7.5301,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3758,
+        "shimmer": 8.5637,
+        "hnr": 9.5459,
+        "word_count": 9,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Saudi_Arabian_Grand_Prix_MAXVER01_1_20230319_172412",
+      "lap_number": 13,
+      "transcription": "Okay, front wing update for the next sip, please, Matt. One degree less, I think. Understood.",
+      "segments": [
+        {
+          "start": 2.841,
+          "end": 3.241,
+          "hnr": 5.45,
+          "centroid": 663.3,
+          "channel": "engineer",
+          "duration_s": 0.4
+        },
+        {
+          "start": 3.481,
+          "end": 4.868,
+          "hnr": -1.665,
+          "centroid": 2601.6,
+          "channel": "driver",
+          "duration_s": 1.387
+        },
+        {
+          "start": 5.135,
+          "end": 7.521,
+          "hnr": 5.56,
+          "centroid": 1315.2,
+          "channel": "engineer",
+          "duration_s": 2.386
+        },
+        {
+          "start": 7.681,
+          "end": 8.455,
+          "hnr": -0.184,
+          "centroid": 2740.0,
+          "channel": "driver",
+          "duration_s": 0.774
+        }
+      ],
+      "driver_speech_s": 2.161,
+      "engineer_speech_s": 2.786,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.161,
+        "voiced_s": 2.067,
+        "f0_mean": 120.3995,
+        "f0_std": 10.6643,
+        "f0_range": 34.7634,
+        "voiced_fraction": 0.1479,
+        "rms_mean": 0.0765,
+        "intensity_mean": 70.1955,
+        "intensity_std": 3.7104,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1226,
+        "shimmer": 16.9205,
+        "hnr": -1.5872,
+        "word_count": 7,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": 0.5655,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 2.786,
+        "voiced_s": 2.68,
+        "f0_mean": 215.8218,
+        "f0_std": 48.8877,
+        "f0_range": 142.3615,
+        "voiced_fraction": 0.5297,
+        "rms_mean": 0.1489,
+        "intensity_mean": 74.0769,
+        "intensity_std": 6.2713,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.901,
+        "shimmer": 8.7281,
+        "hnr": 5.7099,
+        "word_count": 9,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4047,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Saudi_Arabian_Grand_Prix_MAXVER01_1_20230319_173122",
+      "lap_number": 18,
+      "transcription": "I'm just getting more and more blip in the beginning, it was really tricky. Yeah, that was the effective tailwind, so I'd like a heads up on the front wing update for the next stint in free air, please. Max, if you see a safety car or VSC, we are pitting. Okay, if you see a safety car or VSC, we are pitting.",
+      "segments": [
+        {
+          "start": 2.493,
+          "end": 6.053,
+          "hnr": 11.58,
+          "centroid": 912.6,
+          "channel": "engineer",
+          "duration_s": 3.56
+        },
+        {
+          "start": 6.32,
+          "end": 6.827,
+          "hnr": 3.23,
+          "centroid": 783.2,
+          "channel": "engineer",
+          "duration_s": 0.507
+        },
+        {
+          "start": 7.213,
+          "end": 8.28,
+          "hnr": 6.558,
+          "centroid": 1218.15,
+          "channel": "engineer",
+          "duration_s": 1.067
+        },
+        {
+          "start": 12.253,
+          "end": 13.147,
+          "hnr": 4.43,
+          "centroid": 1960.1,
+          "channel": "driver",
+          "duration_s": 0.894
+        },
+        {
+          "start": 13.227,
+          "end": 13.773,
+          "hnr": 9.508,
+          "centroid": 672.7,
+          "channel": "engineer",
+          "duration_s": 0.546
+        },
+        {
+          "start": 13.8,
+          "end": 14.44,
+          "hnr": 6.626,
+          "centroid": 2031.1,
+          "channel": "driver",
+          "duration_s": 0.64
+        },
+        {
+          "start": 15.64,
+          "end": 18.04,
+          "hnr": 2.347,
+          "centroid": 2021.2,
+          "channel": "driver",
+          "duration_s": 2.4
+        }
+      ],
+      "driver_speech_s": 3.934,
+      "engineer_speech_s": 5.68,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 3.934,
+        "voiced_s": 3.84,
+        "f0_mean": 133.2903,
+        "f0_std": 23.1725,
+        "f0_range": 63.7518,
+        "voiced_fraction": 0.4534,
+        "rms_mean": 0.0871,
+        "intensity_mean": 70.408,
+        "intensity_std": 5.2631,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0545,
+        "shimmer": 10.39,
+        "hnr": 3.5186,
+        "word_count": 26,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3202,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": {
+        "duration_s": 5.68,
+        "voiced_s": 5.493,
+        "f0_mean": 187.9692,
+        "f0_std": 56.0819,
+        "f0_range": 139.6267,
+        "voiced_fraction": 0.6541,
+        "rms_mean": 0.1068,
+        "intensity_mean": 70.941,
+        "intensity_std": 6.8145,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.4513,
+        "shimmer": 9.6627,
+        "hnr": 8.8967,
+        "word_count": 37,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4965,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2023_Saudi_Arabian_Grand_Prix_MAXVER01_1_20230319_174127",
+      "lap_number": 23,
+      "transcription": "Just look after them until safety DRS gets enabled. Hamilton is the car behind.",
+      "segments": [
+        {
+          "start": 1.817,
+          "end": 2.391,
+          "hnr": 6.836,
+          "centroid": 622.2,
+          "channel": "engineer",
+          "duration_s": 0.574
+        },
+        {
+          "start": 2.564,
+          "end": 3.017,
+          "hnr": 0.805,
+          "centroid": 1668.1,
+          "channel": "driver",
+          "duration_s": 0.453
+        },
+        {
+          "start": 3.124,
+          "end": 3.524,
+          "hnr": 3.897,
+          "centroid": 1021.1,
+          "channel": "engineer",
+          "duration_s": 0.4
+        },
+        {
+          "start": 4.204,
+          "end": 5.044,
+          "hnr": 2.693,
+          "centroid": 1456.8,
+          "channel": "engineer",
+          "duration_s": 0.84
+        },
+        {
+          "start": 5.897,
+          "end": 6.897,
+          "hnr": 2.433,
+          "centroid": 965.8,
+          "channel": "engineer",
+          "duration_s": 1.0
+        }
+      ],
+      "driver_speech_s": 0.453,
+      "engineer_speech_s": 2.814,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.814,
+        "voiced_s": 2.72,
+        "f0_mean": 96.299,
+        "f0_std": 26.8999,
+        "f0_range": 47.6273,
+        "voiced_fraction": 0.5045,
+        "rms_mean": 0.0537,
+        "intensity_mean": 65.8507,
+        "intensity_std": 4.9186,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.5574,
+        "shimmer": 14.3933,
+        "hnr": 3.4592,
+        "word_count": 12,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4461,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2023_Saudi_Arabian_Grand_Prix_MAXVER01_1_20230319_180500",
+      "lap_number": 38,
+      "transcription": "I feel like the drive sound is running a bit rough. It's just the B-Bowl offset that's left, Max. Can't do anything on the B-Bowl map itself. I'm even saying the drive sound. Okay, standby.",
+      "segments": [
+        {
+          "start": 2.537,
+          "end": 6.657,
+          "hnr": 10.146,
+          "centroid": 1100.3,
+          "channel": "engineer",
+          "duration_s": 4.12
+        },
+        {
+          "start": 7.404,
+          "end": 8.151,
+          "hnr": 5.655,
+          "centroid": 1628.6,
+          "channel": "driver",
+          "duration_s": 0.747
+        },
+        {
+          "start": 8.191,
+          "end": 8.991,
+          "hnr": 5.873,
+          "centroid": 1183.1,
+          "channel": "engineer",
+          "duration_s": 0.8
+        },
+        {
+          "start": 9.017,
+          "end": 12.311,
+          "hnr": 1.885,
+          "centroid": 1668.5,
+          "channel": "driver",
+          "duration_s": 3.294
+        },
+        {
+          "start": 12.737,
+          "end": 14.884,
+          "hnr": 8.975,
+          "centroid": 1235.0,
+          "channel": "engineer",
+          "duration_s": 2.147
+        },
+        {
+          "start": 15.577,
+          "end": 16.191,
+          "hnr": 7.362,
+          "centroid": 1426.9,
+          "channel": "engineer",
+          "duration_s": 0.614
+        }
+      ],
+      "driver_speech_s": 4.041,
+      "engineer_speech_s": 7.681,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 4.041,
+        "voiced_s": 3.947,
+        "f0_mean": 136.5406,
+        "f0_std": 30.5216,
+        "f0_range": 82.9375,
+        "voiced_fraction": 0.4844,
+        "rms_mean": 0.071,
+        "intensity_mean": 69.0708,
+        "intensity_std": 4.4597,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6044,
+        "shimmer": 13.3145,
+        "hnr": 2.5523,
+        "word_count": 12,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1765,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 7.681,
+        "voiced_s": 7.587,
+        "f0_mean": 221.789,
+        "f0_std": 58.4907,
+        "f0_range": 186.8295,
+        "voiced_fraction": 0.5843,
+        "rms_mean": 0.0991,
+        "intensity_mean": 70.8775,
+        "intensity_std": 5.9378,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.5042,
+        "shimmer": 8.2227,
+        "hnr": 7.6464,
+        "word_count": 23,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4375,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2023_Saudi_Arabian_Grand_Prix_MAXVER01_1_20230319_180626",
+      "lap_number": 39,
+      "transcription": "It makes like a weird noise in high speed. Okay, understood, Max. We are monitoring, I'll let you know. We are happy at the moment, Max. Later, something wrong. Okay, stand by. Keep going for the moment.",
+      "segments": [
+        {
+          "start": 2.604,
+          "end": 4.964,
+          "hnr": 8.759,
+          "centroid": 1219.1,
+          "channel": "engineer",
+          "duration_s": 2.36
+        },
+        {
+          "start": 5.591,
+          "end": 5.951,
+          "hnr": 3.827,
+          "centroid": 1264.3,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 6.337,
+          "end": 7.711,
+          "hnr": 7.846,
+          "centroid": 941.9,
+          "channel": "engineer",
+          "duration_s": 1.374
+        },
+        {
+          "start": 8.591,
+          "end": 10.124,
+          "hnr": 4.975,
+          "centroid": 1114.75,
+          "channel": "engineer",
+          "duration_s": 1.533
+        },
+        {
+          "start": 11.497,
+          "end": 13.164,
+          "hnr": 9.719,
+          "centroid": 1066.7,
+          "channel": "engineer",
+          "duration_s": 1.667
+        },
+        {
+          "start": 13.564,
+          "end": 14.284,
+          "hnr": 6.751,
+          "centroid": 1075.3,
+          "channel": "engineer",
+          "duration_s": 0.72
+        },
+        {
+          "start": 15.031,
+          "end": 15.391,
+          "hnr": 7.224,
+          "centroid": 505.0,
+          "channel": "engineer",
+          "duration_s": 0.36
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 8.374,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 8.374,
+        "voiced_s": 8.253,
+        "f0_mean": 177.7437,
+        "f0_std": 66.5388,
+        "f0_range": 187.9355,
+        "voiced_fraction": 0.6426,
+        "rms_mean": 0.1077,
+        "intensity_mean": 71.6073,
+        "intensity_std": 5.904,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.7125,
+        "shimmer": 9.0738,
+        "hnr": 8.1102,
+        "word_count": 37,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3451,
+        "word_count_estimated": true,
+        "segments_spliced": 7
+      }
+    },
+    {
+      "clip_id": "2023_Saudi_Arabian_Grand_Prix_MAXVER01_1_20230319_180706",
+      "lap_number": 39,
+      "transcription": "Okay, Max, that was track limits at 23 again. So we'd like to target a 33 0.",
+      "segments": [
+        {
+          "start": 1.74,
+          "end": 2.5,
+          "hnr": 3.405,
+          "centroid": 1085.5,
+          "channel": "engineer",
+          "duration_s": 0.76
+        },
+        {
+          "start": 3.567,
+          "end": 4.287,
+          "hnr": 6.472,
+          "centroid": 1276.6,
+          "channel": "engineer",
+          "duration_s": 0.72
+        },
+        {
+          "start": 4.873,
+          "end": 8.273,
+          "hnr": 6.621,
+          "centroid": 1171.7,
+          "channel": "engineer",
+          "duration_s": 3.4
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 4.88,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 4.88,
+        "voiced_s": 4.773,
+        "f0_mean": 110.3213,
+        "f0_std": 24.1205,
+        "f0_range": 76.1832,
+        "voiced_fraction": 0.5168,
+        "rms_mean": 0.0637,
+        "intensity_mean": 67.345,
+        "intensity_std": 5.0876,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.794,
+        "shimmer": 13.3044,
+        "hnr": 6.3264,
+        "word_count": 17,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.253,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Saudi_Arabian_Grand_Prix_MAXVER01_1_20230319_180814",
+      "lap_number": 40,
+      "transcription": "Max, any more feedback on that issue from before? Well, that's still there. Yep, understood.",
+      "segments": [
+        {
+          "start": 2.936,
+          "end": 5.243,
+          "hnr": 4.924,
+          "centroid": 1386.0,
+          "channel": "engineer",
+          "duration_s": 2.307
+        },
+        {
+          "start": 6.243,
+          "end": 8.003,
+          "hnr": 11.35,
+          "centroid": 1231.0,
+          "channel": "engineer",
+          "duration_s": 1.76
+        },
+        {
+          "start": 8.416,
+          "end": 9.123,
+          "hnr": 2.144,
+          "centroid": 1595.0,
+          "channel": "driver",
+          "duration_s": 0.707
+        }
+      ],
+      "driver_speech_s": 0.707,
+      "engineer_speech_s": 4.067,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 4.067,
+        "voiced_s": 3.973,
+        "f0_mean": 186.8513,
+        "f0_std": 64.4999,
+        "f0_range": 167.5567,
+        "voiced_fraction": 0.4255,
+        "rms_mean": 0.099,
+        "intensity_mean": 70.3454,
+        "intensity_std": 6.0298,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1215,
+        "shimmer": 8.3365,
+        "hnr": 7.5372,
+        "word_count": 13,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1974,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Saudi_Arabian_Grand_Prix_MAXVER01_1_20230319_181816",
+      "lap_number": 46,
+      "transcription": "What's the fastest path? We are not concerned about that at the moment, Max.",
+      "segments": [
+        {
+          "start": 2.9,
+          "end": 4.607,
+          "hnr": 8.428,
+          "centroid": 1495.9,
+          "channel": "driver",
+          "duration_s": 1.707
+        },
+        {
+          "start": 5.193,
+          "end": 5.793,
+          "hnr": 5.544,
+          "centroid": 541.2,
+          "channel": "engineer",
+          "duration_s": 0.6
+        },
+        {
+          "start": 6.673,
+          "end": 8.18,
+          "hnr": 3.256,
+          "centroid": 1395.7,
+          "channel": "engineer",
+          "duration_s": 1.507
+        },
+        {
+          "start": 8.927,
+          "end": 9.98,
+          "hnr": 7.081,
+          "centroid": 1234.5,
+          "channel": "engineer",
+          "duration_s": 1.053
+        }
+      ],
+      "driver_speech_s": 1.707,
+      "engineer_speech_s": 3.16,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.707,
+        "voiced_s": 1.613,
+        "f0_mean": 215.2921,
+        "f0_std": 69.5459,
+        "f0_range": 288.0004,
+        "voiced_fraction": 0.6692,
+        "rms_mean": 0.1361,
+        "intensity_mean": 73.191,
+        "intensity_std": 6.5259,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.2848,
+        "shimmer": 8.8387,
+        "hnr": 8.5111,
+        "word_count": 5,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 3.16,
+        "voiced_s": 3.067,
+        "f0_mean": 148.9064,
+        "f0_std": 60.9686,
+        "f0_range": 138.7166,
+        "voiced_fraction": 0.498,
+        "rms_mean": 0.1134,
+        "intensity_mean": 72.2657,
+        "intensity_std": 5.4994,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3173,
+        "shimmer": 8.6155,
+        "hnr": 4.8876,
+        "word_count": 9,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3399,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Saudi_Arabian_Grand_Prix_MAXVER01_1_20230319_182736",
+      "lap_number": 50,
+      "transcription": "So great recovery, well done. Yeah, not bad, that's a good result for the whole team. Great recovery, Max. That was a really good drive. Fastest lap at the end, 31 9, 1 2 finish. Sorry about yesterday, but great points today.",
+      "segments": [
+        {
+          "start": 3.084,
+          "end": 3.684,
+          "hnr": 4.872,
+          "centroid": 851.9,
+          "channel": "engineer",
+          "duration_s": 0.6
+        },
+        {
+          "start": 4.057,
+          "end": 9.764,
+          "hnr": 9.879,
+          "centroid": 740.2,
+          "channel": "engineer",
+          "duration_s": 5.707
+        },
+        {
+          "start": 10.391,
+          "end": 10.871,
+          "hnr": 10.213,
+          "centroid": 1106.8,
+          "channel": "engineer",
+          "duration_s": 0.48
+        },
+        {
+          "start": 11.404,
+          "end": 12.164,
+          "hnr": 10.764,
+          "centroid": 1131.3,
+          "channel": "engineer",
+          "duration_s": 0.76
+        },
+        {
+          "start": 13.751,
+          "end": 14.111,
+          "hnr": 10.207,
+          "centroid": 1088.7,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 15.777,
+          "end": 17.057,
+          "hnr": 7.655,
+          "centroid": 2153.25,
+          "channel": "driver",
+          "duration_s": 1.28
+        },
+        {
+          "start": 18.591,
+          "end": 19.151,
+          "hnr": 5.61,
+          "centroid": 1671.6,
+          "channel": "driver",
+          "duration_s": 0.56
+        }
+      ],
+      "driver_speech_s": 1.84,
+      "engineer_speech_s": 7.907,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.84,
+        "voiced_s": 1.587,
+        "f0_mean": 146.2269,
+        "f0_std": 20.1258,
+        "f0_range": 67.9599,
+        "voiced_fraction": 0.5972,
+        "rms_mean": 0.0679,
+        "intensity_mean": 66.4541,
+        "intensity_std": 8.6317,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5345,
+        "shimmer": 8.0946,
+        "hnr": 6.231,
+        "word_count": 8,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4547,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 7.907,
+        "voiced_s": 7.64,
+        "f0_mean": 175.7046,
+        "f0_std": 41.4069,
+        "f0_range": 151.1051,
+        "voiced_fraction": 0.5278,
+        "rms_mean": 0.116,
+        "intensity_mean": 70.052,
+        "intensity_std": 7.3448,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2732,
+        "shimmer": 9.325,
+        "hnr": 9.1493,
+        "word_count": 34,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2829,
+        "word_count_estimated": true,
+        "segments_spliced": 5
+      }
+    },
+    {
+      "clip_id": "2023_Saudi_Arabian_Grand_Prix_MAXVER01_1_20230319_183033",
+      "lap_number": 50,
+      "transcription": "Yeah, I had to be a bit careful to press your lugs. Yeah, you skipped the game. It's quite tricky. You gave us the willies about hearing those noises, that's for sure. Yeah.",
+      "segments": [
+        {
+          "start": 1.561,
+          "end": 6.708,
+          "hnr": 7.859,
+          "centroid": 884.367,
+          "channel": "engineer",
+          "duration_s": 5.147
+        },
+        {
+          "start": 7.401,
+          "end": 10.575,
+          "hnr": 7.342,
+          "centroid": 1024.7,
+          "channel": "engineer",
+          "duration_s": 3.174
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 8.321,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 8.321,
+        "voiced_s": 7.92,
+        "f0_mean": 154.2632,
+        "f0_std": 26.6494,
+        "f0_range": 92.8439,
+        "voiced_fraction": 0.4683,
+        "rms_mean": 0.1194,
+        "intensity_mean": 70.6082,
+        "intensity_std": 8.1357,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2385,
+        "shimmer": 11.3237,
+        "hnr": 5.8431,
+        "word_count": 33,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.0769,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    }
+  ]
+}

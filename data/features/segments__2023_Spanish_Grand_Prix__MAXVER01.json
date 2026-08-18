@@ -1,0 +1,716 @@
+{
+  "race_id": "2023_Spanish_Grand_Prix",
+  "driver_id": "MAXVER01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 985.8,
+    "driver": 2490.8
+  },
+  "decision_boundary_hz": 1738.3,
+  "separation_ratio": 3.943,
+  "segments_pooled": 47,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Spanish_Grand_Prix_MAXVER01_1_20230604_142214",
+      "lap_number": 15,
+      "transcription": "Your next send, I need three clicks more. Swing.",
+      "segments": [
+        {
+          "start": 1.575,
+          "end": 5.068,
+          "hnr": 5.899,
+          "centroid": 1316.7,
+          "channel": "engineer",
+          "duration_s": 3.493
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.493,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.493,
+        "voiced_s": 3.387,
+        "f0_mean": 207.4487,
+        "f0_std": 38.5532,
+        "f0_range": 142.8319,
+        "voiced_fraction": 0.413,
+        "rms_mean": 0.1558,
+        "intensity_mean": 73.3091,
+        "intensity_std": 6.5672,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8716,
+        "shimmer": 10.3511,
+        "hnr": 5.8135,
+        "word_count": 9,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Spanish_Grand_Prix_MAXVER01_1_20230604_150021",
+      "lap_number": 43,
+      "transcription": "Okay Max, thoughts on this tire? Well not amazing. Let's see if Tim will have some struggle a lot with like under braking the front is overheating.",
+      "segments": [
+        {
+          "start": 3.607,
+          "end": 5.873,
+          "hnr": 4.259,
+          "centroid": 2068.2,
+          "channel": "driver",
+          "duration_s": 2.266
+        },
+        {
+          "start": 6.153,
+          "end": 14.18,
+          "hnr": 8.851,
+          "centroid": 1311.9,
+          "channel": "engineer",
+          "duration_s": 8.027
+        }
+      ],
+      "driver_speech_s": 2.266,
+      "engineer_speech_s": 8.027,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.266,
+        "voiced_s": 2.16,
+        "f0_mean": 144.7949,
+        "f0_std": 19.3477,
+        "f0_range": 63.7304,
+        "voiced_fraction": 0.2247,
+        "rms_mean": 0.0513,
+        "intensity_mean": 64.1885,
+        "intensity_std": 5.7609,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3196,
+        "shimmer": 13.436,
+        "hnr": 4.0227,
+        "word_count": 6,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 8.027,
+        "voiced_s": 7.92,
+        "f0_mean": 212.8416,
+        "f0_std": 41.7864,
+        "f0_range": 152.1015,
+        "voiced_fraction": 0.5446,
+        "rms_mean": 0.0774,
+        "intensity_mean": 68.0709,
+        "intensity_std": 6.0921,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3858,
+        "shimmer": 11.7021,
+        "hnr": 8.2761,
+        "word_count": 21,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Spanish_Grand_Prix_MAXVER01_1_20230604_150251",
+      "lap_number": 46,
+      "transcription": "I just complained about the fronts of heating and of braking. How do you want me to solve that then? So, yes, that was a recommendation. Just wondering whether we could open the diff and back on the torque bias.",
+      "segments": [
+        {
+          "start": 1.829,
+          "end": 2.283,
+          "hnr": 10.64,
+          "centroid": 574.4,
+          "channel": "engineer",
+          "duration_s": 0.454
+        },
+        {
+          "start": 2.789,
+          "end": 7.896,
+          "hnr": 12.123,
+          "centroid": 771.3,
+          "channel": "engineer",
+          "duration_s": 5.107
+        },
+        {
+          "start": 8.363,
+          "end": 10.376,
+          "hnr": 7.811,
+          "centroid": 1064.9,
+          "channel": "engineer",
+          "duration_s": 2.013
+        },
+        {
+          "start": 11.269,
+          "end": 13.883,
+          "hnr": 5.003,
+          "centroid": 1315.1,
+          "channel": "engineer",
+          "duration_s": 2.614
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 10.188,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 10.188,
+        "voiced_s": 10.04,
+        "f0_mean": 176.5416,
+        "f0_std": 54.5101,
+        "f0_range": 167.5449,
+        "voiced_fraction": 0.4729,
+        "rms_mean": 0.0658,
+        "intensity_mean": 65.1222,
+        "intensity_std": 7.4443,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2297,
+        "shimmer": 12.5728,
+        "hnr": 9.2026,
+        "word_count": 40,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1548,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2023_Spanish_Grand_Prix_MAXVER01_1_20230604_150432",
+      "lap_number": 47,
+      "transcription": "Okay, Max, that's your second warning for track limits. First one was turn nine, this one was turn five. What? Track limits, two warnings.",
+      "segments": [
+        {
+          "start": 3.272,
+          "end": 5.312,
+          "hnr": 6.287,
+          "centroid": 2583.4,
+          "channel": "driver",
+          "duration_s": 2.04
+        },
+        {
+          "start": 5.925,
+          "end": 6.405,
+          "hnr": 7.597,
+          "centroid": 1091.3,
+          "channel": "engineer",
+          "duration_s": 0.48
+        },
+        {
+          "start": 7.832,
+          "end": 10.019,
+          "hnr": 3.497,
+          "centroid": 2230.5,
+          "channel": "driver",
+          "duration_s": 2.187
+        },
+        {
+          "start": 11.859,
+          "end": 14.405,
+          "hnr": -1.614,
+          "centroid": 2757.4,
+          "channel": "driver",
+          "duration_s": 2.546
+        }
+      ],
+      "driver_speech_s": 6.773,
+      "engineer_speech_s": 0.48,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 6.773,
+        "voiced_s": 6.613,
+        "f0_mean": 119.8821,
+        "f0_std": 24.2134,
+        "f0_range": 78.3759,
+        "voiced_fraction": 0.1989,
+        "rms_mean": 0.0661,
+        "intensity_mean": 66.1966,
+        "intensity_std": 6.35,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7906,
+        "shimmer": 9.4591,
+        "hnr": 1.4565,
+        "word_count": 22,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": 0.3916,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Spanish_Grand_Prix_MAXVER01_1_20230604_151103",
+      "lap_number": 52,
+      "transcription": "It's just like these hot tires have no grip. Just sliding everywhere. Understood.",
+      "segments": [
+        {
+          "start": 3.832,
+          "end": 7.859,
+          "hnr": 7.468,
+          "centroid": 1603.7,
+          "channel": "engineer",
+          "duration_s": 4.027
+        },
+        {
+          "start": 8.099,
+          "end": 9.245,
+          "hnr": 2.716,
+          "centroid": 2565.2,
+          "channel": "driver",
+          "duration_s": 1.146
+        }
+      ],
+      "driver_speech_s": 1.146,
+      "engineer_speech_s": 4.027,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.146,
+        "voiced_s": 1.04,
+        "f0_mean": 114.1464,
+        "f0_std": 23.7527,
+        "f0_range": 50.4619,
+        "voiced_fraction": 0.0795,
+        "rms_mean": 0.0491,
+        "intensity_mean": 65.158,
+        "intensity_std": 4.6251,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4966,
+        "shimmer": 7.652,
+        "hnr": 2.7156,
+        "word_count": 3,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 4.027,
+        "voiced_s": 3.933,
+        "f0_mean": 222.6465,
+        "f0_std": 40.5105,
+        "f0_range": 133.2936,
+        "voiced_fraction": 0.489,
+        "rms_mean": 0.0707,
+        "intensity_mean": 67.2535,
+        "intensity_std": 6.1828,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1369,
+        "shimmer": 10.9884,
+        "hnr": 6.4823,
+        "word_count": 10,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Spanish_Grand_Prix_MAXVER01_1_20230604_152150",
+      "lap_number": 59,
+      "transcription": "Okay, Max, that was a third stroke on track limits. Where? Turn 10. You've now been given the black and white flag. You are 18 seconds ahead of Hamilton. No risks required, Max.",
+      "segments": [
+        {
+          "start": 2.512,
+          "end": 4.005,
+          "hnr": 7.232,
+          "centroid": 1017.4,
+          "channel": "engineer",
+          "duration_s": 1.493
+        },
+        {
+          "start": 8.645,
+          "end": 9.085,
+          "hnr": 10.944,
+          "centroid": 643.3,
+          "channel": "engineer",
+          "duration_s": 0.44
+        },
+        {
+          "start": 10.539,
+          "end": 14.059,
+          "hnr": 4.408,
+          "centroid": 1182.4,
+          "channel": "engineer",
+          "duration_s": 3.52
+        },
+        {
+          "start": 16.219,
+          "end": 16.659,
+          "hnr": 7.094,
+          "centroid": 1151.2,
+          "channel": "engineer",
+          "duration_s": 0.44
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 5.893,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 5.893,
+        "voiced_s": 5.773,
+        "f0_mean": 128.7486,
+        "f0_std": 37.6007,
+        "f0_range": 128.8158,
+        "voiced_fraction": 0.4359,
+        "rms_mean": 0.0897,
+        "intensity_mean": 68.7602,
+        "intensity_std": 6.7053,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6958,
+        "shimmer": 9.6674,
+        "hnr": 6.0715,
+        "word_count": 33,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5834,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2023_Spanish_Grand_Prix_MAXVER01_1_20230604_152346",
+      "lap_number": 61,
+      "transcription": "What's my passes up? Yours is a 17-3. Like I say, you've been given a black and white flag, so we cannot afford anything.",
+      "segments": [
+        {
+          "start": 4.709,
+          "end": 5.483,
+          "hnr": 7.649,
+          "centroid": 1647.8,
+          "channel": "engineer",
+          "duration_s": 0.774
+        },
+        {
+          "start": 6.189,
+          "end": 12.469,
+          "hnr": 5.506,
+          "centroid": 1441.7,
+          "channel": "engineer",
+          "duration_s": 6.28
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 7.054,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 7.054,
+        "voiced_s": 6.96,
+        "f0_mean": 137.0538,
+        "f0_std": 31.6322,
+        "f0_range": 110.3489,
+        "voiced_fraction": 0.4759,
+        "rms_mean": 0.0877,
+        "intensity_mean": 69.5469,
+        "intensity_std": 5.9348,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.899,
+        "shimmer": 11.1604,
+        "hnr": 5.792,
+        "word_count": 24,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.091,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Spanish_Grand_Prix_MAXVER01_1_20230604_152604",
+      "lap_number": 63,
+      "transcription": "Okay, now can you bring it home within the white lines? Thank you. Yeah, yeah.",
+      "segments": [
+        {
+          "start": 3.791,
+          "end": 7.537,
+          "hnr": 2.452,
+          "centroid": 2078.6,
+          "channel": "driver",
+          "duration_s": 3.746
+        },
+        {
+          "start": 8.084,
+          "end": 8.777,
+          "hnr": 9.215,
+          "centroid": 1119.2,
+          "channel": "engineer",
+          "duration_s": 0.693
+        }
+      ],
+      "driver_speech_s": 3.746,
+      "engineer_speech_s": 0.693,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 3.746,
+        "voiced_s": 3.627,
+        "f0_mean": 103.7026,
+        "f0_std": 8.3463,
+        "f0_range": 25.3818,
+        "voiced_fraction": 0.2432,
+        "rms_mean": 0.0793,
+        "intensity_mean": 67.4011,
+        "intensity_std": 7.2069,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.2863,
+        "shimmer": 11.3925,
+        "hnr": 2.4593,
+        "word_count": 13,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Spanish_Grand_Prix_MAXVER01_1_20230604_153249",
+      "lap_number": 66,
+      "transcription": "Well controlled, Max. Another win. Yeah, good race, Ed. Again, very, very lovely result. Well done, Max. That was mega. Very well controlled, even though you went over the white lines a few times. Yeah, just within the limit. Very well done. Very well controlled. Masterclass. Yeah, really good weekend. So, thank you very much to everyone.",
+      "segments": [
+        {
+          "start": 4.868,
+          "end": 5.468,
+          "hnr": null,
+          "centroid": 3269.7,
+          "channel": "driver",
+          "duration_s": 0.6
+        },
+        {
+          "start": 5.961,
+          "end": 6.455,
+          "hnr": 14.134,
+          "centroid": 643.6,
+          "channel": "engineer",
+          "duration_s": 0.494
+        },
+        {
+          "start": 7.121,
+          "end": 7.548,
+          "hnr": 14.031,
+          "centroid": 670.6,
+          "channel": "engineer",
+          "duration_s": 0.427
+        },
+        {
+          "start": 9.228,
+          "end": 9.681,
+          "hnr": 12.151,
+          "centroid": 435.4,
+          "channel": "engineer",
+          "duration_s": 0.453
+        },
+        {
+          "start": 11.161,
+          "end": 11.601,
+          "hnr": 11.01,
+          "centroid": 1006.0,
+          "channel": "engineer",
+          "duration_s": 0.44
+        },
+        {
+          "start": 12.268,
+          "end": 12.748,
+          "hnr": 18.849,
+          "centroid": 1580.3,
+          "channel": "engineer",
+          "duration_s": 0.48
+        },
+        {
+          "start": 15.561,
+          "end": 16.375,
+          "hnr": 9.975,
+          "centroid": 755.4,
+          "channel": "engineer",
+          "duration_s": 0.814
+        },
+        {
+          "start": 19.321,
+          "end": 19.801,
+          "hnr": 12.673,
+          "centroid": 586.9,
+          "channel": "engineer",
+          "duration_s": 0.48
+        },
+        {
+          "start": 21.908,
+          "end": 22.268,
+          "hnr": 11.549,
+          "centroid": 605.7,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 26.801,
+          "end": 27.335,
+          "hnr": 12.865,
+          "centroid": 477.0,
+          "channel": "engineer",
+          "duration_s": 0.534
+        },
+        {
+          "start": 28.335,
+          "end": 28.988,
+          "hnr": 10.558,
+          "centroid": 1099.5,
+          "channel": "engineer",
+          "duration_s": 0.653
+        }
+      ],
+      "driver_speech_s": 0.6,
+      "engineer_speech_s": 5.135,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 5.135,
+        "voiced_s": 5.04,
+        "f0_mean": 164.8889,
+        "f0_std": 38.4762,
+        "f0_range": 120.722,
+        "voiced_fraction": 0.8624,
+        "rms_mean": 0.1099,
+        "intensity_mean": 72.1443,
+        "intensity_std": 5.5284,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5395,
+        "shimmer": 8.2994,
+        "hnr": 12.5155,
+        "word_count": 51,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.777,
+        "word_count_estimated": true,
+        "segments_spliced": 10
+      }
+    },
+    {
+      "clip_id": "2023_Spanish_Grand_Prix_MAXVER01_1_20230604_153450",
+      "lap_number": 66,
+      "transcription": "And we're going to send Dave Mart up today, Max. He's been with us a long time. He'll be coming to pick the constructors' trophy. Yeah, hopefully, we'll get him very, very wet. A very strong, stiff one. Major race. Nice stuff.",
+      "segments": [
+        {
+          "start": 1.509,
+          "end": 1.989,
+          "hnr": 6.511,
+          "centroid": 1362.1,
+          "channel": "engineer",
+          "duration_s": 0.48
+        },
+        {
+          "start": 2.669,
+          "end": 3.109,
+          "hnr": 9.429,
+          "centroid": 900.8,
+          "channel": "engineer",
+          "duration_s": 0.44
+        },
+        {
+          "start": 3.776,
+          "end": 4.336,
+          "hnr": 11.62,
+          "centroid": 1009.4,
+          "channel": "engineer",
+          "duration_s": 0.56
+        },
+        {
+          "start": 8.376,
+          "end": 11.523,
+          "hnr": 10.38,
+          "centroid": 606.6,
+          "channel": "engineer",
+          "duration_s": 3.147
+        },
+        {
+          "start": 12.989,
+          "end": 14.509,
+          "hnr": 1.763,
+          "centroid": 2518.9,
+          "channel": "driver",
+          "duration_s": 1.52
+        },
+        {
+          "start": 14.963,
+          "end": 16.016,
+          "hnr": 1.11,
+          "centroid": 2577.65,
+          "channel": "driver",
+          "duration_s": 1.053
+        }
+      ],
+      "driver_speech_s": 2.573,
+      "engineer_speech_s": 4.627,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.573,
+        "voiced_s": 2.467,
+        "f0_mean": 118.83,
+        "f0_std": 26.0724,
+        "f0_range": 79.5981,
+        "voiced_fraction": 0.6436,
+        "rms_mean": 0.0525,
+        "intensity_mean": 65.8956,
+        "intensity_std": 4.6586,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.893,
+        "shimmer": 14.2905,
+        "hnr": 4.8747,
+        "word_count": 15,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.15,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 4.627,
+        "voiced_s": 4.227,
+        "f0_mean": 163.3684,
+        "f0_std": 39.8963,
+        "f0_range": 138.7527,
+        "voiced_fraction": 0.6676,
+        "rms_mean": 0.1066,
+        "intensity_mean": 69.6085,
+        "intensity_std": 7.337,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9202,
+        "shimmer": 12.1568,
+        "hnr": 10.3955,
+        "word_count": 27,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5379,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    }
+  ]
+}

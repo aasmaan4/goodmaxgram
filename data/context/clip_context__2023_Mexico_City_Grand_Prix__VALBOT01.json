@@ -1,0 +1,460 @@
+{
+  "meta": {
+    "race_id": "2023_Mexico_City_Grand_Prix",
+    "driver_id": "VALBOT01",
+    "driver_number": 77,
+    "session_key": 9181,
+    "meeting_key": 1223,
+    "gmt_offset": "-06:00:00",
+    "location": "Mexico City",
+    "meeting_name": "Mexico City Grand Prix",
+    "driver_full_name": "Valtteri BOTTAS",
+    "driver_acronym": "BOT",
+    "team_name": "Alfa Romeo",
+    "headshot_url": "https://www.formula1.com/content/dam/fom-website/drivers/V/VALBOT01_Valtteri_Bottas/valbot01.png.transform/1col/image.png",
+    "source": "OpenF1 api.openf1.org/v1 (unofficial, not F1-affiliated)",
+    "track_outline": [
+      [
+        -2432,
+        265
+      ],
+      [
+        -2432,
+        324
+      ],
+      [
+        -2426,
+        216
+      ],
+      [
+        -2424,
+        395
+      ],
+      [
+        -2409,
+        467
+      ],
+      [
+        -2403,
+        126
+      ],
+      [
+        -2401,
+        499
+      ],
+      [
+        -2375,
+        575
+      ],
+      [
+        -2363,
+        53
+      ],
+      [
+        -2342,
+        647
+      ],
+      [
+        -2323,
+        11
+      ],
+      [
+        -2288,
+        -12
+      ],
+      [
+        -2280,
+        751
+      ],
+      [
+        -2231,
+        -38
+      ],
+      [
+        -2228,
+        820
+      ],
+      [
+        -2185,
+        -51
+      ],
+      [
+        -2129,
+        924
+      ],
+      [
+        -2122,
+        -63
+      ],
+      [
+        -1994,
+        -81
+      ],
+      [
+        -1979,
+        1042
+      ],
+      [
+        -1925,
+        1076
+      ],
+      [
+        -1849,
+        -101
+      ],
+      [
+        -1759,
+        1158
+      ],
+      [
+        -1705,
+        -126
+      ],
+      [
+        -1642,
+        -139
+      ],
+      [
+        -1620,
+        1207
+      ],
+      [
+        -1493,
+        -165
+      ],
+      [
+        -1493,
+        1239
+      ],
+      [
+        -1398,
+        -168
+      ],
+      [
+        -1382,
+        1260
+      ],
+      [
+        -1344,
+        -164
+      ],
+      [
+        -1302,
+        -158
+      ],
+      [
+        -1277,
+        1274
+      ],
+      [
+        -1242,
+        -141
+      ],
+      [
+        -1182,
+        -112
+      ],
+      [
+        -1113,
+        -65
+      ],
+      [
+        -1083,
+        -41
+      ],
+      [
+        -1048,
+        1286
+      ],
+      [
+        -821,
+        1280
+      ],
+      [
+        -691,
+        1271
+      ],
+      [
+        -572,
+        1260
+      ],
+      [
+        -357,
+        1234
+      ],
+      [
+        -216,
+        1216
+      ],
+      [
+        446,
+        908
+      ],
+      [
+        447,
+        908
+      ]
+    ]
+  },
+  "clips": [
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_VALBOT01_77_20231029_191453",
+      "driver_id": "VALBOT01",
+      "driver_number": 77,
+      "message_timestamp_utc": "2023-10-29T19:15:37.028000+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "I think I would go for pedal 10 just to test the balance as well for. So the 1, 2, 3. Okay, copy. Last on pedal 7. Understood, copy. Boat RS.",
+      "transcription_chars": 141,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_VALBOT01_77_20231029_195723",
+      "driver_id": "VALBOT01",
+      "driver_number": 77,
+      "message_timestamp_utc": "2023-10-29T19:57:39.171163+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "Okay, so you should already be in mode RS with the pit limiter on. After the fire up, we'll put the car down and we'll need a static bike point. After the pull away, you can switch off pit limiter after pole position.",
+      "transcription_chars": 217,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_VALBOT01_77_20231029_204419",
+      "driver_id": "VALBOT01",
+      "driver_number": 77,
+      "message_timestamp_utc": "2023-10-29T20:44:52.574000+00:00",
+      "lap_number": 29,
+      "lap_assignment_confidence": "high",
+      "transcription": "Starting to have a bit more deck on the rear left.",
+      "transcription_chars": 50,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -2375,
+        "y": 575
+      },
+      "context": {
+        "lap_number": 29,
+        "date_start": "2023-10-29T20:43:31.122000+00:00",
+        "lap_duration": 86.401,
+        "sector_durations": [
+          29.799,
+          34.373,
+          22.229
+        ],
+        "i1_speed": 294,
+        "i2_speed": 287,
+        "st_speed": 330,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 1,
+        "tyre_age": 28,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 1,
+        "track_temp": 46.8,
+        "air_temp": 25.7,
+        "rainfall": false,
+        "humidity": 22.0,
+        "position": 9,
+        "gap_ahead": 1.79,
+        "gap_to_leader": 42.13,
+        "under_pressure": false,
+        "samples": 322,
+        "drs_open_fraction": 0.0497,
+        "drs_eligible": true,
+        "brake_variance": 44.4056,
+        "throttle_variance": 42.653,
+        "brake_applications": 10,
+        "throttle_reversals": 33,
+        "throttle_mean": 53.8354,
+        "speed_max": 332,
+        "speed_mean": 179.1335,
+        "lap_delta": 0.592,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_VALBOT01_77_20231029_205745",
+      "driver_id": "VALBOT01",
+      "driver_number": 77,
+      "message_timestamp_utc": "2023-10-29T20:58:23.260650+00:00",
+      "lap_number": 35,
+      "lap_assignment_confidence": "high",
+      "transcription": "A car crashed in front of me, it's gonna be a safety car. Copy, copy, I can see that was back to the server.",
+      "transcription_chars": 108,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 447,
+        "y": 908
+      },
+      "context": {
+        "lap_number": 35,
+        "date_start": "2023-10-29T20:53:42.471000+00:00",
+        "lap_duration": 1339.44,
+        "sector_durations": [
+          null,
+          35.259,
+          49.503
+        ],
+        "i1_speed": 215,
+        "i2_speed": 232,
+        "st_speed": 280,
+        "is_pit_out_lap": true,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 3,
+        "tyre_age": 3,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 8,
+        "track_temp": 46.7,
+        "air_temp": 25.9,
+        "rainfall": false,
+        "humidity": 22.0,
+        "position": 16,
+        "gap_ahead": 1.887,
+        "gap_to_leader": 39.15,
+        "under_pressure": false,
+        "samples": 5024,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 42.6252,
+        "throttle_variance": 41.7866,
+        "brake_applications": 24,
+        "throttle_reversals": 44,
+        "throttle_mean": 22.3736,
+        "speed_max": 284,
+        "speed_mean": 11.2006,
+        "lap_delta": null,
+        "excluded_reason": "out_lap"
+      }
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_VALBOT01_77_20231029_210621",
+      "driver_id": "VALBOT01",
+      "driver_number": 77,
+      "message_timestamp_utc": "2023-10-29T21:06:49.457000+00:00",
+      "lap_number": 35,
+      "lap_assignment_confidence": "high",
+      "transcription": "Will be a standing start. Race resumption will be a standing start.",
+      "transcription_chars": 67,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 446,
+        "y": 908
+      },
+      "context": {
+        "lap_number": 35,
+        "date_start": "2023-10-29T20:53:42.471000+00:00",
+        "lap_duration": 1339.44,
+        "sector_durations": [
+          null,
+          35.259,
+          49.503
+        ],
+        "i1_speed": 215,
+        "i2_speed": 232,
+        "st_speed": 280,
+        "is_pit_out_lap": true,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 3,
+        "tyre_age": 3,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 8,
+        "track_temp": 46.7,
+        "air_temp": 25.9,
+        "rainfall": false,
+        "humidity": 22.0,
+        "position": 16,
+        "gap_ahead": 1.887,
+        "gap_to_leader": 39.15,
+        "under_pressure": false,
+        "samples": 5024,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 42.6252,
+        "throttle_variance": 41.7866,
+        "brake_applications": 24,
+        "throttle_reversals": 44,
+        "throttle_mean": 22.3736,
+        "speed_max": 284,
+        "speed_mean": 11.2006,
+        "lap_delta": null,
+        "excluded_reason": "out_lap"
+      }
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_VALBOT01_77_20231029_221451",
+      "driver_id": "VALBOT01",
+      "driver_number": 77,
+      "message_timestamp_utc": "2023-10-29T22:11:21.530000+00:00",
+      "lap_number": 71,
+      "lap_assignment_confidence": "high",
+      "transcription": "That was a difficult day. Don't know how many things can go wrong in one race. But thank you for staying in there. That was P14 at the end. Yeah, coffee. I tried the best I could, but yeah, just everything went against.",
+      "transcription_chars": 219,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": {
+        "lap_number": 71,
+        "date_start": "2023-10-29T22:05:43.114000+00:00",
+        "lap_duration": 87.033,
+        "sector_durations": [
+          29.432,
+          35.07,
+          22.531
+        ],
+        "i1_speed": 289,
+        "i2_speed": 283,
+        "st_speed": 351,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 3,
+        "tyre_age": 39,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 4,
+        "track_temp": 37.3,
+        "air_temp": 26.2,
+        "rainfall": false,
+        "humidity": 19.0,
+        "position": 14,
+        "gap_ahead": 0.636,
+        "gap_to_leader": 76.414,
+        "under_pressure": true,
+        "samples": 1104,
+        "drs_open_fraction": 0.0553,
+        "drs_eligible": true,
+        "brake_variance": 49.5083,
+        "throttle_variance": 42.7435,
+        "brake_applications": 26,
+        "throttle_reversals": 55,
+        "throttle_mean": 43.173,
+        "speed_max": 353,
+        "speed_mean": 105.6957,
+        "lap_delta": null,
+        "excluded_reason": "non_green"
+      }
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "race_id": "2024_Belgian_Grand_Prix",
+  "driver_id": "NICHUL01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 1132.3,
+    "driver": 2176.9
+  },
+  "decision_boundary_hz": 1654.6,
+  "separation_ratio": 3.379,
+  "segments_pooled": 14,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2024_Belgian_Grand_Prix_NICHUL01_27_20240728_150737",
+      "lap_number": 2,
+      "transcription": "Still thinking plan A for now, Nico.",
+      "segments": [
+        {
+          "start": 1.015,
+          "end": 1.428,
+          "hnr": 3.178,
+          "centroid": 2618.6,
+          "channel": "driver",
+          "duration_s": 0.413
+        },
+        {
+          "start": 1.828,
+          "end": 3.041,
+          "hnr": 11.24,
+          "centroid": 729.5,
+          "channel": "engineer",
+          "duration_s": 1.213
+        }
+      ],
+      "driver_speech_s": 0.413,
+      "engineer_speech_s": 1.213,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.213,
+        "voiced_s": 1.107,
+        "f0_mean": 137.3818,
+        "f0_std": 6.0997,
+        "f0_range": 21.0186,
+        "voiced_fraction": 0.8085,
+        "rms_mean": 0.1318,
+        "intensity_mean": 74.9039,
+        "intensity_std": 5.0483,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4542,
+        "shimmer": 8.6687,
+        "hnr": 11.5009,
+        "word_count": 5,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Belgian_Grand_Prix_NICHUL01_27_20240728_150906",
+      "lap_number": 3,
+      "transcription": "The egg doesn't feel too bad at the moment. Feels quite stable.",
+      "segments": [
+        {
+          "start": 1.191,
+          "end": 2.057,
+          "hnr": 3.722,
+          "centroid": 2335.2,
+          "channel": "driver",
+          "duration_s": 0.866
+        },
+        {
+          "start": 2.084,
+          "end": 2.444,
+          "hnr": 4.77,
+          "centroid": 1417.2,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 2.697,
+          "end": 4.617,
+          "hnr": 3.606,
+          "centroid": 2430.6,
+          "channel": "driver",
+          "duration_s": 1.92
+        }
+      ],
+      "driver_speech_s": 2.786,
+      "engineer_speech_s": 0.36,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.786,
+        "voiced_s": 2.68,
+        "f0_mean": 139.5833,
+        "f0_std": 43.9137,
+        "f0_range": 73.5739,
+        "voiced_fraction": 0.274,
+        "rms_mean": 0.0873,
+        "intensity_mean": 67.1608,
+        "intensity_std": 7.3491,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2078,
+        "shimmer": 13.1749,
+        "hnr": 3.6635,
+        "word_count": 11,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1868,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Belgian_Grand_Prix_NICHUL01_27_20240728_151043",
+      "lap_number": 4,
+      "transcription": "Medium feels okay.",
+      "segments": [
+        {
+          "start": 0.881,
+          "end": 2.481,
+          "hnr": 0.66,
+          "centroid": 1988.9,
+          "channel": "driver",
+          "duration_s": 1.6
+        }
+      ],
+      "driver_speech_s": 1.6,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.6,
+        "voiced_s": 1.507,
+        "f0_mean": 145.8165,
+        "f0_std": 13.1199,
+        "f0_range": 38.4871,
+        "voiced_fraction": 0.184,
+        "rms_mean": 0.1235,
+        "intensity_mean": 71.7611,
+        "intensity_std": 6.3396,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.8484,
+        "shimmer": 14.2204,
+        "hnr": 0.3674,
+        "word_count": 3,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Belgian_Grand_Prix_NICHUL01_27_20240728_154119",
+      "lap_number": 21,
+      "transcription": "We could get back on the medium and get to the end. It's an option right now if you want. Yeah, of course. What else are we going to do? Hey, box now, Nico, box now.",
+      "segments": [
+        {
+          "start": 1.991,
+          "end": 5.297,
+          "hnr": 8.612,
+          "centroid": 1053.575,
+          "channel": "engineer",
+          "duration_s": 3.306
+        },
+        {
+          "start": 5.831,
+          "end": 9.137,
+          "hnr": 2.604,
+          "centroid": 1565.4,
+          "channel": "engineer",
+          "duration_s": 3.306
+        },
+        {
+          "start": 9.204,
+          "end": 9.737,
+          "hnr": 13.101,
+          "centroid": 1821.7,
+          "channel": "driver",
+          "duration_s": 0.533
+        },
+        {
+          "start": 10.191,
+          "end": 10.604,
+          "hnr": 8.498,
+          "centroid": 2107.2,
+          "channel": "driver",
+          "duration_s": 0.413
+        }
+      ],
+      "driver_speech_s": 0.946,
+      "engineer_speech_s": 6.612,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 0.946,
+        "voiced_s": 0.84,
+        "f0_mean": 148.675,
+        "f0_std": 11.0243,
+        "f0_range": 27.7288,
+        "voiced_fraction": 0.7083,
+        "rms_mean": 0.0932,
+        "intensity_mean": 71.6917,
+        "intensity_std": 5.0189,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5607,
+        "shimmer": 8.6124,
+        "hnr": 8.7136,
+        "word_count": 5,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3243,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 6.612,
+        "voiced_s": 6.347,
+        "f0_mean": 136.5982,
+        "f0_std": 23.2182,
+        "f0_range": 70.6308,
+        "voiced_fraction": 0.4438,
+        "rms_mean": 0.1026,
+        "intensity_mean": 70.0679,
+        "intensity_std": 6.6565,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9019,
+        "shimmer": 10.7738,
+        "hnr": 6.257,
+        "word_count": 31,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.0747,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Belgian_Grand_Prix_NICHUL01_27_20240728_161411",
+      "lap_number": 39,
+      "transcription": "I just came over 12.30. There's nothing.",
+      "segments": [
+        {
+          "start": 0.937,
+          "end": 4.324,
+          "hnr": 3.555,
+          "centroid": 1935.9,
+          "channel": "driver",
+          "duration_s": 3.387
+        }
+      ],
+      "driver_speech_s": 3.387,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 3.387,
+        "voiced_s": 3.293,
+        "f0_mean": 132.0795,
+        "f0_std": 16.5147,
+        "f0_range": 56.986,
+        "voiced_fraction": 0.3371,
+        "rms_mean": 0.0949,
+        "intensity_mean": 68.8837,
+        "intensity_std": 6.9407,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.5148,
+        "shimmer": 11.7209,
+        "hnr": 3.3199,
+        "word_count": 7,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    }
+  ]
+}

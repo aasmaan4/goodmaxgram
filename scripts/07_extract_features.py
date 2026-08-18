@@ -80,6 +80,24 @@ MIN_PAUSE_S = 0.18
 # claimed, and the narrowness is the finding.
 MIN_VOICED_FRACTION = 0.08
 
+# The voiced-time floor, lowered from 1.5s.
+#
+# 1.5s refused 374 of 977 clips outright — 38% of the corpus, and the single largest reason
+# the product said UNCERTAIN. Measured, those clips carry a MEDIAN of 1.13s of driver speech
+# and a maximum of 2.37s: they are short radio calls, not junk. "Yes!", "Box box", "For
+# fuck's sake" are a second of audio and unmistakable to a listener, and refusing to read
+# them is a worse error than reading them cautiously.
+#
+# The refusal path is NOT weakened, because voiced TIME was never what protected it —
+# MIN_VOICED_FRACTION is (see C27/C34 above: noise scores 0.0 there whatever its duration).
+# This floor only has to exclude fragments too short for the SER model to see a syllable in.
+#
+# What replaces the vetoed range is a taper, not a free pass: backend/fusion.py scales
+# confidence down between here and AMPLE_SPEECH_S, so a 1.0s clip is labelled at roughly
+# two-thirds confidence and still falls to UNCERTAIN if nothing else about it agrees. That
+# matches how every other known weakness in this project is handled — reduce, do not drop.
+MIN_VOICED_S = 0.9
+
 SER_MODELS = [
     ("audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim", "dimensional"),
     ("superb/hubert-large-superb-er", "categorical"),
@@ -183,7 +201,7 @@ def prosody_features(audio: np.ndarray, sr: int, word_count: int) -> dict:
         # speech, OR energy that is not speech at all. The second is the one that keeps the
         # UNCERTAIN path honest when a judge uploads static on purpose.
         "insufficient_speech": bool(
-            voiced_time < 1.5
+            voiced_time < MIN_VOICED_S
             or not voiced.size
             or (voiced.size / len(f0) if len(f0) else 0.0) < MIN_VOICED_FRACTION
         ),

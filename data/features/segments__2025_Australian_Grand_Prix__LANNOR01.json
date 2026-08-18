@@ -1,0 +1,428 @@
+{
+  "race_id": "2025_Australian_Grand_Prix",
+  "driver_id": "LANNOR01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 1024.4,
+    "driver": 2506.3
+  },
+  "decision_boundary_hz": 1765.4,
+  "separation_ratio": 3.019,
+  "segments_pooled": 30,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2025_Australian_Grand_Prix_LANNOR01_4_20250316_141547",
+      "lap_number": null,
+      "transcription": "Thank you.",
+      "segments": [
+        {
+          "start": 1.213,
+          "end": 1.947,
+          "hnr": 80.804,
+          "centroid": 401.1,
+          "channel": "engineer",
+          "duration_s": 0.734
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.734,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2025_Australian_Grand_Prix_LANNOR01_4_20250316_141603",
+      "lap_number": null,
+      "transcription": "Thank you.",
+      "segments": [
+        {
+          "start": 1.309,
+          "end": 2.043,
+          "hnr": 79.637,
+          "centroid": 401.1,
+          "channel": "engineer",
+          "duration_s": 0.734
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.734,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2025_Australian_Grand_Prix_LANNOR01_4_20250316_153047",
+      "lap_number": 6,
+      "transcription": "Weather update: No significant rain expected for at least thirty minutes.",
+      "segments": [
+        {
+          "start": 1.804,
+          "end": 2.297,
+          "hnr": 10.421,
+          "centroid": 1287.3,
+          "channel": "engineer",
+          "duration_s": 0.493
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.493,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2025_Australian_Grand_Prix_LANNOR01_4_20250316_153444",
+      "lap_number": 8,
+      "transcription": "They're okay. I mean, little bits in the last sector I actually think have some dry patches, but some bits are still pretty wet. It's 100% inch at the minute, definitely not close to the wet. But if it stays like this, it will dry up at some point if it doesn't rain. Okay, understood.",
+      "segments": [
+        {
+          "start": 1.253,
+          "end": 2.333,
+          "hnr": 9.614,
+          "centroid": 1289.1,
+          "channel": "engineer",
+          "duration_s": 1.08
+        },
+        {
+          "start": 3.467,
+          "end": 3.933,
+          "hnr": 7.431,
+          "centroid": 2053.2,
+          "channel": "driver",
+          "duration_s": 0.466
+        },
+        {
+          "start": 3.987,
+          "end": 4.453,
+          "hnr": 4.726,
+          "centroid": 1543.0,
+          "channel": "engineer",
+          "duration_s": 0.466
+        },
+        {
+          "start": 5.947,
+          "end": 6.307,
+          "hnr": 6.168,
+          "centroid": 3848.6,
+          "channel": "driver",
+          "duration_s": 0.36
+        },
+        {
+          "start": 7.333,
+          "end": 7.707,
+          "hnr": 8.434,
+          "centroid": 1233.6,
+          "channel": "engineer",
+          "duration_s": 0.374
+        },
+        {
+          "start": 8.2,
+          "end": 8.587,
+          "hnr": 6.286,
+          "centroid": 2567.3,
+          "channel": "driver",
+          "duration_s": 0.387
+        },
+        {
+          "start": 8.68,
+          "end": 9.147,
+          "hnr": 9.664,
+          "centroid": 1307.7,
+          "channel": "engineer",
+          "duration_s": 0.467
+        },
+        {
+          "start": 10.027,
+          "end": 10.8,
+          "hnr": 5.219,
+          "centroid": 2590.3,
+          "channel": "driver",
+          "duration_s": 0.773
+        },
+        {
+          "start": 11.973,
+          "end": 12.36,
+          "hnr": 4.532,
+          "centroid": 1177.5,
+          "channel": "engineer",
+          "duration_s": 0.387
+        },
+        {
+          "start": 13.187,
+          "end": 13.64,
+          "hnr": 4.453,
+          "centroid": 1375.1,
+          "channel": "engineer",
+          "duration_s": 0.453
+        },
+        {
+          "start": 14.2,
+          "end": 14.573,
+          "hnr": 5.251,
+          "centroid": 1991.5,
+          "channel": "driver",
+          "duration_s": 0.373
+        },
+        {
+          "start": 16.467,
+          "end": 17.013,
+          "hnr": 1.917,
+          "centroid": 2362.1,
+          "channel": "driver",
+          "duration_s": 0.546
+        },
+        {
+          "start": 19.107,
+          "end": 20.0,
+          "hnr": 4.565,
+          "centroid": 1018.35,
+          "channel": "engineer",
+          "duration_s": 0.893
+        }
+      ],
+      "driver_speech_s": 2.905,
+      "engineer_speech_s": 4.12,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.905,
+        "voiced_s": 2.8,
+        "f0_mean": 145.0388,
+        "f0_std": 14.4752,
+        "f0_range": 48.652,
+        "voiced_fraction": 0.393,
+        "rms_mean": 0.0867,
+        "intensity_mean": 68.7393,
+        "intensity_std": 6.1136,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4543,
+        "shimmer": 11.5126,
+        "hnr": 4.6755,
+        "word_count": 23,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7855,
+        "word_count_estimated": true,
+        "segments_spliced": 6
+      },
+      "engineer_prosody": {
+        "duration_s": 4.12,
+        "voiced_s": 4.0,
+        "f0_mean": 147.5425,
+        "f0_std": 25.6498,
+        "f0_range": 82.9196,
+        "voiced_fraction": 0.6503,
+        "rms_mean": 0.1069,
+        "intensity_mean": 70.7144,
+        "intensity_std": 6.6148,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6424,
+        "shimmer": 8.8314,
+        "hnr": 7.5105,
+        "word_count": 32,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7802,
+        "word_count_estimated": true,
+        "segments_spliced": 7
+      }
+    },
+    {
+      "clip_id": "2025_Australian_Grand_Prix_LANNOR01_4_20250316_154502",
+      "lap_number": 14,
+      "transcription": "In six laps time, there's possibly one lap of class one rain, general rain risk increasing.",
+      "segments": [
+        {
+          "start": 5.685,
+          "end": 6.205,
+          "hnr": 15.675,
+          "centroid": 640.1,
+          "channel": "engineer",
+          "duration_s": 0.52
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.52,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2025_Australian_Grand_Prix_LANNOR01_4_20250316_155556",
+      "lap_number": 21,
+      "transcription": "Lando, a bit of an update. If there was a safety car, we think we would currently stay out on this set. This set is moving towards quick commedia. Yeah, agreed. If it rained more, we'd have to change. Yeah, if it rains more, we'd change. If it's like this, we're fine.",
+      "segments": [
+        {
+          "start": 4.699,
+          "end": 5.099,
+          "hnr": 11.301,
+          "centroid": 1002.1,
+          "channel": "engineer",
+          "duration_s": 0.4
+        },
+        {
+          "start": 6.859,
+          "end": 8.992,
+          "hnr": 6.435,
+          "centroid": 1687.0,
+          "channel": "engineer",
+          "duration_s": 2.133
+        },
+        {
+          "start": 10.059,
+          "end": 10.459,
+          "hnr": 15.945,
+          "centroid": 526.2,
+          "channel": "engineer",
+          "duration_s": 0.4
+        },
+        {
+          "start": 11.792,
+          "end": 12.499,
+          "hnr": 2.733,
+          "centroid": 1729.5,
+          "channel": "engineer",
+          "duration_s": 0.707
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.64,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.64,
+        "voiced_s": 3.547,
+        "f0_mean": 139.7982,
+        "f0_std": 20.3684,
+        "f0_range": 77.8629,
+        "voiced_fraction": 0.4236,
+        "rms_mean": 0.1057,
+        "intensity_mean": 69.5483,
+        "intensity_std": 6.7322,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.2537,
+        "shimmer": 7.7155,
+        "hnr": 8.6321,
+        "word_count": 52,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5333,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2025_Australian_Grand_Prix_LANNOR01_4_20250316_163454",
+      "lap_number": 43,
+      "transcription": "Seems like it'll be next lap, no? We don't want to jump too early, plus half in pit lane.",
+      "segments": [
+        {
+          "start": 1.031,
+          "end": 2.497,
+          "hnr": 3.603,
+          "centroid": 2131.2,
+          "channel": "driver",
+          "duration_s": 1.466
+        },
+        {
+          "start": 5.151,
+          "end": 5.564,
+          "hnr": 15.176,
+          "centroid": 831.4,
+          "channel": "engineer",
+          "duration_s": 0.413
+        }
+      ],
+      "driver_speech_s": 1.466,
+      "engineer_speech_s": 0.413,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.466,
+        "voiced_s": 1.347,
+        "f0_mean": 165.6165,
+        "f0_std": 9.9723,
+        "f0_range": 32.9019,
+        "voiced_fraction": 0.3421,
+        "rms_mean": 0.1086,
+        "intensity_mean": 70.1065,
+        "intensity_std": 6.9573,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8373,
+        "shimmer": 12.7927,
+        "hnr": 3.6033,
+        "word_count": 15,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2025_Australian_Grand_Prix_LANNOR01_4_20250316_165818",
+      "lap_number": 56,
+      "transcription": "Verstappen has duress; the pacers in the car do not overpush it.",
+      "segments": [
+        {
+          "start": 1.429,
+          "end": 2.669,
+          "hnr": 6.12,
+          "centroid": 1029.9,
+          "channel": "engineer",
+          "duration_s": 1.24
+        },
+        {
+          "start": 2.949,
+          "end": 3.923,
+          "hnr": 12.868,
+          "centroid": 632.05,
+          "channel": "engineer",
+          "duration_s": 0.974
+        },
+        {
+          "start": 4.243,
+          "end": 4.669,
+          "hnr": 8.292,
+          "centroid": 479.8,
+          "channel": "engineer",
+          "duration_s": 0.426
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.64,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.64,
+        "voiced_s": 2.467,
+        "f0_mean": 136.2785,
+        "f0_std": 12.0467,
+        "f0_range": 44.8625,
+        "voiced_fraction": 0.6683,
+        "rms_mean": 0.1389,
+        "intensity_mean": 72.9142,
+        "intensity_std": 7.2932,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.6883,
+        "shimmer": 10.7827,
+        "hnr": 8.5298,
+        "word_count": 12,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1852,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    }
+  ]
+}

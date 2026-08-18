@@ -1,0 +1,560 @@
+{
+  "race_id": "2023_Azerbaijan_Grand_Prix",
+  "driver_id": "KEVMAG01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 1089.2,
+    "driver": 2010.3
+  },
+  "decision_boundary_hz": 1549.7,
+  "separation_ratio": 2.949,
+  "segments_pooled": 34,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Azerbaijan_Grand_Prix_KEVMAG01_20_20230430_120210",
+      "lap_number": null,
+      "transcription": "Thank you.",
+      "segments": [],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Azerbaijan_Grand_Prix_KEVMAG01_20_20230430_120506",
+      "lap_number": 1,
+      "transcription": "Front wing damage, I'm sure. I can't see it yet, but I think it is.",
+      "segments": [
+        {
+          "start": 2.204,
+          "end": 3.071,
+          "hnr": 5.22,
+          "centroid": 1704.0,
+          "channel": "driver",
+          "duration_s": 0.867
+        },
+        {
+          "start": 4.231,
+          "end": 4.657,
+          "hnr": 3.287,
+          "centroid": 2935.5,
+          "channel": "driver",
+          "duration_s": 0.426
+        }
+      ],
+      "driver_speech_s": 1.293,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.293,
+        "voiced_s": 1.133,
+        "f0_mean": 153.1689,
+        "f0_std": 7.8117,
+        "f0_range": 26.5966,
+        "voiced_fraction": 0.57,
+        "rms_mean": 0.084,
+        "intensity_mean": 69.559,
+        "intensity_std": 6.7407,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8954,
+        "shimmer": 13.8865,
+        "hnr": 3.8076,
+        "word_count": 15,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4729,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Azerbaijan_Grand_Prix_KEVMAG01_20_20230430_120606",
+      "lap_number": 2,
+      "transcription": "We'll keep looking, but for the moment we're going to stay out. We've got yellow flags at turn one and turn two. There is for sure. For sure. There is some damage. There is for sure some damage, copy.",
+      "segments": [
+        {
+          "start": 2.295,
+          "end": 2.695,
+          "hnr": 9.554,
+          "centroid": 750.5,
+          "channel": "engineer",
+          "duration_s": 0.4
+        },
+        {
+          "start": 3.188,
+          "end": 3.601,
+          "hnr": 4.981,
+          "centroid": 1276.8,
+          "channel": "engineer",
+          "duration_s": 0.413
+        },
+        {
+          "start": 5.295,
+          "end": 5.801,
+          "hnr": 3.943,
+          "centroid": 1512.4,
+          "channel": "engineer",
+          "duration_s": 0.506
+        },
+        {
+          "start": 7.135,
+          "end": 7.495,
+          "hnr": 6.038,
+          "centroid": 1877.2,
+          "channel": "driver",
+          "duration_s": 0.36
+        },
+        {
+          "start": 8.441,
+          "end": 8.815,
+          "hnr": 5.092,
+          "centroid": 1889.8,
+          "channel": "driver",
+          "duration_s": 0.374
+        },
+        {
+          "start": 9.081,
+          "end": 9.588,
+          "hnr": 9.34,
+          "centroid": 1445.3,
+          "channel": "engineer",
+          "duration_s": 0.507
+        },
+        {
+          "start": 11.068,
+          "end": 11.481,
+          "hnr": 2.776,
+          "centroid": 1961.8,
+          "channel": "driver",
+          "duration_s": 0.413
+        }
+      ],
+      "driver_speech_s": 1.147,
+      "engineer_speech_s": 1.826,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.147,
+        "voiced_s": 1.053,
+        "f0_mean": 142.4171,
+        "f0_std": 16.3292,
+        "f0_range": 54.2727,
+        "voiced_fraction": 0.5114,
+        "rms_mean": 0.1131,
+        "intensity_mean": 72.7319,
+        "intensity_std": 5.2997,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2648,
+        "shimmer": 12.8536,
+        "hnr": 4.0895,
+        "word_count": 15,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7361,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": {
+        "duration_s": 1.826,
+        "voiced_s": 1.72,
+        "f0_mean": 130.776,
+        "f0_std": 14.4655,
+        "f0_range": 46.2772,
+        "voiced_fraction": 0.7343,
+        "rms_mean": 0.0815,
+        "intensity_mean": 69.6094,
+        "intensity_std": 5.1964,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8174,
+        "shimmer": 10.9292,
+        "hnr": 5.9505,
+        "word_count": 24,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7496,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2023_Azerbaijan_Grand_Prix_KEVMAG01_20_20230430_120714",
+      "lap_number": 2,
+      "transcription": "Definitely plan A because of this damage. How does the car feel, Kev? How does the car feel? It's understeering. I'm following because there's traffic. As soon as this clears and people fall into the rhythm, I'm going to fall behind. Copy.",
+      "segments": [
+        {
+          "start": 8.083,
+          "end": 8.469,
+          "hnr": 7.51,
+          "centroid": 1506.2,
+          "channel": "engineer",
+          "duration_s": 0.386
+        },
+        {
+          "start": 8.496,
+          "end": 8.869,
+          "hnr": 6.29,
+          "centroid": 2090.0,
+          "channel": "driver",
+          "duration_s": 0.373
+        },
+        {
+          "start": 9.869,
+          "end": 10.336,
+          "hnr": 9.43,
+          "centroid": 1182.9,
+          "channel": "engineer",
+          "duration_s": 0.467
+        },
+        {
+          "start": 13.216,
+          "end": 13.656,
+          "hnr": 6.191,
+          "centroid": 2783.3,
+          "channel": "driver",
+          "duration_s": 0.44
+        },
+        {
+          "start": 13.936,
+          "end": 14.403,
+          "hnr": 10.227,
+          "centroid": 1885.1,
+          "channel": "driver",
+          "duration_s": 0.467
+        },
+        {
+          "start": 14.923,
+          "end": 15.603,
+          "hnr": 8.536,
+          "centroid": 858.3,
+          "channel": "engineer",
+          "duration_s": 0.68
+        }
+      ],
+      "driver_speech_s": 1.28,
+      "engineer_speech_s": 1.533,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.28,
+        "voiced_s": 1.187,
+        "f0_mean": 161.5814,
+        "f0_std": 10.9359,
+        "f0_range": 35.1916,
+        "voiced_fraction": 0.6566,
+        "rms_mean": 0.1075,
+        "intensity_mean": 72.3947,
+        "intensity_std": 4.768,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.2246,
+        "shimmer": 10.6609,
+        "hnr": 7.5203,
+        "word_count": 19,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7833,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": {
+        "duration_s": 1.533,
+        "voiced_s": 1.427,
+        "f0_mean": 142.5244,
+        "f0_std": 14.8746,
+        "f0_range": 45.9668,
+        "voiced_fraction": 0.8824,
+        "rms_mean": 0.1178,
+        "intensity_mean": 72.8201,
+        "intensity_std": 5.4985,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4373,
+        "shimmer": 13.6723,
+        "hnr": 8.6052,
+        "word_count": 23,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7961,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Azerbaijan_Grand_Prix_KEVMAG01_20_20230430_120855",
+      "lap_number": 3,
+      "transcription": "Kev, you can go. We believe there is some damage to one of the end plates, Kev. Right hand side end plate is missing.",
+      "segments": [
+        {
+          "start": 1.537,
+          "end": 2.751,
+          "hnr": 7.013,
+          "centroid": 951.8,
+          "channel": "engineer",
+          "duration_s": 1.214
+        },
+        {
+          "start": 2.777,
+          "end": 3.217,
+          "hnr": 6.977,
+          "centroid": 2160.0,
+          "channel": "driver",
+          "duration_s": 0.44
+        },
+        {
+          "start": 4.217,
+          "end": 4.631,
+          "hnr": 7.181,
+          "centroid": 974.9,
+          "channel": "engineer",
+          "duration_s": 0.414
+        },
+        {
+          "start": 4.657,
+          "end": 5.031,
+          "hnr": 4.518,
+          "centroid": 2192.7,
+          "channel": "driver",
+          "duration_s": 0.374
+        },
+        {
+          "start": 6.977,
+          "end": 7.364,
+          "hnr": 4.508,
+          "centroid": 1205.8,
+          "channel": "engineer",
+          "duration_s": 0.387
+        },
+        {
+          "start": 7.377,
+          "end": 7.764,
+          "hnr": 6.418,
+          "centroid": 1996.5,
+          "channel": "driver",
+          "duration_s": 0.387
+        }
+      ],
+      "driver_speech_s": 1.201,
+      "engineer_speech_s": 2.015,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.201,
+        "voiced_s": 1.107,
+        "f0_mean": 161.6405,
+        "f0_std": 34.1126,
+        "f0_range": 99.6562,
+        "voiced_fraction": 0.6237,
+        "rms_mean": 0.1255,
+        "intensity_mean": 73.5099,
+        "intensity_std": 5.4854,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5865,
+        "shimmer": 10.8011,
+        "hnr": 6.0921,
+        "word_count": 9,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7592,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": {
+        "duration_s": 2.015,
+        "voiced_s": 1.907,
+        "f0_mean": 146.8935,
+        "f0_std": 24.7028,
+        "f0_range": 65.0481,
+        "voiced_fraction": 0.7278,
+        "rms_mean": 0.1251,
+        "intensity_mean": 71.492,
+        "intensity_std": 7.0168,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2409,
+        "shimmer": 12.9812,
+        "hnr": 6.638,
+        "word_count": 15,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6542,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Azerbaijan_Grand_Prix_KEVMAG01_20_20230430_130636",
+      "lap_number": 34,
+      "transcription": "You're doing a great job, Kev. Just keep up, keep battling away. We'll get there in the end.",
+      "segments": [
+        {
+          "start": 1.52,
+          "end": 2.28,
+          "hnr": 7.69,
+          "centroid": 685.8,
+          "channel": "engineer",
+          "duration_s": 0.76
+        },
+        {
+          "start": 3.813,
+          "end": 4.413,
+          "hnr": 9.358,
+          "centroid": 664.1,
+          "channel": "engineer",
+          "duration_s": 0.6
+        },
+        {
+          "start": 4.76,
+          "end": 5.227,
+          "hnr": 5.054,
+          "centroid": 835.7,
+          "channel": "engineer",
+          "duration_s": 0.467
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.827,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.827,
+        "voiced_s": 1.733,
+        "f0_mean": 122.6741,
+        "f0_std": 13.4103,
+        "f0_range": 47.6229,
+        "voiced_fraction": 0.6853,
+        "rms_mean": 0.113,
+        "intensity_mean": 72.4046,
+        "intensity_std": 5.449,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0183,
+        "shimmer": 12.4199,
+        "hnr": 7.6374,
+        "word_count": 18,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5071,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Azerbaijan_Grand_Prix_KEVMAG01_20_20230430_124506",
+      "lap_number": 51,
+      "transcription": "Wow, that was a frustrating race, Kev. But, yeah, you did your best. Sorry we couldn't get past that car in front. It was just too quick on the straights. Yeah, well, I shouldn't have gone off. Sorry about that, man. No worries, mate. Everybody was trying to do their best. So, there we go. There's always the next time, and it's next weekend. Yep.",
+      "segments": [
+        {
+          "start": 1.775,
+          "end": 2.535,
+          "hnr": 3.538,
+          "centroid": 1605.9,
+          "channel": "driver",
+          "duration_s": 0.76
+        },
+        {
+          "start": 2.548,
+          "end": 2.948,
+          "hnr": 6.289,
+          "centroid": 1263.0,
+          "channel": "engineer",
+          "duration_s": 0.4
+        },
+        {
+          "start": 7.908,
+          "end": 8.295,
+          "hnr": 7.855,
+          "centroid": 1328.6,
+          "channel": "engineer",
+          "duration_s": 0.387
+        },
+        {
+          "start": 8.855,
+          "end": 9.215,
+          "hnr": 2.671,
+          "centroid": 1815.4,
+          "channel": "driver",
+          "duration_s": 0.36
+        },
+        {
+          "start": 9.975,
+          "end": 11.255,
+          "hnr": 4.087,
+          "centroid": 1781.7,
+          "channel": "driver",
+          "duration_s": 1.28
+        },
+        {
+          "start": 19.308,
+          "end": 19.921,
+          "hnr": 3.802,
+          "centroid": 1025.0,
+          "channel": "engineer",
+          "duration_s": 0.613
+        },
+        {
+          "start": 22.775,
+          "end": 23.241,
+          "hnr": 5.818,
+          "centroid": 1186.5,
+          "channel": "engineer",
+          "duration_s": 0.466
+        }
+      ],
+      "driver_speech_s": 2.4,
+      "engineer_speech_s": 1.866,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.4,
+        "voiced_s": 2.28,
+        "f0_mean": 113.1109,
+        "f0_std": 46.404,
+        "f0_range": 23.6231,
+        "voiced_fraction": 0.3545,
+        "rms_mean": 0.0771,
+        "intensity_mean": 68.4816,
+        "intensity_std": 6.3397,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.636,
+        "shimmer": 17.7873,
+        "hnr": 3.473,
+        "word_count": 37,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7468,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": {
+        "duration_s": 1.866,
+        "voiced_s": 1.76,
+        "f0_mean": 99.1092,
+        "f0_std": 13.1225,
+        "f0_range": 16.1679,
+        "voiced_fraction": 0.5,
+        "rms_mean": 0.0922,
+        "intensity_mean": 71.4116,
+        "intensity_std": 4.819,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1437,
+        "shimmer": 15.5377,
+        "hnr": 5.69,
+        "word_count": 28,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.9098,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    }
+  ]
+}

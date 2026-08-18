@@ -1,0 +1,225 @@
+{
+  "race_id": "2024_Chinese_Grand_Prix",
+  "driver_id": "CHALEC01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 989.3,
+    "driver": 1960.7
+  },
+  "decision_boundary_hz": 1475.0,
+  "separation_ratio": 3.204,
+  "segments_pooled": 10,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2024_Chinese_Grand_Prix_CHALEC01_16_20240421_073048",
+      "lap_number": null,
+      "transcription": "And this last lap, we're quicker everywhere.",
+      "segments": [
+        {
+          "start": 1.323,
+          "end": 2.269,
+          "hnr": 6.846,
+          "centroid": 1377.8,
+          "channel": "engineer",
+          "duration_s": 0.946
+        },
+        {
+          "start": 2.656,
+          "end": 3.136,
+          "hnr": 11.959,
+          "centroid": 495.8,
+          "channel": "engineer",
+          "duration_s": 0.48
+        },
+        {
+          "start": 3.669,
+          "end": 4.136,
+          "hnr": 11.115,
+          "centroid": 419.2,
+          "channel": "engineer",
+          "duration_s": 0.467
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.893,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.893,
+        "voiced_s": 1.787,
+        "f0_mean": 132.1635,
+        "f0_std": 22.8428,
+        "f0_range": 72.1864,
+        "voiced_fraction": 0.7365,
+        "rms_mean": 0.1049,
+        "intensity_mean": 71.9963,
+        "intensity_std": 4.9947,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.8775,
+        "shimmer": 12.3356,
+        "hnr": 8.7381,
+        "word_count": 7,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3271,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2024_Chinese_Grand_Prix_CHALEC01_16_20240421_082521",
+      "lap_number": 13,
+      "transcription": "Happy to go longer if we need to, but the pace is decent.",
+      "segments": [],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Chinese_Grand_Prix_CHALEC01_16_20240421_090457",
+      "lap_number": 33,
+      "transcription": "In \"Suggestion Sock Five\".",
+      "segments": [],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Chinese_Grand_Prix_CHALEC01_16_20240421_092439",
+      "lap_number": 45,
+      "transcription": "And we need secondary KC position two, KC position two.",
+      "segments": [
+        {
+          "start": 2.26,
+          "end": 2.66,
+          "hnr": 10.458,
+          "centroid": 578.1,
+          "channel": "engineer",
+          "duration_s": 0.4
+        },
+        {
+          "start": 3.58,
+          "end": 4.247,
+          "hnr": 5.648,
+          "centroid": 2084.2,
+          "channel": "driver",
+          "duration_s": 0.667
+        },
+        {
+          "start": 4.38,
+          "end": 4.86,
+          "hnr": 6.172,
+          "centroid": 1457.6,
+          "channel": "engineer",
+          "duration_s": 0.48
+        },
+        {
+          "start": 5.513,
+          "end": 6.66,
+          "hnr": 3.546,
+          "centroid": 1899.0,
+          "channel": "driver",
+          "duration_s": 1.147
+        }
+      ],
+      "driver_speech_s": 1.814,
+      "engineer_speech_s": 0.88,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.814,
+        "voiced_s": 1.6,
+        "f0_mean": 142.6499,
+        "f0_std": 28.1857,
+        "f0_range": 75.7767,
+        "voiced_fraction": 0.4859,
+        "rms_mean": 0.0898,
+        "intensity_mean": 69.3406,
+        "intensity_std": 11.4553,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6806,
+        "shimmer": 10.2352,
+        "hnr": 5.0316,
+        "word_count": 7,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.411,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 0.88,
+        "voiced_s": 0.773,
+        "f0_mean": 123.7761,
+        "f0_std": 15.4781,
+        "f0_range": 32.7358,
+        "voiced_fraction": 0.6567,
+        "rms_mean": 0.0962,
+        "intensity_mean": 72.4661,
+        "intensity_std": 3.6565,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.8912,
+        "shimmer": 12.8311,
+        "hnr": 8.1966,
+        "word_count": 3,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6615,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Chinese_Grand_Prix_CHALEC01_16_20240421_092928",
+      "lap_number": 47,
+      "transcription": "Good job at turns one, two, three, this lap.",
+      "segments": [
+        {
+          "start": 1.641,
+          "end": 2.828,
+          "hnr": 8.682,
+          "centroid": 1298.25,
+          "channel": "engineer",
+          "duration_s": 1.187
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.187,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.187,
+        "voiced_s": 1.067,
+        "f0_mean": 148.3846,
+        "f0_std": 11.9701,
+        "f0_range": 37.3888,
+        "voiced_fraction": 0.7363,
+        "rms_mean": 0.1543,
+        "intensity_mean": 74.8464,
+        "intensity_std": 6.6411,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9301,
+        "shimmer": 10.2935,
+        "hnr": 8.9451,
+        "word_count": 9,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    }
+  ]
+}

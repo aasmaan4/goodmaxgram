@@ -1,0 +1,364 @@
+{
+  "race_id": "2023_Austrian_Grand_Prix",
+  "driver_id": "ESTOCO01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 655.4,
+    "driver": 1452.3
+  },
+  "decision_boundary_hz": 1053.9,
+  "separation_ratio": 4.437,
+  "segments_pooled": 18,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Austrian_Grand_Prix_ESTOCO01_31_20230702_131511",
+      "lap_number": null,
+      "transcription": "Okay, mate, keep your pace up on the way round and go to the grid, please, and try your drinks kit if you haven't already.",
+      "segments": [
+        {
+          "start": 1.176,
+          "end": 2.763,
+          "hnr": 8.5,
+          "centroid": 597.75,
+          "channel": "engineer",
+          "duration_s": 1.587
+        },
+        {
+          "start": 3.776,
+          "end": 4.243,
+          "hnr": 7.955,
+          "centroid": 1570.6,
+          "channel": "driver",
+          "duration_s": 0.467
+        },
+        {
+          "start": 4.323,
+          "end": 5.109,
+          "hnr": 9.141,
+          "centroid": 626.2,
+          "channel": "engineer",
+          "duration_s": 0.786
+        },
+        {
+          "start": 5.163,
+          "end": 6.869,
+          "hnr": 1.854,
+          "centroid": 1418.1,
+          "channel": "driver",
+          "duration_s": 1.706
+        }
+      ],
+      "driver_speech_s": 2.173,
+      "engineer_speech_s": 2.373,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.173,
+        "voiced_s": 2.067,
+        "f0_mean": 121.7739,
+        "f0_std": 33.2018,
+        "f0_range": 87.3336,
+        "voiced_fraction": 0.3235,
+        "rms_mean": 0.0702,
+        "intensity_mean": 68.2177,
+        "intensity_std": 5.2066,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8392,
+        "shimmer": 15.2594,
+        "hnr": 1.4641,
+        "word_count": 12,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": 0.2974,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 2.373,
+        "voiced_s": 2.24,
+        "f0_mean": 139.5554,
+        "f0_std": 21.2377,
+        "f0_range": 56.3933,
+        "voiced_fraction": 0.6183,
+        "rms_mean": 0.1016,
+        "intensity_mean": 70.2348,
+        "intensity_std": 6.8258,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1572,
+        "shimmer": 13.5451,
+        "hnr": 7.8157,
+        "word_count": 13,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3966,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Austrian_Grand_Prix_ESTOCO01_31_20230702_140608",
+      "lap_number": 2,
+      "transcription": "Small vibration, I think all good, but yeah.",
+      "segments": [
+        {
+          "start": 0.973,
+          "end": 1.867,
+          "hnr": 9.387,
+          "centroid": 1466.2,
+          "channel": "driver",
+          "duration_s": 0.894
+        }
+      ],
+      "driver_speech_s": 0.894,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 0.894,
+        "voiced_s": 0.8,
+        "f0_mean": 159.6807,
+        "f0_std": 7.7889,
+        "f0_range": 24.2874,
+        "voiced_fraction": 0.6618,
+        "rms_mean": 0.1348,
+        "intensity_mean": 73.0438,
+        "intensity_std": 6.9653,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.0995,
+        "shimmer": 11.2844,
+        "hnr": 9.3875,
+        "word_count": 8,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Austrian_Grand_Prix_ESTOCO01_31_20230702_141250",
+      "lap_number": 8,
+      "transcription": "And get done grading each time.",
+      "segments": [],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Austrian_Grand_Prix_ESTOCO01_31_20230702_142641",
+      "lap_number": 18,
+      "transcription": "He has 4-2, damage for us. He's gonna fall off.",
+      "segments": [
+        {
+          "start": 6.311,
+          "end": 6.817,
+          "hnr": 7.221,
+          "centroid": 974.0,
+          "channel": "engineer",
+          "duration_s": 0.506
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.506,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Austrian_Grand_Prix_ESTOCO01_31_20230702_151809",
+      "lap_number": 62,
+      "transcription": "Thank you.",
+      "segments": [
+        {
+          "start": 0.059,
+          "end": 1.059,
+          "hnr": null,
+          "centroid": null,
+          "channel": "unknown",
+          "duration_s": 1.0
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Austrian_Grand_Prix_ESTOCO01_31_20230702_151814",
+      "lap_number": 62,
+      "transcription": "Okay, we've had a lap time deleted. That's strike three for us. We've had a black and white flag.",
+      "segments": [
+        {
+          "start": 0.147,
+          "end": 0.827,
+          "hnr": 10.689,
+          "centroid": 516.3,
+          "channel": "engineer",
+          "duration_s": 0.68
+        },
+        {
+          "start": 2.32,
+          "end": 3.6,
+          "hnr": 8.567,
+          "centroid": 1108.6,
+          "channel": "driver",
+          "duration_s": 1.28
+        }
+      ],
+      "driver_speech_s": 1.28,
+      "engineer_speech_s": 0.68,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.28,
+        "voiced_s": 1.187,
+        "f0_mean": 101.4561,
+        "f0_std": 14.1399,
+        "f0_range": 38.8466,
+        "voiced_fraction": 0.4343,
+        "rms_mean": 0.0689,
+        "intensity_mean": 67.7628,
+        "intensity_std": 5.7554,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8116,
+        "shimmer": 9.6899,
+        "hnr": 6.2876,
+        "word_count": 12,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Austrian_Grand_Prix_ESTOCO01_31_20230702_153756",
+      "lap_number": 70,
+      "transcription": "Okay, so finished up P12, not the result we wanted, but well done anyway. It was a very mixed race with an awful lot of penalties for track limits up and down the field. Yeah, not to us, we didn't get one. No, no, we didn't. Well done to you for managing that well. Yeah, let's review because we were not as fast as we should be, so a couple days and we come back stronger on the next one.",
+      "segments": [
+        {
+          "start": 1.255,
+          "end": 2.108,
+          "hnr": 11.755,
+          "centroid": 725.6,
+          "channel": "engineer",
+          "duration_s": 0.853
+        },
+        {
+          "start": 3.228,
+          "end": 3.601,
+          "hnr": 10.994,
+          "centroid": 566.9,
+          "channel": "engineer",
+          "duration_s": 0.373
+        },
+        {
+          "start": 3.988,
+          "end": 4.548,
+          "hnr": 12.281,
+          "centroid": 538.1,
+          "channel": "engineer",
+          "duration_s": 0.56
+        },
+        {
+          "start": 7.081,
+          "end": 7.455,
+          "hnr": 8.874,
+          "centroid": 1359.5,
+          "channel": "driver",
+          "duration_s": 0.374
+        },
+        {
+          "start": 8.375,
+          "end": 10.228,
+          "hnr": 7.123,
+          "centroid": 1621.6,
+          "channel": "driver",
+          "duration_s": 1.853
+        },
+        {
+          "start": 16.988,
+          "end": 17.415,
+          "hnr": 8.665,
+          "centroid": 669.5,
+          "channel": "engineer",
+          "duration_s": 0.427
+        },
+        {
+          "start": 22.361,
+          "end": 22.775,
+          "hnr": 9.669,
+          "centroid": 799.2,
+          "channel": "engineer",
+          "duration_s": 0.414
+        },
+        {
+          "start": 23.348,
+          "end": 23.735,
+          "hnr": 14.518,
+          "centroid": 598.0,
+          "channel": "engineer",
+          "duration_s": 0.387
+        }
+      ],
+      "driver_speech_s": 2.227,
+      "engineer_speech_s": 3.014,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.227,
+        "voiced_s": 2.133,
+        "f0_mean": 107.9237,
+        "f0_std": 6.7849,
+        "f0_range": 22.0153,
+        "voiced_fraction": 0.3086,
+        "rms_mean": 0.073,
+        "intensity_mean": 66.6616,
+        "intensity_std": 5.8703,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7518,
+        "shimmer": 13.6712,
+        "hnr": 7.7024,
+        "word_count": 34,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2923,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 3.014,
+        "voiced_s": 2.92,
+        "f0_mean": 123.7788,
+        "f0_std": 18.0249,
+        "f0_range": 56.9591,
+        "voiced_fraction": 0.7395,
+        "rms_mean": 0.1228,
+        "intensity_mean": 71.595,
+        "intensity_std": 6.4008,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4418,
+        "shimmer": 8.1072,
+        "hnr": 11.3844,
+        "word_count": 46,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.8659,
+        "word_count_estimated": true,
+        "segments_spliced": 6
+      }
+    }
+  ]
+}

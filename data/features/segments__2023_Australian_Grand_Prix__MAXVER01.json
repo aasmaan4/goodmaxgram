@@ -1,0 +1,576 @@
+{
+  "race_id": "2023_Australian_Grand_Prix",
+  "driver_id": "MAXVER01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 915.9,
+    "driver": 2176.2
+  },
+  "decision_boundary_hz": 1546.0,
+  "separation_ratio": 4.136,
+  "segments_pooled": 35,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Australian_Grand_Prix_MAXVER01_1_20230402_060841",
+      "lap_number": 3,
+      "transcription": "you",
+      "segments": [],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Australian_Grand_Prix_MAXVER01_1_20230402_060842",
+      "lap_number": 3,
+      "transcription": "He pushed me off the track. I was ahead of the Apex. He pushed me off. Understood.",
+      "segments": [
+        {
+          "start": 1.893,
+          "end": 4.427,
+          "hnr": 9.524,
+          "centroid": 1138.85,
+          "channel": "engineer",
+          "duration_s": 2.534
+        },
+        {
+          "start": 4.493,
+          "end": 5.04,
+          "hnr": 8.322,
+          "centroid": 2459.9,
+          "channel": "driver",
+          "duration_s": 0.547
+        },
+        {
+          "start": 5.08,
+          "end": 5.747,
+          "hnr": 9.02,
+          "centroid": 1407.3,
+          "channel": "engineer",
+          "duration_s": 0.667
+        },
+        {
+          "start": 6.24,
+          "end": 6.76,
+          "hnr": 2.619,
+          "centroid": 1175.4,
+          "channel": "engineer",
+          "duration_s": 0.52
+        }
+      ],
+      "driver_speech_s": 0.547,
+      "engineer_speech_s": 3.721,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.721,
+        "voiced_s": 3.48,
+        "f0_mean": 229.6641,
+        "f0_std": 22.4605,
+        "f0_range": 60.4615,
+        "voiced_fraction": 0.5204,
+        "rms_mean": 0.168,
+        "intensity_mean": 73.7246,
+        "intensity_std": 8.0088,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.5756,
+        "shimmer": 10.803,
+        "hnr": 8.4567,
+        "word_count": 15,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2355,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Australian_Grand_Prix_MAXVER01_1_20230402_053426",
+      "lap_number": 9,
+      "transcription": "Wait, this is more than 10 callings? Look, check it.",
+      "segments": [
+        {
+          "start": 2.419,
+          "end": 3.192,
+          "hnr": 11.801,
+          "centroid": 958.6,
+          "channel": "engineer",
+          "duration_s": 0.773
+        },
+        {
+          "start": 3.459,
+          "end": 3.845,
+          "hnr": 11.489,
+          "centroid": 762.8,
+          "channel": "engineer",
+          "duration_s": 0.386
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.159,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.159,
+        "voiced_s": 1.053,
+        "f0_mean": 224.032,
+        "f0_std": 18.2477,
+        "f0_range": 60.5626,
+        "voiced_fraction": 0.809,
+        "rms_mean": 0.1955,
+        "intensity_mean": 77.2678,
+        "intensity_std": 6.3577,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.209,
+        "shimmer": 9.3377,
+        "hnr": 11.5142,
+        "word_count": 10,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1872,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Australian_Grand_Prix_MAXVER01_1_20230402_065015",
+      "lap_number": 19,
+      "transcription": "That's okay. I could have used a little bit more, like two, three clicks, I think. Okay, understood. Thanks.",
+      "segments": [
+        {
+          "start": 1.881,
+          "end": 2.455,
+          "hnr": 6.488,
+          "centroid": 1143.4,
+          "channel": "engineer",
+          "duration_s": 0.574
+        },
+        {
+          "start": 2.801,
+          "end": 3.961,
+          "hnr": 9.977,
+          "centroid": 933.0,
+          "channel": "engineer",
+          "duration_s": 1.16
+        },
+        {
+          "start": 4.361,
+          "end": 4.735,
+          "hnr": 6.015,
+          "centroid": 2184.6,
+          "channel": "driver",
+          "duration_s": 0.374
+        },
+        {
+          "start": 5.428,
+          "end": 5.961,
+          "hnr": 1.498,
+          "centroid": 2442.5,
+          "channel": "driver",
+          "duration_s": 0.533
+        }
+      ],
+      "driver_speech_s": 0.907,
+      "engineer_speech_s": 1.734,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 0.907,
+        "voiced_s": 0.813,
+        "f0_mean": 138.7305,
+        "f0_std": 43.0025,
+        "f0_range": 97.8189,
+        "voiced_fraction": 0.4058,
+        "rms_mean": 0.0863,
+        "intensity_mean": 71.2377,
+        "intensity_std": 4.2725,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.5321,
+        "shimmer": 11.8365,
+        "hnr": 3.1253,
+        "word_count": 7,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4331,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 1.734,
+        "voiced_s": 1.6,
+        "f0_mean": 180.0762,
+        "f0_std": 18.9253,
+        "f0_range": 33.717,
+        "voiced_fraction": 0.837,
+        "rms_mean": 0.1203,
+        "intensity_mean": 73.4151,
+        "intensity_std": 5.8156,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.8617,
+        "shimmer": 11.5767,
+        "hnr": 8.6121,
+        "word_count": 12,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1663,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Australian_Grand_Prix_MAXVER01_1_20230402_065257",
+      "lap_number": 21,
+      "transcription": "Can I have a bit less drift walking only for like high speed?",
+      "segments": [
+        {
+          "start": 1.672,
+          "end": 5.005,
+          "hnr": 7.94,
+          "centroid": 1354.6,
+          "channel": "engineer",
+          "duration_s": 3.333
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.333,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.333,
+        "voiced_s": 3.227,
+        "f0_mean": 228.3444,
+        "f0_std": 26.0495,
+        "f0_range": 62.6627,
+        "voiced_fraction": 0.6122,
+        "rms_mean": 0.1488,
+        "intensity_mean": 74.0311,
+        "intensity_std": 6.4678,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.253,
+        "shimmer": 11.1618,
+        "hnr": 7.9178,
+        "word_count": 13,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Australian_Grand_Prix_MAXVER01_1_20230402_062952",
+      "lap_number": 48,
+      "transcription": "I keep front locking there, really. Okay, understood.",
+      "segments": [
+        {
+          "start": 2.365,
+          "end": 4.925,
+          "hnr": 27.928,
+          "centroid": 633.3,
+          "channel": "engineer",
+          "duration_s": 2.56
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.56,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.56,
+        "voiced_s": 2.467,
+        "f0_mean": 208.438,
+        "f0_std": 23.1225,
+        "f0_range": 72.5289,
+        "voiced_fraction": 0.6866,
+        "rms_mean": 0.1306,
+        "intensity_mean": 72.8769,
+        "intensity_std": 6.9452,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5151,
+        "shimmer": 8.0443,
+        "hnr": 25.8453,
+        "word_count": 8,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Australian_Grand_Prix_MAXVER01_1_20230402_074439",
+      "lap_number": 56,
+      "transcription": "Red flag, red flag drive directly to the pits, do not stop in the box, stay in the fast lane. What the f***? He needs red flag!",
+      "segments": [
+        {
+          "start": 2.273,
+          "end": 3.607,
+          "hnr": 5.818,
+          "centroid": 1534.9,
+          "channel": "engineer",
+          "duration_s": 1.334
+        },
+        {
+          "start": 6.58,
+          "end": 8.753,
+          "hnr": 16.735,
+          "centroid": 748.8,
+          "channel": "engineer",
+          "duration_s": 2.173
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.507,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.507,
+        "voiced_s": 3.387,
+        "f0_mean": 181.1917,
+        "f0_std": 55.4509,
+        "f0_range": 175.7679,
+        "voiced_fraction": 0.5993,
+        "rms_mean": 0.131,
+        "intensity_mean": 71.6488,
+        "intensity_std": 7.0122,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9043,
+        "shimmer": 8.3667,
+        "hnr": 17.7501,
+        "word_count": 27,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4588,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Australian_Grand_Prix_MAXVER01_1_20230402_073336",
+      "lap_number": 58,
+      "transcription": "Okay Max, so plan is safety car will enter the pit lane at the end of this lap. You will then take the checkered flag. It's a rolling start, i.e. just take the checkered flag. There is no overtaking until the line.",
+      "segments": [
+        {
+          "start": 3.136,
+          "end": 20.189,
+          "hnr": 2.202,
+          "centroid": 2466.1,
+          "channel": "driver",
+          "duration_s": 17.053
+        }
+      ],
+      "driver_speech_s": 17.053,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 17.053,
+        "voiced_s": 16.947,
+        "f0_mean": 118.5206,
+        "f0_std": 16.3834,
+        "f0_range": 52.0249,
+        "voiced_fraction": 0.2623,
+        "rms_mean": 0.0737,
+        "intensity_mean": 69.7686,
+        "intensity_std": 3.5198,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4236,
+        "shimmer": 11.0921,
+        "hnr": 2.1978,
+        "word_count": 42,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Australian_Grand_Prix_MAXVER01_1_20230402_073653",
+      "lap_number": 59,
+      "transcription": "And well done. Yeah, well, it took a while, but the win is the win. We take it. Good weekend. Yeah, no, well done, mate. That was a bit of a lengthy one, but well navigated. Our first win here since 2011, and your first, obviously. So well done and enjoy it. Yeah, that's a really good weekend for us. Really happy with that.",
+      "segments": [
+        {
+          "start": 3.335,
+          "end": 3.695,
+          "hnr": 9.812,
+          "centroid": 671.8,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 4.655,
+          "end": 5.028,
+          "hnr": 8.516,
+          "centroid": 532.3,
+          "channel": "engineer",
+          "duration_s": 0.373
+        },
+        {
+          "start": 5.655,
+          "end": 6.041,
+          "hnr": 11.688,
+          "centroid": 586.7,
+          "channel": "engineer",
+          "duration_s": 0.386
+        },
+        {
+          "start": 6.868,
+          "end": 7.375,
+          "hnr": 14.134,
+          "centroid": 815.2,
+          "channel": "engineer",
+          "duration_s": 0.507
+        },
+        {
+          "start": 7.681,
+          "end": 8.321,
+          "hnr": 9.451,
+          "centroid": 807.4,
+          "channel": "engineer",
+          "duration_s": 0.64
+        },
+        {
+          "start": 9.028,
+          "end": 9.881,
+          "hnr": 12.156,
+          "centroid": 541.4,
+          "channel": "engineer",
+          "duration_s": 0.853
+        },
+        {
+          "start": 10.801,
+          "end": 11.575,
+          "hnr": 11.604,
+          "centroid": 959.1,
+          "channel": "engineer",
+          "duration_s": 0.774
+        },
+        {
+          "start": 12.121,
+          "end": 12.628,
+          "hnr": 7.642,
+          "centroid": 1884.3,
+          "channel": "driver",
+          "duration_s": 0.507
+        },
+        {
+          "start": 13.735,
+          "end": 14.148,
+          "hnr": 9.753,
+          "centroid": 963.4,
+          "channel": "engineer",
+          "duration_s": 0.413
+        },
+        {
+          "start": 15.055,
+          "end": 15.428,
+          "hnr": 12.259,
+          "centroid": 798.8,
+          "channel": "engineer",
+          "duration_s": 0.373
+        },
+        {
+          "start": 16.068,
+          "end": 17.175,
+          "hnr": 7.908,
+          "centroid": 1710.8,
+          "channel": "driver",
+          "duration_s": 1.107
+        },
+        {
+          "start": 17.375,
+          "end": 17.961,
+          "hnr": 14.706,
+          "centroid": 1112.5,
+          "channel": "engineer",
+          "duration_s": 0.586
+        },
+        {
+          "start": 19.335,
+          "end": 19.708,
+          "hnr": 12.391,
+          "centroid": 870.7,
+          "channel": "engineer",
+          "duration_s": 0.373
+        },
+        {
+          "start": 22.615,
+          "end": 23.055,
+          "hnr": 12.242,
+          "centroid": 2177.3,
+          "channel": "driver",
+          "duration_s": 0.44
+        },
+        {
+          "start": 24.321,
+          "end": 24.748,
+          "hnr": 8.641,
+          "centroid": 2549.3,
+          "channel": "driver",
+          "duration_s": 0.427
+        }
+      ],
+      "driver_speech_s": 2.481,
+      "engineer_speech_s": 5.638,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.481,
+        "voiced_s": 2.32,
+        "f0_mean": 160.7129,
+        "f0_std": 16.8761,
+        "f0_range": 44.6922,
+        "voiced_fraction": 0.6359,
+        "rms_mean": 0.086,
+        "intensity_mean": 68.511,
+        "intensity_std": 7.0822,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9123,
+        "shimmer": 9.3716,
+        "hnr": 7.8912,
+        "word_count": 20,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.8035,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      },
+      "engineer_prosody": {
+        "duration_s": 5.638,
+        "voiced_s": 5.48,
+        "f0_mean": 173.4894,
+        "f0_std": 35.6557,
+        "f0_range": 113.2131,
+        "voiced_fraction": 0.8438,
+        "rms_mean": 0.1299,
+        "intensity_mean": 72.2332,
+        "intensity_std": 6.5868,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7229,
+        "shimmer": 8.6965,
+        "hnr": 11.706,
+        "word_count": 44,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6557,
+        "word_count_estimated": true,
+        "segments_spliced": 11
+      }
+    }
+  ]
+}

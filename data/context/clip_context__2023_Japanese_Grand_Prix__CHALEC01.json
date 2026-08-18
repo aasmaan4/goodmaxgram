@@ -1,0 +1,535 @@
+{
+  "meta": {
+    "race_id": "2023_Japanese_Grand_Prix",
+    "driver_id": "CHALEC01",
+    "driver_number": 16,
+    "session_key": 9173,
+    "meeting_key": 1220,
+    "gmt_offset": "09:00:00",
+    "location": "Suzuka",
+    "meeting_name": "Japanese Grand Prix",
+    "driver_full_name": "Charles LECLERC",
+    "driver_acronym": "LEC",
+    "team_name": "Ferrari",
+    "headshot_url": "https://www.formula1.com/content/dam/fom-website/drivers/C/CHALEC01_Charles_Leclerc/chalec01.png.transform/1col/image.png",
+    "source": "OpenF1 api.openf1.org/v1 (unofficial, not F1-affiliated)",
+    "track_outline": [
+      [
+        1409,
+        -725
+      ],
+      [
+        3153,
+        -5432
+      ],
+      [
+        3277,
+        -5440
+      ],
+      [
+        3332,
+        -5445
+      ],
+      [
+        3507,
+        -5477
+      ],
+      [
+        3623,
+        -5518
+      ],
+      [
+        3701,
+        -5557
+      ],
+      [
+        3825,
+        -5641
+      ],
+      [
+        3962,
+        -5769
+      ],
+      [
+        4045,
+        -5863
+      ],
+      [
+        4107,
+        -5942
+      ],
+      [
+        4165,
+        -6022
+      ],
+      [
+        4265,
+        -6174
+      ],
+      [
+        4342,
+        -6305
+      ],
+      [
+        4463,
+        -6518
+      ],
+      [
+        4570,
+        -6707
+      ],
+      [
+        4615,
+        -6782
+      ],
+      [
+        4698,
+        -6915
+      ],
+      [
+        4755,
+        -6998
+      ],
+      [
+        4820,
+        -7080
+      ],
+      [
+        4874,
+        -7135
+      ],
+      [
+        4924,
+        -7178
+      ],
+      [
+        4928,
+        -4625
+      ],
+      [
+        4999,
+        -7226
+      ],
+      [
+        5047,
+        -4765
+      ],
+      [
+        5137,
+        -7282
+      ],
+      [
+        5145,
+        -7284
+      ],
+      [
+        5194,
+        -4938
+      ],
+      [
+        5280,
+        -7306
+      ],
+      [
+        5356,
+        -5129
+      ],
+      [
+        5386,
+        -7304
+      ],
+      [
+        5474,
+        -5269
+      ],
+      [
+        5527,
+        -7279
+      ],
+      [
+        5592,
+        -7257
+      ],
+      [
+        5592,
+        -5409
+      ],
+      [
+        5669,
+        -7220
+      ],
+      [
+        5676,
+        -5510
+      ],
+      [
+        5702,
+        -7199
+      ],
+      [
+        5757,
+        -5611
+      ],
+      [
+        5832,
+        -7078
+      ],
+      [
+        5894,
+        -6975
+      ],
+      [
+        5894,
+        -5792
+      ],
+      [
+        5933,
+        -6883
+      ],
+      [
+        5950,
+        -5888
+      ],
+      [
+        5955,
+        -6817
+      ],
+      [
+        5998,
+        -6002
+      ],
+      [
+        5999,
+        -6653
+      ],
+      [
+        6036,
+        -6490
+      ],
+      [
+        6045,
+        -6216
+      ]
+    ]
+  },
+  "clips": [
+    {
+      "clip_id": "2023_Japanese_Grand_Prix_CHALEC01_16_20230924_063308",
+      "driver_id": "CHALEC01",
+      "driver_number": 16,
+      "message_timestamp_utc": "2023-09-24T05:33:16.393000+00:00",
+      "lap_number": 16,
+      "lap_assignment_confidence": "high",
+      "transcription": "And box opposite McLaren, box opposite McLaren.",
+      "transcription_chars": 47,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 5145,
+        "y": -7284
+      },
+      "context": {
+        "lap_number": 16,
+        "date_start": "2023-09-24T05:33:04.128000+00:00",
+        "lap_duration": 99.648,
+        "sector_durations": [
+          36.28,
+          44.361,
+          19.007
+        ],
+        "i1_speed": 275,
+        "i2_speed": 299,
+        "st_speed": 300,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 1,
+        "tyre_age": 15,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 43.1,
+        "air_temp": 27.2,
+        "rainfall": false,
+        "humidity": 40.0,
+        "position": 2,
+        "gap_ahead": 1.717,
+        "gap_to_leader": 11.628,
+        "under_pressure": false,
+        "samples": 363,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 39.2366,
+        "throttle_variance": 40.2081,
+        "brake_applications": 11,
+        "throttle_reversals": 33,
+        "throttle_mean": 63.1983,
+        "speed_max": 307,
+        "speed_mean": 209.4518,
+        "lap_delta": 0.084,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Japanese_Grand_Prix_CHALEC01_16_20230924_074159",
+      "driver_id": "CHALEC01",
+      "driver_number": 16,
+      "message_timestamp_utc": "2023-09-24T06:39:03.214000+00:00",
+      "lap_number": 53,
+      "lap_assignment_confidence": "high",
+      "transcription": "Thank you.",
+      "transcription_chars": 10,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": -29.2,
+        "category": "Flag",
+        "flag": "CLEAR",
+        "scope": "Sector",
+        "sector": 4,
+        "message": "CLEAR IN TRACK SECTOR 4"
+      },
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 1409,
+        "y": -725
+      },
+      "context": {
+        "lap_number": 53,
+        "date_start": "2023-09-24T06:34:10.047000+00:00",
+        "lap_duration": 98.049,
+        "sector_durations": [
+          35.417,
+          43.669,
+          18.963
+        ],
+        "i1_speed": null,
+        "i2_speed": 297,
+        "st_speed": 299,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 3,
+        "tyre_age": 18,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 5,
+        "track_temp": 36.5,
+        "air_temp": 27.1,
+        "rainfall": false,
+        "humidity": 47.0,
+        "position": 4,
+        "gap_ahead": 6.472,
+        "gap_to_leader": 42.249,
+        "under_pressure": false,
+        "samples": 1104,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 37.9035,
+        "throttle_variance": 35.3802,
+        "brake_applications": 16,
+        "throttle_reversals": 90,
+        "throttle_mean": 33.9438,
+        "speed_max": 303,
+        "speed_mean": 141.2763,
+        "lap_delta": null,
+        "excluded_reason": "non_green"
+      }
+    },
+    {
+      "clip_id": "2023_Japanese_Grand_Prix_CHALEC01_16_20230924_074206",
+      "driver_id": "CHALEC01",
+      "driver_number": 16,
+      "message_timestamp_utc": "2023-09-24T06:39:03.214000+00:00",
+      "lap_number": 53,
+      "lap_assignment_confidence": "high",
+      "transcription": "P4, good management. My clients were quick today.",
+      "transcription_chars": 49,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": -29.2,
+        "category": "Flag",
+        "flag": "CLEAR",
+        "scope": "Sector",
+        "sector": 4,
+        "message": "CLEAR IN TRACK SECTOR 4"
+      },
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 1409,
+        "y": -725
+      },
+      "context": {
+        "lap_number": 53,
+        "date_start": "2023-09-24T06:34:10.047000+00:00",
+        "lap_duration": 98.049,
+        "sector_durations": [
+          35.417,
+          43.669,
+          18.963
+        ],
+        "i1_speed": null,
+        "i2_speed": 297,
+        "st_speed": 299,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 3,
+        "tyre_age": 18,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 5,
+        "track_temp": 36.5,
+        "air_temp": 27.1,
+        "rainfall": false,
+        "humidity": 47.0,
+        "position": 4,
+        "gap_ahead": 6.472,
+        "gap_to_leader": 42.249,
+        "under_pressure": false,
+        "samples": 1104,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 37.9035,
+        "throttle_variance": 35.3802,
+        "brake_applications": 16,
+        "throttle_reversals": 90,
+        "throttle_mean": 33.9438,
+        "speed_max": 303,
+        "speed_mean": 141.2763,
+        "lap_delta": null,
+        "excluded_reason": "non_green"
+      }
+    },
+    {
+      "clip_id": "2023_Japanese_Grand_Prix_CHALEC01_16_20230924_074529",
+      "driver_id": "CHALEC01",
+      "driver_number": 16,
+      "message_timestamp_utc": "2023-09-24T06:39:03.214000+00:00",
+      "lap_number": 53,
+      "lap_assignment_confidence": "high",
+      "transcription": "P4, good management. My clients were quick today.",
+      "transcription_chars": 49,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": -29.2,
+        "category": "Flag",
+        "flag": "CLEAR",
+        "scope": "Sector",
+        "sector": 4,
+        "message": "CLEAR IN TRACK SECTOR 4"
+      },
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 1409,
+        "y": -725
+      },
+      "context": {
+        "lap_number": 53,
+        "date_start": "2023-09-24T06:34:10.047000+00:00",
+        "lap_duration": 98.049,
+        "sector_durations": [
+          35.417,
+          43.669,
+          18.963
+        ],
+        "i1_speed": null,
+        "i2_speed": 297,
+        "st_speed": 299,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 3,
+        "tyre_age": 18,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 5,
+        "track_temp": 36.5,
+        "air_temp": 27.1,
+        "rainfall": false,
+        "humidity": 47.0,
+        "position": 4,
+        "gap_ahead": 6.472,
+        "gap_to_leader": 42.249,
+        "under_pressure": false,
+        "samples": 1104,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 37.9035,
+        "throttle_variance": 35.3802,
+        "brake_applications": 16,
+        "throttle_reversals": 90,
+        "throttle_mean": 33.9438,
+        "speed_max": 303,
+        "speed_mean": 141.2763,
+        "lap_delta": null,
+        "excluded_reason": "non_green"
+      }
+    },
+    {
+      "clip_id": "2023_Japanese_Grand_Prix_CHALEC01_16_20230924_074542",
+      "driver_id": "CHALEC01",
+      "driver_number": 16,
+      "message_timestamp_utc": "2023-09-24T06:39:03.214000+00:00",
+      "lap_number": 53,
+      "lap_assignment_confidence": "high",
+      "transcription": "Thank you.",
+      "transcription_chars": 10,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": -29.2,
+        "category": "Flag",
+        "flag": "CLEAR",
+        "scope": "Sector",
+        "sector": 4,
+        "message": "CLEAR IN TRACK SECTOR 4"
+      },
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 1409,
+        "y": -725
+      },
+      "context": {
+        "lap_number": 53,
+        "date_start": "2023-09-24T06:34:10.047000+00:00",
+        "lap_duration": 98.049,
+        "sector_durations": [
+          35.417,
+          43.669,
+          18.963
+        ],
+        "i1_speed": null,
+        "i2_speed": 297,
+        "st_speed": 299,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 3,
+        "tyre_age": 18,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 5,
+        "track_temp": 36.5,
+        "air_temp": 27.1,
+        "rainfall": false,
+        "humidity": 47.0,
+        "position": 4,
+        "gap_ahead": 6.472,
+        "gap_to_leader": 42.249,
+        "under_pressure": false,
+        "samples": 1104,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 37.9035,
+        "throttle_variance": 35.3802,
+        "brake_applications": 16,
+        "throttle_reversals": 90,
+        "throttle_mean": 33.9438,
+        "speed_max": 303,
+        "speed_mean": 141.2763,
+        "lap_delta": null,
+        "excluded_reason": "non_green"
+      }
+    }
+  ]
+}

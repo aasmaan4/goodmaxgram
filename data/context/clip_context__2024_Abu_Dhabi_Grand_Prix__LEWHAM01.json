@@ -1,0 +1,832 @@
+{
+  "meta": {
+    "race_id": "2024_Abu_Dhabi_Grand_Prix",
+    "driver_id": "LEWHAM01",
+    "driver_number": 44,
+    "session_key": 9662,
+    "meeting_key": 1252,
+    "gmt_offset": "04:00:00",
+    "location": "Yas Island",
+    "meeting_name": "Abu Dhabi Grand Prix",
+    "driver_full_name": "Lewis HAMILTON",
+    "driver_acronym": "HAM",
+    "team_name": "Mercedes",
+    "headshot_url": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/L/LEWHAM01_Lewis_Hamilton/lewham01.png.transform/1col/image.png",
+    "source": "OpenF1 api.openf1.org/v1 (unofficial, not F1-affiliated)",
+    "track_outline": [
+      [
+        -849,
+        1959
+      ],
+      [
+        -788,
+        1969
+      ],
+      [
+        -676,
+        1979
+      ],
+      [
+        -636,
+        1981
+      ],
+      [
+        -470,
+        2001
+      ],
+      [
+        -383,
+        2013
+      ],
+      [
+        -248,
+        2023
+      ],
+      [
+        -242,
+        2023
+      ],
+      [
+        -166,
+        2027
+      ],
+      [
+        -137,
+        2029
+      ],
+      [
+        10,
+        2036
+      ],
+      [
+        88,
+        2040
+      ],
+      [
+        110,
+        2041
+      ],
+      [
+        218,
+        2047
+      ],
+      [
+        266,
+        2050
+      ],
+      [
+        334,
+        2053
+      ],
+      [
+        373,
+        2056
+      ],
+      [
+        563,
+        2079
+      ],
+      [
+        667,
+        2093
+      ],
+      [
+        687,
+        2095
+      ],
+      [
+        794,
+        2108
+      ],
+      [
+        884,
+        2118
+      ],
+      [
+        936,
+        2124
+      ],
+      [
+        1042,
+        2135
+      ],
+      [
+        1133,
+        2146
+      ],
+      [
+        1217,
+        2155
+      ],
+      [
+        1309,
+        2165
+      ],
+      [
+        1367,
+        2172
+      ],
+      [
+        1474,
+        2184
+      ],
+      [
+        1513,
+        2189
+      ],
+      [
+        1592,
+        2198
+      ],
+      [
+        1668,
+        2207
+      ],
+      [
+        1790,
+        2220
+      ],
+      [
+        1897,
+        2232
+      ],
+      [
+        2056,
+        2250
+      ],
+      [
+        2143,
+        6598
+      ],
+      [
+        2145,
+        6430
+      ],
+      [
+        2148,
+        11521
+      ],
+      [
+        2156,
+        6751
+      ],
+      [
+        2157,
+        6333
+      ],
+      [
+        2176,
+        6896
+      ],
+      [
+        2192,
+        11422
+      ],
+      [
+        2194,
+        2266
+      ],
+      [
+        2217,
+        11350
+      ],
+      [
+        2225,
+        7205
+      ],
+      [
+        2260,
+        11166
+      ],
+      [
+        2277,
+        11056
+      ],
+      [
+        2279,
+        7515
+      ],
+      [
+        2289,
+        5975
+      ],
+      [
+        2297,
+        10898
+      ],
+      [
+        2316,
+        10700
+      ],
+      [
+        2322,
+        2280
+      ],
+      [
+        2327,
+        7782
+      ],
+      [
+        2328,
+        10563
+      ],
+      [
+        2341,
+        10408
+      ],
+      [
+        2362,
+        10139
+      ],
+      [
+        2372,
+        10000
+      ],
+      [
+        2374,
+        2286
+      ],
+      [
+        2385,
+        2287
+      ],
+      [
+        2390,
+        9738
+      ],
+      [
+        2401,
+        9542
+      ],
+      [
+        2407,
+        8365
+      ],
+      [
+        2409,
+        9347
+      ],
+      [
+        2410,
+        5804
+      ],
+      [
+        2415,
+        8516
+      ],
+      [
+        2417,
+        9077
+      ],
+      [
+        2419,
+        8828
+      ],
+      [
+        2511,
+        2302
+      ],
+      [
+        2554,
+        2307
+      ],
+      [
+        2584,
+        5634
+      ],
+      [
+        2614,
+        2313
+      ],
+      [
+        2683,
+        2321
+      ],
+      [
+        2728,
+        5550
+      ],
+      [
+        2800,
+        2334
+      ],
+      [
+        2880,
+        5495
+      ],
+      [
+        2928,
+        2349
+      ],
+      [
+        2981,
+        2355
+      ],
+      [
+        2984,
+        5458
+      ],
+      [
+        3127,
+        2371
+      ],
+      [
+        3137,
+        2372
+      ],
+      [
+        3149,
+        5400
+      ],
+      [
+        3234,
+        2383
+      ],
+      [
+        3279,
+        5357
+      ],
+      [
+        3296,
+        2391
+      ],
+      [
+        3474,
+        5297
+      ],
+      [
+        3486,
+        2413
+      ],
+      [
+        3524,
+        2417
+      ],
+      [
+        3693,
+        2430
+      ],
+      [
+        3725,
+        5177
+      ],
+      [
+        3759,
+        5152
+      ],
+      [
+        3785,
+        2438
+      ],
+      [
+        3808,
+        2440
+      ],
+      [
+        3856,
+        5066
+      ],
+      [
+        3902,
+        2452
+      ],
+      [
+        3904,
+        2453
+      ],
+      [
+        3949,
+        4942
+      ],
+      [
+        3974,
+        4897
+      ],
+      [
+        4012,
+        2475
+      ],
+      [
+        4016,
+        2476
+      ],
+      [
+        4059,
+        4698
+      ],
+      [
+        4067,
+        4676
+      ],
+      [
+        4087,
+        4621
+      ],
+      [
+        4129,
+        2516
+      ],
+      [
+        4131,
+        4476
+      ],
+      [
+        4145,
+        2524
+      ],
+      [
+        4173,
+        4329
+      ],
+      [
+        4184,
+        4287
+      ],
+      [
+        4204,
+        4214
+      ],
+      [
+        4219,
+        4161
+      ],
+      [
+        4221,
+        4152
+      ],
+      [
+        4222,
+        2572
+      ],
+      [
+        4245,
+        4062
+      ],
+      [
+        4266,
+        2612
+      ],
+      [
+        4267,
+        3973
+      ],
+      [
+        4277,
+        3930
+      ],
+      [
+        4298,
+        2651
+      ],
+      [
+        4300,
+        3826
+      ],
+      [
+        4305,
+        3801
+      ],
+      [
+        4314,
+        2674
+      ],
+      [
+        4328,
+        3682
+      ],
+      [
+        4340,
+        2722
+      ],
+      [
+        4343,
+        3601
+      ],
+      [
+        4354,
+        3535
+      ],
+      [
+        4367,
+        2796
+      ],
+      [
+        4368,
+        3448
+      ],
+      [
+        4375,
+        2828
+      ],
+      [
+        4382,
+        3332
+      ],
+      [
+        4383,
+        2874
+      ],
+      [
+        4386,
+        2891
+      ],
+      [
+        4389,
+        3264
+      ],
+      [
+        4392,
+        2950
+      ],
+      [
+        4395,
+        3153
+      ],
+      [
+        4396,
+        3039
+      ],
+      [
+        4396,
+        3097
+      ]
+    ]
+  },
+  "clips": [
+    {
+      "clip_id": "2024_Abu_Dhabi_Grand_Prix_LEWHAM01_44_20241208_065750",
+      "driver_id": "LEWHAM01",
+      "driver_number": 44,
+      "message_timestamp_utc": "2024-12-08T12:58:05.841000+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "Thank you.",
+      "transcription_chars": 10,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2024_Abu_Dhabi_Grand_Prix_LEWHAM01_44_20241208_172158",
+      "driver_id": "LEWHAM01",
+      "driver_number": 44,
+      "message_timestamp_utc": "2024-12-08T13:22:25.011000+00:00",
+      "lap_number": 13,
+      "lap_assignment_confidence": "high",
+      "transcription": "We got no place, mate. We got no place.",
+      "transcription_chars": 39,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": {
+        "seconds_after_radio": 2.3,
+        "direction": "made",
+        "other_driver_number": 20,
+        "position": 9
+      },
+      "track_position": {
+        "x": 2385,
+        "y": 2287
+      },
+      "context": {
+        "lap_number": 13,
+        "date_start": "2024-12-08T13:22:22.431000+00:00",
+        "lap_duration": 90.28,
+        "sector_durations": [
+          18.051,
+          39.047,
+          33.182
+        ],
+        "i1_speed": 282,
+        "i2_speed": 289,
+        "st_speed": 298,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 1,
+        "tyre_age": 12,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 31.6,
+        "air_temp": 26.8,
+        "rainfall": false,
+        "humidity": 52.0,
+        "position": 9,
+        "gap_ahead": 0.998,
+        "gap_to_leader": 22.362,
+        "under_pressure": true,
+        "samples": 351,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 39.7413,
+        "throttle_variance": 41.5165,
+        "brake_applications": 7,
+        "throttle_reversals": 31,
+        "throttle_mean": 67.1168,
+        "speed_max": 303,
+        "speed_mean": 208.9687,
+        "lap_delta": 0.242,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Abu_Dhabi_Grand_Prix_LEWHAM01_44_20241208_174719",
+      "driver_id": "LEWHAM01",
+      "driver_number": 44,
+      "message_timestamp_utc": "2024-12-08T13:47:53.064000+00:00",
+      "lap_number": 30,
+      "lap_assignment_confidence": "high",
+      "transcription": "We've got a planet here showing possible P3, so I reckon we could do this, bud.",
+      "transcription_chars": 79,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": -18.1,
+        "category": "Flag",
+        "flag": "BLACK AND WHITE",
+        "scope": "Driver",
+        "sector": null,
+        "message": "BLACK AND WHITE FLAG FOR CAR 22 (TSU) - TRACK LIMITS"
+      },
+      "overtake_nearby": {
+        "seconds_after_radio": 0.8,
+        "direction": "made",
+        "other_driver_number": 1,
+        "position": 3
+      },
+      "track_position": {
+        "x": 3524,
+        "y": 2417
+      },
+      "context": {
+        "lap_number": 30,
+        "date_start": "2024-12-08T13:47:49.043000+00:00",
+        "lap_duration": 89.486,
+        "sector_durations": [
+          17.929,
+          38.621,
+          32.936
+        ],
+        "i1_speed": 290,
+        "i2_speed": 297,
+        "st_speed": 307,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 1,
+        "tyre_age": 29,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 2,
+        "track_temp": 30.8,
+        "air_temp": 26.4,
+        "rainfall": false,
+        "humidity": 55.0,
+        "position": 3,
+        "gap_ahead": 0.727,
+        "gap_to_leader": 13.973,
+        "under_pressure": true,
+        "samples": 341,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 37.8265,
+        "throttle_variance": 40.7107,
+        "brake_applications": 6,
+        "throttle_reversals": 23,
+        "throttle_mean": 67.3783,
+        "speed_max": 311,
+        "speed_mean": 208.3988,
+        "lap_delta": -0.228,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Abu_Dhabi_Grand_Prix_LEWHAM01_44_20241208_180707",
+      "driver_id": "LEWHAM01",
+      "driver_number": 44,
+      "message_timestamp_utc": "2024-12-08T14:07:38.026000+00:00",
+      "lap_number": 43,
+      "lap_assignment_confidence": "high",
+      "transcription": "How big is the gap there, Gamblin? That's 14 seconds. 14 seconds? You can do that.",
+      "transcription_chars": 82,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": 30.0,
+        "category": "Other",
+        "flag": null,
+        "scope": null,
+        "sector": null,
+        "message": "CAR 61 (DOO) TIME 1:29.592 DELETED - TRACK LIMITS AT TURN 1 LAP 42 18:06:44"
+      },
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 2225,
+        "y": 7205
+      },
+      "context": {
+        "lap_number": 43,
+        "date_start": "2024-12-08T14:07:23.788000+00:00",
+        "lap_duration": 87.556,
+        "sector_durations": [
+          17.481,
+          38.059,
+          32.016
+        ],
+        "i1_speed": null,
+        "i2_speed": 298,
+        "st_speed": 309,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 2,
+        "tyre_age": 9,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 30.1,
+        "air_temp": 26.1,
+        "rainfall": false,
+        "humidity": 58.0,
+        "position": 5,
+        "gap_ahead": 14.008,
+        "gap_to_leader": 44.192,
+        "under_pressure": false,
+        "samples": 327,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 37.404,
+        "throttle_variance": 40.3944,
+        "brake_applications": 7,
+        "throttle_reversals": 21,
+        "throttle_mean": 70.2752,
+        "speed_max": 313,
+        "speed_mean": 211.6972,
+        "lap_delta": -0.073,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Abu_Dhabi_Grand_Prix_LEWHAM01_44_20241208_184625",
+      "driver_id": "LEWHAM01",
+      "driver_number": 44,
+      "message_timestamp_utc": "2024-12-08T14:47:11.274000+00:00",
+      "lap_number": 58,
+      "lap_assignment_confidence": "high",
+      "transcription": "And that's the end of an era. I've got to say, mate, it's been epic working with you. Lewis, that was the drive of a world champion. That was the drive of a world champion. Amazing. Thanks, Toto. That was fun. Good man. Stellar job today, bud. But yeah, it's been a pleasure all the way. In the tough times. The pleasure's been mine. Yeah, I wanna. You know, we dreamed alone. But together we believed and as a team we achieved things that only thank you for all the courage, the determination and the passion and for seeing me and supporting me. What started out as a leap of faith turned into a journey into the history books. So we did everything together and I'm so, so grateful to everyone. But here back to Flat Tree from the bottom of my heart. All the best. Thank you, Lewis. Yeah, it's been an amazing journey, and yeah, I've been so grateful to be part of this chapter of your life. Best luck for the next one. Yeah, I love you guys. I really, really do. We love you too, and you're always going to be part of that family. And if we can't win, you should win.",
+      "transcription_chars": 1069,
+      "is_compilation": true,
+      "race_control_nearby": {
+        "offset_s": -0.3,
+        "category": "Flag",
+        "flag": "DOUBLE YELLOW",
+        "scope": "Sector",
+        "sector": 9,
+        "message": "DOUBLE YELLOW IN TRACK SECTOR 9"
+      },
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": {
+        "lap_number": 58,
+        "date_start": "2024-12-08T14:29:17.593000+00:00",
+        "lap_duration": 87.784,
+        "sector_durations": [
+          17.554,
+          37.588,
+          32.642
+        ],
+        "i1_speed": 297,
+        "i2_speed": 326,
+        "st_speed": 337,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 2,
+        "tyre_age": 24,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 15,
+        "track_temp": 29.3,
+        "air_temp": 25.9,
+        "rainfall": false,
+        "humidity": 60.0,
+        "position": 4,
+        "gap_ahead": 0.753,
+        "gap_to_leader": 38.557,
+        "under_pressure": true,
+        "samples": 1134,
+        "drs_open_fraction": 0.0529,
+        "drs_eligible": true,
+        "brake_variance": 24.2261,
+        "throttle_variance": 35.264,
+        "brake_applications": 10,
+        "throttle_reversals": 60,
+        "throttle_mean": 25.731,
+        "speed_max": 338,
+        "speed_mean": 125.8624,
+        "lap_delta": null,
+        "excluded_reason": "non_green"
+      }
+    }
+  ]
+}

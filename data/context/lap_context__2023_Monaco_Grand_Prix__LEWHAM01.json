@@ -1,0 +1,4695 @@
+{
+  "meta": {
+    "race_id": "2023_Monaco_Grand_Prix",
+    "driver_id": "LEWHAM01",
+    "driver_number": 44,
+    "session_key": 9094,
+    "meeting_key": 1210,
+    "gmt_offset": "02:00:00",
+    "location": "Monaco",
+    "meeting_name": "Monaco Grand Prix",
+    "driver_full_name": "Lewis HAMILTON",
+    "driver_acronym": "HAM",
+    "team_name": "Mercedes",
+    "headshot_url": "https://www.formula1.com/content/dam/fom-website/drivers/L/LEWHAM01_Lewis_Hamilton/lewham01.png.transform/1col/image.png",
+    "source": "OpenF1 api.openf1.org/v1 (unofficial, not F1-affiliated)",
+    "track_outline": [
+      [
+        -7678,
+        -6341
+      ],
+      [
+        -7676,
+        -6386
+      ],
+      [
+        -7668,
+        -6520
+      ],
+      [
+        -7667,
+        -5982
+      ],
+      [
+        -7656,
+        -6712
+      ],
+      [
+        -7656,
+        -5837
+      ],
+      [
+        -7645,
+        -5723
+      ],
+      [
+        -7643,
+        -6905
+      ],
+      [
+        -7628,
+        -7083
+      ],
+      [
+        -7623,
+        -5557
+      ],
+      [
+        -7618,
+        -7179
+      ],
+      [
+        -7603,
+        -5440
+      ],
+      [
+        -7590,
+        -7374
+      ],
+      [
+        -7556,
+        -5219
+      ],
+      [
+        -7555,
+        -7551
+      ],
+      [
+        -7524,
+        -7683
+      ],
+      [
+        -7512,
+        -5048
+      ],
+      [
+        -7508,
+        -5032
+      ],
+      [
+        -7494,
+        -4984
+      ],
+      [
+        -7480,
+        -7851
+      ],
+      [
+        -7477,
+        -4929
+      ],
+      [
+        -7465,
+        -4893
+      ],
+      [
+        -7459,
+        -4877
+      ],
+      [
+        -7451,
+        -4854
+      ],
+      [
+        -7435,
+        -8015
+      ],
+      [
+        -7428,
+        -4798
+      ],
+      [
+        -7423,
+        -4787
+      ],
+      [
+        -7423,
+        -4786
+      ],
+      [
+        -7404,
+        -8125
+      ],
+      [
+        -7402,
+        -4748
+      ],
+      [
+        -7400,
+        -4743
+      ],
+      [
+        -7376,
+        -4712
+      ],
+      [
+        -7373,
+        -8233
+      ],
+      [
+        -7367,
+        -4704
+      ],
+      [
+        -7344,
+        -4683
+      ],
+      [
+        -7338,
+        -8349
+      ],
+      [
+        -7336,
+        -4679
+      ],
+      [
+        -7311,
+        -4663
+      ],
+      [
+        -7290,
+        -4656
+      ],
+      [
+        -7271,
+        -8551
+      ],
+      [
+        -7250,
+        -4640
+      ],
+      [
+        -7235,
+        -4634
+      ],
+      [
+        -7220,
+        -6064
+      ],
+      [
+        -7217,
+        -5924
+      ],
+      [
+        -7216,
+        -4628
+      ],
+      [
+        -7213,
+        -4629
+      ],
+      [
+        -7210,
+        -8708
+      ],
+      [
+        -7204,
+        -5773
+      ],
+      [
+        -7192,
+        -5683
+      ],
+      [
+        -7190,
+        -6285
+      ],
+      [
+        -7172,
+        -5572
+      ],
+      [
+        -7152,
+        -4615
+      ],
+      [
+        -7150,
+        -5478
+      ],
+      [
+        -7141,
+        -4614
+      ],
+      [
+        -7135,
+        -8861
+      ],
+      [
+        -7116,
+        -4609
+      ],
+      [
+        -7111,
+        -4608
+      ],
+      [
+        -7099,
+        -5325
+      ],
+      [
+        -7094,
+        -8930
+      ],
+      [
+        -7079,
+        -4604
+      ],
+      [
+        -7072,
+        -5262
+      ],
+      [
+        -7058,
+        -4602
+      ],
+      [
+        -7033,
+        -9019
+      ],
+      [
+        -7030,
+        -6499
+      ],
+      [
+        -7022,
+        -4597
+      ],
+      [
+        -7020,
+        -4598
+      ],
+      [
+        -7012,
+        -9050
+      ],
+      [
+        -7007,
+        -4596
+      ],
+      [
+        -6988,
+        -4594
+      ],
+      [
+        -6981,
+        -5101
+      ],
+      [
+        -6971,
+        -4593
+      ],
+      [
+        -6955,
+        -9132
+      ],
+      [
+        -6955,
+        -4591
+      ],
+      [
+        -6938,
+        -6706
+      ],
+      [
+        -6928,
+        -4589
+      ],
+      [
+        -6913,
+        -4588
+      ],
+      [
+        -6912,
+        -5008
+      ],
+      [
+        -6891,
+        -6859
+      ],
+      [
+        -6890,
+        -4586
+      ],
+      [
+        -6887,
+        -9245
+      ],
+      [
+        -6865,
+        -4584
+      ],
+      [
+        -6864,
+        -4955
+      ],
+      [
+        -6856,
+        -9312
+      ],
+      [
+        -6848,
+        -7014
+      ],
+      [
+        -6837,
+        -4581
+      ],
+      [
+        -6828,
+        -9402
+      ],
+      [
+        -6824,
+        -4580
+      ],
+      [
+        -6817,
+        -7149
+      ],
+      [
+        -6804,
+        -4578
+      ],
+      [
+        -6784,
+        -4884
+      ],
+      [
+        -6779,
+        -4576
+      ],
+      [
+        -6765,
+        -4575
+      ],
+      [
+        -6735,
+        -4572
+      ],
+      [
+        -6724,
+        -4571
+      ],
+      [
+        -6711,
+        -4839
+      ],
+      [
+        -6664,
+        -4821
+      ],
+      [
+        -6662,
+        -4564
+      ],
+      [
+        -6614,
+        -4559
+      ],
+      [
+        -6612,
+        -4559
+      ],
+      [
+        -6609,
+        -4558
+      ],
+      [
+        -6559,
+        -4799
+      ],
+      [
+        -6503,
+        -4543
+      ],
+      [
+        -6474,
+        -4538
+      ],
+      [
+        -6466,
+        -4537
+      ],
+      [
+        -6459,
+        -9509
+      ],
+      [
+        -6450,
+        -4790
+      ],
+      [
+        -6436,
+        -4531
+      ],
+      [
+        -6384,
+        -4521
+      ],
+      [
+        -6367,
+        -4518
+      ],
+      [
+        -6342,
+        -4513
+      ],
+      [
+        -6306,
+        -4781
+      ],
+      [
+        -6290,
+        -4501
+      ],
+      [
+        -6247,
+        -4491
+      ],
+      [
+        -6245,
+        -4491
+      ],
+      [
+        -6224,
+        -4485
+      ],
+      [
+        -6161,
+        -4471
+      ],
+      [
+        -6111,
+        -4766
+      ],
+      [
+        -6091,
+        -4453
+      ],
+      [
+        -6061,
+        -4446
+      ],
+      [
+        -5990,
+        -4429
+      ],
+      [
+        -5962,
+        -4421
+      ],
+      [
+        -5944,
+        -4750
+      ],
+      [
+        -5887,
+        -4403
+      ],
+      [
+        -5868,
+        -4399
+      ],
+      [
+        -5868,
+        -4398
+      ],
+      [
+        -5793,
+        -4380
+      ],
+      [
+        -5718,
+        -4361
+      ],
+      [
+        -5715,
+        -4360
+      ],
+      [
+        -5690,
+        -4723
+      ],
+      [
+        -5638,
+        -4341
+      ],
+      [
+        -5618,
+        -4336
+      ],
+      [
+        -5558,
+        -4320
+      ],
+      [
+        -5517,
+        -4309
+      ],
+      [
+        -5479,
+        -4299
+      ],
+      [
+        -5474,
+        -4697
+      ],
+      [
+        -5401,
+        -4279
+      ],
+      [
+        -5363,
+        -4683
+      ],
+      [
+        -5357,
+        -4268
+      ],
+      [
+        -5315,
+        -4259
+      ],
+      [
+        -5266,
+        -4670
+      ],
+      [
+        -5252,
+        -4245
+      ],
+      [
+        -5173,
+        -4230
+      ],
+      [
+        -5156,
+        -4655
+      ],
+      [
+        -5116,
+        -4222
+      ],
+      [
+        -5034,
+        -4637
+      ],
+      [
+        -4959,
+        -4205
+      ],
+      [
+        -4922,
+        -4620
+      ],
+      [
+        -4880,
+        -4613
+      ],
+      [
+        -4871,
+        -4198
+      ],
+      [
+        -4825,
+        -4194
+      ],
+      [
+        -4808,
+        -4192
+      ],
+      [
+        -4755,
+        -4600
+      ],
+      [
+        -4692,
+        -4601
+      ],
+      [
+        -4678,
+        -4173
+      ],
+      [
+        -4647,
+        -4607
+      ],
+      [
+        -4600,
+        -4154
+      ],
+      [
+        -4583,
+        -4149
+      ],
+      [
+        -4575,
+        -4147
+      ],
+      [
+        -4573,
+        -4623
+      ],
+      [
+        -4493,
+        -4642
+      ],
+      [
+        -4438,
+        -4650
+      ],
+      [
+        -4432,
+        -4091
+      ],
+      [
+        -4422,
+        -4087
+      ],
+      [
+        -4383,
+        -4650
+      ],
+      [
+        -4349,
+        -4645
+      ],
+      [
+        -4309,
+        -4632
+      ],
+      [
+        -4281,
+        -4616
+      ],
+      [
+        -4281,
+        -4017
+      ],
+      [
+        -4253,
+        -4002
+      ],
+      [
+        -4251,
+        -4588
+      ],
+      [
+        -4235,
+        -3993
+      ],
+      [
+        -4214,
+        -4535
+      ],
+      [
+        -4179,
+        -3964
+      ],
+      [
+        -4122,
+        -3936
+      ],
+      [
+        -4039,
+        -3898
+      ],
+      [
+        -3894,
+        -3841
+      ],
+      [
+        -3880,
+        -3836
+      ],
+      [
+        -3808,
+        -3812
+      ],
+      [
+        -3682,
+        -3778
+      ],
+      [
+        -3666,
+        -3774
+      ],
+      [
+        -3625,
+        -3765
+      ],
+      [
+        -3595,
+        -3759
+      ],
+      [
+        -3543,
+        -3750
+      ],
+      [
+        -3509,
+        -3744
+      ],
+      [
+        -3372,
+        -3724
+      ],
+      [
+        -3315,
+        -3718
+      ],
+      [
+        -3285,
+        -3714
+      ],
+      [
+        -3258,
+        -3711
+      ],
+      [
+        -3179,
+        -3702
+      ],
+      [
+        -3144,
+        -3698
+      ],
+      [
+        -3075,
+        -3688
+      ],
+      [
+        -2994,
+        -3675
+      ],
+      [
+        -2965,
+        -3670
+      ],
+      [
+        -2955,
+        -3667
+      ],
+      [
+        -2838,
+        -3638
+      ],
+      [
+        -2809,
+        -3628
+      ],
+      [
+        -2798,
+        -3625
+      ],
+      [
+        -2747,
+        -1916
+      ],
+      [
+        -2740,
+        -1989
+      ],
+      [
+        -2734,
+        -1818
+      ],
+      [
+        -2733,
+        -3600
+      ],
+      [
+        -2725,
+        -3597
+      ],
+      [
+        -2716,
+        -2059
+      ],
+      [
+        -2690,
+        -2109
+      ],
+      [
+        -2685,
+        -1686
+      ],
+      [
+        -2684,
+        -2119
+      ],
+      [
+        -2669,
+        -3570
+      ],
+      [
+        -2657,
+        -2159
+      ],
+      [
+        -2654,
+        -2163
+      ],
+      [
+        -2624,
+        -3546
+      ],
+      [
+        -2619,
+        -3543
+      ],
+      [
+        -2616,
+        -1562
+      ],
+      [
+        -2592,
+        -2243
+      ],
+      [
+        -2574,
+        -1501
+      ],
+      [
+        -2562,
+        -3506
+      ],
+      [
+        -2540,
+        -2303
+      ],
+      [
+        -2529,
+        -2317
+      ],
+      [
+        -2523,
+        -3477
+      ],
+      [
+        -2509,
+        -3467
+      ],
+      [
+        -2488,
+        -3450
+      ],
+      [
+        -2474,
+        -1379
+      ],
+      [
+        -2471,
+        -2390
+      ],
+      [
+        -2459,
+        -3421
+      ],
+      [
+        -2430,
+        -3393
+      ],
+      [
+        -2415,
+        -2471
+      ],
+      [
+        -2399,
+        -1294
+      ],
+      [
+        -2395,
+        -3352
+      ],
+      [
+        -2388,
+        -2515
+      ],
+      [
+        -2387,
+        -3342
+      ],
+      [
+        -2375,
+        -2538
+      ],
+      [
+        -2343,
+        -3275
+      ],
+      [
+        -2330,
+        -2629
+      ],
+      [
+        -2325,
+        -1214
+      ],
+      [
+        -2321,
+        -3232
+      ],
+      [
+        -2304,
+        -3192
+      ],
+      [
+        -2303,
+        -2701
+      ],
+      [
+        -2287,
+        -3140
+      ],
+      [
+        -2283,
+        -2771
+      ],
+      [
+        -2266,
+        -3029
+      ],
+      [
+        -2266,
+        -3022
+      ],
+      [
+        -2266,
+        -2875
+      ],
+      [
+        -2264,
+        -2892
+      ],
+      [
+        -2263,
+        -2909
+      ],
+      [
+        -2205,
+        -1069
+      ],
+      [
+        -2167,
+        -1018
+      ],
+      [
+        -2022,
+        -804
+      ],
+      [
+        -1871,
+        -597
+      ],
+      [
+        -1820,
+        -533
+      ],
+      [
+        -1795,
+        -3676
+      ],
+      [
+        -1762,
+        -461
+      ],
+      [
+        -1690,
+        -376
+      ],
+      [
+        -1622,
+        -302
+      ],
+      [
+        -1543,
+        -231
+      ],
+      [
+        -1530,
+        -223
+      ],
+      [
+        -1484,
+        -3528
+      ],
+      [
+        -1441,
+        -197
+      ],
+      [
+        -1393,
+        -206
+      ],
+      [
+        -1363,
+        -3469
+      ],
+      [
+        -1357,
+        -221
+      ],
+      [
+        -1289,
+        -274
+      ],
+      [
+        -1261,
+        -312
+      ],
+      [
+        -1260,
+        -3412
+      ],
+      [
+        -1244,
+        -348
+      ],
+      [
+        -1224,
+        -409
+      ],
+      [
+        -1220,
+        -426
+      ],
+      [
+        -1200,
+        -505
+      ],
+      [
+        -1182,
+        -570
+      ],
+      [
+        -1165,
+        -625
+      ],
+      [
+        -1127,
+        -3323
+      ],
+      [
+        -1113,
+        -766
+      ],
+      [
+        -1077,
+        -846
+      ],
+      [
+        -1052,
+        -897
+      ],
+      [
+        -1038,
+        -3249
+      ],
+      [
+        -1027,
+        -561
+      ],
+      [
+        -1027,
+        -530
+      ],
+      [
+        -1027,
+        -522
+      ],
+      [
+        -1022,
+        -950
+      ],
+      [
+        -1022,
+        -499
+      ],
+      [
+        -1012,
+        -466
+      ],
+      [
+        -1007,
+        -454
+      ],
+      [
+        -992,
+        -430
+      ],
+      [
+        -987,
+        -421
+      ],
+      [
+        -959,
+        -390
+      ],
+      [
+        -946,
+        -1055
+      ],
+      [
+        -943,
+        -377
+      ],
+      [
+        -930,
+        -365
+      ],
+      [
+        -919,
+        -3126
+      ],
+      [
+        -902,
+        -346
+      ],
+      [
+        -882,
+        -1108
+      ],
+      [
+        -869,
+        -326
+      ],
+      [
+        -864,
+        -322
+      ],
+      [
+        -843,
+        -310
+      ],
+      [
+        -832,
+        -3017
+      ],
+      [
+        -827,
+        -1130
+      ],
+      [
+        -824,
+        -301
+      ],
+      [
+        -779,
+        -1129
+      ],
+      [
+        -771,
+        -276
+      ],
+      [
+        -764,
+        -272
+      ],
+      [
+        -741,
+        -1099
+      ],
+      [
+        -731,
+        -2850
+      ],
+      [
+        -710,
+        -249
+      ],
+      [
+        -697,
+        -243
+      ],
+      [
+        -668,
+        -2727
+      ],
+      [
+        -668,
+        -232
+      ],
+      [
+        -628,
+        -217
+      ],
+      [
+        -610,
+        -210
+      ],
+      [
+        -590,
+        -2553
+      ],
+      [
+        -564,
+        -196
+      ],
+      [
+        -526,
+        -186
+      ],
+      [
+        -510,
+        -182
+      ],
+      [
+        -495,
+        -2320
+      ],
+      [
+        -455,
+        -2214
+      ],
+      [
+        -450,
+        -172
+      ],
+      [
+        -441,
+        -2175
+      ],
+      [
+        -429,
+        -2140
+      ],
+      [
+        -409,
+        -169
+      ],
+      [
+        -408,
+        -168
+      ],
+      [
+        -399,
+        -2055
+      ],
+      [
+        -381,
+        -1998
+      ],
+      [
+        -358,
+        -1926
+      ],
+      [
+        -351,
+        -175
+      ],
+      [
+        -343,
+        -1870
+      ],
+      [
+        -343,
+        -176
+      ],
+      [
+        -333,
+        -1836
+      ],
+      [
+        -326,
+        -184
+      ],
+      [
+        -315,
+        -188
+      ],
+      [
+        -299,
+        -1682
+      ],
+      [
+        -298,
+        -1677
+      ],
+      [
+        -291,
+        -207
+      ],
+      [
+        -287,
+        -208
+      ],
+      [
+        -284,
+        -1575
+      ],
+      [
+        -283,
+        -1574
+      ],
+      [
+        -269,
+        -1443
+      ],
+      [
+        -268,
+        -1437
+      ],
+      [
+        -266,
+        -235
+      ],
+      [
+        -260,
+        -1357
+      ],
+      [
+        -256,
+        -1324
+      ],
+      [
+        -252,
+        -252
+      ],
+      [
+        -248,
+        -1256
+      ],
+      [
+        -246,
+        -1235
+      ],
+      [
+        -242,
+        -274
+      ],
+      [
+        -240,
+        -1177
+      ],
+      [
+        -238,
+        -1158
+      ],
+      [
+        -233,
+        -1115
+      ],
+      [
+        -228,
+        -302
+      ],
+      [
+        -227,
+        -1054
+      ],
+      [
+        -224,
+        -1030
+      ],
+      [
+        -223,
+        -319
+      ],
+      [
+        -215,
+        -950
+      ],
+      [
+        -213,
+        -349
+      ],
+      [
+        -211,
+        -351
+      ],
+      [
+        -209,
+        -892
+      ],
+      [
+        -206,
+        -376
+      ],
+      [
+        -205,
+        -860
+      ],
+      [
+        -199,
+        -806
+      ],
+      [
+        -199,
+        -409
+      ],
+      [
+        -197,
+        -784
+      ],
+      [
+        -193,
+        -741
+      ],
+      [
+        -193,
+        -451
+      ],
+      [
+        -192,
+        -447
+      ],
+      [
+        -191,
+        -717
+      ],
+      [
+        -189,
+        -481
+      ],
+      [
+        -188,
+        -498
+      ],
+      [
+        -188,
+        -490
+      ],
+      [
+        -187,
+        -672
+      ],
+      [
+        -187,
+        -533
+      ],
+      [
+        -186,
+        -605
+      ],
+      [
+        -185,
+        -591
+      ],
+      [
+        -185,
+        -568
+      ]
+    ]
+  },
+  "laps": [
+    {
+      "lap_number": 1,
+      "date_start": "2023-05-28T13:03:03.926000+00:00",
+      "lap_duration": 88.922,
+      "sector_durations": [
+        28.15,
+        38.83,
+        21.942
+      ],
+      "i1_speed": 161,
+      "i2_speed": 178,
+      "st_speed": 275,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "MEDIUM",
+      "stint_number": 1,
+      "tyre_age": 0,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 17,
+      "track_temp": 42.3,
+      "air_temp": 25.1,
+      "rainfall": false,
+      "humidity": 44.0,
+      "position": 6,
+      "gap_ahead": 0.145,
+      "gap_to_leader": 1.201,
+      "under_pressure": true,
+      "samples": 344,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 43.7932,
+      "throttle_variance": 38.5419,
+      "brake_applications": 14,
+      "throttle_reversals": 54,
+      "throttle_mean": 47.8547,
+      "speed_max": 280,
+      "speed_mean": 135.4913,
+      "lap_delta": 8.395,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 2,
+      "date_start": "2023-05-28T13:04:32.847000+00:00",
+      "lap_duration": 80.527,
+      "sector_durations": [
+        21.226,
+        37.769,
+        21.532
+      ],
+      "i1_speed": 178,
+      "i2_speed": 183,
+      "st_speed": 274,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "MEDIUM",
+      "stint_number": 1,
+      "tyre_age": 1,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 1,
+      "track_temp": 43.1,
+      "air_temp": 25.2,
+      "rainfall": false,
+      "humidity": 44.0,
+      "position": 6,
+      "gap_ahead": 1.195,
+      "gap_to_leader": 4.347,
+      "under_pressure": false,
+      "samples": 314,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 45.2184,
+      "throttle_variance": 41.4089,
+      "brake_applications": 13,
+      "throttle_reversals": 29,
+      "throttle_mean": 45.0255,
+      "speed_max": 276,
+      "speed_mean": 147.5764,
+      "lap_delta": 0.211,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 3,
+      "date_start": "2023-05-28T13:05:53.392000+00:00",
+      "lap_duration": 80.105,
+      "sector_durations": [
+        21.081,
+        37.472,
+        21.552
+      ],
+      "i1_speed": 184,
+      "i2_speed": 180,
+      "st_speed": 277,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "MEDIUM",
+      "stint_number": 1,
+      "tyre_age": 2,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 2,
+      "track_temp": 42.8,
+      "air_temp": 25.2,
+      "rainfall": false,
+      "humidity": 45.0,
+      "position": 6,
+      "gap_ahead": 1.129,
+      "gap_to_leader": null,
+      "under_pressure": false,
+      "samples": 302,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 44.6431,
+      "throttle_variance": 41.7161,
+      "brake_applications": 13,
+      "throttle_reversals": 27,
+      "throttle_mean": 43.6523,
+      "speed_max": 279,
+      "speed_mean": 144.8675,
+      "lap_delta": 0.0,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 4,
+      "date_start": "2023-05-28T13:07:13.516000+00:00",
+      "lap_duration": 79.356,
+      "sector_durations": [
+        20.805,
+        37.445,
+        21.106
+      ],
+      "i1_speed": 187,
+      "i2_speed": 186,
+      "st_speed": 271,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "MEDIUM",
+      "stint_number": 1,
+      "tyre_age": 3,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 2,
+      "track_temp": 42.8,
+      "air_temp": 25.3,
+      "rainfall": false,
+      "humidity": 45.0,
+      "position": 6,
+      "gap_ahead": 1.276,
+      "gap_to_leader": 6.538,
+      "under_pressure": false,
+      "samples": 292,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 44.7714,
+      "throttle_variance": 41.7408,
+      "brake_applications": 14,
+      "throttle_reversals": 27,
+      "throttle_mean": 45.8014,
+      "speed_max": 273,
+      "speed_mean": 150.5205,
+      "lap_delta": 0.0,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 5,
+      "date_start": "2023-05-28T13:08:32.874000+00:00",
+      "lap_duration": 78.736,
+      "sector_durations": [
+        20.748,
+        37.01,
+        20.978
+      ],
+      "i1_speed": 188,
+      "i2_speed": 185,
+      "st_speed": 273,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "MEDIUM",
+      "stint_number": 1,
+      "tyre_age": 4,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 1,
+      "track_temp": 42.4,
+      "air_temp": 25.5,
+      "rainfall": false,
+      "humidity": 44.0,
+      "position": 6,
+      "gap_ahead": 1.15,
+      "gap_to_leader": 7.765,
+      "under_pressure": false,
+      "samples": 297,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 43.6362,
+      "throttle_variance": 41.6089,
+      "brake_applications": 14,
+      "throttle_reversals": 26,
+      "throttle_mean": 43.6835,
+      "speed_max": 275,
+      "speed_mean": 150.7071,
+      "lap_delta": -0.222,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 6,
+      "date_start": "2023-05-28T13:09:51.607000+00:00",
+      "lap_duration": 78.958,
+      "sector_durations": [
+        20.718,
+        37.147,
+        21.093
+      ],
+      "i1_speed": null,
+      "i2_speed": 185,
+      "st_speed": 275,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "MEDIUM",
+      "stint_number": 1,
+      "tyre_age": 5,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 0,
+      "track_temp": 42.4,
+      "air_temp": 25.4,
+      "rainfall": false,
+      "humidity": 44.0,
+      "position": 6,
+      "gap_ahead": 1.163,
+      "gap_to_leader": null,
+      "under_pressure": false,
+      "samples": 297,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 43.8228,
+      "throttle_variance": 42.4573,
+      "brake_applications": 14,
+      "throttle_reversals": 26,
+      "throttle_mean": 45.3872,
+      "speed_max": 278,
+      "speed_mean": 152.3266,
+      "lap_delta": 0.0,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 7,
+      "date_start": "2023-05-28T13:11:10.543000+00:00",
+      "lap_duration": 78.651,
+      "sector_durations": [
+        20.621,
+        36.947,
+        21.083
+      ],
+      "i1_speed": 185,
+      "i2_speed": 182,
+      "st_speed": 275,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "MEDIUM",
+      "stint_number": 1,
+      "tyre_age": 6,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 1,
+      "track_temp": 41.6,
+      "air_temp": 25.4,
+      "rainfall": false,
+      "humidity": 44.0,
+      "position": 6,
+      "gap_ahead": 1.357,
+      "gap_to_leader": 9.8,
+      "under_pressure": false,
+      "samples": 306,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 44.7903,
+      "throttle_variance": 42.1276,
+      "brake_applications": 14,
+      "throttle_reversals": 33,
+      "throttle_mean": 46.1013,
+      "speed_max": 280,
+      "speed_mean": 151.281,
+      "lap_delta": -0.178,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 8,
+      "date_start": "2023-05-28T13:12:29.573000+00:00",
+      "lap_duration": 79.051,
+      "sector_durations": [
+        20.762,
+        37.135,
+        21.154
+      ],
+      "i1_speed": 189,
+      "i2_speed": 186,
+      "st_speed": 275,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "MEDIUM",
+      "stint_number": 1,
+      "tyre_age": 7,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 0,
+      "track_temp": 40.9,
+      "air_temp": 25.4,
+      "rainfall": false,
+      "humidity": 44.0,
+      "position": 6,
+      "gap_ahead": 1.311,
+      "gap_to_leader": 10.818,
+      "under_pressure": false,
+      "samples": 294,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 45.796,
+      "throttle_variance": 42.1283,
+      "brake_applications": 14,
+      "throttle_reversals": 26,
+      "throttle_mean": 43.6837,
+      "speed_max": 276,
+      "speed_mean": 147.7653,
+      "lap_delta": 0.222,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 9,
+      "date_start": "2023-05-28T13:13:48.259000+00:00",
+      "lap_duration": 78.829,
+      "sector_durations": [
+        20.649,
+        37.275,
+        20.905
+      ],
+      "i1_speed": 193,
+      "i2_speed": 186,
+      "st_speed": 277,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "MEDIUM",
+      "stint_number": 1,
+      "tyre_age": 8,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 0,
+      "track_temp": 41.0,
+      "air_temp": 25.4,
+      "rainfall": false,
+      "humidity": 44.0,
+      "position": 6,
+      "gap_ahead": 1.725,
+      "gap_to_leader": 12.472,
+      "under_pressure": false,
+      "samples": 288,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 44.2582,
+      "throttle_variance": 41.8119,
+      "brake_applications": 12,
+      "throttle_reversals": 28,
+      "throttle_mean": 45.8542,
+      "speed_max": 280,
+      "speed_mean": 150.4653,
+      "lap_delta": 0.178,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 10,
+      "date_start": "2023-05-28T13:15:07.085000+00:00",
+      "lap_duration": 78.173,
+      "sector_durations": [
+        20.355,
+        36.98,
+        20.838
+      ],
+      "i1_speed": 194,
+      "i2_speed": 187,
+      "st_speed": 276,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "MEDIUM",
+      "stint_number": 1,
+      "tyre_age": 9,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 0,
+      "track_temp": 41.2,
+      "air_temp": 25.5,
+      "rainfall": false,
+      "humidity": 43.0,
+      "position": 6,
+      "gap_ahead": 2.248,
+      "gap_to_leader": 14.27,
+      "under_pressure": false,
+      "samples": 294,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 45.3352,
+      "throttle_variance": 41.8045,
+      "brake_applications": 15,
+      "throttle_reversals": 29,
+      "throttle_mean": 43.9014,
+      "speed_max": 278,
+      "speed_mean": 148.7347,
+      "lap_delta": -0.057,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 11,
+      "date_start": "2023-05-28T13:16:25.272000+00:00",
+      "lap_duration": 77.926,
+      "sector_durations": [
+        20.499,
+        36.779,
+        20.648
+      ],
+      "i1_speed": 196,
+      "i2_speed": 187,
+      "st_speed": 277,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "MEDIUM",
+      "stint_number": 1,
+      "tyre_age": 10,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 1,
+      "track_temp": 40.2,
+      "air_temp": 25.4,
+      "rainfall": false,
+      "humidity": 43.0,
+      "position": 6,
+      "gap_ahead": 2.351,
+      "gap_to_leader": 15.359,
+      "under_pressure": false,
+      "samples": 297,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 44.8735,
+      "throttle_variance": 42.1771,
+      "brake_applications": 13,
+      "throttle_reversals": 31,
+      "throttle_mean": 46.0438,
+      "speed_max": 279,
+      "speed_mean": 152.2256,
+      "lap_delta": -0.247,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 12,
+      "date_start": "2023-05-28T13:17:43.192000+00:00",
+      "lap_duration": 78.23,
+      "sector_durations": [
+        20.749,
+        36.791,
+        20.69
+      ],
+      "i1_speed": 188,
+      "i2_speed": 190,
+      "st_speed": 277,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "MEDIUM",
+      "stint_number": 1,
+      "tyre_age": 11,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 1,
+      "track_temp": 40.0,
+      "air_temp": 25.3,
+      "rainfall": false,
+      "humidity": 44.0,
+      "position": 6,
+      "gap_ahead": 2.012,
+      "gap_to_leader": 16.427,
+      "under_pressure": false,
+      "samples": 293,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 46.2731,
+      "throttle_variance": 41.3201,
+      "brake_applications": 13,
+      "throttle_reversals": 35,
+      "throttle_mean": 46.157,
+      "speed_max": 278,
+      "speed_mean": 150.1672,
+      "lap_delta": 0.057,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 13,
+      "date_start": "2023-05-28T13:19:01.425000+00:00",
+      "lap_duration": 78.084,
+      "sector_durations": [
+        20.569,
+        36.751,
+        20.764
+      ],
+      "i1_speed": 189,
+      "i2_speed": 188,
+      "st_speed": 278,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "MEDIUM",
+      "stint_number": 1,
+      "tyre_age": 12,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 2,
+      "track_temp": 40.0,
+      "air_temp": 25.3,
+      "rainfall": false,
+      "humidity": 44.0,
+      "position": 6,
+      "gap_ahead": 1.295,
+      "gap_to_leader": 17.664,
+      "under_pressure": false,
+      "samples": 289,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 45.4066,
+      "throttle_variance": 41.6509,
+      "brake_applications": 12,
+      "throttle_reversals": 33,
+      "throttle_mean": 47.1246,
+      "speed_max": 281,
+      "speed_mean": 152.7647,
+      "lap_delta": -0.105,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 14,
+      "date_start": "2023-05-28T13:20:19.549000+00:00",
+      "lap_duration": 78.422,
+      "sector_durations": [
+        20.58,
+        37.099,
+        20.743
+      ],
+      "i1_speed": 193,
+      "i2_speed": 189,
+      "st_speed": 277,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "MEDIUM",
+      "stint_number": 1,
+      "tyre_age": 13,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 1,
+      "track_temp": 40.1,
+      "air_temp": 25.4,
+      "rainfall": false,
+      "humidity": 43.0,
+      "position": 6,
+      "gap_ahead": 1.093,
+      "gap_to_leader": 18.314,
+      "under_pressure": false,
+      "samples": 301,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 43.8161,
+      "throttle_variance": 41.9535,
+      "brake_applications": 14,
+      "throttle_reversals": 31,
+      "throttle_mean": 46.8505,
+      "speed_max": 279,
+      "speed_mean": 150.6512,
+      "lap_delta": 0.192,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 15,
+      "date_start": "2023-05-28T13:21:37.938000+00:00",
+      "lap_duration": 78.189,
+      "sector_durations": [
+        20.612,
+        36.762,
+        20.815
+      ],
+      "i1_speed": 191,
+      "i2_speed": 188,
+      "st_speed": 278,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "MEDIUM",
+      "stint_number": 1,
+      "tyre_age": 14,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 2,
+      "track_temp": 39.9,
+      "air_temp": 25.3,
+      "rainfall": false,
+      "humidity": 43.0,
+      "position": 6,
+      "gap_ahead": 1.408,
+      "gap_to_leader": 19.671,
+      "under_pressure": false,
+      "samples": 294,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 44.5046,
+      "throttle_variance": 42.3609,
+      "brake_applications": 14,
+      "throttle_reversals": 28,
+      "throttle_mean": 47.2551,
+      "speed_max": 280,
+      "speed_mean": 152.8571,
+      "lap_delta": -0.065,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 16,
+      "date_start": "2023-05-28T13:22:56.108000+00:00",
+      "lap_duration": 78.31,
+      "sector_durations": [
+        20.835,
+        36.73,
+        20.745
+      ],
+      "i1_speed": 192,
+      "i2_speed": 190,
+      "st_speed": 278,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "MEDIUM",
+      "stint_number": 1,
+      "tyre_age": 15,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 1,
+      "track_temp": 39.9,
+      "air_temp": 25.3,
+      "rainfall": false,
+      "humidity": 44.0,
+      "position": 6,
+      "gap_ahead": 1.714,
+      "gap_to_leader": 20.781,
+      "under_pressure": false,
+      "samples": 300,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 45.9698,
+      "throttle_variance": 41.7911,
+      "brake_applications": 13,
+      "throttle_reversals": 28,
+      "throttle_mean": 45.9367,
+      "speed_max": 281,
+      "speed_mean": 151.79,
+      "lap_delta": 0.0,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 17,
+      "date_start": "2023-05-28T13:24:14.419000+00:00",
+      "lap_duration": 78.254,
+      "sector_durations": [
+        20.509,
+        36.917,
+        20.828
+      ],
+      "i1_speed": null,
+      "i2_speed": 189,
+      "st_speed": 278,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "MEDIUM",
+      "stint_number": 1,
+      "tyre_age": 16,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 2,
+      "track_temp": 39.5,
+      "air_temp": 25.3,
+      "rainfall": false,
+      "humidity": 44.0,
+      "position": 6,
+      "gap_ahead": 1.785,
+      "gap_to_leader": 22.267,
+      "under_pressure": false,
+      "samples": 299,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 43.9109,
+      "throttle_variance": 41.6479,
+      "brake_applications": 13,
+      "throttle_reversals": 31,
+      "throttle_mean": 47.4281,
+      "speed_max": 280,
+      "speed_mean": 152.5853,
+      "lap_delta": 0.0,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 18,
+      "date_start": "2023-05-28T13:25:32.699000+00:00",
+      "lap_duration": 78.37,
+      "sector_durations": [
+        20.607,
+        36.93,
+        20.833
+      ],
+      "i1_speed": null,
+      "i2_speed": 187,
+      "st_speed": 276,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "MEDIUM",
+      "stint_number": 1,
+      "tyre_age": 17,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 0,
+      "track_temp": 39.8,
+      "air_temp": 25.2,
+      "rainfall": false,
+      "humidity": 44.0,
+      "position": 6,
+      "gap_ahead": 1.679,
+      "gap_to_leader": 23.661,
+      "under_pressure": false,
+      "samples": 291,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 45.1521,
+      "throttle_variance": 41.7084,
+      "brake_applications": 13,
+      "throttle_reversals": 31,
+      "throttle_mean": 44.11,
+      "speed_max": 280,
+      "speed_mean": 150.7216,
+      "lap_delta": 0.116,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 19,
+      "date_start": "2023-05-28T13:26:51.057000+00:00",
+      "lap_duration": 78.207,
+      "sector_durations": [
+        20.567,
+        36.841,
+        20.799
+      ],
+      "i1_speed": 195,
+      "i2_speed": 188,
+      "st_speed": 274,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "MEDIUM",
+      "stint_number": 1,
+      "tyre_age": 18,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 0,
+      "track_temp": 39.8,
+      "air_temp": 25.3,
+      "rainfall": false,
+      "humidity": 43.0,
+      "position": 6,
+      "gap_ahead": 1.871,
+      "gap_to_leader": 25.319,
+      "under_pressure": false,
+      "samples": 292,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 44.7714,
+      "throttle_variance": 41.8811,
+      "brake_applications": 13,
+      "throttle_reversals": 33,
+      "throttle_mean": 46.0411,
+      "speed_max": 278,
+      "speed_mean": 152.9555,
+      "lap_delta": -0.047,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 20,
+      "date_start": "2023-05-28T13:28:09.259000+00:00",
+      "lap_duration": 78.121,
+      "sector_durations": [
+        20.433,
+        36.922,
+        20.766
+      ],
+      "i1_speed": 196,
+      "i2_speed": 188,
+      "st_speed": 273,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "MEDIUM",
+      "stint_number": 1,
+      "tyre_age": 19,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 1,
+      "track_temp": 39.9,
+      "air_temp": 25.3,
+      "rainfall": false,
+      "humidity": 42.0,
+      "position": 6,
+      "gap_ahead": 2.079,
+      "gap_to_leader": 26.703,
+      "under_pressure": false,
+      "samples": 304,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 45.0406,
+      "throttle_variance": 41.6876,
+      "brake_applications": 13,
+      "throttle_reversals": 33,
+      "throttle_mean": 46.3059,
+      "speed_max": 276,
+      "speed_mean": 152.4178,
+      "lap_delta": -0.086,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 21,
+      "date_start": "2023-05-28T13:29:27.398000+00:00",
+      "lap_duration": 78.311,
+      "sector_durations": [
+        20.457,
+        37.015,
+        20.839
+      ],
+      "i1_speed": 190,
+      "i2_speed": 187,
+      "st_speed": 273,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "MEDIUM",
+      "stint_number": 1,
+      "tyre_age": 20,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 1,
+      "track_temp": 39.7,
+      "air_temp": 25.3,
+      "rainfall": false,
+      "humidity": 43.0,
+      "position": 6,
+      "gap_ahead": 2.168,
+      "gap_to_leader": 27.61,
+      "under_pressure": false,
+      "samples": 289,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 45.0811,
+      "throttle_variance": 41.5668,
+      "brake_applications": 12,
+      "throttle_reversals": 30,
+      "throttle_mean": 45.2284,
+      "speed_max": 276,
+      "speed_mean": 149.2215,
+      "lap_delta": 0.19,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 22,
+      "date_start": "2023-05-28T13:30:45.694000+00:00",
+      "lap_duration": 77.393,
+      "sector_durations": [
+        20.306,
+        36.545,
+        20.542
+      ],
+      "i1_speed": 193,
+      "i2_speed": 190,
+      "st_speed": 278,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "MEDIUM",
+      "stint_number": 1,
+      "tyre_age": 21,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 0,
+      "track_temp": 39.2,
+      "air_temp": 25.4,
+      "rainfall": false,
+      "humidity": 43.0,
+      "position": 6,
+      "gap_ahead": 2.473,
+      "gap_to_leader": 29.118,
+      "under_pressure": false,
+      "samples": 294,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 43.9671,
+      "throttle_variance": 42.2187,
+      "brake_applications": 14,
+      "throttle_reversals": 29,
+      "throttle_mean": 50.0204,
+      "speed_max": 283,
+      "speed_mean": 153.9082,
+      "lap_delta": -0.66,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 23,
+      "date_start": "2023-05-28T13:32:03.083000+00:00",
+      "lap_duration": 78.053,
+      "sector_durations": [
+        20.548,
+        36.87,
+        20.635
+      ],
+      "i1_speed": null,
+      "i2_speed": 189,
+      "st_speed": 277,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "MEDIUM",
+      "stint_number": 1,
+      "tyre_age": 22,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 0,
+      "track_temp": 39.1,
+      "air_temp": 25.4,
+      "rainfall": false,
+      "humidity": 43.0,
+      "position": 6,
+      "gap_ahead": 1.859,
+      "gap_to_leader": 29.852,
+      "under_pressure": false,
+      "samples": 291,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 44.987,
+      "throttle_variance": 41.8478,
+      "brake_applications": 15,
+      "throttle_reversals": 37,
+      "throttle_mean": 46.8763,
+      "speed_max": 280,
+      "speed_mean": 150.7388,
+      "lap_delta": 0.41,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 24,
+      "date_start": "2023-05-28T13:33:21.175000+00:00",
+      "lap_duration": 77.431,
+      "sector_durations": [
+        20.274,
+        36.526,
+        20.631
+      ],
+      "i1_speed": 198,
+      "i2_speed": 192,
+      "st_speed": 279,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "MEDIUM",
+      "stint_number": 1,
+      "tyre_age": 23,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 0,
+      "track_temp": 39.0,
+      "air_temp": 25.4,
+      "rainfall": false,
+      "humidity": 42.0,
+      "position": 6,
+      "gap_ahead": 1.906,
+      "gap_to_leader": 31.301,
+      "under_pressure": false,
+      "samples": 293,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 44.3765,
+      "throttle_variance": 42.5323,
+      "brake_applications": 12,
+      "throttle_reversals": 29,
+      "throttle_mean": 48.8908,
+      "speed_max": 281,
+      "speed_mean": 152.0751,
+      "lap_delta": -0.212,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 25,
+      "date_start": "2023-05-28T13:34:38.565000+00:00",
+      "lap_duration": 77.643,
+      "sector_durations": [
+        20.423,
+        36.682,
+        20.538
+      ],
+      "i1_speed": 195,
+      "i2_speed": 190,
+      "st_speed": 279,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "MEDIUM",
+      "stint_number": 1,
+      "tyre_age": 24,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 0,
+      "track_temp": 39.0,
+      "air_temp": 25.4,
+      "rainfall": false,
+      "humidity": 42.0,
+      "position": 6,
+      "gap_ahead": 1.425,
+      "gap_to_leader": 31.934,
+      "under_pressure": false,
+      "samples": 291,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 44.4722,
+      "throttle_variance": 42.3475,
+      "brake_applications": 12,
+      "throttle_reversals": 27,
+      "throttle_mean": 48.2062,
+      "speed_max": 284,
+      "speed_mean": 153.7801,
+      "lap_delta": 0.0,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 26,
+      "date_start": "2023-05-28T13:35:56.219000+00:00",
+      "lap_duration": 77.716,
+      "sector_durations": [
+        20.355,
+        36.69,
+        20.671
+      ],
+      "i1_speed": 196,
+      "i2_speed": 191,
+      "st_speed": 278,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "MEDIUM",
+      "stint_number": 1,
+      "tyre_age": 25,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 0,
+      "track_temp": 38.8,
+      "air_temp": 25.4,
+      "rainfall": false,
+      "humidity": 42.0,
+      "position": 6,
+      "gap_ahead": 1.604,
+      "gap_to_leader": 32.394,
+      "under_pressure": false,
+      "samples": 299,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 45.1071,
+      "throttle_variance": 42.1025,
+      "brake_applications": 14,
+      "throttle_reversals": 31,
+      "throttle_mean": 45.9967,
+      "speed_max": 285,
+      "speed_mean": 149.796,
+      "lap_delta": 0.285,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 27,
+      "date_start": "2023-05-28T13:37:13.968000+00:00",
+      "lap_duration": 77.322,
+      "sector_durations": [
+        20.194,
+        36.55,
+        20.578
+      ],
+      "i1_speed": 205,
+      "i2_speed": 192,
+      "st_speed": 278,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "MEDIUM",
+      "stint_number": 1,
+      "tyre_age": 26,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 0,
+      "track_temp": 38.8,
+      "air_temp": 25.3,
+      "rainfall": false,
+      "humidity": 42.0,
+      "position": 6,
+      "gap_ahead": 1.954,
+      "gap_to_leader": 32.898,
+      "under_pressure": false,
+      "samples": 296,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 45.8552,
+      "throttle_variance": 43.0134,
+      "brake_applications": 15,
+      "throttle_reversals": 29,
+      "throttle_mean": 47.4899,
+      "speed_max": 282,
+      "speed_mean": 154.1892,
+      "lap_delta": -0.05,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 28,
+      "date_start": "2023-05-28T13:38:31.264000+00:00",
+      "lap_duration": 77.334,
+      "sector_durations": [
+        20.146,
+        36.632,
+        20.556
+      ],
+      "i1_speed": 204,
+      "i2_speed": 191,
+      "st_speed": 279,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "MEDIUM",
+      "stint_number": 1,
+      "tyre_age": 27,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 1,
+      "track_temp": 39.1,
+      "air_temp": 25.4,
+      "rainfall": false,
+      "humidity": 42.0,
+      "position": 6,
+      "gap_ahead": 1.958,
+      "gap_to_leader": 32.961,
+      "under_pressure": false,
+      "samples": 292,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 45.2677,
+      "throttle_variance": 42.8183,
+      "brake_applications": 12,
+      "throttle_reversals": 27,
+      "throttle_mean": 49.4829,
+      "speed_max": 285,
+      "speed_mean": 152.1541,
+      "lap_delta": -0.038,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 29,
+      "date_start": "2023-05-28T13:39:48.575000+00:00",
+      "lap_duration": 77.372,
+      "sector_durations": [
+        20.072,
+        36.712,
+        20.588
+      ],
+      "i1_speed": 201,
+      "i2_speed": 192,
+      "st_speed": 279,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "MEDIUM",
+      "stint_number": 1,
+      "tyre_age": 28,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 1,
+      "track_temp": 39.1,
+      "air_temp": 25.4,
+      "rainfall": false,
+      "humidity": 41.0,
+      "position": 6,
+      "gap_ahead": 1.976,
+      "gap_to_leader": 32.525,
+      "under_pressure": false,
+      "samples": 297,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 44.7064,
+      "throttle_variance": 42.9139,
+      "brake_applications": 14,
+      "throttle_reversals": 27,
+      "throttle_mean": 50.6465,
+      "speed_max": 285,
+      "speed_mean": 154.7138,
+      "lap_delta": 0.0,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 30,
+      "date_start": "2023-05-28T13:41:06.370000+00:00",
+      "lap_duration": 77.742,
+      "sector_durations": [
+        20.187,
+        36.759,
+        20.796
+      ],
+      "i1_speed": 204,
+      "i2_speed": 188,
+      "st_speed": 279,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "MEDIUM",
+      "stint_number": 1,
+      "tyre_age": 29,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 1,
+      "track_temp": 38.9,
+      "air_temp": 25.4,
+      "rainfall": false,
+      "humidity": 41.0,
+      "position": 6,
+      "gap_ahead": 2.177,
+      "gap_to_leader": 31.896,
+      "under_pressure": false,
+      "samples": 293,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 45.059,
+      "throttle_variance": 42.4289,
+      "brake_applications": 13,
+      "throttle_reversals": 31,
+      "throttle_mean": 49.3823,
+      "speed_max": 286,
+      "speed_mean": 150.1399,
+      "lap_delta": 0.185,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 31,
+      "date_start": "2023-05-28T13:42:23.713000+00:00",
+      "lap_duration": 95.467,
+      "sector_durations": [
+        20.415,
+        37.012,
+        38.04
+      ],
+      "i1_speed": 197,
+      "i2_speed": 189,
+      "st_speed": 278,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "MEDIUM",
+      "stint_number": 1,
+      "tyre_age": 30,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 2,
+      "track_temp": 38.6,
+      "air_temp": 25.6,
+      "rainfall": false,
+      "humidity": 41.0,
+      "position": 6,
+      "gap_ahead": 2.699,
+      "gap_to_leader": 31.478,
+      "under_pressure": false,
+      "samples": 366,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 45.101,
+      "throttle_variance": 37.8438,
+      "brake_applications": 14,
+      "throttle_reversals": 35,
+      "throttle_mean": 45.2678,
+      "speed_max": 283,
+      "speed_mean": 123.2568,
+      "lap_delta": 17.91,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 32,
+      "date_start": "2023-05-28T13:43:59.226000+00:00",
+      "lap_duration": 78.165,
+      "sector_durations": [
+        22.362,
+        35.711,
+        20.092
+      ],
+      "i1_speed": 203,
+      "i2_speed": 193,
+      "st_speed": 278,
+      "is_pit_out_lap": true,
+      "pit_duration": null,
+      "compound": "HARD",
+      "stint_number": 2,
+      "tyre_age": 1,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 1,
+      "track_temp": 38.4,
+      "air_temp": 25.6,
+      "rainfall": false,
+      "humidity": 40.0,
+      "position": 8,
+      "gap_ahead": 14.351,
+      "gap_to_leader": 50.036,
+      "under_pressure": false,
+      "samples": 284,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 44.8097,
+      "throttle_variance": 41.5411,
+      "brake_applications": 14,
+      "throttle_reversals": 31,
+      "throttle_mean": 55.1127,
+      "speed_max": 284,
+      "speed_mean": 151.6549,
+      "lap_delta": null,
+      "excluded_reason": "out_lap"
+    },
+    {
+      "lap_number": 33,
+      "date_start": "2023-05-28T13:45:17.725000+00:00",
+      "lap_duration": 75.65,
+      "sector_durations": [
+        19.76,
+        35.647,
+        20.243
+      ],
+      "i1_speed": 209,
+      "i2_speed": 193,
+      "st_speed": 280,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "HARD",
+      "stint_number": 2,
+      "tyre_age": 2,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 1,
+      "track_temp": 38.4,
+      "air_temp": 25.6,
+      "rainfall": false,
+      "humidity": 40.0,
+      "position": 7,
+      "gap_ahead": 6.281,
+      "gap_to_leader": 47.553,
+      "under_pressure": false,
+      "samples": 284,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 44.8097,
+      "throttle_variance": 42.8345,
+      "brake_applications": 12,
+      "throttle_reversals": 27,
+      "throttle_mean": 54.4085,
+      "speed_max": 287,
+      "speed_mean": 155.5986,
+      "lap_delta": -2.108,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 34,
+      "date_start": "2023-05-28T13:46:32.927000+00:00",
+      "lap_duration": 78.357,
+      "sector_durations": [
+        20.425,
+        37.198,
+        20.734
+      ],
+      "i1_speed": 178,
+      "i2_speed": 191,
+      "st_speed": 280,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "HARD",
+      "stint_number": 2,
+      "tyre_age": 3,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 5,
+      "track_temp": 38.4,
+      "air_temp": 25.5,
+      "rainfall": false,
+      "humidity": 41.0,
+      "position": 8,
+      "gap_ahead": 2.642,
+      "gap_to_leader": 44.257,
+      "under_pressure": false,
+      "samples": 297,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 44.7064,
+      "throttle_variance": 41.9596,
+      "brake_applications": 14,
+      "throttle_reversals": 30,
+      "throttle_mean": 47.6835,
+      "speed_max": 287,
+      "speed_mean": 153.4478,
+      "lap_delta": 0.933,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 35,
+      "date_start": "2023-05-28T13:47:51.363000+00:00",
+      "lap_duration": 77.159,
+      "sector_durations": [
+        20.415,
+        36.085,
+        20.659
+      ],
+      "i1_speed": 199,
+      "i2_speed": 192,
+      "st_speed": 280,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "HARD",
+      "stint_number": 2,
+      "tyre_age": 4,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 4,
+      "track_temp": 37.9,
+      "air_temp": 25.5,
+      "rainfall": false,
+      "humidity": 41.0,
+      "position": 8,
+      "gap_ahead": 1.314,
+      "gap_to_leader": 44.57,
+      "under_pressure": false,
+      "samples": 295,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 45.4465,
+      "throttle_variance": 42.6611,
+      "brake_applications": 14,
+      "throttle_reversals": 30,
+      "throttle_mean": 48.8373,
+      "speed_max": 286,
+      "speed_mean": 155.8,
+      "lap_delta": -0.529,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 36,
+      "date_start": "2023-05-28T13:49:08.518000+00:00",
+      "lap_duration": 77.688,
+      "sector_durations": [
+        20.449,
+        36.475,
+        20.764
+      ],
+      "i1_speed": 192,
+      "i2_speed": 189,
+      "st_speed": 282,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "HARD",
+      "stint_number": 2,
+      "tyre_age": 5,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 2,
+      "track_temp": 37.9,
+      "air_temp": 25.5,
+      "rainfall": false,
+      "humidity": 41.0,
+      "position": 8,
+      "gap_ahead": 1.845,
+      "gap_to_leader": 43.705,
+      "under_pressure": false,
+      "samples": 296,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 45.7069,
+      "throttle_variance": 41.9832,
+      "brake_applications": 14,
+      "throttle_reversals": 27,
+      "throttle_mean": 45.1453,
+      "speed_max": 288,
+      "speed_mean": 151.1351,
+      "lap_delta": 0.0,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 37,
+      "date_start": "2023-05-28T13:50:26.188000+00:00",
+      "lap_duration": 77.711,
+      "sector_durations": [
+        20.364,
+        36.727,
+        20.62
+      ],
+      "i1_speed": 188,
+      "i2_speed": 189,
+      "st_speed": 279,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "HARD",
+      "stint_number": 2,
+      "tyre_age": 6,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 1,
+      "track_temp": 37.6,
+      "air_temp": 25.3,
+      "rainfall": false,
+      "humidity": 41.0,
+      "position": 8,
+      "gap_ahead": 1.554,
+      "gap_to_leader": 43.419,
+      "under_pressure": false,
+      "samples": 288,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 45.2922,
+      "throttle_variance": 42.6709,
+      "brake_applications": 14,
+      "throttle_reversals": 31,
+      "throttle_mean": 47.6285,
+      "speed_max": 283,
+      "speed_mean": 153.7396,
+      "lap_delta": 0.418,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 38,
+      "date_start": "2023-05-28T13:51:43.906000+00:00",
+      "lap_duration": 77.167,
+      "sector_durations": [
+        20.282,
+        36.239,
+        20.646
+      ],
+      "i1_speed": 196,
+      "i2_speed": 193,
+      "st_speed": 278,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "HARD",
+      "stint_number": 2,
+      "tyre_age": 7,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 1,
+      "track_temp": 37.5,
+      "air_temp": 25.3,
+      "rainfall": false,
+      "humidity": 41.0,
+      "position": 8,
+      "gap_ahead": null,
+      "gap_to_leader": 43.857,
+      "under_pressure": null,
+      "samples": 294,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 45.4918,
+      "throttle_variance": 42.2815,
+      "brake_applications": 14,
+      "throttle_reversals": 29,
+      "throttle_mean": 45.1633,
+      "speed_max": 283,
+      "speed_mean": 151.1735,
+      "lap_delta": -0.126,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 39,
+      "date_start": "2023-05-28T13:53:01.107000+00:00",
+      "lap_duration": 77.293,
+      "sector_durations": [
+        20.276,
+        36.426,
+        20.591
+      ],
+      "i1_speed": 193,
+      "i2_speed": 190,
+      "st_speed": 281,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "HARD",
+      "stint_number": 2,
+      "tyre_age": 8,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 3,
+      "track_temp": 36.8,
+      "air_temp": 25.3,
+      "rainfall": false,
+      "humidity": 41.0,
+      "position": 8,
+      "gap_ahead": 2.081,
+      "gap_to_leader": 43.902,
+      "under_pressure": false,
+      "samples": 295,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 44.9661,
+      "throttle_variance": 42.5565,
+      "brake_applications": 13,
+      "throttle_reversals": 27,
+      "throttle_mean": 46.8847,
+      "speed_max": 285,
+      "speed_mean": 153.1898,
+      "lap_delta": 0.126,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 40,
+      "date_start": "2023-05-28T13:54:18.403000+00:00",
+      "lap_duration": 76.962,
+      "sector_durations": [
+        20.057,
+        36.301,
+        20.604
+      ],
+      "i1_speed": 198,
+      "i2_speed": 191,
+      "st_speed": 282,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "HARD",
+      "stint_number": 2,
+      "tyre_age": 9,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 1,
+      "track_temp": 36.7,
+      "air_temp": 25.3,
+      "rainfall": false,
+      "humidity": 41.0,
+      "position": 7,
+      "gap_ahead": 2.199,
+      "gap_to_leader": null,
+      "under_pressure": false,
+      "samples": 290,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 44.5202,
+      "throttle_variance": 42.5477,
+      "brake_applications": 14,
+      "throttle_reversals": 29,
+      "throttle_mean": 47.7103,
+      "speed_max": 286,
+      "speed_mean": 154.8,
+      "lap_delta": 0.0,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 41,
+      "date_start": "2023-05-28T13:55:35.636000+00:00",
+      "lap_duration": 76.588,
+      "sector_durations": [
+        20.081,
+        36.125,
+        20.382
+      ],
+      "i1_speed": 200,
+      "i2_speed": 192,
+      "st_speed": 281,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "HARD",
+      "stint_number": 2,
+      "tyre_age": 10,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 3,
+      "track_temp": 36.8,
+      "air_temp": 25.3,
+      "rainfall": false,
+      "humidity": 41.0,
+      "position": 7,
+      "gap_ahead": 2.138,
+      "gap_to_leader": 44.03,
+      "under_pressure": false,
+      "samples": 289,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 45.0811,
+      "throttle_variance": 42.3318,
+      "brake_applications": 14,
+      "throttle_reversals": 34,
+      "throttle_mean": 49.5156,
+      "speed_max": 288,
+      "speed_mean": 154.7716,
+      "lap_delta": 0.0,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 42,
+      "date_start": "2023-05-28T13:56:51.900000+00:00",
+      "lap_duration": 76.58,
+      "sector_durations": [
+        20.056,
+        36.136,
+        20.388
+      ],
+      "i1_speed": 201,
+      "i2_speed": 193,
+      "st_speed": 281,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "HARD",
+      "stint_number": 2,
+      "tyre_age": 11,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 0,
+      "track_temp": 36.5,
+      "air_temp": 25.3,
+      "rainfall": false,
+      "humidity": 42.0,
+      "position": 7,
+      "gap_ahead": 2.075,
+      "gap_to_leader": 43.674,
+      "under_pressure": false,
+      "samples": 282,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 45.0787,
+      "throttle_variance": 42.6068,
+      "brake_applications": 13,
+      "throttle_reversals": 31,
+      "throttle_mean": 48.4716,
+      "speed_max": 285,
+      "speed_mean": 155.5496,
+      "lap_delta": -0.008,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 43,
+      "date_start": "2023-05-28T13:58:08.493000+00:00",
+      "lap_duration": 76.529,
+      "sector_durations": [
+        20.005,
+        36.184,
+        20.34
+      ],
+      "i1_speed": 202,
+      "i2_speed": 192,
+      "st_speed": 283,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "HARD",
+      "stint_number": 2,
+      "tyre_age": 12,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 0,
+      "track_temp": 36.5,
+      "air_temp": 25.3,
+      "rainfall": false,
+      "humidity": 41.0,
+      "position": 7,
+      "gap_ahead": 2.188,
+      "gap_to_leader": 43.454,
+      "under_pressure": false,
+      "samples": 299,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 45.5734,
+      "throttle_variance": 42.6928,
+      "brake_applications": 13,
+      "throttle_reversals": 29,
+      "throttle_mean": 47.7224,
+      "speed_max": 288,
+      "speed_mean": 155.0334,
+      "lap_delta": -0.059,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 44,
+      "date_start": "2023-05-28T13:59:25.038000+00:00",
+      "lap_duration": 76.88,
+      "sector_durations": [
+        20.048,
+        36.302,
+        20.53
+      ],
+      "i1_speed": 197,
+      "i2_speed": 189,
+      "st_speed": 283,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "HARD",
+      "stint_number": 2,
+      "tyre_age": 13,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 0,
+      "track_temp": 36.3,
+      "air_temp": 25.2,
+      "rainfall": false,
+      "humidity": 42.0,
+      "position": 7,
+      "gap_ahead": 2.268,
+      "gap_to_leader": 43.02,
+      "under_pressure": false,
+      "samples": 282,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 44.9068,
+      "throttle_variance": 42.5187,
+      "brake_applications": 13,
+      "throttle_reversals": 27,
+      "throttle_mean": 47.6773,
+      "speed_max": 286,
+      "speed_mean": 154.156,
+      "lap_delta": 0.03,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 45,
+      "date_start": "2023-05-28T14:00:41.802000+00:00",
+      "lap_duration": 78.833,
+      "sector_durations": [
+        20.486,
+        37.303,
+        21.044
+      ],
+      "i1_speed": 185,
+      "i2_speed": 183,
+      "st_speed": 277,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "HARD",
+      "stint_number": 2,
+      "tyre_age": 14,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 1,
+      "track_temp": 36.3,
+      "air_temp": 25.2,
+      "rainfall": false,
+      "humidity": 42.0,
+      "position": 7,
+      "gap_ahead": 1.388,
+      "gap_to_leader": 43.178,
+      "under_pressure": false,
+      "samples": 299,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 45.1071,
+      "throttle_variance": 41.0211,
+      "brake_applications": 13,
+      "throttle_reversals": 33,
+      "throttle_mean": 44.7023,
+      "speed_max": 281,
+      "speed_mean": 149.3411,
+      "lap_delta": 1.983,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 46,
+      "date_start": "2023-05-28T14:02:00.770000+00:00",
+      "lap_duration": 76.85,
+      "sector_durations": [
+        20.225,
+        36.147,
+        20.478
+      ],
+      "i1_speed": 201,
+      "i2_speed": 192,
+      "st_speed": 282,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "HARD",
+      "stint_number": 2,
+      "tyre_age": 15,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 0,
+      "track_temp": 36.1,
+      "air_temp": 25.1,
+      "rainfall": false,
+      "humidity": 43.0,
+      "position": 7,
+      "gap_ahead": 3.075,
+      "gap_to_leader": 45.31,
+      "under_pressure": false,
+      "samples": 287,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 45.6566,
+      "throttle_variance": 42.4906,
+      "brake_applications": 12,
+      "throttle_reversals": 31,
+      "throttle_mean": 47.7073,
+      "speed_max": 284,
+      "speed_mean": 151.993,
+      "lap_delta": -0.01,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 47,
+      "date_start": "2023-05-28T14:03:17.596000+00:00",
+      "lap_duration": 76.257,
+      "sector_durations": [
+        19.85,
+        35.974,
+        20.433
+      ],
+      "i1_speed": 203,
+      "i2_speed": 192,
+      "st_speed": 283,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "HARD",
+      "stint_number": 2,
+      "tyre_age": 16,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 1,
+      "track_temp": 36.0,
+      "air_temp": 25.0,
+      "rainfall": false,
+      "humidity": 43.0,
+      "position": 6,
+      "gap_ahead": 2.705,
+      "gap_to_leader": 45.085,
+      "under_pressure": false,
+      "samples": 294,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 45.0125,
+      "throttle_variance": 42.6707,
+      "brake_applications": 13,
+      "throttle_reversals": 29,
+      "throttle_mean": 48.8605,
+      "speed_max": 287,
+      "speed_mean": 154.415,
+      "lap_delta": -0.593,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 48,
+      "date_start": "2023-05-28T14:04:33.751000+00:00",
+      "lap_duration": 76.86,
+      "sector_durations": [
+        20.205,
+        36.19,
+        20.465
+      ],
+      "i1_speed": 202,
+      "i2_speed": 190,
+      "st_speed": 282,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "HARD",
+      "stint_number": 2,
+      "tyre_age": 17,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 0,
+      "track_temp": 36.0,
+      "air_temp": 25.1,
+      "rainfall": false,
+      "humidity": 42.0,
+      "position": 6,
+      "gap_ahead": 2.23,
+      "gap_to_leader": 44.182,
+      "under_pressure": false,
+      "samples": 295,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 43.1535,
+      "throttle_variance": 42.3383,
+      "brake_applications": 13,
+      "throttle_reversals": 29,
+      "throttle_mean": 48.3559,
+      "speed_max": 285,
+      "speed_mean": 154.1085,
+      "lap_delta": 0.01,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 49,
+      "date_start": "2023-05-28T14:05:50.703000+00:00",
+      "lap_duration": 76.781,
+      "sector_durations": [
+        20.131,
+        36.233,
+        20.417
+      ],
+      "i1_speed": 199,
+      "i2_speed": 194,
+      "st_speed": 281,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "HARD",
+      "stint_number": 2,
+      "tyre_age": 18,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 1,
+      "track_temp": 35.9,
+      "air_temp": 25.0,
+      "rainfall": false,
+      "humidity": 42.0,
+      "position": 6,
+      "gap_ahead": 2.529,
+      "gap_to_leader": 43.977,
+      "under_pressure": false,
+      "samples": 289,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 43.6453,
+      "throttle_variance": 41.9779,
+      "brake_applications": 13,
+      "throttle_reversals": 29,
+      "throttle_mean": 44.7093,
+      "speed_max": 284,
+      "speed_mean": 150.7924,
+      "lap_delta": -0.079,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 50,
+      "date_start": "2023-05-28T14:07:07.483000+00:00",
+      "lap_duration": 77.11,
+      "sector_durations": [
+        20.168,
+        36.443,
+        20.499
+      ],
+      "i1_speed": 200,
+      "i2_speed": 191,
+      "st_speed": 281,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "HARD",
+      "stint_number": 2,
+      "tyre_age": 19,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 1,
+      "track_temp": 35.8,
+      "air_temp": 25.0,
+      "rainfall": false,
+      "humidity": 42.0,
+      "position": 6,
+      "gap_ahead": 2.296,
+      "gap_to_leader": 43.33,
+      "under_pressure": false,
+      "samples": 284,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 43.5027,
+      "throttle_variance": 42.1816,
+      "brake_applications": 14,
+      "throttle_reversals": 31,
+      "throttle_mean": 46.7077,
+      "speed_max": 284,
+      "speed_mean": 154.1796,
+      "lap_delta": 0.0,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 51,
+      "date_start": "2023-05-28T14:08:24.575000+00:00",
+      "lap_duration": 78.294,
+      "sector_durations": [
+        20.058,
+        36.913,
+        21.323
+      ],
+      "i1_speed": null,
+      "i2_speed": 188,
+      "st_speed": 282,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "HARD",
+      "stint_number": 2,
+      "tyre_age": 20,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 3,
+      "track_temp": 35.7,
+      "air_temp": 25.0,
+      "rainfall": false,
+      "humidity": 43.0,
+      "position": 6,
+      "gap_ahead": 2.489,
+      "gap_to_leader": 43.126,
+      "under_pressure": false,
+      "samples": 294,
+      "drs_open_fraction": 0.0136,
+      "drs_eligible": true,
+      "brake_variance": 46.0881,
+      "throttle_variance": 41.7051,
+      "brake_applications": 13,
+      "throttle_reversals": 37,
+      "throttle_mean": 47.466,
+      "speed_max": 284,
+      "speed_mean": 153.2075,
+      "lap_delta": 0.0,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 52,
+      "date_start": "2023-05-28T14:09:42.886000+00:00",
+      "lap_duration": 86.237,
+      "sector_durations": [
+        20.853,
+        42.111,
+        23.273
+      ],
+      "i1_speed": 151,
+      "i2_speed": 179,
+      "st_speed": 275,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "HARD",
+      "stint_number": 2,
+      "tyre_age": 21,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 6,
+      "track_temp": 35.7,
+      "air_temp": 25.0,
+      "rainfall": false,
+      "humidity": 43.0,
+      "position": 7,
+      "gap_ahead": 1.77,
+      "gap_to_leader": 43.993,
+      "under_pressure": false,
+      "samples": 326,
+      "drs_open_fraction": 0.0491,
+      "drs_eligible": true,
+      "brake_variance": 47.8764,
+      "throttle_variance": 38.9325,
+      "brake_applications": 18,
+      "throttle_reversals": 51,
+      "throttle_mean": 38.4387,
+      "speed_max": 280,
+      "speed_mean": 136.8006,
+      "lap_delta": 0.0,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 53,
+      "date_start": "2023-05-28T14:11:09.150000+00:00",
+      "lap_duration": 91.341,
+      "sector_durations": [
+        24.193,
+        45.397,
+        21.751
+      ],
+      "i1_speed": 111,
+      "i2_speed": 170,
+      "st_speed": 269,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "HARD",
+      "stint_number": 2,
+      "tyre_age": 22,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 11,
+      "track_temp": 35.3,
+      "air_temp": 25.0,
+      "rainfall": false,
+      "humidity": 42.0,
+      "position": 7,
+      "gap_ahead": 1.806,
+      "gap_to_leader": 46.184,
+      "under_pressure": false,
+      "samples": 339,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": true,
+      "brake_variance": 48.3254,
+      "throttle_variance": 38.0143,
+      "brake_applications": 15,
+      "throttle_reversals": 55,
+      "throttle_mean": 37.0295,
+      "speed_max": 277,
+      "speed_mean": 129.6519,
+      "lap_delta": 2.552,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 54,
+      "date_start": "2023-05-28T14:12:40.571000+00:00",
+      "lap_duration": 115.141,
+      "sector_durations": [
+        23.451,
+        48.06,
+        43.63
+      ],
+      "i1_speed": 122,
+      "i2_speed": 136,
+      "st_speed": 264,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "HARD",
+      "stint_number": 2,
+      "tyre_age": 23,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 12,
+      "track_temp": 35.1,
+      "air_temp": 24.8,
+      "rainfall": true,
+      "humidity": 42.0,
+      "position": 7,
+      "gap_ahead": 3.079,
+      "gap_to_leader": 47.606,
+      "under_pressure": false,
+      "samples": 434,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 46.198,
+      "throttle_variance": 31.0963,
+      "brake_applications": 18,
+      "throttle_reversals": 85,
+      "throttle_mean": 31.8387,
+      "speed_max": 274,
+      "speed_mean": 101.1797,
+      "lap_delta": 18.832,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 55,
+      "date_start": "2023-05-28T14:14:35.694000+00:00",
+      "lap_duration": 99.603,
+      "sector_durations": [
+        27.422,
+        47.069,
+        25.112
+      ],
+      "i1_speed": 115,
+      "i2_speed": 143,
+      "st_speed": 266,
+      "is_pit_out_lap": true,
+      "pit_duration": null,
+      "compound": "INTERMEDIATE",
+      "stint_number": 3,
+      "tyre_age": 1,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 16,
+      "track_temp": 34.7,
+      "air_temp": 24.7,
+      "rainfall": true,
+      "humidity": 43.0,
+      "position": 7,
+      "gap_ahead": 4.101,
+      "gap_to_leader": 65.029,
+      "under_pressure": false,
+      "samples": 382,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 45.5226,
+      "throttle_variance": 34.031,
+      "brake_applications": 19,
+      "throttle_reversals": 96,
+      "throttle_mean": 34.3377,
+      "speed_max": 264,
+      "speed_mean": 116.9005,
+      "lap_delta": null,
+      "excluded_reason": "out_lap"
+    },
+    {
+      "lap_number": 56,
+      "date_start": "2023-05-28T14:16:15.223000+00:00",
+      "lap_duration": 101.277,
+      "sector_durations": [
+        26.26,
+        48.592,
+        26.425
+      ],
+      "i1_speed": 119,
+      "i2_speed": 142,
+      "st_speed": 245,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "INTERMEDIATE",
+      "stint_number": 3,
+      "tyre_age": 2,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 14,
+      "track_temp": 34.0,
+      "air_temp": 24.6,
+      "rainfall": true,
+      "humidity": 44.0,
+      "position": 4,
+      "gap_ahead": 1.379,
+      "gap_to_leader": 32.837,
+      "under_pressure": false,
+      "samples": 375,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": true,
+      "brake_variance": 45.8837,
+      "throttle_variance": 33.1453,
+      "brake_applications": 17,
+      "throttle_reversals": 70,
+      "throttle_mean": 28.8773,
+      "speed_max": 257,
+      "speed_mean": 115.264,
+      "lap_delta": -2.051,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 57,
+      "date_start": "2023-05-28T14:17:56.456000+00:00",
+      "lap_duration": 103.278,
+      "sector_durations": [
+        28.374,
+        48.357,
+        26.547
+      ],
+      "i1_speed": 113,
+      "i2_speed": 143,
+      "st_speed": 254,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "INTERMEDIATE",
+      "stint_number": 3,
+      "tyre_age": 3,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 8,
+      "track_temp": 33.9,
+      "air_temp": 24.5,
+      "rainfall": true,
+      "humidity": 45.0,
+      "position": 4,
+      "gap_ahead": 0.901,
+      "gap_to_leader": 27.983,
+      "under_pressure": true,
+      "samples": 388,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": true,
+      "brake_variance": 46.0035,
+      "throttle_variance": 31.8276,
+      "brake_applications": 18,
+      "throttle_reversals": 67,
+      "throttle_mean": 27.7809,
+      "speed_max": 263,
+      "speed_mean": 115.0515,
+      "lap_delta": -0.05,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 58,
+      "date_start": "2023-05-28T14:19:40.063000+00:00",
+      "lap_duration": 103.378,
+      "sector_durations": [
+        27.656,
+        48.863,
+        26.859
+      ],
+      "i1_speed": 122,
+      "i2_speed": 134,
+      "st_speed": 244,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "INTERMEDIATE",
+      "stint_number": 3,
+      "tyre_age": 4,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 7,
+      "track_temp": 31.7,
+      "air_temp": 24.0,
+      "rainfall": true,
+      "humidity": 49.0,
+      "position": 4,
+      "gap_ahead": 1.625,
+      "gap_to_leader": 27.797,
+      "under_pressure": false,
+      "samples": 404,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 45.4719,
+      "throttle_variance": 31.6698,
+      "brake_applications": 14,
+      "throttle_reversals": 58,
+      "throttle_mean": 27.6139,
+      "speed_max": 253,
+      "speed_mean": 116.0223,
+      "lap_delta": 0.1,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 59,
+      "date_start": "2023-05-28T14:21:23.155000+00:00",
+      "lap_duration": 105.199,
+      "sector_durations": [
+        28.019,
+        49.285,
+        27.895
+      ],
+      "i1_speed": 114,
+      "i2_speed": 135,
+      "st_speed": 247,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "INTERMEDIATE",
+      "stint_number": 3,
+      "tyre_age": 5,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 12,
+      "track_temp": 30.1,
+      "air_temp": 24.0,
+      "rainfall": true,
+      "humidity": 52.0,
+      "position": 4,
+      "gap_ahead": 1.274,
+      "gap_to_leader": 28.367,
+      "under_pressure": false,
+      "samples": 398,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 46.313,
+      "throttle_variance": 31.3687,
+      "brake_applications": 18,
+      "throttle_reversals": 75,
+      "throttle_mean": 26.5302,
+      "speed_max": 258,
+      "speed_mean": 112.9749,
+      "lap_delta": 1.921,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 60,
+      "date_start": "2023-05-28T14:23:08.387000+00:00",
+      "lap_duration": 103.041,
+      "sector_durations": [
+        27.6,
+        48.261,
+        27.18
+      ],
+      "i1_speed": 123,
+      "i2_speed": 132,
+      "st_speed": 243,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "INTERMEDIATE",
+      "stint_number": 3,
+      "tyre_age": 6,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 8,
+      "track_temp": 29.7,
+      "air_temp": 24.0,
+      "rainfall": true,
+      "humidity": 50.0,
+      "position": 4,
+      "gap_ahead": 1.471,
+      "gap_to_leader": 29.775,
+      "under_pressure": false,
+      "samples": 383,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 46.3842,
+      "throttle_variance": 31.3013,
+      "brake_applications": 17,
+      "throttle_reversals": 89,
+      "throttle_mean": 28.4386,
+      "speed_max": 257,
+      "speed_mean": 113.859,
+      "lap_delta": 0.0,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 61,
+      "date_start": "2023-05-28T14:24:51.354000+00:00",
+      "lap_duration": 102.396,
+      "sector_durations": [
+        27.441,
+        48.298,
+        26.657
+      ],
+      "i1_speed": null,
+      "i2_speed": 134,
+      "st_speed": 235,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "INTERMEDIATE",
+      "stint_number": 3,
+      "tyre_age": 7,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 5,
+      "track_temp": 29.5,
+      "air_temp": 23.8,
+      "rainfall": true,
+      "humidity": 47.0,
+      "position": 4,
+      "gap_ahead": 1.985,
+      "gap_to_leader": 31.276,
+      "under_pressure": false,
+      "samples": 382,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 46.8228,
+      "throttle_variance": 33.3194,
+      "brake_applications": 19,
+      "throttle_reversals": 69,
+      "throttle_mean": 29.2853,
+      "speed_max": 258,
+      "speed_mean": 114.644,
+      "lap_delta": 0.0,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 62,
+      "date_start": "2023-05-28T14:26:33.759000+00:00",
+      "lap_duration": 102.287,
+      "sector_durations": [
+        27.191,
+        48.45,
+        26.646
+      ],
+      "i1_speed": 122,
+      "i2_speed": 133,
+      "st_speed": 236,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "INTERMEDIATE",
+      "stint_number": 3,
+      "tyre_age": 8,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 1,
+      "track_temp": 28.7,
+      "air_temp": 23.5,
+      "rainfall": true,
+      "humidity": 58.0,
+      "position": 4,
+      "gap_ahead": 1.751,
+      "gap_to_leader": 32.875,
+      "under_pressure": false,
+      "samples": 384,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 46.5585,
+      "throttle_variance": 33.0129,
+      "brake_applications": 23,
+      "throttle_reversals": 64,
+      "throttle_mean": 29.1458,
+      "speed_max": 257,
+      "speed_mean": 115.7917,
+      "lap_delta": 0.0,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 63,
+      "date_start": "2023-05-28T14:28:16.069000+00:00",
+      "lap_duration": 101.315,
+      "sector_durations": [
+        27.24,
+        47.725,
+        26.35
+      ],
+      "i1_speed": 119,
+      "i2_speed": 139,
+      "st_speed": 239,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "INTERMEDIATE",
+      "stint_number": 3,
+      "tyre_age": 9,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 2,
+      "track_temp": 28.2,
+      "air_temp": 23.3,
+      "rainfall": true,
+      "humidity": 62.0,
+      "position": 4,
+      "gap_ahead": 1.899,
+      "gap_to_leader": 35.89,
+      "under_pressure": false,
+      "samples": 393,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 46.3705,
+      "throttle_variance": 33.3474,
+      "brake_applications": 18,
+      "throttle_reversals": 61,
+      "throttle_mean": 29.5013,
+      "speed_max": 264,
+      "speed_mean": 118.0305,
+      "lap_delta": 0.0,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 64,
+      "date_start": "2023-05-28T14:29:57.458000+00:00",
+      "lap_duration": 98.957,
+      "sector_durations": [
+        26.34,
+        46.965,
+        25.652
+      ],
+      "i1_speed": 127,
+      "i2_speed": 141,
+      "st_speed": 264,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "INTERMEDIATE",
+      "stint_number": 3,
+      "tyre_age": 10,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 2,
+      "track_temp": 27.7,
+      "air_temp": 23.1,
+      "rainfall": true,
+      "humidity": 65.0,
+      "position": 4,
+      "gap_ahead": 2.091,
+      "gap_to_leader": 37.595,
+      "under_pressure": false,
+      "samples": 372,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 46.8475,
+      "throttle_variance": 34.4526,
+      "brake_applications": 15,
+      "throttle_reversals": 58,
+      "throttle_mean": 30.7796,
+      "speed_max": 272,
+      "speed_mean": 119.4812,
+      "lap_delta": 0.0,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 65,
+      "date_start": "2023-05-28T14:31:36.363000+00:00",
+      "lap_duration": 97.636,
+      "sector_durations": [
+        26.21,
+        46.748,
+        24.678
+      ],
+      "i1_speed": 126,
+      "i2_speed": 147,
+      "st_speed": 271,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "INTERMEDIATE",
+      "stint_number": 3,
+      "tyre_age": 11,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 5,
+      "track_temp": 27.2,
+      "air_temp": 23.0,
+      "rainfall": true,
+      "humidity": 66.0,
+      "position": 4,
+      "gap_ahead": 0.673,
+      "gap_to_leader": 38.188,
+      "under_pressure": true,
+      "samples": 379,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 46.619,
+      "throttle_variance": 35.37,
+      "brake_applications": 13,
+      "throttle_reversals": 69,
+      "throttle_mean": 32.4169,
+      "speed_max": 273,
+      "speed_mean": 120.5383,
+      "lap_delta": 0.0,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 66,
+      "date_start": "2023-05-28T14:33:13.986000+00:00",
+      "lap_duration": 96.203,
+      "sector_durations": [
+        25.65,
+        46.234,
+        24.319
+      ],
+      "i1_speed": 135,
+      "i2_speed": 142,
+      "st_speed": 274,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "INTERMEDIATE",
+      "stint_number": 3,
+      "tyre_age": 12,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 6,
+      "track_temp": 27.4,
+      "air_temp": 23.1,
+      "rainfall": true,
+      "humidity": 66.0,
+      "position": 4,
+      "gap_ahead": 1.28,
+      "gap_to_leader": 38.664,
+      "under_pressure": false,
+      "samples": 376,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 45.3713,
+      "throttle_variance": 36.5552,
+      "brake_applications": 14,
+      "throttle_reversals": 59,
+      "throttle_mean": 33.7261,
+      "speed_max": 276,
+      "speed_mean": 122.2021,
+      "lap_delta": 0.0,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 67,
+      "date_start": "2023-05-28T14:34:50.172000+00:00",
+      "lap_duration": 94.539,
+      "sector_durations": [
+        24.931,
+        45.823,
+        23.785
+      ],
+      "i1_speed": 134,
+      "i2_speed": 143,
+      "st_speed": 274,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "INTERMEDIATE",
+      "stint_number": 3,
+      "tyre_age": 13,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 5,
+      "track_temp": 27.3,
+      "air_temp": 23.2,
+      "rainfall": true,
+      "humidity": 66.0,
+      "position": 4,
+      "gap_ahead": 2.027,
+      "gap_to_leader": 40.832,
+      "under_pressure": false,
+      "samples": 354,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 46.394,
+      "throttle_variance": 37.0881,
+      "brake_applications": 17,
+      "throttle_reversals": 62,
+      "throttle_mean": 34.0989,
+      "speed_max": 276,
+      "speed_mean": 125.9718,
+      "lap_delta": 0.0,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 68,
+      "date_start": "2023-05-28T14:36:24.701000+00:00",
+      "lap_duration": 92.866,
+      "sector_durations": [
+        25.098,
+        44.929,
+        22.839
+      ],
+      "i1_speed": 140,
+      "i2_speed": 150,
+      "st_speed": 275,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "INTERMEDIATE",
+      "stint_number": 3,
+      "tyre_age": 14,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 3,
+      "track_temp": 27.6,
+      "air_temp": 23.1,
+      "rainfall": true,
+      "humidity": 65.0,
+      "position": 4,
+      "gap_ahead": 2.109,
+      "gap_to_leader": 42.45,
+      "under_pressure": false,
+      "samples": 351,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 45.4038,
+      "throttle_variance": 37.6135,
+      "brake_applications": 14,
+      "throttle_reversals": 41,
+      "throttle_mean": 35.604,
+      "speed_max": 277,
+      "speed_mean": 127.5271,
+      "lap_delta": -0.891,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 69,
+      "date_start": "2023-05-28T14:37:57.606000+00:00",
+      "lap_duration": 93.757,
+      "sector_durations": [
+        25.503,
+        46.04,
+        22.214
+      ],
+      "i1_speed": 105,
+      "i2_speed": 156,
+      "st_speed": 273,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "INTERMEDIATE",
+      "stint_number": 3,
+      "tyre_age": 15,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 9,
+      "track_temp": 27.7,
+      "air_temp": 23.3,
+      "rainfall": true,
+      "humidity": 64.0,
+      "position": 4,
+      "gap_ahead": 1.491,
+      "gap_to_leader": 41.657,
+      "under_pressure": false,
+      "samples": 356,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 46.0905,
+      "throttle_variance": 38.3459,
+      "brake_applications": 16,
+      "throttle_reversals": 59,
+      "throttle_mean": 35.3427,
+      "speed_max": 273,
+      "speed_mean": 124.7388,
+      "lap_delta": 0.891,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 70,
+      "date_start": "2023-05-28T14:39:31.417000+00:00",
+      "lap_duration": 89.68,
+      "sector_durations": [
+        24.15,
+        43.741,
+        21.789
+      ],
+      "i1_speed": 137,
+      "i2_speed": 166,
+      "st_speed": 275,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "INTERMEDIATE",
+      "stint_number": 3,
+      "tyre_age": 16,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 4,
+      "track_temp": 28.1,
+      "air_temp": 23.4,
+      "rainfall": false,
+      "humidity": 62.0,
+      "position": 4,
+      "gap_ahead": 2.747,
+      "gap_to_leader": 43.807,
+      "under_pressure": false,
+      "samples": 330,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 44.8403,
+      "throttle_variance": 39.0542,
+      "brake_applications": 15,
+      "throttle_reversals": 39,
+      "throttle_mean": 38.1909,
+      "speed_max": 278,
+      "speed_mean": 131.1121,
+      "lap_delta": 0.0,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 71,
+      "date_start": "2023-05-28T14:41:01.009000+00:00",
+      "lap_duration": 89.667,
+      "sector_durations": [
+        23.981,
+        43.91,
+        21.776
+      ],
+      "i1_speed": 139,
+      "i2_speed": 169,
+      "st_speed": 271,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "INTERMEDIATE",
+      "stint_number": 3,
+      "tyre_age": 17,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 3,
+      "track_temp": 28.2,
+      "air_temp": 23.5,
+      "rainfall": false,
+      "humidity": 63.0,
+      "position": 4,
+      "gap_ahead": 2.127,
+      "gap_to_leader": 42.243,
+      "under_pressure": false,
+      "samples": 336,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 45.1754,
+      "throttle_variance": 38.9854,
+      "brake_applications": 14,
+      "throttle_reversals": 45,
+      "throttle_mean": 37.7083,
+      "speed_max": 273,
+      "speed_mean": 131.0298,
+      "lap_delta": 0.0,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 72,
+      "date_start": "2023-05-28T14:42:30.680000+00:00",
+      "lap_duration": 89.415,
+      "sector_durations": [
+        24.343,
+        43.25,
+        21.822
+      ],
+      "i1_speed": null,
+      "i2_speed": 171,
+      "st_speed": 276,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "INTERMEDIATE",
+      "stint_number": 3,
+      "tyre_age": 18,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 5,
+      "track_temp": 29.0,
+      "air_temp": 23.6,
+      "rainfall": false,
+      "humidity": 59.0,
+      "position": 4,
+      "gap_ahead": 1.767,
+      "gap_to_leader": 41.547,
+      "under_pressure": false,
+      "samples": 337,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 44.8474,
+      "throttle_variance": 38.7152,
+      "brake_applications": 14,
+      "throttle_reversals": 34,
+      "throttle_mean": 37.7389,
+      "speed_max": 280,
+      "speed_mean": 132.9288,
+      "lap_delta": 0.0,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 73,
+      "date_start": "2023-05-28T14:44:00.177000+00:00",
+      "lap_duration": 87.735,
+      "sector_durations": [
+        24.122,
+        42.18,
+        21.433
+      ],
+      "i1_speed": 152,
+      "i2_speed": 177,
+      "st_speed": 276,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "INTERMEDIATE",
+      "stint_number": 3,
+      "tyre_age": 19,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 5,
+      "track_temp": 29.2,
+      "air_temp": 23.6,
+      "rainfall": false,
+      "humidity": 58.0,
+      "position": 4,
+      "gap_ahead": 1.641,
+      "gap_to_leader": 40.56,
+      "under_pressure": false,
+      "samples": 331,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 45.5162,
+      "throttle_variance": 39.7168,
+      "brake_applications": 13,
+      "throttle_reversals": 32,
+      "throttle_mean": 39.3837,
+      "speed_max": 281,
+      "speed_mean": 135.5498,
+      "lap_delta": 0.0,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 74,
+      "date_start": "2023-05-28T14:45:27.895000+00:00",
+      "lap_duration": 86.304,
+      "sector_durations": [
+        22.776,
+        42.149,
+        21.379
+      ],
+      "i1_speed": 156,
+      "i2_speed": 180,
+      "st_speed": 277,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "INTERMEDIATE",
+      "stint_number": 3,
+      "tyre_age": 20,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 6,
+      "track_temp": 30.0,
+      "air_temp": 23.8,
+      "rainfall": false,
+      "humidity": 57.0,
+      "position": 4,
+      "gap_ahead": 1.71,
+      "gap_to_leader": 39.909,
+      "under_pressure": false,
+      "samples": 323,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 45.5645,
+      "throttle_variance": 40.4715,
+      "brake_applications": 13,
+      "throttle_reversals": 45,
+      "throttle_mean": 39.839,
+      "speed_max": 282,
+      "speed_mean": 133.3808,
+      "lap_delta": 0.0,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 75,
+      "date_start": "2023-05-28T14:46:54.143000+00:00",
+      "lap_duration": 85.242,
+      "sector_durations": [
+        22.534,
+        41.383,
+        21.325
+      ],
+      "i1_speed": 164,
+      "i2_speed": 181,
+      "st_speed": 279,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "INTERMEDIATE",
+      "stint_number": 3,
+      "tyre_age": 21,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 5,
+      "track_temp": 30.0,
+      "air_temp": 23.8,
+      "rainfall": false,
+      "humidity": 57.0,
+      "position": 4,
+      "gap_ahead": 1.302,
+      "gap_to_leader": 39.349,
+      "under_pressure": false,
+      "samples": 326,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 44.7054,
+      "throttle_variance": 40.7954,
+      "brake_applications": 13,
+      "throttle_reversals": 39,
+      "throttle_mean": 43.2423,
+      "speed_max": 284,
+      "speed_mean": 138.7669,
+      "lap_delta": -0.968,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 76,
+      "date_start": "2023-05-28T14:48:19.407000+00:00",
+      "lap_duration": 84.651,
+      "sector_durations": [
+        22.174,
+        41.007,
+        21.47
+      ],
+      "i1_speed": 166,
+      "i2_speed": 184,
+      "st_speed": 278,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "INTERMEDIATE",
+      "stint_number": 3,
+      "tyre_age": 22,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 2,
+      "track_temp": 30.4,
+      "air_temp": 23.9,
+      "rainfall": false,
+      "humidity": 57.0,
+      "position": 4,
+      "gap_ahead": 1.411,
+      "gap_to_leader": 39.073,
+      "under_pressure": false,
+      "samples": 317,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 44.4627,
+      "throttle_variance": 41.278,
+      "brake_applications": 14,
+      "throttle_reversals": 35,
+      "throttle_mean": 44.3975,
+      "speed_max": 284,
+      "speed_mean": 139.2366,
+      "lap_delta": -1.075,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 77,
+      "date_start": "2023-05-28T14:49:44.031000+00:00",
+      "lap_duration": 86.21,
+      "sector_durations": [
+        22.41,
+        42.33,
+        21.47
+      ],
+      "i1_speed": 164,
+      "i2_speed": 184,
+      "st_speed": 277,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "INTERMEDIATE",
+      "stint_number": 3,
+      "tyre_age": 23,
+      "active_flag": "GREEN",
+      "is_green": true,
+      "race_control_count": 5,
+      "track_temp": 30.7,
+      "air_temp": 23.9,
+      "rainfall": false,
+      "humidity": 57.0,
+      "position": 4,
+      "gap_ahead": 1.228,
+      "gap_to_leader": 38.408,
+      "under_pressure": false,
+      "samples": 328,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 43.9828,
+      "throttle_variance": 40.9679,
+      "brake_applications": 14,
+      "throttle_reversals": 41,
+      "throttle_mean": 43.2104,
+      "speed_max": 282,
+      "speed_mean": 136.6829,
+      "lap_delta": 0.968,
+      "excluded_reason": null
+    },
+    {
+      "lap_number": 78,
+      "date_start": "2023-05-28T14:51:10.295000+00:00",
+      "lap_duration": 85.105,
+      "sector_durations": [
+        22.304,
+        40.622,
+        22.179
+      ],
+      "i1_speed": 166,
+      "i2_speed": 180,
+      "st_speed": 277,
+      "is_pit_out_lap": false,
+      "pit_duration": null,
+      "compound": "INTERMEDIATE",
+      "stint_number": 3,
+      "tyre_age": 24,
+      "active_flag": "DISRUPTED",
+      "is_green": false,
+      "race_control_count": 7,
+      "track_temp": 30.7,
+      "air_temp": 24.0,
+      "rainfall": false,
+      "humidity": 59.0,
+      "position": 4,
+      "gap_ahead": 1.198,
+      "gap_to_leader": 39.158,
+      "under_pressure": false,
+      "samples": 1147,
+      "drs_open_fraction": 0.0,
+      "drs_eligible": false,
+      "brake_variance": 43.8071,
+      "throttle_variance": 39.6236,
+      "brake_applications": 21,
+      "throttle_reversals": 71,
+      "throttle_mean": 27.653,
+      "speed_max": 279,
+      "speed_mean": 74.9791,
+      "lap_delta": null,
+      "excluded_reason": "non_green"
+    }
+  ]
+}

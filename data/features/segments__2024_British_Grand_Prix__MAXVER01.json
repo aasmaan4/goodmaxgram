@@ -1,0 +1,638 @@
+{
+  "race_id": "2024_British_Grand_Prix",
+  "driver_id": "MAXVER01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 1106.6,
+    "driver": 1929.1
+  },
+  "decision_boundary_hz": 1517.8,
+  "separation_ratio": 3.102,
+  "segments_pooled": 39,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2024_British_Grand_Prix_MAXVER01_1_20240707_151054",
+      "lap_number": 6,
+      "transcription": "Expecting the increased rain around lap sixteen.",
+      "segments": [
+        {
+          "start": 4.593,
+          "end": 5.367,
+          "hnr": 3.808,
+          "centroid": 1674.0,
+          "channel": "driver",
+          "duration_s": 0.774
+        },
+        {
+          "start": 5.633,
+          "end": 6.06,
+          "hnr": 5.133,
+          "centroid": 929.9,
+          "channel": "engineer",
+          "duration_s": 0.427
+        },
+        {
+          "start": 6.447,
+          "end": 6.9,
+          "hnr": 1.786,
+          "centroid": 2541.6,
+          "channel": "driver",
+          "duration_s": 0.453
+        }
+      ],
+      "driver_speech_s": 1.227,
+      "engineer_speech_s": 0.427,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.227,
+        "voiced_s": 1.133,
+        "f0_mean": 98.8068,
+        "f0_std": 8.9438,
+        "f0_range": 32.0858,
+        "voiced_fraction": 0.4,
+        "rms_mean": 0.1141,
+        "intensity_mean": 73.1875,
+        "intensity_std": 5.1469,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.2659,
+        "shimmer": 10.5512,
+        "hnr": 2.9054,
+        "word_count": 5,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4681,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_British_Grand_Prix_MAXVER01_1_20240707_151958",
+      "lap_number": 12,
+      "transcription": "So expect the rain to last around 5 minutes, then there'll be a window of 10 minutes before a longer cell.",
+      "segments": [
+        {
+          "start": 3.709,
+          "end": 5.256,
+          "hnr": 5.587,
+          "centroid": 1194.85,
+          "channel": "engineer",
+          "duration_s": 1.547
+        },
+        {
+          "start": 6.469,
+          "end": 7.163,
+          "hnr": 8.399,
+          "centroid": 664.6,
+          "channel": "engineer",
+          "duration_s": 0.694
+        },
+        {
+          "start": 8.149,
+          "end": 8.643,
+          "hnr": 10.359,
+          "centroid": 657.9,
+          "channel": "engineer",
+          "duration_s": 0.494
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.735,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.735,
+        "voiced_s": 2.613,
+        "f0_mean": 119.1874,
+        "f0_std": 11.657,
+        "f0_range": 36.5708,
+        "voiced_fraction": 0.6744,
+        "rms_mean": 0.1252,
+        "intensity_mean": 72.9134,
+        "intensity_std": 6.7732,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0035,
+        "shimmer": 9.5858,
+        "hnr": 7.2101,
+        "word_count": 21,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4457,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2024_British_Grand_Prix_MAXVER01_1_20240707_152923",
+      "lap_number": 18,
+      "transcription": "So, the target would be to try to survive this pocket of rain, Max, if you can. Obviously, your call if conditions worsen too much.",
+      "segments": [
+        {
+          "start": 9.135,
+          "end": 10.401,
+          "hnr": 8.578,
+          "centroid": 1263.4,
+          "channel": "engineer",
+          "duration_s": 1.266
+        },
+        {
+          "start": 11.015,
+          "end": 11.535,
+          "hnr": 4.562,
+          "centroid": 2234.9,
+          "channel": "driver",
+          "duration_s": 0.52
+        },
+        {
+          "start": 11.961,
+          "end": 12.335,
+          "hnr": 1.084,
+          "centroid": 1354.5,
+          "channel": "engineer",
+          "duration_s": 0.374
+        },
+        {
+          "start": 12.588,
+          "end": 13.295,
+          "hnr": 2.66,
+          "centroid": 2147.5,
+          "channel": "driver",
+          "duration_s": 0.707
+        },
+        {
+          "start": 14.295,
+          "end": 15.268,
+          "hnr": 6.063,
+          "centroid": 1137.2,
+          "channel": "engineer",
+          "duration_s": 0.973
+        },
+        {
+          "start": 15.455,
+          "end": 16.641,
+          "hnr": 5.329,
+          "centroid": 1888.55,
+          "channel": "driver",
+          "duration_s": 1.186
+        }
+      ],
+      "driver_speech_s": 2.413,
+      "engineer_speech_s": 2.613,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.413,
+        "voiced_s": 2.173,
+        "f0_mean": 116.4944,
+        "f0_std": 9.2524,
+        "f0_range": 29.3031,
+        "voiced_fraction": 0.4,
+        "rms_mean": 0.0804,
+        "intensity_mean": 68.9161,
+        "intensity_std": 6.8233,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6315,
+        "shimmer": 10.2144,
+        "hnr": 4.1325,
+        "word_count": 12,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5711,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": {
+        "duration_s": 2.613,
+        "voiced_s": 2.467,
+        "f0_mean": 150.2426,
+        "f0_std": 28.8856,
+        "f0_range": 82.7944,
+        "voiced_fraction": 0.5388,
+        "rms_mean": 0.1265,
+        "intensity_mean": 73.1174,
+        "intensity_std": 6.0732,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9621,
+        "shimmer": 7.8745,
+        "hnr": 6.5617,
+        "word_count": 13,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5739,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2024_British_Grand_Prix_MAXVER01_1_20240707_154654",
+      "lap_number": 28,
+      "transcription": "Great call for the inter. Come on, we're back in the race here.",
+      "segments": [
+        {
+          "start": 4.177,
+          "end": 5.257,
+          "hnr": 4.156,
+          "centroid": 1354.6,
+          "channel": "engineer",
+          "duration_s": 1.08
+        },
+        {
+          "start": 5.737,
+          "end": 6.684,
+          "hnr": 3.831,
+          "centroid": 1447.9,
+          "channel": "engineer",
+          "duration_s": 0.947
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.027,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.027,
+        "voiced_s": 1.933,
+        "f0_mean": 111.837,
+        "f0_std": 11.6915,
+        "f0_range": 38.0949,
+        "voiced_fraction": 0.4843,
+        "rms_mean": 0.1178,
+        "intensity_mean": 72.7348,
+        "intensity_std": 5.9296,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7365,
+        "shimmer": 12.6263,
+        "hnr": 4.3653,
+        "word_count": 13,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1915,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_British_Grand_Prix_MAXVER01_1_20240707_155059",
+      "lap_number": 31,
+      "transcription": "Tires are taking a lot. Copy that, Max.",
+      "segments": [
+        {
+          "start": 3.099,
+          "end": 5.165,
+          "hnr": 10.866,
+          "centroid": 1112.9,
+          "channel": "engineer",
+          "duration_s": 2.066
+        },
+        {
+          "start": 5.499,
+          "end": 6.125,
+          "hnr": 2.721,
+          "centroid": 1813.7,
+          "channel": "driver",
+          "duration_s": 0.626
+        }
+      ],
+      "driver_speech_s": 0.626,
+      "engineer_speech_s": 2.066,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.066,
+        "voiced_s": 1.96,
+        "f0_mean": 184.8897,
+        "f0_std": 30.704,
+        "f0_range": 124.5188,
+        "voiced_fraction": 0.6605,
+        "rms_mean": 0.1586,
+        "intensity_mean": 74.1295,
+        "intensity_std": 8.094,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7923,
+        "shimmer": 6.0582,
+        "hnr": 10.8656,
+        "word_count": 6,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_British_Grand_Prix_MAXVER01_1_20240707_160312",
+      "lap_number": 38,
+      "transcription": "Still happy staying out for the moment, Max. You're faster than the cars ahead. Keep it going.",
+      "segments": [
+        {
+          "start": 3.285,
+          "end": 4.112,
+          "hnr": 5.239,
+          "centroid": 1709.0,
+          "channel": "driver",
+          "duration_s": 0.827
+        },
+        {
+          "start": 4.139,
+          "end": 4.539,
+          "hnr": 8.314,
+          "centroid": 700.0,
+          "channel": "engineer",
+          "duration_s": 0.4
+        },
+        {
+          "start": 5.432,
+          "end": 6.205,
+          "hnr": 11.659,
+          "centroid": 693.5,
+          "channel": "engineer",
+          "duration_s": 0.773
+        },
+        {
+          "start": 7.032,
+          "end": 7.419,
+          "hnr": 10.081,
+          "centroid": 1740.3,
+          "channel": "driver",
+          "duration_s": 0.387
+        },
+        {
+          "start": 7.539,
+          "end": 8.032,
+          "hnr": 6.713,
+          "centroid": 1085.0,
+          "channel": "engineer",
+          "duration_s": 0.493
+        }
+      ],
+      "driver_speech_s": 1.214,
+      "engineer_speech_s": 1.666,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.214,
+        "voiced_s": 1.12,
+        "f0_mean": 125.0248,
+        "f0_std": 4.9938,
+        "f0_range": 16.0013,
+        "voiced_fraction": 0.617,
+        "rms_mean": 0.1332,
+        "intensity_mean": 74.6998,
+        "intensity_std": 5.1115,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.2956,
+        "shimmer": 7.6432,
+        "hnr": 6.8827,
+        "word_count": 7,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7063,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 1.666,
+        "voiced_s": 1.56,
+        "f0_mean": 155.5236,
+        "f0_std": 45.5266,
+        "f0_range": 109.0424,
+        "voiced_fraction": 0.7846,
+        "rms_mean": 0.1165,
+        "intensity_mean": 72.9394,
+        "intensity_std": 6.0574,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6528,
+        "shimmer": 10.4243,
+        "hnr": 9.7242,
+        "word_count": 10,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5721,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2024_British_Grand_Prix_MAXVER01_1_20240707_161324",
+      "lap_number": 45,
+      "transcription": "We're seeing signs of damage on the front left for the cars ahead.",
+      "segments": [
+        {
+          "start": 3.592,
+          "end": 3.965,
+          "hnr": 4.885,
+          "centroid": 1847.2,
+          "channel": "driver",
+          "duration_s": 0.373
+        },
+        {
+          "start": 4.005,
+          "end": 4.459,
+          "hnr": 5.368,
+          "centroid": 901.8,
+          "channel": "engineer",
+          "duration_s": 0.454
+        },
+        {
+          "start": 5.072,
+          "end": 5.539,
+          "hnr": 4.062,
+          "centroid": 998.0,
+          "channel": "engineer",
+          "duration_s": 0.467
+        }
+      ],
+      "driver_speech_s": 0.373,
+      "engineer_speech_s": 0.921,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 0.921,
+        "voiced_s": 0.827,
+        "f0_mean": 114.6823,
+        "f0_std": 6.0985,
+        "f0_range": 16.686,
+        "voiced_fraction": 0.6714,
+        "rms_mean": 0.1191,
+        "intensity_mean": 72.7588,
+        "intensity_std": 5.7993,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9623,
+        "shimmer": 13.0058,
+        "hnr": 4.8031,
+        "word_count": 9,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3996,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_British_Grand_Prix_MAXVER01_1_20240707_163554",
+      "lap_number": 52,
+      "transcription": "Hard luck, Max. Not a bad chase, that. Well done. Well, I mean, we're not the quickest, but we did everything right today with the strategy, tire clause, so we can be very pleased with that. Yeah, well done, Max. Great last in there. You're hunting him down, and big points. Well done.",
+      "segments": [
+        {
+          "start": 0.297,
+          "end": 1.004,
+          "hnr": 6.967,
+          "centroid": 1225.6,
+          "channel": "engineer",
+          "duration_s": 0.707
+        },
+        {
+          "start": 3.164,
+          "end": 3.777,
+          "hnr": 3.162,
+          "centroid": 2102.8,
+          "channel": "driver",
+          "duration_s": 0.613
+        },
+        {
+          "start": 4.671,
+          "end": 5.844,
+          "hnr": 10.651,
+          "centroid": 840.2,
+          "channel": "engineer",
+          "duration_s": 1.173
+        },
+        {
+          "start": 10.857,
+          "end": 11.537,
+          "hnr": 13.457,
+          "centroid": 1471.8,
+          "channel": "engineer",
+          "duration_s": 0.68
+        },
+        {
+          "start": 11.897,
+          "end": 12.551,
+          "hnr": 13.349,
+          "centroid": 1586.8,
+          "channel": "driver",
+          "duration_s": 0.654
+        },
+        {
+          "start": 14.231,
+          "end": 14.724,
+          "hnr": 12.407,
+          "centroid": 1246.2,
+          "channel": "engineer",
+          "duration_s": 0.493
+        },
+        {
+          "start": 15.511,
+          "end": 16.177,
+          "hnr": 10.367,
+          "centroid": 1305.0,
+          "channel": "engineer",
+          "duration_s": 0.666
+        },
+        {
+          "start": 16.817,
+          "end": 17.684,
+          "hnr": 11.968,
+          "centroid": 1916.15,
+          "channel": "driver",
+          "duration_s": 0.867
+        },
+        {
+          "start": 17.804,
+          "end": 18.431,
+          "hnr": 8.744,
+          "centroid": 1322.9,
+          "channel": "engineer",
+          "duration_s": 0.627
+        },
+        {
+          "start": 19.097,
+          "end": 19.497,
+          "hnr": 10.195,
+          "centroid": 1160.8,
+          "channel": "engineer",
+          "duration_s": 0.4
+        }
+      ],
+      "driver_speech_s": 2.134,
+      "engineer_speech_s": 4.746,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.134,
+        "voiced_s": 1.973,
+        "f0_mean": 144.1416,
+        "f0_std": 19.4773,
+        "f0_range": 59.9701,
+        "voiced_fraction": 0.6407,
+        "rms_mean": 0.0639,
+        "intensity_mean": 67.1966,
+        "intensity_std": 6.5042,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4195,
+        "shimmer": 8.4824,
+        "hnr": 9.0,
+        "word_count": 16,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.853,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": {
+        "duration_s": 4.746,
+        "voiced_s": 4.627,
+        "f0_mean": 145.4035,
+        "f0_std": 37.9846,
+        "f0_range": 108.0756,
+        "voiced_fraction": 0.7899,
+        "rms_mean": 0.1084,
+        "intensity_mean": 71.2286,
+        "intensity_std": 6.2347,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4846,
+        "shimmer": 7.0992,
+        "hnr": 10.0402,
+        "word_count": 37,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7528,
+        "word_count_estimated": true,
+        "segments_spliced": 7
+      }
+    },
+    {
+      "clip_id": "2024_British_Grand_Prix_MAXVER01_1_20240707_163616",
+      "lap_number": 52,
+      "transcription": "Thank you.",
+      "segments": [
+        {
+          "start": 0.059,
+          "end": 1.179,
+          "hnr": null,
+          "centroid": null,
+          "channel": "unknown",
+          "duration_s": 1.12
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    }
+  ]
+}

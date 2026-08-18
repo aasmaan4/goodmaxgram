@@ -1,0 +1,527 @@
+{
+  "race_id": "2023_Japanese_Grand_Prix",
+  "driver_id": "LEWHAM01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 1514.7,
+    "driver": 2787.1
+  },
+  "decision_boundary_hz": 2150.9,
+  "separation_ratio": 2.865,
+  "segments_pooled": 20,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Japanese_Grand_Prix_LEWHAM01_44_20230924_060745",
+      "lap_number": 2,
+      "transcription": "I've been hit by Frizz.",
+      "segments": [
+        {
+          "start": 1.921,
+          "end": 3.588,
+          "hnr": 3.591,
+          "centroid": 1758.9,
+          "channel": "engineer",
+          "duration_s": 1.667
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.667,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.667,
+        "voiced_s": 1.573,
+        "f0_mean": 164.6809,
+        "f0_std": 48.9368,
+        "f0_range": 131.5087,
+        "voiced_fraction": 0.3846,
+        "rms_mean": 0.2021,
+        "intensity_mean": 74.2849,
+        "intensity_std": 8.4777,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 0.9965,
+        "shimmer": 5.7866,
+        "hnr": 3.5896,
+        "word_count": 5,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Japanese_Grand_Prix_LEWHAM01_44_20230924_060750",
+      "lap_number": 2,
+      "transcription": "Maybe ask George to pull alongside and see the left side to see if you can see any damage.",
+      "segments": [
+        {
+          "start": 0.896,
+          "end": 2.803,
+          "hnr": 3.411,
+          "centroid": 2156.6,
+          "channel": "driver",
+          "duration_s": 1.907
+        },
+        {
+          "start": 3.256,
+          "end": 5.643,
+          "hnr": 1.377,
+          "centroid": 3150.0,
+          "channel": "driver",
+          "duration_s": 2.387
+        }
+      ],
+      "driver_speech_s": 4.294,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 4.294,
+        "voiced_s": 4.187,
+        "f0_mean": 125.0586,
+        "f0_std": 8.7632,
+        "f0_range": 27.4294,
+        "voiced_fraction": 0.2353,
+        "rms_mean": 0.1504,
+        "intensity_mean": 72.8847,
+        "intensity_std": 7.4773,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.841,
+        "shimmer": 8.6802,
+        "hnr": 2.6072,
+        "word_count": 19,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.0954,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Japanese_Grand_Prix_LEWHAM01_44_20230924_060813",
+      "lap_number": 2,
+      "transcription": "There's plenty of presents being missing.",
+      "segments": [
+        {
+          "start": 0.911,
+          "end": 5.484,
+          "hnr": -0.432,
+          "centroid": 2326.7,
+          "channel": "driver",
+          "duration_s": 4.573
+        }
+      ],
+      "driver_speech_s": 4.573,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 4.573,
+        "voiced_s": 4.467,
+        "f0_mean": 117.7454,
+        "f0_std": 11.6061,
+        "f0_range": 35.8371,
+        "voiced_fraction": 0.0939,
+        "rms_mean": 0.1149,
+        "intensity_mean": 72.0506,
+        "intensity_std": 4.8145,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5082,
+        "shimmer": 13.6789,
+        "hnr": -0.673,
+        "word_count": 6,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Japanese_Grand_Prix_LEWHAM01_44_20230924_061009",
+      "lap_number": 3,
+      "transcription": "Yeah, we may have a small bit of damage just on the dive plane, but it is very small.",
+      "segments": [
+        {
+          "start": 2.709,
+          "end": 3.723,
+          "hnr": 9.96,
+          "centroid": 884.6,
+          "channel": "engineer",
+          "duration_s": 1.014
+        },
+        {
+          "start": 7.949,
+          "end": 8.843,
+          "hnr": 3.094,
+          "centroid": 1663.6,
+          "channel": "engineer",
+          "duration_s": 0.894
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.908,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.908,
+        "voiced_s": 1.8,
+        "f0_mean": 130.9055,
+        "f0_std": 43.2304,
+        "f0_range": 75.5949,
+        "voiced_fraction": 0.7047,
+        "rms_mean": 0.089,
+        "intensity_mean": 70.2196,
+        "intensity_std": 5.9453,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4965,
+        "shimmer": 10.8548,
+        "hnr": 7.2147,
+        "word_count": 19,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6889,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Japanese_Grand_Prix_LEWHAM01_44_20230924_063104",
+      "lap_number": 15,
+      "transcription": "Maybe one more hole for this, one hole for this tyre, and maybe another for the other. Yeah, Roger. Safety car ending, so you can go strap mode 7.",
+      "segments": [
+        {
+          "start": 1.127,
+          "end": 1.527,
+          "hnr": 2.831,
+          "centroid": 1287.3,
+          "channel": "engineer",
+          "duration_s": 0.4
+        },
+        {
+          "start": 1.54,
+          "end": 2.553,
+          "hnr": 4.468,
+          "centroid": 2721.4,
+          "channel": "driver",
+          "duration_s": 1.013
+        },
+        {
+          "start": 3.74,
+          "end": 4.713,
+          "hnr": 4.589,
+          "centroid": 1919.3,
+          "channel": "engineer",
+          "duration_s": 0.973
+        },
+        {
+          "start": 5.26,
+          "end": 6.3,
+          "hnr": 2.58,
+          "centroid": 1354.6,
+          "channel": "engineer",
+          "duration_s": 1.04
+        }
+      ],
+      "driver_speech_s": 1.013,
+      "engineer_speech_s": 2.413,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.013,
+        "voiced_s": 0.907,
+        "f0_mean": 123.0056,
+        "f0_std": 4.8718,
+        "f0_range": 13.6242,
+        "voiced_fraction": 0.359,
+        "rms_mean": 0.1557,
+        "intensity_mean": 75.9131,
+        "intensity_std": 4.9685,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6255,
+        "shimmer": 11.5614,
+        "hnr": 4.5054,
+        "word_count": 9,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 2.413,
+        "voiced_s": 2.307,
+        "f0_mean": 126.0643,
+        "f0_std": 10.7962,
+        "f0_range": 35.0676,
+        "voiced_fraction": 0.4105,
+        "rms_mean": 0.0963,
+        "intensity_mean": 69.8603,
+        "intensity_std": 6.3073,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8091,
+        "shimmer": 13.2747,
+        "hnr": 3.4902,
+        "word_count": 20,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5335,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Japanese_Grand_Prix_LEWHAM01_44_20230924_063528",
+      "lap_number": 17,
+      "transcription": "I really struggle in that lap. Definitely need to cut wing in. Copy, we are up.",
+      "segments": [
+        {
+          "start": 1.844,
+          "end": 2.977,
+          "hnr": 1.852,
+          "centroid": 1713.3,
+          "channel": "engineer",
+          "duration_s": 1.133
+        },
+        {
+          "start": 3.991,
+          "end": 4.871,
+          "hnr": 0.394,
+          "centroid": 2208.1,
+          "channel": "driver",
+          "duration_s": 0.88
+        }
+      ],
+      "driver_speech_s": 0.88,
+      "engineer_speech_s": 1.133,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 0.88,
+        "voiced_s": 0.773,
+        "f0_mean": 141.396,
+        "f0_std": 7.8644,
+        "f0_range": 21.7607,
+        "voiced_fraction": 0.2388,
+        "rms_mean": 0.0888,
+        "intensity_mean": 69.7895,
+        "intensity_std": 5.9032,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9984,
+        "shimmer": 13.1405,
+        "hnr": 0.5294,
+        "word_count": 7,
+        "insufficient_speech": true,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 1.133,
+        "voiced_s": 1.027,
+        "f0_mean": 125.351,
+        "f0_std": 16.0464,
+        "f0_range": 45.0005,
+        "voiced_fraction": 0.2529,
+        "rms_mean": 0.0897,
+        "intensity_mean": 70.5967,
+        "intensity_std": 5.4515,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4072,
+        "shimmer": 7.0105,
+        "hnr": 1.3719,
+        "word_count": 9,
+        "insufficient_speech": true,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Japanese_Grand_Prix_LEWHAM01_44_20230924_072443",
+      "lap_number": 47,
+      "transcription": "And just make sure you give each other plenty of room.",
+      "segments": [
+        {
+          "start": 1.576,
+          "end": 2.256,
+          "hnr": 1.135,
+          "centroid": 1690.6,
+          "channel": "engineer",
+          "duration_s": 0.68
+        },
+        {
+          "start": 2.643,
+          "end": 3.176,
+          "hnr": 3.567,
+          "centroid": 1424.2,
+          "channel": "engineer",
+          "duration_s": 0.533
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.213,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.213,
+        "voiced_s": 1.093,
+        "f0_mean": 101.121,
+        "f0_std": 5.6077,
+        "f0_range": 17.0929,
+        "voiced_fraction": 0.266,
+        "rms_mean": 0.0762,
+        "intensity_mean": 67.4707,
+        "intensity_std": 6.6956,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.4967,
+        "shimmer": 14.5216,
+        "hnr": 2.6327,
+        "word_count": 11,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2419,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Japanese_Grand_Prix_LEWHAM01_44_20230924_072627",
+      "lap_number": 48,
+      "transcription": "Now we're going to move both these positions.",
+      "segments": [
+        {
+          "start": 2.963,
+          "end": 4.669,
+          "hnr": 2.484,
+          "centroid": 3498.5,
+          "channel": "driver",
+          "duration_s": 1.706
+        }
+      ],
+      "driver_speech_s": 1.706,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.706,
+        "voiced_s": 1.6,
+        "f0_mean": 146.1424,
+        "f0_std": 19.2702,
+        "f0_range": 49.0443,
+        "voiced_fraction": 0.2707,
+        "rms_mean": 0.2013,
+        "intensity_mean": 79.5808,
+        "intensity_std": 2.2984,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7194,
+        "shimmer": 9.7309,
+        "hnr": 2.4844,
+        "word_count": 8,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Japanese_Grand_Prix_LEWHAM01_44_20230924_072909",
+      "lap_number": 50,
+      "transcription": "So we need to give George DRS. Let's help him along. Understood, understood.",
+      "segments": [
+        {
+          "start": 5.921,
+          "end": 7.268,
+          "hnr": 2.169,
+          "centroid": 1931.4,
+          "channel": "engineer",
+          "duration_s": 1.347
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.347,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.347,
+        "voiced_s": 1.253,
+        "f0_mean": 161.8734,
+        "f0_std": 25.8354,
+        "f0_range": 90.3113,
+        "voiced_fraction": 0.4615,
+        "rms_mean": 0.1948,
+        "intensity_mean": 76.8675,
+        "intensity_std": 5.7667,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.3403,
+        "shimmer": 6.4528,
+        "hnr": 2.2529,
+        "word_count": 13,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Japanese_Grand_Prix_LEWHAM01_44_20230924_073143",
+      "lap_number": 51,
+      "transcription": "Wasted all that time for no reason.",
+      "segments": [
+        {
+          "start": 2.907,
+          "end": 5.453,
+          "hnr": 2.571,
+          "centroid": 3085.8,
+          "channel": "driver",
+          "duration_s": 2.546
+        }
+      ],
+      "driver_speech_s": 2.546,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.546,
+        "voiced_s": 2.44,
+        "f0_mean": 165.6428,
+        "f0_std": 34.9749,
+        "f0_range": 122.0717,
+        "voiced_fraction": 0.27,
+        "rms_mean": 0.1826,
+        "intensity_mean": 77.5832,
+        "intensity_std": 3.7634,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9129,
+        "shimmer": 8.9156,
+        "hnr": 2.6438,
+        "word_count": 7,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    }
+  ]
+}

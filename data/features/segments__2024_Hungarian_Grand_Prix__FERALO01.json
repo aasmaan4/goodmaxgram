@@ -1,0 +1,223 @@
+{
+  "race_id": "2024_Hungarian_Grand_Prix",
+  "driver_id": "FERALO01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 904.8,
+    "driver": 2248.7
+  },
+  "decision_boundary_hz": 1576.7,
+  "separation_ratio": 5.881,
+  "segments_pooled": 13,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_FERALO01_14_20240721_150920",
+      "lap_number": 5,
+      "transcription": "Copy, everything feels better than expected.",
+      "segments": [
+        {
+          "start": 1.192,
+          "end": 2.899,
+          "hnr": 1.632,
+          "centroid": 953.0,
+          "channel": "engineer",
+          "duration_s": 1.707
+        },
+        {
+          "start": 3.952,
+          "end": 4.419,
+          "hnr": 11.063,
+          "centroid": 2017.5,
+          "channel": "driver",
+          "duration_s": 0.467
+        }
+      ],
+      "driver_speech_s": 0.467,
+      "engineer_speech_s": 1.707,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.707,
+        "voiced_s": 1.613,
+        "f0_mean": 97.0127,
+        "f0_std": 29.5965,
+        "f0_range": 82.5091,
+        "voiced_fraction": 0.594,
+        "rms_mean": 0.0985,
+        "intensity_mean": 71.7848,
+        "intensity_std": 3.6944,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.2933,
+        "shimmer": 14.4893,
+        "hnr": 1.2594,
+        "word_count": 5,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_FERALO01_14_20240721_152247",
+      "lap_number": 15,
+      "transcription": "At the moment, Lance is about a second behind us if he pits, and Sonoda is about three and a half behind us. Yeah, I don't want to know, man. I know. We lost the race with everybody.",
+      "segments": [
+        {
+          "start": 3.736,
+          "end": 4.149,
+          "hnr": 6.614,
+          "centroid": 2479.8,
+          "channel": "driver",
+          "duration_s": 0.413
+        },
+        {
+          "start": 4.363,
+          "end": 4.896,
+          "hnr": 5.966,
+          "centroid": 1284.5,
+          "channel": "engineer",
+          "duration_s": 0.533
+        },
+        {
+          "start": 5.589,
+          "end": 7.256,
+          "hnr": 5.799,
+          "centroid": 1274.9,
+          "channel": "engineer",
+          "duration_s": 1.667
+        },
+        {
+          "start": 8.283,
+          "end": 10.789,
+          "hnr": 5.947,
+          "centroid": 948.55,
+          "channel": "engineer",
+          "duration_s": 2.506
+        },
+        {
+          "start": 11.256,
+          "end": 13.363,
+          "hnr": 8.194,
+          "centroid": 719.05,
+          "channel": "engineer",
+          "duration_s": 2.107
+        }
+      ],
+      "driver_speech_s": 0.413,
+      "engineer_speech_s": 6.813,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 6.813,
+        "voiced_s": 6.453,
+        "f0_mean": 142.9592,
+        "f0_std": 35.5345,
+        "f0_range": 120.967,
+        "voiced_fraction": 0.6107,
+        "rms_mean": 0.1536,
+        "intensity_mean": 73.5064,
+        "intensity_std": 6.6863,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9549,
+        "shimmer": 9.5964,
+        "hnr": 6.3825,
+        "word_count": 36,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.243,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_FERALO01_14_20240721_155304",
+      "lap_number": 36,
+      "transcription": "I think as many laughs as we can do on free air is better.",
+      "segments": [
+        {
+          "start": 0.872,
+          "end": 2.992,
+          "hnr": 7.716,
+          "centroid": 850.6,
+          "channel": "engineer",
+          "duration_s": 2.12
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.12,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.12,
+        "voiced_s": 1.987,
+        "f0_mean": 178.3036,
+        "f0_std": 15.3247,
+        "f0_range": 47.432,
+        "voiced_fraction": 0.741,
+        "rms_mean": 0.1951,
+        "intensity_mean": 76.2109,
+        "intensity_std": 7.0448,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0603,
+        "shimmer": 10.3843,
+        "hnr": 8.0592,
+        "word_count": 14,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_FERALO01_14_20240721_161543",
+      "lap_number": 52,
+      "transcription": "Where are the leaders? We will get it up or not.",
+      "segments": [
+        {
+          "start": 1.777,
+          "end": 4.217,
+          "hnr": 8.835,
+          "centroid": 701.8,
+          "channel": "engineer",
+          "duration_s": 2.44
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.44,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.44,
+        "voiced_s": 2.253,
+        "f0_mean": 143.9592,
+        "f0_std": 43.117,
+        "f0_range": 118.4238,
+        "voiced_fraction": 0.8125,
+        "rms_mean": 0.1857,
+        "intensity_mean": 74.4367,
+        "intensity_std": 8.1894,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1806,
+        "shimmer": 10.2903,
+        "hnr": 8.4837,
+        "word_count": 11,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,809 @@
+{
+  "meta": {
+    "race_id": "2023_Dutch_Grand_Prix",
+    "driver_id": "CHALEC01",
+    "driver_number": 16,
+    "session_key": 9149,
+    "meeting_key": 1217,
+    "gmt_offset": "02:00:00",
+    "location": "Zandvoort",
+    "meeting_name": "Dutch Grand Prix",
+    "driver_full_name": "Charles LECLERC",
+    "driver_acronym": "LEC",
+    "team_name": "Ferrari",
+    "headshot_url": "https://www.formula1.com/content/dam/fom-website/drivers/C/CHALEC01_Charles_Leclerc/chalec01.png.transform/1col/image.png",
+    "source": "OpenF1 api.openf1.org/v1 (unofficial, not F1-affiliated)",
+    "track_outline": [
+      [
+        -1010,
+        -245
+      ],
+      [
+        -1000,
+        -508
+      ],
+      [
+        -984,
+        -83
+      ],
+      [
+        -946,
+        -686
+      ],
+      [
+        -880,
+        213
+      ],
+      [
+        -826,
+        -913
+      ],
+      [
+        -765,
+        489
+      ],
+      [
+        -724,
+        -1047
+      ],
+      [
+        -660,
+        761
+      ],
+      [
+        -536,
+        1082
+      ],
+      [
+        -502,
+        -1252
+      ],
+      [
+        -467,
+        1259
+      ],
+      [
+        -427,
+        1363
+      ],
+      [
+        -390,
+        -1327
+      ],
+      [
+        -358,
+        1543
+      ],
+      [
+        -288,
+        1725
+      ],
+      [
+        -229,
+        1877
+      ],
+      [
+        -159,
+        2061
+      ],
+      [
+        -140,
+        -1447
+      ],
+      [
+        -49,
+        2344
+      ],
+      [
+        -42,
+        -1482
+      ],
+      [
+        10,
+        2499
+      ],
+      [
+        123,
+        -1530
+      ],
+      [
+        376,
+        -1573
+      ],
+      [
+        494,
+        -1583
+      ],
+      [
+        744,
+        -1596
+      ],
+      [
+        749,
+        4109
+      ],
+      [
+        843,
+        -1601
+      ],
+      [
+        961,
+        -1605
+      ],
+      [
+        1056,
+        -1604
+      ],
+      [
+        1137,
+        -1595
+      ],
+      [
+        1233,
+        -1572
+      ],
+      [
+        1336,
+        -1525
+      ],
+      [
+        1417,
+        -1464
+      ],
+      [
+        1464,
+        -105
+      ],
+      [
+        1468,
+        -1412
+      ],
+      [
+        1492,
+        -266
+      ],
+      [
+        1514,
+        -392
+      ],
+      [
+        1520,
+        -1338
+      ],
+      [
+        1551,
+        -606
+      ],
+      [
+        1565,
+        -1241
+      ],
+      [
+        1569,
+        -709
+      ],
+      [
+        1591,
+        -847
+      ],
+      [
+        1598,
+        -1100
+      ],
+      [
+        1599,
+        -930
+      ],
+      [
+        1603,
+        -998
+      ],
+      [
+        2103,
+        1546
+      ],
+      [
+        2244,
+        1586
+      ],
+      [
+        2330,
+        1627
+      ],
+      [
+        2344,
+        1634
+      ],
+      [
+        2430,
+        1678
+      ],
+      [
+        2592,
+        1755
+      ],
+      [
+        2789,
+        1839
+      ],
+      [
+        2959,
+        1907
+      ],
+      [
+        3216,
+        1996
+      ],
+      [
+        3520,
+        2090
+      ],
+      [
+        3709,
+        2150
+      ],
+      [
+        3903,
+        2222
+      ],
+      [
+        4068,
+        2284
+      ],
+      [
+        4381,
+        2390
+      ],
+      [
+        4538,
+        2861
+      ],
+      [
+        4543,
+        2437
+      ],
+      [
+        4729,
+        2894
+      ],
+      [
+        4772,
+        2497
+      ],
+      [
+        4932,
+        2958
+      ],
+      [
+        4997,
+        2547
+      ],
+      [
+        5114,
+        3039
+      ],
+      [
+        5206,
+        2584
+      ],
+      [
+        5329,
+        3159
+      ],
+      [
+        5502,
+        3265
+      ],
+      [
+        5609,
+        2628
+      ],
+      [
+        5621,
+        3337
+      ],
+      [
+        5779,
+        2638
+      ],
+      [
+        5812,
+        3440
+      ],
+      [
+        5967,
+        2642
+      ],
+      [
+        6054,
+        3536
+      ],
+      [
+        6135,
+        2636
+      ],
+      [
+        6200,
+        2632
+      ],
+      [
+        6250,
+        3583
+      ],
+      [
+        6346,
+        2619
+      ],
+      [
+        6483,
+        3611
+      ],
+      [
+        6577,
+        2590
+      ],
+      [
+        6673,
+        2577
+      ],
+      [
+        6682,
+        3622
+      ],
+      [
+        6707,
+        2572
+      ],
+      [
+        6805,
+        2558
+      ],
+      [
+        6824,
+        3626
+      ],
+      [
+        6898,
+        2544
+      ],
+      [
+        7023,
+        2516
+      ],
+      [
+        7092,
+        2496
+      ],
+      [
+        7109,
+        3628
+      ],
+      [
+        7125,
+        2483
+      ],
+      [
+        7203,
+        2445
+      ],
+      [
+        7282,
+        2388
+      ],
+      [
+        7306,
+        1686
+      ],
+      [
+        7317,
+        3626
+      ],
+      [
+        7322,
+        2349
+      ],
+      [
+        7401,
+        2235
+      ],
+      [
+        7416,
+        1820
+      ],
+      [
+        7435,
+        2154
+      ],
+      [
+        7445,
+        1897
+      ],
+      [
+        7455,
+        1952
+      ],
+      [
+        7455,
+        2061
+      ],
+      [
+        7492,
+        210
+      ],
+      [
+        7511,
+        3619
+      ],
+      [
+        7586,
+        304
+      ],
+      [
+        7626,
+        3613
+      ],
+      [
+        7642,
+        382
+      ],
+      [
+        7706,
+        498
+      ],
+      [
+        7822,
+        753
+      ],
+      [
+        7888,
+        3582
+      ],
+      [
+        7930,
+        996
+      ],
+      [
+        8007,
+        1152
+      ],
+      [
+        8070,
+        1268
+      ],
+      [
+        8128,
+        3507
+      ],
+      [
+        8142,
+        1389
+      ],
+      [
+        8221,
+        1518
+      ],
+      [
+        8319,
+        1674
+      ],
+      [
+        8333,
+        3382
+      ],
+      [
+        8449,
+        1878
+      ],
+      [
+        8494,
+        3219
+      ],
+      [
+        8499,
+        1959
+      ],
+      [
+        8564,
+        2071
+      ],
+      [
+        8596,
+        3059
+      ],
+      [
+        8614,
+        3022
+      ],
+      [
+        8639,
+        2234
+      ],
+      [
+        8670,
+        2870
+      ],
+      [
+        8683,
+        2400
+      ],
+      [
+        8687,
+        2792
+      ],
+      [
+        8694,
+        2468
+      ],
+      [
+        8702,
+        2631
+      ]
+    ]
+  },
+  "clips": [
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_CHALEC01_16_20230827_131501",
+      "driver_id": "CHALEC01",
+      "driver_number": 16,
+      "message_timestamp_utc": "2023-08-27T12:15:34.290000+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "So slightly better than previous lap, slower everywhere, just turn 10, you are faster than him. But we are talking small, something small. And we have win phase 7 to 8, similar to FP2.",
+      "transcription_chars": 184,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_CHALEC01_16_20230827_141101",
+      "driver_id": "CHALEC01",
+      "driver_number": 16,
+      "message_timestamp_utc": "2023-08-27T13:11:40.402000+00:00",
+      "lap_number": 6,
+      "lap_assignment_confidence": "high",
+      "transcription": "And more rain expected in six laps, light intensity.",
+      "transcription_chars": 52,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": -4.4,
+        "category": "Other",
+        "flag": null,
+        "scope": null,
+        "sector": null,
+        "message": "FIA STEWARDS: 10 SECOND TIME PENALTY FOR CAR 40 (LAW) - IMPEDING"
+      },
+      "overtake_nearby": {
+        "seconds_after_radio": 20.9,
+        "direction": "lost",
+        "other_driver_number": 14,
+        "position": 5
+      },
+      "track_position": {
+        "x": 8614,
+        "y": 3022
+      },
+      "context": {
+        "lap_number": 6,
+        "date_start": "2023-08-27T13:11:08.903000+00:00",
+        "lap_duration": 85.657,
+        "sector_durations": [
+          28.737,
+          30.222,
+          26.698
+        ],
+        "i1_speed": null,
+        "i2_speed": 259,
+        "st_speed": 262,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "INTERMEDIATE",
+        "stint_number": 2,
+        "tyre_age": 12,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 2,
+        "track_temp": 24.6,
+        "air_temp": 16.2,
+        "rainfall": true,
+        "humidity": 67.0,
+        "position": 6,
+        "gap_ahead": 3.951,
+        "gap_to_leader": 17.558,
+        "under_pressure": false,
+        "samples": 318,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 44.5798,
+        "throttle_variance": 40.6525,
+        "brake_applications": 18,
+        "throttle_reversals": 49,
+        "throttle_mean": 54.934,
+        "speed_max": 302,
+        "speed_mean": 174.6384,
+        "lap_delta": 0.593,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_CHALEC01_16_20230827_144750",
+      "driver_id": "CHALEC01",
+      "driver_number": 16,
+      "message_timestamp_utc": "2023-08-27T13:48:18.832000+00:00",
+      "lap_number": 30,
+      "lap_assignment_confidence": "high",
+      "transcription": "Yeah, the exit of turn one is not an image. Whatever, I'm cycling so with the rear.",
+      "transcription_chars": 83,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -724,
+        "y": -1047
+      },
+      "context": {
+        "lap_number": 30,
+        "date_start": "2023-08-27T13:47:07.067000+00:00",
+        "lap_duration": 78.574,
+        "sector_durations": [
+          27.481,
+          27.92,
+          23.173
+        ],
+        "i1_speed": 289,
+        "i2_speed": 270,
+        "st_speed": 309,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "SOFT",
+        "stint_number": 3,
+        "tyre_age": 18,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 27.7,
+        "air_temp": 17.1,
+        "rainfall": false,
+        "humidity": 64.0,
+        "position": 15,
+        "gap_ahead": 2.638,
+        "gap_to_leader": 22.993,
+        "under_pressure": false,
+        "samples": 292,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 40.6526,
+        "throttle_variance": 38.2931,
+        "brake_applications": 11,
+        "throttle_reversals": 29,
+        "throttle_mean": 64.7534,
+        "speed_max": 313,
+        "speed_mean": 193.0616,
+        "lap_delta": 1.142,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_CHALEC01_16_20230827_144953",
+      "driver_id": "CHALEC01",
+      "driver_number": 16,
+      "message_timestamp_utc": "2023-08-27T13:50:34.251000+00:00",
+      "lap_number": 32,
+      "lap_assignment_confidence": "high",
+      "transcription": "And we are expecting drops to a light shower in around 10 minutes.",
+      "transcription_chars": 66,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 5609,
+        "y": 2628
+      },
+      "context": {
+        "lap_number": 32,
+        "date_start": "2023-08-27T13:49:43.174000+00:00",
+        "lap_duration": 77.432,
+        "sector_durations": [
+          26.583,
+          27.853,
+          22.996
+        ],
+        "i1_speed": null,
+        "i2_speed": 268,
+        "st_speed": 303,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "SOFT",
+        "stint_number": 3,
+        "tyre_age": 20,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 26.8,
+        "air_temp": 17.0,
+        "rainfall": false,
+        "humidity": 64.0,
+        "position": 15,
+        "gap_ahead": 1.328,
+        "gap_to_leader": 28.057,
+        "under_pressure": false,
+        "samples": 291,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 41.42,
+        "throttle_variance": 39.1334,
+        "brake_applications": 11,
+        "throttle_reversals": 23,
+        "throttle_mean": 63.9794,
+        "speed_max": 313,
+        "speed_mean": 195.9759,
+        "lap_delta": -0.129,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_CHALEC01_16_20230827_160325",
+      "driver_id": "CHALEC01",
+      "driver_number": 16,
+      "message_timestamp_utc": "2023-08-27T14:03:32.565000+00:00",
+      "lap_number": 42,
+      "lap_assignment_confidence": "high",
+      "transcription": "So the situation is getting worse, so we retire the car. We retire.",
+      "transcription_chars": 67,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": {
+        "seconds_after_radio": -42.5,
+        "direction": "lost",
+        "other_driver_number": 18,
+        "position": 18
+      },
+      "track_position": {
+        "x": 749,
+        "y": 4109
+      },
+      "context": {
+        "lap_number": 42,
+        "date_start": "2023-08-27T14:02:47.113000+00:00",
+        "lap_duration": null,
+        "sector_durations": [
+          null,
+          null,
+          null
+        ],
+        "i1_speed": null,
+        "i2_speed": null,
+        "st_speed": null,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": null,
+        "stint_number": null,
+        "tyre_age": null,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 24.9,
+        "air_temp": 16.9,
+        "rainfall": false,
+        "humidity": 69.0,
+        "position": 17,
+        "gap_ahead": 0.682,
+        "gap_to_leader": 55.424,
+        "under_pressure": true,
+        "samples": 1094,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 22.3184,
+        "throttle_variance": 26.2805,
+        "brake_applications": 2,
+        "throttle_reversals": 0,
+        "throttle_mean": 96.8702,
+        "speed_max": 53,
+        "speed_mean": 0.7331,
+        "lap_delta": null,
+        "excluded_reason": "no_lap_time"
+      }
+    }
+  ]
+}

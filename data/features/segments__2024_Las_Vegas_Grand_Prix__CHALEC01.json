@@ -1,0 +1,378 @@
+{
+  "race_id": "2024_Las_Vegas_Grand_Prix",
+  "driver_id": "CHALEC01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 1046.7,
+    "driver": 1961.2
+  },
+  "decision_boundary_hz": 1503.9,
+  "separation_ratio": 3.344,
+  "segments_pooled": 24,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2024_Las_Vegas_Grand_Prix_CHALEC01_16_20241124_000725",
+      "lap_number": 3,
+      "transcription": "Consider Moti S, priority our tyres, Moti S.",
+      "segments": [
+        {
+          "start": 0.939,
+          "end": 4.725,
+          "hnr": 2.212,
+          "centroid": 1998.6,
+          "channel": "driver",
+          "duration_s": 3.786
+        }
+      ],
+      "driver_speech_s": 3.786,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 3.786,
+        "voiced_s": 3.68,
+        "f0_mean": 147.976,
+        "f0_std": 15.7889,
+        "f0_range": 50.9125,
+        "voiced_fraction": 0.4181,
+        "rms_mean": 0.1429,
+        "intensity_mean": 75.3646,
+        "intensity_std": 4.3938,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 0.9819,
+        "shimmer": 8.3281,
+        "hnr": 2.2115,
+        "word_count": 8,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Las_Vegas_Grand_Prix_CHALEC01_16_20241124_001912",
+      "lap_number": 10,
+      "transcription": "Charles, if we stop, we finish behind everyone. Then we need to make it through. Yeah, but are we faster than the last guy? It's like the floats. I'm telling you, it's like having a puncture. Box, Charles, box. Flap update.",
+      "segments": [
+        {
+          "start": 1.308,
+          "end": 3.495,
+          "hnr": 7.842,
+          "centroid": 1119.6,
+          "channel": "engineer",
+          "duration_s": 2.187
+        },
+        {
+          "start": 4.841,
+          "end": 5.495,
+          "hnr": 5.505,
+          "centroid": 1113.7,
+          "channel": "engineer",
+          "duration_s": 0.654
+        },
+        {
+          "start": 6.921,
+          "end": 7.681,
+          "hnr": 9.342,
+          "centroid": 875.7,
+          "channel": "engineer",
+          "duration_s": 0.76
+        },
+        {
+          "start": 10.361,
+          "end": 11.121,
+          "hnr": 7.232,
+          "centroid": 1198.2,
+          "channel": "engineer",
+          "duration_s": 0.76
+        },
+        {
+          "start": 11.135,
+          "end": 11.961,
+          "hnr": 7.791,
+          "centroid": 1736.25,
+          "channel": "driver",
+          "duration_s": 0.826
+        },
+        {
+          "start": 12.041,
+          "end": 12.575,
+          "hnr": 6.308,
+          "centroid": 962.4,
+          "channel": "engineer",
+          "duration_s": 0.534
+        },
+        {
+          "start": 12.895,
+          "end": 14.575,
+          "hnr": 6.745,
+          "centroid": 2084.85,
+          "channel": "driver",
+          "duration_s": 1.68
+        },
+        {
+          "start": 15.281,
+          "end": 15.761,
+          "hnr": null,
+          "centroid": 2574.9,
+          "channel": "driver",
+          "duration_s": 0.48
+        }
+      ],
+      "driver_speech_s": 2.986,
+      "engineer_speech_s": 4.895,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.986,
+        "voiced_s": 2.773,
+        "f0_mean": 162.2321,
+        "f0_std": 23.377,
+        "f0_range": 102.7823,
+        "voiced_fraction": 0.3191,
+        "rms_mean": 0.0751,
+        "intensity_mean": 66.0915,
+        "intensity_std": 7.1656,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5437,
+        "shimmer": 9.4606,
+        "hnr": 6.0266,
+        "word_count": 16,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3545,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": {
+        "duration_s": 4.895,
+        "voiced_s": 4.733,
+        "f0_mean": 161.5522,
+        "f0_std": 27.7943,
+        "f0_range": 90.4931,
+        "voiced_fraction": 0.6856,
+        "rms_mean": 0.1029,
+        "intensity_mean": 70.7509,
+        "intensity_std": 6.782,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0057,
+        "shimmer": 11.1339,
+        "hnr": 7.7261,
+        "word_count": 25,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5655,
+        "word_count_estimated": true,
+        "segments_spliced": 5
+      }
+    },
+    {
+      "clip_id": "2024_Las_Vegas_Grand_Prix_CHALEC01_16_20241124_001957",
+      "lap_number": 10,
+      "transcription": "Tires is a priority, save in the corners that we discussed.",
+      "segments": [
+        {
+          "start": 1.268,
+          "end": 2.361,
+          "hnr": 9.569,
+          "centroid": 1450.1,
+          "channel": "engineer",
+          "duration_s": 1.093
+        },
+        {
+          "start": 2.721,
+          "end": 3.295,
+          "hnr": 7.214,
+          "centroid": 1896.2,
+          "channel": "driver",
+          "duration_s": 0.574
+        },
+        {
+          "start": 3.321,
+          "end": 4.321,
+          "hnr": 9.203,
+          "centroid": 1116.7,
+          "channel": "engineer",
+          "duration_s": 1.0
+        }
+      ],
+      "driver_speech_s": 0.574,
+      "engineer_speech_s": 2.093,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.093,
+        "voiced_s": 1.973,
+        "f0_mean": 160.8592,
+        "f0_std": 15.5898,
+        "f0_range": 43.5106,
+        "voiced_fraction": 0.6463,
+        "rms_mean": 0.0784,
+        "intensity_mean": 69.8546,
+        "intensity_std": 5.2194,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8768,
+        "shimmer": 9.1513,
+        "hnr": 9.3472,
+        "word_count": 9,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3144,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Las_Vegas_Grand_Prix_CHALEC01_16_20241124_005640",
+      "lap_number": 33,
+      "transcription": "So, do not push in the corners, do what you did before. It's a long race. Do not grain that front right eye.",
+      "segments": [
+        {
+          "start": 1.644,
+          "end": 2.177,
+          "hnr": 7.434,
+          "centroid": 1987.2,
+          "channel": "driver",
+          "duration_s": 0.533
+        },
+        {
+          "start": 2.657,
+          "end": 3.097,
+          "hnr": 4.645,
+          "centroid": 1475.1,
+          "channel": "engineer",
+          "duration_s": 0.44
+        },
+        {
+          "start": 3.124,
+          "end": 3.604,
+          "hnr": 10.305,
+          "centroid": 1553.3,
+          "channel": "driver",
+          "duration_s": 0.48
+        },
+        {
+          "start": 3.711,
+          "end": 4.724,
+          "hnr": 9.535,
+          "centroid": 935.55,
+          "channel": "engineer",
+          "duration_s": 1.013
+        },
+        {
+          "start": 5.457,
+          "end": 8.697,
+          "hnr": 5.89,
+          "centroid": 1959.7,
+          "channel": "driver",
+          "duration_s": 3.24
+        }
+      ],
+      "driver_speech_s": 4.253,
+      "engineer_speech_s": 1.453,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 4.253,
+        "voiced_s": 4.147,
+        "f0_mean": 161.2765,
+        "f0_std": 21.1515,
+        "f0_range": 80.0351,
+        "voiced_fraction": 0.4303,
+        "rms_mean": 0.0879,
+        "intensity_mean": 69.7451,
+        "intensity_std": 5.5449,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.2193,
+        "shimmer": 8.3358,
+        "hnr": 6.5656,
+        "word_count": 17,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.397,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": {
+        "duration_s": 1.453,
+        "voiced_s": 1.347,
+        "f0_mean": 163.9376,
+        "f0_std": 21.1493,
+        "f0_range": 68.3129,
+        "voiced_fraction": 0.708,
+        "rms_mean": 0.0984,
+        "intensity_mean": 71.199,
+        "intensity_std": 6.4478,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.4072,
+        "shimmer": 9.1603,
+        "hnr": 7.2808,
+        "word_count": 6,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.297,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Las_Vegas_Grand_Prix_CHALEC01_16_20241124_012228",
+      "lap_number": 48,
+      "transcription": "Yeah, so that is okay. Don't worry. I'll just bring the car home.",
+      "segments": [
+        {
+          "start": 3.192,
+          "end": 3.579,
+          "hnr": 7.86,
+          "centroid": 654.5,
+          "channel": "engineer",
+          "duration_s": 0.387
+        },
+        {
+          "start": 4.059,
+          "end": 4.525,
+          "hnr": 7.33,
+          "centroid": 577.1,
+          "channel": "engineer",
+          "duration_s": 0.466
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.853,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 0.853,
+        "voiced_s": 0.747,
+        "f0_mean": 151.6761,
+        "f0_std": 37.0641,
+        "f0_range": 108.2143,
+        "voiced_fraction": 0.6154,
+        "rms_mean": 0.1308,
+        "intensity_mean": 70.9749,
+        "intensity_std": 8.0499,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.5044,
+        "shimmer": 11.6435,
+        "hnr": 8.0259,
+        "word_count": 13,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3601,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    }
+  ]
+}

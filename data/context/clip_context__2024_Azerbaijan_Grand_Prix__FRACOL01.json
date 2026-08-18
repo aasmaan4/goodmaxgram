@@ -1,0 +1,883 @@
+{
+  "meta": {
+    "race_id": "2024_Azerbaijan_Grand_Prix",
+    "driver_id": "FRACOL01",
+    "driver_number": 43,
+    "session_key": 9598,
+    "meeting_key": 1245,
+    "gmt_offset": "04:00:00",
+    "location": "Baku",
+    "meeting_name": "Azerbaijan Grand Prix",
+    "driver_full_name": "Franco COLAPINTO",
+    "driver_acronym": "COL",
+    "team_name": "Williams",
+    "headshot_url": null,
+    "source": "OpenF1 api.openf1.org/v1 (unofficial, not F1-affiliated)",
+    "track_outline": [
+      [
+        -16871,
+        -7107
+      ],
+      [
+        -16820,
+        -6875
+      ],
+      [
+        -16784,
+        -6752
+      ],
+      [
+        -16680,
+        -6432
+      ],
+      [
+        -16631,
+        -6280
+      ],
+      [
+        -16567,
+        -6068
+      ],
+      [
+        -16478,
+        -5765
+      ],
+      [
+        -16453,
+        -5690
+      ],
+      [
+        -16370,
+        -5465
+      ],
+      [
+        -16238,
+        -5231
+      ],
+      [
+        -16103,
+        -5100
+      ],
+      [
+        -16042,
+        -5059
+      ],
+      [
+        -15841,
+        -4949
+      ],
+      [
+        -15605,
+        -4817
+      ],
+      [
+        -15452,
+        -4727
+      ],
+      [
+        -15288,
+        -4631
+      ],
+      [
+        -15125,
+        -4539
+      ],
+      [
+        -14962,
+        -4453
+      ],
+      [
+        -14764,
+        -4355
+      ],
+      [
+        -14620,
+        -4284
+      ],
+      [
+        -14502,
+        -4224
+      ],
+      [
+        -14333,
+        -4136
+      ],
+      [
+        -14167,
+        -4052
+      ],
+      [
+        -13994,
+        -3975
+      ],
+      [
+        -13878,
+        -3927
+      ],
+      [
+        -13776,
+        -3885
+      ],
+      [
+        -13660,
+        -3834
+      ],
+      [
+        -13560,
+        -3787
+      ],
+      [
+        -13455,
+        -3739
+      ],
+      [
+        -13284,
+        -3672
+      ],
+      [
+        -13220,
+        -3651
+      ],
+      [
+        -13142,
+        -3630
+      ],
+      [
+        -13068,
+        -3614
+      ],
+      [
+        -13005,
+        -3603
+      ],
+      [
+        -12951,
+        -3596
+      ],
+      [
+        -12843,
+        -3588
+      ],
+      [
+        -12789,
+        -3586
+      ],
+      [
+        -12730,
+        -3588
+      ],
+      [
+        -12662,
+        -3599
+      ],
+      [
+        -12585,
+        -3638
+      ],
+      [
+        -12550,
+        -3688
+      ],
+      [
+        -12540,
+        -3723
+      ],
+      [
+        -12533,
+        -3811
+      ],
+      [
+        -12527,
+        -3921
+      ],
+      [
+        -12512,
+        -3985
+      ],
+      [
+        -12491,
+        -4024
+      ],
+      [
+        -12476,
+        -4044
+      ],
+      [
+        -12428,
+        -4089
+      ],
+      [
+        -12388,
+        -4114
+      ],
+      [
+        -12354,
+        -4130
+      ],
+      [
+        -12293,
+        -4150
+      ],
+      [
+        -12254,
+        -4159
+      ],
+      [
+        -12180,
+        -4171
+      ],
+      [
+        -12129,
+        -4176
+      ],
+      [
+        -12034,
+        -4183
+      ],
+      [
+        -11981,
+        -4188
+      ],
+      [
+        -11919,
+        -4194
+      ],
+      [
+        -11801,
+        -4217
+      ],
+      [
+        -11727,
+        -4239
+      ],
+      [
+        -11671,
+        -4260
+      ],
+      [
+        -11618,
+        -4281
+      ],
+      [
+        -11554,
+        -4309
+      ],
+      [
+        -11505,
+        -4330
+      ],
+      [
+        -11439,
+        -4376
+      ],
+      [
+        -11389,
+        -4494
+      ],
+      [
+        -11379,
+        -4526
+      ],
+      [
+        -11361,
+        -4586
+      ],
+      [
+        -11327,
+        -4701
+      ],
+      [
+        -11308,
+        -4764
+      ],
+      [
+        -11285,
+        -4842
+      ],
+      [
+        -11261,
+        -4926
+      ],
+      [
+        -11216,
+        -5073
+      ],
+      [
+        -11187,
+        -5167
+      ],
+      [
+        -11165,
+        -5239
+      ],
+      [
+        -11135,
+        -5334
+      ],
+      [
+        -11094,
+        -5473
+      ],
+      [
+        -11063,
+        -5582
+      ],
+      [
+        -11023,
+        -5715
+      ],
+      [
+        -10995,
+        -5809
+      ],
+      [
+        -10991,
+        -5820
+      ],
+      [
+        -10962,
+        -5909
+      ],
+      [
+        -10939,
+        -5974
+      ],
+      [
+        -10910,
+        -6046
+      ],
+      [
+        -10886,
+        -6098
+      ],
+      [
+        -10866,
+        -6135
+      ],
+      [
+        -10838,
+        -6173
+      ],
+      [
+        -10807,
+        -6206
+      ],
+      [
+        -10758,
+        -6233
+      ],
+      [
+        -10714,
+        -6239
+      ],
+      [
+        -10692,
+        -6237
+      ],
+      [
+        -10618,
+        -6212
+      ],
+      [
+        -10577,
+        -6190
+      ],
+      [
+        -10509,
+        -6146
+      ],
+      [
+        -10452,
+        -6103
+      ],
+      [
+        -10406,
+        -6066
+      ],
+      [
+        -10324,
+        -6000
+      ],
+      [
+        -10259,
+        -5947
+      ],
+      [
+        -10147,
+        -5860
+      ],
+      [
+        -10077,
+        -5807
+      ],
+      [
+        -10005,
+        -5753
+      ],
+      [
+        -9917,
+        -5688
+      ],
+      [
+        -5585,
+        297
+      ],
+      [
+        -5580,
+        241
+      ],
+      [
+        -5569,
+        367
+      ],
+      [
+        -5564,
+        184
+      ],
+      [
+        -5539,
+        121
+      ],
+      [
+        -5508,
+        445
+      ],
+      [
+        -5492,
+        23
+      ],
+      [
+        -5466,
+        -27
+      ],
+      [
+        -5453,
+        -51
+      ],
+      [
+        -5403,
+        518
+      ],
+      [
+        -5395,
+        -175
+      ],
+      [
+        -5368,
+        -241
+      ],
+      [
+        -5354,
+        544
+      ],
+      [
+        -5327,
+        -361
+      ],
+      [
+        -5294,
+        -466
+      ],
+      [
+        -5267,
+        -549
+      ],
+      [
+        -5223,
+        605
+      ],
+      [
+        -5219,
+        -684
+      ],
+      [
+        -5172,
+        -797
+      ],
+      [
+        -5132,
+        646
+      ],
+      [
+        -4975,
+        717
+      ],
+      [
+        -4893,
+        753
+      ],
+      [
+        -4740,
+        821
+      ],
+      [
+        -4706,
+        836
+      ],
+      [
+        -4465,
+        944
+      ],
+      [
+        -4183,
+        1069
+      ],
+      [
+        -4105,
+        1103
+      ],
+      [
+        -3874,
+        1206
+      ],
+      [
+        -3628,
+        1316
+      ],
+      [
+        -3474,
+        1384
+      ],
+      [
+        -3243,
+        1486
+      ],
+      [
+        -3074,
+        1560
+      ],
+      [
+        -2889,
+        1640
+      ],
+      [
+        -2766,
+        1693
+      ],
+      [
+        -2582,
+        1772
+      ],
+      [
+        -2536,
+        1792
+      ],
+      [
+        -2383,
+        1857
+      ],
+      [
+        -2097,
+        1981
+      ],
+      [
+        -1813,
+        2103
+      ],
+      [
+        -1717,
+        2145
+      ],
+      [
+        -1439,
+        2265
+      ],
+      [
+        -1280,
+        2334
+      ],
+      [
+        -1109,
+        2408
+      ],
+      [
+        -1010,
+        2451
+      ],
+      [
+        -882,
+        2505
+      ],
+      [
+        -685,
+        2585
+      ],
+      [
+        -380,
+        2702
+      ]
+    ]
+  },
+  "clips": [
+    {
+      "clip_id": "2024_Azerbaijan_Grand_Prix_FRACOL01_43_20240915_125639",
+      "driver_id": "FRACOL01",
+      "driver_number": 43,
+      "message_timestamp_utc": "2024-09-15T10:57:30.736000+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "What a quick chat outside, but I'm just going to reiterate 51 laps, Baku can be very crazy. It's never the end, so whatever happened to you, if you lose position at the start, if you gain position, remember we need to stay focused and everything can happen. So we have a quick car, you're driving well. We talked a lot about what to do for the time management. If you apply everything, it's going to be payday today, okay? So just focus on everything you've learned and you're going to be doing great. Yeah, I hope you have it. Yeah.",
+      "transcription_chars": 533,
+      "is_compilation": true,
+      "race_control_nearby": {
+        "offset_s": -27.7,
+        "category": "Drs",
+        "flag": null,
+        "scope": null,
+        "sector": null,
+        "message": "DRS DISABLED"
+      },
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2024_Azerbaijan_Grand_Prix_FRACOL01_43_20240915_131607",
+      "driver_id": "FRACOL01",
+      "driver_number": 43,
+      "message_timestamp_utc": "2024-09-15T11:16:15.223000+00:00",
+      "lap_number": 7,
+      "lap_assignment_confidence": "high",
+      "transcription": "Let me know when you want me to put him under pressure. I have a 4.0.",
+      "transcription_chars": 69,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -11063,
+        "y": -5582
+      },
+      "context": {
+        "lap_number": 7,
+        "date_start": "2024-09-15T11:15:20.130000+00:00",
+        "lap_duration": 109.483,
+        "sector_durations": [
+          39.425,
+          44.59,
+          25.468
+        ],
+        "i1_speed": 196,
+        "i2_speed": 198,
+        "st_speed": 323,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 1,
+        "tyre_age": 6,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 44.9,
+        "air_temp": 26.5,
+        "rainfall": false,
+        "humidity": 39.0,
+        "position": 9,
+        "gap_ahead": 1.134,
+        "gap_to_leader": 14.317,
+        "under_pressure": false,
+        "samples": 415,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 43.0551,
+        "throttle_variance": 43.7081,
+        "brake_applications": 12,
+        "throttle_reversals": 29,
+        "throttle_mean": 59.5133,
+        "speed_max": 332,
+        "speed_mean": 195.4048,
+        "lap_delta": 0.0,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Azerbaijan_Grand_Prix_FRACOL01_43_20240915_141938",
+      "driver_id": "FRACOL01",
+      "driver_number": 43,
+      "message_timestamp_utc": "2024-09-15T12:19:48.152000+00:00",
+      "lap_number": 42,
+      "lap_assignment_confidence": "high",
+      "transcription": "Let's use all the energy we have in the middle here if it's a bit compromised later. Let's try to leave it behind.",
+      "transcription_chars": 114,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -4740,
+        "y": 821
+      },
+      "context": {
+        "lap_number": 42,
+        "date_start": "2024-09-15T12:19:24.314000+00:00",
+        "lap_duration": 107.833,
+        "sector_durations": [
+          38.68,
+          43.781,
+          25.372
+        ],
+        "i1_speed": null,
+        "i2_speed": 204,
+        "st_speed": 322,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 31,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 41.8,
+        "air_temp": 25.7,
+        "rainfall": false,
+        "humidity": 36.0,
+        "position": 11,
+        "gap_ahead": 5.091,
+        "gap_to_leader": 55.325,
+        "under_pressure": false,
+        "samples": 406,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 43.9225,
+        "throttle_variance": 43.7676,
+        "brake_applications": 12,
+        "throttle_reversals": 38,
+        "throttle_mean": 60.4754,
+        "speed_max": 329,
+        "speed_mean": 196.3719,
+        "lap_delta": 0.0,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Azerbaijan_Grand_Prix_FRACOL01_43_20240915_143236",
+      "driver_id": "FRACOL01",
+      "driver_number": 43,
+      "message_timestamp_utc": "2024-09-15T12:33:03.240000+00:00",
+      "lap_number": 49,
+      "lap_assignment_confidence": "high",
+      "transcription": "He's weak. We're gonna go for him. We're gonna go for him. Be patient if you need to.",
+      "transcription_chars": 85,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": 17.8,
+        "category": "Flag",
+        "flag": "DOUBLE YELLOW",
+        "scope": "Sector",
+        "sector": 4,
+        "message": "DOUBLE YELLOW IN TRACK SECTOR 4"
+      },
+      "overtake_nearby": {
+        "seconds_after_radio": -41.3,
+        "direction": "made",
+        "other_driver_number": 27,
+        "position": 10
+      },
+      "track_position": {
+        "x": -14333,
+        "y": -4136
+      },
+      "context": {
+        "lap_number": 49,
+        "date_start": "2024-09-15T12:31:56.849000+00:00",
+        "lap_duration": 108.223,
+        "sector_durations": [
+          38.968,
+          43.778,
+          25.477
+        ],
+        "i1_speed": 192,
+        "i2_speed": 214,
+        "st_speed": 320,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 38,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 5,
+        "track_temp": 41.3,
+        "air_temp": 26.5,
+        "rainfall": false,
+        "humidity": 35.0,
+        "position": 10,
+        "gap_ahead": 0.727,
+        "gap_to_leader": 55.759,
+        "under_pressure": true,
+        "samples": 404,
+        "drs_open_fraction": 0.0693,
+        "drs_eligible": true,
+        "brake_variance": 41.9363,
+        "throttle_variance": 43.7546,
+        "brake_applications": 12,
+        "throttle_reversals": 34,
+        "throttle_mean": 61.2104,
+        "speed_max": 326,
+        "speed_mean": 200.3441,
+        "lap_delta": 0.241,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Azerbaijan_Grand_Prix_FRACOL01_43_20240915_145248",
+      "driver_id": "FRACOL01",
+      "driver_number": 43,
+      "message_timestamp_utc": "2024-09-15T12:54:35.388000+00:00",
+      "lap_number": 51,
+      "lap_assignment_confidence": "high",
+      "transcription": "Oh my god, mate. Oh, this is an amazing result for us. Oh my god. Well done. Well done on keeping Hamilton behind as well for stuff. But, yeah, that was good. Congratulations. Hello, first weekend. Hello, last weekend, Monza, Azerbaijan. It was amazing. You've been everything to deserve your seat in Formula One, to be honest. Amazing past two race weekend. Stellar job throughout this weekend on the track you didn't know. Where the tires are not easy, where everybody got caught and a lot of guys crashed or made mistakes in this low grip, dirty condition, and you did amazing taking a recession, improving. I'm really happy with it. Thank you so much. Vamos, Franco. Vamos, well done. Just really, really proud of you. That's a weekend. You executed perfectly, really, from start to finish. You finished just behind Alex on a different strategy. You managed tires again that were in a difficult situation. And you're now a Williams Grand Prix driver with points to your nose. That will never change. No one can take that away from you. Well done. Thank you, James. Thank you so much, mate. I am so, so happy for these points, for giving to the team a little bit back of what you guys gave me and all the trust. So, yeah, I'm so, so happy. Let's see Bow in Singapore. Another nice challenge, but I'm sure we can do a good job there as well. Yeah, we definitely can. When you go into the factory, you're going to see a sign that we put up which has your name on it and points to it. Can't wait to see how we move forward together. Yeah, me too. I've seen the sign last week, and I was like, I think that was the biggest motivation to get points this weekend. I wanted my name there, not only Alex's one.",
+      "transcription_chars": 1705,
+      "is_compilation": true,
+      "race_control_nearby": {
+        "offset_s": -0.4,
+        "category": "Flag",
+        "flag": "CLEAR",
+        "scope": "Sector",
+        "sector": 20,
+        "message": "CLEAR IN TRACK SECTOR 20"
+      },
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": {
+        "lap_number": 51,
+        "date_start": "2024-09-15T12:36:05.747000+00:00",
+        "lap_duration": 153.011,
+        "sector_durations": [
+          66.115,
+          49.596,
+          37.3
+        ],
+        "i1_speed": 175,
+        "i2_speed": 185,
+        "st_speed": 206,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 40,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 37,
+        "track_temp": 40.8,
+        "air_temp": 26.5,
+        "rainfall": false,
+        "humidity": 37.0,
+        "position": 8,
+        "gap_ahead": 1.814,
+        "gap_to_leader": 89.864,
+        "under_pressure": false,
+        "samples": 953,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 39.5525,
+        "throttle_variance": 25.0268,
+        "brake_applications": 26,
+        "throttle_reversals": 114,
+        "throttle_mean": 21.4418,
+        "speed_max": 259,
+        "speed_mean": 124.1752,
+        "lap_delta": null,
+        "excluded_reason": "non_green"
+      }
+    }
+  ]
+}

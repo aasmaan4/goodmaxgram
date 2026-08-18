@@ -1,0 +1,491 @@
+{
+  "race_id": "2023_Belgian_Grand_Prix",
+  "driver_id": "GUAZHO01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 1270.0,
+    "driver": 2364.0
+  },
+  "decision_boundary_hz": 1817.0,
+  "separation_ratio": 2.919,
+  "segments_pooled": 28,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Belgian_Grand_Prix_GUAZHO01_24_20230730_131251",
+      "lap_number": null,
+      "transcription": "Drivers reporting strong wind gust.",
+      "segments": [
+        {
+          "start": 1.232,
+          "end": 1.859,
+          "hnr": 7.313,
+          "centroid": 1481.7,
+          "channel": "engineer",
+          "duration_s": 0.627
+        },
+        {
+          "start": 2.285,
+          "end": 2.659,
+          "hnr": 14.569,
+          "centroid": 2503.4,
+          "channel": "driver",
+          "duration_s": 0.374
+        }
+      ],
+      "driver_speech_s": 0.374,
+      "engineer_speech_s": 0.627,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Belgian_Grand_Prix_GUAZHO01_24_20230730_140817",
+      "lap_number": 3,
+      "transcription": "Warding Curble Spot!",
+      "segments": [
+        {
+          "start": 2.563,
+          "end": 2.936,
+          "hnr": 5.382,
+          "centroid": 2073.9,
+          "channel": "driver",
+          "duration_s": 0.373
+        }
+      ],
+      "driver_speech_s": 0.373,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Belgian_Grand_Prix_GUAZHO01_24_20230730_141203",
+      "lap_number": 5,
+      "transcription": "My first break, guys, come on really bad.",
+      "segments": [],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Belgian_Grand_Prix_GUAZHO01_24_20230730_141234",
+      "lap_number": 5,
+      "transcription": "Let's break out of the market. Have a look. The Bobite lets you break out of the market.",
+      "segments": [
+        {
+          "start": 0.628,
+          "end": 1.215,
+          "hnr": 5.624,
+          "centroid": 1176.9,
+          "channel": "engineer",
+          "duration_s": 0.587
+        },
+        {
+          "start": 1.988,
+          "end": 3.015,
+          "hnr": 6.582,
+          "centroid": 1102.25,
+          "channel": "engineer",
+          "duration_s": 1.027
+        },
+        {
+          "start": 3.468,
+          "end": 3.908,
+          "hnr": 6.486,
+          "centroid": 1201.5,
+          "channel": "engineer",
+          "duration_s": 0.44
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.054,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.054,
+        "voiced_s": 1.893,
+        "f0_mean": 170.1013,
+        "f0_std": 11.4258,
+        "f0_range": 34.6182,
+        "voiced_fraction": 0.677,
+        "rms_mean": 0.0962,
+        "intensity_mean": 68.7075,
+        "intensity_std": 7.5017,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3756,
+        "shimmer": 12.25,
+        "hnr": 6.2035,
+        "word_count": 18,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3738,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Belgian_Grand_Prix_GUAZHO01_24_20230730_141419",
+      "lap_number": 6,
+      "transcription": "Plastic vibration.",
+      "segments": [],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Belgian_Grand_Prix_GUAZHO01_24_20230730_142046",
+      "lap_number": 9,
+      "transcription": "Brakes are normal now, Joe. Full push now. Brakes are okay.",
+      "segments": [
+        {
+          "start": 1.468,
+          "end": 1.961,
+          "hnr": 7.522,
+          "centroid": 1826.7,
+          "channel": "driver",
+          "duration_s": 0.493
+        }
+      ],
+      "driver_speech_s": 0.493,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Belgian_Grand_Prix_GUAZHO01_24_20230730_143116",
+      "lap_number": 15,
+      "transcription": "My brakes guys are believable. I can't get close. I cannot put the pedal. It locks.",
+      "segments": [
+        {
+          "start": 7.527,
+          "end": 8.007,
+          "hnr": 4.915,
+          "centroid": 1440.4,
+          "channel": "engineer",
+          "duration_s": 0.48
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.48,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Belgian_Grand_Prix_GUAZHO01_24_20230730_150200",
+      "lap_number": 31,
+      "transcription": "Thank you.",
+      "segments": [
+        {
+          "start": 0.059,
+          "end": 0.939,
+          "hnr": null,
+          "centroid": null,
+          "channel": "unknown",
+          "duration_s": 0.88
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Belgian_Grand_Prix_GUAZHO01_24_20230730_151124",
+      "lap_number": 36,
+      "transcription": "Anything I can do with this brake there after this after that, the moment I get you two seconds, I'm lucky.",
+      "segments": [
+        {
+          "start": 1.92,
+          "end": 2.493,
+          "hnr": 8.275,
+          "centroid": 2597.1,
+          "channel": "driver",
+          "duration_s": 0.573
+        },
+        {
+          "start": 6.067,
+          "end": 6.48,
+          "hnr": 5.412,
+          "centroid": 1347.1,
+          "channel": "engineer",
+          "duration_s": 0.413
+        },
+        {
+          "start": 7.08,
+          "end": 7.533,
+          "hnr": 4.83,
+          "centroid": 1908.6,
+          "channel": "driver",
+          "duration_s": 0.453
+        },
+        {
+          "start": 7.6,
+          "end": 8.053,
+          "hnr": 4.522,
+          "centroid": 1713.5,
+          "channel": "engineer",
+          "duration_s": 0.453
+        }
+      ],
+      "driver_speech_s": 1.026,
+      "engineer_speech_s": 0.866,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.026,
+        "voiced_s": 0.92,
+        "f0_mean": 253.2698,
+        "f0_std": 39.1309,
+        "f0_range": 105.8141,
+        "voiced_fraction": 0.6582,
+        "rms_mean": 0.0996,
+        "intensity_mean": 71.1592,
+        "intensity_std": 5.854,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.3495,
+        "shimmer": 7.8638,
+        "hnr": 7.2843,
+        "word_count": 11,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.8172,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 0.866,
+        "voiced_s": 0.76,
+        "f0_mean": 213.0252,
+        "f0_std": 28.2702,
+        "f0_range": 72.0519,
+        "voiced_fraction": 0.6364,
+        "rms_mean": 0.0943,
+        "intensity_mean": 71.4988,
+        "intensity_std": 4.825,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9754,
+        "shimmer": 10.6542,
+        "hnr": 4.4127,
+        "word_count": 10,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5639,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Belgian_Grand_Prix_GUAZHO01_24_20230730_152046",
+      "lap_number": 41,
+      "transcription": "I can't press it when they get to the white mother.",
+      "segments": [
+        {
+          "start": 2.044,
+          "end": 2.444,
+          "hnr": 5.84,
+          "centroid": 973.2,
+          "channel": "engineer",
+          "duration_s": 0.4
+        },
+        {
+          "start": 3.684,
+          "end": 4.217,
+          "hnr": 7.76,
+          "centroid": 905.1,
+          "channel": "engineer",
+          "duration_s": 0.533
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.933,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 0.933,
+        "voiced_s": 0.813,
+        "f0_mean": 187.6286,
+        "f0_std": 37.6484,
+        "f0_range": 59.7473,
+        "voiced_fraction": 0.7746,
+        "rms_mean": 0.1632,
+        "intensity_mean": 76.0587,
+        "intensity_std": 5.826,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5959,
+        "shimmer": 12.1142,
+        "hnr": 6.9752,
+        "word_count": 11,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5706,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Belgian_Grand_Prix_GUAZHO01_24_20230730_153550",
+      "lap_number": 44,
+      "transcription": "Okay, Joe, tough race, good recovery at the end, good overtakes. Yeah, we can talk about after with the second stop. Copy. Test was really good, but the brakes was the biggest issue, man. Let's recap before, after the summer break, making sure it's all good. Copy, Joe.",
+      "segments": [
+        {
+          "start": 0.056,
+          "end": 1.163,
+          "hnr": 7.757,
+          "centroid": 1628.4,
+          "channel": "engineer",
+          "duration_s": 1.107
+        },
+        {
+          "start": 1.389,
+          "end": 1.896,
+          "hnr": 9.921,
+          "centroid": 2814.4,
+          "channel": "driver",
+          "duration_s": 0.507
+        },
+        {
+          "start": 2.323,
+          "end": 2.749,
+          "hnr": 11.555,
+          "centroid": 871.5,
+          "channel": "engineer",
+          "duration_s": 0.426
+        },
+        {
+          "start": 4.403,
+          "end": 5.483,
+          "hnr": 9.075,
+          "centroid": 1348.9,
+          "channel": "engineer",
+          "duration_s": 1.08
+        },
+        {
+          "start": 6.296,
+          "end": 6.736,
+          "hnr": 9.446,
+          "centroid": 1019.9,
+          "channel": "engineer",
+          "duration_s": 0.44
+        },
+        {
+          "start": 6.776,
+          "end": 7.149,
+          "hnr": 4.095,
+          "centroid": 2122.8,
+          "channel": "driver",
+          "duration_s": 0.373
+        },
+        {
+          "start": 7.189,
+          "end": 7.749,
+          "hnr": 6.527,
+          "centroid": 1352.0,
+          "channel": "engineer",
+          "duration_s": 0.56
+        },
+        {
+          "start": 9.589,
+          "end": 10.256,
+          "hnr": 5.103,
+          "centroid": 1634.1,
+          "channel": "engineer",
+          "duration_s": 0.667
+        },
+        {
+          "start": 11.923,
+          "end": 12.363,
+          "hnr": 2.338,
+          "centroid": 3449.2,
+          "channel": "driver",
+          "duration_s": 0.44
+        },
+        {
+          "start": 13.683,
+          "end": 14.216,
+          "hnr": 0.429,
+          "centroid": 1980.1,
+          "channel": "driver",
+          "duration_s": 0.533
+        },
+        {
+          "start": 15.003,
+          "end": 15.669,
+          "hnr": 11.29,
+          "centroid": 1385.2,
+          "channel": "engineer",
+          "duration_s": 0.666
+        },
+        {
+          "start": 18.736,
+          "end": 19.176,
+          "hnr": 5.398,
+          "centroid": 1097.9,
+          "channel": "engineer",
+          "duration_s": 0.44
+        }
+      ],
+      "driver_speech_s": 1.853,
+      "engineer_speech_s": 5.386,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.853,
+        "voiced_s": 1.747,
+        "f0_mean": 139.6758,
+        "f0_std": 19.2936,
+        "f0_range": 44.9735,
+        "voiced_fraction": 0.269,
+        "rms_mean": 0.043,
+        "intensity_mean": 64.9808,
+        "intensity_std": 4.0399,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 0.8369,
+        "shimmer": 10.9843,
+        "hnr": 1.4014,
+        "word_count": 12,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": 0.8555,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      },
+      "engineer_prosody": {
+        "duration_s": 5.386,
+        "voiced_s": 5.16,
+        "f0_mean": 140.5247,
+        "f0_std": 14.9333,
+        "f0_range": 52.574,
+        "voiced_fraction": 0.5433,
+        "rms_mean": 0.0845,
+        "intensity_mean": 67.9044,
+        "intensity_std": 6.5009,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 0.9194,
+        "shimmer": 9.6729,
+        "hnr": 8.3529,
+        "word_count": 36,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7183,
+        "word_count_estimated": true,
+        "segments_spliced": 8
+      }
+    }
+  ]
+}

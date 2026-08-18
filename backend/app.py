@@ -285,13 +285,24 @@ async def analyze(file: UploadFile = File(...)) -> dict:
             "sample_rate": sr,
         }
 
+        now = datetime.now().astimezone()
         fixture = {
             "identity": {
-                "clip_id": f"upload_{int(datetime.now().timestamp())}",
+                "clip_id": f"upload_{int(now.timestamp())}",
                 "driver_id": "UPLOAD",
-                "racing_number": 0,
+                # Matches the field name every other fixture uses (docs/schema.md) — the
+                # frontend reads `identity.driver_number` for the badge in SessionBar, and
+                # a mismatched key here rendered it blank rather than erroring, which made
+                # the bug easy to miss without diffing against a real fixture.
+                "driver_number": 0,
+                "driver_acronym": "UP",
+                "driver_full_name": "Live Upload",
+                # `sessionKeyOf` in the frontend builds its grouping key from `race_id` —
+                # without one, every upload grouped under the literal string "undefined".
+                "race_id": "live_upload",
                 "grand_prix": "Live Upload",
-                "session_date": datetime.now().isoformat(),
+                "session_date": now.isoformat(),
+                "message_timestamp_utc": now.isoformat(),
                 "duration_s": round(audio.size / sr, 3),
             },
             "transcript": {

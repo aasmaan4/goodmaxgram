@@ -1,0 +1,824 @@
+{
+  "race_id": "2024_Emilia_Romagna_Grand_Prix",
+  "driver_id": "MAXVER01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 888.3,
+    "driver": 1879.5
+  },
+  "decision_boundary_hz": 1383.9,
+  "separation_ratio": 3.348,
+  "segments_pooled": 63,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2024_Emilia_Romagna_Grand_Prix_MAXVER01_1_20240519_142528",
+      "lap_number": null,
+      "transcription": "And another start at the end of the pit lane. No need to rush, it's a bit of a queue. This lap, if you would use your preferred gears around the lap and we can reassess. It's actually okay. Okay, that's better. Understood.",
+      "segments": [
+        {
+          "start": 6.444,
+          "end": 6.831,
+          "hnr": 1.964,
+          "centroid": 1959.4,
+          "channel": "driver",
+          "duration_s": 0.387
+        },
+        {
+          "start": 7.791,
+          "end": 9.004,
+          "hnr": 6.989,
+          "centroid": 972.7,
+          "channel": "engineer",
+          "duration_s": 1.213
+        },
+        {
+          "start": 9.337,
+          "end": 9.751,
+          "hnr": 5.062,
+          "centroid": 2208.4,
+          "channel": "driver",
+          "duration_s": 0.414
+        },
+        {
+          "start": 11.031,
+          "end": 11.484,
+          "hnr": 7.162,
+          "centroid": 1888.8,
+          "channel": "driver",
+          "duration_s": 0.453
+        },
+        {
+          "start": 13.817,
+          "end": 15.177,
+          "hnr": 6.116,
+          "centroid": 778.2,
+          "channel": "engineer",
+          "duration_s": 1.36
+        },
+        {
+          "start": 16.897,
+          "end": 17.257,
+          "hnr": 2.043,
+          "centroid": 1756.7,
+          "channel": "driver",
+          "duration_s": 0.36
+        }
+      ],
+      "driver_speech_s": 1.614,
+      "engineer_speech_s": 2.573,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.614,
+        "voiced_s": 1.52,
+        "f0_mean": 109.2335,
+        "f0_std": 10.2215,
+        "f0_range": 30.4585,
+        "voiced_fraction": 0.4048,
+        "rms_mean": 0.0665,
+        "intensity_mean": 68.3067,
+        "intensity_std": 4.4912,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.4589,
+        "shimmer": 14.7408,
+        "hnr": 3.5823,
+        "word_count": 17,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.8507,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      },
+      "engineer_prosody": {
+        "duration_s": 2.573,
+        "voiced_s": 2.36,
+        "f0_mean": 130.8846,
+        "f0_std": 23.0646,
+        "f0_range": 60.446,
+        "voiced_fraction": 0.4901,
+        "rms_mean": 0.099,
+        "intensity_mean": 69.516,
+        "intensity_std": 7.0195,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8023,
+        "shimmer": 12.909,
+        "hnr": 5.7012,
+        "word_count": 26,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6516,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Emilia_Romagna_Grand_Prix_MAXVER01_1_20240519_145648",
+      "lap_number": null,
+      "transcription": "You are super loud. There's a lot of crackling. Really loud.",
+      "segments": [
+        {
+          "start": 1.227,
+          "end": 1.627,
+          "hnr": 7.547,
+          "centroid": 2531.8,
+          "channel": "driver",
+          "duration_s": 0.4
+        },
+        {
+          "start": 1.68,
+          "end": 2.56,
+          "hnr": 13.43,
+          "centroid": 1012.2,
+          "channel": "engineer",
+          "duration_s": 0.88
+        },
+        {
+          "start": 3.987,
+          "end": 4.56,
+          "hnr": 15.291,
+          "centroid": 482.4,
+          "channel": "engineer",
+          "duration_s": 0.573
+        }
+      ],
+      "driver_speech_s": 0.4,
+      "engineer_speech_s": 1.453,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.453,
+        "voiced_s": 1.333,
+        "f0_mean": 168.5267,
+        "f0_std": 19.423,
+        "f0_range": 67.7587,
+        "voiced_fraction": 0.9381,
+        "rms_mean": 0.1707,
+        "intensity_mean": 76.7176,
+        "intensity_std": 5.3957,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.3355,
+        "shimmer": 9.4796,
+        "hnr": 14.0436,
+        "word_count": 9,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4955,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Emilia_Romagna_Grand_Prix_MAXVER01_1_20240519_152654",
+      "lap_number": 18,
+      "transcription": "Yes, keep an eye on my left one guys, it won't be another 20 left. Understood, mate.",
+      "segments": [
+        {
+          "start": 2.84,
+          "end": 3.227,
+          "hnr": 10.816,
+          "centroid": 2447.0,
+          "channel": "driver",
+          "duration_s": 0.387
+        },
+        {
+          "start": 3.547,
+          "end": 4.053,
+          "hnr": 14.263,
+          "centroid": 518.4,
+          "channel": "engineer",
+          "duration_s": 0.506
+        },
+        {
+          "start": 5.04,
+          "end": 5.467,
+          "hnr": 11.459,
+          "centroid": 623.9,
+          "channel": "engineer",
+          "duration_s": 0.427
+        },
+        {
+          "start": 6.893,
+          "end": 7.307,
+          "hnr": 4.316,
+          "centroid": 1215.7,
+          "channel": "engineer",
+          "duration_s": 0.414
+        }
+      ],
+      "driver_speech_s": 0.387,
+      "engineer_speech_s": 1.347,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.347,
+        "voiced_s": 1.253,
+        "f0_mean": 188.5348,
+        "f0_std": 22.9042,
+        "f0_range": 43.564,
+        "voiced_fraction": 0.7692,
+        "rms_mean": 0.1306,
+        "intensity_mean": 74.0733,
+        "intensity_std": 5.877,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.5059,
+        "shimmer": 6.7556,
+        "hnr": 10.9542,
+        "word_count": 13,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6418,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2024_Emilia_Romagna_Grand_Prix_MAXVER01_1_20240519_155614",
+      "lap_number": 40,
+      "transcription": "There are three blue flags between yourself and Lando and Charles.",
+      "segments": [
+        {
+          "start": 4.627,
+          "end": 5.027,
+          "hnr": 2.867,
+          "centroid": 1943.4,
+          "channel": "driver",
+          "duration_s": 0.4
+        }
+      ],
+      "driver_speech_s": 0.4,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Emilia_Romagna_Grand_Prix_MAXVER01_1_20240519_160400",
+      "lap_number": 45,
+      "transcription": "And Leclerc is now on Lando's tail.",
+      "segments": [
+        {
+          "start": 3.149,
+          "end": 3.629,
+          "hnr": 3.188,
+          "centroid": 1358.6,
+          "channel": "engineer",
+          "duration_s": 0.48
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.48,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Emilia_Romagna_Grand_Prix_MAXVER01_1_20240519_161222",
+      "lap_number": 52,
+      "transcription": "The main losses to Lando, turn two, turn six. Yeah, my tires don't work, mate. Just information, Max, that's all. Yeah, same for me.",
+      "segments": [
+        {
+          "start": 3.539,
+          "end": 4.512,
+          "hnr": 3.996,
+          "centroid": 1525.8,
+          "channel": "driver",
+          "duration_s": 0.973
+        },
+        {
+          "start": 4.992,
+          "end": 5.365,
+          "hnr": 12.778,
+          "centroid": 1194.3,
+          "channel": "engineer",
+          "duration_s": 0.373
+        },
+        {
+          "start": 6.392,
+          "end": 8.592,
+          "hnr": 8.654,
+          "centroid": 1197.6,
+          "channel": "engineer",
+          "duration_s": 2.2
+        },
+        {
+          "start": 9.285,
+          "end": 9.659,
+          "hnr": 0.636,
+          "centroid": 1826.4,
+          "channel": "driver",
+          "duration_s": 0.374
+        },
+        {
+          "start": 9.685,
+          "end": 10.072,
+          "hnr": 0.901,
+          "centroid": 1157.4,
+          "channel": "engineer",
+          "duration_s": 0.387
+        },
+        {
+          "start": 10.285,
+          "end": 10.725,
+          "hnr": 0.413,
+          "centroid": 2266.3,
+          "channel": "driver",
+          "duration_s": 0.44
+        },
+        {
+          "start": 11.339,
+          "end": 12.472,
+          "hnr": 10.553,
+          "centroid": 1067.3,
+          "channel": "engineer",
+          "duration_s": 1.133
+        }
+      ],
+      "driver_speech_s": 1.787,
+      "engineer_speech_s": 4.093,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.787,
+        "voiced_s": 1.693,
+        "f0_mean": 117.7238,
+        "f0_std": 30.2617,
+        "f0_range": 107.7508,
+        "voiced_fraction": 0.3597,
+        "rms_mean": 0.0869,
+        "intensity_mean": 70.2745,
+        "intensity_std": 4.9083,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.8427,
+        "shimmer": 10.8178,
+        "hnr": 2.8474,
+        "word_count": 7,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7513,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": {
+        "duration_s": 4.093,
+        "voiced_s": 3.893,
+        "f0_mean": 186.9339,
+        "f0_std": 40.9275,
+        "f0_range": 147.8472,
+        "voiced_fraction": 0.5586,
+        "rms_mean": 0.085,
+        "intensity_mean": 68.6912,
+        "intensity_std": 6.7301,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2402,
+        "shimmer": 9.7199,
+        "hnr": 8.4823,
+        "word_count": 17,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4528,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2024_Emilia_Romagna_Grand_Prix_MAXVER01_1_20240519_161527",
+      "lap_number": 54,
+      "transcription": "So I guess the main thing to focus on now, Max, is as the gap is less than five seconds, we really can't support any track limits. So focus on that, mate.",
+      "segments": [
+        {
+          "start": 2.2,
+          "end": 2.68,
+          "hnr": 3.965,
+          "centroid": 1630.0,
+          "channel": "driver",
+          "duration_s": 0.48
+        },
+        {
+          "start": 3.027,
+          "end": 3.4,
+          "hnr": 2.71,
+          "centroid": 1418.3,
+          "channel": "driver",
+          "duration_s": 0.373
+        },
+        {
+          "start": 3.773,
+          "end": 5.773,
+          "hnr": 3.398,
+          "centroid": 1987.9,
+          "channel": "driver",
+          "duration_s": 2.0
+        },
+        {
+          "start": 8.4,
+          "end": 9.427,
+          "hnr": 1.247,
+          "centroid": 1490.8,
+          "channel": "driver",
+          "duration_s": 1.027
+        }
+      ],
+      "driver_speech_s": 3.88,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 3.88,
+        "voiced_s": 3.56,
+        "f0_mean": 102.9267,
+        "f0_std": 22.7312,
+        "f0_range": 35.3595,
+        "voiced_fraction": 0.2573,
+        "rms_mean": 0.0664,
+        "intensity_mean": 66.1874,
+        "intensity_std": 6.9047,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5778,
+        "shimmer": 12.4925,
+        "hnr": 2.7558,
+        "word_count": 32,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4631,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Emilia_Romagna_Grand_Prix_MAXVER01_1_20240519_161828",
+      "lap_number": 56,
+      "transcription": "Good evening, let me buy even more stupid.",
+      "segments": [
+        {
+          "start": 4.227,
+          "end": 6.027,
+          "hnr": 11.16,
+          "centroid": 783.7,
+          "channel": "engineer",
+          "duration_s": 1.8
+        },
+        {
+          "start": 6.04,
+          "end": 6.533,
+          "hnr": 10.042,
+          "centroid": 1729.6,
+          "channel": "driver",
+          "duration_s": 0.493
+        }
+      ],
+      "driver_speech_s": 0.493,
+      "engineer_speech_s": 1.8,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.8,
+        "voiced_s": 1.68,
+        "f0_mean": 261.4412,
+        "f0_std": 22.3381,
+        "f0_range": 74.2613,
+        "voiced_fraction": 0.844,
+        "rms_mean": 0.1217,
+        "intensity_mean": 73.3701,
+        "intensity_std": 5.6889,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.093,
+        "shimmer": 10.4642,
+        "hnr": 10.9004,
+        "word_count": 6,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Emilia_Romagna_Grand_Prix_MAXVER01_1_20240519_162556",
+      "lap_number": 62,
+      "transcription": "Battery at the moment is up to you. If we want to top up the battery, it'll be mode 7 max, but you will clip more in mode 7.",
+      "segments": [
+        {
+          "start": 2.207,
+          "end": 2.833,
+          "hnr": 8.777,
+          "centroid": 793.5,
+          "channel": "engineer",
+          "duration_s": 0.626
+        },
+        {
+          "start": 4.567,
+          "end": 4.953,
+          "hnr": 5.564,
+          "centroid": 671.7,
+          "channel": "engineer",
+          "duration_s": 0.386
+        },
+        {
+          "start": 6.7,
+          "end": 7.367,
+          "hnr": 5.812,
+          "centroid": 961.9,
+          "channel": "engineer",
+          "duration_s": 0.667
+        },
+        {
+          "start": 7.74,
+          "end": 8.233,
+          "hnr": 3.509,
+          "centroid": 1869.3,
+          "channel": "driver",
+          "duration_s": 0.493
+        }
+      ],
+      "driver_speech_s": 0.493,
+      "engineer_speech_s": 1.679,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.679,
+        "voiced_s": 1.573,
+        "f0_mean": 155.8,
+        "f0_std": 40.7125,
+        "f0_range": 107.0648,
+        "voiced_fraction": 0.6489,
+        "rms_mean": 0.0726,
+        "intensity_mean": 68.4503,
+        "intensity_std": 5.8769,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.8107,
+        "shimmer": 14.4019,
+        "hnr": 6.5505,
+        "word_count": 22,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6746,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2024_Emilia_Romagna_Grand_Prix_MAXVER01_1_20240519_163001",
+      "lap_number": 63,
+      "transcription": "Mate, I had to work for that. Anyway, we did a great race considering how we can start it, you know. But I had to work hard for that. Well, mate, that was a very, very, very strong drive. That's two wins for you in a day, I think.",
+      "segments": [
+        {
+          "start": 2.539,
+          "end": 3.525,
+          "hnr": 68.322,
+          "centroid": 465.9,
+          "channel": "engineer",
+          "duration_s": 0.986
+        },
+        {
+          "start": 8.352,
+          "end": 8.952,
+          "hnr": 13.816,
+          "centroid": 647.3,
+          "channel": "engineer",
+          "duration_s": 0.6
+        },
+        {
+          "start": 11.739,
+          "end": 12.245,
+          "hnr": 15.379,
+          "centroid": 555.7,
+          "channel": "engineer",
+          "duration_s": 0.506
+        },
+        {
+          "start": 13.339,
+          "end": 13.872,
+          "hnr": 12.842,
+          "centroid": 851.4,
+          "channel": "engineer",
+          "duration_s": 0.533
+        },
+        {
+          "start": 14.139,
+          "end": 14.539,
+          "hnr": 11.844,
+          "centroid": 1573.5,
+          "channel": "driver",
+          "duration_s": 0.4
+        },
+        {
+          "start": 19.379,
+          "end": 20.379,
+          "hnr": 9.514,
+          "centroid": 1233.95,
+          "channel": "engineer",
+          "duration_s": 1.0
+        },
+        {
+          "start": 21.445,
+          "end": 21.979,
+          "hnr": 10.754,
+          "centroid": 1813.2,
+          "channel": "driver",
+          "duration_s": 0.534
+        },
+        {
+          "start": 22.605,
+          "end": 23.912,
+          "hnr": 13.152,
+          "centroid": 1779.35,
+          "channel": "driver",
+          "duration_s": 1.307
+        }
+      ],
+      "driver_speech_s": 2.241,
+      "engineer_speech_s": 3.625,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.241,
+        "voiced_s": 2.08,
+        "f0_mean": 166.0865,
+        "f0_std": 17.2537,
+        "f0_range": 49.6286,
+        "voiced_fraction": 0.6989,
+        "rms_mean": 0.0907,
+        "intensity_mean": 69.8908,
+        "intensity_std": 6.308,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.2147,
+        "shimmer": 7.0072,
+        "hnr": 11.5648,
+        "word_count": 19,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7707,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": {
+        "duration_s": 3.625,
+        "voiced_s": 3.52,
+        "f0_mean": 190.9026,
+        "f0_std": 18.8083,
+        "f0_range": 59.9513,
+        "voiced_fraction": 0.9199,
+        "rms_mean": 0.1534,
+        "intensity_mean": 74.9955,
+        "intensity_std": 6.0154,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4726,
+        "shimmer": 7.1647,
+        "hnr": 27.7185,
+        "word_count": 30,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7968,
+        "word_count_estimated": true,
+        "segments_spliced": 5
+      }
+    },
+    {
+      "clip_id": "2024_Emilia_Romagna_Grand_Prix_MAXVER01_1_20240519_163314",
+      "lap_number": 63,
+      "transcription": "Yeah, that's the last few left. I had to go flat out. It was just really strange how their pace came to them in the last third of the race. Before that, you had them totally covered on the medium and everything. Yeah, the hard tire just had no grip for me. So, yeah, we'll analyze it. The medium was very strong, yeah. I guess the hard tire, so it just went out of the window for us.",
+      "segments": [
+        {
+          "start": 0.777,
+          "end": 2.524,
+          "hnr": 9.706,
+          "centroid": 729.433,
+          "channel": "engineer",
+          "duration_s": 1.747
+        },
+        {
+          "start": 3.604,
+          "end": 4.257,
+          "hnr": 10.374,
+          "centroid": 629.6,
+          "channel": "engineer",
+          "duration_s": 0.653
+        },
+        {
+          "start": 5.017,
+          "end": 6.057,
+          "hnr": 5.794,
+          "centroid": 1718.8,
+          "channel": "driver",
+          "duration_s": 1.04
+        },
+        {
+          "start": 6.524,
+          "end": 8.417,
+          "hnr": 9.741,
+          "centroid": 1179.233,
+          "channel": "engineer",
+          "duration_s": 1.893
+        },
+        {
+          "start": 8.964,
+          "end": 9.871,
+          "hnr": 6.762,
+          "centroid": 875.6,
+          "channel": "engineer",
+          "duration_s": 0.907
+        },
+        {
+          "start": 10.937,
+          "end": 11.417,
+          "hnr": 12.122,
+          "centroid": 686.3,
+          "channel": "engineer",
+          "duration_s": 0.48
+        },
+        {
+          "start": 12.804,
+          "end": 13.177,
+          "hnr": 10.94,
+          "centroid": 604.7,
+          "channel": "engineer",
+          "duration_s": 0.373
+        },
+        {
+          "start": 14.191,
+          "end": 16.844,
+          "hnr": 11.061,
+          "centroid": 733.4,
+          "channel": "engineer",
+          "duration_s": 2.653
+        },
+        {
+          "start": 17.484,
+          "end": 17.977,
+          "hnr": 8.562,
+          "centroid": 817.3,
+          "channel": "engineer",
+          "duration_s": 0.493
+        },
+        {
+          "start": 18.284,
+          "end": 18.737,
+          "hnr": 9.633,
+          "centroid": 1105.8,
+          "channel": "engineer",
+          "duration_s": 0.453
+        }
+      ],
+      "driver_speech_s": 1.04,
+      "engineer_speech_s": 9.652,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.04,
+        "voiced_s": 0.947,
+        "f0_mean": 141.9453,
+        "f0_std": 14.1242,
+        "f0_range": 44.9657,
+        "voiced_fraction": 0.6375,
+        "rms_mean": 0.1067,
+        "intensity_mean": 72.6319,
+        "intensity_std": 4.6056,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.4293,
+        "shimmer": 9.6701,
+        "hnr": 5.8399,
+        "word_count": 8,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 9.652,
+        "voiced_s": 9.293,
+        "f0_mean": 155.7147,
+        "f0_std": 34.9602,
+        "f0_range": 108.2364,
+        "voiced_fraction": 0.7659,
+        "rms_mean": 0.0952,
+        "intensity_mean": 69.8313,
+        "intensity_std": 6.3139,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3166,
+        "shimmer": 10.9577,
+        "hnr": 10.0219,
+        "word_count": 70,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4626,
+        "word_count_estimated": true,
+        "segments_spliced": 9
+      }
+    }
+  ]
+}

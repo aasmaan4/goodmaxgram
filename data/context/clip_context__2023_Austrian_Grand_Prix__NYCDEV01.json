@@ -1,0 +1,498 @@
+{
+  "meta": {
+    "race_id": "2023_Austrian_Grand_Prix",
+    "driver_id": "NYCDEV01",
+    "driver_number": 21,
+    "session_key": 9118,
+    "meeting_key": 1213,
+    "gmt_offset": "02:00:00",
+    "location": "Spielberg",
+    "meeting_name": "Austrian Grand Prix",
+    "driver_full_name": "Nyck DE VRIES",
+    "driver_acronym": "DEV",
+    "team_name": "AlphaTauri",
+    "headshot_url": "https://www.formula1.com/content/dam/fom-website/drivers/N/NYCDEV01_Nyck_De%20Vries/nycdev01.png.transform/1col/image.png",
+    "source": "OpenF1 api.openf1.org/v1 (unofficial, not F1-affiliated)",
+    "track_outline": [
+      [
+        -4785,
+        2774
+      ],
+      [
+        -4773,
+        2643
+      ],
+      [
+        -4769,
+        3006
+      ],
+      [
+        -4759,
+        2561
+      ],
+      [
+        -4754,
+        3079
+      ],
+      [
+        -4739,
+        2478
+      ],
+      [
+        -4690,
+        2323
+      ],
+      [
+        -4676,
+        3263
+      ],
+      [
+        -4619,
+        2168
+      ],
+      [
+        -4570,
+        3397
+      ],
+      [
+        -4522,
+        2000
+      ],
+      [
+        -4513,
+        3450
+      ],
+      [
+        -4456,
+        1893
+      ],
+      [
+        -4397,
+        3527
+      ],
+      [
+        -4396,
+        1796
+      ],
+      [
+        -4356,
+        1731
+      ],
+      [
+        -4314,
+        3566
+      ],
+      [
+        -4288,
+        1621
+      ],
+      [
+        -4254,
+        3588
+      ],
+      [
+        -4225,
+        1522
+      ],
+      [
+        -4092,
+        3627
+      ],
+      [
+        -4053,
+        1276
+      ],
+      [
+        -3932,
+        1136
+      ],
+      [
+        -3914,
+        3644
+      ],
+      [
+        -3864,
+        1070
+      ],
+      [
+        -3735,
+        3641
+      ],
+      [
+        -3709,
+        954
+      ],
+      [
+        -3599,
+        3628
+      ],
+      [
+        -3489,
+        860
+      ],
+      [
+        -3404,
+        3601
+      ],
+      [
+        -3386,
+        846
+      ],
+      [
+        -3237,
+        857
+      ],
+      [
+        -3103,
+        891
+      ],
+      [
+        -2937,
+        965
+      ],
+      [
+        -2817,
+        1042
+      ],
+      [
+        -2685,
+        1149
+      ],
+      [
+        -2607,
+        1219
+      ],
+      [
+        -2440,
+        1370
+      ],
+      [
+        -2266,
+        1529
+      ],
+      [
+        -2188,
+        1598
+      ],
+      [
+        -2149,
+        1632
+      ],
+      [
+        -1927,
+        1799
+      ],
+      [
+        -1639,
+        1944
+      ],
+      [
+        -1490,
+        1987
+      ],
+      [
+        1526,
+        -928
+      ]
+    ]
+  },
+  "clips": [
+    {
+      "clip_id": "2023_Austrian_Grand_Prix_NYCDEV01_21_20230702_150904",
+      "driver_id": "NYCDEV01",
+      "driver_number": 21,
+      "message_timestamp_utc": "2023-07-02T14:09:35.139000+00:00",
+      "lap_number": 54,
+      "lap_assignment_confidence": "high",
+      "transcription": "And consider a bit of lift off turn three, turn four to help clear tires.",
+      "transcription_chars": 73,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": 4.9,
+        "category": "Flag",
+        "flag": "BLUE",
+        "scope": "Driver",
+        "sector": null,
+        "message": "WAVED BLUE FLAG FOR CAR 22 (TSU) TIMED AT 16:09:40"
+      },
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -4225,
+        "y": 1522
+      },
+      "context": {
+        "lap_number": 54,
+        "date_start": "2023-07-02T14:08:46.702000+00:00",
+        "lap_duration": 70.336,
+        "sector_durations": [
+          17.626,
+          31.382,
+          21.328
+        ],
+        "i1_speed": null,
+        "i2_speed": 230,
+        "st_speed": 297,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 4,
+        "tyre_age": 16,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 1,
+        "track_temp": 31.1,
+        "air_temp": 22.6,
+        "rainfall": false,
+        "humidity": 55.0,
+        "position": 15,
+        "gap_ahead": 2.479,
+        "gap_to_leader": null,
+        "under_pressure": false,
+        "samples": 278,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 38.4068,
+        "throttle_variance": 42.136,
+        "brake_applications": 7,
+        "throttle_reversals": 13,
+        "throttle_mean": 70.1511,
+        "speed_max": 301,
+        "speed_mean": 220.0504,
+        "lap_delta": -0.201,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Austrian_Grand_Prix_NYCDEV01_21_20230702_153637",
+      "driver_id": "NYCDEV01",
+      "driver_number": 21,
+      "message_timestamp_utc": "2023-07-02T14:33:14.598000+00:00",
+      "lap_number": 70,
+      "lap_assignment_confidence": "high",
+      "transcription": "Okay, Nick, that's P15, and we look forward to the next one to get a bit more pace.",
+      "transcription_chars": 83,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 1526,
+        "y": -928
+      },
+      "context": {
+        "lap_number": 70,
+        "date_start": "2023-07-02T14:27:41.213000+00:00",
+        "lap_duration": 70.697,
+        "sector_durations": [
+          17.679,
+          31.726,
+          21.292
+        ],
+        "i1_speed": 295,
+        "i2_speed": 231,
+        "st_speed": 298,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 4,
+        "tyre_age": 32,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 3,
+        "track_temp": 31.5,
+        "air_temp": 22.7,
+        "rainfall": false,
+        "humidity": 52.0,
+        "position": 15,
+        "gap_ahead": 5.126,
+        "gap_to_leader": null,
+        "under_pressure": false,
+        "samples": 1117,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 50.0948,
+        "throttle_variance": 45.2747,
+        "brake_applications": 14,
+        "throttle_reversals": 57,
+        "throttle_mean": 53.8765,
+        "speed_max": 301,
+        "speed_mean": 101.9311,
+        "lap_delta": 0.175,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Austrian_Grand_Prix_NYCDEV01_21_20230702_153646",
+      "driver_id": "NYCDEV01",
+      "driver_number": 21,
+      "message_timestamp_utc": "2023-07-02T14:33:14.598000+00:00",
+      "lap_number": 70,
+      "lap_assignment_confidence": "high",
+      "transcription": "Yeah, I can be that.",
+      "transcription_chars": 20,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 1526,
+        "y": -928
+      },
+      "context": {
+        "lap_number": 70,
+        "date_start": "2023-07-02T14:27:41.213000+00:00",
+        "lap_duration": 70.697,
+        "sector_durations": [
+          17.679,
+          31.726,
+          21.292
+        ],
+        "i1_speed": 295,
+        "i2_speed": 231,
+        "st_speed": 298,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 4,
+        "tyre_age": 32,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 3,
+        "track_temp": 31.5,
+        "air_temp": 22.7,
+        "rainfall": false,
+        "humidity": 52.0,
+        "position": 15,
+        "gap_ahead": 5.126,
+        "gap_to_leader": null,
+        "under_pressure": false,
+        "samples": 1117,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 50.0948,
+        "throttle_variance": 45.2747,
+        "brake_applications": 14,
+        "throttle_reversals": 57,
+        "throttle_mean": 53.8765,
+        "speed_max": 301,
+        "speed_mean": 101.9311,
+        "lap_delta": 0.175,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Austrian_Grand_Prix_NYCDEV01_21_20230702_153649",
+      "driver_id": "NYCDEV01",
+      "driver_number": 21,
+      "message_timestamp_utc": "2023-07-02T14:33:14.598000+00:00",
+      "lap_number": 70,
+      "lap_assignment_confidence": "high",
+      "transcription": "Yeah, come here.",
+      "transcription_chars": 16,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 1526,
+        "y": -928
+      },
+      "context": {
+        "lap_number": 70,
+        "date_start": "2023-07-02T14:27:41.213000+00:00",
+        "lap_duration": 70.697,
+        "sector_durations": [
+          17.679,
+          31.726,
+          21.292
+        ],
+        "i1_speed": 295,
+        "i2_speed": 231,
+        "st_speed": 298,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 4,
+        "tyre_age": 32,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 3,
+        "track_temp": 31.5,
+        "air_temp": 22.7,
+        "rainfall": false,
+        "humidity": 52.0,
+        "position": 15,
+        "gap_ahead": 5.126,
+        "gap_to_leader": null,
+        "under_pressure": false,
+        "samples": 1117,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 50.0948,
+        "throttle_variance": 45.2747,
+        "brake_applications": 14,
+        "throttle_reversals": 57,
+        "throttle_mean": 53.8765,
+        "speed_max": 301,
+        "speed_mean": 101.9311,
+        "lap_delta": 0.175,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Austrian_Grand_Prix_NYCDEV01_21_20230702_153652",
+      "driver_id": "NYCDEV01",
+      "driver_number": 21,
+      "message_timestamp_utc": "2023-07-02T14:33:14.598000+00:00",
+      "lap_number": 70,
+      "lap_assignment_confidence": "high",
+      "transcription": "I think in terms of balance, we were not bad. Probably we needed a little bit more low speed stability.",
+      "transcription_chars": 103,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 1526,
+        "y": -928
+      },
+      "context": {
+        "lap_number": 70,
+        "date_start": "2023-07-02T14:27:41.213000+00:00",
+        "lap_duration": 70.697,
+        "sector_durations": [
+          17.679,
+          31.726,
+          21.292
+        ],
+        "i1_speed": 295,
+        "i2_speed": 231,
+        "st_speed": 298,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 4,
+        "tyre_age": 32,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 3,
+        "track_temp": 31.5,
+        "air_temp": 22.7,
+        "rainfall": false,
+        "humidity": 52.0,
+        "position": 15,
+        "gap_ahead": 5.126,
+        "gap_to_leader": null,
+        "under_pressure": false,
+        "samples": 1117,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 50.0948,
+        "throttle_variance": 45.2747,
+        "brake_applications": 14,
+        "throttle_reversals": 57,
+        "throttle_mean": 53.8765,
+        "speed_max": 301,
+        "speed_mean": 101.9311,
+        "lap_delta": 0.175,
+        "excluded_reason": null
+      }
+    }
+  ]
+}

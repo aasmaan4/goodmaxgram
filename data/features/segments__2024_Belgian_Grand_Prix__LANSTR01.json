@@ -1,0 +1,371 @@
+{
+  "race_id": "2024_Belgian_Grand_Prix",
+  "driver_id": "LANSTR01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 809.0,
+    "driver": 2629.9
+  },
+  "decision_boundary_hz": 1719.5,
+  "separation_ratio": 5.856,
+  "segments_pooled": 13,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2024_Belgian_Grand_Prix_LANSTR01_18_20240728_151403",
+      "lap_number": 6,
+      "transcription": "Yeah, the tires are overheating a bit, but my problem is the straight line speed. So much drag. It's insane.",
+      "segments": [
+        {
+          "start": 1.429,
+          "end": 13.443,
+          "hnr": -2.067,
+          "centroid": 2906.3,
+          "channel": "driver",
+          "duration_s": 12.014
+        }
+      ],
+      "driver_speech_s": 12.014,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 12.014,
+        "voiced_s": 11.92,
+        "f0_mean": 206.0409,
+        "f0_std": 58.0294,
+        "f0_range": 209.2405,
+        "voiced_fraction": 0.1701,
+        "rms_mean": 0.0858,
+        "intensity_mean": 71.3084,
+        "intensity_std": 3.5515,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 0.9015,
+        "shimmer": 10.3944,
+        "hnr": -2.263,
+        "word_count": 20,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Belgian_Grand_Prix_LANSTR01_18_20240728_151417",
+      "lap_number": 6,
+      "transcription": "Thank you.",
+      "segments": [
+        {
+          "start": 0.056,
+          "end": 1.109,
+          "hnr": null,
+          "centroid": null,
+          "channel": "unknown",
+          "duration_s": 1.053
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Belgian_Grand_Prix_LANSTR01_18_20240728_152926",
+      "lap_number": 14,
+      "transcription": "Straight line speed is a joke.",
+      "segments": [
+        {
+          "start": 0.895,
+          "end": 3.695,
+          "hnr": 25.046,
+          "centroid": 2223.0,
+          "channel": "driver",
+          "duration_s": 2.8
+        }
+      ],
+      "driver_speech_s": 2.8,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.8,
+        "voiced_s": 2.707,
+        "f0_mean": 191.6245,
+        "f0_std": 12.4259,
+        "f0_range": 34.5482,
+        "voiced_fraction": 0.4208,
+        "rms_mean": 0.1251,
+        "intensity_mean": 73.4586,
+        "intensity_std": 5.8815,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 0.6286,
+        "shimmer": 4.0637,
+        "hnr": 25.1838,
+        "word_count": 6,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Belgian_Grand_Prix_LANSTR01_18_20240728_153021",
+      "lap_number": 15,
+      "transcription": "Straight line speed is a joke.",
+      "segments": [
+        {
+          "start": 2.937,
+          "end": 5.604,
+          "hnr": 22.366,
+          "centroid": 2125.5,
+          "channel": "driver",
+          "duration_s": 2.667
+        }
+      ],
+      "driver_speech_s": 2.667,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.667,
+        "voiced_s": 2.573,
+        "f0_mean": 185.611,
+        "f0_std": 24.214,
+        "f0_range": 36.3061,
+        "voiced_fraction": 0.4286,
+        "rms_mean": 0.1293,
+        "intensity_mean": 74.3621,
+        "intensity_std": 4.8735,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 0.8903,
+        "shimmer": 4.2995,
+        "hnr": 22.5438,
+        "word_count": 6,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Belgian_Grand_Prix_LANSTR01_18_20240728_154051",
+      "lap_number": 20,
+      "transcription": "Are you amused by the Shrevite speed?",
+      "segments": [
+        {
+          "start": 0.148,
+          "end": 2.415,
+          "hnr": 1.643,
+          "centroid": 3131.4,
+          "channel": "driver",
+          "duration_s": 2.267
+        }
+      ],
+      "driver_speech_s": 2.267,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.267,
+        "voiced_s": 2.173,
+        "f0_mean": 195.7837,
+        "f0_std": 43.5188,
+        "f0_range": 182.968,
+        "voiced_fraction": 0.236,
+        "rms_mean": 0.0585,
+        "intensity_mean": 66.8998,
+        "intensity_std": 5.0256,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.0019,
+        "shimmer": 10.0902,
+        "hnr": 1.6136,
+        "word_count": 7,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Belgian_Grand_Prix_LANSTR01_18_20240728_160513",
+      "lap_number": 34,
+      "transcription": "So Ricciardo and Occom will start fighting. So let's just keep it clean for now.",
+      "segments": [
+        {
+          "start": 1.229,
+          "end": 2.469,
+          "hnr": 5.617,
+          "centroid": 757.45,
+          "channel": "engineer",
+          "duration_s": 1.24
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.24,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.24,
+        "voiced_s": 1.107,
+        "f0_mean": 110.5519,
+        "f0_std": 26.1862,
+        "f0_range": 81.0045,
+        "voiced_fraction": 0.4271,
+        "rms_mean": 0.116,
+        "intensity_mean": 71.7285,
+        "intensity_std": 6.9213,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.5719,
+        "shimmer": 10.3639,
+        "hnr": 5.7276,
+        "word_count": 15,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Belgian_Grand_Prix_LANSTR01_18_20240728_160906",
+      "lap_number": 36,
+      "transcription": "Remember, it's a late energy press only. Late energy press. Forget it. Could have a much different straight line speed. Keep these guys behind. Copy that, Lance. Everything you can do is good, it's good for the team as well.",
+      "segments": [
+        {
+          "start": 1.348,
+          "end": 2.668,
+          "hnr": 3.688,
+          "centroid": 1368.0,
+          "channel": "engineer",
+          "duration_s": 1.32
+        },
+        {
+          "start": 4.388,
+          "end": 14.068,
+          "hnr": -2.225,
+          "centroid": 2763.2,
+          "channel": "driver",
+          "duration_s": 9.68
+        },
+        {
+          "start": 17.161,
+          "end": 17.548,
+          "hnr": 9.083,
+          "centroid": 610.5,
+          "channel": "engineer",
+          "duration_s": 0.387
+        }
+      ],
+      "driver_speech_s": 9.68,
+      "engineer_speech_s": 1.707,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 9.68,
+        "voiced_s": 9.573,
+        "f0_mean": 173.4398,
+        "f0_std": 40.4751,
+        "f0_range": 127.0807,
+        "voiced_fraction": 0.144,
+        "rms_mean": 0.0907,
+        "intensity_mean": 71.2888,
+        "intensity_std": 4.43,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.2019,
+        "shimmer": 10.6868,
+        "hnr": -2.2231,
+        "word_count": 34,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 1.707,
+        "voiced_s": 1.613,
+        "f0_mean": 132.5296,
+        "f0_std": 17.6693,
+        "f0_range": 50.5968,
+        "voiced_fraction": 0.6917,
+        "rms_mean": 0.0914,
+        "intensity_mean": 70.5631,
+        "intensity_std": 4.6928,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.7058,
+        "shimmer": 14.974,
+        "hnr": 4.4981,
+        "word_count": 6,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.8946,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Belgian_Grand_Prix_LANSTR01_18_20240728_163025",
+      "lap_number": 44,
+      "transcription": "And Lance, that was P12 in the end. I'm afraid P12. Good DEG, good management.",
+      "segments": [
+        {
+          "start": 1.16,
+          "end": 2.173,
+          "hnr": 3.873,
+          "centroid": 759.0,
+          "channel": "engineer",
+          "duration_s": 1.013
+        },
+        {
+          "start": 2.507,
+          "end": 4.627,
+          "hnr": 4.328,
+          "centroid": 739.933,
+          "channel": "engineer",
+          "duration_s": 2.12
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.133,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.133,
+        "voiced_s": 2.92,
+        "f0_mean": 115.6602,
+        "f0_std": 53.5284,
+        "f0_range": 199.7662,
+        "voiced_fraction": 0.3968,
+        "rms_mean": 0.0644,
+        "intensity_mean": 67.2178,
+        "intensity_std": 6.1274,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3234,
+        "shimmer": 16.3911,
+        "hnr": 3.8666,
+        "word_count": 15,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.0963,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    }
+  ]
+}

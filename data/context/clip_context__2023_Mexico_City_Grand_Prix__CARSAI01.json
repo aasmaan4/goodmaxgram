@@ -1,0 +1,1551 @@
+{
+  "meta": {
+    "race_id": "2023_Mexico_City_Grand_Prix",
+    "driver_id": "CARSAI01",
+    "driver_number": 55,
+    "session_key": 9181,
+    "meeting_key": 1223,
+    "gmt_offset": "-06:00:00",
+    "location": "Mexico City",
+    "meeting_name": "Mexico City Grand Prix",
+    "driver_full_name": "Carlos SAINZ",
+    "driver_acronym": "SAI",
+    "team_name": "Ferrari",
+    "headshot_url": "https://www.formula1.com/content/dam/fom-website/drivers/C/CARSAI01_Carlos_Sainz/carsai01.png.transform/1col/image.png",
+    "source": "OpenF1 api.openf1.org/v1 (unofficial, not F1-affiliated)",
+    "track_outline": [
+      [
+        -2433,
+        283
+      ],
+      [
+        -2431,
+        341
+      ],
+      [
+        -2428,
+        221
+      ],
+      [
+        -2426,
+        384
+      ],
+      [
+        -2416,
+        438
+      ],
+      [
+        -2410,
+        146
+      ],
+      [
+        -2386,
+        544
+      ],
+      [
+        -2384,
+        84
+      ],
+      [
+        -2373,
+        578
+      ],
+      [
+        -2353,
+        39
+      ],
+      [
+        -2345,
+        642
+      ],
+      [
+        -2288,
+        -12
+      ],
+      [
+        -2235,
+        -36
+      ],
+      [
+        -2181,
+        -52
+      ],
+      [
+        -2094,
+        -68
+      ],
+      [
+        -1924,
+        -90
+      ],
+      [
+        -1860,
+        -100
+      ],
+      [
+        -1754,
+        -117
+      ],
+      [
+        -1623,
+        -143
+      ],
+      [
+        -1541,
+        -159
+      ],
+      [
+        -1439,
+        -168
+      ],
+      [
+        -1388,
+        -168
+      ],
+      [
+        -1332,
+        -163
+      ],
+      [
+        -1284,
+        -154
+      ],
+      [
+        -1210,
+        -127
+      ],
+      [
+        -1196,
+        -120
+      ],
+      [
+        -1137,
+        -83
+      ],
+      [
+        -1100,
+        -55
+      ],
+      [
+        -1048,
+        -12
+      ],
+      [
+        -1010,
+        19
+      ],
+      [
+        -981,
+        40
+      ],
+      [
+        -940,
+        64
+      ],
+      [
+        -860,
+        84
+      ],
+      [
+        -850,
+        84
+      ],
+      [
+        -819,
+        82
+      ],
+      [
+        -753,
+        62
+      ],
+      [
+        -725,
+        46
+      ],
+      [
+        -666,
+        -12
+      ],
+      [
+        -639,
+        -65
+      ],
+      [
+        -626,
+        -970
+      ],
+      [
+        -626,
+        -107
+      ],
+      [
+        -620,
+        -850
+      ],
+      [
+        -607,
+        -660
+      ],
+      [
+        -606,
+        -650
+      ],
+      [
+        -604,
+        -228
+      ],
+      [
+        -603,
+        -234
+      ],
+      [
+        -600,
+        -515
+      ],
+      [
+        -597,
+        -324
+      ],
+      [
+        -596,
+        -393
+      ],
+      [
+        1393,
+        -1930
+      ],
+      [
+        1552,
+        -1948
+      ],
+      [
+        1883,
+        -1987
+      ],
+      [
+        2198,
+        -2029
+      ],
+      [
+        2336,
+        -2050
+      ],
+      [
+        2563,
+        -2087
+      ],
+      [
+        2814,
+        -2135
+      ],
+      [
+        2944,
+        -2163
+      ],
+      [
+        3016,
+        -2179
+      ],
+      [
+        3268,
+        -2245
+      ],
+      [
+        3486,
+        -2310
+      ],
+      [
+        3592,
+        -2345
+      ],
+      [
+        3821,
+        -2432
+      ],
+      [
+        3931,
+        -2479
+      ],
+      [
+        4026,
+        -2522
+      ],
+      [
+        4188,
+        -2601
+      ],
+      [
+        4374,
+        -2699
+      ],
+      [
+        4571,
+        -2816
+      ],
+      [
+        4688,
+        -2905
+      ],
+      [
+        4774,
+        -2989
+      ],
+      [
+        4800,
+        -3019
+      ],
+      [
+        4861,
+        -3103
+      ],
+      [
+        4929,
+        -3228
+      ],
+      [
+        5013,
+        -3421
+      ],
+      [
+        5045,
+        -3504
+      ],
+      [
+        5069,
+        -3559
+      ],
+      [
+        5114,
+        -3648
+      ],
+      [
+        5151,
+        -3710
+      ],
+      [
+        5205,
+        -3789
+      ],
+      [
+        5261,
+        -3859
+      ],
+      [
+        5307,
+        -3907
+      ],
+      [
+        5403,
+        -3985
+      ],
+      [
+        5525,
+        -4046
+      ],
+      [
+        5602,
+        -4071
+      ],
+      [
+        5713,
+        -4098
+      ],
+      [
+        5813,
+        -4113
+      ],
+      [
+        5981,
+        -4123
+      ],
+      [
+        6042,
+        -4124
+      ],
+      [
+        6080,
+        -4125
+      ],
+      [
+        6170,
+        -4125
+      ],
+      [
+        6362,
+        -4133
+      ],
+      [
+        6374,
+        -4134
+      ],
+      [
+        6496,
+        -4150
+      ],
+      [
+        6570,
+        -4166
+      ],
+      [
+        6650,
+        -4187
+      ],
+      [
+        6722,
+        -4211
+      ],
+      [
+        6764,
+        -4228
+      ],
+      [
+        6903,
+        -4296
+      ],
+      [
+        6956,
+        -4329
+      ],
+      [
+        7050,
+        -4397
+      ],
+      [
+        7069,
+        -4414
+      ],
+      [
+        7147,
+        -4486
+      ],
+      [
+        7209,
+        -4555
+      ],
+      [
+        7210,
+        -4556
+      ],
+      [
+        7261,
+        -4621
+      ],
+      [
+        7280,
+        -4648
+      ],
+      [
+        7364,
+        -4785
+      ],
+      [
+        7366,
+        -4788
+      ],
+      [
+        7416,
+        -4872
+      ],
+      [
+        7500,
+        -4996
+      ],
+      [
+        7576,
+        -5090
+      ],
+      [
+        7643,
+        -5161
+      ],
+      [
+        7770,
+        -5273
+      ],
+      [
+        7794,
+        -5292
+      ],
+      [
+        7867,
+        -5344
+      ],
+      [
+        7887,
+        -5357
+      ],
+      [
+        7970,
+        -5410
+      ],
+      [
+        7988,
+        -8669
+      ],
+      [
+        7988,
+        -8636
+      ],
+      [
+        7989,
+        -8683
+      ],
+      [
+        7989,
+        -8600
+      ],
+      [
+        7989,
+        -8593
+      ],
+      [
+        7990,
+        -8710
+      ],
+      [
+        7990,
+        -8583
+      ],
+      [
+        7993,
+        -8737
+      ],
+      [
+        7994,
+        -8524
+      ],
+      [
+        7995,
+        -8517
+      ],
+      [
+        7996,
+        -8761
+      ],
+      [
+        7998,
+        -8481
+      ],
+      [
+        8003,
+        -8442
+      ],
+      [
+        8004,
+        -8798
+      ],
+      [
+        8004,
+        -8797
+      ],
+      [
+        8011,
+        -8387
+      ],
+      [
+        8014,
+        -8831
+      ],
+      [
+        8014,
+        -8374
+      ],
+      [
+        8015,
+        -8834
+      ],
+      [
+        8017,
+        -8840
+      ],
+      [
+        8028,
+        -8867
+      ],
+      [
+        8028,
+        -8293
+      ],
+      [
+        8032,
+        -8876
+      ],
+      [
+        8035,
+        -8257
+      ],
+      [
+        8041,
+        -8223
+      ],
+      [
+        8041,
+        -8222
+      ],
+      [
+        8046,
+        -8904
+      ],
+      [
+        8060,
+        -5469
+      ],
+      [
+        8061,
+        -5470
+      ],
+      [
+        8065,
+        -8090
+      ],
+      [
+        8067,
+        -8084
+      ],
+      [
+        8071,
+        -8059
+      ],
+      [
+        8072,
+        -8943
+      ],
+      [
+        8079,
+        -8019
+      ],
+      [
+        8081,
+        -8953
+      ],
+      [
+        8089,
+        -7968
+      ],
+      [
+        8090,
+        -5492
+      ],
+      [
+        8091,
+        -7956
+      ],
+      [
+        8096,
+        -8968
+      ],
+      [
+        8105,
+        -7878
+      ],
+      [
+        8109,
+        -7858
+      ],
+      [
+        8113,
+        -7832
+      ],
+      [
+        8119,
+        -8989
+      ],
+      [
+        8129,
+        -7745
+      ],
+      [
+        8132,
+        -8997
+      ],
+      [
+        8138,
+        -7693
+      ],
+      [
+        8142,
+        -5534
+      ],
+      [
+        8143,
+        -7666
+      ],
+      [
+        8148,
+        -7638
+      ],
+      [
+        8165,
+        -7542
+      ],
+      [
+        8166,
+        -7537
+      ],
+      [
+        8176,
+        -5565
+      ],
+      [
+        8178,
+        -7471
+      ],
+      [
+        8180,
+        -9022
+      ],
+      [
+        8186,
+        -7429
+      ],
+      [
+        8187,
+        -7423
+      ],
+      [
+        8194,
+        -9027
+      ],
+      [
+        8196,
+        -5585
+      ],
+      [
+        8203,
+        -7334
+      ],
+      [
+        8204,
+        -7330
+      ],
+      [
+        8212,
+        -7288
+      ],
+      [
+        8226,
+        -5617
+      ],
+      [
+        8231,
+        -7190
+      ],
+      [
+        8232,
+        -7186
+      ],
+      [
+        8246,
+        -9038
+      ],
+      [
+        8251,
+        -7093
+      ],
+      [
+        8256,
+        -7067
+      ],
+      [
+        8259,
+        -7052
+      ],
+      [
+        8268,
+        -7004
+      ],
+      [
+        8271,
+        -5674
+      ],
+      [
+        8283,
+        -5693
+      ],
+      [
+        8285,
+        -5696
+      ],
+      [
+        8291,
+        -6889
+      ],
+      [
+        8294,
+        -9042
+      ],
+      [
+        8296,
+        -6865
+      ],
+      [
+        8296,
+        -6864
+      ],
+      [
+        8317,
+        -5752
+      ],
+      [
+        8320,
+        -9041
+      ],
+      [
+        8322,
+        -6724
+      ],
+      [
+        8324,
+        -6709
+      ],
+      [
+        8325,
+        -6707
+      ],
+      [
+        8343,
+        -6607
+      ],
+      [
+        8343,
+        -6604
+      ],
+      [
+        8346,
+        -5816
+      ],
+      [
+        8347,
+        -9039
+      ],
+      [
+        8350,
+        -5827
+      ],
+      [
+        8352,
+        -5834
+      ],
+      [
+        8354,
+        -5839
+      ],
+      [
+        8369,
+        -6456
+      ],
+      [
+        8372,
+        -6434
+      ],
+      [
+        8373,
+        -9035
+      ],
+      [
+        8379,
+        -6390
+      ],
+      [
+        8380,
+        -5925
+      ],
+      [
+        8385,
+        -5948
+      ],
+      [
+        8387,
+        -5960
+      ],
+      [
+        8392,
+        -6308
+      ],
+      [
+        8393,
+        -6294
+      ],
+      [
+        8395,
+        -6278
+      ],
+      [
+        8396,
+        -6266
+      ],
+      [
+        8396,
+        -6052
+      ],
+      [
+        8396,
+        -6045
+      ],
+      [
+        8398,
+        -6127
+      ],
+      [
+        8398,
+        -6117
+      ],
+      [
+        8400,
+        -9029
+      ],
+      [
+        8454,
+        -9010
+      ],
+      [
+        8508,
+        -8984
+      ],
+      [
+        8544,
+        -8961
+      ],
+      [
+        8590,
+        -8929
+      ],
+      [
+        8603,
+        -8920
+      ],
+      [
+        8701,
+        -8844
+      ],
+      [
+        8702,
+        -8842
+      ],
+      [
+        8799,
+        -7747
+      ],
+      [
+        8806,
+        -7660
+      ],
+      [
+        8810,
+        -7644
+      ],
+      [
+        8831,
+        -7572
+      ],
+      [
+        8843,
+        -8739
+      ],
+      [
+        8846,
+        -8737
+      ],
+      [
+        8879,
+        -7468
+      ],
+      [
+        8918,
+        -7399
+      ],
+      [
+        8920,
+        -8686
+      ],
+      [
+        8955,
+        -8661
+      ],
+      [
+        8985,
+        -7297
+      ],
+      [
+        9043,
+        -8600
+      ],
+      [
+        9062,
+        -7189
+      ],
+      [
+        9096,
+        -8563
+      ],
+      [
+        9146,
+        -8524
+      ],
+      [
+        9150,
+        -7067
+      ],
+      [
+        9178,
+        -8494
+      ],
+      [
+        9203,
+        -8466
+      ],
+      [
+        9312,
+        -6837
+      ],
+      [
+        9407,
+        -6697
+      ],
+      [
+        9460,
+        -6619
+      ],
+      [
+        9658,
+        -6325
+      ],
+      [
+        9719,
+        -6230
+      ],
+      [
+        9857,
+        -6010
+      ],
+      [
+        9983,
+        -5804
+      ],
+      [
+        10091,
+        -5626
+      ],
+      [
+        10148,
+        -5531
+      ],
+      [
+        10253,
+        -5354
+      ],
+      [
+        10349,
+        -5191
+      ],
+      [
+        10421,
+        -5070
+      ],
+      [
+        10537,
+        -4870
+      ],
+      [
+        10599,
+        -4765
+      ],
+      [
+        10714,
+        -4571
+      ],
+      [
+        10820,
+        -4398
+      ],
+      [
+        10988,
+        -4129
+      ],
+      [
+        11066,
+        -4010
+      ],
+      [
+        11241,
+        -3746
+      ],
+      [
+        11299,
+        -3656
+      ],
+      [
+        11383,
+        -3522
+      ],
+      [
+        11496,
+        -3338
+      ],
+      [
+        11594,
+        -3168
+      ],
+      [
+        11616,
+        -3125
+      ],
+      [
+        11685,
+        -2989
+      ],
+      [
+        11742,
+        -2867
+      ],
+      [
+        11820,
+        -2686
+      ],
+      [
+        11873,
+        -2545
+      ],
+      [
+        11936,
+        -2352
+      ],
+      [
+        11970,
+        -2226
+      ],
+      [
+        11995,
+        -2123
+      ],
+      [
+        12001,
+        -1818
+      ],
+      [
+        12008,
+        -2044
+      ],
+      [
+        12010,
+        -1862
+      ],
+      [
+        12013,
+        -1909
+      ]
+    ]
+  },
+  "clips": [
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_CARSAI01_55_20231029_203234",
+      "driver_id": "CARSAI01",
+      "driver_number": 55,
+      "message_timestamp_utc": "2023-10-29T20:32:58.087000+00:00",
+      "lap_number": 21,
+      "lap_assignment_confidence": "high",
+      "transcription": "I'm in town struggling with break temps for info, but keep an eye on your mirrors.",
+      "transcription_chars": 82,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -1284,
+        "y": -154
+      },
+      "context": {
+        "lap_number": 21,
+        "date_start": "2023-10-29T20:31:44.166000+00:00",
+        "lap_duration": 84.108,
+        "sector_durations": [
+          29.294,
+          32.969,
+          21.845
+        ],
+        "i1_speed": 291,
+        "i2_speed": 280,
+        "st_speed": 327,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 1,
+        "tyre_age": 20,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 47.2,
+        "air_temp": 25.5,
+        "rainfall": false,
+        "humidity": 24.0,
+        "position": 2,
+        "gap_ahead": 5.665,
+        "gap_to_leader": 5.665,
+        "under_pressure": false,
+        "samples": 313,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 42.0853,
+        "throttle_variance": 41.6459,
+        "brake_applications": 10,
+        "throttle_reversals": 31,
+        "throttle_mean": 57.1342,
+        "speed_max": 327,
+        "speed_mean": 184.6486,
+        "lap_delta": 0.0,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_CARSAI01_55_20231029_203338",
+      "driver_id": "CARSAI01",
+      "driver_number": 55,
+      "message_timestamp_utc": "2023-10-29T20:34:05.335000+00:00",
+      "lap_number": 22,
+      "lap_assignment_confidence": "high",
+      "transcription": "I still think one stop is still the best, Franz.",
+      "transcription_chars": 48,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 4929,
+        "y": -3228
+      },
+      "context": {
+        "lap_number": 22,
+        "date_start": "2023-10-29T20:33:08.383000+00:00",
+        "lap_duration": 84.022,
+        "sector_durations": [
+          29.187,
+          32.955,
+          21.88
+        ],
+        "i1_speed": 284,
+        "i2_speed": 280,
+        "st_speed": 326,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 1,
+        "tyre_age": 21,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 47.5,
+        "air_temp": 25.6,
+        "rainfall": false,
+        "humidity": 22.0,
+        "position": 2,
+        "gap_ahead": 6.321,
+        "gap_to_leader": 6.321,
+        "under_pressure": false,
+        "samples": 313,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 41.0167,
+        "throttle_variance": 41.2431,
+        "brake_applications": 11,
+        "throttle_reversals": 35,
+        "throttle_mean": 56.6422,
+        "speed_max": 327,
+        "speed_mean": 181.0575,
+        "lap_delta": -0.086,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_CARSAI01_55_20231029_203843",
+      "driver_id": "CARSAI01",
+      "driver_number": 55,
+      "message_timestamp_utc": "2023-10-29T20:39:11.283000+00:00",
+      "lap_number": 26,
+      "lap_assignment_confidence": "high",
+      "transcription": "So our best bet is to extend and go optimal one stop. I agree. Copy.",
+      "transcription_chars": 68,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 10537,
+        "y": -4870
+      },
+      "context": {
+        "lap_number": 26,
+        "date_start": "2023-10-29T20:38:45.065000+00:00",
+        "lap_duration": 84.009,
+        "sector_durations": [
+          29.224,
+          33.087,
+          21.698
+        ],
+        "i1_speed": null,
+        "i2_speed": 276,
+        "st_speed": null,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 1,
+        "tyre_age": 25,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 47.4,
+        "air_temp": 25.8,
+        "rainfall": false,
+        "humidity": 22.0,
+        "position": 3,
+        "gap_ahead": 7.718,
+        "gap_to_leader": 7.718,
+        "under_pressure": false,
+        "samples": 329,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 41.5514,
+        "throttle_variance": 41.7883,
+        "brake_applications": 10,
+        "throttle_reversals": 37,
+        "throttle_mean": 55.9848,
+        "speed_max": 322,
+        "speed_mean": 180.4073,
+        "lap_delta": -0.201,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_CARSAI01_55_20231029_214016",
+      "driver_id": "CARSAI01",
+      "driver_number": 55,
+      "message_timestamp_utc": "2023-10-29T21:40:47.629135+00:00",
+      "lap_number": 53,
+      "lap_assignment_confidence": "high",
+      "transcription": "What we are doing with IOS is very good. ChartLab 1022.8.",
+      "transcription_chars": 57,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 8113,
+        "y": -7832
+      },
+      "context": {
+        "lap_number": 53,
+        "date_start": "2023-10-29T21:40:03.860000+00:00",
+        "lap_duration": 82.88,
+        "sector_durations": [
+          28.984,
+          32.325,
+          21.571
+        ],
+        "i1_speed": 290,
+        "i2_speed": 281,
+        "st_speed": 324,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 3,
+        "tyre_age": 22,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 2,
+        "track_temp": 43.6,
+        "air_temp": 26.6,
+        "rainfall": false,
+        "humidity": 19.0,
+        "position": 4,
+        "gap_ahead": 3.824,
+        "gap_to_leader": 18.772,
+        "under_pressure": false,
+        "samples": 312,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 42.5353,
+        "throttle_variance": 41.7467,
+        "brake_applications": 11,
+        "throttle_reversals": 35,
+        "throttle_mean": 55.0449,
+        "speed_max": 327,
+        "speed_mean": 179.5673,
+        "lap_delta": 0.0,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_CARSAI01_55_20231029_215931",
+      "driver_id": "CARSAI01",
+      "driver_number": 55,
+      "message_timestamp_utc": "2023-10-29T22:00:04.573000+00:00",
+      "lap_number": 67,
+      "lap_assignment_confidence": "high",
+      "transcription": "Thank you.",
+      "transcription_chars": 10,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": 0.4,
+        "category": "Other",
+        "flag": null,
+        "scope": null,
+        "sector": null,
+        "message": "DRS DISABLED IN ZONE 1"
+      },
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 7995,
+        "y": -8517
+      },
+      "context": {
+        "lap_number": 67,
+        "date_start": "2023-10-29T21:59:22.589000+00:00",
+        "lap_duration": 82.707,
+        "sector_durations": [
+          28.715,
+          32.294,
+          21.698
+        ],
+        "i1_speed": 301,
+        "i2_speed": 284,
+        "st_speed": 329,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 3,
+        "tyre_age": 36,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 6,
+        "track_temp": 38.9,
+        "air_temp": 26.4,
+        "rainfall": false,
+        "humidity": 19.0,
+        "position": 4,
+        "gap_ahead": 4.344,
+        "gap_to_leader": 25.932,
+        "under_pressure": false,
+        "samples": 320,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 40.2325,
+        "throttle_variance": 41.4313,
+        "brake_applications": 10,
+        "throttle_reversals": 37,
+        "throttle_mean": 56.6719,
+        "speed_max": 329,
+        "speed_mean": 184.3094,
+        "lap_delta": -0.06,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_CARSAI01_55_20231029_220233",
+      "driver_id": "CARSAI01",
+      "driver_number": 55,
+      "message_timestamp_utc": "2023-10-29T22:02:55.039000+00:00",
+      "lap_number": 69,
+      "lap_assignment_confidence": "high",
+      "transcription": "And three laps to go, mode race, TDN, mode race.",
+      "transcription_chars": 48,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 8396,
+        "y": -6052
+      },
+      "context": {
+        "lap_number": 69,
+        "date_start": "2023-10-29T22:02:08.243000+00:00",
+        "lap_duration": 82.767,
+        "sector_durations": [
+          28.819,
+          32.371,
+          21.577
+        ],
+        "i1_speed": 298,
+        "i2_speed": 285,
+        "st_speed": 328,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 3,
+        "tyre_age": 38,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 38.2,
+        "air_temp": 26.4,
+        "rainfall": false,
+        "humidity": 19.0,
+        "position": 4,
+        "gap_ahead": 4.459,
+        "gap_to_leader": 26.411,
+        "under_pressure": false,
+        "samples": 309,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 40.7561,
+        "throttle_variance": 41.3767,
+        "brake_applications": 10,
+        "throttle_reversals": 37,
+        "throttle_mean": 57.2751,
+        "speed_max": 328,
+        "speed_mean": 183.5113,
+        "lap_delta": -0.088,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_CARSAI01_55_20231029_221701",
+      "driver_id": "CARSAI01",
+      "driver_number": 55,
+      "message_timestamp_utc": "2023-10-29T22:11:21.530000+00:00",
+      "lap_number": 71,
+      "lap_assignment_confidence": "high",
+      "transcription": "We have before in the championship, same points than Fernando. Copy.",
+      "transcription_chars": 68,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": {
+        "lap_number": 71,
+        "date_start": "2023-10-29T22:04:53.959000+00:00",
+        "lap_duration": 82.72,
+        "sector_durations": [
+          28.847,
+          32.314,
+          21.559
+        ],
+        "i1_speed": 301,
+        "i2_speed": 286,
+        "st_speed": null,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 3,
+        "tyre_age": 40,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 4,
+        "track_temp": 37.4,
+        "air_temp": 26.3,
+        "rainfall": false,
+        "humidity": 19.0,
+        "position": 4,
+        "gap_ahead": 4.215,
+        "gap_to_leader": 27.284,
+        "under_pressure": false,
+        "samples": 1118,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 34.5571,
+        "throttle_variance": 33.4921,
+        "brake_applications": 19,
+        "throttle_reversals": 88,
+        "throttle_mean": 24.5098,
+        "speed_max": 329,
+        "speed_mean": 100.5045,
+        "lap_delta": null,
+        "excluded_reason": "non_green"
+      }
+    }
+  ]
+}

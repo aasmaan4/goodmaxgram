@@ -1,0 +1,974 @@
+{
+  "race_id": "2024_Canadian_Grand_Prix",
+  "driver_id": "FERALO01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 846.8,
+    "driver": 1574.7
+  },
+  "decision_boundary_hz": 1210.7,
+  "separation_ratio": 2.717,
+  "segments_pooled": 63,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2024_Canadian_Grand_Prix_FERALO01_14_20240609_140136",
+      "lap_number": null,
+      "transcription": "So we think it would be this light rain for about three more minutes and then heavier for five minutes.",
+      "segments": [
+        {
+          "start": 2.388,
+          "end": 2.975,
+          "hnr": 7.292,
+          "centroid": 1285.7,
+          "channel": "driver",
+          "duration_s": 0.587
+        },
+        {
+          "start": 3.415,
+          "end": 4.588,
+          "hnr": 9.425,
+          "centroid": 763.45,
+          "channel": "engineer",
+          "duration_s": 1.173
+        },
+        {
+          "start": 4.895,
+          "end": 5.668,
+          "hnr": 6.68,
+          "centroid": 884.0,
+          "channel": "engineer",
+          "duration_s": 0.773
+        }
+      ],
+      "driver_speech_s": 0.587,
+      "engineer_speech_s": 1.946,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.946,
+        "voiced_s": 1.627,
+        "f0_mean": 120.1221,
+        "f0_std": 8.8645,
+        "f0_range": 28.5105,
+        "voiced_fraction": 0.6579,
+        "rms_mean": 0.0903,
+        "intensity_mean": 67.5829,
+        "intensity_std": 10.6525,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9225,
+        "shimmer": 12.1328,
+        "hnr": 8.2143,
+        "word_count": 15,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1363,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Canadian_Grand_Prix_FERALO01_14_20240609_140956",
+      "lap_number": null,
+      "transcription": "Three more minutes, three more minutes of this rain, and then it'll be no rain for 30 minutes. It's only the Haas cars on Extreme Wets.",
+      "segments": [
+        {
+          "start": 2.003,
+          "end": 2.363,
+          "hnr": 10.445,
+          "centroid": 526.2,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 2.483,
+          "end": 4.136,
+          "hnr": 8.203,
+          "centroid": 1295.35,
+          "channel": "driver",
+          "duration_s": 1.653
+        },
+        {
+          "start": 4.509,
+          "end": 4.989,
+          "hnr": 11.586,
+          "centroid": 563.6,
+          "channel": "engineer",
+          "duration_s": 0.48
+        },
+        {
+          "start": 7.016,
+          "end": 7.683,
+          "hnr": 7.072,
+          "centroid": 1383.2,
+          "channel": "driver",
+          "duration_s": 0.667
+        },
+        {
+          "start": 7.723,
+          "end": 8.109,
+          "hnr": 11.636,
+          "centroid": 768.3,
+          "channel": "engineer",
+          "duration_s": 0.386
+        },
+        {
+          "start": 8.989,
+          "end": 10.176,
+          "hnr": null,
+          "centroid": 2937.9,
+          "channel": "driver",
+          "duration_s": 1.187
+        }
+      ],
+      "driver_speech_s": 3.507,
+      "engineer_speech_s": 1.226,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 3.507,
+        "voiced_s": 3.4,
+        "f0_mean": 122.252,
+        "f0_std": 8.6599,
+        "f0_range": 26.3737,
+        "voiced_fraction": 0.426,
+        "rms_mean": 0.0677,
+        "intensity_mean": 67.0157,
+        "intensity_std": 5.5559,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0497,
+        "shimmer": 11.1994,
+        "hnr": 5.26,
+        "word_count": 19,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5441,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": {
+        "duration_s": 1.226,
+        "voiced_s": 1.12,
+        "f0_mean": 118.7799,
+        "f0_std": 7.7181,
+        "f0_range": 27.845,
+        "voiced_fraction": 0.9368,
+        "rms_mean": 0.1158,
+        "intensity_mean": 70.8416,
+        "intensity_std": 7.119,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7468,
+        "shimmer": 11.014,
+        "hnr": 11.2089,
+        "word_count": 7,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7992,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2024_Canadian_Grand_Prix_FERALO01_14_20240609_142306",
+      "lap_number": null,
+      "transcription": "So the rears are getting hotter and also the front left so cooling the tyres is the right thing to do",
+      "segments": [
+        {
+          "start": 0.64,
+          "end": 1.36,
+          "hnr": 10.876,
+          "centroid": 979.9,
+          "channel": "engineer",
+          "duration_s": 0.72
+        },
+        {
+          "start": 1.8,
+          "end": 2.493,
+          "hnr": 7.567,
+          "centroid": 1110.3,
+          "channel": "engineer",
+          "duration_s": 0.693
+        },
+        {
+          "start": 2.56,
+          "end": 2.92,
+          "hnr": 8.702,
+          "centroid": 1605.7,
+          "channel": "driver",
+          "duration_s": 0.36
+        },
+        {
+          "start": 2.987,
+          "end": 3.987,
+          "hnr": 9.893,
+          "centroid": 745.7,
+          "channel": "engineer",
+          "duration_s": 1.0
+        }
+      ],
+      "driver_speech_s": 0.36,
+      "engineer_speech_s": 2.413,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.413,
+        "voiced_s": 2.267,
+        "f0_mean": 121.8535,
+        "f0_std": 10.312,
+        "f0_range": 31.2858,
+        "voiced_fraction": 0.7421,
+        "rms_mean": 0.0919,
+        "intensity_mean": 70.1624,
+        "intensity_std": 5.8267,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4895,
+        "shimmer": 11.6862,
+        "hnr": 9.7805,
+        "word_count": 18,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2791,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2024_Canadian_Grand_Prix_FERALO01_14_20240609_143941",
+      "lap_number": null,
+      "transcription": "Well, now for sure the drives will be quicker. Yeah, copy that time. We've still got a bit of rain coming. Not a huge amount, but enough to properly wet the track again.",
+      "segments": [
+        {
+          "start": 1.633,
+          "end": 4.233,
+          "hnr": 6.1,
+          "centroid": 788.1,
+          "channel": "engineer",
+          "duration_s": 2.6
+        },
+        {
+          "start": 6.407,
+          "end": 6.793,
+          "hnr": 4.442,
+          "centroid": 1512.7,
+          "channel": "driver",
+          "duration_s": 0.386
+        },
+        {
+          "start": 6.953,
+          "end": 7.487,
+          "hnr": 9.257,
+          "centroid": 811.4,
+          "channel": "engineer",
+          "duration_s": 0.534
+        }
+      ],
+      "driver_speech_s": 0.386,
+      "engineer_speech_s": 3.134,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.134,
+        "voiced_s": 3.013,
+        "f0_mean": 134.3717,
+        "f0_std": 48.2793,
+        "f0_range": 132.7342,
+        "voiced_fraction": 0.7854,
+        "rms_mean": 0.1174,
+        "intensity_mean": 71.9972,
+        "intensity_std": 5.8365,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5977,
+        "shimmer": 13.1514,
+        "hnr": 6.5569,
+        "word_count": 29,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4646,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Canadian_Grand_Prix_FERALO01_14_20240609_144013",
+      "lap_number": null,
+      "transcription": "Yeah, copy. These tyres will not be okay. Yeah, yeah, copy, mate. Copy. You're in the top three fastest people on track, almost. It's just Hamilton's all so fast.",
+      "segments": [
+        {
+          "start": 0.467,
+          "end": 2.693,
+          "hnr": 6.649,
+          "centroid": 849.1,
+          "channel": "engineer",
+          "duration_s": 2.226
+        },
+        {
+          "start": 3.507,
+          "end": 8.667,
+          "hnr": 4.528,
+          "centroid": 866.5,
+          "channel": "engineer",
+          "duration_s": 5.16
+        },
+        {
+          "start": 9.227,
+          "end": 9.68,
+          "hnr": 8.686,
+          "centroid": 1512.3,
+          "channel": "driver",
+          "duration_s": 0.453
+        }
+      ],
+      "driver_speech_s": 0.453,
+      "engineer_speech_s": 7.386,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 7.386,
+        "voiced_s": 7.28,
+        "f0_mean": 105.6959,
+        "f0_std": 33.4891,
+        "f0_range": 93.6746,
+        "voiced_fraction": 0.799,
+        "rms_mean": 0.0956,
+        "intensity_mean": 70.4971,
+        "intensity_std": 5.9367,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7118,
+        "shimmer": 14.0107,
+        "hnr": 4.908,
+        "word_count": 27,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.0993,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Canadian_Grand_Prix_FERALO01_14_20240609_150118",
+      "lap_number": null,
+      "transcription": "How many laps on forecast? Yeah, so at the end of this one, it'll be 33 laps. 33 laps at the end of this one, and we expect dry to the end, or no more rain to the end.",
+      "segments": [
+        {
+          "start": 0.325,
+          "end": 1.472,
+          "hnr": 6.949,
+          "centroid": 934.4,
+          "channel": "engineer",
+          "duration_s": 1.147
+        },
+        {
+          "start": 3.659,
+          "end": 4.125,
+          "hnr": null,
+          "centroid": 825.8,
+          "channel": "engineer",
+          "duration_s": 0.466
+        },
+        {
+          "start": 8.939,
+          "end": 9.299,
+          "hnr": 13.394,
+          "centroid": 866.3,
+          "channel": "engineer",
+          "duration_s": 0.36
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.973,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.973,
+        "voiced_s": 1.867,
+        "f0_mean": 111.217,
+        "f0_std": 39.123,
+        "f0_range": 101.0883,
+        "voiced_fraction": 0.9091,
+        "rms_mean": 0.072,
+        "intensity_mean": 66.7906,
+        "intensity_std": 6.1447,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4001,
+        "shimmer": 11.5845,
+        "hnr": 9.0834,
+        "word_count": 39,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7801,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2024_Canadian_Grand_Prix_FERALO01_14_20240609_150330",
+      "lap_number": null,
+      "transcription": "When I'm losing time, where? A little bit in five, but that's good management. Turn 10, we're losing. You're doing the lift and coast into 10, and that is a bit slower.",
+      "segments": [
+        {
+          "start": 0.407,
+          "end": 3.287,
+          "hnr": 7.316,
+          "centroid": 930.2,
+          "channel": "engineer",
+          "duration_s": 2.88
+        },
+        {
+          "start": 5.673,
+          "end": 6.18,
+          "hnr": 7.29,
+          "centroid": 887.2,
+          "channel": "engineer",
+          "duration_s": 0.507
+        },
+        {
+          "start": 7.153,
+          "end": 9.153,
+          "hnr": 6.956,
+          "centroid": 1033.3,
+          "channel": "engineer",
+          "duration_s": 2.0
+        },
+        {
+          "start": 9.633,
+          "end": 11.807,
+          "hnr": 3.723,
+          "centroid": 1784.2,
+          "channel": "driver",
+          "duration_s": 2.174
+        }
+      ],
+      "driver_speech_s": 2.174,
+      "engineer_speech_s": 5.387,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.174,
+        "voiced_s": 2.08,
+        "f0_mean": 128.7633,
+        "f0_std": 12.9988,
+        "f0_range": 39.4038,
+        "voiced_fraction": 0.2765,
+        "rms_mean": 0.0738,
+        "intensity_mean": 68.6531,
+        "intensity_std": 4.6574,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8941,
+        "shimmer": 11.7143,
+        "hnr": 1.589,
+        "word_count": 9,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 5.387,
+        "voiced_s": 5.187,
+        "f0_mean": 134.1257,
+        "f0_std": 45.8967,
+        "f0_range": 126.04,
+        "voiced_fraction": 0.7728,
+        "rms_mean": 0.1057,
+        "intensity_mean": 70.5986,
+        "intensity_std": 5.9276,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.2857,
+        "shimmer": 13.1856,
+        "hnr": 6.964,
+        "word_count": 23,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3841,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2024_Canadian_Grand_Prix_FERALO01_14_20240609_150552",
+      "lap_number": null,
+      "transcription": "Fernanda, the big black clouds you can see are moving away from us. So the black clouds ahead of you now are moving away. So there's no more rain to the end of the race.",
+      "segments": [
+        {
+          "start": 2.348,
+          "end": 3.961,
+          "hnr": 6.168,
+          "centroid": 787.1,
+          "channel": "engineer",
+          "duration_s": 1.613
+        },
+        {
+          "start": 4.508,
+          "end": 6.081,
+          "hnr": 8.402,
+          "centroid": 960.1,
+          "channel": "engineer",
+          "duration_s": 1.573
+        },
+        {
+          "start": 6.095,
+          "end": 8.681,
+          "hnr": 7.124,
+          "centroid": 1832.4,
+          "channel": "driver",
+          "duration_s": 2.586
+        }
+      ],
+      "driver_speech_s": 2.586,
+      "engineer_speech_s": 3.186,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.586,
+        "voiced_s": 2.48,
+        "f0_mean": 115.86,
+        "f0_std": 9.0808,
+        "f0_range": 32.3519,
+        "voiced_fraction": 0.4089,
+        "rms_mean": 0.0856,
+        "intensity_mean": 70.0853,
+        "intensity_std": 4.4333,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.0698,
+        "shimmer": 10.0251,
+        "hnr": 6.7976,
+        "word_count": 16,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 3.186,
+        "voiced_s": 3.08,
+        "f0_mean": 116.716,
+        "f0_std": 6.5191,
+        "f0_range": 20.7879,
+        "voiced_fraction": 0.7689,
+        "rms_mean": 0.104,
+        "intensity_mean": 72.0294,
+        "intensity_std": 5.2008,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8236,
+        "shimmer": 11.3725,
+        "hnr": 7.1479,
+        "word_count": 19,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1465,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Canadian_Grand_Prix_FERALO01_14_20240609_150808",
+      "lap_number": null,
+      "transcription": "So you're 1.4 behind a clear once you get to 1.2 he'll get blues",
+      "segments": [
+        {
+          "start": 1.256,
+          "end": 1.749,
+          "hnr": 7.056,
+          "centroid": 569.5,
+          "channel": "engineer",
+          "duration_s": 0.493
+        },
+        {
+          "start": 3.029,
+          "end": 4.029,
+          "hnr": 8.203,
+          "centroid": 878.4,
+          "channel": "engineer",
+          "duration_s": 1.0
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.493,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.493,
+        "voiced_s": 1.333,
+        "f0_mean": 114.4867,
+        "f0_std": 7.9895,
+        "f0_range": 20.1572,
+        "voiced_fraction": 0.6293,
+        "rms_mean": 0.1263,
+        "intensity_mean": 72.5924,
+        "intensity_std": 5.9623,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.015,
+        "shimmer": 10.2639,
+        "hnr": 7.7067,
+        "word_count": 14,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4616,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Canadian_Grand_Prix_FERALO01_14_20240609_151134",
+      "lap_number": null,
+      "transcription": "And we'll box this now, please. Box, box, and it's tyre dry up. Copy. Tire dry up. Airport mate is damp. Box is damp.",
+      "segments": [
+        {
+          "start": 3.767,
+          "end": 10.127,
+          "hnr": 4.313,
+          "centroid": 802.74,
+          "channel": "engineer",
+          "duration_s": 6.36
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 6.36,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 6.36,
+        "voiced_s": 6.133,
+        "f0_mean": 101.8311,
+        "f0_std": 26.2868,
+        "f0_range": 68.1545,
+        "voiced_fraction": 0.8416,
+        "rms_mean": 0.1405,
+        "intensity_mean": 73.7521,
+        "intensity_std": 6.9951,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1125,
+        "shimmer": 16.4709,
+        "hnr": 4.0198,
+        "word_count": 24,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Canadian_Grand_Prix_FERALO01_14_20240609_151830",
+      "lap_number": null,
+      "transcription": "So, we're happy with no management on these tyres, no management required. We're hoping the medium runners ahead will hit Groening. Great situation. Tires and who is behind? Yeah, so Snowders behind and then Lance behind him. Snowders on mediums.",
+      "segments": [
+        {
+          "start": 1.68,
+          "end": 3.373,
+          "hnr": 7.628,
+          "centroid": 1305.15,
+          "channel": "driver",
+          "duration_s": 1.693
+        },
+        {
+          "start": 5.16,
+          "end": 6.44,
+          "hnr": 8.051,
+          "centroid": 877.9,
+          "channel": "engineer",
+          "duration_s": 1.28
+        },
+        {
+          "start": 9.187,
+          "end": 14.107,
+          "hnr": 3.449,
+          "centroid": 986.6,
+          "channel": "engineer",
+          "duration_s": 4.92
+        },
+        {
+          "start": 14.627,
+          "end": 16.827,
+          "hnr": 8.316,
+          "centroid": 899.3,
+          "channel": "engineer",
+          "duration_s": 2.2
+        },
+        {
+          "start": 18.613,
+          "end": 19.427,
+          "hnr": 7.527,
+          "centroid": 1146.9,
+          "channel": "engineer",
+          "duration_s": 0.814
+        },
+        {
+          "start": 21.08,
+          "end": 22.067,
+          "hnr": 8.161,
+          "centroid": 1610.5,
+          "channel": "driver",
+          "duration_s": 0.987
+        }
+      ],
+      "driver_speech_s": 2.68,
+      "engineer_speech_s": 9.214,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.68,
+        "voiced_s": 2.587,
+        "f0_mean": 129.129,
+        "f0_std": 11.331,
+        "f0_range": 35.4802,
+        "voiced_fraction": 0.6777,
+        "rms_mean": 0.07,
+        "intensity_mean": 68.4843,
+        "intensity_std": 5.0653,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5361,
+        "shimmer": 10.5633,
+        "hnr": 6.9688,
+        "word_count": 9,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.8685,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 9.214,
+        "voiced_s": 8.893,
+        "f0_mean": 109.6182,
+        "f0_std": 39.6938,
+        "f0_range": 126.6254,
+        "voiced_fraction": 0.8365,
+        "rms_mean": 0.0923,
+        "intensity_mean": 69.6667,
+        "intensity_std": 6.247,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.2774,
+        "shimmer": 12.6968,
+        "hnr": 5.3848,
+        "word_count": 31,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3542,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2024_Canadian_Grand_Prix_FERALO01_14_20240609_154433",
+      "lap_number": null,
+      "transcription": "Sunoda went off at turn 8. There's a lot of debris on the track, turn 8 and 9.",
+      "segments": [
+        {
+          "start": 0.429,
+          "end": 1.243,
+          "hnr": 5.93,
+          "centroid": 1666.7,
+          "channel": "driver",
+          "duration_s": 0.814
+        },
+        {
+          "start": 1.269,
+          "end": 2.123,
+          "hnr": 7.636,
+          "centroid": 847.4,
+          "channel": "engineer",
+          "duration_s": 0.854
+        },
+        {
+          "start": 2.709,
+          "end": 5.056,
+          "hnr": 4.285,
+          "centroid": 1180.4,
+          "channel": "engineer",
+          "duration_s": 2.347
+        }
+      ],
+      "driver_speech_s": 0.814,
+      "engineer_speech_s": 3.201,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 0.814,
+        "voiced_s": 0.72,
+        "f0_mean": 125.3335,
+        "f0_std": 7.8652,
+        "f0_range": 23.231,
+        "voiced_fraction": 0.5806,
+        "rms_mean": 0.1101,
+        "intensity_mean": 72.6764,
+        "intensity_std": 5.2224,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.8659,
+        "shimmer": 14.2512,
+        "hnr": 4.8285,
+        "word_count": 4,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 3.201,
+        "voiced_s": 3.067,
+        "f0_mean": 120.0437,
+        "f0_std": 20.8169,
+        "f0_range": 22.2116,
+        "voiced_fraction": 0.5296,
+        "rms_mean": 0.0947,
+        "intensity_mean": 69.104,
+        "intensity_std": 6.8285,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7653,
+        "shimmer": 11.2681,
+        "hnr": 5.9458,
+        "word_count": 14,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1547,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Canadian_Grand_Prix_FERALO01_14_20240609_155919",
+      "lap_number": null,
+      "transcription": "P6, well done mate. And Lance P7. Yeah, well done guys, well done to Lance. Good points for the team. Good recovery, it was a very difficult race, so yeah, we saved as good as best as we could, I think.",
+      "segments": [
+        {
+          "start": 4.16,
+          "end": 4.813,
+          "hnr": 0.534,
+          "centroid": 1880.9,
+          "channel": "driver",
+          "duration_s": 0.653
+        },
+        {
+          "start": 5.52,
+          "end": 6.013,
+          "hnr": 11.946,
+          "centroid": 730.0,
+          "channel": "engineer",
+          "duration_s": 0.493
+        },
+        {
+          "start": 7.093,
+          "end": 7.667,
+          "hnr": 10.744,
+          "centroid": 1630.8,
+          "channel": "driver",
+          "duration_s": 0.574
+        },
+        {
+          "start": 9.213,
+          "end": 9.64,
+          "hnr": 8.895,
+          "centroid": 825.2,
+          "channel": "engineer",
+          "duration_s": 0.427
+        },
+        {
+          "start": 10.84,
+          "end": 11.68,
+          "hnr": 9.328,
+          "centroid": 637.9,
+          "channel": "engineer",
+          "duration_s": 0.84
+        },
+        {
+          "start": 12.32,
+          "end": 13.08,
+          "hnr": 8.438,
+          "centroid": 1307.4,
+          "channel": "driver",
+          "duration_s": 0.76
+        },
+        {
+          "start": 14.92,
+          "end": 15.6,
+          "hnr": 9.369,
+          "centroid": 1541.3,
+          "channel": "driver",
+          "duration_s": 0.68
+        },
+        {
+          "start": 15.653,
+          "end": 16.907,
+          "hnr": 5.33,
+          "centroid": 849.4,
+          "channel": "engineer",
+          "duration_s": 1.254
+        },
+        {
+          "start": 17.773,
+          "end": 18.253,
+          "hnr": 9.251,
+          "centroid": 1226.5,
+          "channel": "driver",
+          "duration_s": 0.48
+        }
+      ],
+      "driver_speech_s": 3.147,
+      "engineer_speech_s": 3.014,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 3.147,
+        "voiced_s": 3.053,
+        "f0_mean": 151.2184,
+        "f0_std": 20.9195,
+        "f0_range": 60.7589,
+        "voiced_fraction": 0.5323,
+        "rms_mean": 0.0895,
+        "intensity_mean": 69.4538,
+        "intensity_std": 6.0607,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2297,
+        "shimmer": 10.594,
+        "hnr": 6.933,
+        "word_count": 21,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7767,
+        "word_count_estimated": true,
+        "segments_spliced": 5
+      },
+      "engineer_prosody": {
+        "duration_s": 3.014,
+        "voiced_s": 2.893,
+        "f0_mean": 167.485,
+        "f0_std": 27.7486,
+        "f0_range": 84.9734,
+        "voiced_fraction": 0.5168,
+        "rms_mean": 0.1314,
+        "intensity_mean": 70.7752,
+        "intensity_std": 7.3156,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1494,
+        "shimmer": 10.5119,
+        "hnr": 9.259,
+        "word_count": 20,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7353,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    }
+  ]
+}

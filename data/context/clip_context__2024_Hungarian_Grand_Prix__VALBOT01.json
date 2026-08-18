@@ -1,0 +1,397 @@
+{
+  "meta": {
+    "race_id": "2024_Hungarian_Grand_Prix",
+    "driver_id": "VALBOT01",
+    "driver_number": 77,
+    "session_key": 9566,
+    "meeting_key": 1241,
+    "gmt_offset": "02:00:00",
+    "location": "Budapest",
+    "meeting_name": "Hungarian Grand Prix",
+    "driver_full_name": "Valtteri BOTTAS",
+    "driver_acronym": "BOT",
+    "team_name": "Kick Sauber",
+    "headshot_url": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/V/VALBOT01_Valtteri_Bottas/valbot01.png.transform/1col/image.png",
+    "source": "OpenF1 api.openf1.org/v1 (unofficial, not F1-affiliated)",
+    "track_outline": [
+      [
+        1090,
+        351
+      ],
+      [
+        1193,
+        227
+      ],
+      [
+        1244,
+        164
+      ],
+      [
+        1296,
+        101
+      ],
+      [
+        1359,
+        22
+      ],
+      [
+        1438,
+        -70
+      ],
+      [
+        1493,
+        -128
+      ],
+      [
+        1573,
+        -200
+      ],
+      [
+        1637,
+        -245
+      ],
+      [
+        1721,
+        -285
+      ],
+      [
+        1812,
+        -302
+      ],
+      [
+        1889,
+        -296
+      ],
+      [
+        1997,
+        -255
+      ],
+      [
+        2087,
+        -196
+      ],
+      [
+        2115,
+        -174
+      ],
+      [
+        2176,
+        -119
+      ],
+      [
+        2253,
+        -37
+      ],
+      [
+        2317,
+        39
+      ],
+      [
+        2464,
+        214
+      ],
+      [
+        2553,
+        317
+      ],
+      [
+        2654,
+        430
+      ],
+      [
+        2802,
+        591
+      ],
+      [
+        2960,
+        761
+      ],
+      [
+        3089,
+        896
+      ],
+      [
+        3177,
+        988
+      ],
+      [
+        3274,
+        1088
+      ],
+      [
+        3322,
+        1138
+      ],
+      [
+        3465,
+        1286
+      ],
+      [
+        3678,
+        1505
+      ],
+      [
+        3717,
+        1545
+      ],
+      [
+        3765,
+        1594
+      ],
+      [
+        3824,
+        1653
+      ],
+      [
+        3875,
+        1706
+      ],
+      [
+        3912,
+        1744
+      ],
+      [
+        3955,
+        1788
+      ],
+      [
+        3988,
+        1820
+      ],
+      [
+        3990,
+        1823
+      ],
+      [
+        4032,
+        1866
+      ],
+      [
+        4081,
+        1914
+      ],
+      [
+        4102,
+        1937
+      ],
+      [
+        4164,
+        1998
+      ],
+      [
+        4166,
+        2003
+      ],
+      [
+        4212,
+        2051
+      ],
+      [
+        4269,
+        2115
+      ],
+      [
+        4281,
+        2125
+      ],
+      [
+        4320,
+        2176
+      ],
+      [
+        4320,
+        3458
+      ],
+      [
+        4346,
+        2209
+      ],
+      [
+        4376,
+        2250
+      ],
+      [
+        4412,
+        2301
+      ],
+      [
+        4422,
+        2324
+      ],
+      [
+        4458,
+        2391
+      ],
+      [
+        4467,
+        2410
+      ],
+      [
+        4467,
+        3191
+      ],
+      [
+        4471,
+        2413
+      ],
+      [
+        4487,
+        2457
+      ],
+      [
+        4511,
+        3064
+      ],
+      [
+        4530,
+        2586
+      ],
+      [
+        4543,
+        2900
+      ],
+      [
+        4545,
+        2686
+      ]
+    ]
+  },
+  "clips": [
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_VALBOT01_77_20240721_142510",
+      "driver_id": "VALBOT01",
+      "driver_number": 77,
+      "message_timestamp_utc": "2024-07-21T12:25:34.259000+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "And your clutch drop was on target that time?",
+      "transcription_chars": 45,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_VALBOT01_77_20240721_151120",
+      "driver_id": "VALBOT01",
+      "driver_number": 77,
+      "message_timestamp_utc": "2024-07-21T13:11:23.928000+00:00",
+      "lap_number": 6,
+      "lap_assignment_confidence": "high",
+      "transcription": "I need some more rear support in turn 8 at 9.",
+      "transcription_chars": 45,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": {
+        "seconds_after_radio": 22.0,
+        "direction": "made",
+        "other_driver_number": 20,
+        "position": 12
+      },
+      "track_position": {
+        "x": 2464,
+        "y": 214
+      },
+      "context": {
+        "lap_number": 6,
+        "date_start": "2024-07-21T13:10:20.199000+00:00",
+        "lap_duration": 86.02,
+        "sector_durations": [
+          30.09,
+          31.606,
+          24.324
+        ],
+        "i1_speed": 276,
+        "i2_speed": 230,
+        "st_speed": 305,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 1,
+        "tyre_age": 6,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 46.6,
+        "air_temp": 29.0,
+        "rainfall": false,
+        "humidity": 46.0,
+        "position": 12,
+        "gap_ahead": 0.877,
+        "gap_to_leader": 18.048,
+        "under_pressure": true,
+        "samples": 331,
+        "drs_open_fraction": 0.1269,
+        "drs_eligible": true,
+        "brake_variance": 45.2366,
+        "throttle_variance": 43.3734,
+        "brake_applications": 12,
+        "throttle_reversals": 25,
+        "throttle_mean": 58.0091,
+        "speed_max": 318,
+        "speed_mean": 182.0514,
+        "lap_delta": 0.0,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_VALBOT01_77_20240721_165241",
+      "driver_id": "VALBOT01",
+      "driver_number": 77,
+      "message_timestamp_utc": "2024-07-21T14:43:39.207000+00:00",
+      "lap_number": 69,
+      "lap_assignment_confidence": "high",
+      "transcription": "Yeah, I lost quite a bit of time with those and couldn't give up with the RBs as well. Still need more plays for top 10, so let's keep working.",
+      "transcription_chars": 143,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 3717,
+        "y": 1545
+      },
+      "context": {
+        "lap_number": 69,
+        "date_start": "2024-07-21T14:40:18.569000+00:00",
+        "lap_duration": 87.777,
+        "sector_durations": [
+          31.199,
+          31.03,
+          25.548
+        ],
+        "i1_speed": 282,
+        "i2_speed": 233,
+        "st_speed": 307,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 3,
+        "tyre_age": 23,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 1,
+        "track_temp": 48.1,
+        "air_temp": 30.3,
+        "rainfall": false,
+        "humidity": 42.0,
+        "position": 16,
+        "gap_ahead": 2.754,
+        "gap_to_leader": null,
+        "under_pressure": false,
+        "samples": 763,
+        "drs_open_fraction": 0.038,
+        "drs_eligible": true,
+        "brake_variance": 39.6417,
+        "throttle_variance": 36.1574,
+        "brake_applications": 23,
+        "throttle_reversals": 63,
+        "throttle_mean": 30.9109,
+        "speed_max": 322,
+        "speed_mean": 138.0799,
+        "lap_delta": 1.618,
+        "excluded_reason": null
+      }
+    }
+  ]
+}

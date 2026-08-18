@@ -1,0 +1,23 @@
+{
+  "artboards": [
+    { "file": "Main.dc.html", "x": 0, "y": 0, "w": 1440, "h": 900, "title": "Dashboard — dense" },
+    { "file": "Race.dc.html", "x": 1540, "y": 0, "w": 1440, "h": 900, "title": "Race mode — live grid" }
+  ],
+  "annotations": [
+    {
+      "id": "whitespace",
+      "x": 0,
+      "y": -170,
+      "w": 460,
+      "text": "What changed vs the current build\n\n• Nav rail replaces the top-bar-only nav, so Dashboard / Race / Methodology and every shortcut have a permanent home.\n• Body is 3 columns at an 8px gutter, not 2 at 24px — the old split left a tall dead gap down the middle whenever one column ran short.\n• Panel padding 10px, headers 5px, evidence band collapsed from four tall tiles to one line."
+    },
+    {
+      "id": "race-honesty",
+      "x": 1540,
+      "y": -170,
+      "w": 460,
+      "text": "Race mode is driven by real position data\n\nContinuous OpenF1 location for the whole grid, resampled to 2 Hz. Cars interpolate between real samples and are HIDDEN where samples sit >5s apart (pit lane, retirement) rather than drawn through a path the car never took."
+    }
+  ],
+  "launch": { "view": "canvas" }
+}

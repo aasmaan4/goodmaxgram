@@ -1,0 +1,275 @@
+{
+  "race_id": "2023_Abu_Dhabi_Grand_Prix",
+  "driver_id": "GEORUS01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 998.0,
+    "driver": 1883.0
+  },
+  "decision_boundary_hz": 1440.5,
+  "separation_ratio": 4.676,
+  "segments_pooled": 14,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Abu_Dhabi_Grand_Prix_GEORUS01_63_20231126_134112",
+      "lap_number": 26,
+      "transcription": "Really good stuff, mate. We are happy with where you are on these tyres and the management you're doing.",
+      "segments": [
+        {
+          "start": 1.163,
+          "end": 1.696,
+          "hnr": 5.269,
+          "centroid": 1263.9,
+          "channel": "engineer",
+          "duration_s": 0.533
+        },
+        {
+          "start": 2.096,
+          "end": 2.603,
+          "hnr": 9.555,
+          "centroid": 682.3,
+          "channel": "engineer",
+          "duration_s": 0.507
+        },
+        {
+          "start": 3.469,
+          "end": 4.123,
+          "hnr": 8.721,
+          "centroid": 590.0,
+          "channel": "engineer",
+          "duration_s": 0.654
+        },
+        {
+          "start": 4.403,
+          "end": 4.789,
+          "hnr": 7.697,
+          "centroid": 1753.6,
+          "channel": "driver",
+          "duration_s": 0.386
+        }
+      ],
+      "driver_speech_s": 0.386,
+      "engineer_speech_s": 1.694,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.694,
+        "voiced_s": 1.6,
+        "f0_mean": 101.2273,
+        "f0_std": 8.1805,
+        "f0_range": 28.9235,
+        "voiced_fraction": 0.7348,
+        "rms_mean": 0.1413,
+        "intensity_mean": 74.7248,
+        "intensity_std": 4.9898,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7882,
+        "shimmer": 15.7807,
+        "hnr": 8.0465,
+        "word_count": 15,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4277,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Abu_Dhabi_Grand_Prix_GEORUS01_63_20231126_135511",
+      "lap_number": 35,
+      "transcription": "You're showing, I'm in the one stop work. Time for a very easy move. We've got a long way to go. 24 to go into this lap.",
+      "segments": [
+        {
+          "start": 3.161,
+          "end": 3.615,
+          "hnr": 2.977,
+          "centroid": 1801.7,
+          "channel": "driver",
+          "duration_s": 0.454
+        },
+        {
+          "start": 5.215,
+          "end": 6.228,
+          "hnr": 5.996,
+          "centroid": 2074.8,
+          "channel": "driver",
+          "duration_s": 1.013
+        },
+        {
+          "start": 7.561,
+          "end": 8.561,
+          "hnr": 4.418,
+          "centroid": 1035.1,
+          "channel": "engineer",
+          "duration_s": 1.0
+        }
+      ],
+      "driver_speech_s": 1.467,
+      "engineer_speech_s": 1.0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.467,
+        "voiced_s": 1.373,
+        "f0_mean": 195.2685,
+        "f0_std": 31.4237,
+        "f0_range": 73.2599,
+        "voiced_fraction": 0.6579,
+        "rms_mean": 0.1869,
+        "intensity_mean": 77.3144,
+        "intensity_std": 5.3111,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.337,
+        "shimmer": 15.4141,
+        "hnr": 5.027,
+        "word_count": 16,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5217,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 1.0,
+        "voiced_s": 0.907,
+        "f0_mean": 118.7603,
+        "f0_std": 28.7042,
+        "f0_range": 87.8172,
+        "voiced_fraction": 0.7895,
+        "rms_mean": 0.1051,
+        "intensity_mean": 71.9145,
+        "intensity_std": 5.483,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4219,
+        "shimmer": 13.6027,
+        "hnr": 4.2195,
+        "word_count": 11,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Abu_Dhabi_Grand_Prix_GEORUS01_63_20231126_135610",
+      "lap_number": 35,
+      "transcription": "So this will be outlap critical.",
+      "segments": [
+        {
+          "start": 3.429,
+          "end": 4.176,
+          "hnr": 6.519,
+          "centroid": 991.5,
+          "channel": "engineer",
+          "duration_s": 0.747
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.747,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Abu_Dhabi_Grand_Prix_GEORUS01_63_20231126_140457",
+      "lap_number": 41,
+      "transcription": "How is Lewis getting on? Yeah, he's doing a good job at the moment. Having a fight of his own. What the f did that mean? How are we doing in the championship? Are we good? All we can do is the best race that we can do. We're fine at the moment.",
+      "segments": [
+        {
+          "start": 9.615,
+          "end": 10.041,
+          "hnr": 24.387,
+          "centroid": 1173.5,
+          "channel": "engineer",
+          "duration_s": 0.426
+        },
+        {
+          "start": 10.721,
+          "end": 11.321,
+          "hnr": 6.371,
+          "centroid": 2073.5,
+          "channel": "driver",
+          "duration_s": 0.6
+        }
+      ],
+      "driver_speech_s": 0.6,
+      "engineer_speech_s": 0.426,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Abu_Dhabi_Grand_Prix_GEORUS01_63_20231126_142040",
+      "lap_number": 52,
+      "transcription": "So Perez car behind 3.2. He does have a five second penalty, but he must not finish in front of us for the championship positions.",
+      "segments": [
+        {
+          "start": 3.444,
+          "end": 3.937,
+          "hnr": 11.938,
+          "centroid": 1227.8,
+          "channel": "engineer",
+          "duration_s": 0.493
+        },
+        {
+          "start": 9.711,
+          "end": 10.097,
+          "hnr": 4.305,
+          "centroid": 1901.7,
+          "channel": "driver",
+          "duration_s": 0.386
+        },
+        {
+          "start": 10.204,
+          "end": 10.684,
+          "hnr": 1.233,
+          "centroid": 1019.5,
+          "channel": "engineer",
+          "duration_s": 0.48
+        },
+        {
+          "start": 11.084,
+          "end": 11.444,
+          "hnr": 3.809,
+          "centroid": 1692.9,
+          "channel": "driver",
+          "duration_s": 0.36
+        }
+      ],
+      "driver_speech_s": 0.746,
+      "engineer_speech_s": 0.973,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 0.973,
+        "voiced_s": 0.867,
+        "f0_mean": 154.5868,
+        "f0_std": 67.4979,
+        "f0_range": 209.1744,
+        "voiced_fraction": 0.3649,
+        "rms_mean": 0.1354,
+        "intensity_mean": 73.2132,
+        "intensity_std": 6.5081,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.1733,
+        "shimmer": 5.0121,
+        "hnr": 6.8737,
+        "word_count": 14,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.8656,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    }
+  ]
+}

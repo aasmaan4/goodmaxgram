@@ -1,0 +1,452 @@
+{
+  "race_id": "2025_Italian_Grand_Prix",
+  "driver_id": "LANNOR01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 1030.8,
+    "driver": 2287.2
+  },
+  "decision_boundary_hz": 1659.0,
+  "separation_ratio": 3.247,
+  "segments_pooled": 33,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2025_Italian_Grand_Prix_LANNOR01_4_20250907_150428",
+      "lap_number": 2,
+      "transcription": "Yeah, what the? What's this idiot doing? Come on. He's put me in the grass and he's just got the cold.",
+      "segments": [
+        {
+          "start": 2.392,
+          "end": 3.432,
+          "hnr": 7.471,
+          "centroid": 1387.45,
+          "channel": "engineer",
+          "duration_s": 1.04
+        },
+        {
+          "start": 3.805,
+          "end": 5.392,
+          "hnr": 4.006,
+          "centroid": 2612.95,
+          "channel": "driver",
+          "duration_s": 1.587
+        },
+        {
+          "start": 5.432,
+          "end": 5.792,
+          "hnr": 3.457,
+          "centroid": 1326.6,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 6.459,
+          "end": 8.939,
+          "hnr": 2.353,
+          "centroid": 2100.5,
+          "channel": "driver",
+          "duration_s": 2.48
+        }
+      ],
+      "driver_speech_s": 4.067,
+      "engineer_speech_s": 1.4,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 4.067,
+        "voiced_s": 3.76,
+        "f0_mean": 154.6086,
+        "f0_std": 36.6707,
+        "f0_range": 158.2948,
+        "voiced_fraction": 0.3199,
+        "rms_mean": 0.1517,
+        "intensity_mean": 71.9194,
+        "intensity_std": 8.1536,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2102,
+        "shimmer": 8.7774,
+        "hnr": 3.1674,
+        "word_count": 16,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2078,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 1.4,
+        "voiced_s": 1.227,
+        "f0_mean": 192.0614,
+        "f0_std": 45.8226,
+        "f0_range": 142.7184,
+        "voiced_fraction": 0.5505,
+        "rms_mean": 0.1673,
+        "intensity_mean": 72.7996,
+        "intensity_std": 8.7728,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.561,
+        "shimmer": 9.0381,
+        "hnr": 6.4461,
+        "word_count": 5,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5882,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2025_Italian_Grand_Prix_LANNOR01_4_20250907_154212",
+      "lap_number": 28,
+      "transcription": "I know. What are your thoughts about continuing until we can fit a soft? Yeah, I mean, we may as well continue for now. Yeah.",
+      "segments": [
+        {
+          "start": 3.647,
+          "end": 5.313,
+          "hnr": 11.11,
+          "centroid": 799.667,
+          "channel": "engineer",
+          "duration_s": 1.666
+        },
+        {
+          "start": 5.607,
+          "end": 7.167,
+          "hnr": 4.747,
+          "centroid": 1145.65,
+          "channel": "engineer",
+          "duration_s": 1.56
+        },
+        {
+          "start": 7.78,
+          "end": 9.74,
+          "hnr": 3.01,
+          "centroid": 2235.1,
+          "channel": "driver",
+          "duration_s": 1.96
+        },
+        {
+          "start": 9.793,
+          "end": 10.26,
+          "hnr": 4.944,
+          "centroid": 1298.8,
+          "channel": "engineer",
+          "duration_s": 0.467
+        },
+        {
+          "start": 11.14,
+          "end": 12.087,
+          "hnr": 3.282,
+          "centroid": 1848.1,
+          "channel": "driver",
+          "duration_s": 0.947
+        }
+      ],
+      "driver_speech_s": 2.907,
+      "engineer_speech_s": 3.693,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.907,
+        "voiced_s": 2.76,
+        "f0_mean": 200.6902,
+        "f0_std": 34.9414,
+        "f0_range": 95.8466,
+        "voiced_fraction": 0.3668,
+        "rms_mean": 0.158,
+        "intensity_mean": 71.8008,
+        "intensity_std": 8.6687,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1584,
+        "shimmer": 7.3914,
+        "hnr": 2.9234,
+        "word_count": 11,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3251,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 3.693,
+        "voiced_s": 3.413,
+        "f0_mean": 149.906,
+        "f0_std": 22.044,
+        "f0_range": 64.2924,
+        "voiced_fraction": 0.6199,
+        "rms_mean": 0.2263,
+        "intensity_mean": 76.9798,
+        "intensity_std": 8.523,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3516,
+        "shimmer": 9.459,
+        "hnr": 7.7804,
+        "word_count": 14,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4416,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2025_Italian_Grand_Prix_LANNOR01_4_20250907_155309",
+      "lap_number": 37,
+      "transcription": "Alana, what are your thoughts on the soft tyre? Yeah, I guess the opposite of the car ahead.",
+      "segments": [
+        {
+          "start": 4.096,
+          "end": 6.083,
+          "hnr": 7.605,
+          "centroid": 871.067,
+          "channel": "engineer",
+          "duration_s": 1.987
+        },
+        {
+          "start": 6.656,
+          "end": 7.109,
+          "hnr": 3.953,
+          "centroid": 2211.7,
+          "channel": "driver",
+          "duration_s": 0.453
+        },
+        {
+          "start": 8.949,
+          "end": 9.696,
+          "hnr": 3.728,
+          "centroid": 2126.9,
+          "channel": "driver",
+          "duration_s": 0.747
+        },
+        {
+          "start": 9.709,
+          "end": 10.696,
+          "hnr": 3.651,
+          "centroid": 1647.3,
+          "channel": "engineer",
+          "duration_s": 0.987
+        }
+      ],
+      "driver_speech_s": 1.2,
+      "engineer_speech_s": 2.974,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.2,
+        "voiced_s": 1.093,
+        "f0_mean": 152.3805,
+        "f0_std": 9.2927,
+        "f0_range": 29.7416,
+        "voiced_fraction": 0.4783,
+        "rms_mean": 0.1578,
+        "intensity_mean": 74.662,
+        "intensity_std": 6.2945,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2784,
+        "shimmer": 6.2087,
+        "hnr": 3.97,
+        "word_count": 5,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6053,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 2.974,
+        "voiced_s": 2.76,
+        "f0_mean": 139.3706,
+        "f0_std": 17.5552,
+        "f0_range": 41.777,
+        "voiced_fraction": 0.5769,
+        "rms_mean": 0.205,
+        "intensity_mean": 75.6948,
+        "intensity_std": 8.1388,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1771,
+        "shimmer": 8.4357,
+        "hnr": 6.9061,
+        "word_count": 13,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5494,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2025_Italian_Grand_Prix_LANNOR01_4_20250907_160534",
+      "lap_number": 46,
+      "transcription": "Lando, we will box this lap onto the soft tyre and I'll come up one. You don't want to box the other car first? Yeah, we'll do that. We'll swap it round, so stay out. Well, only if he doesn't undercut, otherwise, I'll box first. There will be no undercut.",
+      "segments": [
+        {
+          "start": 2.788,
+          "end": 3.535,
+          "hnr": 13.846,
+          "centroid": 426.1,
+          "channel": "engineer",
+          "duration_s": 0.747
+        },
+        {
+          "start": 3.948,
+          "end": 5.748,
+          "hnr": 7.274,
+          "centroid": 764.35,
+          "channel": "engineer",
+          "duration_s": 1.8
+        },
+        {
+          "start": 6.881,
+          "end": 7.841,
+          "hnr": 2.065,
+          "centroid": 2179.6,
+          "channel": "driver",
+          "duration_s": 0.96
+        },
+        {
+          "start": 7.868,
+          "end": 8.388,
+          "hnr": 4.626,
+          "centroid": 1415.9,
+          "channel": "engineer",
+          "duration_s": 0.52
+        },
+        {
+          "start": 9.561,
+          "end": 10.948,
+          "hnr": 7.009,
+          "centroid": 879.5,
+          "channel": "engineer",
+          "duration_s": 1.387
+        },
+        {
+          "start": 12.028,
+          "end": 12.535,
+          "hnr": 6.027,
+          "centroid": 1512.9,
+          "channel": "engineer",
+          "duration_s": 0.507
+        },
+        {
+          "start": 13.535,
+          "end": 13.921,
+          "hnr": 4.227,
+          "centroid": 1530.0,
+          "channel": "engineer",
+          "duration_s": 0.386
+        },
+        {
+          "start": 14.095,
+          "end": 14.495,
+          "hnr": 5.001,
+          "centroid": 2709.4,
+          "channel": "driver",
+          "duration_s": 0.4
+        },
+        {
+          "start": 15.015,
+          "end": 16.108,
+          "hnr": 9.056,
+          "centroid": 542.8,
+          "channel": "engineer",
+          "duration_s": 1.093
+        }
+      ],
+      "driver_speech_s": 1.36,
+      "engineer_speech_s": 6.44,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.36,
+        "voiced_s": 1.267,
+        "f0_mean": 160.5865,
+        "f0_std": 6.67,
+        "f0_range": 18.9544,
+        "voiced_fraction": 0.3905,
+        "rms_mean": 0.167,
+        "intensity_mean": 75.1118,
+        "intensity_std": 6.306,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9352,
+        "shimmer": 11.234,
+        "hnr": 2.7311,
+        "word_count": 9,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.8214,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 6.44,
+        "voiced_s": 6.293,
+        "f0_mean": 134.9764,
+        "f0_std": 18.4819,
+        "f0_range": 55.0801,
+        "voiced_fraction": 0.752,
+        "rms_mean": 0.306,
+        "intensity_mean": 80.563,
+        "intensity_std": 6.5673,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1964,
+        "shimmer": 8.1428,
+        "hnr": 7.7866,
+        "word_count": 41,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5165,
+        "word_count_estimated": true,
+        "segments_spliced": 7
+      }
+    },
+    {
+      "clip_id": "2025_Italian_Grand_Prix_LANNOR01_4_20250907_161951",
+      "lap_number": 53,
+      "transcription": "And other apologies about the stop.",
+      "segments": [
+        {
+          "start": 4.096,
+          "end": 5.736,
+          "hnr": 8.172,
+          "centroid": 760.2,
+          "channel": "engineer",
+          "duration_s": 1.64
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.64,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.64,
+        "voiced_s": 1.4,
+        "f0_mean": 128.6008,
+        "f0_std": 9.1708,
+        "f0_range": 28.1111,
+        "voiced_fraction": 0.6484,
+        "rms_mean": 0.2838,
+        "intensity_mean": 79.206,
+        "intensity_std": 8.8703,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2586,
+        "shimmer": 10.3251,
+        "hnr": 7.478,
+        "word_count": 6,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    }
+  ]
+}

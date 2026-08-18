@@ -1,0 +1,259 @@
+{
+  "race_id": "2023_Bahrain_Grand_Prix",
+  "driver_id": "LANNOR01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 637.4,
+    "driver": 1785.7
+  },
+  "decision_boundary_hz": 1211.5,
+  "separation_ratio": 6.005,
+  "segments_pooled": 12,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Bahrain_Grand_Prix_LANNOR01_4_20230305_151548",
+      "lap_number": 8,
+      "transcription": "Yeah, just remind me. I don't need to remind you and be left.",
+      "segments": [
+        {
+          "start": 1.205,
+          "end": 1.619,
+          "hnr": 5.522,
+          "centroid": 1734.3,
+          "channel": "driver",
+          "duration_s": 0.414
+        },
+        {
+          "start": 2.205,
+          "end": 2.819,
+          "hnr": 5.374,
+          "centroid": 1972.3,
+          "channel": "driver",
+          "duration_s": 0.614
+        },
+        {
+          "start": 2.899,
+          "end": 3.419,
+          "hnr": 8.763,
+          "centroid": 1150.4,
+          "channel": "engineer",
+          "duration_s": 0.52
+        }
+      ],
+      "driver_speech_s": 1.028,
+      "engineer_speech_s": 0.52,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.028,
+        "voiced_s": 0.933,
+        "f0_mean": 174.127,
+        "f0_std": 35.5943,
+        "f0_range": 134.6898,
+        "voiced_fraction": 0.557,
+        "rms_mean": 0.1136,
+        "intensity_mean": 72.0187,
+        "intensity_std": 6.6011,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7131,
+        "shimmer": 11.0453,
+        "hnr": 4.728,
+        "word_count": 9,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3631,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Bahrain_Grand_Prix_LANNOR01_4_20230305_153524",
+      "lap_number": 19,
+      "transcription": "So we have an issue, we're gonna have to stop again next time round. When do we have to stop? Next time. Next time? Yeah, this time. Oh, man. You may as well put me on a soft.",
+      "segments": [
+        {
+          "start": 1.401,
+          "end": 2.228,
+          "hnr": 6.873,
+          "centroid": 1002.0,
+          "channel": "engineer",
+          "duration_s": 0.827
+        },
+        {
+          "start": 6.015,
+          "end": 6.575,
+          "hnr": 4.216,
+          "centroid": 1650.6,
+          "channel": "driver",
+          "duration_s": 0.56
+        }
+      ],
+      "driver_speech_s": 0.56,
+      "engineer_speech_s": 0.827,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 0.827,
+        "voiced_s": 0.733,
+        "f0_mean": 141.0908,
+        "f0_std": 25.893,
+        "f0_range": 83.003,
+        "voiced_fraction": 0.8254,
+        "rms_mean": 0.0787,
+        "intensity_mean": 70.6962,
+        "intensity_std": 3.9017,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.5354,
+        "shimmer": 11.7501,
+        "hnr": 5.9863,
+        "word_count": 23,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Bahrain_Grand_Prix_LANNOR01_4_20230305_160632",
+      "lap_number": 38,
+      "transcription": "Just a reminder, we've had two strikes. We must not get a penalty this event. I'll explain later.",
+      "segments": [
+        {
+          "start": 1.708,
+          "end": 2.721,
+          "hnr": 11.365,
+          "centroid": 521.8,
+          "channel": "engineer",
+          "duration_s": 1.013
+        },
+        {
+          "start": 3.575,
+          "end": 3.961,
+          "hnr": 12.326,
+          "centroid": 386.3,
+          "channel": "engineer",
+          "duration_s": 0.386
+        },
+        {
+          "start": 6.668,
+          "end": 7.028,
+          "hnr": 10.246,
+          "centroid": 426.6,
+          "channel": "engineer",
+          "duration_s": 0.36
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.759,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.759,
+        "voiced_s": 1.587,
+        "f0_mean": 136.5439,
+        "f0_std": 14.8898,
+        "f0_range": 43.7315,
+        "voiced_fraction": 0.8248,
+        "rms_mean": 0.1117,
+        "intensity_mean": 70.5956,
+        "intensity_std": 6.1453,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0566,
+        "shimmer": 9.7388,
+        "hnr": 11.2718,
+        "word_count": 18,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6694,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Bahrain_Grand_Prix_LANNOR01_4_20230305_161646",
+      "lap_number": 43,
+      "transcription": "Thank you.",
+      "segments": [
+        {
+          "start": 0.055,
+          "end": 1.375,
+          "hnr": null,
+          "centroid": null,
+          "channel": "unknown",
+          "duration_s": 1.32
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Bahrain_Grand_Prix_LANNOR01_4_20230305_163402",
+      "lap_number": 54,
+      "transcription": "We've had our third strike, track limits turn seven. We must not get any more.",
+      "segments": [
+        {
+          "start": 1.711,
+          "end": 2.364,
+          "hnr": 11.523,
+          "centroid": 526.9,
+          "channel": "engineer",
+          "duration_s": 0.653
+        },
+        {
+          "start": 5.017,
+          "end": 5.537,
+          "hnr": 8.564,
+          "centroid": 604.9,
+          "channel": "engineer",
+          "duration_s": 0.52
+        },
+        {
+          "start": 6.257,
+          "end": 6.724,
+          "hnr": 13.195,
+          "centroid": 595.6,
+          "channel": "engineer",
+          "duration_s": 0.467
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.64,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.64,
+        "voiced_s": 1.547,
+        "f0_mean": 141.3795,
+        "f0_std": 10.9085,
+        "f0_range": 38.195,
+        "voiced_fraction": 0.8359,
+        "rms_mean": 0.0984,
+        "intensity_mean": 70.6574,
+        "intensity_std": 5.9141,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8744,
+        "shimmer": 8.4788,
+        "hnr": 11.5313,
+        "word_count": 15,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6729,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    }
+  ]
+}

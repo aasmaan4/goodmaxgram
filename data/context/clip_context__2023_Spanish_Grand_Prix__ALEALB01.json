@@ -1,0 +1,987 @@
+{
+  "meta": {
+    "race_id": "2023_Spanish_Grand_Prix",
+    "driver_id": "ALEALB01",
+    "driver_number": 23,
+    "session_key": 9102,
+    "meeting_key": 1211,
+    "gmt_offset": "02:00:00",
+    "location": "Barcelona",
+    "meeting_name": "Spanish Grand Prix",
+    "driver_full_name": "Alexander ALBON",
+    "driver_acronym": "ALB",
+    "team_name": "Williams",
+    "headshot_url": "https://www.formula1.com/content/dam/fom-website/drivers/A/ALEALB01_Alexander_Albon/alealb01.png.transform/1col/image.png",
+    "source": "OpenF1 api.openf1.org/v1 (unofficial, not F1-affiliated)",
+    "track_outline": [
+      [
+        -6743,
+        -6333
+      ],
+      [
+        -6741,
+        -6225
+      ],
+      [
+        -6733,
+        -6479
+      ],
+      [
+        -6713,
+        -5954
+      ],
+      [
+        -6698,
+        -6659
+      ],
+      [
+        -6685,
+        -5804
+      ],
+      [
+        -6652,
+        -6792
+      ],
+      [
+        -6640,
+        -5614
+      ],
+      [
+        -6614,
+        -6872
+      ],
+      [
+        -6602,
+        -5483
+      ],
+      [
+        -6593,
+        -5456
+      ],
+      [
+        -6541,
+        -6987
+      ],
+      [
+        -6541,
+        -5307
+      ],
+      [
+        -6468,
+        -5135
+      ],
+      [
+        -6411,
+        -7133
+      ],
+      [
+        -6356,
+        -4911
+      ],
+      [
+        -6308,
+        -7218
+      ],
+      [
+        -6276,
+        -4768
+      ],
+      [
+        -6146,
+        -7318
+      ],
+      [
+        -6100,
+        -4469
+      ],
+      [
+        -5966,
+        -4245
+      ],
+      [
+        -5872,
+        -4085
+      ],
+      [
+        -5727,
+        -3844
+      ],
+      [
+        -5641,
+        -3708
+      ],
+      [
+        -5526,
+        -3533
+      ],
+      [
+        -5444,
+        -3415
+      ],
+      [
+        -5354,
+        -3286
+      ],
+      [
+        -5243,
+        -3140
+      ],
+      [
+        -5227,
+        -5938
+      ],
+      [
+        -5227,
+        -5932
+      ],
+      [
+        -5226,
+        -5890
+      ],
+      [
+        -5223,
+        -5854
+      ],
+      [
+        -5220,
+        -5837
+      ],
+      [
+        -5206,
+        -6039
+      ],
+      [
+        -5204,
+        -6043
+      ],
+      [
+        -5202,
+        -5761
+      ],
+      [
+        -5195,
+        -5740
+      ],
+      [
+        -5185,
+        -6084
+      ],
+      [
+        -5182,
+        -6090
+      ],
+      [
+        -5175,
+        -5684
+      ],
+      [
+        -5172,
+        -5677
+      ],
+      [
+        -5162,
+        -3050
+      ],
+      [
+        -5159,
+        -5646
+      ],
+      [
+        -5154,
+        -6130
+      ],
+      [
+        -5144,
+        -6142
+      ],
+      [
+        -5142,
+        -5610
+      ],
+      [
+        -5129,
+        -6157
+      ],
+      [
+        -5110,
+        -5549
+      ],
+      [
+        -5104,
+        -6179
+      ],
+      [
+        -5097,
+        -6184
+      ],
+      [
+        -5079,
+        -5493
+      ],
+      [
+        -5071,
+        -2970
+      ],
+      [
+        -5057,
+        -5458
+      ],
+      [
+        -5049,
+        -6213
+      ],
+      [
+        -5046,
+        -5440
+      ],
+      [
+        -5035,
+        -2944
+      ],
+      [
+        -4989,
+        -6236
+      ],
+      [
+        -4988,
+        -6237
+      ],
+      [
+        -4968,
+        -2904
+      ],
+      [
+        -4965,
+        -5319
+      ],
+      [
+        -4960,
+        -2900
+      ],
+      [
+        -4933,
+        -5272
+      ],
+      [
+        -4905,
+        -6250
+      ],
+      [
+        -4902,
+        -5229
+      ],
+      [
+        -4886,
+        -6252
+      ],
+      [
+        -4883,
+        -6251
+      ],
+      [
+        -4867,
+        -2862
+      ],
+      [
+        -4858,
+        -2860
+      ],
+      [
+        -4852,
+        -5159
+      ],
+      [
+        -4826,
+        -6250
+      ],
+      [
+        -4809,
+        -6248
+      ],
+      [
+        -4792,
+        -5077
+      ],
+      [
+        -4790,
+        -5075
+      ],
+      [
+        -4779,
+        -2843
+      ],
+      [
+        -4757,
+        -6240
+      ],
+      [
+        -4713,
+        -2838
+      ],
+      [
+        -4708,
+        -6228
+      ],
+      [
+        -4702,
+        -4955
+      ],
+      [
+        -4699,
+        -6226
+      ],
+      [
+        -4690,
+        -2839
+      ],
+      [
+        -4675,
+        -4917
+      ],
+      [
+        -4639,
+        -6206
+      ],
+      [
+        -4628,
+        -6202
+      ],
+      [
+        -4603,
+        -2849
+      ],
+      [
+        -4598,
+        -4811
+      ],
+      [
+        -4581,
+        -4790
+      ],
+      [
+        -4574,
+        -2855
+      ],
+      [
+        -4561,
+        -6175
+      ],
+      [
+        -4529,
+        -4717
+      ],
+      [
+        -4522,
+        -2871
+      ],
+      [
+        -4491,
+        -4667
+      ],
+      [
+        -4484,
+        -6138
+      ],
+      [
+        -4453,
+        -2900
+      ],
+      [
+        -4446,
+        -2903
+      ],
+      [
+        -4432,
+        -4585
+      ],
+      [
+        -4393,
+        -2934
+      ],
+      [
+        -4383,
+        -4517
+      ],
+      [
+        -4359,
+        -4485
+      ],
+      [
+        -4343,
+        -6063
+      ],
+      [
+        -4341,
+        -2971
+      ],
+      [
+        -4320,
+        -4429
+      ],
+      [
+        -4296,
+        -4396
+      ],
+      [
+        -4293,
+        -3015
+      ],
+      [
+        -4290,
+        -3019
+      ],
+      [
+        -4239,
+        -3074
+      ],
+      [
+        -4236,
+        -4307
+      ],
+      [
+        -4233,
+        -4304
+      ],
+      [
+        -4230,
+        -6002
+      ],
+      [
+        -4228,
+        -3089
+      ],
+      [
+        -4202,
+        -4255
+      ],
+      [
+        -4163,
+        -4188
+      ],
+      [
+        -4163,
+        -3182
+      ],
+      [
+        -4151,
+        -3201
+      ],
+      [
+        -4139,
+        -3222
+      ],
+      [
+        -4128,
+        -4118
+      ],
+      [
+        -4124,
+        -4107
+      ],
+      [
+        -4105,
+        -3293
+      ],
+      [
+        -4103,
+        -5934
+      ],
+      [
+        -4094,
+        -4036
+      ],
+      [
+        -4084,
+        -3346
+      ],
+      [
+        -4072,
+        -3969
+      ],
+      [
+        -4059,
+        -3924
+      ],
+      [
+        -4048,
+        -3879
+      ],
+      [
+        -4047,
+        -3478
+      ],
+      [
+        -4044,
+        -3492
+      ],
+      [
+        -4035,
+        -3801
+      ],
+      [
+        -4032,
+        -3569
+      ],
+      [
+        -4031,
+        -3763
+      ],
+      [
+        -4030,
+        -3593
+      ],
+      [
+        -4027,
+        -3699
+      ],
+      [
+        -3901,
+        -5834
+      ],
+      [
+        -3729,
+        -5759
+      ],
+      [
+        -3513,
+        -5668
+      ],
+      [
+        -3250,
+        -5539
+      ],
+      [
+        -3173,
+        -5493
+      ],
+      [
+        -3035,
+        -5399
+      ],
+      [
+        -2901,
+        -5291
+      ],
+      [
+        -2718,
+        -5111
+      ],
+      [
+        -2664,
+        -5049
+      ],
+      [
+        1908,
+        851
+      ]
+    ]
+  },
+  "clips": [
+    {
+      "clip_id": "2023_Spanish_Grand_Prix_ALEALB01_23_20230604_140755",
+      "driver_id": "ALEALB01",
+      "driver_number": 23,
+      "message_timestamp_utc": "2023-06-04T13:08:09.011000+00:00",
+      "lap_number": 4,
+      "lap_assignment_confidence": "high",
+      "transcription": "Okay, so we're doing level 2 LIKO at the moment. Suggest level 3 if you can. Yeah, we can see your big face.",
+      "transcription_chars": 108,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -5104,
+        "y": -6179
+      },
+      "context": {
+        "lap_number": 4,
+        "date_start": "2023-06-04T13:07:33.792000+00:00",
+        "lap_duration": 81.84,
+        "sector_durations": [
+          24.005,
+          33.235,
+          24.6
+        ],
+        "i1_speed": null,
+        "i2_speed": 253,
+        "st_speed": 336,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "SOFT",
+        "stint_number": 1,
+        "tyre_age": 3,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 32.7,
+        "air_temp": 22.5,
+        "rainfall": false,
+        "humidity": 64.0,
+        "position": 16,
+        "gap_ahead": 0.574,
+        "gap_to_leader": 12.61,
+        "under_pressure": true,
+        "samples": 316,
+        "drs_open_fraction": 0.1582,
+        "drs_eligible": true,
+        "brake_variance": 40.8743,
+        "throttle_variance": 42.8552,
+        "brake_applications": 8,
+        "throttle_reversals": 25,
+        "throttle_mean": 58.0949,
+        "speed_max": 337,
+        "speed_mean": 202.1899,
+        "lap_delta": -0.056,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Spanish_Grand_Prix_ALEALB01_23_20230604_144432",
+      "driver_id": "ALEALB01",
+      "driver_number": 23,
+      "message_timestamp_utc": "2023-06-04T13:45:05.596000+00:00",
+      "lap_number": 31,
+      "lap_assignment_confidence": "high",
+      "transcription": "Alex, do you think tyres are okay to push a little more through 3 and maybe 13?",
+      "transcription_chars": 79,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -5444,
+        "y": -3415
+      },
+      "context": {
+        "lap_number": 31,
+        "date_start": "2023-06-04T13:44:41.893000+00:00",
+        "lap_duration": 80.912,
+        "sector_durations": [
+          23.974,
+          32.604,
+          24.334
+        ],
+        "i1_speed": 259,
+        "i2_speed": 271,
+        "st_speed": 306,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 14,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 30.5,
+        "air_temp": 22.1,
+        "rainfall": false,
+        "humidity": 66.0,
+        "position": 17,
+        "gap_ahead": 3.21,
+        "gap_to_leader": 57.279,
+        "under_pressure": false,
+        "samples": 313,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 38.5934,
+        "throttle_variance": 40.9689,
+        "brake_applications": 7,
+        "throttle_reversals": 21,
+        "throttle_mean": 62.1438,
+        "speed_max": 307,
+        "speed_mean": 204.5815,
+        "lap_delta": 0.0,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Spanish_Grand_Prix_ALEALB01_23_20230604_144453",
+      "driver_id": "ALEALB01",
+      "driver_number": 23,
+      "message_timestamp_utc": "2023-06-04T13:45:05.846000+00:00",
+      "lap_number": 31,
+      "lap_assignment_confidence": "high",
+      "transcription": "Yeah, but I just don't want to be close to buses for no reason. I don't have the tire delta yet.",
+      "transcription_chars": 96,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -5354,
+        "y": -3286
+      },
+      "context": {
+        "lap_number": 31,
+        "date_start": "2023-06-04T13:44:41.893000+00:00",
+        "lap_duration": 80.912,
+        "sector_durations": [
+          23.974,
+          32.604,
+          24.334
+        ],
+        "i1_speed": 259,
+        "i2_speed": 271,
+        "st_speed": 306,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 14,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 30.5,
+        "air_temp": 22.1,
+        "rainfall": false,
+        "humidity": 66.0,
+        "position": 17,
+        "gap_ahead": 3.21,
+        "gap_to_leader": 57.279,
+        "under_pressure": false,
+        "samples": 313,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 38.5934,
+        "throttle_variance": 40.9689,
+        "brake_applications": 7,
+        "throttle_reversals": 21,
+        "throttle_mean": 62.1438,
+        "speed_max": 307,
+        "speed_mean": 204.5815,
+        "lap_delta": 0.0,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Spanish_Grand_Prix_ALEALB01_23_20230604_144748",
+      "driver_id": "ALEALB01",
+      "driver_number": 23,
+      "message_timestamp_utc": "2023-06-04T13:47:56.108000+00:00",
+      "lap_number": 33,
+      "lap_assignment_confidence": "high",
+      "transcription": "So Alex, for our stint length, you think we can close the gap to BOTAS if we can?",
+      "transcription_chars": 81,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -4529,
+        "y": -4717
+      },
+      "context": {
+        "lap_number": 33,
+        "date_start": "2023-06-04T13:47:25.249000+00:00",
+        "lap_duration": 81.221,
+        "sector_durations": [
+          23.992,
+          32.749,
+          24.48
+        ],
+        "i1_speed": 259,
+        "i2_speed": 263,
+        "st_speed": 302,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 16,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 30.6,
+        "air_temp": 22.1,
+        "rainfall": false,
+        "humidity": 65.0,
+        "position": 17,
+        "gap_ahead": 2.213,
+        "gap_to_leader": 62.561,
+        "under_pressure": false,
+        "samples": 294,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 38.4414,
+        "throttle_variance": 41.564,
+        "brake_applications": 6,
+        "throttle_reversals": 19,
+        "throttle_mean": 62.2143,
+        "speed_max": 306,
+        "speed_mean": 203.5034,
+        "lap_delta": 0.062,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Spanish_Grand_Prix_ALEALB01_23_20230604_153522",
+      "driver_id": "ALEALB01",
+      "driver_number": 23,
+      "message_timestamp_utc": "2023-06-04T14:35:20.838000+00:00",
+      "lap_number": 65,
+      "lap_assignment_confidence": "high",
+      "transcription": "Well done, Alex. Happy with that as well. That's as high as that car was going to go today. Well done.",
+      "transcription_chars": 102,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 1908,
+        "y": 851
+      },
+      "context": {
+        "lap_number": 65,
+        "date_start": "2023-06-04T14:30:22.563000+00:00",
+        "lap_duration": 79.419,
+        "sector_durations": [
+          23.404,
+          32.022,
+          23.993
+        ],
+        "i1_speed": 273,
+        "i2_speed": 280,
+        "st_speed": 307,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 3,
+        "tyre_age": 27,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 2,
+        "track_temp": 27.4,
+        "air_temp": 21.5,
+        "rainfall": false,
+        "humidity": 68.0,
+        "position": 16,
+        "gap_ahead": 10.408,
+        "gap_to_leader": null,
+        "under_pressure": false,
+        "samples": 1102,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 42.2917,
+        "throttle_variance": 39.6562,
+        "brake_applications": 19,
+        "throttle_reversals": 49,
+        "throttle_mean": 32.2015,
+        "speed_max": 308,
+        "speed_mean": 110.01,
+        "lap_delta": 0.045,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Spanish_Grand_Prix_ALEALB01_23_20230604_153528",
+      "driver_id": "ALEALB01",
+      "driver_number": 23,
+      "message_timestamp_utc": "2023-06-04T14:35:20.838000+00:00",
+      "lap_number": 65,
+      "lap_assignment_confidence": "high",
+      "transcription": "Well done guys, I'm quite happy with that.",
+      "transcription_chars": 42,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 1908,
+        "y": 851
+      },
+      "context": {
+        "lap_number": 65,
+        "date_start": "2023-06-04T14:30:22.563000+00:00",
+        "lap_duration": 79.419,
+        "sector_durations": [
+          23.404,
+          32.022,
+          23.993
+        ],
+        "i1_speed": 273,
+        "i2_speed": 280,
+        "st_speed": 307,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 3,
+        "tyre_age": 27,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 2,
+        "track_temp": 27.4,
+        "air_temp": 21.5,
+        "rainfall": false,
+        "humidity": 68.0,
+        "position": 16,
+        "gap_ahead": 10.408,
+        "gap_to_leader": null,
+        "under_pressure": false,
+        "samples": 1102,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 42.2917,
+        "throttle_variance": 39.6562,
+        "brake_applications": 19,
+        "throttle_reversals": 49,
+        "throttle_mean": 32.2015,
+        "speed_max": 308,
+        "speed_mean": 110.01,
+        "lap_delta": 0.045,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Spanish_Grand_Prix_ALEALB01_23_20230604_153532",
+      "driver_id": "ALEALB01",
+      "driver_number": 23,
+      "message_timestamp_utc": "2023-06-04T14:35:20.838000+00:00",
+      "lap_number": 65,
+      "lap_assignment_confidence": "high",
+      "transcription": "That's another one where all cars finished, so 20 cars and no rain, but P16 still, good job, Pata.",
+      "transcription_chars": 98,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 1908,
+        "y": 851
+      },
+      "context": {
+        "lap_number": 65,
+        "date_start": "2023-06-04T14:30:22.563000+00:00",
+        "lap_duration": 79.419,
+        "sector_durations": [
+          23.404,
+          32.022,
+          23.993
+        ],
+        "i1_speed": 273,
+        "i2_speed": 280,
+        "st_speed": 307,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 3,
+        "tyre_age": 27,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 2,
+        "track_temp": 27.4,
+        "air_temp": 21.5,
+        "rainfall": false,
+        "humidity": 68.0,
+        "position": 16,
+        "gap_ahead": 10.408,
+        "gap_to_leader": null,
+        "under_pressure": false,
+        "samples": 1102,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 42.2917,
+        "throttle_variance": 39.6562,
+        "brake_applications": 19,
+        "throttle_reversals": 49,
+        "throttle_mean": 32.2015,
+        "speed_max": 308,
+        "speed_mean": 110.01,
+        "lap_delta": 0.045,
+        "excluded_reason": null
+      }
+    }
+  ]
+}

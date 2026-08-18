@@ -1,0 +1,258 @@
+{
+  "race_id": "2023_Mexico_City_Grand_Prix",
+  "driver_id": "ALEALB01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 580.2,
+    "driver": 1760.7
+  },
+  "decision_boundary_hz": 1170.4,
+  "separation_ratio": 4.811,
+  "segments_pooled": 15,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_ALEALB01_23_20231029_201302",
+      "lap_number": 7,
+      "transcription": "That alpha is quick on the streets.",
+      "segments": [
+        {
+          "start": 1.339,
+          "end": 2.005,
+          "hnr": 7.874,
+          "centroid": 944.0,
+          "channel": "engineer",
+          "duration_s": 0.666
+        },
+        {
+          "start": 2.285,
+          "end": 2.712,
+          "hnr": 4.213,
+          "centroid": 2211.7,
+          "channel": "driver",
+          "duration_s": 0.427
+        }
+      ],
+      "driver_speech_s": 0.427,
+      "engineer_speech_s": 0.666,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_ALEALB01_23_20231029_203531",
+      "lap_number": 23,
+      "transcription": "They're much quicker than us.",
+      "segments": [
+        {
+          "start": 1.577,
+          "end": 2.711,
+          "hnr": 3.603,
+          "centroid": 1885.6,
+          "channel": "driver",
+          "duration_s": 1.134
+        }
+      ],
+      "driver_speech_s": 1.134,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.134,
+        "voiced_s": 1.04,
+        "f0_mean": 170.8975,
+        "f0_std": 25.6261,
+        "f0_range": 102.7763,
+        "voiced_fraction": 0.5057,
+        "rms_mean": 0.1232,
+        "intensity_mean": 72.7048,
+        "intensity_std": 5.9458,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9595,
+        "shimmer": 15.5286,
+        "hnr": 3.216,
+        "word_count": 5,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_ALEALB01_23_20231029_212425",
+      "lap_number": 41,
+      "transcription": "I'm re-locking way too much Luke. Way too much.",
+      "segments": [
+        {
+          "start": 1.805,
+          "end": 2.592,
+          "hnr": 9.765,
+          "centroid": 773.7,
+          "channel": "engineer",
+          "duration_s": 0.787
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.787,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_ALEALB01_23_20231029_213327",
+      "lap_number": 48,
+      "transcription": "For info to call the McLaren they need to pull to the right hand side to call their car down.",
+      "segments": [
+        {
+          "start": 1.217,
+          "end": 1.991,
+          "hnr": 5.9,
+          "centroid": 450.3,
+          "channel": "engineer",
+          "duration_s": 0.774
+        },
+        {
+          "start": 4.137,
+          "end": 4.564,
+          "hnr": 7.032,
+          "centroid": 454.5,
+          "channel": "engineer",
+          "duration_s": 0.427
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.201,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.201,
+        "voiced_s": 1.107,
+        "f0_mean": 104.3711,
+        "f0_std": 7.0276,
+        "f0_range": 22.4828,
+        "voiced_fraction": 0.6559,
+        "rms_mean": 0.1447,
+        "intensity_mean": 74.4557,
+        "intensity_std": 5.6954,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.1565,
+        "shimmer": 16.5189,
+        "hnr": 6.2144,
+        "word_count": 20,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6412,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_ALEALB01_23_20231029_213537",
+      "lap_number": 50,
+      "transcription": "He's on a different planet, I'm with.",
+      "segments": [
+        {
+          "start": 1.267,
+          "end": 1.72,
+          "hnr": 9.407,
+          "centroid": 842.7,
+          "channel": "engineer",
+          "duration_s": 0.453
+        },
+        {
+          "start": 2.347,
+          "end": 2.853,
+          "hnr": 4.011,
+          "centroid": 1477.4,
+          "channel": "driver",
+          "duration_s": 0.506
+        }
+      ],
+      "driver_speech_s": 0.506,
+      "engineer_speech_s": 0.453,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_ALEALB01_23_20231029_221328",
+      "lap_number": 71,
+      "transcription": "That was a nice turnaround, everyone. Yeah, made all the difference on the start, didn't it? Well done, Alex. Really, really solid drive again. Points, just tally adding up with you. There's not a lot more we could have got out of it today. Impressive into the race, though, in terms of pace.",
+      "segments": [
+        {
+          "start": 1.487,
+          "end": 1.873,
+          "hnr": 12.402,
+          "centroid": 1468.1,
+          "channel": "driver",
+          "duration_s": 0.386
+        },
+        {
+          "start": 4.66,
+          "end": 5.113,
+          "hnr": 12.912,
+          "centroid": 630.7,
+          "channel": "engineer",
+          "duration_s": 0.453
+        },
+        {
+          "start": 5.487,
+          "end": 6.86,
+          "hnr": 10.218,
+          "centroid": 453.2,
+          "channel": "engineer",
+          "duration_s": 1.373
+        },
+        {
+          "start": 8.02,
+          "end": 8.407,
+          "hnr": 9.575,
+          "centroid": 445.5,
+          "channel": "engineer",
+          "duration_s": 0.387
+        },
+        {
+          "start": 9.527,
+          "end": 10.633,
+          "hnr": 11.103,
+          "centroid": 466.95,
+          "channel": "engineer",
+          "duration_s": 1.106
+        }
+      ],
+      "driver_speech_s": 0.386,
+      "engineer_speech_s": 3.319,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.319,
+        "voiced_s": 3.067,
+        "f0_mean": 115.2483,
+        "f0_std": 12.0814,
+        "f0_range": 31.3931,
+        "voiced_fraction": 0.7519,
+        "rms_mean": 0.1196,
+        "intensity_mean": 71.9504,
+        "intensity_std": 6.3895,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1639,
+        "shimmer": 7.6931,
+        "hnr": 10.3696,
+        "word_count": 47,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4443,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    }
+  ]
+}

@@ -1,0 +1,832 @@
+{
+  "meta": {
+    "race_id": "2024_Abu_Dhabi_Grand_Prix",
+    "driver_id": "MAXVER01",
+    "driver_number": 1,
+    "session_key": 9662,
+    "meeting_key": 1252,
+    "gmt_offset": "04:00:00",
+    "location": "Yas Island",
+    "meeting_name": "Abu Dhabi Grand Prix",
+    "driver_full_name": "Max VERSTAPPEN",
+    "driver_acronym": "VER",
+    "team_name": "Red Bull Racing",
+    "headshot_url": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/M/MAXVER01_Max_Verstappen/maxver01.png.transform/1col/image.png",
+    "source": "OpenF1 api.openf1.org/v1 (unofficial, not F1-affiliated)",
+    "track_outline": [
+      [
+        -2195,
+        841
+      ],
+      [
+        -2193,
+        934
+      ],
+      [
+        -2191,
+        790
+      ],
+      [
+        -2188,
+        766
+      ],
+      [
+        -2187,
+        994
+      ],
+      [
+        -2177,
+        712
+      ],
+      [
+        -2164,
+        671
+      ],
+      [
+        -2157,
+        1159
+      ],
+      [
+        -2150,
+        642
+      ],
+      [
+        -2133,
+        1248
+      ],
+      [
+        -2120,
+        603
+      ],
+      [
+        -2100,
+        1355
+      ],
+      [
+        -2094,
+        584
+      ],
+      [
+        -2064,
+        573
+      ],
+      [
+        -2056,
+        1489
+      ],
+      [
+        -2014,
+        568
+      ],
+      [
+        -2002,
+        1649
+      ],
+      [
+        -1972,
+        572
+      ],
+      [
+        -1949,
+        1800
+      ],
+      [
+        -1933,
+        579
+      ],
+      [
+        -1898,
+        1937
+      ],
+      [
+        -1866,
+        593
+      ],
+      [
+        -1820,
+        2143
+      ],
+      [
+        -1819,
+        602
+      ],
+      [
+        -1758,
+        2308
+      ],
+      [
+        -1731,
+        610
+      ],
+      [
+        -1699,
+        2469
+      ],
+      [
+        -1679,
+        606
+      ],
+      [
+        -1648,
+        599
+      ],
+      [
+        -1629,
+        2661
+      ],
+      [
+        -1602,
+        579
+      ],
+      [
+        -1546,
+        2889
+      ],
+      [
+        -1543,
+        531
+      ],
+      [
+        -1517,
+        498
+      ],
+      [
+        -1472,
+        410
+      ],
+      [
+        -1468,
+        3101
+      ],
+      [
+        -1439,
+        315
+      ],
+      [
+        -1409,
+        210
+      ],
+      [
+        -1397,
+        163
+      ],
+      [
+        -1374,
+        3362
+      ],
+      [
+        -1368,
+        44
+      ],
+      [
+        -1338,
+        -79
+      ],
+      [
+        -1297,
+        3573
+      ],
+      [
+        -1203,
+        3832
+      ],
+      [
+        -1146,
+        3994
+      ],
+      [
+        -1107,
+        4108
+      ],
+      [
+        -1039,
+        4302
+      ],
+      [
+        -965,
+        4512
+      ],
+      [
+        -920,
+        4641
+      ],
+      [
+        -847,
+        4850
+      ],
+      [
+        -418,
+        6076
+      ],
+      [
+        -384,
+        6174
+      ],
+      [
+        -327,
+        6337
+      ],
+      [
+        -270,
+        6499
+      ],
+      [
+        -214,
+        6659
+      ],
+      [
+        -147,
+        6851
+      ],
+      [
+        -59,
+        7103
+      ],
+      [
+        44,
+        7399
+      ],
+      [
+        103,
+        7568
+      ],
+      [
+        188,
+        7812
+      ],
+      [
+        267,
+        8036
+      ],
+      [
+        339,
+        8243
+      ],
+      [
+        420,
+        8474
+      ],
+      [
+        474,
+        8630
+      ],
+      [
+        518,
+        8756
+      ],
+      [
+        601,
+        8991
+      ],
+      [
+        690,
+        9246
+      ],
+      [
+        735,
+        9376
+      ],
+      [
+        794,
+        9545
+      ],
+      [
+        838,
+        9673
+      ],
+      [
+        900,
+        9861
+      ],
+      [
+        931,
+        9960
+      ],
+      [
+        970,
+        10082
+      ],
+      [
+        1018,
+        10235
+      ],
+      [
+        1082,
+        10441
+      ],
+      [
+        1114,
+        10540
+      ],
+      [
+        1144,
+        10636
+      ],
+      [
+        1176,
+        10741
+      ],
+      [
+        1222,
+        10887
+      ],
+      [
+        1254,
+        10990
+      ],
+      [
+        1269,
+        11035
+      ],
+      [
+        1296,
+        11123
+      ],
+      [
+        1325,
+        11213
+      ],
+      [
+        1370,
+        11340
+      ],
+      [
+        1381,
+        11368
+      ],
+      [
+        1395,
+        11402
+      ],
+      [
+        1420,
+        11456
+      ],
+      [
+        1466,
+        11538
+      ],
+      [
+        1530,
+        11623
+      ],
+      [
+        1574,
+        -1850
+      ],
+      [
+        1575,
+        -1907
+      ],
+      [
+        1577,
+        -1761
+      ],
+      [
+        1579,
+        -1991
+      ],
+      [
+        1579,
+        11670
+      ],
+      [
+        1589,
+        -1660
+      ],
+      [
+        1590,
+        -2081
+      ],
+      [
+        1594,
+        -1636
+      ],
+      [
+        1603,
+        -2167
+      ],
+      [
+        1613,
+        11697
+      ],
+      [
+        1636,
+        -2330
+      ],
+      [
+        1640,
+        -1513
+      ],
+      [
+        1664,
+        11730
+      ],
+      [
+        1682,
+        -1465
+      ],
+      [
+        1727,
+        -2625
+      ],
+      [
+        1737,
+        11763
+      ],
+      [
+        1759,
+        -1422
+      ],
+      [
+        1780,
+        -2733
+      ],
+      [
+        1805,
+        -1410
+      ],
+      [
+        1825,
+        11774
+      ],
+      [
+        1843,
+        -1403
+      ],
+      [
+        1922,
+        -1398
+      ],
+      [
+        1945,
+        11738
+      ],
+      [
+        1952,
+        -2960
+      ],
+      [
+        1996,
+        11706
+      ],
+      [
+        2016,
+        11690
+      ],
+      [
+        2023,
+        -1402
+      ],
+      [
+        2058,
+        11649
+      ],
+      [
+        2109,
+        11585
+      ],
+      [
+        2125,
+        -1412
+      ],
+      [
+        2144,
+        -3127
+      ],
+      [
+        2194,
+        -1418
+      ],
+      [
+        2250,
+        -3205
+      ],
+      [
+        2325,
+        -1409
+      ],
+      [
+        2510,
+        -3373
+      ],
+      [
+        2627,
+        -3439
+      ],
+      [
+        2759,
+        -3504
+      ],
+      [
+        2975,
+        -3576
+      ],
+      [
+        3200,
+        -3613
+      ],
+      [
+        3399,
+        -3631
+      ],
+      [
+        3512,
+        -3640
+      ],
+      [
+        3847,
+        -3666
+      ],
+      [
+        4024,
+        -3679
+      ],
+      [
+        4237,
+        -3698
+      ],
+      [
+        4341,
+        -3710
+      ],
+      [
+        4494,
+        -3734
+      ],
+      [
+        4667,
+        -3769
+      ],
+      [
+        4936,
+        -3797
+      ],
+      [
+        5173,
+        -3834
+      ],
+      [
+        5259,
+        -3862
+      ],
+      [
+        5363,
+        -3917
+      ],
+      [
+        5476,
+        -4012
+      ],
+      [
+        5610,
+        -4175
+      ],
+      [
+        5651,
+        -4240
+      ],
+      [
+        5683,
+        -4299
+      ]
+    ]
+  },
+  "clips": [
+    {
+      "clip_id": "2024_Abu_Dhabi_Grand_Prix_MAXVER01_1_20241208_162146",
+      "driver_id": "MAXVER01",
+      "driver_number": 1,
+      "message_timestamp_utc": "2024-12-08T12:22:01.471000+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "My dash is not bright enough.",
+      "transcription_chars": 29,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2024_Abu_Dhabi_Grand_Prix_MAXVER01_1_20241208_062336",
+      "driver_id": "MAXVER01",
+      "driver_number": 1,
+      "message_timestamp_utc": "2024-12-08T12:24:14.382989+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "The pit board, we turn to the speed limit board, it's still from F2, it's F1, it's at 60.",
+      "transcription_chars": 89,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2024_Abu_Dhabi_Grand_Prix_MAXVER01_1_20241208_171149",
+      "driver_id": "MAXVER01",
+      "driver_number": 1,
+      "message_timestamp_utc": "2024-12-08T13:12:14.271667+00:00",
+      "lap_number": 6,
+      "lap_assignment_confidence": "high",
+      "transcription": "I mean, I was in Super Unlucky. I was all the way up the inside.",
+      "transcription_chars": 64,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": -4.3,
+        "category": "Other",
+        "flag": null,
+        "scope": null,
+        "sector": null,
+        "message": "CAR 22 (TSU) TIME 1:30.115 DELETED - TRACK LIMITS AT TURN 1 LAP 4 17:09:01"
+      },
+      "overtake_nearby": {
+        "seconds_after_radio": 31.9,
+        "direction": "made",
+        "other_driver_number": 18,
+        "position": 9
+      },
+      "track_position": {
+        "x": 970,
+        "y": 10082
+      },
+      "context": {
+        "lap_number": 6,
+        "date_start": "2024-12-08T13:11:47.309000+00:00",
+        "lap_duration": 89.412,
+        "sector_durations": [
+          18.012,
+          38.101,
+          33.299
+        ],
+        "i1_speed": 290,
+        "i2_speed": 327,
+        "st_speed": 322,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 1,
+        "tyre_age": 5,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 3,
+        "track_temp": 31.8,
+        "air_temp": 26.8,
+        "rainfall": false,
+        "humidity": 50.0,
+        "position": 9,
+        "gap_ahead": 0.876,
+        "gap_to_leader": 10.898,
+        "under_pressure": true,
+        "samples": 337,
+        "drs_open_fraction": 0.1751,
+        "drs_eligible": true,
+        "brake_variance": 37.4875,
+        "throttle_variance": 42.4587,
+        "brake_applications": 6,
+        "throttle_reversals": 19,
+        "throttle_mean": 66.6528,
+        "speed_max": 337,
+        "speed_mean": 208.4955,
+        "lap_delta": -0.401,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Abu_Dhabi_Grand_Prix_MAXVER01_1_20241208_172601",
+      "driver_id": "MAXVER01",
+      "driver_number": 1,
+      "message_timestamp_utc": "2024-12-08T13:26:24.952000+00:00",
+      "lap_number": 15,
+      "lap_assignment_confidence": "high",
+      "transcription": "My tires are getting way too hot. I can't brake.",
+      "transcription_chars": 48,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": 0.0,
+        "category": "Other",
+        "flag": null,
+        "scope": null,
+        "sector": null,
+        "message": "FIA STEWARDS: 5 SECOND TIME PENALTY FOR CAR 24 (ZHO) - FALSE START"
+      },
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 1727,
+        "y": -2625
+      },
+      "context": {
+        "lap_number": 15,
+        "date_start": "2024-12-08T13:25:17.267000+00:00",
+        "lap_duration": 89.876,
+        "sector_durations": [
+          18.019,
+          38.636,
+          33.221
+        ],
+        "i1_speed": 286,
+        "i2_speed": 297,
+        "st_speed": 308,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 1,
+        "tyre_age": 14,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 2,
+        "track_temp": 31.3,
+        "air_temp": 26.8,
+        "rainfall": false,
+        "humidity": 52.0,
+        "position": 5,
+        "gap_ahead": 3.992,
+        "gap_to_leader": 18.759,
+        "under_pressure": false,
+        "samples": 336,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 39.5005,
+        "throttle_variance": 42.807,
+        "brake_applications": 6,
+        "throttle_reversals": 17,
+        "throttle_mean": 66.247,
+        "speed_max": 312,
+        "speed_mean": 208.5119,
+        "lap_delta": -0.171,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Abu_Dhabi_Grand_Prix_MAXVER01_1_20241208_174845",
+      "driver_id": "MAXVER01",
+      "driver_number": 1,
+      "message_timestamp_utc": "2024-12-08T13:48:59.071000+00:00",
+      "lap_number": 30,
+      "lap_assignment_confidence": "high",
+      "transcription": "Can we ask for 20 seconds? Stupid idiots.",
+      "transcription_chars": 41,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": 14.9,
+        "category": "Other",
+        "flag": null,
+        "scope": null,
+        "sector": null,
+        "message": "CAR 30 (LAW) LAP DELETED - TRACK LIMITS AT TURN 6 LAP 29 17:48:05 (PIT)"
+      },
+      "overtake_nearby": {
+        "seconds_after_radio": -29.0,
+        "direction": "lost",
+        "other_driver_number": 18,
+        "position": 10
+      },
+      "track_position": {
+        "x": -2195,
+        "y": 841
+      },
+      "context": {
+        "lap_number": 30,
+        "date_start": "2024-12-08T13:47:48.254000+00:00",
+        "lap_duration": 119.495,
+        "sector_durations": [
+          49.136,
+          38.137,
+          32.222
+        ],
+        "i1_speed": 288,
+        "i2_speed": 297,
+        "st_speed": 309,
+        "is_pit_out_lap": true,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 0,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 2,
+        "track_temp": 30.8,
+        "air_temp": 26.4,
+        "rainfall": false,
+        "humidity": 55.0,
+        "position": 4,
+        "gap_ahead": 9.324,
+        "gap_to_leader": 11.441,
+        "under_pressure": false,
+        "samples": 457,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 44.1211,
+        "throttle_variance": 43.18,
+        "brake_applications": 8,
+        "throttle_reversals": 33,
+        "throttle_mean": 56.6389,
+        "speed_max": 313,
+        "speed_mean": 160.0153,
+        "lap_delta": null,
+        "excluded_reason": "out_lap"
+      }
+    }
+  ]
+}

@@ -1,0 +1,440 @@
+{
+  "meta": {
+    "race_id": "2023_S\u00e3o_Paulo_Grand_Prix",
+    "driver_id": "SERPER01",
+    "driver_number": 11,
+    "session_key": 9205,
+    "meeting_key": 1224,
+    "gmt_offset": "-03:00:00",
+    "location": "S\u00e3o Paulo",
+    "meeting_name": "S\u00e3o Paulo Grand Prix",
+    "driver_full_name": "Sergio PEREZ",
+    "driver_acronym": "PER",
+    "team_name": "Red Bull Racing",
+    "headshot_url": "https://www.formula1.com/content/dam/fom-website/drivers/S/SERPER01_Sergio_Perez/serper01.png.transform/1col/image.png",
+    "source": "OpenF1 api.openf1.org/v1 (unofficial, not F1-affiliated)",
+    "track_outline": [
+      [
+        -3606,
+        -2572
+      ],
+      [
+        -3597,
+        -2732
+      ],
+      [
+        -3595,
+        -2421
+      ],
+      [
+        -3592,
+        -4762
+      ],
+      [
+        -3586,
+        -2831
+      ],
+      [
+        -3576,
+        -2328
+      ],
+      [
+        -3573,
+        -2915
+      ],
+      [
+        -3557,
+        -3002
+      ],
+      [
+        -3544,
+        -2229
+      ],
+      [
+        -3518,
+        -2175
+      ],
+      [
+        -3511,
+        -3206
+      ],
+      [
+        -3481,
+        -3307
+      ],
+      [
+        -3467,
+        -2106
+      ],
+      [
+        -3450,
+        -3394
+      ],
+      [
+        -3428,
+        -2077
+      ],
+      [
+        -3422,
+        -2073
+      ],
+      [
+        -3418,
+        -3469
+      ],
+      [
+        -3359,
+        -3582
+      ],
+      [
+        -3301,
+        -3669
+      ],
+      [
+        -3298,
+        -2044
+      ],
+      [
+        -3282,
+        -2045
+      ],
+      [
+        -3229,
+        -3758
+      ],
+      [
+        -3224,
+        -2053
+      ],
+      [
+        -3189,
+        -2063
+      ],
+      [
+        -3146,
+        -2079
+      ],
+      [
+        -3110,
+        -3874
+      ],
+      [
+        -3097,
+        -2102
+      ],
+      [
+        -3027,
+        -3934
+      ],
+      [
+        -2993,
+        -2155
+      ],
+      [
+        -2956,
+        -3975
+      ],
+      [
+        -2945,
+        -2180
+      ],
+      [
+        -2936,
+        -7228
+      ],
+      [
+        -2891,
+        -2208
+      ],
+      [
+        -2878,
+        -4013
+      ],
+      [
+        -2778,
+        -4050
+      ],
+      [
+        -2756,
+        -2265
+      ],
+      [
+        -2660,
+        -4076
+      ],
+      [
+        -2642,
+        -2290
+      ],
+      [
+        -2560,
+        -2293
+      ],
+      [
+        -2479,
+        -4085
+      ],
+      [
+        -2433,
+        -2266
+      ],
+      [
+        -2331,
+        -4069
+      ],
+      [
+        -2169,
+        -4031
+      ],
+      [
+        -1942,
+        -3920
+      ],
+      [
+        -1857,
+        -3855
+      ],
+      [
+        -1703,
+        -3700
+      ],
+      [
+        -1623,
+        -3599
+      ],
+      [
+        -1502,
+        -3424
+      ],
+      [
+        -1405,
+        -3281
+      ]
+    ]
+  },
+  "clips": [
+    {
+      "clip_id": "2023_S\u00e3o_Paulo_Grand_Prix_SERPER01_11_20231105_161012",
+      "driver_id": "SERPER01",
+      "driver_number": 11,
+      "message_timestamp_utc": "2023-11-05T16:10:31.065000+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "Reminder, we can't be impeding anyone, we can stay to the left.",
+      "transcription_chars": 63,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": -29.1,
+        "category": "Flag",
+        "flag": "GREEN",
+        "scope": "Track",
+        "sector": null,
+        "message": "GREEN LIGHT - PIT EXIT OPEN"
+      },
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2023_S\u00e3o_Paulo_Grand_Prix_SERPER01_11_20231105_165756",
+      "driver_id": "SERPER01",
+      "driver_number": 11,
+      "message_timestamp_utc": "2023-11-05T16:58:40+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "At 71 laps today, got the faster car than I was upon. It's a bit of the old school race under control.",
+      "transcription_chars": 102,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2023_S\u00e3o_Paulo_Grand_Prix_SERPER01_11_20231105_172732",
+      "driver_id": "SERPER01",
+      "driver_number": 11,
+      "message_timestamp_utc": "2023-11-05T17:27:50.384000+00:00",
+      "lap_number": 3,
+      "lap_assignment_confidence": "high",
+      "transcription": "Do effectively a formation lap to the grid and then standing start.",
+      "transcription_chars": 67,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": 0.6,
+        "category": "Flag",
+        "flag": "CLEAR",
+        "scope": "Track",
+        "sector": null,
+        "message": "TRACK CLEAR"
+      },
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -2936,
+        "y": -7228
+      },
+      "context": {
+        "lap_number": 3,
+        "date_start": "2023-11-05T17:08:00.522000+00:00",
+        "lap_duration": 1531.246,
+        "sector_durations": [
+          null,
+          45.908,
+          55.52
+        ],
+        "i1_speed": 282,
+        "i2_speed": 201,
+        "st_speed": null,
+        "is_pit_out_lap": true,
+        "pit_duration": null,
+        "compound": "SOFT",
+        "stint_number": 3,
+        "tyre_age": 3,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 8,
+        "track_temp": 45.3,
+        "air_temp": 20.5,
+        "rainfall": false,
+        "humidity": 60.0,
+        "position": 7,
+        "gap_ahead": 1.746,
+        "gap_to_leader": 10.631,
+        "under_pressure": false,
+        "samples": 5759,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 17.8615,
+        "throttle_variance": 14.3432,
+        "brake_applications": 25,
+        "throttle_reversals": 56,
+        "throttle_mean": 2.5734,
+        "speed_max": 284,
+        "speed_mean": 9.6699,
+        "lap_delta": null,
+        "excluded_reason": "out_lap"
+      }
+    },
+    {
+      "clip_id": "2023_S\u00e3o_Paulo_Grand_Prix_SERPER01_11_20231105_175742",
+      "driver_id": "SERPER01",
+      "driver_number": 11,
+      "message_timestamp_utc": "2023-11-05T17:58:10.222000+00:00",
+      "lap_number": 22,
+      "lap_assignment_confidence": "high",
+      "transcription": "Why didn't we follow them? We should be alright. Don't worry about them. You've got the pace.",
+      "transcription_chars": 93,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": {
+        "seconds_after_radio": -36.7,
+        "direction": "made",
+        "other_driver_number": 27,
+        "position": 9
+      },
+      "track_position": {
+        "x": -3606,
+        "y": -2572
+      },
+      "context": {
+        "lap_number": 22,
+        "date_start": "2023-11-05T17:57:33.675000+00:00",
+        "lap_duration": 75.998,
+        "sector_durations": [
+          19.439,
+          39.119,
+          17.44
+        ],
+        "i1_speed": 320,
+        "i2_speed": 240,
+        "st_speed": 294,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 4,
+        "tyre_age": 1,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 48.3,
+        "air_temp": 20.6,
+        "rainfall": false,
+        "humidity": 59.0,
+        "position": 9,
+        "gap_ahead": 0.367,
+        "gap_to_leader": 36.509,
+        "under_pressure": true,
+        "samples": 282,
+        "drs_open_fraction": 0.156,
+        "drs_eligible": true,
+        "brake_variance": 38.4895,
+        "throttle_variance": 43.098,
+        "brake_applications": 7,
+        "throttle_reversals": 25,
+        "throttle_mean": 60.6773,
+        "speed_max": 332,
+        "speed_mean": 201.8156,
+        "lap_delta": -0.058,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_S\u00e3o_Paulo_Grand_Prix_SERPER01_11_20231105_190910",
+      "driver_id": "SERPER01",
+      "driver_number": 11,
+      "message_timestamp_utc": "2023-11-05T19:04:12.848000+00:00",
+      "lap_number": 71,
+      "lap_assignment_confidence": "high",
+      "transcription": "Checo, that was a big drive. Unfortunately, you just missed out there, mate. Yeah. Ah. Yeah. Then I like to say we shouldn't have followed Lewis there. Only 15. Yeah, but anyway, good points. He just picked you. One hell of a fight. Yeah, that was a strong drive, Checo. So, so unlucky on that last lap, but you gave it everything. And good points versus, you know, for the P2. Yeah, exactly. Well done, well done, guys. A little expensive with Bernie, though. I mean, it could have been closer. It was 0.000, but there you go. Haha, there you go. Oh, exactly. Anyway, this way it is.",
+      "transcription_chars": 584,
+      "is_compilation": true,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -3592,
+        "y": -4762
+      },
+      "context": {
+        "lap_number": 71,
+        "date_start": "2023-11-05T18:59:30.289000+00:00",
+        "lap_duration": 75.939,
+        "sector_durations": [
+          19.508,
+          39.289,
+          17.142
+        ],
+        "i1_speed": 302,
+        "i2_speed": 252,
+        "st_speed": 305,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "SOFT",
+        "stint_number": 5,
+        "tyre_age": 27,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 2,
+        "track_temp": 36.5,
+        "air_temp": 19.8,
+        "rainfall": false,
+        "humidity": 60.0,
+        "position": 4,
+        "gap_ahead": 24.237,
+        "gap_to_leader": null,
+        "under_pressure": false,
+        "samples": 1065,
+        "drs_open_fraction": 0.0235,
+        "drs_eligible": true,
+        "brake_variance": 34.2948,
+        "throttle_variance": 34.457,
+        "brake_applications": 19,
+        "throttle_reversals": 66,
+        "throttle_mean": 23.5634,
+        "speed_max": 329,
+        "speed_mean": 108.0676,
+        "lap_delta": null,
+        "excluded_reason": "non_green"
+      }
+    }
+  ]
+}

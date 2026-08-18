@@ -1,0 +1,851 @@
+{
+  "race_id": "2023_Saudi_Arabian_Grand_Prix",
+  "driver_id": "FERALO01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 1224.6,
+    "driver": 2287.9
+  },
+  "decision_boundary_hz": 1756.3,
+  "separation_ratio": 3.356,
+  "segments_pooled": 50,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Saudi_Arabian_Grand_Prix_FERALO01_14_20230319_170517",
+      "lap_number": 1,
+      "transcription": "We can go to strat 12 whenever you're ready. Strat 12, Paris is 0.8 behind.",
+      "segments": [
+        {
+          "start": 1.401,
+          "end": 1.855,
+          "hnr": 5.359,
+          "centroid": 1453.9,
+          "channel": "engineer",
+          "duration_s": 0.454
+        },
+        {
+          "start": 2.615,
+          "end": 3.121,
+          "hnr": 9.711,
+          "centroid": 1039.7,
+          "channel": "engineer",
+          "duration_s": 0.506
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.96,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 0.96,
+        "voiced_s": 0.853,
+        "f0_mean": 122.3501,
+        "f0_std": 8.9326,
+        "f0_range": 26.1116,
+        "voiced_fraction": 0.6438,
+        "rms_mean": 0.1097,
+        "intensity_mean": 70.5756,
+        "intensity_std": 5.7333,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.5111,
+        "shimmer": 20.0189,
+        "hnr": 7.5372,
+        "word_count": 15,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4419,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Saudi_Arabian_Grand_Prix_FERALO01_14_20230319_170753",
+      "lap_number": 3,
+      "transcription": "Okay, Fernanda, so we have got a five second penalty at the pit stop for grid position at the start, so we will bear that in mind. Five second penalty at the first pit stop. Copy.",
+      "segments": [
+        {
+          "start": 2.792,
+          "end": 3.779,
+          "hnr": 6.06,
+          "centroid": 1139.9,
+          "channel": "engineer",
+          "duration_s": 0.987
+        },
+        {
+          "start": 4.125,
+          "end": 4.525,
+          "hnr": 9.165,
+          "centroid": 1354.3,
+          "channel": "engineer",
+          "duration_s": 0.4
+        },
+        {
+          "start": 6.539,
+          "end": 6.992,
+          "hnr": 6.42,
+          "centroid": 1520.1,
+          "channel": "engineer",
+          "duration_s": 0.453
+        },
+        {
+          "start": 8.179,
+          "end": 8.672,
+          "hnr": 8.109,
+          "centroid": 860.9,
+          "channel": "engineer",
+          "duration_s": 0.493
+        },
+        {
+          "start": 10.592,
+          "end": 12.019,
+          "hnr": -0.618,
+          "centroid": 1223.5,
+          "channel": "engineer",
+          "duration_s": 1.427
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.76,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.76,
+        "voiced_s": 3.667,
+        "f0_mean": 122.0072,
+        "f0_std": 23.8649,
+        "f0_range": 99.3724,
+        "voiced_fraction": 0.5488,
+        "rms_mean": 0.1194,
+        "intensity_mean": 72.9601,
+        "intensity_std": 4.8233,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1864,
+        "shimmer": 10.6785,
+        "hnr": 3.6853,
+        "word_count": 36,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5925,
+        "word_count_estimated": true,
+        "segments_spliced": 5
+      }
+    },
+    {
+      "clip_id": "2023_Saudi_Arabian_Grand_Prix_FERALO01_14_20230319_171610",
+      "lap_number": 9,
+      "transcription": "But plan A, definitely plan A. Yeah, I'm trying, mate. I'm trying.",
+      "segments": [
+        {
+          "start": 3.975,
+          "end": 4.441,
+          "hnr": 9.041,
+          "centroid": 812.2,
+          "channel": "engineer",
+          "duration_s": 0.466
+        },
+        {
+          "start": 4.801,
+          "end": 5.255,
+          "hnr": 11.117,
+          "centroid": 714.3,
+          "channel": "engineer",
+          "duration_s": 0.454
+        },
+        {
+          "start": 5.841,
+          "end": 8.281,
+          "hnr": 3.341,
+          "centroid": 1124.4,
+          "channel": "engineer",
+          "duration_s": 2.44
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.36,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.36,
+        "voiced_s": 3.267,
+        "f0_mean": 140.9315,
+        "f0_std": 41.6094,
+        "f0_range": 137.4683,
+        "voiced_fraction": 0.5509,
+        "rms_mean": 0.1211,
+        "intensity_mean": 70.9855,
+        "intensity_std": 6.5444,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7782,
+        "shimmer": 10.6213,
+        "hnr": 5.8741,
+        "word_count": 12,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2197,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Saudi_Arabian_Grand_Prix_FERALO01_14_20230319_172008",
+      "lap_number": 11,
+      "transcription": "So, Fernando, the hard is not looking great so far, so we'll be looking at extending.",
+      "segments": [
+        {
+          "start": 2.827,
+          "end": 4.253,
+          "hnr": 8.293,
+          "centroid": 1231.8,
+          "channel": "engineer",
+          "duration_s": 1.426
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.426,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.426,
+        "voiced_s": 1.12,
+        "f0_mean": 145.7535,
+        "f0_std": 14.0876,
+        "f0_range": 49.9481,
+        "voiced_fraction": 0.5225,
+        "rms_mean": 0.1088,
+        "intensity_mean": 68.4273,
+        "intensity_std": 10.6211,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7913,
+        "shimmer": 12.1182,
+        "hnr": 8.5285,
+        "word_count": 16,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Saudi_Arabian_Grand_Prix_FERALO01_14_20230319_172401",
+      "lap_number": 13,
+      "transcription": "Papyrus feels good. We can keep going.",
+      "segments": [
+        {
+          "start": 2.533,
+          "end": 5.613,
+          "hnr": 1.746,
+          "centroid": 1368.9,
+          "channel": "engineer",
+          "duration_s": 3.08
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.08,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.08,
+        "voiced_s": 2.987,
+        "f0_mean": 170.6029,
+        "f0_std": 51.1523,
+        "f0_range": 133.5971,
+        "voiced_fraction": 0.4115,
+        "rms_mean": 0.1791,
+        "intensity_mean": 75.7013,
+        "intensity_std": 5.4351,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.3707,
+        "shimmer": 7.5649,
+        "hnr": 1.6472,
+        "word_count": 7,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Saudi_Arabian_Grand_Prix_FERALO01_14_20230319_172801",
+      "lap_number": 16,
+      "transcription": "So, Founder, the only thing you can do to save the rears a bit more is in turn seven. A little bit management, turn seven will help the rears. Russell's still 7.3 behind. Also, we're happy. Copy. Another click forward, brake bumps, probably good.",
+      "segments": [
+        {
+          "start": 1.804,
+          "end": 2.564,
+          "hnr": 7.676,
+          "centroid": 1646.7,
+          "channel": "engineer",
+          "duration_s": 0.76
+        },
+        {
+          "start": 3.297,
+          "end": 3.657,
+          "hnr": 5.703,
+          "centroid": 2633.1,
+          "channel": "driver",
+          "duration_s": 0.36
+        },
+        {
+          "start": 8.204,
+          "end": 8.631,
+          "hnr": 16.457,
+          "centroid": 1196.9,
+          "channel": "engineer",
+          "duration_s": 0.427
+        },
+        {
+          "start": 10.484,
+          "end": 12.337,
+          "hnr": 6.022,
+          "centroid": 991.6,
+          "channel": "engineer",
+          "duration_s": 1.853
+        }
+      ],
+      "driver_speech_s": 0.36,
+      "engineer_speech_s": 3.04,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.04,
+        "voiced_s": 2.947,
+        "f0_mean": 120.0736,
+        "f0_std": 30.7302,
+        "f0_range": 100.6707,
+        "voiced_fraction": 0.6958,
+        "rms_mean": 0.105,
+        "intensity_mean": 71.8346,
+        "intensity_std": 4.7671,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.3046,
+        "shimmer": 11.4818,
+        "hnr": 7.6324,
+        "word_count": 39,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7114,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Saudi_Arabian_Grand_Prix_FERALO01_14_20230319_173018",
+      "lap_number": 17,
+      "transcription": "Still on target because I'm still on level four.",
+      "segments": [
+        {
+          "start": 2.699,
+          "end": 6.819,
+          "hnr": 2.264,
+          "centroid": 1312.6,
+          "channel": "engineer",
+          "duration_s": 4.12
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 4.12,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 4.12,
+        "voiced_s": 4.027,
+        "f0_mean": 150.9556,
+        "f0_std": 51.3732,
+        "f0_range": 121.834,
+        "voiced_fraction": 0.5184,
+        "rms_mean": 0.1634,
+        "intensity_mean": 74.9471,
+        "intensity_std": 5.53,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5105,
+        "shimmer": 9.2597,
+        "hnr": 2.2213,
+        "word_count": 9,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Saudi_Arabian_Grand_Prix_FERALO01_14_20230319_174233",
+      "lap_number": 23,
+      "transcription": "Yeah, tires do feel very good. I like this tire. Copy, mate. Copy.",
+      "segments": [
+        {
+          "start": 3.656,
+          "end": 7.176,
+          "hnr": 5.6,
+          "centroid": 1114.8,
+          "channel": "engineer",
+          "duration_s": 3.52
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.52,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.52,
+        "voiced_s": 3.08,
+        "f0_mean": 165.0552,
+        "f0_std": 31.457,
+        "f0_range": 48.9784,
+        "voiced_fraction": 0.4065,
+        "rms_mean": 0.1014,
+        "intensity_mean": 67.9435,
+        "intensity_std": 8.9367,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6297,
+        "shimmer": 10.714,
+        "hnr": 7.0326,
+        "word_count": 13,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Saudi_Arabian_Grand_Prix_FERALO01_14_20230319_175422",
+      "lap_number": 31,
+      "transcription": "So, Russell is pushing on a bit now. He's 1.7 behind. He did a 34.0 last lap. So, this lap he did a 33.7. He's trying to get into the DRS to protect himself from Hamilton. Copy, give me updated. Everyone.",
+      "segments": [
+        {
+          "start": 2.453,
+          "end": 2.867,
+          "hnr": 5.919,
+          "centroid": 1323.9,
+          "channel": "engineer",
+          "duration_s": 0.414
+        },
+        {
+          "start": 3.027,
+          "end": 3.467,
+          "hnr": 9.178,
+          "centroid": 2314.1,
+          "channel": "driver",
+          "duration_s": 0.44
+        },
+        {
+          "start": 6.707,
+          "end": 7.253,
+          "hnr": 14.289,
+          "centroid": 888.1,
+          "channel": "engineer",
+          "duration_s": 0.546
+        },
+        {
+          "start": 7.973,
+          "end": 8.533,
+          "hnr": 3.652,
+          "centroid": 2881.9,
+          "channel": "driver",
+          "duration_s": 0.56
+        },
+        {
+          "start": 9.613,
+          "end": 10.253,
+          "hnr": 5.615,
+          "centroid": 2094.8,
+          "channel": "driver",
+          "duration_s": 0.64
+        },
+        {
+          "start": 14.587,
+          "end": 17.32,
+          "hnr": 5.023,
+          "centroid": 1090.9,
+          "channel": "engineer",
+          "duration_s": 2.733
+        }
+      ],
+      "driver_speech_s": 1.64,
+      "engineer_speech_s": 3.693,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.64,
+        "voiced_s": 1.547,
+        "f0_mean": 132.6467,
+        "f0_std": 62.2324,
+        "f0_range": 250.2874,
+        "voiced_fraction": 0.4844,
+        "rms_mean": 0.0501,
+        "intensity_mean": 65.8343,
+        "intensity_std": 4.2439,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8675,
+        "shimmer": 12.8048,
+        "hnr": 3.3629,
+        "word_count": 13,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.773,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": {
+        "duration_s": 3.693,
+        "voiced_s": 3.587,
+        "f0_mean": 119.9548,
+        "f0_std": 38.7041,
+        "f0_range": 111.481,
+        "voiced_fraction": 0.863,
+        "rms_mean": 0.1322,
+        "intensity_mean": 72.7066,
+        "intensity_std": 6.0351,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.165,
+        "shimmer": 9.6797,
+        "hnr": 6.3218,
+        "word_count": 28,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7516,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Saudi_Arabian_Grand_Prix_FERALO01_14_20230319_175633",
+      "lap_number": 32,
+      "transcription": "So, Russell, two seconds back, he's pretty much matching that lap time.",
+      "segments": [
+        {
+          "start": 1.567,
+          "end": 2.62,
+          "hnr": 6.881,
+          "centroid": 1452.55,
+          "channel": "engineer",
+          "duration_s": 1.053
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.053,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.053,
+        "voiced_s": 0.867,
+        "f0_mean": 125.7824,
+        "f0_std": 13.2894,
+        "f0_range": 43.3288,
+        "voiced_fraction": 0.4444,
+        "rms_mean": 0.1107,
+        "intensity_mean": 70.1234,
+        "intensity_std": 9.4224,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.6924,
+        "shimmer": 18.8449,
+        "hnr": 7.0066,
+        "word_count": 12,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Saudi_Arabian_Grand_Prix_FERALO01_14_20230319_180305",
+      "lap_number": 36,
+      "transcription": "We are much faster so let's keep an eye on the safety car in case it happens. The rest is under control.",
+      "segments": [
+        {
+          "start": 1.833,
+          "end": 8.3,
+          "hnr": 5.451,
+          "centroid": 1207.7,
+          "channel": "engineer",
+          "duration_s": 6.467
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 6.467,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 6.467,
+        "voiced_s": 6.373,
+        "f0_mean": 124.5699,
+        "f0_std": 45.421,
+        "f0_range": 123.1427,
+        "voiced_fraction": 0.8152,
+        "rms_mean": 0.1746,
+        "intensity_mean": 76.2716,
+        "intensity_std": 5.2626,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.1133,
+        "shimmer": 10.9694,
+        "hnr": 5.3405,
+        "word_count": 22,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Saudi_Arabian_Grand_Prix_FERALO01_14_20230319_181222",
+      "lap_number": 42,
+      "transcription": "So, last lap was seven tenths quicker than everyone else. Seven tenths quicker, you were. How many laps to the end? So, at the end of this one, it's nine more laps. Nine. And both Ferraris are outside the safety car windows, so it's just the two Mercedes. Copy. Level four are knockouts. Copy. Understood.",
+      "segments": [
+        {
+          "start": 2.375,
+          "end": 2.801,
+          "hnr": 4.316,
+          "centroid": 2344.1,
+          "channel": "driver",
+          "duration_s": 0.426
+        },
+        {
+          "start": 4.108,
+          "end": 4.575,
+          "hnr": 13.22,
+          "centroid": 1648.7,
+          "channel": "engineer",
+          "duration_s": 0.467
+        },
+        {
+          "start": 6.321,
+          "end": 7.628,
+          "hnr": 6.142,
+          "centroid": 1583.5,
+          "channel": "engineer",
+          "duration_s": 1.307
+        },
+        {
+          "start": 9.041,
+          "end": 9.481,
+          "hnr": 8.384,
+          "centroid": 1671.3,
+          "channel": "engineer",
+          "duration_s": 0.44
+        },
+        {
+          "start": 11.615,
+          "end": 12.121,
+          "hnr": 12.607,
+          "centroid": 680.7,
+          "channel": "engineer",
+          "duration_s": 0.506
+        },
+        {
+          "start": 13.721,
+          "end": 14.348,
+          "hnr": 10.15,
+          "centroid": 1921.6,
+          "channel": "driver",
+          "duration_s": 0.627
+        },
+        {
+          "start": 14.975,
+          "end": 17.521,
+          "hnr": 7.728,
+          "centroid": 891.8,
+          "channel": "engineer",
+          "duration_s": 2.546
+        },
+        {
+          "start": 17.535,
+          "end": 18.468,
+          "hnr": 7.214,
+          "centroid": 1825.7,
+          "channel": "driver",
+          "duration_s": 0.933
+        }
+      ],
+      "driver_speech_s": 1.986,
+      "engineer_speech_s": 5.266,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.986,
+        "voiced_s": 1.88,
+        "f0_mean": 151.4513,
+        "f0_std": 36.4916,
+        "f0_range": 133.3176,
+        "voiced_fraction": 0.5097,
+        "rms_mean": 0.0788,
+        "intensity_mean": 66.9182,
+        "intensity_std": 5.6668,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.4084,
+        "shimmer": 11.125,
+        "hnr": 6.3207,
+        "word_count": 15,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.8766,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": {
+        "duration_s": 5.266,
+        "voiced_s": 5.133,
+        "f0_mean": 126.8242,
+        "f0_std": 40.3981,
+        "f0_range": 116.9418,
+        "voiced_fraction": 0.6699,
+        "rms_mean": 0.105,
+        "intensity_mean": 68.3592,
+        "intensity_std": 7.5575,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4986,
+        "shimmer": 10.3713,
+        "hnr": 8.5294,
+        "word_count": 40,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6074,
+        "word_count_estimated": true,
+        "segments_spliced": 5
+      }
+    },
+    {
+      "clip_id": "2023_Saudi_Arabian_Grand_Prix_FERALO01_14_20230319_182300",
+      "lap_number": 49,
+      "transcription": "So currently, Russell is 4.3 behind. It'd be nice to have five seconds in just in case, but we think we're all clean.",
+      "segments": [
+        {
+          "start": 3.272,
+          "end": 3.939,
+          "hnr": 9.07,
+          "centroid": 1502.8,
+          "channel": "engineer",
+          "duration_s": 0.667
+        },
+        {
+          "start": 4.872,
+          "end": 5.525,
+          "hnr": 9.371,
+          "centroid": 813.8,
+          "channel": "engineer",
+          "duration_s": 0.653
+        },
+        {
+          "start": 5.952,
+          "end": 6.339,
+          "hnr": 7.233,
+          "centroid": 1477.9,
+          "channel": "engineer",
+          "duration_s": 0.387
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.707,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.707,
+        "voiced_s": 1.613,
+        "f0_mean": 126.0158,
+        "f0_std": 9.0523,
+        "f0_range": 28.9305,
+        "voiced_fraction": 0.6391,
+        "rms_mean": 0.0831,
+        "intensity_mean": 69.5864,
+        "intensity_std": 6.0134,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8325,
+        "shimmer": 9.5675,
+        "hnr": 7.3107,
+        "word_count": 23,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4434,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Saudi_Arabian_Grand_Prix_FERALO01_14_20230319_183023",
+      "lap_number": 50,
+      "transcription": "Well done, guys. Fantastic. Yeah, well done, man. Proper driving, well done. I still need to buy some beers in Australia. Well done, guys. Well deserved.",
+      "segments": [
+        {
+          "start": 1.428,
+          "end": 3.588,
+          "hnr": 2.92,
+          "centroid": 1341.8,
+          "channel": "engineer",
+          "duration_s": 2.16
+        },
+        {
+          "start": 3.868,
+          "end": 4.375,
+          "hnr": 4.6,
+          "centroid": 1308.7,
+          "channel": "engineer",
+          "duration_s": 0.507
+        },
+        {
+          "start": 5.041,
+          "end": 5.628,
+          "hnr": 10.235,
+          "centroid": 835.6,
+          "channel": "engineer",
+          "duration_s": 0.587
+        },
+        {
+          "start": 6.708,
+          "end": 11.548,
+          "hnr": 5.927,
+          "centroid": 1477.95,
+          "channel": "engineer",
+          "duration_s": 4.84
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 8.094,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 8.094,
+        "voiced_s": 7.933,
+        "f0_mean": 132.4364,
+        "f0_std": 41.4587,
+        "f0_range": 128.3144,
+        "voiced_fraction": 0.6071,
+        "rms_mean": 0.1442,
+        "intensity_mean": 72.0213,
+        "intensity_std": 7.0571,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.388,
+        "shimmer": 9.037,
+        "hnr": 5.2161,
+        "word_count": 26,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2002,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    }
+  ]
+}

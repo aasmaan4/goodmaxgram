@@ -1,0 +1,559 @@
+{
+  "race_id": "2023_United_States_Grand_Prix",
+  "driver_id": "MAXVER01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 1059.2,
+    "driver": 2103.4
+  },
+  "decision_boundary_hz": 1581.3,
+  "separation_ratio": 2.892,
+  "segments_pooled": 32,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_United_States_Grand_Prix_MAXVER01_1_20231022_201553",
+      "lap_number": 8,
+      "transcription": "Any more open lift high speed? So you're looking for more or less fronts in high speed maps? I said more open lift. Understood.",
+      "segments": [
+        {
+          "start": 3.603,
+          "end": 6.776,
+          "hnr": 4.852,
+          "centroid": 1776.6,
+          "channel": "driver",
+          "duration_s": 3.173
+        },
+        {
+          "start": 7.949,
+          "end": 9.816,
+          "hnr": 12.021,
+          "centroid": 887.75,
+          "channel": "engineer",
+          "duration_s": 1.867
+        },
+        {
+          "start": 10.776,
+          "end": 12.016,
+          "hnr": -1.027,
+          "centroid": 3186.6,
+          "channel": "driver",
+          "duration_s": 1.24
+        }
+      ],
+      "driver_speech_s": 4.413,
+      "engineer_speech_s": 1.867,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 4.413,
+        "voiced_s": 4.307,
+        "f0_mean": 140.2298,
+        "f0_std": 34.2455,
+        "f0_range": 126.4615,
+        "voiced_fraction": 0.2771,
+        "rms_mean": 0.0893,
+        "intensity_mean": 70.2309,
+        "intensity_std": 5.5401,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.1197,
+        "shimmer": 9.2019,
+        "hnr": 1.8834,
+        "word_count": 17,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": 0.4755,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 1.867,
+        "voiced_s": 1.733,
+        "f0_mean": 236.2497,
+        "f0_std": 36.6934,
+        "f0_range": 68.6098,
+        "voiced_fraction": 0.4863,
+        "rms_mean": 0.1153,
+        "intensity_mean": 68.9277,
+        "intensity_std": 8.578,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.4114,
+        "shimmer": 9.5621,
+        "hnr": 10.7108,
+        "word_count": 7,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_MAXVER01_1_20231022_203412",
+      "lap_number": 18,
+      "transcription": "Hamilton has been instructed target plus four could be on a one stop.",
+      "segments": [
+        {
+          "start": 8.7,
+          "end": 10.54,
+          "hnr": 4.652,
+          "centroid": 1302.95,
+          "channel": "engineer",
+          "duration_s": 1.84
+        },
+        {
+          "start": 10.58,
+          "end": 12.593,
+          "hnr": 4.777,
+          "centroid": 1998.7,
+          "channel": "driver",
+          "duration_s": 2.013
+        }
+      ],
+      "driver_speech_s": 2.013,
+      "engineer_speech_s": 1.84,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.013,
+        "voiced_s": 1.907,
+        "f0_mean": 110.364,
+        "f0_std": 16.6924,
+        "f0_range": 56.8042,
+        "voiced_fraction": 0.2722,
+        "rms_mean": 0.055,
+        "intensity_mean": 66.3909,
+        "intensity_std": 4.7438,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9982,
+        "shimmer": 9.4936,
+        "hnr": 2.1994,
+        "word_count": 7,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 1.84,
+        "voiced_s": 1.653,
+        "f0_mean": 114.9464,
+        "f0_std": 10.9424,
+        "f0_range": 27.5414,
+        "voiced_fraction": 0.3472,
+        "rms_mean": 0.0739,
+        "intensity_mean": 66.9909,
+        "intensity_std": 6.9828,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.5883,
+        "shimmer": 16.7389,
+        "hnr": 4.1769,
+        "word_count": 6,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_MAXVER01_1_20231022_211414",
+      "lap_number": 42,
+      "transcription": "Just info at this stage, Max, but time lost to Checo 39.8, braking 11.12.20. As I say, it was just information.",
+      "segments": [
+        {
+          "start": 4.083,
+          "end": 5.096,
+          "hnr": 4.239,
+          "centroid": 1013.25,
+          "channel": "engineer",
+          "duration_s": 1.013
+        },
+        {
+          "start": 5.443,
+          "end": 10.563,
+          "hnr": 4.025,
+          "centroid": 1854.3,
+          "channel": "driver",
+          "duration_s": 5.12
+        },
+        {
+          "start": 10.643,
+          "end": 12.789,
+          "hnr": 29.573,
+          "centroid": 992.3,
+          "channel": "engineer",
+          "duration_s": 2.146
+        },
+        {
+          "start": 13.083,
+          "end": 13.989,
+          "hnr": 2.142,
+          "centroid": 1716.1,
+          "channel": "driver",
+          "duration_s": 0.906
+        }
+      ],
+      "driver_speech_s": 6.026,
+      "engineer_speech_s": 3.159,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 6.026,
+        "voiced_s": 5.893,
+        "f0_mean": 122.7114,
+        "f0_std": 45.9058,
+        "f0_range": 187.6364,
+        "voiced_fraction": 0.3507,
+        "rms_mean": 0.086,
+        "intensity_mean": 69.6627,
+        "intensity_std": 5.645,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0503,
+        "shimmer": 12.1044,
+        "hnr": 3.5805,
+        "word_count": 14,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2949,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 3.159,
+        "voiced_s": 3.04,
+        "f0_mean": 204.7874,
+        "f0_std": 53.3851,
+        "f0_range": 177.6159,
+        "voiced_fraction": 0.6466,
+        "rms_mean": 0.1033,
+        "intensity_mean": 71.2874,
+        "intensity_std": 6.171,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.5757,
+        "shimmer": 8.6051,
+        "hnr": 20.3813,
+        "word_count": 7,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6371,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_MAXVER01_1_20231022_212212",
+      "lap_number": 46,
+      "transcription": "Safe paces, Hamilton. Please, no talking, I'm in the breaking! Honestly, no.",
+      "segments": [
+        {
+          "start": 3.005,
+          "end": 4.192,
+          "hnr": 0.412,
+          "centroid": 2264.3,
+          "channel": "driver",
+          "duration_s": 1.187
+        },
+        {
+          "start": 4.659,
+          "end": 7.685,
+          "hnr": 8.349,
+          "centroid": 1208.8,
+          "channel": "engineer",
+          "duration_s": 3.026
+        },
+        {
+          "start": 7.712,
+          "end": 8.752,
+          "hnr": 0.987,
+          "centroid": 2407.5,
+          "channel": "driver",
+          "duration_s": 1.04
+        }
+      ],
+      "driver_speech_s": 2.227,
+      "engineer_speech_s": 3.026,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.227,
+        "voiced_s": 2.133,
+        "f0_mean": 107.434,
+        "f0_std": 7.1599,
+        "f0_range": 20.8036,
+        "voiced_fraction": 0.08,
+        "rms_mean": 0.0684,
+        "intensity_mean": 67.3902,
+        "intensity_std": 5.0943,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.862,
+        "shimmer": 11.75,
+        "hnr": 0.2782,
+        "word_count": 5,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": 0.6125,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 3.026,
+        "voiced_s": 2.92,
+        "f0_mean": 226.22,
+        "f0_std": 64.7101,
+        "f0_range": 197.4559,
+        "voiced_fraction": 0.5941,
+        "rms_mean": 0.1237,
+        "intensity_mean": 71.7858,
+        "intensity_std": 6.9316,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.444,
+        "shimmer": 12.1942,
+        "hnr": 7.9153,
+        "word_count": 7,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_MAXVER01_1_20231022_213532",
+      "lap_number": 54,
+      "transcription": "Yeah, 3.6. No talking and the braking man.",
+      "segments": [
+        {
+          "start": 2.241,
+          "end": 4.615,
+          "hnr": 1.198,
+          "centroid": 2042.5,
+          "channel": "driver",
+          "duration_s": 2.374
+        },
+        {
+          "start": 5.241,
+          "end": 8.441,
+          "hnr": 47.79,
+          "centroid": 726.0,
+          "channel": "engineer",
+          "duration_s": 3.2
+        }
+      ],
+      "driver_speech_s": 2.374,
+      "engineer_speech_s": 3.2,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.374,
+        "voiced_s": 2.28,
+        "f0_mean": 138.1286,
+        "f0_std": 30.2002,
+        "f0_range": 100.9829,
+        "voiced_fraction": 0.1452,
+        "rms_mean": 0.0767,
+        "intensity_mean": 67.5155,
+        "intensity_std": 5.6058,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.9588,
+        "shimmer": 11.1319,
+        "hnr": 0.3444,
+        "word_count": 3,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 3.2,
+        "voiced_s": 3.107,
+        "f0_mean": 218.9333,
+        "f0_std": 50.2333,
+        "f0_range": 196.7067,
+        "voiced_fraction": 0.6838,
+        "rms_mean": 0.1272,
+        "intensity_mean": 72.2749,
+        "intensity_std": 7.5102,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4978,
+        "shimmer": 4.7664,
+        "hnr": 48.1511,
+        "word_count": 5,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_MAXVER01_1_20231022_214107",
+      "lap_number": 56,
+      "transcription": "Well done, enjoy the celebrations. I'll see you Friday. Alright, mate, well done. Well done. Tough race, but still won, so that's good. Yeah, well done, mate. That's win number 50 for you, and quite a few in a row in the US now, so yeah, very well managed with the issues you had. Well done. Yeah, exactly. Good win still. Great job.",
+      "segments": [
+        {
+          "start": 3.655,
+          "end": 6.015,
+          "hnr": 4.694,
+          "centroid": 2324.5,
+          "channel": "driver",
+          "duration_s": 2.36
+        },
+        {
+          "start": 6.215,
+          "end": 6.721,
+          "hnr": 13.478,
+          "centroid": 632.9,
+          "channel": "engineer",
+          "duration_s": 0.506
+        },
+        {
+          "start": 7.455,
+          "end": 8.201,
+          "hnr": null,
+          "centroid": 1556.9,
+          "channel": "engineer",
+          "duration_s": 0.746
+        },
+        {
+          "start": 8.615,
+          "end": 12.548,
+          "hnr": 9.723,
+          "centroid": 1134.633,
+          "channel": "engineer",
+          "duration_s": 3.933
+        },
+        {
+          "start": 13.361,
+          "end": 14.028,
+          "hnr": 12.09,
+          "centroid": 750.5,
+          "channel": "engineer",
+          "duration_s": 0.667
+        },
+        {
+          "start": 14.375,
+          "end": 14.881,
+          "hnr": 21.533,
+          "centroid": 1856.5,
+          "channel": "driver",
+          "duration_s": 0.506
+        },
+        {
+          "start": 16.041,
+          "end": 16.428,
+          "hnr": 18.325,
+          "centroid": 721.8,
+          "channel": "engineer",
+          "duration_s": 0.387
+        },
+        {
+          "start": 17.428,
+          "end": 17.868,
+          "hnr": 16.458,
+          "centroid": 745.7,
+          "channel": "engineer",
+          "duration_s": 0.44
+        },
+        {
+          "start": 18.521,
+          "end": 18.961,
+          "hnr": 14.122,
+          "centroid": 1344.9,
+          "channel": "engineer",
+          "duration_s": 0.44
+        },
+        {
+          "start": 20.335,
+          "end": 21.015,
+          "hnr": 8.452,
+          "centroid": 1379.5,
+          "channel": "engineer",
+          "duration_s": 0.68
+        },
+        {
+          "start": 22.121,
+          "end": 22.561,
+          "hnr": 9.696,
+          "centroid": 886.4,
+          "channel": "engineer",
+          "duration_s": 0.44
+        },
+        {
+          "start": 23.935,
+          "end": 24.601,
+          "hnr": 9.987,
+          "centroid": 1709.4,
+          "channel": "driver",
+          "duration_s": 0.666
+        },
+        {
+          "start": 24.908,
+          "end": 25.615,
+          "hnr": 1.789,
+          "centroid": 1485.1,
+          "channel": "engineer",
+          "duration_s": 0.707
+        }
+      ],
+      "driver_speech_s": 3.532,
+      "engineer_speech_s": 8.946,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 3.532,
+        "voiced_s": 3.427,
+        "f0_mean": 139.3216,
+        "f0_std": 46.0545,
+        "f0_range": 121.2049,
+        "voiced_fraction": 0.4014,
+        "rms_mean": 0.0561,
+        "intensity_mean": 66.514,
+        "intensity_std": 4.9563,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5409,
+        "shimmer": 8.0618,
+        "hnr": 5.165,
+        "word_count": 18,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.8314,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": {
+        "duration_s": 8.946,
+        "voiced_s": 8.8,
+        "f0_mean": 165.3025,
+        "f0_std": 41.4889,
+        "f0_range": 133.0825,
+        "voiced_fraction": 0.486,
+        "rms_mean": 0.077,
+        "intensity_mean": 65.5279,
+        "intensity_std": 7.5762,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.644,
+        "shimmer": 9.7862,
+        "hnr": 11.1197,
+        "word_count": 45,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5389,
+        "word_count_estimated": true,
+        "segments_spliced": 10
+      }
+    }
+  ]
+}

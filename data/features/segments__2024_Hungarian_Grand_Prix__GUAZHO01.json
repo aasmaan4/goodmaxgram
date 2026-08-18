@@ -1,0 +1,130 @@
+{
+  "race_id": "2024_Hungarian_Grand_Prix",
+  "driver_id": "GUAZHO01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 813.8,
+    "driver": 2214.1
+  },
+  "decision_boundary_hz": 1513.9,
+  "separation_ratio": 8.9,
+  "segments_pooled": 4,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_GUAZHO01_24_20240721_151231",
+      "lap_number": 7,
+      "transcription": "Special 2 for last 2 corner.",
+      "segments": [
+        {
+          "start": 1.003,
+          "end": 2.589,
+          "hnr": -1.396,
+          "centroid": 2231.6,
+          "channel": "driver",
+          "duration_s": 1.586
+        },
+        {
+          "start": 3.856,
+          "end": 4.976,
+          "hnr": 14.268,
+          "centroid": 813.75,
+          "channel": "engineer",
+          "duration_s": 1.12
+        }
+      ],
+      "driver_speech_s": 1.586,
+      "engineer_speech_s": 1.12,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.586,
+        "voiced_s": 1.48,
+        "f0_mean": 146.9215,
+        "f0_std": 8.8615,
+        "f0_range": 27.4218,
+        "voiced_fraction": 0.1951,
+        "rms_mean": 0.1541,
+        "intensity_mean": 76.7878,
+        "intensity_std": 3.2253,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7899,
+        "shimmer": 10.6564,
+        "hnr": -1.3962,
+        "word_count": 4,
+        "insufficient_speech": true,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 1.12,
+        "voiced_s": 1.0,
+        "f0_mean": 149.6656,
+        "f0_std": 13.4469,
+        "f0_range": 47.9792,
+        "voiced_fraction": 0.7674,
+        "rms_mean": 0.0685,
+        "intensity_mean": 68.2155,
+        "intensity_std": 6.8406,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5893,
+        "shimmer": 8.8796,
+        "hnr": 11.9197,
+        "word_count": 2,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_GUAZHO01_24_20240721_155322",
+      "lap_number": 35,
+      "transcription": "My tire is not in a great state by the way.",
+      "segments": [
+        {
+          "start": 1.095,
+          "end": 3.508,
+          "hnr": 1.241,
+          "centroid": 2196.7,
+          "channel": "driver",
+          "duration_s": 2.413
+        }
+      ],
+      "driver_speech_s": 2.413,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.413,
+        "voiced_s": 2.307,
+        "f0_mean": 166.205,
+        "f0_std": 29.1639,
+        "f0_range": 88.3034,
+        "voiced_fraction": 0.5053,
+        "rms_mean": 0.1983,
+        "intensity_mean": 78.7159,
+        "intensity_std": 3.842,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4173,
+        "shimmer": 11.4707,
+        "hnr": 1.2229,
+        "word_count": 11,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    }
+  ]
+}

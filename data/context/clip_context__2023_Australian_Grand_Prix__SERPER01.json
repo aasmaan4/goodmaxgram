@@ -1,0 +1,820 @@
+{
+  "meta": {
+    "race_id": "2023_Australian_Grand_Prix",
+    "driver_id": "SERPER01",
+    "driver_number": 11,
+    "session_key": 7787,
+    "meeting_key": 1143,
+    "gmt_offset": "10:00:00",
+    "location": "Melbourne",
+    "meeting_name": "Australian Grand Prix",
+    "driver_full_name": "Sergio PEREZ",
+    "driver_acronym": "PER",
+    "team_name": "Red Bull Racing",
+    "headshot_url": "https://www.formula1.com/content/dam/fom-website/drivers/S/SERPER01_Sergio_Perez/serper01.png.transform/1col/image.png",
+    "source": "OpenF1 api.openf1.org/v1 (unofficial, not F1-affiliated)",
+    "track_outline": [
+      [
+        -349,
+        -2138
+      ],
+      [
+        -345,
+        -2143
+      ],
+      [
+        -339,
+        -2149
+      ],
+      [
+        -338,
+        -2149
+      ],
+      [
+        -337,
+        -2150
+      ],
+      [
+        -336,
+        -2152
+      ],
+      [
+        -333,
+        -2154
+      ],
+      [
+        -331,
+        -2157
+      ],
+      [
+        -327,
+        -2161
+      ],
+      [
+        -321,
+        -2166
+      ],
+      [
+        -315,
+        -2173
+      ],
+      [
+        -303,
+        -2184
+      ],
+      [
+        -290,
+        -2196
+      ],
+      [
+        99,
+        -2382
+      ],
+      [
+        259,
+        4703
+      ],
+      [
+        265,
+        4563
+      ],
+      [
+        265,
+        4941
+      ],
+      [
+        282,
+        4336
+      ],
+      [
+        283,
+        5109
+      ],
+      [
+        296,
+        4201
+      ],
+      [
+        330,
+        3949
+      ],
+      [
+        350,
+        5424
+      ],
+      [
+        370,
+        3751
+      ],
+      [
+        423,
+        3554
+      ],
+      [
+        450,
+        5687
+      ],
+      [
+        505,
+        3313
+      ],
+      [
+        571,
+        5948
+      ],
+      [
+        576,
+        3140
+      ],
+      [
+        691,
+        6263
+      ],
+      [
+        697,
+        2877
+      ],
+      [
+        718,
+        6343
+      ],
+      [
+        797,
+        6582
+      ],
+      [
+        807,
+        2668
+      ],
+      [
+        887,
+        6851
+      ],
+      [
+        964,
+        2409
+      ],
+      [
+        966,
+        7071
+      ],
+      [
+        1015,
+        7205
+      ],
+      [
+        1071,
+        7387
+      ],
+      [
+        1073,
+        2258
+      ],
+      [
+        1089,
+        7467
+      ],
+      [
+        1114,
+        9010
+      ],
+      [
+        1130,
+        7811
+      ],
+      [
+        1142,
+        8835
+      ],
+      [
+        1148,
+        8041
+      ],
+      [
+        1158,
+        8188
+      ],
+      [
+        1167,
+        8368
+      ],
+      [
+        1168,
+        8531
+      ],
+      [
+        1202,
+        2100
+      ],
+      [
+        1423,
+        1865
+      ],
+      [
+        1567,
+        1725
+      ],
+      [
+        1799,
+        1513
+      ],
+      [
+        2014,
+        1328
+      ],
+      [
+        2142,
+        1223
+      ],
+      [
+        2323,
+        1081
+      ],
+      [
+        2400,
+        1025
+      ],
+      [
+        2623,
+        882
+      ],
+      [
+        2839,
+        803
+      ],
+      [
+        2974,
+        794
+      ],
+      [
+        3171,
+        811
+      ],
+      [
+        4183,
+        -4503
+      ],
+      [
+        4233,
+        -4607
+      ],
+      [
+        4278,
+        -4698
+      ],
+      [
+        4344,
+        -4831
+      ],
+      [
+        4402,
+        -4940
+      ],
+      [
+        4484,
+        -5074
+      ],
+      [
+        4553,
+        -5172
+      ],
+      [
+        4611,
+        -5247
+      ],
+      [
+        4682,
+        -5325
+      ],
+      [
+        4777,
+        -5409
+      ],
+      [
+        4881,
+        -5481
+      ],
+      [
+        4974,
+        -5524
+      ],
+      [
+        5129,
+        -5560
+      ],
+      [
+        5235,
+        -5563
+      ],
+      [
+        5467,
+        -5531
+      ],
+      [
+        5568,
+        -5505
+      ],
+      [
+        5720,
+        -5458
+      ],
+      [
+        5860,
+        -5425
+      ],
+      [
+        6004,
+        -5388
+      ],
+      [
+        6113,
+        -5358
+      ],
+      [
+        6178,
+        -5342
+      ],
+      [
+        6335,
+        -5303
+      ],
+      [
+        6458,
+        -5274
+      ],
+      [
+        6655,
+        -5228
+      ],
+      [
+        6809,
+        -5187
+      ],
+      [
+        6885,
+        -2493
+      ],
+      [
+        6899,
+        -5163
+      ],
+      [
+        6978,
+        -2774
+      ],
+      [
+        6982,
+        -5140
+      ],
+      [
+        7034,
+        -2947
+      ],
+      [
+        7060,
+        -5118
+      ],
+      [
+        7090,
+        -3121
+      ],
+      [
+        7141,
+        -3280
+      ],
+      [
+        7150,
+        -5091
+      ],
+      [
+        7182,
+        -3407
+      ],
+      [
+        7250,
+        -3614
+      ],
+      [
+        7266,
+        -5053
+      ],
+      [
+        7314,
+        -5036
+      ],
+      [
+        7328,
+        -3862
+      ],
+      [
+        7366,
+        -5011
+      ],
+      [
+        7369,
+        -4003
+      ],
+      [
+        7421,
+        -4227
+      ],
+      [
+        7423,
+        -4971
+      ],
+      [
+        7436,
+        -4306
+      ],
+      [
+        7455,
+        -4413
+      ],
+      [
+        7472,
+        -4901
+      ],
+      [
+        7473,
+        -4501
+      ],
+      [
+        7495,
+        -4826
+      ],
+      [
+        7500,
+        -4672
+      ],
+      [
+        7502,
+        -4770
+      ]
+    ]
+  },
+  "clips": [
+    {
+      "clip_id": "2023_Australian_Grand_Prix_SERPER01_11_20230402_052330",
+      "driver_id": "SERPER01",
+      "driver_number": 11,
+      "message_timestamp_utc": "2023-04-02T04:23:42.790000+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "Okay, update on time three? On the relock side of it, towards the end of legging. It's a no push, none of yesterday's challenges. No, doesn't feel like it. Lovely.",
+      "transcription_chars": 163,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2023_Australian_Grand_Prix_SERPER01_11_20230402_052609",
+      "driver_id": "SERPER01",
+      "driver_number": 11,
+      "message_timestamp_utc": "2023-04-02T04:26:29.960000+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "How was it into 13? Yeah, it seems to be a very compromise. Not as rewarded as before. Copy.",
+      "transcription_chars": 92,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2023_Australian_Grand_Prix_SERPER01_11_20230402_060254",
+      "driver_id": "SERPER01",
+      "driver_number": 11,
+      "message_timestamp_utc": "2023-04-02T05:03:01.997000+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "Okay, so wait a bit out. Okay, so the glitch just forming.",
+      "transcription_chars": 58,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": 16.0,
+        "category": "Flag",
+        "flag": "GREEN",
+        "scope": "Track",
+        "sector": null,
+        "message": "GREEN LIGHT - PIT EXIT OPEN"
+      },
+      "overtake_nearby": {
+        "seconds_after_radio": 32.8,
+        "direction": "made",
+        "other_driver_number": 77,
+        "position": 19
+      },
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2023_Australian_Grand_Prix_SERPER01_11_20230402_062629",
+      "driver_id": "SERPER01",
+      "driver_number": 11,
+      "message_timestamp_utc": "2023-04-02T05:27:15.839000+00:00",
+      "lap_number": 8,
+      "lap_assignment_confidence": "high",
+      "transcription": "It was just getting up to temperature. It was all fine. I guess we're going to stick with it, right? It's going to be a standing start? We expect a standing start.",
+      "transcription_chars": 163,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 99,
+        "y": -2382
+      },
+      "context": {
+        "lap_number": 8,
+        "date_start": "2023-04-02T05:15:27.832000+00:00",
+        "lap_duration": 1103.263,
+        "sector_durations": [
+          45.041,
+          44.211,
+          null
+        ],
+        "i1_speed": 140,
+        "i2_speed": 145,
+        "st_speed": 244,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 3,
+        "tyre_age": 6,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 4,
+        "track_temp": 33.7,
+        "air_temp": 17.8,
+        "rainfall": false,
+        "humidity": 52.0,
+        "position": 14,
+        "gap_ahead": 0.877,
+        "gap_to_leader": 21.46,
+        "under_pressure": true,
+        "samples": 4095,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 21.3993,
+        "throttle_variance": 14.1542,
+        "brake_applications": 26,
+        "throttle_reversals": 89,
+        "throttle_mean": 3.2838,
+        "speed_max": 272,
+        "speed_mean": 17.0601,
+        "lap_delta": null,
+        "excluded_reason": "non_green"
+      }
+    },
+    {
+      "clip_id": "2023_Australian_Grand_Prix_SERPER01_11_20230402_063630",
+      "driver_id": "SERPER01",
+      "driver_number": 11,
+      "message_timestamp_utc": "2023-04-02T05:36:43.534283+00:00",
+      "lap_number": 9,
+      "lap_assignment_confidence": "high",
+      "transcription": "Why do you stop these guys here? It's very dangerous what they're doing. Yeah, it's crazy, guys. Who's stopping? They stopped here. Yeah, we saw that.",
+      "transcription_chars": 150,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": -4.5,
+        "category": "Other",
+        "flag": null,
+        "scope": null,
+        "sector": null,
+        "message": "TRACK SURFACE SLIPPERY IN TRACK SECTOR 9"
+      },
+      "overtake_nearby": {
+        "seconds_after_radio": 9.6,
+        "direction": "made",
+        "other_driver_number": 31,
+        "position": 13
+      },
+      "track_position": {
+        "x": -339,
+        "y": -2149
+      },
+      "context": {
+        "lap_number": 9,
+        "date_start": "2023-04-02T05:33:51.178000+00:00",
+        "lap_duration": 181.911,
+        "sector_durations": [
+          41.005,
+          45.549,
+          95.357
+        ],
+        "i1_speed": 251,
+        "i2_speed": 97,
+        "st_speed": 187,
+        "is_pit_out_lap": true,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 4,
+        "tyre_age": 2,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 5,
+        "track_temp": 32.9,
+        "air_temp": 17.6,
+        "rainfall": false,
+        "humidity": 51.0,
+        "position": 15,
+        "gap_ahead": 2.756,
+        "gap_to_leader": 44.951,
+        "under_pressure": false,
+        "samples": 670,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 45.5605,
+        "throttle_variance": 41.8678,
+        "brake_applications": 30,
+        "throttle_reversals": 83,
+        "throttle_mean": 33.0567,
+        "speed_max": 279,
+        "speed_mean": 103.4358,
+        "lap_delta": null,
+        "excluded_reason": "out_lap"
+      }
+    },
+    {
+      "clip_id": "2023_Australian_Grand_Prix_SERPER01_11_20230402_072106",
+      "driver_id": "SERPER01",
+      "driver_number": 11,
+      "message_timestamp_utc": "2023-04-02T06:21:25.598000+00:00",
+      "lap_number": 41,
+      "lap_assignment_confidence": "high",
+      "transcription": "Yeah, I'm understanding a bit with the front left eye.",
+      "transcription_chars": 54,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 6655,
+        "y": -5228
+      },
+      "context": {
+        "lap_number": 41,
+        "date_start": "2023-04-02T06:20:23.193000+00:00",
+        "lap_duration": 81.744,
+        "sector_durations": [
+          28.498,
+          17.922,
+          35.324
+        ],
+        "i1_speed": 280,
+        "i2_speed": 309,
+        "st_speed": null,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 4,
+        "tyre_age": 34,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 29.9,
+        "air_temp": 17.6,
+        "rainfall": false,
+        "humidity": 56.0,
+        "position": 8,
+        "gap_ahead": 1.138,
+        "gap_to_leader": 22.456,
+        "under_pressure": false,
+        "samples": 287,
+        "drs_open_fraction": 0.0732,
+        "drs_eligible": true,
+        "brake_variance": 35.6901,
+        "throttle_variance": 40.6122,
+        "brake_applications": 7,
+        "throttle_reversals": 19,
+        "throttle_mean": 74.2857,
+        "speed_max": 312,
+        "speed_mean": 231.0732,
+        "lap_delta": 0.142,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Australian_Grand_Prix_SERPER01_11_20230402_073548",
+      "driver_id": "SERPER01",
+      "driver_number": 11,
+      "message_timestamp_utc": "2023-04-02T06:35:57.854000+00:00",
+      "lap_number": 52,
+      "lap_assignment_confidence": "high",
+      "transcription": "Sergeant is not moving. Yeah, he's got blues again. Yeah, but he doesn't move.",
+      "transcription_chars": 78,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": 12.1,
+        "category": "CarEvent",
+        "flag": null,
+        "scope": null,
+        "sector": null,
+        "message": "CAR 27 (HUL) OFF TRACK AND CONTINUED AT TURN 12"
+      },
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 423,
+        "y": 3554
+      },
+      "context": {
+        "lap_number": 52,
+        "date_start": "2023-04-02T06:35:14.448000+00:00",
+        "lap_duration": 80.855,
+        "sector_durations": [
+          28.441,
+          18.013,
+          34.401
+        ],
+        "i1_speed": 277,
+        "i2_speed": 300,
+        "st_speed": 300,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 4,
+        "tyre_age": 45,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 3,
+        "track_temp": 28.9,
+        "air_temp": 17.5,
+        "rainfall": false,
+        "humidity": 56.0,
+        "position": 7,
+        "gap_ahead": 2.737,
+        "gap_to_leader": 21.186,
+        "under_pressure": false,
+        "samples": 298,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 35.8055,
+        "throttle_variance": 38.8766,
+        "brake_applications": 6,
+        "throttle_reversals": 19,
+        "throttle_mean": 75.3826,
+        "speed_max": 306,
+        "speed_mean": 232.0537,
+        "lap_delta": -0.082,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Australian_Grand_Prix_SERPER01_11_20230402_084335",
+      "driver_id": "SERPER01",
+      "driver_number": 11,
+      "message_timestamp_utc": "2023-04-02T07:42:42.308000+00:00",
+      "lap_number": 58,
+      "lap_assignment_confidence": "high",
+      "transcription": "P5 and the fastest lap. Okay, boys. Nothing worked really this weekend. Let's turn the page, understand the problems we had, and come back strong. Good job, everyone, and well done on Max. King of Baku. Great recovery, Jacko. P5 fastest lap. So, from the back of the grid, that's decent points from where you started. Well done, mate. Yeah, good job, guys. Let's keep it up. You are also driver of the day, I believe. That doesn't get us any points though? Sadly not, sadly not.",
+      "transcription_chars": 478,
+      "is_compilation": true,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": {
+        "lap_number": 58,
+        "date_start": "2023-04-02T07:33:17.471000+00:00",
+        "lap_duration": 163.325,
+        "sector_durations": [
+          55.297,
+          49.282,
+          58.746
+        ],
+        "i1_speed": 118,
+        "i2_speed": 137,
+        "st_speed": 168,
+        "is_pit_out_lap": true,
+        "pit_duration": null,
+        "compound": "SOFT",
+        "stint_number": 6,
+        "tyre_age": 1,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 18,
+        "track_temp": 24.3,
+        "air_temp": 16.9,
+        "rainfall": false,
+        "humidity": 59.0,
+        "position": 6,
+        "gap_ahead": 2.363,
+        "gap_to_leader": 9.175,
+        "under_pressure": false,
+        "samples": 1109,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 40.6736,
+        "throttle_variance": 21.3968,
+        "brake_applications": 54,
+        "throttle_reversals": 203,
+        "throttle_mean": 20.5023,
+        "speed_max": 295,
+        "speed_mean": 115.5528,
+        "lap_delta": null,
+        "excluded_reason": "out_lap"
+      }
+    }
+  ]
+}

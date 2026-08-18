@@ -1,0 +1,513 @@
+{
+  "meta": {
+    "race_id": "2024_Hungarian_Grand_Prix",
+    "driver_id": "DANRIC01",
+    "driver_number": 3,
+    "session_key": 9566,
+    "meeting_key": 1241,
+    "gmt_offset": "02:00:00",
+    "location": "Budapest",
+    "meeting_name": "Hungarian Grand Prix",
+    "driver_full_name": "Daniel RICCIARDO",
+    "driver_acronym": "RIC",
+    "team_name": "RB",
+    "headshot_url": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/D/DANRIC01_Daniel_Ricciardo/danric01.png.transform/1col/image.png",
+    "source": "OpenF1 api.openf1.org/v1 (unofficial, not F1-affiliated)",
+    "track_outline": [
+      [
+        235,
+        -1299
+      ],
+      [
+        275,
+        -1318
+      ],
+      [
+        317,
+        -1335
+      ],
+      [
+        385,
+        -1351
+      ],
+      [
+        421,
+        -1357
+      ],
+      [
+        449,
+        -1359
+      ],
+      [
+        486,
+        -1359
+      ],
+      [
+        548,
+        -1353
+      ],
+      [
+        605,
+        -1339
+      ],
+      [
+        647,
+        -1324
+      ],
+      [
+        703,
+        -1298
+      ],
+      [
+        753,
+        -1267
+      ],
+      [
+        778,
+        -1248
+      ],
+      [
+        809,
+        -1222
+      ],
+      [
+        855,
+        -1171
+      ],
+      [
+        893,
+        -1121
+      ],
+      [
+        901,
+        -1107
+      ],
+      [
+        920,
+        -1071
+      ],
+      [
+        2408,
+        7447
+      ],
+      [
+        2424,
+        7384
+      ],
+      [
+        2474,
+        7182
+      ],
+      [
+        2547,
+        6982
+      ],
+      [
+        2604,
+        6886
+      ],
+      [
+        2731,
+        6740
+      ],
+      [
+        2859,
+        6655
+      ],
+      [
+        2952,
+        6620
+      ],
+      [
+        3086,
+        6594
+      ],
+      [
+        3216,
+        6583
+      ],
+      [
+        3348,
+        6573
+      ],
+      [
+        3480,
+        6555
+      ],
+      [
+        3644,
+        6507
+      ],
+      [
+        3742,
+        6447
+      ],
+      [
+        3803,
+        6402
+      ],
+      [
+        3824,
+        4745
+      ],
+      [
+        3829,
+        4555
+      ],
+      [
+        3839,
+        4415
+      ],
+      [
+        3847,
+        4962
+      ],
+      [
+        3882,
+        4212
+      ],
+      [
+        3884,
+        5133
+      ],
+      [
+        3905,
+        5210
+      ],
+      [
+        3905,
+        6300
+      ],
+      [
+        3926,
+        4073
+      ],
+      [
+        3944,
+        5349
+      ],
+      [
+        3971,
+        6202
+      ],
+      [
+        3984,
+        3938
+      ],
+      [
+        3990,
+        5515
+      ],
+      [
+        4012,
+        6106
+      ],
+      [
+        4024,
+        5663
+      ],
+      [
+        4041,
+        5975
+      ],
+      [
+        4042,
+        5795
+      ],
+      [
+        4044,
+        3833
+      ],
+      [
+        4046,
+        5905
+      ],
+      [
+        4114,
+        3729
+      ],
+      [
+        4182,
+        3642
+      ],
+      [
+        4354,
+        3406
+      ],
+      [
+        4420,
+        3291
+      ],
+      [
+        4512,
+        2516
+      ],
+      [
+        4518,
+        3039
+      ],
+      [
+        4537,
+        2628
+      ],
+      [
+        4548,
+        2824
+      ]
+    ]
+  },
+  "clips": [
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_DANRIC01_3_20240721_145601",
+      "driver_id": "DANRIC01",
+      "driver_number": 3,
+      "message_timestamp_utc": "2024-07-21T12:56:26.421000+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "Daniel, in terms of wind, what we measured on the car in the Labs to Grid was slightly different than what we talked about in the garage, so it's more like a tailwind out of turn one.",
+      "transcription_chars": 183,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_DANRIC01_3_20240721_154404",
+      "driver_id": "DANRIC01",
+      "driver_number": 3,
+      "message_timestamp_utc": "2024-07-21T13:44:34.858000+00:00",
+      "lap_number": 29,
+      "lap_assignment_confidence": "high",
+      "transcription": "Track is clear, let's make it count. Track is clear, let's make it count.",
+      "transcription_chars": 73,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": {
+        "seconds_after_radio": 13.9,
+        "direction": "made",
+        "other_driver_number": 23,
+        "position": 19
+      },
+      "track_position": {
+        "x": 3990,
+        "y": 5515
+      },
+      "context": {
+        "lap_number": 29,
+        "date_start": "2024-07-21T13:43:25.564000+00:00",
+        "lap_duration": 99.927,
+        "sector_durations": [
+          47.422,
+          29.361,
+          23.144
+        ],
+        "i1_speed": 277,
+        "i2_speed": 240,
+        "st_speed": null,
+        "is_pit_out_lap": true,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 3,
+        "tyre_age": 0,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 41.0,
+        "air_temp": 28.7,
+        "rainfall": false,
+        "humidity": 48.0,
+        "position": 17,
+        "gap_ahead": 0.692,
+        "gap_to_leader": 54.695,
+        "under_pressure": true,
+        "samples": 362,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 42.8951,
+        "throttle_variance": 41.3316,
+        "brake_applications": 12,
+        "throttle_reversals": 27,
+        "throttle_mean": 56.8867,
+        "speed_max": 280,
+        "speed_mean": 157.3785,
+        "lap_delta": null,
+        "excluded_reason": "out_lap"
+      }
+    },
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_DANRIC01_3_20240721_164640",
+      "driver_id": "DANRIC01",
+      "driver_number": 3,
+      "message_timestamp_utc": "2024-07-21T14:43:39.207000+00:00",
+      "lap_number": 69,
+      "lap_assignment_confidence": "high",
+      "transcription": "I'm really trying to bite my tongue but you must know how I feel about the first stop.",
+      "transcription_chars": 86,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 235,
+        "y": -1299
+      },
+      "context": {
+        "lap_number": 69,
+        "date_start": "2024-07-21T14:39:50.795000+00:00",
+        "lap_duration": 88.092,
+        "sector_durations": [
+          30.405,
+          32.937,
+          24.75
+        ],
+        "i1_speed": 279,
+        "i2_speed": 229,
+        "st_speed": 289,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 3,
+        "tyre_age": 40,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 1,
+        "track_temp": 48.1,
+        "air_temp": 30.3,
+        "rainfall": false,
+        "humidity": 42.0,
+        "position": 12,
+        "gap_ahead": 16.9,
+        "gap_to_leader": null,
+        "under_pressure": false,
+        "samples": 870,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 31.756,
+        "throttle_variance": 35.0338,
+        "brake_applications": 14,
+        "throttle_reversals": 66,
+        "throttle_mean": 31.9851,
+        "speed_max": 297,
+        "speed_mean": 135.8874,
+        "lap_delta": 2.567,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_DANRIC01_3_20240721_164649",
+      "driver_id": "DANRIC01",
+      "driver_number": 3,
+      "message_timestamp_utc": "2024-07-21T14:43:39.207000+00:00",
+      "lap_number": 69,
+      "lap_assignment_confidence": "high",
+      "transcription": "Yeah, but you feel the same, please.",
+      "transcription_chars": 36,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 235,
+        "y": -1299
+      },
+      "context": {
+        "lap_number": 69,
+        "date_start": "2024-07-21T14:39:50.795000+00:00",
+        "lap_duration": 88.092,
+        "sector_durations": [
+          30.405,
+          32.937,
+          24.75
+        ],
+        "i1_speed": 279,
+        "i2_speed": 229,
+        "st_speed": 289,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 3,
+        "tyre_age": 40,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 1,
+        "track_temp": 48.1,
+        "air_temp": 30.3,
+        "rainfall": false,
+        "humidity": 42.0,
+        "position": 12,
+        "gap_ahead": 16.9,
+        "gap_to_leader": null,
+        "under_pressure": false,
+        "samples": 870,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 31.756,
+        "throttle_variance": 35.0338,
+        "brake_applications": 14,
+        "throttle_reversals": 66,
+        "throttle_mean": 31.9851,
+        "speed_max": 297,
+        "speed_mean": 135.8874,
+        "lap_delta": 2.567,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_DANRIC01_3_20240721_164654",
+      "driver_id": "DANRIC01",
+      "driver_number": 3,
+      "message_timestamp_utc": "2024-07-21T14:43:39.207000+00:00",
+      "lap_number": 69,
+      "lap_assignment_confidence": "high",
+      "transcription": "Yeah, we'll review everything. We need to review everything. I don't know what to say now.",
+      "transcription_chars": 90,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 235,
+        "y": -1299
+      },
+      "context": {
+        "lap_number": 69,
+        "date_start": "2024-07-21T14:39:50.795000+00:00",
+        "lap_duration": 88.092,
+        "sector_durations": [
+          30.405,
+          32.937,
+          24.75
+        ],
+        "i1_speed": 279,
+        "i2_speed": 229,
+        "st_speed": 289,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 3,
+        "tyre_age": 40,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 1,
+        "track_temp": 48.1,
+        "air_temp": 30.3,
+        "rainfall": false,
+        "humidity": 42.0,
+        "position": 12,
+        "gap_ahead": 16.9,
+        "gap_to_leader": null,
+        "under_pressure": false,
+        "samples": 870,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 31.756,
+        "throttle_variance": 35.0338,
+        "brake_applications": 14,
+        "throttle_reversals": 66,
+        "throttle_mean": 31.9851,
+        "speed_max": 297,
+        "speed_mean": 135.8874,
+        "lap_delta": 2.567,
+        "excluded_reason": null
+      }
+    }
+  ]
+}

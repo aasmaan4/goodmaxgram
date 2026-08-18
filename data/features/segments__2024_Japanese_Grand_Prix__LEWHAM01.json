@@ -1,0 +1,347 @@
+{
+  "race_id": "2024_Japanese_Grand_Prix",
+  "driver_id": "LEWHAM01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 643.2,
+    "driver": 1434.3
+  },
+  "decision_boundary_hz": 1038.8,
+  "separation_ratio": 4.008,
+  "segments_pooled": 20,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2024_Japanese_Grand_Prix_LEWHAM01_44_20240407_055622",
+      "lap_number": null,
+      "transcription": "Put two in and think since she put two in. Oh, yeah, I'll let you make that. Oh, yeah, I'll let you make that. Oh, yeah, I'll let you make that. Oh, yeah, I'll let you make that. And think since she put two in. Okay, so a little bit much, but I think you've got scope on to close that up.",
+      "segments": [
+        {
+          "start": 6.524,
+          "end": 6.991,
+          "hnr": 13.057,
+          "centroid": 594.2,
+          "channel": "engineer",
+          "duration_s": 0.467
+        },
+        {
+          "start": 7.457,
+          "end": 7.884,
+          "hnr": 6.757,
+          "centroid": 601.3,
+          "channel": "engineer",
+          "duration_s": 0.427
+        },
+        {
+          "start": 9.324,
+          "end": 9.791,
+          "hnr": 13.654,
+          "centroid": 597.1,
+          "channel": "engineer",
+          "duration_s": 0.467
+        },
+        {
+          "start": 10.271,
+          "end": 10.684,
+          "hnr": 7.264,
+          "centroid": 576.3,
+          "channel": "engineer",
+          "duration_s": 0.413
+        },
+        {
+          "start": 11.937,
+          "end": 12.404,
+          "hnr": 13.132,
+          "centroid": 597.6,
+          "channel": "engineer",
+          "duration_s": 0.467
+        },
+        {
+          "start": 12.884,
+          "end": 13.297,
+          "hnr": 7.336,
+          "centroid": 576.1,
+          "channel": "engineer",
+          "duration_s": 0.413
+        },
+        {
+          "start": 20.857,
+          "end": 21.284,
+          "hnr": 8.582,
+          "centroid": 1215.7,
+          "channel": "driver",
+          "duration_s": 0.427
+        },
+        {
+          "start": 22.177,
+          "end": 22.777,
+          "hnr": 6.489,
+          "centroid": 1198.6,
+          "channel": "driver",
+          "duration_s": 0.6
+        },
+        {
+          "start": 24.804,
+          "end": 25.191,
+          "hnr": 6.668,
+          "centroid": 1197.7,
+          "channel": "driver",
+          "duration_s": 0.387
+        }
+      ],
+      "driver_speech_s": 1.414,
+      "engineer_speech_s": 2.654,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.414,
+        "voiced_s": 1.32,
+        "f0_mean": 106.3986,
+        "f0_std": 8.4287,
+        "f0_range": 26.7455,
+        "voiced_fraction": 0.5273,
+        "rms_mean": 0.0594,
+        "intensity_mean": 66.602,
+        "intensity_std": 5.5662,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.0402,
+        "shimmer": 9.7852,
+        "hnr": 6.172,
+        "word_count": 22,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6737,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": {
+        "duration_s": 2.654,
+        "voiced_s": 2.56,
+        "f0_mean": 99.4963,
+        "f0_std": 5.2105,
+        "f0_range": 14.5323,
+        "voiced_fraction": 0.7847,
+        "rms_mean": 0.0582,
+        "intensity_mean": 67.323,
+        "intensity_std": 4.6671,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8059,
+        "shimmer": 11.9695,
+        "hnr": 9.8641,
+        "word_count": 40,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6082,
+        "word_count_estimated": true,
+        "segments_spliced": 6
+      }
+    },
+    {
+      "clip_id": "2024_Japanese_Grand_Prix_LEWHAM01_44_20240407_055659",
+      "lap_number": null,
+      "transcription": "Thank you.",
+      "segments": [
+        {
+          "start": 0.06,
+          "end": 0.793,
+          "hnr": null,
+          "centroid": null,
+          "channel": "unknown",
+          "duration_s": 0.733
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Japanese_Grand_Prix_LEWHAM01_44_20240407_070627",
+      "lap_number": 21,
+      "transcription": "So, so many.",
+      "segments": [
+        {
+          "start": 1.405,
+          "end": 2.059,
+          "hnr": 6.765,
+          "centroid": 1951.9,
+          "channel": "driver",
+          "duration_s": 0.654
+        }
+      ],
+      "driver_speech_s": 0.654,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Japanese_Grand_Prix_LEWHAM01_44_20240407_070705",
+      "lap_number": 21,
+      "transcription": "Change this strategy. Copy Lucio, we're just waiting for the window to clear.",
+      "segments": [
+        {
+          "start": 2.976,
+          "end": 4.429,
+          "hnr": 1.561,
+          "centroid": 1627.2,
+          "channel": "driver",
+          "duration_s": 1.453
+        },
+        {
+          "start": 5.336,
+          "end": 6.189,
+          "hnr": 3.712,
+          "centroid": 1355.1,
+          "channel": "driver",
+          "duration_s": 0.853
+        },
+        {
+          "start": 6.203,
+          "end": 6.563,
+          "hnr": 3.731,
+          "centroid": 506.4,
+          "channel": "engineer",
+          "duration_s": 0.36
+        }
+      ],
+      "driver_speech_s": 2.306,
+      "engineer_speech_s": 0.36,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.306,
+        "voiced_s": 2.2,
+        "f0_mean": 134.4118,
+        "f0_std": 39.8072,
+        "f0_range": 111.8544,
+        "voiced_fraction": 0.4751,
+        "rms_mean": 0.1718,
+        "intensity_mean": 76.9302,
+        "intensity_std": 4.3466,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.2338,
+        "shimmer": 13.3296,
+        "hnr": 2.3746,
+        "word_count": 11,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2823,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Japanese_Grand_Prix_LEWHAM01_44_20240407_072947",
+      "lap_number": 36,
+      "transcription": "That was good. You probably got more hands.",
+      "segments": [
+        {
+          "start": 1.019,
+          "end": 1.459,
+          "hnr": 5.086,
+          "centroid": 1386.4,
+          "channel": "driver",
+          "duration_s": 0.44
+        },
+        {
+          "start": 3.605,
+          "end": 4.192,
+          "hnr": 7.902,
+          "centroid": 645.5,
+          "channel": "engineer",
+          "duration_s": 0.587
+        }
+      ],
+      "driver_speech_s": 0.44,
+      "engineer_speech_s": 0.587,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Japanese_Grand_Prix_LEWHAM01_44_20240407_074720",
+      "lap_number": 47,
+      "transcription": "We had track limits at turn 14, track limits.",
+      "segments": [
+        {
+          "start": 1.28,
+          "end": 1.747,
+          "hnr": 5.94,
+          "centroid": 717.0,
+          "channel": "engineer",
+          "duration_s": 0.467
+        },
+        {
+          "start": 3.733,
+          "end": 4.12,
+          "hnr": 4.249,
+          "centroid": 1529.7,
+          "channel": "driver",
+          "duration_s": 0.387
+        }
+      ],
+      "driver_speech_s": 0.387,
+      "engineer_speech_s": 0.467,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Japanese_Grand_Prix_LEWHAM01_44_20240407_075206",
+      "lap_number": 49,
+      "transcription": "Check last two hours of time, 11. I'm sure to line.",
+      "segments": [
+        {
+          "start": 1.604,
+          "end": 2.911,
+          "hnr": 8.63,
+          "centroid": 1440.4,
+          "channel": "driver",
+          "duration_s": 1.307
+        },
+        {
+          "start": 3.804,
+          "end": 4.351,
+          "hnr": 7.619,
+          "centroid": 1020.5,
+          "channel": "engineer",
+          "duration_s": 0.547
+        }
+      ],
+      "driver_speech_s": 1.307,
+      "engineer_speech_s": 0.547,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.307,
+        "voiced_s": 1.187,
+        "f0_mean": 164.4763,
+        "f0_std": 11.5399,
+        "f0_range": 40.3238,
+        "voiced_fraction": 0.7921,
+        "rms_mean": 0.1686,
+        "intensity_mean": 75.5613,
+        "intensity_std": 6.0344,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7786,
+        "shimmer": 10.4887,
+        "hnr": 8.5194,
+        "word_count": 8,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    }
+  ]
+}

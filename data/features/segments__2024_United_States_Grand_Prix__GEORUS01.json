@@ -1,0 +1,484 @@
+{
+  "race_id": "2024_United_States_Grand_Prix",
+  "driver_id": "GEORUS01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 988.4,
+    "driver": 1728.8
+  },
+  "decision_boundary_hz": 1358.6,
+  "separation_ratio": 2.593,
+  "segments_pooled": 24,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2024_United_States_Grand_Prix_GEORUS01_63_20241020_132444",
+      "lap_number": null,
+      "transcription": "No, it's not required. There seems to be quite a bit of bottoming out of turn, into turn 11.",
+      "segments": [
+        {
+          "start": 1.137,
+          "end": 1.657,
+          "hnr": 3.213,
+          "centroid": 1849.7,
+          "channel": "driver",
+          "duration_s": 0.52
+        },
+        {
+          "start": 2.884,
+          "end": 3.257,
+          "hnr": 4.329,
+          "centroid": 1216.6,
+          "channel": "engineer",
+          "duration_s": 0.373
+        },
+        {
+          "start": 3.617,
+          "end": 4.937,
+          "hnr": 10.363,
+          "centroid": 1290.65,
+          "channel": "engineer",
+          "duration_s": 1.32
+        },
+        {
+          "start": 5.311,
+          "end": 5.724,
+          "hnr": 7.194,
+          "centroid": 1852.5,
+          "channel": "driver",
+          "duration_s": 0.413
+        }
+      ],
+      "driver_speech_s": 0.933,
+      "engineer_speech_s": 1.693,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 0.933,
+        "voiced_s": 0.827,
+        "f0_mean": 146.7421,
+        "f0_std": 7.5057,
+        "f0_range": 24.9685,
+        "voiced_fraction": 0.507,
+        "rms_mean": 0.0756,
+        "intensity_mean": 68.0595,
+        "intensity_std": 5.9928,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.3816,
+        "shimmer": 13.3727,
+        "hnr": 5.2574,
+        "word_count": 7,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7966,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 1.693,
+        "voiced_s": 1.493,
+        "f0_mean": 148.2937,
+        "f0_std": 9.9601,
+        "f0_range": 34.1924,
+        "voiced_fraction": 0.7955,
+        "rms_mean": 0.0715,
+        "intensity_mean": 68.1122,
+        "intensity_std": 7.2038,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.3303,
+        "shimmer": 6.2067,
+        "hnr": 9.1347,
+        "word_count": 12,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1754,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_United_States_Grand_Prix_GEORUS01_63_20241020_132808",
+      "lap_number": null,
+      "transcription": "The drink still seems like it hasn't defrosted. Shrugged in to get anything.",
+      "segments": [
+        {
+          "start": 0.869,
+          "end": 1.243,
+          "hnr": 8.301,
+          "centroid": 2471.3,
+          "channel": "driver",
+          "duration_s": 0.374
+        },
+        {
+          "start": 1.656,
+          "end": 2.029,
+          "hnr": 4.892,
+          "centroid": 1724.7,
+          "channel": "driver",
+          "duration_s": 0.373
+        },
+        {
+          "start": 2.349,
+          "end": 2.736,
+          "hnr": 5.496,
+          "centroid": 1505.6,
+          "channel": "driver",
+          "duration_s": 0.387
+        },
+        {
+          "start": 2.803,
+          "end": 3.696,
+          "hnr": 6.333,
+          "centroid": 1176.35,
+          "channel": "engineer",
+          "duration_s": 0.893
+        },
+        {
+          "start": 5.189,
+          "end": 5.763,
+          "hnr": 2.292,
+          "centroid": 1470.8,
+          "channel": "driver",
+          "duration_s": 0.574
+        }
+      ],
+      "driver_speech_s": 1.708,
+      "engineer_speech_s": 0.893,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.708,
+        "voiced_s": 1.613,
+        "f0_mean": 109.7886,
+        "f0_std": 28.5172,
+        "f0_range": 72.0704,
+        "voiced_fraction": 0.6015,
+        "rms_mean": 0.0619,
+        "intensity_mean": 67.1577,
+        "intensity_std": 5.2646,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4275,
+        "shimmer": 12.8001,
+        "hnr": 4.6561,
+        "word_count": 9,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.651,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      },
+      "engineer_prosody": {
+        "duration_s": 0.893,
+        "voiced_s": 0.787,
+        "f0_mean": 114.6577,
+        "f0_std": 29.194,
+        "f0_range": 74.9458,
+        "voiced_fraction": 0.5,
+        "rms_mean": 0.0721,
+        "intensity_mean": 67.9532,
+        "intensity_std": 6.5534,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.3178,
+        "shimmer": 9.6462,
+        "hnr": 6.0691,
+        "word_count": 4,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_United_States_Grand_Prix_GEORUS01_63_20241020_140837",
+      "lap_number": 3,
+      "transcription": "Yeah, struggling for grip on this tyre.",
+      "segments": [
+        {
+          "start": 1.161,
+          "end": 1.761,
+          "hnr": 6.132,
+          "centroid": 1764.8,
+          "channel": "driver",
+          "duration_s": 0.6
+        },
+        {
+          "start": 2.228,
+          "end": 2.735,
+          "hnr": 5.935,
+          "centroid": 1771.6,
+          "channel": "driver",
+          "duration_s": 0.507
+        }
+      ],
+      "driver_speech_s": 1.107,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.107,
+        "voiced_s": 1.013,
+        "f0_mean": 158.5993,
+        "f0_std": 24.3377,
+        "f0_range": 75.2135,
+        "voiced_fraction": 0.5529,
+        "rms_mean": 0.0935,
+        "intensity_mean": 70.9426,
+        "intensity_std": 5.2971,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.3656,
+        "shimmer": 8.5182,
+        "hnr": 5.9972,
+        "word_count": 7,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2967,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_United_States_Grand_Prix_GEORUS01_63_20241020_143218",
+      "lap_number": 16,
+      "transcription": "So, George, we got a five second penalty for forcing Valtry off the track. What?",
+      "segments": [
+        {
+          "start": 3.216,
+          "end": 4.309,
+          "hnr": 7.123,
+          "centroid": 683.1,
+          "channel": "engineer",
+          "duration_s": 1.093
+        },
+        {
+          "start": 8.989,
+          "end": 10.349,
+          "hnr": 1.748,
+          "centroid": 1087.4,
+          "channel": "engineer",
+          "duration_s": 1.36
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.453,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.453,
+        "voiced_s": 2.333,
+        "f0_mean": 139.41,
+        "f0_std": 71.2866,
+        "f0_range": 225.1007,
+        "voiced_fraction": 0.3575,
+        "rms_mean": 0.1217,
+        "intensity_mean": 70.4844,
+        "intensity_std": 6.7673,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.6792,
+        "shimmer": 12.6254,
+        "hnr": 4.8944,
+        "word_count": 15,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6561,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_United_States_Grand_Prix_GEORUS01_63_20241020_143308",
+      "lap_number": 16,
+      "transcription": "Total joke, George, with the penalty. Total joke.",
+      "segments": [
+        {
+          "start": 2.601,
+          "end": 3.055,
+          "hnr": 9.237,
+          "centroid": 663.3,
+          "channel": "engineer",
+          "duration_s": 0.454
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.454,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_United_States_Grand_Prix_GEORUS01_63_20241020_150257",
+      "lap_number": 34,
+      "transcription": "I'm happy to keep extending the Penthwark race for it.",
+      "segments": [
+        {
+          "start": 1.413,
+          "end": 2.453,
+          "hnr": 3.478,
+          "centroid": 1485.5,
+          "channel": "driver",
+          "duration_s": 1.04
+        },
+        {
+          "start": 3.653,
+          "end": 4.147,
+          "hnr": 8.203,
+          "centroid": 1410.7,
+          "channel": "driver",
+          "duration_s": 0.494
+        }
+      ],
+      "driver_speech_s": 1.534,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.534,
+        "voiced_s": 1.44,
+        "f0_mean": 166.23,
+        "f0_std": 15.9816,
+        "f0_range": 41.647,
+        "voiced_fraction": 0.4958,
+        "rms_mean": 0.0934,
+        "intensity_mean": 70.7935,
+        "intensity_std": 5.517,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3255,
+        "shimmer": 10.9732,
+        "hnr": 5.2845,
+        "word_count": 10,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4389,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_United_States_Grand_Prix_GEORUS01_63_20241020_151006",
+      "lap_number": 39,
+      "transcription": "Georgie's a great lap time, sir. Just keep doing what you're doing.",
+      "segments": [
+        {
+          "start": 1.979,
+          "end": 2.379,
+          "hnr": 5.938,
+          "centroid": 904.2,
+          "channel": "engineer",
+          "duration_s": 0.4
+        },
+        {
+          "start": 3.845,
+          "end": 4.272,
+          "hnr": 6.805,
+          "centroid": 379.6,
+          "channel": "engineer",
+          "duration_s": 0.427
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.827,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 0.827,
+        "voiced_s": 0.733,
+        "f0_mean": 97.5042,
+        "f0_std": 9.73,
+        "f0_range": 34.988,
+        "voiced_fraction": 0.619,
+        "rms_mean": 0.1143,
+        "intensity_mean": 71.6419,
+        "intensity_std": 6.1745,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.2341,
+        "shimmer": 18.0363,
+        "hnr": 6.2268,
+        "word_count": 12,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6393,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_United_States_Grand_Prix_GEORUS01_63_20241020_151848",
+      "lap_number": 44,
+      "transcription": "Perez last lap 38 8. Just keep reeling him in at 8 tenths a lap.",
+      "segments": [
+        {
+          "start": 1.256,
+          "end": 1.683,
+          "hnr": 5.926,
+          "centroid": 1027.4,
+          "channel": "engineer",
+          "duration_s": 0.427
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.427,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_United_States_Grand_Prix_GEORUS01_63_20241020_152928",
+      "lap_number": 50,
+      "transcription": "Food like eating creates a replacement of...",
+      "segments": [
+        {
+          "start": 1.147,
+          "end": 1.773,
+          "hnr": 3.037,
+          "centroid": 1271.0,
+          "channel": "engineer",
+          "duration_s": 0.626
+        },
+        {
+          "start": 1.787,
+          "end": 3.133,
+          "hnr": 2.653,
+          "centroid": 1709.9,
+          "channel": "driver",
+          "duration_s": 1.346
+        }
+      ],
+      "driver_speech_s": 1.346,
+      "engineer_speech_s": 0.626,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.346,
+        "voiced_s": 1.24,
+        "f0_mean": 163.1221,
+        "f0_std": 41.8353,
+        "f0_range": 122.5357,
+        "voiced_fraction": 0.4135,
+        "rms_mean": 0.0874,
+        "intensity_mean": 70.3436,
+        "intensity_std": 5.2059,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2565,
+        "shimmer": 14.6951,
+        "hnr": 2.0501,
+        "word_count": 5,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    }
+  ]
+}

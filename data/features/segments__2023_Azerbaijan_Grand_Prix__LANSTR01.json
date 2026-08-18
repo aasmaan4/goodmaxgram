@@ -1,0 +1,427 @@
+{
+  "race_id": "2023_Azerbaijan_Grand_Prix",
+  "driver_id": "LANSTR01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 1072.3,
+    "driver": 1799.6
+  },
+  "decision_boundary_hz": 1436.0,
+  "separation_ratio": 2.961,
+  "segments_pooled": 27,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Azerbaijan_Grand_Prix_LANSTR01_18_20230430_121452",
+      "lap_number": 6,
+      "transcription": "Fernando, I will not attack. We are both playing the same game. Copy that.",
+      "segments": [
+        {
+          "start": 2.351,
+          "end": 4.511,
+          "hnr": 4.436,
+          "centroid": 1741.7,
+          "channel": "driver",
+          "duration_s": 2.16
+        },
+        {
+          "start": 4.817,
+          "end": 7.764,
+          "hnr": 4.109,
+          "centroid": 1964.0,
+          "channel": "driver",
+          "duration_s": 2.947
+        }
+      ],
+      "driver_speech_s": 5.107,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 5.107,
+        "voiced_s": 5.013,
+        "f0_mean": 204.7676,
+        "f0_std": 21.93,
+        "f0_range": 76.7644,
+        "voiced_fraction": 0.3951,
+        "rms_mean": 0.116,
+        "intensity_mean": 71.3996,
+        "intensity_std": 6.1643,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.2644,
+        "shimmer": 7.7333,
+        "hnr": 4.2738,
+        "word_count": 14,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.0565,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Azerbaijan_Grand_Prix_LANSTR01_18_20230430_122418",
+      "lap_number": 12,
+      "transcription": "Okay, Lance, we're stacking. Fernando's one second in front of you, we're stacking. How much gap? Radio off, Lance, radio off.",
+      "segments": [
+        {
+          "start": 1.751,
+          "end": 2.204,
+          "hnr": 9.551,
+          "centroid": 1468.4,
+          "channel": "driver",
+          "duration_s": 0.453
+        },
+        {
+          "start": 5.391,
+          "end": 5.817,
+          "hnr": 9.364,
+          "centroid": 1252.6,
+          "channel": "engineer",
+          "duration_s": 0.426
+        },
+        {
+          "start": 8.697,
+          "end": 9.071,
+          "hnr": 12.398,
+          "centroid": 958.9,
+          "channel": "engineer",
+          "duration_s": 0.374
+        },
+        {
+          "start": 9.337,
+          "end": 9.817,
+          "hnr": 12.369,
+          "centroid": 927.1,
+          "channel": "engineer",
+          "duration_s": 0.48
+        }
+      ],
+      "driver_speech_s": 0.453,
+      "engineer_speech_s": 1.28,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.28,
+        "voiced_s": 1.187,
+        "f0_mean": 178.4308,
+        "f0_std": 25.4957,
+        "f0_range": 76.0728,
+        "voiced_fraction": 0.7475,
+        "rms_mean": 0.0616,
+        "intensity_mean": 68.1871,
+        "intensity_std": 4.6062,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5442,
+        "shimmer": 9.4989,
+        "hnr": 9.4345,
+        "word_count": 16,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7108,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Azerbaijan_Grand_Prix_LANSTR01_18_20230430_122707",
+      "lap_number": 13,
+      "transcription": "Racing Russell, run through race, race, race, run through his race, racing Russell, run through his race. That's safety call. Cross the pit lane. On the left, coming in. He's in the slow lane. We're not allowed to make the gap on the track, Lance. We're not allowed to make the gap on the track. I didn't. Head down, exactly. So head down, head down.",
+      "segments": [
+        {
+          "start": 2.321,
+          "end": 6.535,
+          "hnr": 10.775,
+          "centroid": 1622.65,
+          "channel": "driver",
+          "duration_s": 4.214
+        },
+        {
+          "start": 7.041,
+          "end": 7.961,
+          "hnr": 3.453,
+          "centroid": 1832.2,
+          "channel": "driver",
+          "duration_s": 0.92
+        },
+        {
+          "start": 8.708,
+          "end": 9.121,
+          "hnr": 6.553,
+          "centroid": 1323.1,
+          "channel": "engineer",
+          "duration_s": 0.413
+        },
+        {
+          "start": 10.135,
+          "end": 11.841,
+          "hnr": 5.851,
+          "centroid": 1975.5,
+          "channel": "driver",
+          "duration_s": 1.706
+        },
+        {
+          "start": 12.828,
+          "end": 13.868,
+          "hnr": 3.785,
+          "centroid": 2329.0,
+          "channel": "driver",
+          "duration_s": 1.04
+        },
+        {
+          "start": 14.175,
+          "end": 17.148,
+          "hnr": 4.984,
+          "centroid": 1558.0,
+          "channel": "driver",
+          "duration_s": 2.973
+        },
+        {
+          "start": 18.641,
+          "end": 20.361,
+          "hnr": 2.976,
+          "centroid": 1604.4,
+          "channel": "driver",
+          "duration_s": 1.72
+        },
+        {
+          "start": 20.388,
+          "end": 21.148,
+          "hnr": 6.363,
+          "centroid": 1339.3,
+          "channel": "engineer",
+          "duration_s": 0.76
+        }
+      ],
+      "driver_speech_s": 12.573,
+      "engineer_speech_s": 1.173,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 12.573,
+        "voiced_s": 12.253,
+        "f0_mean": 189.521,
+        "f0_std": 30.0161,
+        "f0_range": 87.6727,
+        "voiced_fraction": 0.493,
+        "rms_mean": 0.0639,
+        "intensity_mean": 66.5759,
+        "intensity_std": 6.2133,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6756,
+        "shimmer": 12.7128,
+        "hnr": 6.6216,
+        "word_count": 59,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.303,
+        "word_count_estimated": true,
+        "segments_spliced": 6
+      },
+      "engineer_prosody": {
+        "duration_s": 1.173,
+        "voiced_s": 1.067,
+        "f0_mean": 187.2162,
+        "f0_std": 23.821,
+        "f0_range": 66.5111,
+        "voiced_fraction": 0.4889,
+        "rms_mean": 0.0546,
+        "intensity_mean": 65.214,
+        "intensity_std": 6.3629,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0604,
+        "shimmer": 11.4579,
+        "hnr": 5.0261,
+        "word_count": 6,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.9057,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Azerbaijan_Grand_Prix_LANSTR01_18_20230430_123559",
+      "lap_number": 17,
+      "transcription": "Hit the wall, take fire.",
+      "segments": [
+        {
+          "start": 2.403,
+          "end": 3.363,
+          "hnr": 38.077,
+          "centroid": 1015.0,
+          "channel": "engineer",
+          "duration_s": 0.96
+        },
+        {
+          "start": 3.803,
+          "end": 4.336,
+          "hnr": 4.048,
+          "centroid": 2029.9,
+          "channel": "driver",
+          "duration_s": 0.533
+        }
+      ],
+      "driver_speech_s": 0.533,
+      "engineer_speech_s": 0.96,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 0.96,
+        "voiced_s": 0.853,
+        "f0_mean": 189.3696,
+        "f0_std": 10.7215,
+        "f0_range": 25.8541,
+        "voiced_fraction": 0.863,
+        "rms_mean": 0.288,
+        "intensity_mean": 80.6521,
+        "intensity_std": 6.6268,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 0.7307,
+        "shimmer": 2.523,
+        "hnr": 37.7254,
+        "word_count": 3,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Azerbaijan_Grand_Prix_LANSTR01_18_20230430_131102",
+      "lap_number": 37,
+      "transcription": "The tyres are good to the end.",
+      "segments": [
+        {
+          "start": 1.736,
+          "end": 2.696,
+          "hnr": 8.082,
+          "centroid": 772.35,
+          "channel": "engineer",
+          "duration_s": 0.96
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.96,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 0.96,
+        "voiced_s": 0.8,
+        "f0_mean": 145.4847,
+        "f0_std": 14.5235,
+        "f0_range": 42.9969,
+        "voiced_fraction": 0.6027,
+        "rms_mean": 0.1075,
+        "intensity_mean": 69.182,
+        "intensity_std": 7.9084,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.3156,
+        "shimmer": 15.8341,
+        "hnr": 7.9951,
+        "word_count": 7,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Azerbaijan_Grand_Prix_LANSTR01_18_20230430_134840",
+      "lap_number": 51,
+      "transcription": "Okay, Lance, let's check and flag. Let's check and flag. P7, P7, out three, out three.",
+      "segments": [
+        {
+          "start": 1.247,
+          "end": 2.22,
+          "hnr": 3.801,
+          "centroid": 1671.0,
+          "channel": "driver",
+          "duration_s": 0.973
+        },
+        {
+          "start": 2.247,
+          "end": 4.727,
+          "hnr": 5.681,
+          "centroid": 1205.4,
+          "channel": "engineer",
+          "duration_s": 2.48
+        },
+        {
+          "start": 5.607,
+          "end": 6.1,
+          "hnr": 8.873,
+          "centroid": 1072.1,
+          "channel": "engineer",
+          "duration_s": 0.493
+        },
+        {
+          "start": 7.18,
+          "end": 7.593,
+          "hnr": 7.472,
+          "centroid": 758.1,
+          "channel": "engineer",
+          "duration_s": 0.413
+        }
+      ],
+      "driver_speech_s": 0.973,
+      "engineer_speech_s": 3.386,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 0.973,
+        "voiced_s": 0.867,
+        "f0_mean": 126.8826,
+        "f0_std": 38.1802,
+        "f0_range": 100.0378,
+        "voiced_fraction": 0.3378,
+        "rms_mean": 0.1076,
+        "intensity_mean": 70.5422,
+        "intensity_std": 7.2257,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.8899,
+        "shimmer": 16.5946,
+        "hnr": 3.8469,
+        "word_count": 4,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 3.386,
+        "voiced_s": 3.053,
+        "f0_mean": 148.1518,
+        "f0_std": 19.0609,
+        "f0_range": 39.0864,
+        "voiced_fraction": 0.4906,
+        "rms_mean": 0.099,
+        "intensity_mean": 69.5687,
+        "intensity_std": 7.6561,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.0804,
+        "shimmer": 15.4393,
+        "hnr": 5.9709,
+        "word_count": 12,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3666,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    }
+  ]
+}

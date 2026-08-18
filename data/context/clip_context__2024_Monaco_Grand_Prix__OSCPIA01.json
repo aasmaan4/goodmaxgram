@@ -1,0 +1,940 @@
+{
+  "meta": {
+    "race_id": "2024_Monaco_Grand_Prix",
+    "driver_id": "OSCPIA01",
+    "driver_number": 81,
+    "session_key": 9523,
+    "meeting_key": 1236,
+    "gmt_offset": "02:00:00",
+    "location": "Monaco",
+    "meeting_name": "Monaco Grand Prix",
+    "driver_full_name": "Oscar PIASTRI",
+    "driver_acronym": "PIA",
+    "team_name": "McLaren",
+    "headshot_url": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/O/OSCPIA01_Oscar_Piastri/oscpia01.png.transform/1col/image.png",
+    "source": "OpenF1 api.openf1.org/v1 (unofficial, not F1-affiliated)",
+    "track_outline": [
+      [
+        -7667,
+        -6529
+      ],
+      [
+        -7661,
+        -6641
+      ],
+      [
+        -7649,
+        -6824
+      ],
+      [
+        -7640,
+        -6954
+      ],
+      [
+        -7611,
+        -7238
+      ],
+      [
+        -7588,
+        -7391
+      ],
+      [
+        -7572,
+        -7473
+      ],
+      [
+        -7524,
+        -7685
+      ],
+      [
+        -7494,
+        -7801
+      ],
+      [
+        -7442,
+        -7989
+      ],
+      [
+        -7391,
+        -8170
+      ],
+      [
+        -7364,
+        -8262
+      ],
+      [
+        -7309,
+        -8441
+      ],
+      [
+        -7249,
+        -8612
+      ],
+      [
+        -7220,
+        -6088
+      ],
+      [
+        -7219,
+        -6054
+      ],
+      [
+        -7219,
+        -5963
+      ],
+      [
+        -7218,
+        -5978
+      ],
+      [
+        -7217,
+        -5940
+      ],
+      [
+        -7213,
+        -6178
+      ],
+      [
+        -7213,
+        -5888
+      ],
+      [
+        -7210,
+        -5826
+      ],
+      [
+        -7208,
+        -5825
+      ],
+      [
+        -7203,
+        -5772
+      ],
+      [
+        -7199,
+        -5743
+      ],
+      [
+        -7193,
+        -5700
+      ],
+      [
+        -7187,
+        -5661
+      ],
+      [
+        -7183,
+        -8769
+      ],
+      [
+        -7181,
+        -5617
+      ],
+      [
+        -7174,
+        -5589
+      ],
+      [
+        -7161,
+        -6349
+      ],
+      [
+        -7150,
+        -5484
+      ],
+      [
+        -7133,
+        -8866
+      ],
+      [
+        -7129,
+        -5406
+      ],
+      [
+        -7122,
+        -5392
+      ],
+      [
+        -7109,
+        -5354
+      ],
+      [
+        -7088,
+        -8940
+      ],
+      [
+        -7084,
+        -5294
+      ],
+      [
+        -7078,
+        -5280
+      ],
+      [
+        -7070,
+        -5257
+      ],
+      [
+        -7053,
+        -5227
+      ],
+      [
+        -7032,
+        -9022
+      ],
+      [
+        -6996,
+        -5124
+      ],
+      [
+        -6993,
+        -5123
+      ],
+      [
+        -6964,
+        -5080
+      ],
+      [
+        -6956,
+        -9131
+      ],
+      [
+        -6947,
+        -5057
+      ],
+      [
+        -6926,
+        -5026
+      ],
+      [
+        -6923,
+        -9183
+      ],
+      [
+        -6909,
+        -6800
+      ],
+      [
+        -6901,
+        -5000
+      ],
+      [
+        -6898,
+        -8186
+      ],
+      [
+        -6897,
+        -8129
+      ],
+      [
+        -6892,
+        -8243
+      ],
+      [
+        -6878,
+        -8332
+      ],
+      [
+        -6870,
+        -9281
+      ],
+      [
+        -6866,
+        -8030
+      ],
+      [
+        -6865,
+        -4961
+      ],
+      [
+        -6863,
+        -8397
+      ],
+      [
+        -6845,
+        -4936
+      ],
+      [
+        -6844,
+        -8464
+      ],
+      [
+        -6844,
+        -7033
+      ],
+      [
+        -6843,
+        -4938
+      ],
+      [
+        -6842,
+        -9355
+      ],
+      [
+        -6820,
+        -8535
+      ],
+      [
+        -6815,
+        -9461
+      ],
+      [
+        -6809,
+        -9490
+      ],
+      [
+        -6801,
+        -7232
+      ],
+      [
+        -6799,
+        -4900
+      ],
+      [
+        -6797,
+        -8594
+      ],
+      [
+        -6787,
+        -9584
+      ],
+      [
+        -6784,
+        -7952
+      ],
+      [
+        -6781,
+        -7359
+      ],
+      [
+        -6775,
+        -7940
+      ],
+      [
+        -6770,
+        -9632
+      ],
+      [
+        -6765,
+        -7484
+      ],
+      [
+        -6756,
+        -8685
+      ],
+      [
+        -6753,
+        -4862
+      ],
+      [
+        -6752,
+        -7622
+      ],
+      [
+        -6749,
+        -4864
+      ],
+      [
+        -6748,
+        -7829
+      ],
+      [
+        -6748,
+        -7676
+      ],
+      [
+        -6746,
+        -9676
+      ],
+      [
+        -6689,
+        -9727
+      ],
+      [
+        -6687,
+        -4829
+      ],
+      [
+        -6672,
+        -8836
+      ],
+      [
+        -6646,
+        -9746
+      ],
+      [
+        -6620,
+        -9753
+      ],
+      [
+        -6578,
+        -9761
+      ],
+      [
+        -6560,
+        -8989
+      ],
+      [
+        -6555,
+        -4799
+      ],
+      [
+        -6505,
+        -9770
+      ],
+      [
+        -6472,
+        -9772
+      ],
+      [
+        -6459,
+        -9097
+      ],
+      [
+        -6449,
+        -4790
+      ],
+      [
+        -6424,
+        -9773
+      ],
+      [
+        -6408,
+        -9773
+      ],
+      [
+        -6362,
+        -9772
+      ],
+      [
+        -6344,
+        -4784
+      ],
+      [
+        -6334,
+        -9771
+      ],
+      [
+        -6322,
+        -9193
+      ],
+      [
+        -6299,
+        -9768
+      ],
+      [
+        -6285,
+        -9768
+      ],
+      [
+        -6257,
+        -9231
+      ],
+      [
+        -6255,
+        -9765
+      ],
+      [
+        -6243,
+        -9764
+      ],
+      [
+        -6200,
+        -9760
+      ],
+      [
+        -6196,
+        -4774
+      ],
+      [
+        -6174,
+        -9757
+      ],
+      [
+        -6165,
+        -9280
+      ],
+      [
+        -6133,
+        -9750
+      ],
+      [
+        -6129,
+        -9749
+      ],
+      [
+        -6124,
+        -9302
+      ],
+      [
+        -6094,
+        -4765
+      ],
+      [
+        -6079,
+        -9736
+      ],
+      [
+        -6037,
+        -9355
+      ],
+      [
+        -6029,
+        -9716
+      ],
+      [
+        -6001,
+        -9383
+      ],
+      [
+        -6000,
+        -9696
+      ],
+      [
+        -5997,
+        -4756
+      ],
+      [
+        -5973,
+        -9667
+      ],
+      [
+        -5969,
+        -9416
+      ],
+      [
+        -5956,
+        -9640
+      ],
+      [
+        -5954,
+        -9636
+      ],
+      [
+        -5948,
+        -9448
+      ],
+      [
+        -5945,
+        -9614
+      ],
+      [
+        -5940,
+        -9599
+      ],
+      [
+        -5937,
+        -9475
+      ],
+      [
+        -5931,
+        -9553
+      ],
+      [
+        -5931,
+        -9549
+      ],
+      [
+        -5930,
+        -9519
+      ],
+      [
+        -5930,
+        -9517
+      ],
+      [
+        -5821,
+        -4737
+      ],
+      [
+        -5685,
+        -4722
+      ],
+      [
+        -5566,
+        -4708
+      ],
+      [
+        -5352,
+        -4681
+      ],
+      [
+        -5185,
+        -4659
+      ],
+      [
+        -5006,
+        -4633
+      ],
+      [
+        -4941,
+        -4623
+      ],
+      [
+        -4885,
+        -4614
+      ],
+      [
+        -4825,
+        -4606
+      ],
+      [
+        -4723,
+        -4600
+      ],
+      [
+        -4671,
+        -4603
+      ],
+      [
+        -4579,
+        -4621
+      ],
+      [
+        -4539,
+        -4631
+      ],
+      [
+        -4498,
+        -4641
+      ],
+      [
+        -4450,
+        -4648
+      ],
+      [
+        -4390,
+        -4650
+      ],
+      [
+        -4383,
+        -4649
+      ],
+      [
+        -4345,
+        -4643
+      ],
+      [
+        -4298,
+        -4626
+      ],
+      [
+        -4259,
+        -4597
+      ],
+      [
+        -4233,
+        -4566
+      ],
+      [
+        -4226,
+        -4555
+      ],
+      [
+        -4208,
+        -4523
+      ],
+      [
+        -4176,
+        -4466
+      ],
+      [
+        -4147,
+        -4429
+      ],
+      [
+        -4077,
+        -4389
+      ],
+      [
+        -4008,
+        -4373
+      ]
+    ]
+  },
+  "clips": [
+    {
+      "clip_id": "2024_Monaco_Grand_Prix_OSCPIA01_81_20240525_171518",
+      "driver_id": "OSCPIA01",
+      "driver_number": 81,
+      "message_timestamp_utc": "2024-05-26T12:15:25.710000+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "Sorry for all the wolves.",
+      "transcription_chars": 25,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2024_Monaco_Grand_Prix_OSCPIA01_81_20240526_153355",
+      "driver_id": "OSCPIA01",
+      "driver_number": 81,
+      "message_timestamp_utc": "2024-05-26T13:34:43.721000+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "Check the floor on the right side. Add some contact. Is everyone okay in the crash? I believe everyone is okay.",
+      "transcription_chars": 111,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": 12.3,
+        "category": "Other",
+        "flag": null,
+        "scope": null,
+        "sector": null,
+        "message": "FIA STEWARDS: TURN 8 INCIDENT INVOLVING CARS 10 (GAS) AND 31 (OCO) UNDER INVESTIGATION - CAUSING A COLLISION"
+      },
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2024_Monaco_Grand_Prix_OSCPIA01_81_20240526_155317",
+      "driver_id": "OSCPIA01",
+      "driver_number": 81,
+      "message_timestamp_utc": "2024-05-26T13:53:52.066000+00:00",
+      "lap_number": 7,
+      "lap_assignment_confidence": "high",
+      "transcription": "Oscar, we do see the impact of the damage. It looks like the error balance is sensible at least.",
+      "transcription_chars": 96,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": 22.9,
+        "category": "Other",
+        "flag": null,
+        "scope": null,
+        "sector": null,
+        "message": "FIA STEWARDS: 10 SECOND TIME PENALTY FOR CAR 31 (OCO) - CAUSING A COLLISION"
+      },
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -6815,
+        "y": -9461
+      },
+      "context": {
+        "lap_number": 7,
+        "date_start": "2024-05-26T13:52:37.042000+00:00",
+        "lap_duration": 80.808,
+        "sector_durations": [
+          21.207,
+          37.68,
+          21.921
+        ],
+        "i1_speed": 185,
+        "i2_speed": 176,
+        "st_speed": 276,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 7,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 48.7,
+        "air_temp": 21.8,
+        "rainfall": false,
+        "humidity": 64.0,
+        "position": 2,
+        "gap_ahead": 1.135,
+        "gap_to_leader": 1.135,
+        "under_pressure": false,
+        "samples": 303,
+        "drs_open_fraction": 0.0528,
+        "drs_eligible": true,
+        "brake_variance": 43.9031,
+        "throttle_variance": 42.5153,
+        "brake_applications": 11,
+        "throttle_reversals": 25,
+        "throttle_mean": 42.7657,
+        "speed_max": 279,
+        "speed_mean": 146.9505,
+        "lap_delta": -0.25,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Monaco_Grand_Prix_OSCPIA01_81_20240526_162958",
+      "driver_id": "OSCPIA01",
+      "driver_number": 81,
+      "message_timestamp_utc": "2024-05-26T14:30:33.636000+00:00",
+      "lap_number": 35,
+      "lap_assignment_confidence": "high",
+      "transcription": "I feel like that strategy from Ferrari to try and catch us out with Carlos because I don't really get why they'd want to keep Russell in the window. The medium of Sainz was damaged on lap one, so he does not have a medium, only this hard and some soft. We think they want to avoid Lando trying anything.",
+      "transcription_chars": 303,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -5685,
+        "y": -4722
+      },
+      "context": {
+        "lap_number": 35,
+        "date_start": "2024-05-26T14:29:40.502000+00:00",
+        "lap_duration": 78.605,
+        "sector_durations": [
+          20.611,
+          36.941,
+          21.053
+        ],
+        "i1_speed": 193,
+        "i2_speed": 187,
+        "st_speed": 280,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 35,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 45.1,
+        "air_temp": 22.0,
+        "rainfall": false,
+        "humidity": 62.0,
+        "position": 2,
+        "gap_ahead": 1.037,
+        "gap_to_leader": 1.037,
+        "under_pressure": false,
+        "samples": 302,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 44.8086,
+        "throttle_variance": 42.8125,
+        "brake_applications": 11,
+        "throttle_reversals": 25,
+        "throttle_mean": 44.7318,
+        "speed_max": 284,
+        "speed_mean": 150.5861,
+        "lap_delta": -0.277,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Monaco_Grand_Prix_OSCPIA01_81_20240526_163651",
+      "driver_id": "OSCPIA01",
+      "driver_number": 81,
+      "message_timestamp_utc": "2024-05-26T14:37:19.767000+00:00",
+      "lap_number": 40,
+      "lap_assignment_confidence": "high",
+      "transcription": "Doesn't really seem to be slowing down. They must be worried about something. Otherwise, I feel like it'd just be slowing down.",
+      "transcription_chars": 127,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": 7.2,
+        "category": "Flag",
+        "flag": "BLUE",
+        "scope": "Driver",
+        "sector": null,
+        "message": "WAVED BLUE FLAG FOR CAR 77 (BOT) TIMED AT 16:37:27"
+      },
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -6257,
+        "y": -9231
+      },
+      "context": {
+        "lap_number": 40,
+        "date_start": "2024-05-26T14:36:13.761000+00:00",
+        "lap_duration": 78.951,
+        "sector_durations": [
+          20.474,
+          37.163,
+          21.314
+        ],
+        "i1_speed": 192,
+        "i2_speed": 186,
+        "st_speed": 283,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 40,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 1,
+        "track_temp": 44.7,
+        "air_temp": 21.8,
+        "rainfall": false,
+        "humidity": 62.0,
+        "position": 2,
+        "gap_ahead": 1.376,
+        "gap_to_leader": 1.376,
+        "under_pressure": false,
+        "samples": 295,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 45.4465,
+        "throttle_variance": 42.5675,
+        "brake_applications": 11,
+        "throttle_reversals": 25,
+        "throttle_mean": 42.8644,
+        "speed_max": 286,
+        "speed_mean": 152.1458,
+        "lap_delta": 0.105,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Monaco_Grand_Prix_OSCPIA01_81_20240526_173226",
+      "driver_id": "OSCPIA01",
+      "driver_number": 81,
+      "message_timestamp_utc": "2024-05-26T15:28:19.559000+00:00",
+      "lap_number": 78,
+      "lap_assignment_confidence": "high",
+      "transcription": "P2, lovely job. P2 in Monaco. I'll take it. Thanks everyone. Yeah, thanks everyone. Nice to get on the podium, thank you. Clearly still some things to work on.",
+      "transcription_chars": 159,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -7219,
+        "y": -6054
+      },
+      "context": {
+        "lap_number": 78,
+        "date_start": "2024-05-26T15:25:17.131000+00:00",
+        "lap_duration": 77.126,
+        "sector_durations": [
+          19.954,
+          36.457,
+          20.715
+        ],
+        "i1_speed": 208,
+        "i2_speed": 193,
+        "st_speed": 283,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 78,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 4,
+        "track_temp": 40.9,
+        "air_temp": 21.8,
+        "rainfall": false,
+        "humidity": 61.0,
+        "position": 2,
+        "gap_ahead": 8.662,
+        "gap_to_leader": 8.662,
+        "under_pressure": false,
+        "samples": 682,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 38.448,
+        "throttle_variance": 34.6065,
+        "brake_applications": 18,
+        "throttle_reversals": 58,
+        "throttle_mean": 26.9633,
+        "speed_max": 288,
+        "speed_mean": 113.9604,
+        "lap_delta": null,
+        "excluded_reason": "non_green"
+      }
+    }
+  ]
+}

@@ -1,0 +1,527 @@
+{
+  "race_id": "2024_Saudi_Arabian_Grand_Prix",
+  "driver_id": "LANNOR01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 781.1,
+    "driver": 1540.3
+  },
+  "decision_boundary_hz": 1160.7,
+  "separation_ratio": 3.236,
+  "segments_pooled": 39,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2024_Saudi_Arabian_Grand_Prix_LANNOR01_4_20240309_161019",
+      "lap_number": null,
+      "transcription": "Thank you.",
+      "segments": [
+        {
+          "start": 1.188,
+          "end": 1.548,
+          "hnr": 76.773,
+          "centroid": 406.0,
+          "channel": "engineer",
+          "duration_s": 0.36
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.36,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Saudi_Arabian_Grand_Prix_LANNOR01_4_20240309_162121",
+      "lap_number": null,
+      "transcription": "Thank you.",
+      "segments": [
+        {
+          "start": 0.06,
+          "end": 1.393,
+          "hnr": null,
+          "centroid": null,
+          "channel": "unknown",
+          "duration_s": 1.333
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Saudi_Arabian_Grand_Prix_LANNOR01_4_20240309_162232",
+      "lap_number": null,
+      "transcription": "Yeah, I almost crashed. Yeah, we got it. Yeah, it's a penalty, yeah. I think the front wing's okay, I'm not sure if there's damage.",
+      "segments": [
+        {
+          "start": 2.327,
+          "end": 4.033,
+          "hnr": 12.311,
+          "centroid": 962.2,
+          "channel": "engineer",
+          "duration_s": 1.706
+        },
+        {
+          "start": 5.42,
+          "end": 5.873,
+          "hnr": 9.221,
+          "centroid": 701.4,
+          "channel": "engineer",
+          "duration_s": 0.453
+        },
+        {
+          "start": 6.967,
+          "end": 7.567,
+          "hnr": 11.448,
+          "centroid": 931.0,
+          "channel": "engineer",
+          "duration_s": 0.6
+        },
+        {
+          "start": 8.02,
+          "end": 8.487,
+          "hnr": 15.006,
+          "centroid": 1660.6,
+          "channel": "driver",
+          "duration_s": 0.467
+        },
+        {
+          "start": 10.487,
+          "end": 11.113,
+          "hnr": 6.488,
+          "centroid": 1286.7,
+          "channel": "driver",
+          "duration_s": 0.626
+        }
+      ],
+      "driver_speech_s": 1.093,
+      "engineer_speech_s": 2.759,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.093,
+        "voiced_s": 0.987,
+        "f0_mean": 123.2581,
+        "f0_std": 6.3302,
+        "f0_range": 17.5782,
+        "voiced_fraction": 0.6667,
+        "rms_mean": 0.0778,
+        "intensity_mean": 68.9407,
+        "intensity_std": 5.4872,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.0494,
+        "shimmer": 9.3241,
+        "hnr": 10.26,
+        "word_count": 7,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6466,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 2.759,
+        "voiced_s": 2.653,
+        "f0_mean": 139.6849,
+        "f0_std": 16.2139,
+        "f0_range": 38.5743,
+        "voiced_fraction": 0.8525,
+        "rms_mean": 0.0994,
+        "intensity_mean": 70.6254,
+        "intensity_std": 6.4835,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.2605,
+        "shimmer": 6.3854,
+        "hnr": 11.5095,
+        "word_count": 18,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4735,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2024_Saudi_Arabian_Grand_Prix_LANNOR01_4_20240309_172121",
+      "lap_number": 9,
+      "transcription": "Okay, Lando, so ultimately the target remains as target plus five, but we still kind of need to do a stint one approach, but probably not immediately. We need to let the tyres come in a bit. Yeah, I'm not going to be able to let the tyres come in, you've got to understand that.",
+      "segments": [
+        {
+          "start": 2.483,
+          "end": 3.296,
+          "hnr": 6.332,
+          "centroid": 864.45,
+          "channel": "engineer",
+          "duration_s": 0.813
+        },
+        {
+          "start": 4.003,
+          "end": 4.589,
+          "hnr": 10.098,
+          "centroid": 830.9,
+          "channel": "engineer",
+          "duration_s": 0.586
+        },
+        {
+          "start": 4.976,
+          "end": 5.736,
+          "hnr": 7.746,
+          "centroid": 1044.2,
+          "channel": "engineer",
+          "duration_s": 0.76
+        },
+        {
+          "start": 6.989,
+          "end": 7.456,
+          "hnr": 10.964,
+          "centroid": 639.3,
+          "channel": "engineer",
+          "duration_s": 0.467
+        },
+        {
+          "start": 7.589,
+          "end": 7.963,
+          "hnr": 11.669,
+          "centroid": 2004.5,
+          "channel": "driver",
+          "duration_s": 0.374
+        },
+        {
+          "start": 8.229,
+          "end": 8.603,
+          "hnr": 9.781,
+          "centroid": 514.0,
+          "channel": "engineer",
+          "duration_s": 0.374
+        },
+        {
+          "start": 9.589,
+          "end": 10.069,
+          "hnr": 7.415,
+          "centroid": 522.3,
+          "channel": "engineer",
+          "duration_s": 0.48
+        },
+        {
+          "start": 10.443,
+          "end": 10.856,
+          "hnr": 15.382,
+          "centroid": 476.1,
+          "channel": "engineer",
+          "duration_s": 0.413
+        },
+        {
+          "start": 12.616,
+          "end": 13.109,
+          "hnr": 6.787,
+          "centroid": 1329.4,
+          "channel": "driver",
+          "duration_s": 0.493
+        },
+        {
+          "start": 14.696,
+          "end": 16.136,
+          "hnr": 7.704,
+          "centroid": 1030.65,
+          "channel": "engineer",
+          "duration_s": 1.44
+        },
+        {
+          "start": 16.163,
+          "end": 16.549,
+          "hnr": 5.91,
+          "centroid": 1496.8,
+          "channel": "driver",
+          "duration_s": 0.386
+        }
+      ],
+      "driver_speech_s": 1.253,
+      "engineer_speech_s": 5.333,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.253,
+        "voiced_s": 1.12,
+        "f0_mean": 128.7255,
+        "f0_std": 10.0057,
+        "f0_range": 31.9222,
+        "voiced_fraction": 0.5052,
+        "rms_mean": 0.0786,
+        "intensity_mean": 66.4701,
+        "intensity_std": 7.9361,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5031,
+        "shimmer": 11.2085,
+        "hnr": 8.0072,
+        "word_count": 10,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.8602,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": {
+        "duration_s": 5.333,
+        "voiced_s": 5.107,
+        "f0_mean": 142.7794,
+        "f0_std": 25.2723,
+        "f0_range": 64.2608,
+        "voiced_fraction": 0.6005,
+        "rms_mean": 0.0694,
+        "intensity_mean": 66.3811,
+        "intensity_std": 6.5601,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2309,
+        "shimmer": 10.796,
+        "hnr": 8.1021,
+        "word_count": 45,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6094,
+        "word_count_estimated": true,
+        "segments_spliced": 8
+      }
+    },
+    {
+      "clip_id": "2024_Saudi_Arabian_Grand_Prix_LANNOR01_4_20240309_174742",
+      "lap_number": 26,
+      "transcription": "Okay, mate, update for you. So, looking to extend could become the Germany situation. Okay, let me push now because it's starting to get a little bit trickier, but it's under control.",
+      "segments": [
+        {
+          "start": 3.308,
+          "end": 3.668,
+          "hnr": 8.574,
+          "centroid": 451.2,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 6.961,
+          "end": 7.841,
+          "hnr": 3.716,
+          "centroid": 1256.7,
+          "channel": "driver",
+          "duration_s": 0.88
+        },
+        {
+          "start": 8.135,
+          "end": 11.695,
+          "hnr": 2.908,
+          "centroid": 1585.18,
+          "channel": "driver",
+          "duration_s": 3.56
+        }
+      ],
+      "driver_speech_s": 4.44,
+      "engineer_speech_s": 0.36,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 4.44,
+        "voiced_s": 4.253,
+        "f0_mean": 180.2799,
+        "f0_std": 35.2403,
+        "f0_range": 147.29,
+        "voiced_fraction": 0.3324,
+        "rms_mean": 0.1111,
+        "intensity_mean": 69.683,
+        "intensity_std": 6.376,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.6775,
+        "shimmer": 9.5736,
+        "hnr": 2.9872,
+        "word_count": 30,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.0621,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Saudi_Arabian_Grand_Prix_LANNOR01_4_20240309_175539",
+      "lap_number": 32,
+      "transcription": "I've got to ask you a question. At some point, we've just got to go for plan A, we think, and then drive back through those cars. Do you think it's going to be possible? I mean, yes, but I think we box as late as we can.",
+      "segments": [
+        {
+          "start": 5.256,
+          "end": 6.309,
+          "hnr": 9.398,
+          "centroid": 640.6,
+          "channel": "engineer",
+          "duration_s": 1.053
+        },
+        {
+          "start": 7.829,
+          "end": 8.309,
+          "hnr": 10.119,
+          "centroid": 1056.0,
+          "channel": "engineer",
+          "duration_s": 0.48
+        },
+        {
+          "start": 8.323,
+          "end": 8.829,
+          "hnr": 6.944,
+          "centroid": 1454.1,
+          "channel": "driver",
+          "duration_s": 0.506
+        },
+        {
+          "start": 9.469,
+          "end": 9.936,
+          "hnr": 6.554,
+          "centroid": 515.3,
+          "channel": "engineer",
+          "duration_s": 0.467
+        },
+        {
+          "start": 11.203,
+          "end": 12.149,
+          "hnr": 3.84,
+          "centroid": 1709.3,
+          "channel": "driver",
+          "duration_s": 0.946
+        },
+        {
+          "start": 12.563,
+          "end": 13.229,
+          "hnr": 4.94,
+          "centroid": 1116.5,
+          "channel": "engineer",
+          "duration_s": 0.666
+        },
+        {
+          "start": 13.283,
+          "end": 13.989,
+          "hnr": 4.152,
+          "centroid": 1440.0,
+          "channel": "driver",
+          "duration_s": 0.706
+        }
+      ],
+      "driver_speech_s": 2.158,
+      "engineer_speech_s": 2.666,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.158,
+        "voiced_s": 2.053,
+        "f0_mean": 161.4207,
+        "f0_std": 32.5437,
+        "f0_range": 130.718,
+        "voiced_fraction": 0.6036,
+        "rms_mean": 0.1202,
+        "intensity_mean": 70.0697,
+        "intensity_std": 7.2175,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1683,
+        "shimmer": 9.5507,
+        "hnr": 4.6113,
+        "word_count": 21,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6191,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": {
+        "duration_s": 2.666,
+        "voiced_s": 2.52,
+        "f0_mean": 152.5502,
+        "f0_std": 16.1343,
+        "f0_range": 51.4828,
+        "voiced_fraction": 0.6952,
+        "rms_mean": 0.1103,
+        "intensity_mean": 71.4452,
+        "intensity_std": 6.3871,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3828,
+        "shimmer": 9.939,
+        "hnr": 8.2886,
+        "word_count": 27,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6656,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2024_Saudi_Arabian_Grand_Prix_LANNOR01_4_20240309_183026",
+      "lap_number": 50,
+      "transcription": "Yeah, well done. Good points. Yeah, we did the maximum we could with our decision in the middle. So, now, nice try. I think we did it.",
+      "segments": [
+        {
+          "start": 2.552,
+          "end": 3.525,
+          "hnr": 10.473,
+          "centroid": 1035.3,
+          "channel": "engineer",
+          "duration_s": 0.973
+        },
+        {
+          "start": 10.019,
+          "end": 10.712,
+          "hnr": 13.357,
+          "centroid": 717.3,
+          "channel": "engineer",
+          "duration_s": 0.693
+        },
+        {
+          "start": 12.525,
+          "end": 13.099,
+          "hnr": 8.816,
+          "centroid": 904.5,
+          "channel": "engineer",
+          "duration_s": 0.574
+        },
+        {
+          "start": 13.752,
+          "end": 14.205,
+          "hnr": 15.495,
+          "centroid": 598.3,
+          "channel": "engineer",
+          "duration_s": 0.453
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.693,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.693,
+        "voiced_s": 2.373,
+        "f0_mean": 135.2448,
+        "f0_std": 13.2837,
+        "f0_range": 38.8799,
+        "voiced_fraction": 0.8255,
+        "rms_mean": 0.0786,
+        "intensity_mean": 68.1916,
+        "intensity_std": 7.8124,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.1725,
+        "shimmer": 6.9349,
+        "hnr": 12.1012,
+        "word_count": 27,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7689,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    }
+  ]
+}

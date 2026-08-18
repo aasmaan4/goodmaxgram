@@ -1,0 +1,263 @@
+{
+  "race_id": "2024_Spanish_Grand_Prix",
+  "driver_id": "SERPER01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 978.6,
+    "driver": 1869.3
+  },
+  "decision_boundary_hz": 1423.9,
+  "separation_ratio": 4.312,
+  "segments_pooled": 12,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2024_Spanish_Grand_Prix_SERPER01_11_20240623_151149",
+      "lap_number": 7,
+      "transcription": "The tire temp's still coming up.",
+      "segments": [
+        {
+          "start": 0.573,
+          "end": 1.6,
+          "hnr": 5.24,
+          "centroid": 1152.8,
+          "channel": "engineer",
+          "duration_s": 1.027
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.027,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.027,
+        "voiced_s": 0.893,
+        "f0_mean": 131.5495,
+        "f0_std": 12.4266,
+        "f0_range": 34.6126,
+        "voiced_fraction": 0.481,
+        "rms_mean": 0.1484,
+        "intensity_mean": 73.6834,
+        "intensity_std": 7.5546,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.3291,
+        "shimmer": 10.0595,
+        "hnr": 4.7089,
+        "word_count": 6,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Spanish_Grand_Prix_SERPER01_11_20240623_151411",
+      "lap_number": 9,
+      "transcription": "Yeah, I can't get close, I'm trying too much.",
+      "segments": [
+        {
+          "start": 0.497,
+          "end": 2.844,
+          "hnr": 7.468,
+          "centroid": 988.15,
+          "channel": "engineer",
+          "duration_s": 2.347
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.347,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.347,
+        "voiced_s": 2.2,
+        "f0_mean": 169.8193,
+        "f0_std": 20.0894,
+        "f0_range": 48.1277,
+        "voiced_fraction": 0.6033,
+        "rms_mean": 0.2268,
+        "intensity_mean": 76.5245,
+        "intensity_std": 8.1979,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.4834,
+        "shimmer": 7.6702,
+        "hnr": 7.2476,
+        "word_count": 9,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Spanish_Grand_Prix_SERPER01_11_20240623_154845",
+      "lap_number": 34,
+      "transcription": "See, these stops are a bit early. We're looking at the free stop from here. This is the free stop.",
+      "segments": [
+        {
+          "start": 1.419,
+          "end": 1.912,
+          "hnr": 3.832,
+          "centroid": 1391.5,
+          "channel": "engineer",
+          "duration_s": 0.493
+        },
+        {
+          "start": 1.952,
+          "end": 2.592,
+          "hnr": 2.432,
+          "centroid": 1964.0,
+          "channel": "driver",
+          "duration_s": 0.64
+        },
+        {
+          "start": 3.552,
+          "end": 4.059,
+          "hnr": 1.741,
+          "centroid": 2094.7,
+          "channel": "driver",
+          "duration_s": 0.507
+        }
+      ],
+      "driver_speech_s": 1.147,
+      "engineer_speech_s": 0.493,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.147,
+        "voiced_s": 1.053,
+        "f0_mean": 152.47,
+        "f0_std": 78.5307,
+        "f0_range": 205.5531,
+        "voiced_fraction": 0.2386,
+        "rms_mean": 0.0674,
+        "intensity_mean": 68.5117,
+        "intensity_std": 4.7038,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0603,
+        "shimmer": 12.8213,
+        "hnr": 1.7904,
+        "word_count": 14,
+        "insufficient_speech": true,
+        "low_snr": true,
+        "pause_ratio_timeline": 0.4556,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Spanish_Grand_Prix_SERPER01_11_20240623_160008",
+      "lap_number": 42,
+      "transcription": "Gasly, the car behind at 11 seconds. He's on the hard tyre, which does look slow. Where's his speed? Just a lap in free air doing 20.0.",
+      "segments": [
+        {
+          "start": 7.02,
+          "end": 7.433,
+          "hnr": 8.751,
+          "centroid": 650.2,
+          "channel": "engineer",
+          "duration_s": 0.413
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.413,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Spanish_Grand_Prix_SERPER01_11_20240623_164225",
+      "lap_number": 66,
+      "transcription": "P8. Oh, that's a race. Quite difficult, but soft. I mean, it was quite good. Yeah, certainly, that way. Well, Ancheco, that was a really strong race. Alternate strategy, but you made it pay off, so we got some points out of that, so well done. Yeah, guys, we will come back. Let's come back strong and well done for Max. Going in the right direction.",
+      "segments": [
+        {
+          "start": 10.351,
+          "end": 10.724,
+          "hnr": 5.573,
+          "centroid": 1731.0,
+          "channel": "driver",
+          "duration_s": 0.373
+        },
+        {
+          "start": 13.044,
+          "end": 13.604,
+          "hnr": 8.587,
+          "centroid": 1687.4,
+          "channel": "driver",
+          "duration_s": 0.56
+        },
+        {
+          "start": 13.644,
+          "end": 14.017,
+          "hnr": 6.12,
+          "centroid": 868.8,
+          "channel": "engineer",
+          "duration_s": 0.373
+        },
+        {
+          "start": 20.057,
+          "end": 20.444,
+          "hnr": 13.138,
+          "centroid": 636.3,
+          "channel": "engineer",
+          "duration_s": 0.387
+        }
+      ],
+      "driver_speech_s": 0.933,
+      "engineer_speech_s": 0.76,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 0.933,
+        "voiced_s": 0.827,
+        "f0_mean": 136.6851,
+        "f0_std": 21.266,
+        "f0_range": 60.5199,
+        "voiced_fraction": 0.662,
+        "rms_mean": 0.0871,
+        "intensity_mean": 70.4974,
+        "intensity_std": 4.7349,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4346,
+        "shimmer": 11.5809,
+        "hnr": 6.4679,
+        "word_count": 36,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7132,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Spanish_Grand_Prix_SERPER01_11_20240623_164253",
+      "lap_number": 66,
+      "transcription": "Thank you.",
+      "segments": [
+        {
+          "start": 0.055,
+          "end": 1.255,
+          "hnr": null,
+          "centroid": null,
+          "channel": "unknown",
+          "duration_s": 1.2
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    }
+  ]
+}

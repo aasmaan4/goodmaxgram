@@ -1,0 +1,430 @@
+{
+  "race_id": "2023_United_States_Grand_Prix",
+  "driver_id": "KEVMAG01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 951.1,
+    "driver": 2233.4
+  },
+  "decision_boundary_hz": 1592.2,
+  "separation_ratio": 3.925,
+  "segments_pooled": 27,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_United_States_Grand_Prix_KEVMAG01_20_20231022_200948",
+      "lap_number": 4,
+      "transcription": "You are.8 from Bottas, Sergeant.5 behind. Just be careful with rear sliding at turn 6, appreciate it was in traffic.",
+      "segments": [
+        {
+          "start": 2.111,
+          "end": 2.884,
+          "hnr": 3.301,
+          "centroid": 2771.4,
+          "channel": "driver",
+          "duration_s": 0.773
+        },
+        {
+          "start": 5.617,
+          "end": 6.111,
+          "hnr": 5.933,
+          "centroid": 1856.7,
+          "channel": "driver",
+          "duration_s": 0.494
+        },
+        {
+          "start": 7.151,
+          "end": 7.831,
+          "hnr": 2.397,
+          "centroid": 1859.3,
+          "channel": "driver",
+          "duration_s": 0.68
+        },
+        {
+          "start": 7.884,
+          "end": 8.257,
+          "hnr": 0.864,
+          "centroid": 920.8,
+          "channel": "engineer",
+          "duration_s": 0.373
+        }
+      ],
+      "driver_speech_s": 1.947,
+      "engineer_speech_s": 0.373,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.947,
+        "voiced_s": 1.853,
+        "f0_mean": 103.99,
+        "f0_std": 8.6839,
+        "f0_range": 23.5271,
+        "voiced_fraction": 0.3224,
+        "rms_mean": 0.1054,
+        "intensity_mean": 72.7828,
+        "intensity_std": 4.7301,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1928,
+        "shimmer": 11.6019,
+        "hnr": 3.4585,
+        "word_count": 17,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6596,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_KEVMAG01_20_20231022_202021",
+      "lap_number": 10,
+      "transcription": "Starting to struggle on the tires now.",
+      "segments": [
+        {
+          "start": 1.601,
+          "end": 2.095,
+          "hnr": 9.195,
+          "centroid": 871.5,
+          "channel": "engineer",
+          "duration_s": 0.494
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.494,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_KEVMAG01_20_20231022_205850",
+      "lap_number": 32,
+      "transcription": "Okay, Kev, we can probably push a little bit harder through 6 and also through 16 to 18.",
+      "segments": [
+        {
+          "start": 1.373,
+          "end": 1.867,
+          "hnr": 4.618,
+          "centroid": 1053.6,
+          "channel": "engineer",
+          "duration_s": 0.494
+        },
+        {
+          "start": 1.88,
+          "end": 2.893,
+          "hnr": 5.308,
+          "centroid": 1776.4,
+          "channel": "driver",
+          "duration_s": 1.013
+        },
+        {
+          "start": 3.453,
+          "end": 5.133,
+          "hnr": 4.675,
+          "centroid": 1867.6,
+          "channel": "driver",
+          "duration_s": 1.68
+        }
+      ],
+      "driver_speech_s": 2.693,
+      "engineer_speech_s": 0.494,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.693,
+        "voiced_s": 2.573,
+        "f0_mean": 116.1393,
+        "f0_std": 9.1718,
+        "f0_range": 25.7213,
+        "voiced_fraction": 0.4434,
+        "rms_mean": 0.1072,
+        "intensity_mean": 71.8302,
+        "intensity_std": 6.2393,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3014,
+        "shimmer": 14.2966,
+        "hnr": 4.7829,
+        "word_count": 15,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1721,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_KEVMAG01_20_20231022_210450",
+      "lap_number": 36,
+      "transcription": "I feel like I'm sliding the rears a lot on entry to 11 and 12. Copy.",
+      "segments": [
+        {
+          "start": 0.443,
+          "end": 2.003,
+          "hnr": 7.715,
+          "centroid": 2689.3,
+          "channel": "driver",
+          "duration_s": 1.56
+        },
+        {
+          "start": 2.309,
+          "end": 2.683,
+          "hnr": 10.911,
+          "centroid": 806.3,
+          "channel": "engineer",
+          "duration_s": 0.374
+        },
+        {
+          "start": 3.123,
+          "end": 3.736,
+          "hnr": 7.444,
+          "centroid": 2412.5,
+          "channel": "driver",
+          "duration_s": 0.613
+        },
+        {
+          "start": 4.003,
+          "end": 4.416,
+          "hnr": 10.068,
+          "centroid": 1906.7,
+          "channel": "driver",
+          "duration_s": 0.413
+        }
+      ],
+      "driver_speech_s": 2.586,
+      "engineer_speech_s": 0.374,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.586,
+        "voiced_s": 2.44,
+        "f0_mean": 175.0521,
+        "f0_std": 12.9334,
+        "f0_range": 43.9432,
+        "voiced_fraction": 0.6355,
+        "rms_mean": 0.1044,
+        "intensity_mean": 72.0739,
+        "intensity_std": 5.3775,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4669,
+        "shimmer": 10.1853,
+        "hnr": 7.9447,
+        "word_count": 14,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3491,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_KEVMAG01_20_20231022_215159",
+      "lap_number": 55,
+      "transcription": "Okay, Kev, that's the checkered flag. That's the checkered flag. So that's over.",
+      "segments": [
+        {
+          "start": 1.12,
+          "end": 1.52,
+          "hnr": 4.046,
+          "centroid": 878.4,
+          "channel": "engineer",
+          "duration_s": 0.4
+        },
+        {
+          "start": 1.973,
+          "end": 2.44,
+          "hnr": 2.43,
+          "centroid": 2376.0,
+          "channel": "driver",
+          "duration_s": 0.467
+        },
+        {
+          "start": 3.307,
+          "end": 3.787,
+          "hnr": 2.541,
+          "centroid": 2469.8,
+          "channel": "driver",
+          "duration_s": 0.48
+        },
+        {
+          "start": 5.0,
+          "end": 5.453,
+          "hnr": 7.917,
+          "centroid": 1185.0,
+          "channel": "engineer",
+          "duration_s": 0.453
+        }
+      ],
+      "driver_speech_s": 0.947,
+      "engineer_speech_s": 0.853,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 0.947,
+        "voiced_s": 0.853,
+        "f0_mean": 92.0299,
+        "f0_std": 9.1579,
+        "f0_range": 25.4125,
+        "voiced_fraction": 0.1389,
+        "rms_mean": 0.0983,
+        "intensity_mean": 71.5245,
+        "intensity_std": 6.1059,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.9688,
+        "shimmer": 26.1857,
+        "hnr": 2.4723,
+        "word_count": 7,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4779,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 0.853,
+        "voiced_s": 0.733,
+        "f0_mean": 126.9666,
+        "f0_std": 23.9084,
+        "f0_range": 56.1274,
+        "voiced_fraction": 0.4615,
+        "rms_mean": 0.1305,
+        "intensity_mean": 73.7206,
+        "intensity_std": 6.8846,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0946,
+        "shimmer": 14.3684,
+        "hnr": 5.6831,
+        "word_count": 6,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.8031,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_KEVMAG01_20_20231022_215350",
+      "lap_number": 55,
+      "transcription": "Okay, Kev, that's the check and flag. That's the check and flag. So that's over. For reference, you finished P16, Ricardo behind you, P17, Alonso, Piastri, and Ocon all retired.",
+      "segments": [
+        {
+          "start": 6.071,
+          "end": 6.537,
+          "hnr": 2.076,
+          "centroid": 2418.5,
+          "channel": "driver",
+          "duration_s": 0.466
+        },
+        {
+          "start": 7.404,
+          "end": 7.871,
+          "hnr": 3.125,
+          "centroid": 2436.4,
+          "channel": "driver",
+          "duration_s": 0.467
+        },
+        {
+          "start": 9.097,
+          "end": 9.551,
+          "hnr": 8.379,
+          "centroid": 1291.5,
+          "channel": "engineer",
+          "duration_s": 0.454
+        },
+        {
+          "start": 11.417,
+          "end": 11.817,
+          "hnr": 6.238,
+          "centroid": 816.0,
+          "channel": "engineer",
+          "duration_s": 0.4
+        },
+        {
+          "start": 12.844,
+          "end": 13.204,
+          "hnr": 3.392,
+          "centroid": 2509.5,
+          "channel": "driver",
+          "duration_s": 0.36
+        },
+        {
+          "start": 14.231,
+          "end": 15.204,
+          "hnr": 7.096,
+          "centroid": 786.6,
+          "channel": "engineer",
+          "duration_s": 0.973
+        },
+        {
+          "start": 17.737,
+          "end": 18.351,
+          "hnr": 2.516,
+          "centroid": 1826.8,
+          "channel": "driver",
+          "duration_s": 0.614
+        },
+        {
+          "start": 18.857,
+          "end": 19.551,
+          "hnr": 7.383,
+          "centroid": 1065.4,
+          "channel": "engineer",
+          "duration_s": 0.694
+        }
+      ],
+      "driver_speech_s": 1.907,
+      "engineer_speech_s": 2.521,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.907,
+        "voiced_s": 1.813,
+        "f0_mean": 100.4077,
+        "f0_std": 8.4158,
+        "f0_range": 26.6019,
+        "voiced_fraction": 0.2148,
+        "rms_mean": 0.0732,
+        "intensity_mean": 68.8799,
+        "intensity_std": 5.627,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.1052,
+        "shimmer": 18.3059,
+        "hnr": 2.5638,
+        "word_count": 13,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.8447,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      },
+      "engineer_prosody": {
+        "duration_s": 2.521,
+        "voiced_s": 2.36,
+        "f0_mean": 113.1865,
+        "f0_std": 11.8958,
+        "f0_range": 34.8873,
+        "voiced_fraction": 0.4899,
+        "rms_mean": 0.0849,
+        "intensity_mean": 69.0607,
+        "intensity_std": 7.0983,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.3985,
+        "shimmer": 10.8721,
+        "hnr": 6.9115,
+        "word_count": 17,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7588,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    }
+  ]
+}

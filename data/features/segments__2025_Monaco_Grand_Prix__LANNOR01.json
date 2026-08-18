@@ -1,0 +1,426 @@
+{
+  "race_id": "2025_Monaco_Grand_Prix",
+  "driver_id": "LANNOR01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 884.0,
+    "driver": 2517.8
+  },
+  "decision_boundary_hz": 1700.9,
+  "separation_ratio": 3.43,
+  "segments_pooled": 34,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2025_Monaco_Grand_Prix_LANNOR01_4_20250525_152152",
+      "lap_number": 14,
+      "transcription": "Orlando, we see abrasion on the front left, but similar across all cars we care about.",
+      "segments": [
+        {
+          "start": 2.429,
+          "end": 4.136,
+          "hnr": 8.526,
+          "centroid": 778.8,
+          "channel": "engineer",
+          "duration_s": 1.707
+        },
+        {
+          "start": 4.416,
+          "end": 6.283,
+          "hnr": 7.365,
+          "centroid": 606.675,
+          "channel": "engineer",
+          "duration_s": 1.867
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.574,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.574,
+        "voiced_s": 3.333,
+        "f0_mean": 137.4424,
+        "f0_std": 24.146,
+        "f0_range": 66.3872,
+        "voiced_fraction": 0.6844,
+        "rms_mean": 0.2289,
+        "intensity_mean": 77.6851,
+        "intensity_std": 7.3828,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.4885,
+        "shimmer": 13.044,
+        "hnr": 7.795,
+        "word_count": 16,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.0727,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2025_Monaco_Grand_Prix_LANNOR01_4_20250525_154218",
+      "lap_number": 30,
+      "transcription": "Why then nobody slaps? We'll keep asking.",
+      "segments": [
+        {
+          "start": 2.977,
+          "end": 3.991,
+          "hnr": 6.355,
+          "centroid": 1272.4,
+          "channel": "engineer",
+          "duration_s": 1.014
+        },
+        {
+          "start": 4.951,
+          "end": 5.631,
+          "hnr": 7.174,
+          "centroid": 446.1,
+          "channel": "engineer",
+          "duration_s": 0.68
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.694,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.694,
+        "voiced_s": 1.6,
+        "f0_mean": 134.3476,
+        "f0_std": 9.6639,
+        "f0_range": 33.8631,
+        "voiced_fraction": 0.6818,
+        "rms_mean": 0.1975,
+        "intensity_mean": 76.8901,
+        "intensity_std": 6.3895,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.5197,
+        "shimmer": 10.1282,
+        "hnr": 6.629,
+        "word_count": 7,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3617,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2025_Monaco_Grand_Prix_LANNOR01_4_20250525_155418",
+      "lap_number": 40,
+      "transcription": "The gap to Leclerc is five point zero. If we can use some more pace, we should please.",
+      "segments": [
+        {
+          "start": 1.708,
+          "end": 2.295,
+          "hnr": 7.418,
+          "centroid": 605.5,
+          "channel": "engineer",
+          "duration_s": 0.587
+        },
+        {
+          "start": 2.921,
+          "end": 5.375,
+          "hnr": 7.803,
+          "centroid": 793.45,
+          "channel": "engineer",
+          "duration_s": 2.454
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.041,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.041,
+        "voiced_s": 2.88,
+        "f0_mean": 128.6796,
+        "f0_std": 9.4424,
+        "f0_range": 30.7398,
+        "voiced_fraction": 0.6792,
+        "rms_mean": 0.2354,
+        "intensity_mean": 78.1186,
+        "intensity_std": 6.8775,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3158,
+        "shimmer": 10.2335,
+        "hnr": 7.9814,
+        "word_count": 18,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1707,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2025_Monaco_Grand_Prix_LANNOR01_4_20250525_161530",
+      "lap_number": 56,
+      "transcription": "Okay, mate, doing really good. Obviously, if you're stabbing, I'm just trying to hang it out from VSC or worse.",
+      "segments": [
+        {
+          "start": 2.403,
+          "end": 3.256,
+          "hnr": 6.316,
+          "centroid": 867.7,
+          "channel": "engineer",
+          "duration_s": 0.853
+        },
+        {
+          "start": 3.603,
+          "end": 6.189,
+          "hnr": 8.438,
+          "centroid": 795.7,
+          "channel": "engineer",
+          "duration_s": 2.586
+        },
+        {
+          "start": 6.896,
+          "end": 7.483,
+          "hnr": 8.04,
+          "centroid": 1327.9,
+          "channel": "engineer",
+          "duration_s": 0.587
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 4.026,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 4.026,
+        "voiced_s": 3.84,
+        "f0_mean": 130.2094,
+        "f0_std": 14.759,
+        "f0_range": 32.3131,
+        "voiced_fraction": 0.6865,
+        "rms_mean": 0.2103,
+        "intensity_mean": 76.9411,
+        "intensity_std": 6.8392,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.6142,
+        "shimmer": 13.493,
+        "hnr": 7.8538,
+        "word_count": 20,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2075,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2025_Monaco_Grand_Prix_LANNOR01_4_20250525_163248",
+      "lap_number": 70,
+      "transcription": "Where is Oscar? I need him to put towels on this impression.",
+      "segments": [
+        {
+          "start": 3.201,
+          "end": 4.388,
+          "hnr": 5.047,
+          "centroid": 1627.5,
+          "channel": "engineer",
+          "duration_s": 1.187
+        },
+        {
+          "start": 4.975,
+          "end": 5.375,
+          "hnr": 4.377,
+          "centroid": 1249.4,
+          "channel": "engineer",
+          "duration_s": 0.4
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.587,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.587,
+        "voiced_s": 1.493,
+        "f0_mean": 155.4187,
+        "f0_std": 16.9127,
+        "f0_range": 54.6997,
+        "voiced_fraction": 0.6911,
+        "rms_mean": 0.2243,
+        "intensity_mean": 78.4948,
+        "intensity_std": 5.9668,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1465,
+        "shimmer": 8.1359,
+        "hnr": 4.8129,
+        "word_count": 12,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.27,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2025_Monaco_Grand_Prix_LANNOR01_4_20250525_163320",
+      "lap_number": 71,
+      "transcription": "Yeah, Max is just backing me up. At least not leaving fishing.",
+      "segments": [
+        {
+          "start": 2.467,
+          "end": 2.84,
+          "hnr": 5.846,
+          "centroid": 3196.4,
+          "channel": "driver",
+          "duration_s": 0.373
+        }
+      ],
+      "driver_speech_s": 0.373,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2025_Monaco_Grand_Prix_LANNOR01_4_20250525_164440",
+      "lap_number": 78,
+      "transcription": "There you go, P1 in Monaco, baby. Monaco, baby! Yeah, baby! Woo! We did it. Well done. We won in Monaco. It's a dream. Well done, guys. Unbelievable job. Amazing weekend. Thank you so much.",
+      "segments": [
+        {
+          "start": 3.272,
+          "end": 5.539,
+          "hnr": 10.548,
+          "centroid": 649.633,
+          "channel": "engineer",
+          "duration_s": 2.267
+        },
+        {
+          "start": 6.259,
+          "end": 7.232,
+          "hnr": 17.451,
+          "centroid": 1321.2,
+          "channel": "engineer",
+          "duration_s": 0.973
+        },
+        {
+          "start": 7.259,
+          "end": 8.632,
+          "hnr": 14.238,
+          "centroid": 2023.6,
+          "channel": "driver",
+          "duration_s": 1.373
+        },
+        {
+          "start": 8.672,
+          "end": 9.299,
+          "hnr": 7.771,
+          "centroid": 1220.5,
+          "channel": "engineer",
+          "duration_s": 0.627
+        },
+        {
+          "start": 11.072,
+          "end": 12.525,
+          "hnr": 26.424,
+          "centroid": 720.3,
+          "channel": "engineer",
+          "duration_s": 1.453
+        },
+        {
+          "start": 16.872,
+          "end": 17.499,
+          "hnr": 8.404,
+          "centroid": 893.7,
+          "channel": "engineer",
+          "duration_s": 0.627
+        },
+        {
+          "start": 20.912,
+          "end": 21.325,
+          "hnr": 5.632,
+          "centroid": 3359.3,
+          "channel": "driver",
+          "duration_s": 0.413
+        },
+        {
+          "start": 21.885,
+          "end": 22.325,
+          "hnr": 10.799,
+          "centroid": 714.5,
+          "channel": "engineer",
+          "duration_s": 0.44
+        },
+        {
+          "start": 23.832,
+          "end": 24.205,
+          "hnr": 4.155,
+          "centroid": 2108.4,
+          "channel": "driver",
+          "duration_s": 0.373
+        },
+        {
+          "start": 25.765,
+          "end": 26.125,
+          "hnr": 3.72,
+          "centroid": 1901.2,
+          "channel": "driver",
+          "duration_s": 0.36
+        }
+      ],
+      "driver_speech_s": 2.519,
+      "engineer_speech_s": 6.387,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.519,
+        "voiced_s": 2.413,
+        "f0_mean": 229.9555,
+        "f0_std": 64.9509,
+        "f0_range": 153.1346,
+        "voiced_fraction": 0.7475,
+        "rms_mean": 0.2697,
+        "intensity_mean": 79.5627,
+        "intensity_std": 6.4808,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.0244,
+        "shimmer": 5.7573,
+        "hnr": 10.4374,
+        "word_count": 10,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.8665,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      },
+      "engineer_prosody": {
+        "duration_s": 6.387,
+        "voiced_s": 6.173,
+        "f0_mean": 240.6379,
+        "f0_std": 86.2195,
+        "f0_range": 242.9743,
+        "voiced_fraction": 0.8856,
+        "rms_mean": 0.241,
+        "intensity_mean": 78.1435,
+        "intensity_std": 7.0763,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4924,
+        "shimmer": 5.9457,
+        "hnr": 15.2671,
+        "word_count": 25,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6648,
+        "word_count_estimated": true,
+        "segments_spliced": 6
+      }
+    }
+  ]
+}

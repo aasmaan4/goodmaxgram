@@ -1,0 +1,292 @@
+{
+  "race_id": "2025_Bahrain_Grand_Prix",
+  "driver_id": "MAXVER01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 843.6,
+    "driver": 2982.2
+  },
+  "decision_boundary_hz": 1912.9,
+  "separation_ratio": 4.097,
+  "segments_pooled": 17,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2025_Bahrain_Grand_Prix_MAXVER01_1_20250413_172723",
+      "lap_number": null,
+      "transcription": "I don't know if you'd like a flapper just. No, no, the car does have 10 already. It's corner. Do you want more then? No, because I'm also oversteering on entry.",
+      "segments": [
+        {
+          "start": 6.093,
+          "end": 8.093,
+          "hnr": 8.347,
+          "centroid": 860.05,
+          "channel": "engineer",
+          "duration_s": 2.0
+        },
+        {
+          "start": 8.707,
+          "end": 9.307,
+          "hnr": 9.513,
+          "centroid": 676.1,
+          "channel": "engineer",
+          "duration_s": 0.6
+        },
+        {
+          "start": 11.4,
+          "end": 13.413,
+          "hnr": 12.732,
+          "centroid": 762.05,
+          "channel": "engineer",
+          "duration_s": 2.013
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 4.613,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 4.613,
+        "voiced_s": 4.427,
+        "f0_mean": 179.6165,
+        "f0_std": 13.6566,
+        "f0_range": 43.6759,
+        "voiced_fraction": 0.7896,
+        "rms_mean": 0.2039,
+        "intensity_mean": 77.4238,
+        "intensity_std": 6.6045,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3678,
+        "shimmer": 11.0866,
+        "hnr": 9.9848,
+        "word_count": 31,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3698,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2025_Bahrain_Grand_Prix_MAXVER01_1_20250413_180337",
+      "lap_number": 1,
+      "transcription": "Thank you.",
+      "segments": [
+        {
+          "start": 0.057,
+          "end": 2.164,
+          "hnr": null,
+          "centroid": null,
+          "channel": "unknown",
+          "duration_s": 2.107
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2025_Bahrain_Grand_Prix_MAXVER01_1_20250413_181201",
+      "lap_number": 5,
+      "transcription": "A lot of us over his gridlocks.",
+      "segments": [
+        {
+          "start": 2.272,
+          "end": 2.939,
+          "hnr": 8.037,
+          "centroid": 1038.0,
+          "channel": "engineer",
+          "duration_s": 0.667
+        },
+        {
+          "start": 3.485,
+          "end": 3.859,
+          "hnr": 3.147,
+          "centroid": 2616.0,
+          "channel": "driver",
+          "duration_s": 0.374
+        }
+      ],
+      "driver_speech_s": 0.374,
+      "engineer_speech_s": 0.667,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2025_Bahrain_Grand_Prix_MAXVER01_1_20250413_182152",
+      "lap_number": 11,
+      "transcription": "One.",
+      "segments": [
+        {
+          "start": 1.991,
+          "end": 2.804,
+          "hnr": 81.091,
+          "centroid": 400.2,
+          "channel": "engineer",
+          "duration_s": 0.813
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.813,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 0.813,
+        "voiced_s": 0.707,
+        "f0_mean": 200.0112,
+        "f0_std": 0.0721,
+        "f0_range": 0.0014,
+        "voiced_fraction": 0.9839,
+        "rms_mean": 0.5622,
+        "intensity_mean": 89.3452,
+        "intensity_std": 0.0176,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 0.006,
+        "shimmer": 0.0061,
+        "hnr": 79.8434,
+        "word_count": 1,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2025_Bahrain_Grand_Prix_MAXVER01_1_20250413_183243",
+      "lap_number": 18,
+      "transcription": "I have no pride at all.",
+      "segments": [
+        {
+          "start": 3.135,
+          "end": 3.748,
+          "hnr": 3.735,
+          "centroid": 1246.1,
+          "channel": "engineer",
+          "duration_s": 0.613
+        },
+        {
+          "start": 3.801,
+          "end": 4.188,
+          "hnr": 4.26,
+          "centroid": 4253.2,
+          "channel": "driver",
+          "duration_s": 0.387
+        },
+        {
+          "start": 4.628,
+          "end": 6.201,
+          "hnr": 3.686,
+          "centroid": 1023.7,
+          "channel": "engineer",
+          "duration_s": 1.573
+        }
+      ],
+      "driver_speech_s": 0.387,
+      "engineer_speech_s": 2.186,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.186,
+        "voiced_s": 2.027,
+        "f0_mean": 173.7064,
+        "f0_std": 27.6324,
+        "f0_range": 115.9332,
+        "voiced_fraction": 0.5848,
+        "rms_mean": 0.2918,
+        "intensity_mean": 79.258,
+        "intensity_std": 7.9433,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.22,
+        "shimmer": 8.8106,
+        "hnr": 6.2001,
+        "word_count": 5,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.287,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2025_Bahrain_Grand_Prix_MAXVER01_1_20250413_184027",
+      "lap_number": 23,
+      "transcription": "I can't even break anymore. It's just ridiculous. Yeah, that's it, Max.",
+      "segments": [
+        {
+          "start": 6.72,
+          "end": 8.467,
+          "hnr": 8.93,
+          "centroid": 771.5,
+          "channel": "engineer",
+          "duration_s": 1.747
+        },
+        {
+          "start": 8.507,
+          "end": 9.573,
+          "hnr": 7.97,
+          "centroid": 2529.8,
+          "channel": "driver",
+          "duration_s": 1.066
+        }
+      ],
+      "driver_speech_s": 1.066,
+      "engineer_speech_s": 1.747,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.066,
+        "voiced_s": 0.947,
+        "f0_mean": 189.6562,
+        "f0_std": 18.0773,
+        "f0_range": 55.4604,
+        "voiced_fraction": 0.5854,
+        "rms_mean": 0.1487,
+        "intensity_mean": 75.0445,
+        "intensity_std": 6.2165,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.49,
+        "shimmer": 13.1836,
+        "hnr": 7.7569,
+        "word_count": 5,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 1.747,
+        "voiced_s": 1.627,
+        "f0_mean": 181.3269,
+        "f0_std": 19.616,
+        "f0_range": 46.9145,
+        "voiced_fraction": 0.9044,
+        "rms_mean": 0.1819,
+        "intensity_mean": 76.8503,
+        "intensity_std": 6.245,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.4921,
+        "shimmer": 12.8671,
+        "hnr": 8.5706,
+        "word_count": 7,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    }
+  ]
+}

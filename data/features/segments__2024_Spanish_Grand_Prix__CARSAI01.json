@@ -1,0 +1,487 @@
+{
+  "race_id": "2024_Spanish_Grand_Prix",
+  "driver_id": "CARSAI01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 1158.5,
+    "driver": 2283.5
+  },
+  "decision_boundary_hz": 1721.0,
+  "separation_ratio": 3.245,
+  "segments_pooled": 27,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2024_Spanish_Grand_Prix_CARSAI01_55_20240623_143203",
+      "lap_number": null,
+      "transcription": "Turn 1 and turn 5 we do see a different wind from the inside. It should be quite neutral there from the outside.",
+      "segments": [
+        {
+          "start": 0.496,
+          "end": 2.269,
+          "hnr": 5.479,
+          "centroid": 2684.6,
+          "channel": "driver",
+          "duration_s": 1.773
+        },
+        {
+          "start": 2.723,
+          "end": 4.363,
+          "hnr": 7.121,
+          "centroid": 1474.9,
+          "channel": "engineer",
+          "duration_s": 1.64
+        },
+        {
+          "start": 4.803,
+          "end": 5.189,
+          "hnr": 5.293,
+          "centroid": 1216.3,
+          "channel": "engineer",
+          "duration_s": 0.386
+        },
+        {
+          "start": 5.456,
+          "end": 6.323,
+          "hnr": 4.666,
+          "centroid": 2920.4,
+          "channel": "driver",
+          "duration_s": 0.867
+        },
+        {
+          "start": 6.909,
+          "end": 7.683,
+          "hnr": 6.196,
+          "centroid": 1418.2,
+          "channel": "engineer",
+          "duration_s": 0.774
+        },
+        {
+          "start": 8.749,
+          "end": 9.323,
+          "hnr": 5.127,
+          "centroid": 1636.1,
+          "channel": "engineer",
+          "duration_s": 0.574
+        }
+      ],
+      "driver_speech_s": 2.64,
+      "engineer_speech_s": 3.374,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.64,
+        "voiced_s": 2.547,
+        "f0_mean": 189.0418,
+        "f0_std": 106.573,
+        "f0_range": 269.6336,
+        "voiced_fraction": 0.2596,
+        "rms_mean": 0.0757,
+        "intensity_mean": 66.5876,
+        "intensity_std": 5.8361,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.3028,
+        "shimmer": 13.8104,
+        "hnr": 4.8536,
+        "word_count": 10,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5469,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 3.374,
+        "voiced_s": 3.28,
+        "f0_mean": 118.7504,
+        "f0_std": 8.7072,
+        "f0_range": 17.2813,
+        "voiced_fraction": 0.594,
+        "rms_mean": 0.0788,
+        "intensity_mean": 67.9661,
+        "intensity_std": 6.432,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.3025,
+        "shimmer": 13.2429,
+        "hnr": 6.3948,
+        "word_count": 13,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4888,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2024_Spanish_Grand_Prix_CARSAI01_55_20240623_150826",
+      "lap_number": 5,
+      "transcription": "He touched me. Cape collided and that fuzzed me up. He touched my rear right, so I was clearly ahead.",
+      "segments": [
+        {
+          "start": 4.857,
+          "end": 5.217,
+          "hnr": 8.503,
+          "centroid": 921.0,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 9.191,
+          "end": 9.737,
+          "hnr": 9.059,
+          "centroid": 703.7,
+          "channel": "engineer",
+          "duration_s": 0.546
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.906,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 0.906,
+        "voiced_s": 0.8,
+        "f0_mean": 129.9015,
+        "f0_std": 9.4026,
+        "f0_range": 27.3325,
+        "voiced_fraction": 0.9275,
+        "rms_mean": 0.0859,
+        "intensity_mean": 71.1365,
+        "intensity_std": 4.3416,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6788,
+        "shimmer": 10.4806,
+        "hnr": 8.2284,
+        "word_count": 20,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.8143,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Spanish_Grand_Prix_CARSAI01_55_20240623_152842",
+      "lap_number": 19,
+      "transcription": "He touched me, he ran me off. Check the onboard, he needs to let me go. Copy.",
+      "segments": [],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Spanish_Grand_Prix_CARSAI01_55_20240623_153100",
+      "lap_number": 21,
+      "transcription": "Now he's noted and reported to Ace Control, they are looking into it.",
+      "segments": [
+        {
+          "start": 3.081,
+          "end": 3.455,
+          "hnr": 6.362,
+          "centroid": 1398.6,
+          "channel": "engineer",
+          "duration_s": 0.374
+        },
+        {
+          "start": 4.961,
+          "end": 5.708,
+          "hnr": 11.137,
+          "centroid": 1245.5,
+          "channel": "engineer",
+          "duration_s": 0.747
+        },
+        {
+          "start": 7.335,
+          "end": 7.695,
+          "hnr": 5.997,
+          "centroid": 948.1,
+          "channel": "engineer",
+          "duration_s": 0.36
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.481,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.481,
+        "voiced_s": 1.387,
+        "f0_mean": 129.7044,
+        "f0_std": 17.5611,
+        "f0_range": 57.8133,
+        "voiced_fraction": 0.6783,
+        "rms_mean": 0.0802,
+        "intensity_mean": 69.1737,
+        "intensity_std": 5.8448,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.2356,
+        "shimmer": 7.1655,
+        "hnr": 8.5653,
+        "word_count": 13,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.679,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2024_Spanish_Grand_Prix_CARSAI01_55_20240623_153636",
+      "lap_number": 25,
+      "transcription": "They reported no further investigation. I know it's Ash, but let's go. Our race. I don't understand why there's a rule book and we don't follow it. Yeah, exactly.",
+      "segments": [
+        {
+          "start": 3.641,
+          "end": 5.508,
+          "hnr": 8.263,
+          "centroid": 1276.2,
+          "channel": "engineer",
+          "duration_s": 1.867
+        },
+        {
+          "start": 6.521,
+          "end": 6.921,
+          "hnr": 6.59,
+          "centroid": 908.8,
+          "channel": "engineer",
+          "duration_s": 0.4
+        },
+        {
+          "start": 8.881,
+          "end": 9.281,
+          "hnr": 9.404,
+          "centroid": 933.9,
+          "channel": "engineer",
+          "duration_s": 0.4
+        },
+        {
+          "start": 12.135,
+          "end": 12.721,
+          "hnr": -0.836,
+          "centroid": 2224.9,
+          "channel": "driver",
+          "duration_s": 0.586
+        },
+        {
+          "start": 12.788,
+          "end": 13.161,
+          "hnr": 4.647,
+          "centroid": 1288.3,
+          "channel": "engineer",
+          "duration_s": 0.373
+        }
+      ],
+      "driver_speech_s": 0.586,
+      "engineer_speech_s": 3.04,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.04,
+        "voiced_s": 2.84,
+        "f0_mean": 141.2675,
+        "f0_std": 14.4749,
+        "f0_range": 52.2955,
+        "voiced_fraction": 0.7333,
+        "rms_mean": 0.0932,
+        "intensity_mean": 70.8913,
+        "intensity_std": 6.1609,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5599,
+        "shimmer": 9.067,
+        "hnr": 7.6076,
+        "word_count": 24,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6807,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2024_Spanish_Grand_Prix_CARSAI01_55_20240623_161157",
+      "lap_number": 51,
+      "transcription": "Let's say some pace now.",
+      "segments": [
+        {
+          "start": 1.605,
+          "end": 3.525,
+          "hnr": 2.753,
+          "centroid": 1922.4,
+          "channel": "driver",
+          "duration_s": 1.92
+        }
+      ],
+      "driver_speech_s": 1.92,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.92,
+        "voiced_s": 1.813,
+        "f0_mean": 143.6547,
+        "f0_std": 18.2241,
+        "f0_range": 60.3555,
+        "voiced_fraction": 0.3,
+        "rms_mean": 0.1025,
+        "intensity_mean": 71.0321,
+        "intensity_std": 6.3111,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0654,
+        "shimmer": 7.1115,
+        "hnr": 2.67,
+        "word_count": 5,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Spanish_Grand_Prix_CARSAI01_55_20240623_161250",
+      "lap_number": 52,
+      "transcription": "Russell now carrying front, focus turn 5 and 7 to improve 5 and 7.",
+      "segments": [
+        {
+          "start": 0.565,
+          "end": 4.485,
+          "hnr": 7.15,
+          "centroid": 1358.7,
+          "channel": "engineer",
+          "duration_s": 3.92
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.92,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.92,
+        "voiced_s": 3.787,
+        "f0_mean": 141.5863,
+        "f0_std": 22.3746,
+        "f0_range": 68.5599,
+        "voiced_fraction": 0.5355,
+        "rms_mean": 0.0764,
+        "intensity_mean": 68.1983,
+        "intensity_std": 6.4269,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8717,
+        "shimmer": 10.0014,
+        "hnr": 7.092,
+        "word_count": 14,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Spanish_Grand_Prix_CARSAI01_55_20240623_164346",
+      "lap_number": 66,
+      "transcription": "MP6. Yeah, obviously not very happy with that, but it's what it is. That's it, thank you.",
+      "segments": [
+        {
+          "start": 0.059,
+          "end": 1.419,
+          "hnr": 1.384,
+          "centroid": 1874.7,
+          "channel": "driver",
+          "duration_s": 1.36
+        },
+        {
+          "start": 1.805,
+          "end": 2.445,
+          "hnr": 13.204,
+          "centroid": 920.5,
+          "channel": "engineer",
+          "duration_s": 0.64
+        },
+        {
+          "start": 3.045,
+          "end": 3.405,
+          "hnr": 11.018,
+          "centroid": 526.2,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 5.112,
+          "end": 5.592,
+          "hnr": 11.196,
+          "centroid": 684.3,
+          "channel": "engineer",
+          "duration_s": 0.48
+        },
+        {
+          "start": 7.139,
+          "end": 7.845,
+          "hnr": 6.704,
+          "centroid": 2073.7,
+          "channel": "driver",
+          "duration_s": 0.706
+        }
+      ],
+      "driver_speech_s": 2.066,
+      "engineer_speech_s": 1.48,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.066,
+        "voiced_s": 1.96,
+        "f0_mean": 141.2827,
+        "f0_std": 25.7455,
+        "f0_range": 76.0283,
+        "voiced_fraction": 0.179,
+        "rms_mean": 0.0722,
+        "intensity_mean": 67.2611,
+        "intensity_std": 5.9572,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0214,
+        "shimmer": 9.6207,
+        "hnr": 2.6318,
+        "word_count": 10,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7347,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 1.48,
+        "voiced_s": 1.373,
+        "f0_mean": 111.2856,
+        "f0_std": 7.6238,
+        "f0_range": 21.7845,
+        "voiced_fraction": 0.7913,
+        "rms_mean": 0.0777,
+        "intensity_mean": 69.7608,
+        "intensity_std": 4.8191,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4543,
+        "shimmer": 11.4413,
+        "hnr": 11.0344,
+        "word_count": 7,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6092,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    }
+  ]
+}

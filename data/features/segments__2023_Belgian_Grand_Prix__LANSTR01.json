@@ -1,0 +1,402 @@
+{
+  "race_id": "2023_Belgian_Grand_Prix",
+  "driver_id": "LANSTR01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 1169.7,
+    "driver": 2197.5
+  },
+  "decision_boundary_hz": 1683.6,
+  "separation_ratio": 2.498,
+  "segments_pooled": 24,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Belgian_Grand_Prix_LANSTR01_18_20230730_144643",
+      "lap_number": 23,
+      "transcription": "So, O'Rouge is a bit wet from Fernando. Russell just fitted slicks. Russell exiting the pits, new slicks. This is not going to be long lance, it's about surviving.",
+      "segments": [
+        {
+          "start": 1.2,
+          "end": 2.307,
+          "hnr": 10.49,
+          "centroid": 1322.3,
+          "channel": "engineer",
+          "duration_s": 1.107
+        },
+        {
+          "start": 2.827,
+          "end": 4.08,
+          "hnr": 8.938,
+          "centroid": 1312.8,
+          "channel": "engineer",
+          "duration_s": 1.253
+        },
+        {
+          "start": 4.093,
+          "end": 5.027,
+          "hnr": 5.879,
+          "centroid": 2218.4,
+          "channel": "driver",
+          "duration_s": 0.934
+        },
+        {
+          "start": 5.053,
+          "end": 5.467,
+          "hnr": 5.667,
+          "centroid": 1426.6,
+          "channel": "engineer",
+          "duration_s": 0.414
+        },
+        {
+          "start": 5.48,
+          "end": 6.747,
+          "hnr": 6.278,
+          "centroid": 1940.7,
+          "channel": "driver",
+          "duration_s": 1.267
+        },
+        {
+          "start": 6.787,
+          "end": 7.267,
+          "hnr": 11.819,
+          "centroid": 716.2,
+          "channel": "engineer",
+          "duration_s": 0.48
+        },
+        {
+          "start": 7.533,
+          "end": 8.347,
+          "hnr": 7.075,
+          "centroid": 1618.7,
+          "channel": "engineer",
+          "duration_s": 0.814
+        }
+      ],
+      "driver_speech_s": 2.201,
+      "engineer_speech_s": 4.068,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.201,
+        "voiced_s": 2.067,
+        "f0_mean": 204.7033,
+        "f0_std": 25.2271,
+        "f0_range": 52.584,
+        "voiced_fraction": 0.5318,
+        "rms_mean": 0.1139,
+        "intensity_mean": 72.702,
+        "intensity_std": 5.8718,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2621,
+        "shimmer": 11.4719,
+        "hnr": 5.8334,
+        "word_count": 10,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1707,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 4.068,
+        "voiced_s": 3.973,
+        "f0_mean": 203.3063,
+        "f0_std": 16.6513,
+        "f0_range": 46.7225,
+        "voiced_fraction": 0.6398,
+        "rms_mean": 0.1082,
+        "intensity_mean": 71.6098,
+        "intensity_std": 5.9414,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0225,
+        "shimmer": 11.9198,
+        "hnr": 8.8327,
+        "word_count": 19,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4308,
+        "word_count_estimated": true,
+        "segments_spliced": 5
+      }
+    },
+    {
+      "clip_id": "2023_Belgian_Grand_Prix_LANSTR01_18_20230730_145951",
+      "lap_number": 30,
+      "transcription": "Lance, soft or medium? Medium.",
+      "segments": [
+        {
+          "start": 1.257,
+          "end": 1.684,
+          "hnr": 10.206,
+          "centroid": 619.0,
+          "channel": "engineer",
+          "duration_s": 0.427
+        },
+        {
+          "start": 1.711,
+          "end": 2.204,
+          "hnr": 1.521,
+          "centroid": 3338.3,
+          "channel": "driver",
+          "duration_s": 0.493
+        },
+        {
+          "start": 4.057,
+          "end": 5.964,
+          "hnr": 2.655,
+          "centroid": 1893.2,
+          "channel": "driver",
+          "duration_s": 1.907
+        }
+      ],
+      "driver_speech_s": 2.4,
+      "engineer_speech_s": 0.427,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.4,
+        "voiced_s": 2.307,
+        "f0_mean": 124.1801,
+        "f0_std": 46.9226,
+        "f0_range": 125.3565,
+        "voiced_fraction": 0.6667,
+        "rms_mean": 0.0986,
+        "intensity_mean": 70.5416,
+        "intensity_std": 5.4743,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 0.8419,
+        "shimmer": 11.5082,
+        "hnr": 2.0432,
+        "word_count": 4,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4357,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Belgian_Grand_Prix_LANSTR01_18_20230730_151452",
+      "lap_number": 38,
+      "transcription": "That was good. We need this to get these tyres to the end. Norris, same situation as you. We're P8, we're trying to get to the end. Come on.",
+      "segments": [
+        {
+          "start": 2.273,
+          "end": 4.687,
+          "hnr": 8.822,
+          "centroid": 1820.5,
+          "channel": "driver",
+          "duration_s": 2.414
+        },
+        {
+          "start": 4.713,
+          "end": 5.127,
+          "hnr": 12.285,
+          "centroid": 731.4,
+          "channel": "engineer",
+          "duration_s": 0.414
+        },
+        {
+          "start": 6.153,
+          "end": 6.593,
+          "hnr": 8.299,
+          "centroid": 1028.5,
+          "channel": "engineer",
+          "duration_s": 0.44
+        },
+        {
+          "start": 7.06,
+          "end": 7.94,
+          "hnr": 5.642,
+          "centroid": 1479.6,
+          "channel": "engineer",
+          "duration_s": 0.88
+        }
+      ],
+      "driver_speech_s": 2.414,
+      "engineer_speech_s": 1.734,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.414,
+        "voiced_s": 2.32,
+        "f0_mean": 178.1078,
+        "f0_std": 18.0016,
+        "f0_range": 55.0778,
+        "voiced_fraction": 0.5263,
+        "rms_mean": 0.0566,
+        "intensity_mean": 66.219,
+        "intensity_std": 5.7473,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7512,
+        "shimmer": 10.9126,
+        "hnr": 6.8084,
+        "word_count": 17,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 1.734,
+        "voiced_s": 1.613,
+        "f0_mean": 183.8741,
+        "f0_std": 19.9464,
+        "f0_range": 66.4791,
+        "voiced_fraction": 0.6519,
+        "rms_mean": 0.0583,
+        "intensity_mean": 66.4184,
+        "intensity_std": 6.1435,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0677,
+        "shimmer": 14.4418,
+        "hnr": 6.9592,
+        "word_count": 12,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4627,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Belgian_Grand_Prix_LANSTR01_18_20230730_153613",
+      "lap_number": 44,
+      "transcription": "That's P9. So bad. No balance. There's so much deg. Yeah, copy. It's a horrible, horrible race.",
+      "segments": [
+        {
+          "start": 2.083,
+          "end": 2.496,
+          "hnr": 12.464,
+          "centroid": 701.5,
+          "channel": "engineer",
+          "duration_s": 0.413
+        },
+        {
+          "start": 3.723,
+          "end": 5.309,
+          "hnr": 3.201,
+          "centroid": 2410.0,
+          "channel": "driver",
+          "duration_s": 1.586
+        },
+        {
+          "start": 5.843,
+          "end": 6.803,
+          "hnr": 10.197,
+          "centroid": 1328.9,
+          "channel": "engineer",
+          "duration_s": 0.96
+        },
+        {
+          "start": 7.963,
+          "end": 8.563,
+          "hnr": 2.76,
+          "centroid": 2757.3,
+          "channel": "driver",
+          "duration_s": 0.6
+        },
+        {
+          "start": 9.069,
+          "end": 9.816,
+          "hnr": 4.12,
+          "centroid": 1533.0,
+          "channel": "engineer",
+          "duration_s": 0.747
+        },
+        {
+          "start": 10.136,
+          "end": 11.123,
+          "hnr": 8.237,
+          "centroid": 1077.0,
+          "channel": "engineer",
+          "duration_s": 0.987
+        },
+        {
+          "start": 11.269,
+          "end": 12.176,
+          "hnr": 9.751,
+          "centroid": 1835.4,
+          "channel": "driver",
+          "duration_s": 0.907
+        }
+      ],
+      "driver_speech_s": 3.093,
+      "engineer_speech_s": 3.107,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 3.093,
+        "voiced_s": 2.987,
+        "f0_mean": 128.6278,
+        "f0_std": 12.2082,
+        "f0_range": 38.9486,
+        "voiced_fraction": 0.3156,
+        "rms_mean": 0.0679,
+        "intensity_mean": 66.0337,
+        "intensity_std": 7.1462,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.2975,
+        "shimmer": 8.35,
+        "hnr": 5.07,
+        "word_count": 8,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6341,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": {
+        "duration_s": 3.107,
+        "voiced_s": 3.013,
+        "f0_mean": 144.8698,
+        "f0_std": 16.1649,
+        "f0_range": 46.3813,
+        "voiced_fraction": 0.6082,
+        "rms_mean": 0.0983,
+        "intensity_mean": 69.9645,
+        "intensity_std": 7.0274,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4149,
+        "shimmer": 8.8072,
+        "hnr": 9.0162,
+        "word_count": 9,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6563,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2023_Belgian_Grand_Prix_LANSTR01_18_20230730_153627",
+      "lap_number": 44,
+      "transcription": "Thank you.",
+      "segments": [
+        {
+          "start": 0.059,
+          "end": 1.179,
+          "hnr": null,
+          "centroid": null,
+          "channel": "unknown",
+          "duration_s": 1.12
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    }
+  ]
+}

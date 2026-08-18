@@ -1,0 +1,720 @@
+{
+  "race_id": "2023_Spanish_Grand_Prix",
+  "driver_id": "NICHUL01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 733.4,
+    "driver": 1477.2
+  },
+  "decision_boundary_hz": 1105.3,
+  "separation_ratio": 3.191,
+  "segments_pooled": 49,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Spanish_Grand_Prix_NICHUL01_27_20230604_135808",
+      "lap_number": null,
+      "transcription": "Okay, Nico, tires. Everyone is on soft except Verstappen, Perez, Sargent are on medium, and the clerk is on hard from the pit lane.",
+      "segments": [
+        {
+          "start": 1.335,
+          "end": 3.095,
+          "hnr": 10.197,
+          "centroid": 553.0,
+          "channel": "engineer",
+          "duration_s": 1.76
+        },
+        {
+          "start": 3.748,
+          "end": 5.015,
+          "hnr": 11.865,
+          "centroid": 592.8,
+          "channel": "engineer",
+          "duration_s": 1.267
+        },
+        {
+          "start": 7.175,
+          "end": 7.695,
+          "hnr": 12.633,
+          "centroid": 530.2,
+          "channel": "engineer",
+          "duration_s": 0.52
+        },
+        {
+          "start": 8.961,
+          "end": 9.801,
+          "hnr": 10.319,
+          "centroid": 463.1,
+          "channel": "engineer",
+          "duration_s": 0.84
+        },
+        {
+          "start": 10.228,
+          "end": 10.801,
+          "hnr": 8.057,
+          "centroid": 544.2,
+          "channel": "engineer",
+          "duration_s": 0.573
+        },
+        {
+          "start": 11.108,
+          "end": 11.788,
+          "hnr": 8.045,
+          "centroid": 656.9,
+          "channel": "engineer",
+          "duration_s": 0.68
+        },
+        {
+          "start": 12.361,
+          "end": 12.788,
+          "hnr": 4.403,
+          "centroid": 576.9,
+          "channel": "engineer",
+          "duration_s": 0.427
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 6.067,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 6.067,
+        "voiced_s": 5.773,
+        "f0_mean": 134.981,
+        "f0_std": 31.6548,
+        "f0_range": 103.4096,
+        "voiced_fraction": 0.7054,
+        "rms_mean": 0.1243,
+        "intensity_mean": 70.8068,
+        "intensity_std": 7.9733,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9267,
+        "shimmer": 10.4718,
+        "hnr": 10.0859,
+        "word_count": 24,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4703,
+        "word_count_estimated": true,
+        "segments_spliced": 7
+      }
+    },
+    {
+      "clip_id": "2023_Spanish_Grand_Prix_NICHUL01_27_20230604_140938",
+      "lap_number": 5,
+      "transcription": "Base is high and grip doesn't feel great.",
+      "segments": [
+        {
+          "start": 1.227,
+          "end": 4.413,
+          "hnr": 5.119,
+          "centroid": 853.1,
+          "channel": "engineer",
+          "duration_s": 3.186
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.186,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.186,
+        "voiced_s": 3.067,
+        "f0_mean": 115.7963,
+        "f0_std": 29.1062,
+        "f0_range": 78.8259,
+        "voiced_fraction": 0.6614,
+        "rms_mean": 0.1409,
+        "intensity_mean": 71.6383,
+        "intensity_std": 7.1979,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.533,
+        "shimmer": 10.4826,
+        "hnr": 4.5804,
+        "word_count": 8,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Spanish_Grand_Prix_NICHUL01_27_20230604_141253",
+      "lap_number": 8,
+      "transcription": "We gotta think of something. We are getting eaten alive here. The front left looks very grained and worked up. Copy that.",
+      "segments": [
+        {
+          "start": 1.311,
+          "end": 3.844,
+          "hnr": 6.043,
+          "centroid": 842.5,
+          "channel": "engineer",
+          "duration_s": 2.533
+        },
+        {
+          "start": 5.217,
+          "end": 5.884,
+          "hnr": 9.133,
+          "centroid": 697.6,
+          "channel": "engineer",
+          "duration_s": 0.667
+        },
+        {
+          "start": 7.791,
+          "end": 8.297,
+          "hnr": 7.933,
+          "centroid": 849.8,
+          "channel": "engineer",
+          "duration_s": 0.506
+        },
+        {
+          "start": 8.351,
+          "end": 8.817,
+          "hnr": 4.539,
+          "centroid": 1539.2,
+          "channel": "driver",
+          "duration_s": 0.466
+        },
+        {
+          "start": 8.857,
+          "end": 11.444,
+          "hnr": 5.6,
+          "centroid": 731.2,
+          "channel": "engineer",
+          "duration_s": 2.587
+        }
+      ],
+      "driver_speech_s": 0.466,
+      "engineer_speech_s": 6.293,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 6.293,
+        "voiced_s": 6.173,
+        "f0_mean": 127.1171,
+        "f0_std": 26.4759,
+        "f0_range": 68.1326,
+        "voiced_fraction": 0.626,
+        "rms_mean": 0.1476,
+        "intensity_mean": 71.4953,
+        "intensity_std": 7.65,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6983,
+        "shimmer": 10.2779,
+        "hnr": 6.6629,
+        "word_count": 20,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.379,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2023_Spanish_Grand_Prix_NICHUL01_27_20230604_141353",
+      "lap_number": 8,
+      "transcription": "I think we need to box and do something else.",
+      "segments": [
+        {
+          "start": 2.017,
+          "end": 5.284,
+          "hnr": 3.596,
+          "centroid": 922.9,
+          "channel": "engineer",
+          "duration_s": 3.267
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.267,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.267,
+        "voiced_s": 3.173,
+        "f0_mean": 116.9856,
+        "f0_std": 24.7371,
+        "f0_range": 61.5203,
+        "voiced_fraction": 0.6357,
+        "rms_mean": 0.1265,
+        "intensity_mean": 70.9272,
+        "intensity_std": 6.6584,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7399,
+        "shimmer": 12.2025,
+        "hnr": 3.3506,
+        "word_count": 10,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Spanish_Grand_Prix_NICHUL01_27_20230604_142818",
+      "lap_number": 19,
+      "transcription": "It's okay, but it had a workout from the first few laps, but it's stable for the moment.",
+      "segments": [
+        {
+          "start": 1.775,
+          "end": 2.895,
+          "hnr": 11.458,
+          "centroid": 537.35,
+          "channel": "engineer",
+          "duration_s": 1.12
+        },
+        {
+          "start": 3.441,
+          "end": 4.041,
+          "hnr": 8.286,
+          "centroid": 677.1,
+          "channel": "engineer",
+          "duration_s": 0.6
+        },
+        {
+          "start": 5.028,
+          "end": 6.081,
+          "hnr": 5.904,
+          "centroid": 736.6,
+          "channel": "engineer",
+          "duration_s": 1.053
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.773,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.773,
+        "voiced_s": 2.52,
+        "f0_mean": 135.1321,
+        "f0_std": 13.7772,
+        "f0_range": 41.4772,
+        "voiced_fraction": 0.6376,
+        "rms_mean": 0.1714,
+        "intensity_mean": 74.5247,
+        "intensity_std": 7.5958,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9279,
+        "shimmer": 8.7591,
+        "hnr": 8.6474,
+        "word_count": 18,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.356,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Spanish_Grand_Prix_NICHUL01_27_20230604_143913",
+      "lap_number": 27,
+      "transcription": "Very hard to say. We're fighting both ends. They feel equally poor, to be honest.",
+      "segments": [
+        {
+          "start": 1.669,
+          "end": 3.629,
+          "hnr": 3.444,
+          "centroid": 1345.7,
+          "channel": "driver",
+          "duration_s": 1.96
+        },
+        {
+          "start": 3.643,
+          "end": 7.323,
+          "hnr": 4.389,
+          "centroid": 876.3,
+          "channel": "engineer",
+          "duration_s": 3.68
+        },
+        {
+          "start": 8.016,
+          "end": 10.936,
+          "hnr": 6.657,
+          "centroid": 650.9,
+          "channel": "engineer",
+          "duration_s": 2.92
+        },
+        {
+          "start": 10.949,
+          "end": 12.096,
+          "hnr": -2.668,
+          "centroid": 1233.1,
+          "channel": "driver",
+          "duration_s": 1.147
+        }
+      ],
+      "driver_speech_s": 3.107,
+      "engineer_speech_s": 6.6,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 3.107,
+        "voiced_s": 3.013,
+        "f0_mean": 81.6884,
+        "f0_std": 30.7963,
+        "f0_range": 14.6292,
+        "voiced_fraction": 0.4327,
+        "rms_mean": 0.0499,
+        "intensity_mean": 66.7904,
+        "intensity_std": 3.0324,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 0.4497,
+        "shimmer": 12.4854,
+        "hnr": 0.151,
+        "word_count": 5,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": 0.702,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 6.6,
+        "voiced_s": 6.4,
+        "f0_mean": 125.7655,
+        "f0_std": 36.0198,
+        "f0_range": 81.3361,
+        "voiced_fraction": 0.5448,
+        "rms_mean": 0.1476,
+        "intensity_mean": 71.7094,
+        "intensity_std": 7.9238,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9896,
+        "shimmer": 9.6934,
+        "hnr": 4.7496,
+        "word_count": 10,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.095,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Spanish_Grand_Prix_NICHUL01_27_20230604_150455",
+      "lap_number": 46,
+      "transcription": "You think Hamilton is going to slip again or what is his tires?",
+      "segments": [
+        {
+          "start": 0.975,
+          "end": 4.228,
+          "hnr": 6.304,
+          "centroid": 893.7,
+          "channel": "engineer",
+          "duration_s": 3.253
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.253,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.253,
+        "voiced_s": 3.12,
+        "f0_mean": 120.9088,
+        "f0_std": 26.8093,
+        "f0_range": 80.618,
+        "voiced_fraction": 0.6148,
+        "rms_mean": 0.1323,
+        "intensity_mean": 71.5824,
+        "intensity_std": 7.5589,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6533,
+        "shimmer": 11.7993,
+        "hnr": 5.79,
+        "word_count": 13,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Spanish_Grand_Prix_NICHUL01_27_20230604_150500",
+      "lap_number": 46,
+      "transcription": "You think Hamilton is going to step again or what is his tires?",
+      "segments": [
+        {
+          "start": 1.295,
+          "end": 4.548,
+          "hnr": 6.242,
+          "centroid": 895.2,
+          "channel": "engineer",
+          "duration_s": 3.253
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.253,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.253,
+        "voiced_s": 3.12,
+        "f0_mean": 120.9347,
+        "f0_std": 26.8391,
+        "f0_range": 80.6278,
+        "voiced_fraction": 0.6148,
+        "rms_mean": 0.1324,
+        "intensity_mean": 71.5908,
+        "intensity_std": 7.5565,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6327,
+        "shimmer": 11.6374,
+        "hnr": 5.7879,
+        "word_count": 13,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Spanish_Grand_Prix_NICHUL01_27_20230604_150505",
+      "lap_number": 46,
+      "transcription": "Yeah, he's on like a 20 lap media. Yeah, he'll stop again for sure. Not ideal having him in front for us.",
+      "segments": [
+        {
+          "start": 1.404,
+          "end": 8.257,
+          "hnr": 5.359,
+          "centroid": 754.65,
+          "channel": "engineer",
+          "duration_s": 6.853
+        },
+        {
+          "start": 8.684,
+          "end": 9.044,
+          "hnr": 10.274,
+          "centroid": 623.4,
+          "channel": "engineer",
+          "duration_s": 0.36
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 7.213,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 7.213,
+        "voiced_s": 6.96,
+        "f0_mean": 142.9386,
+        "f0_std": 23.95,
+        "f0_range": 87.8934,
+        "voiced_fraction": 0.4564,
+        "rms_mean": 0.1238,
+        "intensity_mean": 72.9046,
+        "intensity_std": 5.5142,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6935,
+        "shimmer": 11.9841,
+        "hnr": 2.8281,
+        "word_count": 22,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.0559,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Spanish_Grand_Prix_NICHUL01_27_20230604_151859",
+      "lap_number": 56,
+      "transcription": "What's my situation behind me? Albon eight behind on a long medium.",
+      "segments": [
+        {
+          "start": 1.125,
+          "end": 2.179,
+          "hnr": 6.511,
+          "centroid": 544.8,
+          "channel": "engineer",
+          "duration_s": 1.054
+        },
+        {
+          "start": 2.205,
+          "end": 2.645,
+          "hnr": 9.787,
+          "centroid": 1249.6,
+          "channel": "driver",
+          "duration_s": 0.44
+        },
+        {
+          "start": 3.019,
+          "end": 3.459,
+          "hnr": 7.417,
+          "centroid": 756.7,
+          "channel": "engineer",
+          "duration_s": 0.44
+        },
+        {
+          "start": 6.112,
+          "end": 7.139,
+          "hnr": 9.301,
+          "centroid": 717.25,
+          "channel": "engineer",
+          "duration_s": 1.027
+        },
+        {
+          "start": 8.565,
+          "end": 8.952,
+          "hnr": null,
+          "centroid": 970.9,
+          "channel": "engineer",
+          "duration_s": 0.387
+        }
+      ],
+      "driver_speech_s": 0.44,
+      "engineer_speech_s": 2.908,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.908,
+        "voiced_s": 2.733,
+        "f0_mean": 133.0729,
+        "f0_std": 14.2313,
+        "f0_range": 33.4532,
+        "voiced_fraction": 0.4367,
+        "rms_mean": 0.073,
+        "intensity_mean": 66.7666,
+        "intensity_std": 6.4794,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9533,
+        "shimmer": 12.1203,
+        "hnr": 8.7636,
+        "word_count": 10,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6285,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2023_Spanish_Grand_Prix_NICHUL01_27_20230604_154307",
+      "lap_number": 65,
+      "transcription": "We don't get many safety cars these days anymore, huh? No. But yeah, we've got some work to do. We'll do our homework and come back better next time.",
+      "segments": [
+        {
+          "start": 1.707,
+          "end": 2.747,
+          "hnr": 4.973,
+          "centroid": 767.35,
+          "channel": "engineer",
+          "duration_s": 1.04
+        },
+        {
+          "start": 3.227,
+          "end": 3.64,
+          "hnr": 6.915,
+          "centroid": 751.8,
+          "channel": "engineer",
+          "duration_s": 0.413
+        },
+        {
+          "start": 5.32,
+          "end": 5.72,
+          "hnr": null,
+          "centroid": 1028.8,
+          "channel": "engineer",
+          "duration_s": 0.4
+        },
+        {
+          "start": 6.12,
+          "end": 6.667,
+          "hnr": 9.714,
+          "centroid": 1429.1,
+          "channel": "driver",
+          "duration_s": 0.547
+        },
+        {
+          "start": 7.12,
+          "end": 7.587,
+          "hnr": null,
+          "centroid": 2066.8,
+          "channel": "driver",
+          "duration_s": 0.467
+        },
+        {
+          "start": 9.613,
+          "end": 11.48,
+          "hnr": 8.356,
+          "centroid": 656.7,
+          "channel": "engineer",
+          "duration_s": 1.867
+        },
+        {
+          "start": 12.6,
+          "end": 13.213,
+          "hnr": 6.86,
+          "centroid": 1071.7,
+          "channel": "engineer",
+          "duration_s": 0.613
+        }
+      ],
+      "driver_speech_s": 1.014,
+      "engineer_speech_s": 4.333,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.014,
+        "voiced_s": 0.92,
+        "f0_mean": 114.5879,
+        "f0_std": 1.6137,
+        "f0_range": 4.2173,
+        "voiced_fraction": 0.1154,
+        "rms_mean": 0.0539,
+        "intensity_mean": 65.1815,
+        "intensity_std": 4.7375,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 0.4676,
+        "shimmer": 7.9508,
+        "hnr": 8.7178,
+        "word_count": 5,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3088,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 4.333,
+        "voiced_s": 4.133,
+        "f0_mean": 133.3766,
+        "f0_std": 29.2414,
+        "f0_range": 106.3192,
+        "voiced_fraction": 0.6181,
+        "rms_mean": 0.1065,
+        "intensity_mean": 70.538,
+        "intensity_std": 6.6032,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.5057,
+        "shimmer": 13.614,
+        "hnr": 6.8463,
+        "word_count": 24,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6234,
+        "word_count_estimated": true,
+        "segments_spliced": 5
+      }
+    }
+  ]
+}

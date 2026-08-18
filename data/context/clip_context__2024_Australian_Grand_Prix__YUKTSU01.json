@@ -1,0 +1,857 @@
+{
+  "meta": {
+    "race_id": "2024_Australian_Grand_Prix",
+    "driver_id": "YUKTSU01",
+    "driver_number": 22,
+    "session_key": 9488,
+    "meeting_key": 1231,
+    "gmt_offset": "11:00:00",
+    "location": "Melbourne",
+    "meeting_name": "Australian Grand Prix",
+    "driver_full_name": "Yuki TSUNODA",
+    "driver_acronym": "TSU",
+    "team_name": "RB",
+    "headshot_url": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/Y/YUKTSU01_Yuki_Tsunoda/yuktsu01.png.transform/1col/image.png",
+    "source": "OpenF1 api.openf1.org/v1 (unofficial, not F1-affiliated)",
+    "track_outline": [
+      [
+        2634,
+        -4425
+      ],
+      [
+        2799,
+        -4346
+      ],
+      [
+        2889,
+        -4285
+      ],
+      [
+        3009,
+        -4171
+      ],
+      [
+        3056,
+        -4109
+      ],
+      [
+        3097,
+        -4044
+      ],
+      [
+        3138,
+        -3974
+      ],
+      [
+        3181,
+        -3902
+      ],
+      [
+        3207,
+        -3863
+      ],
+      [
+        3240,
+        -3817
+      ],
+      [
+        3300,
+        -3749
+      ],
+      [
+        3373,
+        -3687
+      ],
+      [
+        3420,
+        -3661
+      ],
+      [
+        3479,
+        -3640
+      ],
+      [
+        3558,
+        -3631
+      ],
+      [
+        3610,
+        -3638
+      ],
+      [
+        3679,
+        -3668
+      ],
+      [
+        3757,
+        -3735
+      ],
+      [
+        3801,
+        -3787
+      ],
+      [
+        3841,
+        -3846
+      ],
+      [
+        3876,
+        -3900
+      ],
+      [
+        3919,
+        -3966
+      ],
+      [
+        3983,
+        -4077
+      ],
+      [
+        4052,
+        -4223
+      ],
+      [
+        4116,
+        -4361
+      ],
+      [
+        4197,
+        -4535
+      ],
+      [
+        4302,
+        -4748
+      ],
+      [
+        4369,
+        -4877
+      ],
+      [
+        4422,
+        -4971
+      ],
+      [
+        4509,
+        -5108
+      ],
+      [
+        4568,
+        -5190
+      ],
+      [
+        4629,
+        -5266
+      ],
+      [
+        4635,
+        -5272
+      ],
+      [
+        4696,
+        -5336
+      ],
+      [
+        4798,
+        -5424
+      ],
+      [
+        4812,
+        -5434
+      ],
+      [
+        4841,
+        -5454
+      ],
+      [
+        4907,
+        209
+      ],
+      [
+        4947,
+        -5512
+      ],
+      [
+        4959,
+        -5517
+      ],
+      [
+        5038,
+        -5542
+      ],
+      [
+        5098,
+        52
+      ],
+      [
+        5120,
+        -5557
+      ],
+      [
+        5167,
+        -5561
+      ],
+      [
+        5271,
+        -5560
+      ],
+      [
+        5291,
+        -110
+      ],
+      [
+        5301,
+        -5557
+      ],
+      [
+        5356,
+        -166
+      ],
+      [
+        5359,
+        -5550
+      ],
+      [
+        5369,
+        -5549
+      ],
+      [
+        5454,
+        -250
+      ],
+      [
+        5468,
+        -5531
+      ],
+      [
+        5473,
+        -5530
+      ],
+      [
+        5561,
+        -5507
+      ],
+      [
+        5587,
+        -363
+      ],
+      [
+        5659,
+        -5477
+      ],
+      [
+        5716,
+        -5460
+      ],
+      [
+        5736,
+        -5454
+      ],
+      [
+        5777,
+        -531
+      ],
+      [
+        5818,
+        -5436
+      ],
+      [
+        5820,
+        -572
+      ],
+      [
+        5916,
+        -666
+      ],
+      [
+        5932,
+        -5407
+      ],
+      [
+        6001,
+        -5389
+      ],
+      [
+        6014,
+        -770
+      ],
+      [
+        6041,
+        -5378
+      ],
+      [
+        6123,
+        -5356
+      ],
+      [
+        6143,
+        -5351
+      ],
+      [
+        6163,
+        -952
+      ],
+      [
+        6240,
+        -5326
+      ],
+      [
+        6294,
+        -1140
+      ],
+      [
+        6333,
+        -5303
+      ],
+      [
+        6334,
+        -5303
+      ],
+      [
+        6410,
+        -5285
+      ],
+      [
+        6422,
+        -1353
+      ],
+      [
+        6440,
+        -5278
+      ],
+      [
+        6506,
+        -5263
+      ],
+      [
+        6522,
+        -1547
+      ],
+      [
+        6555,
+        -5251
+      ],
+      [
+        6579,
+        -5246
+      ],
+      [
+        6618,
+        -1762
+      ],
+      [
+        6626,
+        -5234
+      ],
+      [
+        6629,
+        -1787
+      ],
+      [
+        6653,
+        -1850
+      ],
+      [
+        6689,
+        -5218
+      ],
+      [
+        6697,
+        -5216
+      ],
+      [
+        6715,
+        -5212
+      ],
+      [
+        6725,
+        -2041
+      ],
+      [
+        6753,
+        -2118
+      ],
+      [
+        6775,
+        -2177
+      ],
+      [
+        6783,
+        -5194
+      ],
+      [
+        6801,
+        -5189
+      ],
+      [
+        6807,
+        -2269
+      ],
+      [
+        6817,
+        -2299
+      ],
+      [
+        6860,
+        -2421
+      ],
+      [
+        6893,
+        -5164
+      ],
+      [
+        6897,
+        -2528
+      ],
+      [
+        6915,
+        -2583
+      ],
+      [
+        6926,
+        -5155
+      ],
+      [
+        6933,
+        -2635
+      ],
+      [
+        6954,
+        -5147
+      ],
+      [
+        6984,
+        -2790
+      ],
+      [
+        7007,
+        -5132
+      ],
+      [
+        7025,
+        -2918
+      ],
+      [
+        7039,
+        -2960
+      ],
+      [
+        7088,
+        -5109
+      ],
+      [
+        7090,
+        -3122
+      ],
+      [
+        7098,
+        -3146
+      ],
+      [
+        7109,
+        -5102
+      ],
+      [
+        7123,
+        -3223
+      ],
+      [
+        7162,
+        -3347
+      ],
+      [
+        7168,
+        -5085
+      ],
+      [
+        7182,
+        -3409
+      ],
+      [
+        7196,
+        -5076
+      ],
+      [
+        7196,
+        -3449
+      ],
+      [
+        7228,
+        -5066
+      ],
+      [
+        7247,
+        -5059
+      ],
+      [
+        7247,
+        -3606
+      ],
+      [
+        7247,
+        -3605
+      ],
+      [
+        7287,
+        -3726
+      ],
+      [
+        7301,
+        -3773
+      ],
+      [
+        7314,
+        -5035
+      ],
+      [
+        7316,
+        -5034
+      ],
+      [
+        7320,
+        -3834
+      ],
+      [
+        7328,
+        -3858
+      ],
+      [
+        7370,
+        -4004
+      ],
+      [
+        7393,
+        -4995
+      ],
+      [
+        7396,
+        -4108
+      ],
+      [
+        7407,
+        -4157
+      ],
+      [
+        7413,
+        -4978
+      ],
+      [
+        7424,
+        -4242
+      ],
+      [
+        7430,
+        -4962
+      ],
+      [
+        7453,
+        -4399
+      ],
+      [
+        7458,
+        -4928
+      ],
+      [
+        7460,
+        -4436
+      ],
+      [
+        7463,
+        -4455
+      ],
+      [
+        7471,
+        -4492
+      ],
+      [
+        7476,
+        -4891
+      ],
+      [
+        7476,
+        -4890
+      ],
+      [
+        7488,
+        -4582
+      ],
+      [
+        7497,
+        -4640
+      ],
+      [
+        7499,
+        -4800
+      ],
+      [
+        7499,
+        -4663
+      ],
+      [
+        7501,
+        -4763
+      ],
+      [
+        7503,
+        -4741
+      ]
+    ]
+  },
+  "clips": [
+    {
+      "clip_id": "2024_Australian_Grand_Prix_YUKTSU01_22_20240324_032554",
+      "driver_id": "YUKTSU01",
+      "driver_number": 22,
+      "message_timestamp_utc": "2024-03-24T03:26:11.201928+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "And you, Ki, we would like to do a third toggle test turn 11. Third toggle turn 11.",
+      "transcription_chars": 83,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2024_Australian_Grand_Prix_YUKTSU01_22_20240324_041354",
+      "driver_id": "YUKTSU01",
+      "driver_number": 22,
+      "message_timestamp_utc": "2024-03-24T04:14:08.788000+00:00",
+      "lap_number": 8,
+      "lap_assignment_confidence": "high",
+      "transcription": "Front left, Sotoka Tray.",
+      "transcription_chars": 24,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": {
+        "seconds_after_radio": 20.6,
+        "direction": "made",
+        "other_driver_number": 18,
+        "position": 7
+      },
+      "track_position": {
+        "x": 7007,
+        "y": -5132
+      },
+      "context": {
+        "lap_number": 8,
+        "date_start": "2024-03-24T04:13:06.297000+00:00",
+        "lap_duration": 83.381,
+        "sector_durations": [
+          28.869,
+          18.224,
+          36.288
+        ],
+        "i1_speed": 275,
+        "i2_speed": 312,
+        "st_speed": 309,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 1,
+        "tyre_age": 7,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 39.3,
+        "air_temp": 20.6,
+        "rainfall": false,
+        "humidity": 44.0,
+        "position": 6,
+        "gap_ahead": 0.949,
+        "gap_to_leader": 9.319,
+        "under_pressure": true,
+        "samples": 321,
+        "drs_open_fraction": 0.0685,
+        "drs_eligible": true,
+        "brake_variance": 35.6613,
+        "throttle_variance": 39.8433,
+        "brake_applications": 7,
+        "throttle_reversals": 23,
+        "throttle_mean": 72.2648,
+        "speed_max": 318,
+        "speed_mean": 225.5078,
+        "lap_delta": 0.0,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Australian_Grand_Prix_YUKTSU01_22_20240324_043523",
+      "driver_id": "YUKTSU01",
+      "driver_number": 22,
+      "message_timestamp_utc": "2024-03-24T04:35:45.011000+00:00",
+      "lap_number": 23,
+      "lap_assignment_confidence": "high",
+      "transcription": "You're doing a good job. Keep it up. Keep putting pressure.",
+      "transcription_chars": 59,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 4052,
+        "y": -4223
+      },
+      "context": {
+        "lap_number": 23,
+        "date_start": "2024-03-24T04:34:35.994000+00:00",
+        "lap_duration": 82.953,
+        "sector_durations": [
+          28.884,
+          18.167,
+          35.902
+        ],
+        "i1_speed": 275,
+        "i2_speed": 309,
+        "st_speed": null,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 14,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 38.7,
+        "air_temp": 21.1,
+        "rainfall": false,
+        "humidity": 44.0,
+        "position": 9,
+        "gap_ahead": 1.395,
+        "gap_to_leader": 24.806,
+        "under_pressure": false,
+        "samples": 311,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 33.1174,
+        "throttle_variance": 39.2614,
+        "brake_applications": 8,
+        "throttle_reversals": 21,
+        "throttle_mean": 72.955,
+        "speed_max": 312,
+        "speed_mean": 225.7267,
+        "lap_delta": -0.015,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Australian_Grand_Prix_YUKTSU01_22_20240324_043935",
+      "driver_id": "YUKTSU01",
+      "driver_number": 22,
+      "message_timestamp_utc": "2024-03-24T04:39:43.168000+00:00",
+      "lap_number": 26,
+      "lap_assignment_confidence": "high",
+      "transcription": "I think I just have one receipt there, so I don't need it.",
+      "transcription_chars": 58,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 7182,
+        "y": -3409
+      },
+      "context": {
+        "lap_number": 26,
+        "date_start": "2024-03-24T04:38:45.048000+00:00",
+        "lap_duration": 83.302,
+        "sector_durations": [
+          28.853,
+          18.222,
+          36.227
+        ],
+        "i1_speed": null,
+        "i2_speed": 307,
+        "st_speed": null,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 17,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 38.9,
+        "air_temp": 21.3,
+        "rainfall": false,
+        "humidity": 43.0,
+        "position": 9,
+        "gap_ahead": 1.721,
+        "gap_to_leader": 29.554,
+        "under_pressure": false,
+        "samples": 314,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 34.3787,
+        "throttle_variance": 39.8553,
+        "brake_applications": 7,
+        "throttle_reversals": 21,
+        "throttle_mean": 72.5764,
+        "speed_max": 310,
+        "speed_mean": 226.5478,
+        "lap_delta": 0.227,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Australian_Grand_Prix_YUKTSU01_22_20240324_053145",
+      "driver_id": "YUKTSU01",
+      "driver_number": 22,
+      "message_timestamp_utc": "2024-03-24T05:30:43.105000+00:00",
+      "lap_number": 58,
+      "lap_assignment_confidence": "high",
+      "transcription": "Well done, Yuki, P8. Very good race. Well done. Thank you. It was a very nice car. Yeah, we deserve it. Finally. Well done. Good job, everyone.",
+      "transcription_chars": 143,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": -0.1,
+        "category": "Flag",
+        "flag": "CLEAR",
+        "scope": "Track",
+        "sector": null,
+        "message": "TRACK CLEAR"
+      },
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": {
+        "lap_number": 58,
+        "date_start": "2024-03-24T05:23:21.174000+00:00",
+        "lap_duration": 114.042,
+        "sector_durations": [
+          40.168,
+          30.479,
+          43.395
+        ],
+        "i1_speed": 98,
+        "i2_speed": 271,
+        "st_speed": 204,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 3,
+        "tyre_age": 22,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 26,
+        "track_temp": 37.4,
+        "air_temp": 21.6,
+        "rainfall": false,
+        "humidity": 43.0,
+        "position": 8,
+        "gap_ahead": 8.104,
+        "gap_to_leader": 92.922,
+        "under_pressure": false,
+        "samples": 1064,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 33.76,
+        "throttle_variance": 32.8933,
+        "brake_applications": 20,
+        "throttle_reversals": 85,
+        "throttle_mean": 32.6231,
+        "speed_max": 278,
+        "speed_mean": 129.6109,
+        "lap_delta": null,
+        "excluded_reason": "non_green"
+      }
+    }
+  ]
+}

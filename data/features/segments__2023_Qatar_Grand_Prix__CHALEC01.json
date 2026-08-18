@@ -1,0 +1,476 @@
+{
+  "race_id": "2023_Qatar_Grand_Prix",
+  "driver_id": "CHALEC01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 858.5,
+    "driver": 2368.5
+  },
+  "decision_boundary_hz": 1613.5,
+  "separation_ratio": 3.625,
+  "segments_pooled": 30,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Qatar_Grand_Prix_CHALEC01_16_20231008_171317",
+      "lap_number": null,
+      "transcription": "And just a reminder this lab will need to cool down the engine after turn 15.",
+      "segments": [
+        {
+          "start": 1.081,
+          "end": 2.881,
+          "hnr": 7.361,
+          "centroid": 1078.3,
+          "channel": "engineer",
+          "duration_s": 1.8
+        },
+        {
+          "start": 3.175,
+          "end": 5.015,
+          "hnr": 8.864,
+          "centroid": 832.95,
+          "channel": "engineer",
+          "duration_s": 1.84
+        },
+        {
+          "start": 5.535,
+          "end": 5.921,
+          "hnr": 9.344,
+          "centroid": 694.0,
+          "channel": "engineer",
+          "duration_s": 0.386
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 4.026,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 4.026,
+        "voiced_s": 3.88,
+        "f0_mean": 128.3115,
+        "f0_std": 9.322,
+        "f0_range": 27.9532,
+        "voiced_fraction": 0.6395,
+        "rms_mean": 0.0924,
+        "intensity_mean": 70.3831,
+        "intensity_std": 6.2918,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.565,
+        "shimmer": 9.9909,
+        "hnr": 7.6699,
+        "word_count": 16,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1682,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Qatar_Grand_Prix_CHALEC01_16_20231008_172006",
+      "lap_number": null,
+      "transcription": "Can we quickly do the left mirror?",
+      "segments": [
+        {
+          "start": 1.255,
+          "end": 3.081,
+          "hnr": 7.333,
+          "centroid": 866.55,
+          "channel": "engineer",
+          "duration_s": 1.826
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.826,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.826,
+        "voiced_s": 1.707,
+        "f0_mean": 138.7059,
+        "f0_std": 26.5771,
+        "f0_range": 85.7577,
+        "voiced_fraction": 0.5874,
+        "rms_mean": 0.1298,
+        "intensity_mean": 72.9451,
+        "intensity_std": 6.9451,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0299,
+        "shimmer": 9.6159,
+        "hnr": 6.7749,
+        "word_count": 7,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Qatar_Grand_Prix_CHALEC01_16_20231008_172010",
+      "lap_number": null,
+      "transcription": "Nur die Fellklete mit. Okay.",
+      "segments": [
+        {
+          "start": 1.748,
+          "end": 2.668,
+          "hnr": 4.466,
+          "centroid": 923.65,
+          "channel": "engineer",
+          "duration_s": 0.92
+        },
+        {
+          "start": 3.188,
+          "end": 4.241,
+          "hnr": 0.179,
+          "centroid": 3314.8,
+          "channel": "driver",
+          "duration_s": 1.053
+        }
+      ],
+      "driver_speech_s": 1.053,
+      "engineer_speech_s": 0.92,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.053,
+        "voiced_s": 0.947,
+        "f0_mean": 147.4961,
+        "f0_std": 11.3288,
+        "f0_range": 32.7944,
+        "voiced_fraction": 0.1481,
+        "rms_mean": 0.1008,
+        "intensity_mean": 70.7364,
+        "intensity_std": 5.0318,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4683,
+        "shimmer": 10.1522,
+        "hnr": -0.009,
+        "word_count": 3,
+        "insufficient_speech": true,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 0.92,
+        "voiced_s": 0.813,
+        "f0_mean": 115.8382,
+        "f0_std": 7.7935,
+        "f0_range": 24.9914,
+        "voiced_fraction": 0.4714,
+        "rms_mean": 0.0983,
+        "intensity_mean": 70.9747,
+        "intensity_std": 5.8699,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3533,
+        "shimmer": 12.9772,
+        "hnr": 5.0599,
+        "word_count": 2,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Qatar_Grand_Prix_CHALEC01_16_20231008_185405",
+      "lap_number": 32,
+      "transcription": "We need to try and push for the next two laps. Try and push for the next two laps.",
+      "segments": [
+        {
+          "start": 0.993,
+          "end": 6.42,
+          "hnr": 1.534,
+          "centroid": 2067.9,
+          "channel": "driver",
+          "duration_s": 5.427
+        }
+      ],
+      "driver_speech_s": 5.427,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 5.427,
+        "voiced_s": 5.333,
+        "f0_mean": 182.0689,
+        "f0_std": 17.9816,
+        "f0_range": 54.4374,
+        "voiced_fraction": 0.413,
+        "rms_mean": 0.1649,
+        "intensity_mean": 77.5349,
+        "intensity_std": 3.0586,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6581,
+        "shimmer": 9.5888,
+        "hnr": 1.4989,
+        "word_count": 19,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Qatar_Grand_Prix_CHALEC01_16_20231008_190842",
+      "lap_number": 42,
+      "transcription": "And you are driving very well. Good laps.",
+      "segments": [
+        {
+          "start": 1.045,
+          "end": 4.165,
+          "hnr": 6.608,
+          "centroid": 1220.5,
+          "channel": "engineer",
+          "duration_s": 3.12
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.12,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.12,
+        "voiced_s": 3.027,
+        "f0_mean": 153.1495,
+        "f0_std": 22.0387,
+        "f0_range": 66.5097,
+        "voiced_fraction": 0.6057,
+        "rms_mean": 0.1351,
+        "intensity_mean": 74.1063,
+        "intensity_std": 5.8419,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4408,
+        "shimmer": 9.0949,
+        "hnr": 6.3716,
+        "word_count": 8,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Qatar_Grand_Prix_CHALEC01_16_20231008_191155",
+      "lap_number": 44,
+      "transcription": "Are these four positions?",
+      "segments": [
+        {
+          "start": 1.041,
+          "end": 1.401,
+          "hnr": 9.936,
+          "centroid": 795.0,
+          "channel": "engineer",
+          "duration_s": 0.36
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.36,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Qatar_Grand_Prix_CHALEC01_16_20231008_191158",
+      "lap_number": 44,
+      "transcription": "Albon has to stop again.",
+      "segments": [
+        {
+          "start": 1.272,
+          "end": 2.352,
+          "hnr": 7.178,
+          "centroid": 1535.5,
+          "channel": "engineer",
+          "duration_s": 1.08
+        },
+        {
+          "start": 2.592,
+          "end": 3.459,
+          "hnr": 3.164,
+          "centroid": 1852.6,
+          "channel": "driver",
+          "duration_s": 0.867
+        }
+      ],
+      "driver_speech_s": 0.867,
+      "engineer_speech_s": 1.08,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 0.867,
+        "voiced_s": 0.773,
+        "f0_mean": 161.2786,
+        "f0_std": 12.0701,
+        "f0_range": 37.665,
+        "voiced_fraction": 0.4091,
+        "rms_mean": 0.0602,
+        "intensity_mean": 67.7209,
+        "intensity_std": 4.6096,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.0628,
+        "shimmer": 11.7622,
+        "hnr": 1.8615,
+        "word_count": 2,
+        "insufficient_speech": true,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 1.08,
+        "voiced_s": 0.987,
+        "f0_mean": 172.4333,
+        "f0_std": 11.4717,
+        "f0_range": 40.2288,
+        "voiced_fraction": 0.4337,
+        "rms_mean": 0.0758,
+        "intensity_mean": 69.4705,
+        "intensity_std": 4.9855,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.3377,
+        "shimmer": 8.6958,
+        "hnr": 7.0734,
+        "word_count": 3,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Qatar_Grand_Prix_CHALEC01_16_20231008_192445",
+      "lap_number": 53,
+      "transcription": "Thank you.",
+      "segments": [
+        {
+          "start": 0.055,
+          "end": 1.135,
+          "hnr": null,
+          "centroid": null,
+          "channel": "unknown",
+          "duration_s": 1.08
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Qatar_Grand_Prix_CHALEC01_16_20231008_193943",
+      "lap_number": 57,
+      "transcription": "What's the gap to Russell, you said? 4.9, but he has only three strikes, okay? Only three strikes, we'll see later on. Check all his laps. I saw him. Copy, we will do. Well managed, good job. Kyle's okay, but what's the gap to the McLaren? 33. Oh my god, okay. Well, let's keep pushing.",
+      "segments": [
+        {
+          "start": 1.135,
+          "end": 9.455,
+          "hnr": 7.957,
+          "centroid": 1071.367,
+          "channel": "engineer",
+          "duration_s": 8.32
+        },
+        {
+          "start": 10.081,
+          "end": 13.601,
+          "hnr": 9.004,
+          "centroid": 724.867,
+          "channel": "engineer",
+          "duration_s": 3.52
+        },
+        {
+          "start": 14.015,
+          "end": 15.308,
+          "hnr": 8.736,
+          "centroid": 950.1,
+          "channel": "engineer",
+          "duration_s": 1.293
+        },
+        {
+          "start": 15.348,
+          "end": 15.988,
+          "hnr": null,
+          "centroid": 2238.7,
+          "channel": "driver",
+          "duration_s": 0.64
+        },
+        {
+          "start": 16.321,
+          "end": 18.161,
+          "hnr": 6.553,
+          "centroid": 1177.4,
+          "channel": "engineer",
+          "duration_s": 1.84
+        },
+        {
+          "start": 18.521,
+          "end": 23.735,
+          "hnr": 6.561,
+          "centroid": 672.967,
+          "channel": "engineer",
+          "duration_s": 5.214
+        },
+        {
+          "start": 25.628,
+          "end": 27.535,
+          "hnr": 4.805,
+          "centroid": 545.2,
+          "channel": "engineer",
+          "duration_s": 1.907
+        },
+        {
+          "start": 27.908,
+          "end": 33.388,
+          "hnr": 7.495,
+          "centroid": 581.2,
+          "channel": "engineer",
+          "duration_s": 5.48
+        }
+      ],
+      "driver_speech_s": 0.64,
+      "engineer_speech_s": 27.574,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 27.574,
+        "voiced_s": 27.053,
+        "f0_mean": 133.955,
+        "f0_std": 47.6973,
+        "f0_range": 144.19,
+        "voiced_fraction": 0.5445,
+        "rms_mean": 0.0791,
+        "intensity_mean": 67.8832,
+        "intensity_std": 6.4154,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1611,
+        "shimmer": 9.9361,
+        "hnr": 7.4615,
+        "word_count": 54,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1451,
+        "word_count_estimated": true,
+        "segments_spliced": 7
+      }
+    }
+  ]
+}

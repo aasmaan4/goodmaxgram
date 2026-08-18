@@ -1,0 +1,544 @@
+{
+  "race_id": "2023_Austrian_Grand_Prix",
+  "driver_id": "FERALO01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 1238.2,
+    "driver": 2464.9
+  },
+  "decision_boundary_hz": 1851.5,
+  "separation_ratio": 2.695,
+  "segments_pooled": 28,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Austrian_Grand_Prix_FERALO01_14_20230702_140057",
+      "lap_number": null,
+      "transcription": "That start was good on target, good on target. You were just a little slow releasing the clutch at the beep.",
+      "segments": [
+        {
+          "start": 1.388,
+          "end": 2.175,
+          "hnr": 6.426,
+          "centroid": 1473.9,
+          "channel": "engineer",
+          "duration_s": 0.787
+        },
+        {
+          "start": 4.241,
+          "end": 5.468,
+          "hnr": 6.845,
+          "centroid": 1624.5,
+          "channel": "engineer",
+          "duration_s": 1.227
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.014,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.014,
+        "voiced_s": 1.92,
+        "f0_mean": 132.3761,
+        "f0_std": 10.0229,
+        "f0_range": 30.7153,
+        "voiced_fraction": 0.6076,
+        "rms_mean": 0.1073,
+        "intensity_mean": 71.8524,
+        "intensity_std": 5.4206,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.682,
+        "shimmer": 10.85,
+        "hnr": 6.2499,
+        "word_count": 21,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5064,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Austrian_Grand_Prix_FERALO01_14_20230702_141209",
+      "lap_number": 7,
+      "transcription": "Out of turn one, the bump that we talked about, keep to the right hand side of the track. Out of turn one, up the hill.",
+      "segments": [
+        {
+          "start": 1.389,
+          "end": 1.803,
+          "hnr": 7.624,
+          "centroid": 1258.4,
+          "channel": "engineer",
+          "duration_s": 0.414
+        },
+        {
+          "start": 2.843,
+          "end": 3.216,
+          "hnr": 6.69,
+          "centroid": 897.9,
+          "channel": "engineer",
+          "duration_s": 0.373
+        },
+        {
+          "start": 3.869,
+          "end": 4.309,
+          "hnr": 9.446,
+          "centroid": 662.3,
+          "channel": "engineer",
+          "duration_s": 0.44
+        },
+        {
+          "start": 6.083,
+          "end": 6.496,
+          "hnr": 4.848,
+          "centroid": 1023.3,
+          "channel": "engineer",
+          "duration_s": 0.413
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.64,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.64,
+        "voiced_s": 1.547,
+        "f0_mean": 128.4266,
+        "f0_std": 18.7387,
+        "f0_range": 58.016,
+        "voiced_fraction": 0.6562,
+        "rms_mean": 0.1032,
+        "intensity_mean": 71.2587,
+        "intensity_std": 6.3558,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4503,
+        "shimmer": 12.6628,
+        "hnr": 6.8085,
+        "word_count": 26,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6789,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2023_Austrian_Grand_Prix_FERALO01_14_20230702_141933",
+      "lap_number": 13,
+      "transcription": "Aero balance, I think it's okay. A little bit under steer.",
+      "segments": [
+        {
+          "start": 1.868,
+          "end": 2.561,
+          "hnr": 7.296,
+          "centroid": 1205.0,
+          "channel": "engineer",
+          "duration_s": 0.693
+        },
+        {
+          "start": 2.601,
+          "end": 2.961,
+          "hnr": 4.974,
+          "centroid": 2457.1,
+          "channel": "driver",
+          "duration_s": 0.36
+        },
+        {
+          "start": 4.041,
+          "end": 4.548,
+          "hnr": 5.437,
+          "centroid": 1795.9,
+          "channel": "engineer",
+          "duration_s": 0.507
+        }
+      ],
+      "driver_speech_s": 0.36,
+      "engineer_speech_s": 1.2,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.2,
+        "voiced_s": 1.093,
+        "f0_mean": 178.6269,
+        "f0_std": 9.6109,
+        "f0_range": 32.6772,
+        "voiced_fraction": 0.7283,
+        "rms_mean": 0.1898,
+        "intensity_mean": 77.7069,
+        "intensity_std": 5.5032,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7334,
+        "shimmer": 8.1202,
+        "hnr": 6.5677,
+        "word_count": 8,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5522,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Austrian_Grand_Prix_FERALO01_14_20230702_141947",
+      "lap_number": 14,
+      "transcription": "High speed, but then the rest is always still.",
+      "segments": [
+        {
+          "start": 2.295,
+          "end": 2.815,
+          "hnr": 4.211,
+          "centroid": 2359.3,
+          "channel": "driver",
+          "duration_s": 0.52
+        },
+        {
+          "start": 3.481,
+          "end": 3.961,
+          "hnr": 5.927,
+          "centroid": 2267.0,
+          "channel": "driver",
+          "duration_s": 0.48
+        }
+      ],
+      "driver_speech_s": 1.0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.0,
+        "voiced_s": 0.893,
+        "f0_mean": 193.3475,
+        "f0_std": 19.3969,
+        "f0_range": 53.2498,
+        "voiced_fraction": 0.5263,
+        "rms_mean": 0.2209,
+        "intensity_mean": 78.9275,
+        "intensity_std": 5.6629,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6543,
+        "shimmer": 7.5333,
+        "hnr": 5.0232,
+        "word_count": 9,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3998,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Austrian_Grand_Prix_FERALO01_14_20230702_142458",
+      "lap_number": 17,
+      "transcription": "So everyone in front did stop except for Perez, so Perez is the only one who didn't stop.",
+      "segments": [
+        {
+          "start": 3.949,
+          "end": 4.336,
+          "hnr": 8.064,
+          "centroid": 832.4,
+          "channel": "engineer",
+          "duration_s": 0.387
+        },
+        {
+          "start": 5.416,
+          "end": 6.576,
+          "hnr": 8.738,
+          "centroid": 1448.65,
+          "channel": "engineer",
+          "duration_s": 1.16
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.547,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.547,
+        "voiced_s": 1.387,
+        "f0_mean": 125.2147,
+        "f0_std": 22.2395,
+        "f0_range": 59.7122,
+        "voiced_fraction": 0.6833,
+        "rms_mean": 0.0682,
+        "intensity_mean": 66.3341,
+        "intensity_std": 7.9675,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.1951,
+        "shimmer": 11.8187,
+        "hnr": 8.0533,
+        "word_count": 18,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4111,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Austrian_Grand_Prix_FERALO01_14_20230702_143718",
+      "lap_number": 28,
+      "transcription": "And Fernando, we're getting very late notification on track limits. Lots of people are getting lots of track limit violations, so just be careful as you can.",
+      "segments": [
+        {
+          "start": 1.512,
+          "end": 1.965,
+          "hnr": 6.625,
+          "centroid": 1128.2,
+          "channel": "engineer",
+          "duration_s": 0.453
+        },
+        {
+          "start": 2.272,
+          "end": 2.699,
+          "hnr": 7.978,
+          "centroid": 1499.9,
+          "channel": "engineer",
+          "duration_s": 0.427
+        },
+        {
+          "start": 3.072,
+          "end": 3.459,
+          "hnr": 2.563,
+          "centroid": 1626.3,
+          "channel": "engineer",
+          "duration_s": 0.387
+        },
+        {
+          "start": 5.099,
+          "end": 5.725,
+          "hnr": 3.446,
+          "centroid": 1356.9,
+          "channel": "engineer",
+          "duration_s": 0.626
+        },
+        {
+          "start": 6.339,
+          "end": 6.885,
+          "hnr": 6.566,
+          "centroid": 1984.6,
+          "channel": "driver",
+          "duration_s": 0.546
+        }
+      ],
+      "driver_speech_s": 0.546,
+      "engineer_speech_s": 1.893,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.893,
+        "voiced_s": 1.787,
+        "f0_mean": 126.6509,
+        "f0_std": 9.7077,
+        "f0_range": 30.7425,
+        "voiced_fraction": 0.6554,
+        "rms_mean": 0.0824,
+        "intensity_mean": 69.9985,
+        "intensity_std": 5.1631,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.474,
+        "shimmer": 11.1041,
+        "hnr": 5.1402,
+        "word_count": 21,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5507,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2023_Austrian_Grand_Prix_FERALO01_14_20230702_144128",
+      "lap_number": 31,
+      "transcription": "Flanay is still the best.",
+      "segments": [
+        {
+          "start": 1.444,
+          "end": 1.977,
+          "hnr": 7.169,
+          "centroid": 1992.1,
+          "channel": "driver",
+          "duration_s": 0.533
+        },
+        {
+          "start": 2.484,
+          "end": 2.884,
+          "hnr": 3.764,
+          "centroid": 2696.7,
+          "channel": "driver",
+          "duration_s": 0.4
+        }
+      ],
+      "driver_speech_s": 0.933,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 0.933,
+        "voiced_s": 0.827,
+        "f0_mean": 176.4766,
+        "f0_std": 12.4732,
+        "f0_range": 44.2105,
+        "voiced_fraction": 0.6761,
+        "rms_mean": 0.1947,
+        "intensity_mean": 77.6292,
+        "intensity_std": 5.5672,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4567,
+        "shimmer": 8.2698,
+        "hnr": 5.8827,
+        "word_count": 5,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3521,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Austrian_Grand_Prix_FERALO01_14_20230702_144132",
+      "lap_number": 31,
+      "transcription": "Yes, it is mate, yes.",
+      "segments": [
+        {
+          "start": 1.24,
+          "end": 2.08,
+          "hnr": 4.252,
+          "centroid": 2066.2,
+          "channel": "driver",
+          "duration_s": 0.84
+        }
+      ],
+      "driver_speech_s": 0.84,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 0.84,
+        "voiced_s": 0.733,
+        "f0_mean": 111.392,
+        "f0_std": 6.5268,
+        "f0_range": 21.2006,
+        "voiced_fraction": 0.5312,
+        "rms_mean": 0.113,
+        "intensity_mean": 73.6077,
+        "intensity_std": 4.4726,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4388,
+        "shimmer": 12.2411,
+        "hnr": 4.2522,
+        "word_count": 5,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Austrian_Grand_Prix_FERALO01_14_20230702_153907",
+      "lap_number": 71,
+      "transcription": "Check it out, check it out. Well done, mate. Not perfect from our side, but very good job.",
+      "segments": [
+        {
+          "start": 1.693,
+          "end": 2.133,
+          "hnr": 2.336,
+          "centroid": 869.4,
+          "channel": "engineer",
+          "duration_s": 0.44
+        },
+        {
+          "start": 3.64,
+          "end": 4.12,
+          "hnr": 7.091,
+          "centroid": 951.5,
+          "channel": "engineer",
+          "duration_s": 0.48
+        },
+        {
+          "start": 6.2,
+          "end": 6.653,
+          "hnr": 9.237,
+          "centroid": 1581.9,
+          "channel": "engineer",
+          "duration_s": 0.453
+        },
+        {
+          "start": 7.16,
+          "end": 7.573,
+          "hnr": 6.083,
+          "centroid": 968.6,
+          "channel": "engineer",
+          "duration_s": 0.413
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.786,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.786,
+        "voiced_s": 1.667,
+        "f0_mean": 112.0437,
+        "f0_std": 8.8023,
+        "f0_range": 26.4128,
+        "voiced_fraction": 0.6331,
+        "rms_mean": 0.1284,
+        "intensity_mean": 73.0184,
+        "intensity_std": 6.045,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5558,
+        "shimmer": 12.9434,
+        "hnr": 5.9238,
+        "word_count": 18,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6963,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2023_Austrian_Grand_Prix_FERALO01_14_20230702_153915",
+      "lap_number": 71,
+      "transcription": "Yeah, we are within 10 seconds, science. Yeah, easy.",
+      "segments": [
+        {
+          "start": 3.284,
+          "end": 3.844,
+          "hnr": 7.291,
+          "centroid": 1110.1,
+          "channel": "engineer",
+          "duration_s": 0.56
+        },
+        {
+          "start": 4.231,
+          "end": 4.657,
+          "hnr": 4.326,
+          "centroid": 3896.1,
+          "channel": "driver",
+          "duration_s": 0.426
+        }
+      ],
+      "driver_speech_s": 0.426,
+      "engineer_speech_s": 0.56,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    }
+  ]
+}

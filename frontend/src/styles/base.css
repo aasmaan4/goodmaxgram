@@ -110,13 +110,16 @@ button {
 .shell {
   max-width: 1600px;
   margin: 0 auto;
-  padding: var(--s-4);
+  padding: var(--s-3);
   display: grid;
-  /* Rhythm, not a single number. The gap BETWEEN major rows is larger than the gap
-     WITHIN a column's stack, so the page groups itself: evidence / transport / verdict /
-     plots / garage / brief read as six things rather than eleven equal ones. At a uniform
-     16px everywhere nothing grouped, which is most of why a dense page read as busy. */
-  gap: var(--s-5) var(--s-4);
+  /* Rhythm, not a single number: the gap BETWEEN major rows stays larger than the gap
+     WITHIN a column's stack, so the page still groups itself rather than reading as one
+     undifferentiated field.
+     Both were stepped down (24/16 -> 12/8) once the nav rail took the chrome out of the
+     main column. The ratio that does the grouping is unchanged; what went is the dead
+     band that opened up between rows on a wide screen, which read as the page being
+     unfinished rather than as breathing room. */
+  gap: var(--s-3) var(--s-2);
   grid-template-columns: repeat(12, 1fr);
   align-content: start;
   /* Panels size to their content. A short panel stretched to match a tall neighbour
@@ -176,7 +179,7 @@ button {
   align-items: center;
   justify-content: space-between;
   gap: var(--s-3);
-  padding: var(--s-2) var(--s-4);
+  padding: var(--s-1) var(--s-3);
   background: var(--surface-2);
   border-bottom: 1px solid var(--line);
   /* The one borrowed broadcast gesture: a skewed leading edge. */
@@ -243,7 +246,7 @@ button {
 }
 
 .panel[data-tier='1'] .panel__body {
-  padding: var(--s-5);
+  padding: var(--s-4);
 }
 
 
@@ -256,7 +259,7 @@ button {
 }
 
 .panel__body {
-  padding: var(--s-4);
+  padding: var(--s-3);
   min-width: 0;
 }
 
@@ -310,6 +313,24 @@ button {
   flex-direction: column;
   gap: var(--s-3);
 }
+
+/* Paired columns end level instead of ragged.
+   `align-items: start` on the shell is right for a row of unequal panels, but the top row
+   pairs ONE panel against a taller stack, and the shorter side left a tall black gap down
+   the page — the single loudest "unfinished" signal on the dashboard. Stretching only
+   applies where a stack is explicitly marked to fill, so nothing else on the page moves. */
+.stack--fill { align-self: stretch; }
+.stack--fill > .panel { flex: 1; min-height: 0; }
+
+/* The merged Story + Replay controls. */
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2);
+  align-items: stretch;
+}
+
+.toolbar > * { flex: 1 1 320px; min-width: 0; }
 
 /* The apparatus tier. Caveats, notes and disclaimers currently arrive inside boxes, which
    ranks them alongside the data they qualify — a footnote with a border reads as a finding.

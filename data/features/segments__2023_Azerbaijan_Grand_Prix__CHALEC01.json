@@ -1,0 +1,337 @@
+{
+  "race_id": "2023_Azerbaijan_Grand_Prix",
+  "driver_id": "CHALEC01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 800.4,
+    "driver": 2874.4
+  },
+  "decision_boundary_hz": 1837.4,
+  "separation_ratio": 13.855,
+  "segments_pooled": 25,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Azerbaijan_Grand_Prix_CHALEC01_16_20230430_115403",
+      "lap_number": null,
+      "transcription": "Radio check Charles and radio check okay Charlie copy loud and clear",
+      "segments": [
+        {
+          "start": 2.227,
+          "end": 4.0,
+          "hnr": 1.19,
+          "centroid": 2881.1,
+          "channel": "driver",
+          "duration_s": 1.773
+        },
+        {
+          "start": 7.293,
+          "end": 8.787,
+          "hnr": 3.079,
+          "centroid": 2867.7,
+          "channel": "driver",
+          "duration_s": 1.494
+        }
+      ],
+      "driver_speech_s": 3.267,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 3.267,
+        "voiced_s": 3.173,
+        "f0_mean": 169.9358,
+        "f0_std": 34.0653,
+        "f0_range": 105.4162,
+        "voiced_fraction": 0.2016,
+        "rms_mean": 0.0601,
+        "intensity_mean": 67.3991,
+        "intensity_std": 4.213,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.2005,
+        "shimmer": 12.7626,
+        "hnr": 0.1384,
+        "word_count": 12,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": 0.502,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Azerbaijan_Grand_Prix_CHALEC01_16_20230430_120307",
+      "lap_number": 32,
+      "transcription": "Entire life on the heart is as expected.",
+      "segments": [
+        {
+          "start": 2.588,
+          "end": 4.415,
+          "hnr": 11.421,
+          "centroid": 820.3,
+          "channel": "engineer",
+          "duration_s": 1.827
+        },
+        {
+          "start": 5.241,
+          "end": 6.161,
+          "hnr": 10.221,
+          "centroid": 1270.65,
+          "channel": "engineer",
+          "duration_s": 0.92
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.747,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.747,
+        "voiced_s": 2.24,
+        "f0_mean": 161.1224,
+        "f0_std": 42.2692,
+        "f0_range": 87.6059,
+        "voiced_fraction": 0.5278,
+        "rms_mean": 0.0667,
+        "intensity_mean": 65.156,
+        "intensity_std": 9.5284,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5535,
+        "shimmer": 8.6834,
+        "hnr": 11.3245,
+        "word_count": 8,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2312,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Azerbaijan_Grand_Prix_CHALEC01_16_20230430_130342",
+      "lap_number": 33,
+      "transcription": "This is a good lap and good untires.",
+      "segments": [
+        {
+          "start": 1.444,
+          "end": 1.897,
+          "hnr": 6.739,
+          "centroid": 1233.0,
+          "channel": "engineer",
+          "duration_s": 0.453
+        },
+        {
+          "start": 2.551,
+          "end": 4.111,
+          "hnr": 8.724,
+          "centroid": 1069.7,
+          "channel": "engineer",
+          "duration_s": 1.56
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.013,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.013,
+        "voiced_s": 1.907,
+        "f0_mean": 144.1561,
+        "f0_std": 35.8296,
+        "f0_range": 102.907,
+        "voiced_fraction": 0.481,
+        "rms_mean": 0.0864,
+        "intensity_mean": 68.9113,
+        "intensity_std": 6.3818,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7949,
+        "shimmer": 9.4346,
+        "hnr": 7.7376,
+        "word_count": 8,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2452,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Azerbaijan_Grand_Prix_CHALEC01_16_20230430_133400",
+      "lap_number": 50,
+      "transcription": "And when he is getting gustier.",
+      "segments": [
+        {
+          "start": 1.227,
+          "end": 2.64,
+          "hnr": 10.337,
+          "centroid": 860.4,
+          "channel": "engineer",
+          "duration_s": 1.413
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.413,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.413,
+        "voiced_s": 1.293,
+        "f0_mean": 143.1044,
+        "f0_std": 8.6205,
+        "f0_range": 24.0062,
+        "voiced_fraction": 0.7455,
+        "rms_mean": 0.0687,
+        "intensity_mean": 68.4161,
+        "intensity_std": 5.2289,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4207,
+        "shimmer": 8.5454,
+        "hnr": 10.5446,
+        "word_count": 6,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Azerbaijan_Grand_Prix_CHALEC01_16_20230430_123526",
+      "lap_number": 50,
+      "transcription": "And Winnie is getting gustier.",
+      "segments": [
+        {
+          "start": 2.721,
+          "end": 4.108,
+          "hnr": 13.018,
+          "centroid": 590.6,
+          "channel": "engineer",
+          "duration_s": 1.387
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.387,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.387,
+        "voiced_s": 1.267,
+        "f0_mean": 143.3438,
+        "f0_std": 8.5937,
+        "f0_range": 23.4155,
+        "voiced_fraction": 0.7757,
+        "rms_mean": 0.0917,
+        "intensity_mean": 70.5264,
+        "intensity_std": 5.6959,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5206,
+        "shimmer": 8.8176,
+        "hnr": 12.6481,
+        "word_count": 5,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Azerbaijan_Grand_Prix_CHALEC01_16_20230430_134124",
+      "lap_number": 51,
+      "transcription": "And P3? Well, I think there wasn't anything more. Again, for this race, we maximized absolutely everything. Thank you guys, and finally, we have a race without too much trouble.",
+      "segments": [
+        {
+          "start": 6.24,
+          "end": 6.64,
+          "hnr": 7.497,
+          "centroid": 809.2,
+          "channel": "engineer",
+          "duration_s": 0.4
+        },
+        {
+          "start": 9.093,
+          "end": 9.493,
+          "hnr": 12.964,
+          "centroid": 529.6,
+          "channel": "engineer",
+          "duration_s": 0.4
+        },
+        {
+          "start": 11.627,
+          "end": 13.253,
+          "hnr": 9.689,
+          "centroid": 607.4,
+          "channel": "engineer",
+          "duration_s": 1.626
+        },
+        {
+          "start": 15.053,
+          "end": 15.92,
+          "hnr": 12.768,
+          "centroid": 541.95,
+          "channel": "engineer",
+          "duration_s": 0.867
+        },
+        {
+          "start": 16.613,
+          "end": 17.04,
+          "hnr": 12.807,
+          "centroid": 634.1,
+          "channel": "engineer",
+          "duration_s": 0.427
+        },
+        {
+          "start": 19.52,
+          "end": 21.573,
+          "hnr": 9.258,
+          "centroid": 669.7,
+          "channel": "engineer",
+          "duration_s": 2.053
+        },
+        {
+          "start": 23.133,
+          "end": 24.867,
+          "hnr": 9.112,
+          "centroid": 760.3,
+          "channel": "engineer",
+          "duration_s": 1.734
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 7.507,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 7.507,
+        "voiced_s": 7.067,
+        "f0_mean": 131.1536,
+        "f0_std": 14.2235,
+        "f0_range": 44.8718,
+        "voiced_fraction": 0.6516,
+        "rms_mean": 0.0969,
+        "intensity_mean": 70.5537,
+        "intensity_std": 6.6281,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6519,
+        "shimmer": 8.0482,
+        "hnr": 9.7414,
+        "word_count": 30,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.597,
+        "word_count_estimated": true,
+        "segments_spliced": 7
+      }
+    }
+  ]
+}

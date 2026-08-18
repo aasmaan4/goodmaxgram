@@ -1,0 +1,611 @@
+{
+  "race_id": "2023_Singapore_Grand_Prix",
+  "driver_id": "CHALEC01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 938.1,
+    "driver": 1825.9
+  },
+  "decision_boundary_hz": 1382.0,
+  "separation_ratio": 3.724,
+  "segments_pooled": 42,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Singapore_Grand_Prix_CHALEC01_16_20230917_131913",
+      "lap_number": 10,
+      "transcription": "And target gap to sine. We need three seconds. At the moment, it's 1.0.",
+      "segments": [
+        {
+          "start": 3.447,
+          "end": 3.807,
+          "hnr": 13.153,
+          "centroid": 741.9,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 4.153,
+          "end": 4.58,
+          "hnr": 11.486,
+          "centroid": 935.2,
+          "channel": "engineer",
+          "duration_s": 0.427
+        },
+        {
+          "start": 5.607,
+          "end": 6.407,
+          "hnr": 9.868,
+          "centroid": 1774.7,
+          "channel": "driver",
+          "duration_s": 0.8
+        },
+        {
+          "start": 7.713,
+          "end": 9.153,
+          "hnr": 3.47,
+          "centroid": 1669.3,
+          "channel": "driver",
+          "duration_s": 1.44
+        },
+        {
+          "start": 9.58,
+          "end": 10.02,
+          "hnr": 9.88,
+          "centroid": 642.6,
+          "channel": "engineer",
+          "duration_s": 0.44
+        },
+        {
+          "start": 10.047,
+          "end": 10.407,
+          "hnr": 4.751,
+          "centroid": 1699.0,
+          "channel": "driver",
+          "duration_s": 0.36
+        },
+        {
+          "start": 10.433,
+          "end": 10.9,
+          "hnr": 8.366,
+          "centroid": 827.2,
+          "channel": "engineer",
+          "duration_s": 0.467
+        }
+      ],
+      "driver_speech_s": 2.6,
+      "engineer_speech_s": 1.694,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.6,
+        "voiced_s": 2.507,
+        "f0_mean": 165.2467,
+        "f0_std": 34.8964,
+        "f0_range": 96.4068,
+        "voiced_fraction": 0.3268,
+        "rms_mean": 0.0456,
+        "intensity_mean": 64.5702,
+        "intensity_std": 5.7072,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9115,
+        "shimmer": 8.4214,
+        "hnr": 5.1639,
+        "word_count": 8,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4583,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": {
+        "duration_s": 1.694,
+        "voiced_s": 1.6,
+        "f0_mean": 150.6492,
+        "f0_std": 18.0439,
+        "f0_range": 60.5678,
+        "voiced_fraction": 0.7273,
+        "rms_mean": 0.0606,
+        "intensity_mean": 67.7755,
+        "intensity_std": 5.1688,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7667,
+        "shimmer": 9.0229,
+        "hnr": 10.58,
+        "word_count": 6,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7727,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2023_Singapore_Grand_Prix_CHALEC01_16_20230917_132415",
+      "lap_number": 13,
+      "transcription": "I think Carlos is locked up. Copy understood.",
+      "segments": [
+        {
+          "start": 3.3,
+          "end": 7.113,
+          "hnr": 4.733,
+          "centroid": 1052.6,
+          "channel": "engineer",
+          "duration_s": 3.813
+        },
+        {
+          "start": 7.62,
+          "end": 8.26,
+          "hnr": 6.826,
+          "centroid": 1107.1,
+          "channel": "engineer",
+          "duration_s": 0.64
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 4.453,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 4.453,
+        "voiced_s": 4.347,
+        "f0_mean": 145.3613,
+        "f0_std": 32.2213,
+        "f0_range": 94.8532,
+        "voiced_fraction": 0.4589,
+        "rms_mean": 0.077,
+        "intensity_mean": 68.6467,
+        "intensity_std": 5.7763,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1559,
+        "shimmer": 11.2273,
+        "hnr": 4.8894,
+        "word_count": 8,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1022,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Singapore_Grand_Prix_CHALEC01_16_20230917_132720",
+      "lap_number": 15,
+      "transcription": "Gap to science target three.",
+      "segments": [
+        {
+          "start": 3.564,
+          "end": 5.657,
+          "hnr": 4.797,
+          "centroid": 1167.4,
+          "channel": "engineer",
+          "duration_s": 2.093
+        },
+        {
+          "start": 6.577,
+          "end": 8.831,
+          "hnr": 4.898,
+          "centroid": 1192.4,
+          "channel": "engineer",
+          "duration_s": 2.254
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 4.347,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 4.347,
+        "voiced_s": 4.16,
+        "f0_mean": 150.8633,
+        "f0_std": 24.2937,
+        "f0_range": 85.1447,
+        "voiced_fraction": 0.4012,
+        "rms_mean": 0.0997,
+        "intensity_mean": 69.6955,
+        "intensity_std": 7.2741,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.213,
+        "shimmer": 11.1812,
+        "hnr": 4.8468,
+        "word_count": 5,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1747,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Singapore_Grand_Prix_CHALEC01_16_20230917_133119",
+      "lap_number": 17,
+      "transcription": "So gap to science in front 2.3, and we need five seconds in five laps.",
+      "segments": [
+        {
+          "start": 4.127,
+          "end": 5.06,
+          "hnr": 8.387,
+          "centroid": 1261.1,
+          "channel": "engineer",
+          "duration_s": 0.933
+        },
+        {
+          "start": 5.9,
+          "end": 8.127,
+          "hnr": 9.245,
+          "centroid": 853.1,
+          "channel": "engineer",
+          "duration_s": 2.227
+        },
+        {
+          "start": 8.273,
+          "end": 9.22,
+          "hnr": 2.876,
+          "centroid": 2214.7,
+          "channel": "driver",
+          "duration_s": 0.947
+        },
+        {
+          "start": 9.927,
+          "end": 10.647,
+          "hnr": 5.241,
+          "centroid": 1111.9,
+          "channel": "engineer",
+          "duration_s": 0.72
+        }
+      ],
+      "driver_speech_s": 0.947,
+      "engineer_speech_s": 3.88,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 0.947,
+        "voiced_s": 0.853,
+        "f0_mean": 102.1069,
+        "f0_std": 15.8596,
+        "f0_range": 51.3607,
+        "voiced_fraction": 0.1944,
+        "rms_mean": 0.0577,
+        "intensity_mean": 66.7974,
+        "intensity_std": 5.4601,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8614,
+        "shimmer": 11.8286,
+        "hnr": 3.2068,
+        "word_count": 3,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 3.88,
+        "voiced_s": 3.56,
+        "f0_mean": 159.9287,
+        "f0_std": 29.1095,
+        "f0_range": 100.7718,
+        "voiced_fraction": 0.5049,
+        "rms_mean": 0.0735,
+        "intensity_mean": 67.4056,
+        "intensity_std": 7.6277,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7791,
+        "shimmer": 8.0075,
+        "hnr": 7.8385,
+        "word_count": 12,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4049,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Singapore_Grand_Prix_CHALEC01_16_20230917_133931",
+      "lap_number": 21,
+      "transcription": "What happened there? We had to hold you for traffic.",
+      "segments": [
+        {
+          "start": 2.179,
+          "end": 3.485,
+          "hnr": 4.152,
+          "centroid": 1123.4,
+          "channel": "engineer",
+          "duration_s": 1.306
+        },
+        {
+          "start": 4.059,
+          "end": 5.925,
+          "hnr": 5.767,
+          "centroid": 693.0,
+          "channel": "engineer",
+          "duration_s": 1.866
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.172,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.172,
+        "voiced_s": 3.013,
+        "f0_mean": 139.3897,
+        "f0_std": 29.1617,
+        "f0_range": 127.4295,
+        "voiced_fraction": 0.356,
+        "rms_mean": 0.1095,
+        "intensity_mean": 70.5308,
+        "intensity_std": 7.0429,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0657,
+        "shimmer": 10.1182,
+        "hnr": 5.0315,
+        "word_count": 10,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1532,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Singapore_Grand_Prix_CHALEC01_16_20230917_142213",
+      "lap_number": 46,
+      "transcription": "Both Mercedes pitted, new medium. I think it is the right choice. Consider Ivan and Lamp later. We'll come back to you. So we are staying out.",
+      "segments": [
+        {
+          "start": 2.683,
+          "end": 3.749,
+          "hnr": 4.802,
+          "centroid": 1553.2,
+          "channel": "driver",
+          "duration_s": 1.066
+        },
+        {
+          "start": 3.763,
+          "end": 4.856,
+          "hnr": 10.982,
+          "centroid": 853.6,
+          "channel": "engineer",
+          "duration_s": 1.093
+        },
+        {
+          "start": 4.869,
+          "end": 5.336,
+          "hnr": null,
+          "centroid": 2218.7,
+          "channel": "driver",
+          "duration_s": 0.467
+        },
+        {
+          "start": 5.376,
+          "end": 6.843,
+          "hnr": 4.579,
+          "centroid": 978.75,
+          "channel": "engineer",
+          "duration_s": 1.467
+        },
+        {
+          "start": 6.883,
+          "end": 7.536,
+          "hnr": 7.674,
+          "centroid": 1744.7,
+          "channel": "driver",
+          "duration_s": 0.653
+        },
+        {
+          "start": 7.976,
+          "end": 9.416,
+          "hnr": 10.084,
+          "centroid": 1055.15,
+          "channel": "engineer",
+          "duration_s": 1.44
+        },
+        {
+          "start": 11.816,
+          "end": 13.323,
+          "hnr": 9.488,
+          "centroid": 1036.1,
+          "channel": "engineer",
+          "duration_s": 1.507
+        }
+      ],
+      "driver_speech_s": 2.186,
+      "engineer_speech_s": 5.507,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.186,
+        "voiced_s": 2.08,
+        "f0_mean": 159.1181,
+        "f0_std": 8.8208,
+        "f0_range": 27.0786,
+        "voiced_fraction": 0.3275,
+        "rms_mean": 0.0763,
+        "intensity_mean": 68.1328,
+        "intensity_std": 6.1025,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.5574,
+        "shimmer": 8.1571,
+        "hnr": 4.1743,
+        "word_count": 8,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5496,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": {
+        "duration_s": 5.507,
+        "voiced_s": 5.28,
+        "f0_mean": 149.1036,
+        "f0_std": 29.8727,
+        "f0_range": 92.8276,
+        "voiced_fraction": 0.6842,
+        "rms_mean": 0.099,
+        "intensity_mean": 70.8935,
+        "intensity_std": 6.3209,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8041,
+        "shimmer": 9.1138,
+        "hnr": 8.7596,
+        "word_count": 19,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.424,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2023_Singapore_Grand_Prix_CHALEC01_16_20230917_143958",
+      "lap_number": 56,
+      "transcription": "Yeah, the real ride guys is completely gone.",
+      "segments": [
+        {
+          "start": 1.923,
+          "end": 4.989,
+          "hnr": 4.446,
+          "centroid": 873.65,
+          "channel": "engineer",
+          "duration_s": 3.066
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.066,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.066,
+        "voiced_s": 2.933,
+        "f0_mean": 150.8724,
+        "f0_std": 31.8934,
+        "f0_range": 99.0357,
+        "voiced_fraction": 0.657,
+        "rms_mean": 0.1747,
+        "intensity_mean": 76.4396,
+        "intensity_std": 5.6325,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.9232,
+        "shimmer": 12.6179,
+        "hnr": 4.1885,
+        "word_count": 8,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Singapore_Grand_Prix_CHALEC01_16_20230917_144551",
+      "lap_number": 60,
+      "transcription": "I'm just trying not to put it in the world. Copy that.",
+      "segments": [
+        {
+          "start": 1.324,
+          "end": 3.284,
+          "hnr": 5.348,
+          "centroid": 868.75,
+          "channel": "engineer",
+          "duration_s": 1.96
+        },
+        {
+          "start": 3.511,
+          "end": 4.031,
+          "hnr": -2.426,
+          "centroid": 2277.6,
+          "channel": "driver",
+          "duration_s": 0.52
+        }
+      ],
+      "driver_speech_s": 0.52,
+      "engineer_speech_s": 1.96,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.96,
+        "voiced_s": 1.813,
+        "f0_mean": 180.9913,
+        "f0_std": 39.391,
+        "f0_range": 155.1517,
+        "voiced_fraction": 0.5425,
+        "rms_mean": 0.1209,
+        "intensity_mean": 71.757,
+        "intensity_std": 7.1817,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3379,
+        "shimmer": 11.3472,
+        "hnr": 5.3204,
+        "word_count": 9,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Singapore_Grand_Prix_CHALEC01_16_20230917_145547",
+      "lap_number": 62,
+      "transcription": "Ken before. Grandissimo, grandissimo Carlos.",
+      "segments": [
+        {
+          "start": 1.392,
+          "end": 2.179,
+          "hnr": 6.75,
+          "centroid": 1437.5,
+          "channel": "driver",
+          "duration_s": 0.787
+        },
+        {
+          "start": 2.192,
+          "end": 6.819,
+          "hnr": 8.239,
+          "centroid": 857.8,
+          "channel": "engineer",
+          "duration_s": 4.627
+        }
+      ],
+      "driver_speech_s": 0.787,
+      "engineer_speech_s": 4.627,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 4.627,
+        "voiced_s": 4.373,
+        "f0_mean": 109.4613,
+        "f0_std": 40.5336,
+        "f0_range": 117.0523,
+        "voiced_fraction": 0.6076,
+        "rms_mean": 0.0765,
+        "intensity_mean": 68.1817,
+        "intensity_std": 6.4516,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5571,
+        "shimmer": 10.5355,
+        "hnr": 7.3727,
+        "word_count": 4,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    }
+  ]
+}

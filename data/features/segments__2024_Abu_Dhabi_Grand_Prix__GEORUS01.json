@@ -1,0 +1,343 @@
+{
+  "race_id": "2024_Abu_Dhabi_Grand_Prix",
+  "driver_id": "GEORUS01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 991.8,
+    "driver": 1869.6
+  },
+  "decision_boundary_hz": 1430.7,
+  "separation_ratio": 2.322,
+  "segments_pooled": 22,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2024_Abu_Dhabi_Grand_Prix_GEORUS01_63_20241208_062249",
+      "lap_number": null,
+      "transcription": "I was wiggling the steering wheel a bit down that back straight. Didn't feel like it's very responsive on centre.",
+      "segments": [
+        {
+          "start": 1.387,
+          "end": 2.44,
+          "hnr": 4.605,
+          "centroid": 1826.3,
+          "channel": "driver",
+          "duration_s": 1.053
+        },
+        {
+          "start": 3.24,
+          "end": 3.667,
+          "hnr": 3.298,
+          "centroid": 2905.4,
+          "channel": "driver",
+          "duration_s": 0.427
+        },
+        {
+          "start": 4.867,
+          "end": 5.267,
+          "hnr": 6.542,
+          "centroid": 2012.8,
+          "channel": "driver",
+          "duration_s": 0.4
+        }
+      ],
+      "driver_speech_s": 1.88,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.88,
+        "voiced_s": 1.787,
+        "f0_mean": 138.9736,
+        "f0_std": 20.1775,
+        "f0_range": 83.9997,
+        "voiced_fraction": 0.6735,
+        "rms_mean": 0.0996,
+        "intensity_mean": 71.4837,
+        "intensity_std": 5.0877,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1469,
+        "shimmer": 12.7423,
+        "hnr": 4.7816,
+        "word_count": 20,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5155,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Abu_Dhabi_Grand_Prix_GEORUS01_63_20241208_173751",
+      "lap_number": 23,
+      "transcription": "I can maintain this pace.",
+      "segments": [],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Abu_Dhabi_Grand_Prix_GEORUS01_63_20241208_182733",
+      "lap_number": 57,
+      "transcription": "George stating the obvious, keep it super clean with Luis. Yeah, boss.",
+      "segments": [
+        {
+          "start": 6.379,
+          "end": 6.872,
+          "hnr": 3.285,
+          "centroid": 1416.3,
+          "channel": "engineer",
+          "duration_s": 0.493
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.493,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Abu_Dhabi_Grand_Prix_GEORUS01_63_20241208_184836",
+      "lap_number": 58,
+      "transcription": "Thanks for all the efforts this year. It's been a proper roller coaster. A lot of highs, a lot of lows, but what is a break now? Thanks for the hard work. Thank you very much. A lot of highs, a lot of lows, like you said. We'll come back even stronger next year. Just picking up rubber, and we'll be coming into the pit lane.",
+      "segments": [
+        {
+          "start": 1.547,
+          "end": 2.107,
+          "hnr": 8.341,
+          "centroid": 1401.7,
+          "channel": "engineer",
+          "duration_s": 0.56
+        },
+        {
+          "start": 4.013,
+          "end": 4.627,
+          "hnr": 7.137,
+          "centroid": 1298.0,
+          "channel": "engineer",
+          "duration_s": 0.614
+        },
+        {
+          "start": 5.187,
+          "end": 6.267,
+          "hnr": 8.425,
+          "centroid": 1674.0,
+          "channel": "driver",
+          "duration_s": 1.08
+        },
+        {
+          "start": 8.253,
+          "end": 9.667,
+          "hnr": 7.158,
+          "centroid": 1841.7,
+          "channel": "driver",
+          "duration_s": 1.414
+        },
+        {
+          "start": 10.387,
+          "end": 10.92,
+          "hnr": 6.785,
+          "centroid": 1523.6,
+          "channel": "driver",
+          "duration_s": 0.533
+        },
+        {
+          "start": 13.853,
+          "end": 14.267,
+          "hnr": 6.741,
+          "centroid": 1149.9,
+          "channel": "engineer",
+          "duration_s": 0.414
+        },
+        {
+          "start": 16.84,
+          "end": 17.4,
+          "hnr": 9.758,
+          "centroid": 1335.6,
+          "channel": "engineer",
+          "duration_s": 0.56
+        },
+        {
+          "start": 17.44,
+          "end": 17.867,
+          "hnr": 6.22,
+          "centroid": 1559.7,
+          "channel": "driver",
+          "duration_s": 0.427
+        }
+      ],
+      "driver_speech_s": 3.454,
+      "engineer_speech_s": 2.148,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 3.454,
+        "voiced_s": 3.227,
+        "f0_mean": 140.8368,
+        "f0_std": 12.3305,
+        "f0_range": 46.4842,
+        "voiced_fraction": 0.6703,
+        "rms_mean": 0.0874,
+        "intensity_mean": 69.7547,
+        "intensity_std": 6.9207,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.2094,
+        "shimmer": 8.5228,
+        "hnr": 6.9673,
+        "word_count": 41,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7276,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      },
+      "engineer_prosody": {
+        "duration_s": 2.148,
+        "voiced_s": 2.053,
+        "f0_mean": 133.0043,
+        "f0_std": 21.9951,
+        "f0_range": 62.5022,
+        "voiced_fraction": 0.7202,
+        "rms_mean": 0.1036,
+        "intensity_mean": 71.5655,
+        "intensity_std": 5.2277,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4148,
+        "shimmer": 10.2646,
+        "hnr": 8.0718,
+        "word_count": 25,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.8645,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2024_Abu_Dhabi_Grand_Prix_GEORUS01_63_20241208_184907",
+      "lap_number": 58,
+      "transcription": "George, we need to find out why the car isn't so happy with that. But lots of work to do, lots to analyze, and I'm sure we're going to get on top. And thank you for sticking with what we wanted to do this weekend with setups and parts. Yeah, just.",
+      "segments": [
+        {
+          "start": 4.507,
+          "end": 4.867,
+          "hnr": 13.924,
+          "centroid": 516.1,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 5.547,
+          "end": 5.947,
+          "hnr": 9.419,
+          "centroid": 641.5,
+          "channel": "engineer",
+          "duration_s": 0.4
+        },
+        {
+          "start": 7.933,
+          "end": 8.6,
+          "hnr": 7.141,
+          "centroid": 1361.4,
+          "channel": "engineer",
+          "duration_s": 0.667
+        },
+        {
+          "start": 11.52,
+          "end": 12.067,
+          "hnr": 13.663,
+          "centroid": 450.7,
+          "channel": "engineer",
+          "duration_s": 0.547
+        },
+        {
+          "start": 12.08,
+          "end": 12.947,
+          "hnr": 8.582,
+          "centroid": 1977.6,
+          "channel": "driver",
+          "duration_s": 0.867
+        },
+        {
+          "start": 13.467,
+          "end": 14.36,
+          "hnr": 6.264,
+          "centroid": 927.7,
+          "channel": "engineer",
+          "duration_s": 0.893
+        },
+        {
+          "start": 17.653,
+          "end": 18.027,
+          "hnr": 8.933,
+          "centroid": 411.1,
+          "channel": "engineer",
+          "duration_s": 0.374
+        },
+        {
+          "start": 23.453,
+          "end": 24.053,
+          "hnr": 3.546,
+          "centroid": 1728.4,
+          "channel": "driver",
+          "duration_s": 0.6
+        }
+      ],
+      "driver_speech_s": 1.467,
+      "engineer_speech_s": 3.241,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.467,
+        "voiced_s": 1.373,
+        "f0_mean": 134.659,
+        "f0_std": 16.3419,
+        "f0_range": 46.787,
+        "voiced_fraction": 0.6316,
+        "rms_mean": 0.1313,
+        "intensity_mean": 74.2616,
+        "intensity_std": 5.311,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.3444,
+        "shimmer": 10.9559,
+        "hnr": 6.6784,
+        "word_count": 16,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.8775,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 3.241,
+        "voiced_s": 3.147,
+        "f0_mean": 114.8623,
+        "f0_std": 9.914,
+        "f0_range": 31.9146,
+        "voiced_fraction": 0.7188,
+        "rms_mean": 0.1425,
+        "intensity_mean": 74.2474,
+        "intensity_std": 6.078,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7884,
+        "shimmer": 9.7012,
+        "hnr": 9.5077,
+        "word_count": 35,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7603,
+        "word_count_estimated": true,
+        "segments_spliced": 6
+      }
+    }
+  ]
+}

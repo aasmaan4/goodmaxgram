@@ -1,0 +1,645 @@
+{
+  "race_id": "2023_Miami_Grand_Prix",
+  "driver_id": "GEORUS01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 959.4,
+    "driver": 2232.4
+  },
+  "decision_boundary_hz": 1595.9,
+  "separation_ratio": 4.104,
+  "segments_pooled": 25,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Miami_Grand_Prix_GEORUS01_63_20230507_203144",
+      "lap_number": null,
+      "transcription": "Lots of vibrations again.",
+      "segments": [
+        {
+          "start": 1.801,
+          "end": 3.695,
+          "hnr": 3.043,
+          "centroid": 1922.7,
+          "channel": "driver",
+          "duration_s": 1.894
+        }
+      ],
+      "driver_speech_s": 1.894,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.894,
+        "voiced_s": 1.8,
+        "f0_mean": 132.1668,
+        "f0_std": 4.2761,
+        "f0_range": 14.3713,
+        "voiced_fraction": 0.2297,
+        "rms_mean": 0.0891,
+        "intensity_mean": 67.9501,
+        "intensity_std": 7.4058,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.027,
+        "shimmer": 8.6178,
+        "hnr": 3.0434,
+        "word_count": 4,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Miami_Grand_Prix_GEORUS01_63_20230507_203731",
+      "lap_number": 3,
+      "transcription": "So, think about coming up to this entry. Gastly 0.7 ahead.",
+      "segments": [
+        {
+          "start": 2.179,
+          "end": 2.872,
+          "hnr": -0.087,
+          "centroid": 2077.8,
+          "channel": "driver",
+          "duration_s": 0.693
+        }
+      ],
+      "driver_speech_s": 0.693,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Miami_Grand_Prix_GEORUS01_63_20230507_203741",
+      "lap_number": 3,
+      "transcription": "This MNOP is going to give the RS as well.",
+      "segments": [
+        {
+          "start": 1.644,
+          "end": 2.177,
+          "hnr": 2.919,
+          "centroid": 2083.1,
+          "channel": "driver",
+          "duration_s": 0.533
+        },
+        {
+          "start": 2.497,
+          "end": 2.884,
+          "hnr": 6.679,
+          "centroid": 2413.0,
+          "channel": "driver",
+          "duration_s": 0.387
+        }
+      ],
+      "driver_speech_s": 0.92,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 0.92,
+        "voiced_s": 0.827,
+        "f0_mean": 178.1249,
+        "f0_std": 7.722,
+        "f0_range": 22.1716,
+        "voiced_fraction": 0.5429,
+        "rms_mean": 0.0947,
+        "intensity_mean": 68.8032,
+        "intensity_std": 7.1444,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7475,
+        "shimmer": 10.6945,
+        "hnr": 4.4449,
+        "word_count": 10,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2581,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Miami_Grand_Prix_GEORUS01_63_20230507_204452",
+      "lap_number": 8,
+      "transcription": "Yeah, slide it along.",
+      "segments": [
+        {
+          "start": 1.16,
+          "end": 2.853,
+          "hnr": 1.475,
+          "centroid": 2181.0,
+          "channel": "driver",
+          "duration_s": 1.693
+        }
+      ],
+      "driver_speech_s": 1.693,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.693,
+        "voiced_s": 1.587,
+        "f0_mean": 183.8938,
+        "f0_std": 29.2702,
+        "f0_range": 92.793,
+        "voiced_fraction": 0.2121,
+        "rms_mean": 0.0914,
+        "intensity_mean": 69.1777,
+        "intensity_std": 6.0773,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0666,
+        "shimmer": 11.8241,
+        "hnr": 1.1827,
+        "word_count": 4,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Miami_Grand_Prix_GEORUS01_63_20230507_204715",
+      "lap_number": 9,
+      "transcription": "Big vibration on the brakes.",
+      "segments": [
+        {
+          "start": 3.787,
+          "end": 4.267,
+          "hnr": 4.662,
+          "centroid": 2057.6,
+          "channel": "driver",
+          "duration_s": 0.48
+        }
+      ],
+      "driver_speech_s": 0.48,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Miami_Grand_Prix_GEORUS01_63_20230507_195002",
+      "lap_number": 11,
+      "transcription": "So, if we just hang on to Verstappen and follow him through Gastly.",
+      "segments": [
+        {
+          "start": 2.473,
+          "end": 2.833,
+          "hnr": 6.315,
+          "centroid": 968.4,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 5.407,
+          "end": 6.633,
+          "hnr": 2.92,
+          "centroid": 2249.9,
+          "channel": "driver",
+          "duration_s": 1.226
+        }
+      ],
+      "driver_speech_s": 1.226,
+      "engineer_speech_s": 0.36,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.226,
+        "voiced_s": 1.12,
+        "f0_mean": 195.088,
+        "f0_std": 73.5646,
+        "f0_range": 276.4788,
+        "voiced_fraction": 0.2421,
+        "rms_mean": 0.1051,
+        "intensity_mean": 70.4011,
+        "intensity_std": 6.6911,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3249,
+        "shimmer": 10.0359,
+        "hnr": 2.322,
+        "word_count": 10,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Miami_Grand_Prix_GEORUS01_63_20230507_195012",
+      "lap_number": 11,
+      "transcription": "You made it look easy. Should listen to engineers more often.",
+      "segments": [
+        {
+          "start": 3.681,
+          "end": 4.121,
+          "hnr": 0.464,
+          "centroid": 2498.8,
+          "channel": "driver",
+          "duration_s": 0.44
+        }
+      ],
+      "driver_speech_s": 0.44,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Miami_Grand_Prix_GEORUS01_63_20230507_205049",
+      "lap_number": 11,
+      "transcription": "My gut tells me it's going to be a plan A race.",
+      "segments": [
+        {
+          "start": 4.22,
+          "end": 4.687,
+          "hnr": 3.629,
+          "centroid": 2248.0,
+          "channel": "driver",
+          "duration_s": 0.467
+        },
+        {
+          "start": 5.62,
+          "end": 6.353,
+          "hnr": 3.743,
+          "centroid": 2994.3,
+          "channel": "driver",
+          "duration_s": 0.733
+        }
+      ],
+      "driver_speech_s": 1.2,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.2,
+        "voiced_s": 1.093,
+        "f0_mean": 168.6699,
+        "f0_std": 36.1368,
+        "f0_range": 108.3369,
+        "voiced_fraction": 0.337,
+        "rms_mean": 0.0816,
+        "intensity_mean": 68.4457,
+        "intensity_std": 6.0074,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4121,
+        "shimmer": 13.6029,
+        "hnr": 3.4831,
+        "word_count": 12,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4374,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Miami_Grand_Prix_GEORUS01_63_20230507_205503",
+      "lap_number": 14,
+      "transcription": "I'm going as fast as I can to make five HLMs. Copy.",
+      "segments": [
+        {
+          "start": 1.28,
+          "end": 2.093,
+          "hnr": 3.894,
+          "centroid": 1510.3,
+          "channel": "engineer",
+          "duration_s": 0.813
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.813,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 0.813,
+        "voiced_s": 0.693,
+        "f0_mean": 204.9243,
+        "f0_std": 9.3875,
+        "f0_range": 26.3347,
+        "voiced_fraction": 0.2258,
+        "rms_mean": 0.1083,
+        "intensity_mean": 69.1575,
+        "intensity_std": 8.052,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4162,
+        "shimmer": 9.1354,
+        "hnr": 3.9941,
+        "word_count": 12,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Miami_Grand_Prix_GEORUS01_63_20230507_200928",
+      "lap_number": 23,
+      "transcription": "Well, do.",
+      "segments": [
+        {
+          "start": 2.641,
+          "end": 4.761,
+          "hnr": 62.671,
+          "centroid": 749.3,
+          "channel": "engineer",
+          "duration_s": 2.12
+        },
+        {
+          "start": 5.828,
+          "end": 6.215,
+          "hnr": 12.509,
+          "centroid": 464.4,
+          "channel": "engineer",
+          "duration_s": 0.387
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.507,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.507,
+        "voiced_s": 2.413,
+        "f0_mean": 198.5698,
+        "f0_std": 69.4389,
+        "f0_range": 302.1267,
+        "voiced_fraction": 0.7411,
+        "rms_mean": 0.1148,
+        "intensity_mean": 72.5067,
+        "intensity_std": 5.834,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 0.8425,
+        "shimmer": 3.9781,
+        "hnr": 53.4199,
+        "word_count": 2,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2985,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Miami_Grand_Prix_GEORUS01_63_20230507_211908",
+      "lap_number": 30,
+      "transcription": "Gap ahead 2.2. Happy to lean on the tires a little bit more in the high speed, but obviously don't go mad.",
+      "segments": [
+        {
+          "start": 2.499,
+          "end": 2.965,
+          "hnr": 5.109,
+          "centroid": 1151.2,
+          "channel": "engineer",
+          "duration_s": 0.466
+        },
+        {
+          "start": 3.899,
+          "end": 4.365,
+          "hnr": 8.105,
+          "centroid": 703.4,
+          "channel": "engineer",
+          "duration_s": 0.466
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.932,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 0.932,
+        "voiced_s": 0.827,
+        "f0_mean": 116.9409,
+        "f0_std": 18.5691,
+        "f0_range": 69.7409,
+        "voiced_fraction": 0.6901,
+        "rms_mean": 0.0859,
+        "intensity_mean": 70.0199,
+        "intensity_std": 5.3637,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0198,
+        "shimmer": 14.8456,
+        "hnr": 5.8418,
+        "word_count": 22,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5005,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Miami_Grand_Prix_GEORUS01_63_20230507_212412",
+      "lap_number": 32,
+      "transcription": "Thank you very much, very much appreciated.",
+      "segments": [
+        {
+          "start": 3.059,
+          "end": 3.432,
+          "hnr": 4.539,
+          "centroid": 1233.0,
+          "channel": "engineer",
+          "duration_s": 0.373
+        },
+        {
+          "start": 3.539,
+          "end": 3.925,
+          "hnr": 3.423,
+          "centroid": 1915.6,
+          "channel": "driver",
+          "duration_s": 0.386
+        }
+      ],
+      "driver_speech_s": 0.386,
+      "engineer_speech_s": 0.373,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Miami_Grand_Prix_GEORUS01_63_20230507_203335",
+      "lap_number": 39,
+      "transcription": "So we roll.",
+      "segments": [
+        {
+          "start": 2.693,
+          "end": 4.28,
+          "hnr": 14.168,
+          "centroid": 799.9,
+          "channel": "engineer",
+          "duration_s": 1.587
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.587,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.587,
+        "voiced_s": 1.493,
+        "f0_mean": 176.2345,
+        "f0_std": 14.8103,
+        "f0_range": 42.973,
+        "voiced_fraction": 0.9024,
+        "rms_mean": 0.1408,
+        "intensity_mean": 73.4919,
+        "intensity_std": 6.2163,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 0.828,
+        "shimmer": 6.9775,
+        "hnr": 14.417,
+        "word_count": 3,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Miami_Grand_Prix_GEORUS01_63_20230507_203957",
+      "lap_number": 43,
+      "transcription": "Just give us some tire feedback. Yeah, about right. Be better, be worse.",
+      "segments": [
+        {
+          "start": 4.484,
+          "end": 5.631,
+          "hnr": 6.74,
+          "centroid": 1307.3,
+          "channel": "engineer",
+          "duration_s": 1.147
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.147,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.147,
+        "voiced_s": 1.053,
+        "f0_mean": 152.2774,
+        "f0_std": 47.4372,
+        "f0_range": 131.6215,
+        "voiced_fraction": 0.5568,
+        "rms_mean": 0.1198,
+        "intensity_mean": 70.4814,
+        "intensity_std": 7.5629,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7618,
+        "shimmer": 10.6237,
+        "hnr": 6.9283,
+        "word_count": 13,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Miami_Grand_Prix_GEORUS01_63_20230507_214602",
+      "lap_number": 47,
+      "transcription": "Just so you guys understand that I'm driving as fast as I can. Yeah, AFA, we're seeing a slight drop in lap times for everyone.",
+      "segments": [
+        {
+          "start": 1.72,
+          "end": 2.2,
+          "hnr": 2.445,
+          "centroid": 2147.5,
+          "channel": "driver",
+          "duration_s": 0.48
+        }
+      ],
+      "driver_speech_s": 0.48,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Miami_Grand_Prix_GEORUS01_63_20230507_205704",
+      "lap_number": 54,
+      "transcription": "Who's the car ahead of Fernando? On track. We're that close to Perez? No, sorry, Sergeant on track. I was going to say.",
+      "segments": [],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Miami_Grand_Prix_GEORUS01_63_20230507_210807",
+      "lap_number": 57,
+      "transcription": "Great race, guys. That was fun. Very good job. Yeah, good job. That was P4 in the end. Some nice overtakes in there as well. George, great driving. Good recovery, damage limitation were really, really, really, really good.",
+      "segments": [
+        {
+          "start": 1.788,
+          "end": 2.575,
+          "hnr": 2.003,
+          "centroid": 1200.3,
+          "channel": "engineer",
+          "duration_s": 0.787
+        },
+        {
+          "start": 3.735,
+          "end": 4.121,
+          "hnr": 4.672,
+          "centroid": 1321.3,
+          "channel": "engineer",
+          "duration_s": 0.386
+        },
+        {
+          "start": 14.615,
+          "end": 16.121,
+          "hnr": 10.095,
+          "centroid": 531.7,
+          "channel": "engineer",
+          "duration_s": 1.506
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.679,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.679,
+        "voiced_s": 2.36,
+        "f0_mean": 117.8171,
+        "f0_std": 24.1601,
+        "f0_range": 64.8728,
+        "voiced_fraction": 0.5924,
+        "rms_mean": 0.0849,
+        "intensity_mean": 68.1892,
+        "intensity_std": 9.176,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6368,
+        "shimmer": 14.9125,
+        "hnr": 7.0506,
+        "word_count": 38,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.8131,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    }
+  ]
+}

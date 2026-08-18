@@ -271,9 +271,12 @@ HAZARD_ACTION = (
 )
 
 DEGRADED_ACTION = (
-    "No comms call from this clip — listen to it yourself.",
-    "This is what the tool is for: it has surfaced a moment and declined to draw a "
-    "conclusion from it. The audio and the transcript are on screen for exactly this case.",
+    "No reading to act on. If you need to know, ask — one closed question.",
+    "The tool surfaced this moment and declined to draw a conclusion from it, which is the "
+    "honest outcome and not a failure. But \"no reading\" is not the same as \"nothing to "
+    "do\": the cheapest way to find out is a question the driver can answer in one word "
+    "while driving — \"tyres okay?\", \"happy with balance?\" — and then listen to the "
+    "answer rather than the words. The audio and the transcript are on screen for that.",
 )
 
 

@@ -1,0 +1,655 @@
+{
+  "race_id": "2025_Austrian_Grand_Prix",
+  "driver_id": "LANNOR01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 794.3,
+    "driver": 2613.7
+  },
+  "decision_boundary_hz": 1704.0,
+  "separation_ratio": 3.831,
+  "segments_pooled": 54,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2025_Austrian_Grand_Prix_LANNOR01_4_20250629_153904",
+      "lap_number": 17,
+      "transcription": "Lando Opportunity, mate turn six apex, it makes it harder for the other car.",
+      "segments": [
+        {
+          "start": 4.405,
+          "end": 5.592,
+          "hnr": 6.928,
+          "centroid": 929.0,
+          "channel": "engineer",
+          "duration_s": 1.187
+        },
+        {
+          "start": 7.592,
+          "end": 8.325,
+          "hnr": 6.595,
+          "centroid": 925.5,
+          "channel": "engineer",
+          "duration_s": 0.733
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.92,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.92,
+        "voiced_s": 1.773,
+        "f0_mean": 141.9062,
+        "f0_std": 15.7385,
+        "f0_range": 57.7486,
+        "voiced_fraction": 0.6867,
+        "rms_mean": 0.2936,
+        "intensity_mean": 80.0968,
+        "intensity_std": 7.0095,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3626,
+        "shimmer": 9.5466,
+        "hnr": 6.7169,
+        "word_count": 14,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5102,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2025_Austrian_Grand_Prix_LANNOR01_4_20250629_154143",
+      "lap_number": 19,
+      "transcription": "So, Alana, the gap to Portoletto is 20.3, so we're happy to pit. If we're going to get passed by Oscar, we would pit before him. If not, we just keep going.",
+      "segments": [
+        {
+          "start": 2.775,
+          "end": 4.735,
+          "hnr": 7.635,
+          "centroid": 627.8,
+          "channel": "engineer",
+          "duration_s": 1.96
+        },
+        {
+          "start": 5.588,
+          "end": 6.428,
+          "hnr": 9.362,
+          "centroid": 1063.2,
+          "channel": "engineer",
+          "duration_s": 0.84
+        },
+        {
+          "start": 7.481,
+          "end": 10.308,
+          "hnr": 7.633,
+          "centroid": 577.675,
+          "channel": "engineer",
+          "duration_s": 2.827
+        },
+        {
+          "start": 10.655,
+          "end": 11.055,
+          "hnr": 6.665,
+          "centroid": 768.1,
+          "channel": "engineer",
+          "duration_s": 0.4
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 6.027,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 6.027,
+        "voiced_s": 5.8,
+        "f0_mean": 158.8376,
+        "f0_std": 39.2588,
+        "f0_range": 91.2268,
+        "voiced_fraction": 0.6681,
+        "rms_mean": 0.3092,
+        "intensity_mean": 79.7886,
+        "intensity_std": 7.6772,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.6662,
+        "shimmer": 9.412,
+        "hnr": 7.9302,
+        "word_count": 32,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2721,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2025_Austrian_Grand_Prix_LANNOR01_4_20250629_154710",
+      "lap_number": 24,
+      "transcription": "And Lado doing a good job. Oscar's pace hasn't really picked up.",
+      "segments": [
+        {
+          "start": 3.001,
+          "end": 3.948,
+          "hnr": 9.16,
+          "centroid": 744.8,
+          "channel": "engineer",
+          "duration_s": 0.947
+        },
+        {
+          "start": 4.388,
+          "end": 5.188,
+          "hnr": 4.836,
+          "centroid": 607.0,
+          "channel": "engineer",
+          "duration_s": 0.8
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.747,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.747,
+        "voiced_s": 1.653,
+        "f0_mean": 138.0724,
+        "f0_std": 11.7075,
+        "f0_range": 39.517,
+        "voiced_fraction": 0.6985,
+        "rms_mean": 0.2922,
+        "intensity_mean": 80.8629,
+        "intensity_std": 5.8844,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2005,
+        "shimmer": 12.949,
+        "hnr": 7.0763,
+        "word_count": 12,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2012,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2025_Austrian_Grand_Prix_LANNOR01_4_20250629_160938",
+      "lap_number": 43,
+      "transcription": "Is he just quicker everywhere now? He's mainly quicker in high speed, or just here with this loss of traffic.",
+      "segments": [
+        {
+          "start": 5.271,
+          "end": 6.137,
+          "hnr": 2.674,
+          "centroid": 2070.4,
+          "channel": "driver",
+          "duration_s": 0.866
+        },
+        {
+          "start": 6.164,
+          "end": 8.524,
+          "hnr": 8.418,
+          "centroid": 824.3,
+          "channel": "engineer",
+          "duration_s": 2.36
+        },
+        {
+          "start": 8.937,
+          "end": 10.444,
+          "hnr": 7.469,
+          "centroid": 621.3,
+          "channel": "engineer",
+          "duration_s": 1.507
+        }
+      ],
+      "driver_speech_s": 0.866,
+      "engineer_speech_s": 3.867,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 0.866,
+        "voiced_s": 0.76,
+        "f0_mean": 159.5567,
+        "f0_std": 6.5718,
+        "f0_range": 20.8976,
+        "voiced_fraction": 0.5,
+        "rms_mean": 0.212,
+        "intensity_mean": 77.5972,
+        "intensity_std": 6.4493,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.4232,
+        "shimmer": 12.1882,
+        "hnr": 2.674,
+        "word_count": 4,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 3.867,
+        "voiced_s": 3.533,
+        "f0_mean": 148.0446,
+        "f0_std": 19.2178,
+        "f0_range": 55.3905,
+        "voiced_fraction": 0.7157,
+        "rms_mean": 0.2673,
+        "intensity_mean": 78.8793,
+        "intensity_std": 8.2546,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.8467,
+        "shimmer": 9.6468,
+        "hnr": 7.6623,
+        "word_count": 16,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.0965,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2025_Austrian_Grand_Prix_LANNOR01_4_20250629_161030",
+      "lap_number": 44,
+      "transcription": "And our goal here is obvious: we just keep Oscar out of our DRS.",
+      "segments": [
+        {
+          "start": 3.243,
+          "end": 4.509,
+          "hnr": 9.2,
+          "centroid": 1100.55,
+          "channel": "engineer",
+          "duration_s": 1.266
+        },
+        {
+          "start": 4.936,
+          "end": 5.909,
+          "hnr": 8.696,
+          "centroid": 1159.1,
+          "channel": "engineer",
+          "duration_s": 0.973
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.239,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.239,
+        "voiced_s": 2.093,
+        "f0_mean": 130.9463,
+        "f0_std": 12.8637,
+        "f0_range": 41.3491,
+        "voiced_fraction": 0.75,
+        "rms_mean": 0.2683,
+        "intensity_mean": 79.7474,
+        "intensity_std": 6.5041,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6452,
+        "shimmer": 9.4374,
+        "hnr": 9.3381,
+        "word_count": 14,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1602,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2025_Austrian_Grand_Prix_LANNOR01_4_20250629_161658",
+      "lap_number": 50,
+      "transcription": "So, Lando, now that Oscar's got free air, his pace and high speed has recovered a bit. Obviously, as we get close to Hajar, it's going to get tough again. Still doing a good job.",
+      "segments": [
+        {
+          "start": 3.203,
+          "end": 4.403,
+          "hnr": 7.689,
+          "centroid": 810.4,
+          "channel": "engineer",
+          "duration_s": 1.2
+        },
+        {
+          "start": 4.763,
+          "end": 5.283,
+          "hnr": 9.799,
+          "centroid": 459.4,
+          "channel": "engineer",
+          "duration_s": 0.52
+        },
+        {
+          "start": 5.576,
+          "end": 6.643,
+          "hnr": 8.478,
+          "centroid": 488.6,
+          "channel": "engineer",
+          "duration_s": 1.067
+        },
+        {
+          "start": 6.976,
+          "end": 8.363,
+          "hnr": 8.934,
+          "centroid": 720.067,
+          "channel": "engineer",
+          "duration_s": 1.387
+        },
+        {
+          "start": 9.656,
+          "end": 10.349,
+          "hnr": 8.884,
+          "centroid": 725.4,
+          "channel": "engineer",
+          "duration_s": 0.693
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 4.867,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 4.867,
+        "voiced_s": 4.667,
+        "f0_mean": 136.9933,
+        "f0_std": 17.8008,
+        "f0_range": 39.407,
+        "voiced_fraction": 0.7642,
+        "rms_mean": 0.3029,
+        "intensity_mean": 80.9969,
+        "intensity_std": 6.4804,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3491,
+        "shimmer": 11.6207,
+        "hnr": 8.568,
+        "word_count": 35,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3189,
+        "word_count_estimated": true,
+        "segments_spliced": 5
+      }
+    },
+    {
+      "clip_id": "2025_Austrian_Grand_Prix_LANNOR01_4_20250629_163108",
+      "lap_number": 62,
+      "transcription": "I need some pace, please help. And the main pace difference right now is high speed, hopefully, linked just to traffic.",
+      "segments": [
+        {
+          "start": 2.921,
+          "end": 3.935,
+          "hnr": 3.348,
+          "centroid": 3005.45,
+          "channel": "driver",
+          "duration_s": 1.014
+        },
+        {
+          "start": 5.348,
+          "end": 7.535,
+          "hnr": 8.097,
+          "centroid": 795.55,
+          "channel": "engineer",
+          "duration_s": 2.187
+        },
+        {
+          "start": 8.535,
+          "end": 9.948,
+          "hnr": 6.111,
+          "centroid": 892.4,
+          "channel": "engineer",
+          "duration_s": 1.413
+        }
+      ],
+      "driver_speech_s": 1.014,
+      "engineer_speech_s": 3.6,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.014,
+        "voiced_s": 0.893,
+        "f0_mean": 168.3794,
+        "f0_std": 37.5361,
+        "f0_range": 112.9148,
+        "voiced_fraction": 0.3205,
+        "rms_mean": 0.1686,
+        "intensity_mean": 74.4528,
+        "intensity_std": 6.8216,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2036,
+        "shimmer": 7.0162,
+        "hnr": 3.7998,
+        "word_count": 5,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 3.6,
+        "voiced_s": 3.413,
+        "f0_mean": 143.5476,
+        "f0_std": 17.5215,
+        "f0_range": 34.3657,
+        "voiced_fraction": 0.6596,
+        "rms_mean": 0.258,
+        "intensity_mean": 78.6461,
+        "intensity_std": 7.0562,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2171,
+        "shimmer": 10.7685,
+        "hnr": 6.9923,
+        "word_count": 16,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2174,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2025_Austrian_Grand_Prix_LANNOR01_4_20250629_163424",
+      "lap_number": 64,
+      "transcription": "Just for your awareness, we have a bit of damage on our front wing, which is making the balance change a bit. Nothing we can do, just for your awareness.",
+      "segments": [
+        {
+          "start": 3.073,
+          "end": 6.473,
+          "hnr": 7.049,
+          "centroid": 695.5,
+          "channel": "engineer",
+          "duration_s": 3.4
+        },
+        {
+          "start": 7.06,
+          "end": 7.993,
+          "hnr": 6.438,
+          "centroid": 1049.75,
+          "channel": "engineer",
+          "duration_s": 0.933
+        },
+        {
+          "start": 9.153,
+          "end": 10.367,
+          "hnr": 9.312,
+          "centroid": 654.55,
+          "channel": "engineer",
+          "duration_s": 1.214
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 5.547,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 5.547,
+        "voiced_s": 5.133,
+        "f0_mean": 145.0661,
+        "f0_std": 31.0676,
+        "f0_range": 36.8607,
+        "voiced_fraction": 0.65,
+        "rms_mean": 0.2847,
+        "intensity_mean": 78.3779,
+        "intensity_std": 9.4653,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1132,
+        "shimmer": 11.3069,
+        "hnr": 7.0898,
+        "word_count": 30,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2395,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2025_Austrian_Grand_Prix_LANNOR01_4_20250629_163754",
+      "lap_number": 68,
+      "transcription": "And Lando, you need corner discipline. Turn one, turn three. Pacing high speed is good.",
+      "segments": [
+        {
+          "start": 2.98,
+          "end": 3.647,
+          "hnr": 9.761,
+          "centroid": 530.2,
+          "channel": "engineer",
+          "duration_s": 0.667
+        },
+        {
+          "start": 4.847,
+          "end": 7.06,
+          "hnr": 7.745,
+          "centroid": 869.833,
+          "channel": "engineer",
+          "duration_s": 2.213
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.88,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.88,
+        "voiced_s": 2.52,
+        "f0_mean": 146.629,
+        "f0_std": 12.1502,
+        "f0_range": 41.03,
+        "voiced_fraction": 0.674,
+        "rms_mean": 0.2349,
+        "intensity_mean": 75.2721,
+        "intensity_std": 9.2041,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9058,
+        "shimmer": 14.9501,
+        "hnr": 8.4902,
+        "word_count": 15,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2941,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2025_Austrian_Grand_Prix_LANNOR01_4_20250629_164307",
+      "lap_number": 70,
+      "transcription": "Water, mate. Water. Great job. Yeah, water, everyone. Beautiful one, too. Car was great ish. Thanks, everyone. Amazing work. Let's keep it up. I agree, mate. Follow the process.",
+      "segments": [
+        {
+          "start": 2.895,
+          "end": 3.695,
+          "hnr": 2.617,
+          "centroid": 1058.5,
+          "channel": "engineer",
+          "duration_s": 0.8
+        },
+        {
+          "start": 6.255,
+          "end": 6.921,
+          "hnr": 9.907,
+          "centroid": 1113.7,
+          "channel": "engineer",
+          "duration_s": 0.666
+        },
+        {
+          "start": 13.148,
+          "end": 13.521,
+          "hnr": 6.93,
+          "centroid": 1337.2,
+          "channel": "engineer",
+          "duration_s": 0.373
+        },
+        {
+          "start": 13.775,
+          "end": 14.335,
+          "hnr": 7.747,
+          "centroid": 1376.0,
+          "channel": "engineer",
+          "duration_s": 0.56
+        },
+        {
+          "start": 15.975,
+          "end": 16.468,
+          "hnr": 10.033,
+          "centroid": 528.4,
+          "channel": "engineer",
+          "duration_s": 0.493
+        },
+        {
+          "start": 17.441,
+          "end": 17.828,
+          "hnr": 7.681,
+          "centroid": 474.5,
+          "channel": "engineer",
+          "duration_s": 0.387
+        },
+        {
+          "start": 17.855,
+          "end": 18.335,
+          "hnr": 2.467,
+          "centroid": 2373.6,
+          "channel": "driver",
+          "duration_s": 0.48
+        }
+      ],
+      "driver_speech_s": 0.48,
+      "engineer_speech_s": 3.279,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.279,
+        "voiced_s": 3.16,
+        "f0_mean": 142.0829,
+        "f0_std": 26.6163,
+        "f0_range": 28.1091,
+        "voiced_fraction": 0.722,
+        "rms_mean": 0.2255,
+        "intensity_mean": 77.6276,
+        "intensity_std": 6.6103,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7828,
+        "shimmer": 12.3419,
+        "hnr": 7.2988,
+        "word_count": 25,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7804,
+        "word_count_estimated": true,
+        "segments_spliced": 6
+      }
+    }
+  ]
+}

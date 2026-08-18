@@ -1,0 +1,423 @@
+{
+  "race_id": "2023_Hungarian_Grand_Prix",
+  "driver_id": "OSCPIA01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 919.7,
+    "driver": 2055.0
+  },
+  "decision_boundary_hz": 1487.4,
+  "separation_ratio": 3.307,
+  "segments_pooled": 23,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Hungarian_Grand_Prix_OSCPIA01_81_20230723_142103",
+      "lap_number": 13,
+      "transcription": "Okay, we're looking for maximum pace to target lap. Maximum pace for target lap. Copy.",
+      "segments": [
+        {
+          "start": 3.749,
+          "end": 4.136,
+          "hnr": 3.481,
+          "centroid": 625.0,
+          "channel": "engineer",
+          "duration_s": 0.387
+        },
+        {
+          "start": 7.483,
+          "end": 9.003,
+          "hnr": -0.214,
+          "centroid": 2083.1,
+          "channel": "driver",
+          "duration_s": 1.52
+        }
+      ],
+      "driver_speech_s": 1.52,
+      "engineer_speech_s": 0.387,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.52,
+        "voiced_s": 1.427,
+        "f0_mean": 153.5109,
+        "f0_std": 17.3999,
+        "f0_range": 35.6049,
+        "voiced_fraction": 0.1186,
+        "rms_mean": 0.0647,
+        "intensity_mean": 64.7307,
+        "intensity_std": 5.7833,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.9876,
+        "shimmer": 11.1798,
+        "hnr": -0.4232,
+        "word_count": 12,
+        "insufficient_speech": true,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Hungarian_Grand_Prix_OSCPIA01_81_20230723_143153",
+      "lap_number": 21,
+      "transcription": "What would you want me to do here? For the moment, look after the tyre priority target lap. We want to get to plan A target lap.",
+      "segments": [
+        {
+          "start": 0.057,
+          "end": 1.364,
+          "hnr": 6.624,
+          "centroid": 1583.3,
+          "channel": "driver",
+          "duration_s": 1.307
+        },
+        {
+          "start": 1.911,
+          "end": 2.871,
+          "hnr": 7.809,
+          "centroid": 624.3,
+          "channel": "engineer",
+          "duration_s": 0.96
+        },
+        {
+          "start": 3.591,
+          "end": 4.017,
+          "hnr": 12.841,
+          "centroid": 879.2,
+          "channel": "engineer",
+          "duration_s": 0.426
+        },
+        {
+          "start": 5.924,
+          "end": 6.404,
+          "hnr": 8.679,
+          "centroid": 879.7,
+          "channel": "engineer",
+          "duration_s": 0.48
+        }
+      ],
+      "driver_speech_s": 1.307,
+      "engineer_speech_s": 1.866,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.307,
+        "voiced_s": 1.213,
+        "f0_mean": 124.8374,
+        "f0_std": 5.5079,
+        "f0_range": 16.9068,
+        "voiced_fraction": 0.703,
+        "rms_mean": 0.0811,
+        "intensity_mean": 70.264,
+        "intensity_std": 5.1288,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5639,
+        "shimmer": 13.0842,
+        "hnr": 6.4997,
+        "word_count": 11,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 1.866,
+        "voiced_s": 1.747,
+        "f0_mean": 136.5737,
+        "f0_std": 18.9363,
+        "f0_range": 42.1133,
+        "voiced_fraction": 0.6849,
+        "rms_mean": 0.0904,
+        "intensity_mean": 69.1447,
+        "intensity_std": 6.769,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4431,
+        "shimmer": 7.9157,
+        "hnr": 9.6542,
+        "word_count": 16,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5847,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Hungarian_Grand_Prix_OSCPIA01_81_20230723_151015",
+      "lap_number": 48,
+      "transcription": "Did Perez push you off turn 2? Did you get enough room? Didn't leave me, but the space.",
+      "segments": [
+        {
+          "start": 3.561,
+          "end": 4.095,
+          "hnr": 0.28,
+          "centroid": 603.4,
+          "channel": "engineer",
+          "duration_s": 0.534
+        },
+        {
+          "start": 4.695,
+          "end": 5.108,
+          "hnr": 9.522,
+          "centroid": 832.6,
+          "channel": "engineer",
+          "duration_s": 0.413
+        },
+        {
+          "start": 6.961,
+          "end": 9.201,
+          "hnr": 1.191,
+          "centroid": 2336.8,
+          "channel": "driver",
+          "duration_s": 2.24
+        }
+      ],
+      "driver_speech_s": 2.24,
+      "engineer_speech_s": 0.947,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.24,
+        "voiced_s": 2.147,
+        "f0_mean": 121.6641,
+        "f0_std": 20.6594,
+        "f0_range": 56.9482,
+        "voiced_fraction": 0.3182,
+        "rms_mean": 0.0876,
+        "intensity_mean": 69.8992,
+        "intensity_std": 5.6551,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.741,
+        "shimmer": 14.5073,
+        "hnr": 1.1789,
+        "word_count": 13,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 0.947,
+        "voiced_s": 0.853,
+        "f0_mean": 147.3596,
+        "f0_std": 12.2192,
+        "f0_range": 37.0569,
+        "voiced_fraction": 0.2639,
+        "rms_mean": 0.0686,
+        "intensity_mean": 65.9323,
+        "intensity_std": 7.5536,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.4461,
+        "shimmer": 9.3984,
+        "hnr": 4.5246,
+        "word_count": 5,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3878,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Hungarian_Grand_Prix_OSCPIA01_81_20230723_154809",
+      "lap_number": 70,
+      "transcription": "Well done, buddy. Finished P5. We've got some stuff to review on the way we look after tyres. But still, it's second and fifth. It's a decent haul of points.",
+      "segments": [
+        {
+          "start": 5.072,
+          "end": 5.592,
+          "hnr": 14.563,
+          "centroid": 643.9,
+          "channel": "engineer",
+          "duration_s": 0.52
+        },
+        {
+          "start": 6.365,
+          "end": 6.725,
+          "hnr": 11.618,
+          "centroid": 1386.0,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 7.499,
+          "end": 8.645,
+          "hnr": 11.601,
+          "centroid": 1177.65,
+          "channel": "engineer",
+          "duration_s": 1.146
+        },
+        {
+          "start": 10.672,
+          "end": 11.072,
+          "hnr": 7.069,
+          "centroid": 409.8,
+          "channel": "engineer",
+          "duration_s": 0.4
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.426,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.426,
+        "voiced_s": 2.293,
+        "f0_mean": 106.1595,
+        "f0_std": 5.7519,
+        "f0_range": 18.8194,
+        "voiced_fraction": 0.7016,
+        "rms_mean": 0.0801,
+        "intensity_mean": 69.6438,
+        "intensity_std": 5.0066,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4664,
+        "shimmer": 7.2071,
+        "hnr": 11.5218,
+        "word_count": 30,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5957,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2023_Hungarian_Grand_Prix_OSCPIA01_81_20230723_154820",
+      "lap_number": 70,
+      "transcription": "Yeah, thanks guys. Not sure why I couldn't hang on to the tyres, but anyway, something to review. So, well done on the podium and the points. Nice to still be at the front. And yeah, go get them next week.",
+      "segments": [
+        {
+          "start": 0.992,
+          "end": 1.525,
+          "hnr": 6.49,
+          "centroid": 1439.9,
+          "channel": "engineer",
+          "duration_s": 0.533
+        },
+        {
+          "start": 3.179,
+          "end": 3.659,
+          "hnr": 7.825,
+          "centroid": 833.1,
+          "channel": "engineer",
+          "duration_s": 0.48
+        },
+        {
+          "start": 4.539,
+          "end": 5.072,
+          "hnr": null,
+          "centroid": 2771.6,
+          "channel": "driver",
+          "duration_s": 0.533
+        },
+        {
+          "start": 5.125,
+          "end": 5.872,
+          "hnr": 9.879,
+          "centroid": 1115.8,
+          "channel": "engineer",
+          "duration_s": 0.747
+        },
+        {
+          "start": 8.992,
+          "end": 9.512,
+          "hnr": 10.425,
+          "centroid": 1813.3,
+          "channel": "driver",
+          "duration_s": 0.52
+        },
+        {
+          "start": 10.205,
+          "end": 10.752,
+          "hnr": 9.852,
+          "centroid": 1014.8,
+          "channel": "engineer",
+          "duration_s": 0.547
+        },
+        {
+          "start": 14.712,
+          "end": 15.112,
+          "hnr": 8.071,
+          "centroid": 854.5,
+          "channel": "engineer",
+          "duration_s": 0.4
+        },
+        {
+          "start": 16.005,
+          "end": 17.005,
+          "hnr": 6.003,
+          "centroid": 1741.9,
+          "channel": "driver",
+          "duration_s": 1.0
+        },
+        {
+          "start": 17.059,
+          "end": 18.152,
+          "hnr": 5.649,
+          "centroid": 1138.4,
+          "channel": "engineer",
+          "duration_s": 1.093
+        }
+      ],
+      "driver_speech_s": 2.053,
+      "engineer_speech_s": 3.8,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.053,
+        "voiced_s": 1.947,
+        "f0_mean": 119.682,
+        "f0_std": 8.5,
+        "f0_range": 24.6762,
+        "voiced_fraction": 0.2919,
+        "rms_mean": 0.0334,
+        "intensity_mean": 60.7163,
+        "intensity_std": 5.3689,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.413,
+        "shimmer": 9.3942,
+        "hnr": 6.784,
+        "word_count": 14,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.8353,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": {
+        "duration_s": 3.8,
+        "voiced_s": 3.693,
+        "f0_mean": 119.6124,
+        "f0_std": 10.8844,
+        "f0_range": 32.1558,
+        "voiced_fraction": 0.6246,
+        "rms_mean": 0.0601,
+        "intensity_mean": 65.5915,
+        "intensity_std": 6.0778,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5102,
+        "shimmer": 12.3809,
+        "hnr": 8.1628,
+        "word_count": 27,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7786,
+        "word_count_estimated": true,
+        "segments_spliced": 6
+      }
+    }
+  ]
+}

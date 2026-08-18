@@ -1,0 +1,1017 @@
+{
+  "race_id": "2024_Mexico_City_Grand_Prix",
+  "driver_id": "LANNOR01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 944.4,
+    "driver": 1944.8
+  },
+  "decision_boundary_hz": 1444.6,
+  "separation_ratio": 3.469,
+  "segments_pooled": 59,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2024_Mexico_City_Grand_Prix_LANNOR01_4_20241027_142207",
+      "lap_number": null,
+      "transcription": "Is it better for me to go now and get a clear lap or to wait in the queue?",
+      "segments": [
+        {
+          "start": 1.307,
+          "end": 3.96,
+          "hnr": 11.015,
+          "centroid": 1096.567,
+          "channel": "engineer",
+          "duration_s": 2.653
+        },
+        {
+          "start": 4.32,
+          "end": 4.84,
+          "hnr": 6.333,
+          "centroid": 1122.1,
+          "channel": "engineer",
+          "duration_s": 0.52
+        },
+        {
+          "start": 5.8,
+          "end": 6.68,
+          "hnr": 7.727,
+          "centroid": 1310.0,
+          "channel": "engineer",
+          "duration_s": 0.88
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 4.053,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 4.053,
+        "voiced_s": 3.747,
+        "f0_mean": 138.296,
+        "f0_std": 19.6243,
+        "f0_range": 55.27,
+        "voiced_fraction": 0.6511,
+        "rms_mean": 0.0961,
+        "intensity_mean": 71.082,
+        "intensity_std": 6.6069,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4724,
+        "shimmer": 6.346,
+        "hnr": 9.3134,
+        "word_count": 19,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2457,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2024_Mexico_City_Grand_Prix_LANNOR01_4_20241027_142726",
+      "lap_number": null,
+      "transcription": "Yeah, a bit of nervousness. I mean, the rays just feel the starts, but nervousness into 7, 10 should be quite visible.",
+      "segments": [
+        {
+          "start": 2.032,
+          "end": 6.499,
+          "hnr": 16.626,
+          "centroid": 1846.4,
+          "channel": "driver",
+          "duration_s": 4.467
+        },
+        {
+          "start": 6.579,
+          "end": 7.059,
+          "hnr": null,
+          "centroid": 1373.6,
+          "channel": "engineer",
+          "duration_s": 0.48
+        },
+        {
+          "start": 7.379,
+          "end": 9.219,
+          "hnr": 6.339,
+          "centroid": 2025.7,
+          "channel": "driver",
+          "duration_s": 1.84
+        },
+        {
+          "start": 10.792,
+          "end": 12.245,
+          "hnr": 7.861,
+          "centroid": 1009.3,
+          "channel": "engineer",
+          "duration_s": 1.453
+        }
+      ],
+      "driver_speech_s": 6.307,
+      "engineer_speech_s": 1.933,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 6.307,
+        "voiced_s": 5.96,
+        "f0_mean": 140.6876,
+        "f0_std": 14.3638,
+        "f0_range": 31.2047,
+        "voiced_fraction": 0.491,
+        "rms_mean": 0.0821,
+        "intensity_mean": 69.2541,
+        "intensity_std": 7.3324,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.1871,
+        "shimmer": 6.3931,
+        "hnr": 15.6969,
+        "word_count": 17,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1224,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 1.933,
+        "voiced_s": 1.827,
+        "f0_mean": 114.3091,
+        "f0_std": 9.0088,
+        "f0_range": 25.3797,
+        "voiced_fraction": 0.4371,
+        "rms_mean": 0.049,
+        "intensity_mean": 64.7664,
+        "intensity_std": 6.1465,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9154,
+        "shimmer": 8.3961,
+        "hnr": 7.1918,
+        "word_count": 5,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6588,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Mexico_City_Grand_Prix_LANNOR01_4_20241027_150049",
+      "lap_number": null,
+      "transcription": "At the end of the straight, big lift into turn four, keep speed high through turn four to turn six.",
+      "segments": [
+        {
+          "start": 0.576,
+          "end": 0.936,
+          "hnr": 7.698,
+          "centroid": 922.5,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 2.216,
+          "end": 2.616,
+          "hnr": 11.694,
+          "centroid": 553.3,
+          "channel": "engineer",
+          "duration_s": 0.4
+        },
+        {
+          "start": 3.643,
+          "end": 5.123,
+          "hnr": 5.943,
+          "centroid": 638.2,
+          "channel": "engineer",
+          "duration_s": 1.48
+        },
+        {
+          "start": 5.149,
+          "end": 5.683,
+          "hnr": 4.194,
+          "centroid": 1477.3,
+          "channel": "driver",
+          "duration_s": 0.534
+        }
+      ],
+      "driver_speech_s": 0.534,
+      "engineer_speech_s": 2.24,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.24,
+        "voiced_s": 2.147,
+        "f0_mean": 93.867,
+        "f0_std": 8.1318,
+        "f0_range": 23.2623,
+        "voiced_fraction": 0.6023,
+        "rms_mean": 0.1452,
+        "intensity_mean": 74.1558,
+        "intensity_std": 5.9457,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1581,
+        "shimmer": 9.1003,
+        "hnr": 7.449,
+        "word_count": 16,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5074,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2024_Mexico_City_Grand_Prix_LANNOR01_4_20241027_151448",
+      "lap_number": 6,
+      "transcription": "Just be careful of any time warm-up over the bump into turn twelve.",
+      "segments": [
+        {
+          "start": 0.935,
+          "end": 1.388,
+          "hnr": 12.621,
+          "centroid": 422.2,
+          "channel": "engineer",
+          "duration_s": 0.453
+        },
+        {
+          "start": 1.721,
+          "end": 3.415,
+          "hnr": 9.011,
+          "centroid": 644.1,
+          "channel": "engineer",
+          "duration_s": 1.694
+        },
+        {
+          "start": 4.268,
+          "end": 4.655,
+          "hnr": 3.339,
+          "centroid": 955.1,
+          "channel": "engineer",
+          "duration_s": 0.387
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.534,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.534,
+        "voiced_s": 2.44,
+        "f0_mean": 143.0815,
+        "f0_std": 47.8714,
+        "f0_range": 162.7121,
+        "voiced_fraction": 0.7286,
+        "rms_mean": 0.1652,
+        "intensity_mean": 76.0694,
+        "intensity_std": 5.5671,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7044,
+        "shimmer": 9.9989,
+        "hnr": 9.1271,
+        "word_count": 13,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3188,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2024_Mexico_City_Grand_Prix_LANNOR01_4_20241027_152038",
+      "lap_number": 10,
+      "transcription": "Lando, Max is complaining about a lack of battery, so maybe try.",
+      "segments": [
+        {
+          "start": 1.149,
+          "end": 3.976,
+          "hnr": 5.972,
+          "centroid": 876.55,
+          "channel": "engineer",
+          "duration_s": 2.827
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.827,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.827,
+        "voiced_s": 2.72,
+        "f0_mean": 139.9958,
+        "f0_std": 30.0071,
+        "f0_range": 32.1438,
+        "voiced_fraction": 0.4888,
+        "rms_mean": 0.119,
+        "intensity_mean": 72.8673,
+        "intensity_std": 5.9809,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9392,
+        "shimmer": 9.4826,
+        "hnr": 5.7912,
+        "word_count": 12,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Mexico_City_Grand_Prix_LANNOR01_4_20241027_142134",
+      "lap_number": 11,
+      "transcription": "I was ahead the whole way through the corner. This guy is dangerous. I just have to avoid a crash. It's the same as last time, mate. Yeah, we're on it, mate. I'll end up in a wall in a minute.",
+      "segments": [
+        {
+          "start": 2.549,
+          "end": 5.509,
+          "hnr": 8.875,
+          "centroid": 1215.45,
+          "channel": "engineer",
+          "duration_s": 2.96
+        },
+        {
+          "start": 6.203,
+          "end": 15.043,
+          "hnr": 4.347,
+          "centroid": 1962.2,
+          "channel": "driver",
+          "duration_s": 8.84
+        }
+      ],
+      "driver_speech_s": 8.84,
+      "engineer_speech_s": 2.96,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 8.84,
+        "voiced_s": 8.707,
+        "f0_mean": 189.8395,
+        "f0_std": 44.8188,
+        "f0_range": 133.6356,
+        "voiced_fraction": 0.429,
+        "rms_mean": 0.1071,
+        "intensity_mean": 71.8676,
+        "intensity_std": 5.9609,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.953,
+        "shimmer": 8.0646,
+        "hnr": 4.5502,
+        "word_count": 31,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 2.96,
+        "voiced_s": 2.867,
+        "f0_mean": 165.612,
+        "f0_std": 23.3542,
+        "f0_range": 74.74,
+        "voiced_fraction": 0.6094,
+        "rms_mean": 0.0966,
+        "intensity_mean": 71.1405,
+        "intensity_std": 5.9861,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9805,
+        "shimmer": 6.659,
+        "hnr": 7.5611,
+        "word_count": 10,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Mexico_City_Grand_Prix_LANNOR01_4_20241027_142307",
+      "lap_number": 12,
+      "transcription": "You overtook off the track and pushed me off the kick. Yep.",
+      "segments": [
+        {
+          "start": 2.845,
+          "end": 5.565,
+          "hnr": 0.372,
+          "centroid": 2216.05,
+          "channel": "driver",
+          "duration_s": 2.72
+        }
+      ],
+      "driver_speech_s": 2.72,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.72,
+        "voiced_s": 2.6,
+        "f0_mean": 174.8754,
+        "f0_std": 23.028,
+        "f0_range": 71.8017,
+        "voiced_fraction": 0.3084,
+        "rms_mean": 0.1496,
+        "intensity_mean": 75.9553,
+        "intensity_std": 4.762,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.6484,
+        "shimmer": 11.2743,
+        "hnr": 0.7444,
+        "word_count": 12,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Mexico_City_Grand_Prix_LANNOR01_4_20241027_153012",
+      "lap_number": 17,
+      "transcription": "Yeah, I mean, my tires don't feel too good, honestly. I think the pace is reasonable, maybe not as good as the Ferrari's.",
+      "segments": [
+        {
+          "start": 0.94,
+          "end": 9.007,
+          "hnr": 3.36,
+          "centroid": 2208.6,
+          "channel": "driver",
+          "duration_s": 8.067
+        }
+      ],
+      "driver_speech_s": 8.067,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 8.067,
+        "voiced_s": 7.973,
+        "f0_mean": 152.2313,
+        "f0_std": 14.0767,
+        "f0_range": 40.6066,
+        "voiced_fraction": 0.3707,
+        "rms_mean": 0.0934,
+        "intensity_mean": 71.7822,
+        "intensity_std": 4.0112,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0167,
+        "shimmer": 8.5642,
+        "hnr": 3.3524,
+        "word_count": 23,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Mexico_City_Grand_Prix_LANNOR01_4_20241027_153610",
+      "lap_number": 21,
+      "transcription": "And ladder, the full safety car window is open. Please go fast. Go fast.",
+      "segments": [
+        {
+          "start": 1.415,
+          "end": 4.601,
+          "hnr": 7.63,
+          "centroid": 899.225,
+          "channel": "engineer",
+          "duration_s": 3.186
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.186,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.186,
+        "voiced_s": 2.947,
+        "f0_mean": 126.6774,
+        "f0_std": 20.6664,
+        "f0_range": 48.0424,
+        "voiced_fraction": 0.5618,
+        "rms_mean": 0.1066,
+        "intensity_mean": 71.7522,
+        "intensity_std": 6.6128,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6609,
+        "shimmer": 8.4724,
+        "hnr": 7.6056,
+        "word_count": 14,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Mexico_City_Grand_Prix_LANNOR01_4_20241027_154044",
+      "lap_number": 25,
+      "transcription": "Lando, push on over tech here. I've got DRS talking. Okay.",
+      "segments": [
+        {
+          "start": 1.587,
+          "end": 2.613,
+          "hnr": 8.545,
+          "centroid": 788.1,
+          "channel": "engineer",
+          "duration_s": 1.026
+        },
+        {
+          "start": 2.96,
+          "end": 5.013,
+          "hnr": 0.951,
+          "centroid": 2051.7,
+          "channel": "driver",
+          "duration_s": 2.053
+        }
+      ],
+      "driver_speech_s": 2.053,
+      "engineer_speech_s": 1.026,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.053,
+        "voiced_s": 1.947,
+        "f0_mean": 137.9715,
+        "f0_std": 30.7406,
+        "f0_range": 95.8757,
+        "voiced_fraction": 0.2857,
+        "rms_mean": 0.1307,
+        "intensity_mean": 75.6987,
+        "intensity_std": 2.7304,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.6827,
+        "shimmer": 7.5432,
+        "hnr": 0.9072,
+        "word_count": 7,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 1.026,
+        "voiced_s": 0.92,
+        "f0_mean": 146.3877,
+        "f0_std": 8.1416,
+        "f0_range": 28.3566,
+        "voiced_fraction": 0.5443,
+        "rms_mean": 0.1011,
+        "intensity_mean": 72.6468,
+        "intensity_std": 4.4308,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2031,
+        "shimmer": 9.4844,
+        "hnr": 7.0813,
+        "word_count": 4,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Mexico_City_Grand_Prix_LANNOR01_4_20241027_154524",
+      "lap_number": 28,
+      "transcription": "Yeah, it's not much better now for me either, sir.",
+      "segments": [
+        {
+          "start": 0.964,
+          "end": 4.217,
+          "hnr": 2.033,
+          "centroid": 2179.8,
+          "channel": "driver",
+          "duration_s": 3.253
+        }
+      ],
+      "driver_speech_s": 3.253,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 3.253,
+        "voiced_s": 3.147,
+        "f0_mean": 165.6411,
+        "f0_std": 22.4125,
+        "f0_range": 70.0436,
+        "voiced_fraction": 0.3735,
+        "rms_mean": 0.1166,
+        "intensity_mean": 73.7737,
+        "intensity_std": 4.1294,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3605,
+        "shimmer": 7.1424,
+        "hnr": 2.0889,
+        "word_count": 10,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Mexico_City_Grand_Prix_LANNOR01_4_20241027_155919",
+      "lap_number": 38,
+      "transcription": "And Lando, we're happy to reduce the amount of Lyco into turn one.",
+      "segments": [
+        {
+          "start": 1.947,
+          "end": 4.253,
+          "hnr": 6.984,
+          "centroid": 1060.7,
+          "channel": "engineer",
+          "duration_s": 2.306
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.306,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.306,
+        "voiced_s": 2.2,
+        "f0_mean": 138.5301,
+        "f0_std": 16.4535,
+        "f0_range": 52.5718,
+        "voiced_fraction": 0.6298,
+        "rms_mean": 0.134,
+        "intensity_mean": 74.6626,
+        "intensity_std": 4.7303,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4922,
+        "shimmer": 9.1139,
+        "hnr": 7.0166,
+        "word_count": 13,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Mexico_City_Grand_Prix_LANNOR01_4_20241027_160039",
+      "lap_number": 39,
+      "transcription": "What lifetimes is Charles doing? Twenty point five.",
+      "segments": [
+        {
+          "start": 1.028,
+          "end": 3.495,
+          "hnr": 2.089,
+          "centroid": 2242.6,
+          "channel": "driver",
+          "duration_s": 2.467
+        },
+        {
+          "start": 4.468,
+          "end": 4.895,
+          "hnr": 4.333,
+          "centroid": 1729.8,
+          "channel": "driver",
+          "duration_s": 0.427
+        },
+        {
+          "start": 5.215,
+          "end": 5.681,
+          "hnr": 7.518,
+          "centroid": 837.3,
+          "channel": "engineer",
+          "duration_s": 0.466
+        }
+      ],
+      "driver_speech_s": 2.894,
+      "engineer_speech_s": 0.466,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.894,
+        "voiced_s": 2.8,
+        "f0_mean": 170.6868,
+        "f0_std": 31.5552,
+        "f0_range": 96.4976,
+        "voiced_fraction": 0.3246,
+        "rms_mean": 0.1153,
+        "intensity_mean": 73.2438,
+        "intensity_std": 4.8047,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.5681,
+        "shimmer": 10.3895,
+        "hnr": 2.4205,
+        "word_count": 7,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2516,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Mexico_City_Grand_Prix_LANNOR01_4_20241027_161422",
+      "lap_number": 49,
+      "transcription": "And minor, Purple C-three position three, Purple C-three position three.",
+      "segments": [
+        {
+          "start": 0.991,
+          "end": 5.377,
+          "hnr": 8.229,
+          "centroid": 835.15,
+          "channel": "engineer",
+          "duration_s": 4.386
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 4.386,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 4.386,
+        "voiced_s": 4.253,
+        "f0_mean": 142.5489,
+        "f0_std": 40.1877,
+        "f0_range": 157.8692,
+        "voiced_fraction": 0.5274,
+        "rms_mean": 0.1504,
+        "intensity_mean": 74.8391,
+        "intensity_std": 6.3002,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0115,
+        "shimmer": 10.1361,
+        "hnr": 7.2404,
+        "word_count": 10,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Mexico_City_Grand_Prix_LANNOR01_4_20241027_161648",
+      "lap_number": 51,
+      "transcription": "Yeah, I'm just losing now. I know. We can't do anything unless you get close enough.",
+      "segments": [
+        {
+          "start": 1.032,
+          "end": 2.645,
+          "hnr": 5.759,
+          "centroid": 2116.9,
+          "channel": "driver",
+          "duration_s": 1.613
+        },
+        {
+          "start": 3.285,
+          "end": 3.965,
+          "hnr": 9.105,
+          "centroid": 871.4,
+          "channel": "engineer",
+          "duration_s": 0.68
+        },
+        {
+          "start": 3.979,
+          "end": 4.459,
+          "hnr": 5.222,
+          "centroid": 1556.2,
+          "channel": "driver",
+          "duration_s": 0.48
+        }
+      ],
+      "driver_speech_s": 2.093,
+      "engineer_speech_s": 0.68,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.093,
+        "voiced_s": 1.987,
+        "f0_mean": 149.8089,
+        "f0_std": 12.6552,
+        "f0_range": 36.9178,
+        "voiced_fraction": 0.5366,
+        "rms_mean": 0.1087,
+        "intensity_mean": 72.7322,
+        "intensity_std": 5.0474,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.737,
+        "shimmer": 8.6507,
+        "hnr": 5.3947,
+        "word_count": 12,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3893,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Mexico_City_Grand_Prix_LANNOR01_4_20241027_162158",
+      "lap_number": 55,
+      "transcription": "Lando, his pace is dropping back, so just reuse some battery in order to get the blue flags.",
+      "segments": [
+        {
+          "start": 0.921,
+          "end": 3.935,
+          "hnr": 7.425,
+          "centroid": 1062.75,
+          "channel": "engineer",
+          "duration_s": 3.014
+        },
+        {
+          "start": 4.375,
+          "end": 5.228,
+          "hnr": 5.385,
+          "centroid": 1187.3,
+          "channel": "engineer",
+          "duration_s": 0.853
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.867,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.867,
+        "voiced_s": 3.747,
+        "f0_mean": 134.2834,
+        "f0_std": 11.0895,
+        "f0_range": 39.6695,
+        "voiced_fraction": 0.5719,
+        "rms_mean": 0.1524,
+        "intensity_mean": 75.5202,
+        "intensity_std": 5.6753,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0378,
+        "shimmer": 8.1447,
+        "hnr": 7.0973,
+        "word_count": 18,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1022,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Mexico_City_Grand_Prix_LANNOR01_4_20241027_162514",
+      "lap_number": 57,
+      "transcription": "Colopito has been a bit naughty, pushing hold overtake.",
+      "segments": [
+        {
+          "start": 1.363,
+          "end": 4.003,
+          "hnr": 7.388,
+          "centroid": 820.0,
+          "channel": "engineer",
+          "duration_s": 2.64
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.64,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.64,
+        "voiced_s": 2.507,
+        "f0_mean": 137.9057,
+        "f0_std": 11.4913,
+        "f0_range": 38.9119,
+        "voiced_fraction": 0.5481,
+        "rms_mean": 0.1518,
+        "intensity_mean": 74.9016,
+        "intensity_std": 6.5383,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7087,
+        "shimmer": 8.8844,
+        "hnr": 7.7133,
+        "word_count": 9,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Mexico_City_Grand_Prix_LANNOR01_4_20241027_154838",
+      "lap_number": 71,
+      "transcription": "P2, what a mate. Yeah, couldn't have asked for a lot more. It was a good raise, just. Yeah, interesting one. Well, good points, everyone. Thank you.",
+      "segments": [
+        {
+          "start": 1.232,
+          "end": 2.965,
+          "hnr": 7.342,
+          "centroid": 735.433,
+          "channel": "engineer",
+          "duration_s": 1.733
+        },
+        {
+          "start": 3.459,
+          "end": 4.685,
+          "hnr": 8.185,
+          "centroid": 1095.3,
+          "channel": "engineer",
+          "duration_s": 1.226
+        },
+        {
+          "start": 5.832,
+          "end": 8.379,
+          "hnr": 4.625,
+          "centroid": 1597.8,
+          "channel": "driver",
+          "duration_s": 2.547
+        },
+        {
+          "start": 9.339,
+          "end": 10.019,
+          "hnr": 8.387,
+          "centroid": 694.9,
+          "channel": "engineer",
+          "duration_s": 0.68
+        },
+        {
+          "start": 10.032,
+          "end": 10.579,
+          "hnr": 6.78,
+          "centroid": 1744.6,
+          "channel": "driver",
+          "duration_s": 0.547
+        },
+        {
+          "start": 11.512,
+          "end": 12.832,
+          "hnr": 8.171,
+          "centroid": 1101.15,
+          "channel": "engineer",
+          "duration_s": 1.32
+        }
+      ],
+      "driver_speech_s": 3.094,
+      "engineer_speech_s": 4.959,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 3.094,
+        "voiced_s": 3.0,
+        "f0_mean": 141.5457,
+        "f0_std": 14.8953,
+        "f0_range": 34.4377,
+        "voiced_fraction": 0.5082,
+        "rms_mean": 0.1114,
+        "intensity_mean": 73.5067,
+        "intensity_std": 4.6714,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7688,
+        "shimmer": 7.2299,
+        "hnr": 5.0539,
+        "word_count": 10,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3482,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 4.959,
+        "voiced_s": 4.52,
+        "f0_mean": 161.5765,
+        "f0_std": 46.3629,
+        "f0_range": 142.6761,
+        "voiced_fraction": 0.5649,
+        "rms_mean": 0.1116,
+        "intensity_mean": 70.3699,
+        "intensity_std": 8.9569,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3476,
+        "shimmer": 7.2154,
+        "hnr": 7.8416,
+        "word_count": 17,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5725,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    }
+  ]
+}

@@ -1,0 +1,597 @@
+{
+  "race_id": "2024_Monaco_Grand_Prix",
+  "driver_id": "CHALEC01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 903.5,
+    "driver": 1596.9
+  },
+  "decision_boundary_hz": 1250.2,
+  "separation_ratio": 3.858,
+  "segments_pooled": 44,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2024_Monaco_Grand_Prix_CHALEC01_16_20240526_153341",
+      "lap_number": null,
+      "transcription": "Is everybody okay? Everybody is fine. Carlos had a puncture.",
+      "segments": [
+        {
+          "start": 5.167,
+          "end": 5.86,
+          "hnr": 10.701,
+          "centroid": 691.0,
+          "channel": "engineer",
+          "duration_s": 0.693
+        },
+        {
+          "start": 7.247,
+          "end": 8.247,
+          "hnr": 11.1,
+          "centroid": 1086.5,
+          "channel": "engineer",
+          "duration_s": 1.0
+        },
+        {
+          "start": 8.553,
+          "end": 9.127,
+          "hnr": 6.999,
+          "centroid": 983.6,
+          "channel": "engineer",
+          "duration_s": 0.574
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.267,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.267,
+        "voiced_s": 2.173,
+        "f0_mean": 164.8506,
+        "f0_std": 19.357,
+        "f0_range": 61.7676,
+        "voiced_fraction": 0.7978,
+        "rms_mean": 0.1308,
+        "intensity_mean": 74.1226,
+        "intensity_std": 5.4859,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1689,
+        "shimmer": 8.881,
+        "hnr": 9.9447,
+        "word_count": 10,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4275,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2024_Monaco_Grand_Prix_CHALEC01_16_20240526_163528",
+      "lap_number": 39,
+      "transcription": "If you can, we need to slow down a bit. Yeah. I mean, what's the scope of that? We are preventing McLaren to have a pit stop window because we have no rush in this happening. I didn't get it, but that makes me push it to slow speed, which I don't like.",
+      "segments": [
+        {
+          "start": 3.845,
+          "end": 5.272,
+          "hnr": 8.961,
+          "centroid": 1151.8,
+          "channel": "engineer",
+          "duration_s": 1.427
+        },
+        {
+          "start": 13.192,
+          "end": 14.085,
+          "hnr": 10.961,
+          "centroid": 733.8,
+          "channel": "engineer",
+          "duration_s": 0.893
+        },
+        {
+          "start": 14.499,
+          "end": 14.912,
+          "hnr": 8.994,
+          "centroid": 643.8,
+          "channel": "engineer",
+          "duration_s": 0.413
+        },
+        {
+          "start": 15.352,
+          "end": 17.472,
+          "hnr": 7.866,
+          "centroid": 1397.4,
+          "channel": "driver",
+          "duration_s": 2.12
+        },
+        {
+          "start": 18.285,
+          "end": 18.739,
+          "hnr": 6.662,
+          "centroid": 993.7,
+          "channel": "engineer",
+          "duration_s": 0.454
+        },
+        {
+          "start": 21.485,
+          "end": 22.165,
+          "hnr": 8.386,
+          "centroid": 1063.9,
+          "channel": "engineer",
+          "duration_s": 0.68
+        }
+      ],
+      "driver_speech_s": 2.12,
+      "engineer_speech_s": 3.867,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.12,
+        "voiced_s": 2.027,
+        "f0_mean": 131.306,
+        "f0_std": 9.9002,
+        "f0_range": 36.449,
+        "voiced_fraction": 0.4639,
+        "rms_mean": 0.0652,
+        "intensity_mean": 66.5242,
+        "intensity_std": 6.293,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6118,
+        "shimmer": 9.6338,
+        "hnr": 6.8683,
+        "word_count": 19,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 3.867,
+        "voiced_s": 3.747,
+        "f0_mean": 154.247,
+        "f0_std": 17.203,
+        "f0_range": 54.6609,
+        "voiced_fraction": 0.732,
+        "rms_mean": 0.0826,
+        "intensity_mean": 69.802,
+        "intensity_std": 5.5382,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6623,
+        "shimmer": 9.4844,
+        "hnr": 8.8555,
+        "word_count": 34,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7889,
+        "word_count_estimated": true,
+        "segments_spliced": 5
+      }
+    },
+    {
+      "clip_id": "2024_Monaco_Grand_Prix_CHALEC01_16_20240526_164652",
+      "lap_number": 48,
+      "transcription": "Just for your info, I think you have a round. I mean, do you want to know the margin? No, Charles, we're not interested, we know. You said all right? No, we are not interested. That's rude. Sorry.",
+      "segments": [
+        {
+          "start": 3.627,
+          "end": 3.987,
+          "hnr": 10.045,
+          "centroid": 1052.6,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 5.44,
+          "end": 6.16,
+          "hnr": 9.4,
+          "centroid": 795.2,
+          "channel": "engineer",
+          "duration_s": 0.72
+        },
+        {
+          "start": 11.093,
+          "end": 12.333,
+          "hnr": 8.085,
+          "centroid": 1574.75,
+          "channel": "driver",
+          "duration_s": 1.24
+        },
+        {
+          "start": 12.36,
+          "end": 12.733,
+          "hnr": 10.938,
+          "centroid": 860.7,
+          "channel": "engineer",
+          "duration_s": 0.373
+        },
+        {
+          "start": 14.013,
+          "end": 14.48,
+          "hnr": 5.986,
+          "centroid": 1807.0,
+          "channel": "driver",
+          "duration_s": 0.467
+        },
+        {
+          "start": 14.733,
+          "end": 15.213,
+          "hnr": 9.256,
+          "centroid": 734.2,
+          "channel": "engineer",
+          "duration_s": 0.48
+        },
+        {
+          "start": 16.547,
+          "end": 16.907,
+          "hnr": 10.872,
+          "centroid": 923.5,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 17.547,
+          "end": 17.987,
+          "hnr": 6.362,
+          "centroid": 1609.1,
+          "channel": "driver",
+          "duration_s": 0.44
+        },
+        {
+          "start": 19.56,
+          "end": 20.173,
+          "hnr": 8.598,
+          "centroid": 1342.1,
+          "channel": "driver",
+          "duration_s": 0.613
+        },
+        {
+          "start": 21.627,
+          "end": 22.293,
+          "hnr": 9.153,
+          "centroid": 1581.3,
+          "channel": "driver",
+          "duration_s": 0.666
+        }
+      ],
+      "driver_speech_s": 3.426,
+      "engineer_speech_s": 2.293,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 3.426,
+        "voiced_s": 3.2,
+        "f0_mean": 146.936,
+        "f0_std": 17.9754,
+        "f0_range": 44.3266,
+        "voiced_fraction": 0.5498,
+        "rms_mean": 0.0804,
+        "intensity_mean": 68.1385,
+        "intensity_std": 6.7555,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.528,
+        "shimmer": 9.8917,
+        "hnr": 7.8243,
+        "word_count": 23,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6941,
+        "word_count_estimated": true,
+        "segments_spliced": 5
+      },
+      "engineer_prosody": {
+        "duration_s": 2.293,
+        "voiced_s": 2.187,
+        "f0_mean": 154.8332,
+        "f0_std": 15.32,
+        "f0_range": 50.7353,
+        "voiced_fraction": 0.9333,
+        "rms_mean": 0.0852,
+        "intensity_mean": 71.3755,
+        "intensity_std": 3.8081,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8951,
+        "shimmer": 8.6268,
+        "hnr": 9.8609,
+        "word_count": 15,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.8273,
+        "word_count_estimated": true,
+        "segments_spliced": 5
+      }
+    },
+    {
+      "clip_id": "2024_Monaco_Grand_Prix_CHALEC01_16_20240526_172039",
+      "lap_number": 74,
+      "transcription": "I'll just bring your toe. Thank you.",
+      "segments": [
+        {
+          "start": 3.885,
+          "end": 4.285,
+          "hnr": 10.957,
+          "centroid": 621.7,
+          "channel": "engineer",
+          "duration_s": 0.4
+        },
+        {
+          "start": 5.725,
+          "end": 6.739,
+          "hnr": 7.101,
+          "centroid": 1864.3,
+          "channel": "driver",
+          "duration_s": 1.014
+        }
+      ],
+      "driver_speech_s": 1.014,
+      "engineer_speech_s": 0.4,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.014,
+        "voiced_s": 0.92,
+        "f0_mean": 166.6785,
+        "f0_std": 7.3018,
+        "f0_range": 19.6871,
+        "voiced_fraction": 0.2436,
+        "rms_mean": 0.0788,
+        "intensity_mean": 66.0116,
+        "intensity_std": 7.3926,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.2675,
+        "shimmer": 8.096,
+        "hnr": 7.6591,
+        "word_count": 5,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Monaco_Grand_Prix_CHALEC01_16_20240526_172728",
+      "lap_number": 78,
+      "transcription": "We won it finally.",
+      "segments": [
+        {
+          "start": 3.379,
+          "end": 7.699,
+          "hnr": 6.494,
+          "centroid": 1596.1,
+          "channel": "driver",
+          "duration_s": 4.32
+        },
+        {
+          "start": 8.592,
+          "end": 9.059,
+          "hnr": 6.992,
+          "centroid": 923.7,
+          "channel": "engineer",
+          "duration_s": 0.467
+        },
+        {
+          "start": 11.419,
+          "end": 11.912,
+          "hnr": 10.2,
+          "centroid": 747.8,
+          "channel": "engineer",
+          "duration_s": 0.493
+        },
+        {
+          "start": 13.725,
+          "end": 14.205,
+          "hnr": 4.06,
+          "centroid": 783.7,
+          "channel": "engineer",
+          "duration_s": 0.48
+        }
+      ],
+      "driver_speech_s": 4.32,
+      "engineer_speech_s": 1.44,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 4.32,
+        "voiced_s": 4.173,
+        "f0_mean": 249.186,
+        "f0_std": 60.4295,
+        "f0_range": 206.9544,
+        "voiced_fraction": 0.4152,
+        "rms_mean": 0.1462,
+        "intensity_mean": 74.0217,
+        "intensity_std": 6.4664,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.3727,
+        "shimmer": 8.1266,
+        "hnr": 5.0237,
+        "word_count": 3,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 1.44,
+        "voiced_s": 1.32,
+        "f0_mean": 275.1893,
+        "f0_std": 74.7348,
+        "f0_range": 188.2683,
+        "voiced_fraction": 0.6875,
+        "rms_mean": 0.1765,
+        "intensity_mean": 76.4626,
+        "intensity_std": 5.7998,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.338,
+        "shimmer": 14.0155,
+        "hnr": 6.9136,
+        "word_count": 1,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7435,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2024_Monaco_Grand_Prix_CHALEC01_16_20240526_172844",
+      "lap_number": 78,
+      "transcription": "I need to cool down myself as well. Yeah, don't worry. We'll think about that later with some champagne. Tonight is going to be a big night. I think no one's going back home. I didn't understand that. We all stay here. You better stay. I hope Jimmy's is ready.",
+      "segments": [
+        {
+          "start": 4.939,
+          "end": 5.365,
+          "hnr": 9.763,
+          "centroid": 1515.1,
+          "channel": "driver",
+          "duration_s": 0.426
+        },
+        {
+          "start": 6.512,
+          "end": 8.179,
+          "hnr": 12.602,
+          "centroid": 818.4,
+          "channel": "engineer",
+          "duration_s": 1.667
+        },
+        {
+          "start": 8.459,
+          "end": 9.299,
+          "hnr": 6.42,
+          "centroid": 835.85,
+          "channel": "engineer",
+          "duration_s": 0.84
+        },
+        {
+          "start": 9.819,
+          "end": 10.419,
+          "hnr": 4.905,
+          "centroid": 1472.7,
+          "channel": "driver",
+          "duration_s": 0.6
+        },
+        {
+          "start": 11.152,
+          "end": 11.979,
+          "hnr": 10.362,
+          "centroid": 1213.1,
+          "channel": "engineer",
+          "duration_s": 0.827
+        },
+        {
+          "start": 14.672,
+          "end": 16.525,
+          "hnr": 9.965,
+          "centroid": 963.6,
+          "channel": "engineer",
+          "duration_s": 1.853
+        },
+        {
+          "start": 17.259,
+          "end": 17.765,
+          "hnr": 7.082,
+          "centroid": 1828.9,
+          "channel": "driver",
+          "duration_s": 0.506
+        },
+        {
+          "start": 19.365,
+          "end": 20.285,
+          "hnr": 10.681,
+          "centroid": 1070.1,
+          "channel": "engineer",
+          "duration_s": 0.92
+        },
+        {
+          "start": 20.939,
+          "end": 21.499,
+          "hnr": 9.258,
+          "centroid": 889.8,
+          "channel": "engineer",
+          "duration_s": 0.56
+        },
+        {
+          "start": 22.099,
+          "end": 22.659,
+          "hnr": 9.038,
+          "centroid": 888.3,
+          "channel": "engineer",
+          "duration_s": 0.56
+        },
+        {
+          "start": 23.899,
+          "end": 24.259,
+          "hnr": 11.429,
+          "centroid": 755.7,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 24.579,
+          "end": 25.219,
+          "hnr": 7.219,
+          "centroid": 943.0,
+          "channel": "engineer",
+          "duration_s": 0.64
+        }
+      ],
+      "driver_speech_s": 1.532,
+      "engineer_speech_s": 8.227,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.532,
+        "voiced_s": 1.427,
+        "f0_mean": 154.1227,
+        "f0_std": 20.5473,
+        "f0_range": 67.9757,
+        "voiced_fraction": 0.6471,
+        "rms_mean": 0.0657,
+        "intensity_mean": 67.5073,
+        "intensity_std": 5.8446,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9686,
+        "shimmer": 10.391,
+        "hnr": 6.5151,
+        "word_count": 8,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.8806,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": {
+        "duration_s": 8.227,
+        "voiced_s": 7.893,
+        "f0_mean": 150.8064,
+        "f0_std": 15.3797,
+        "f0_range": 48.6112,
+        "voiced_fraction": 0.6779,
+        "rms_mean": 0.0701,
+        "intensity_mean": 67.1565,
+        "intensity_std": 7.3854,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6136,
+        "shimmer": 8.3408,
+        "hnr": 9.3298,
+        "word_count": 42,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5602,
+        "word_count_estimated": true,
+        "segments_spliced": 9
+      }
+    }
+  ]
+}

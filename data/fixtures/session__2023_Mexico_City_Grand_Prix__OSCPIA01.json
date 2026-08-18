@@ -3154,8 +3154,8 @@
       "lap_number": null,
       "label": "CALM",
       "arousal": 0.4653,
-      "valence": 0.0407,
-      "confidence": 0.541,
+      "valence": 0.2531,
+      "confidence": 0.514,
       "arousal_ci": {
         "low": -0.0186,
         "high": 1.1192,
@@ -3169,8 +3169,8 @@
       "lap_number": null,
       "label": "UNCERTAIN",
       "arousal": -0.6349,
-      "valence": 0.0585,
-      "confidence": 0.0,
+      "valence": 0.2022,
+      "confidence": 0.002,
       "arousal_ci": {
         "low": -2.7453,
         "high": -1.0816,
@@ -3182,10 +3182,10 @@
       "clip_id": "2023_Mexico_City_Grand_Prix_OSCPIA01_81_20231029_203431",
       "message_timestamp_utc": "2023-10-29T20:34:39.819000+00:00",
       "lap_number": 23,
-      "label": "CALM",
+      "label": "UNCERTAIN",
       "arousal": 0.3724,
-      "valence": 0.2103,
-      "confidence": 0.45,
+      "valence": 0.4082,
+      "confidence": 0.336,
       "arousal_ci": {
         "low": -0.2004,
         "high": 1.0712,
@@ -3202,8 +3202,8 @@
       "lap_number": 50,
       "label": "CALM",
       "arousal": -0.0141,
-      "valence": -0.2437,
-      "confidence": 0.49,
+      "valence": -0.1001,
+      "confidence": 0.364,
       "arousal_ci": {
         "low": -0.4751,
         "high": 0.7326,
@@ -3220,8 +3220,8 @@
       "lap_number": 71,
       "label": "UNCERTAIN",
       "arousal": -1.9361,
-      "valence": -0.1463,
-      "confidence": 0.286,
+      "valence": 0.1362,
+      "confidence": 0.059,
       "arousal_ci": {
         "low": -3.2487,
         "high": -0.4718,
@@ -4016,7 +4016,7 @@
   "correlation": {
     "lead_lag": [],
     "method": "Pearson r on within-stint tyre-age-adjusted lap residuals (64 comparable laps; out-laps, pit laps and non-green laps excluded), paired at lap offsets -3..3. Two-sided permutation test, 10,000 shuffles, seed 20240721. Offsets with fewer than 3 pairs are omitted rather than reported.",
-    "caveat": "No offset had at least 3 paired laps, so no correlation is reported. 2 laps carry a usable voice reading. This is a statement about how little radio there is, not evidence that voice and pace are unrelated."
+    "caveat": "No offset had at least 3 paired laps, so no correlation is reported. 1 laps carry a usable voice reading. This is a statement about how little radio there is, not evidence that voice and pace are unrelated."
   },
   "cross_check": null,
   "alerts": [],
@@ -4038,7 +4038,7 @@
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-14T13:23:15+00:00",
+    "computed_at": "2026-08-18T11:17:05+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 5.613,

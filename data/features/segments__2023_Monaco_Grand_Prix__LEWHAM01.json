@@ -1,0 +1,463 @@
+{
+  "race_id": "2023_Monaco_Grand_Prix",
+  "driver_id": "LEWHAM01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 1188.3,
+    "driver": 2064.6
+  },
+  "decision_boundary_hz": 1626.4,
+  "separation_ratio": 3.065,
+  "segments_pooled": 20,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_LEWHAM01_44_20230528_131856",
+      "lap_number": null,
+      "transcription": "I spot air coming out of that gun.",
+      "segments": [
+        {
+          "start": 2.067,
+          "end": 3.08,
+          "hnr": 4.473,
+          "centroid": 1191.2,
+          "channel": "engineer",
+          "duration_s": 1.013
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.013,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.013,
+        "voiced_s": 0.88,
+        "f0_mean": 101.1096,
+        "f0_std": 9.4103,
+        "f0_range": 36.5173,
+        "voiced_fraction": 0.5385,
+        "rms_mean": 0.1044,
+        "intensity_mean": 69.9333,
+        "intensity_std": 6.7305,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.9315,
+        "shimmer": 13.658,
+        "hnr": 4.4139,
+        "word_count": 8,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_LEWHAM01_44_20230528_143657",
+      "lap_number": 27,
+      "transcription": "Reading is there.",
+      "segments": [
+        {
+          "start": 1.188,
+          "end": 2.335,
+          "hnr": 1.55,
+          "centroid": 1743.9,
+          "channel": "driver",
+          "duration_s": 1.147
+        }
+      ],
+      "driver_speech_s": 1.147,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.147,
+        "voiced_s": 1.053,
+        "f0_mean": 131.8087,
+        "f0_std": 28.8616,
+        "f0_range": 69.058,
+        "voiced_fraction": 0.4205,
+        "rms_mean": 0.1721,
+        "intensity_mean": 74.9467,
+        "intensity_std": 7.4507,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.2442,
+        "shimmer": 10.9123,
+        "hnr": 1.6358,
+        "word_count": 3,
+        "insufficient_speech": true,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_LEWHAM01_44_20230528_144240",
+      "lap_number": 31,
+      "transcription": "Rear. I mean both are going but particularly rear.",
+      "segments": [
+        {
+          "start": 1.791,
+          "end": 2.684,
+          "hnr": 4.847,
+          "centroid": 2850.4,
+          "channel": "driver",
+          "duration_s": 0.893
+        },
+        {
+          "start": 5.297,
+          "end": 5.857,
+          "hnr": 5.944,
+          "centroid": 955.2,
+          "channel": "engineer",
+          "duration_s": 0.56
+        },
+        {
+          "start": 6.044,
+          "end": 6.577,
+          "hnr": 2.643,
+          "centroid": 1796.4,
+          "channel": "driver",
+          "duration_s": 0.533
+        }
+      ],
+      "driver_speech_s": 1.426,
+      "engineer_speech_s": 0.56,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.426,
+        "voiced_s": 1.32,
+        "f0_mean": 161.6676,
+        "f0_std": 10.2762,
+        "f0_range": 33.7405,
+        "voiced_fraction": 0.3333,
+        "rms_mean": 0.1927,
+        "intensity_mean": 75.7323,
+        "intensity_std": 6.3828,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.5704,
+        "shimmer": 9.0555,
+        "hnr": 3.9933,
+        "word_count": 6,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.702,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_LEWHAM01_44_20230528_145614",
+      "lap_number": 41,
+      "transcription": "Is anyone else still out on the hard?",
+      "segments": [
+        {
+          "start": 1.696,
+          "end": 2.563,
+          "hnr": 4.686,
+          "centroid": 2146.2,
+          "channel": "driver",
+          "duration_s": 0.867
+        },
+        {
+          "start": 3.016,
+          "end": 3.523,
+          "hnr": 5.738,
+          "centroid": 2165.9,
+          "channel": "driver",
+          "duration_s": 0.507
+        },
+        {
+          "start": 3.536,
+          "end": 3.949,
+          "hnr": 3.951,
+          "centroid": 902.2,
+          "channel": "engineer",
+          "duration_s": 0.413
+        }
+      ],
+      "driver_speech_s": 1.374,
+      "engineer_speech_s": 0.413,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.374,
+        "voiced_s": 1.28,
+        "f0_mean": 146.3457,
+        "f0_std": 9.6697,
+        "f0_range": 32.2262,
+        "voiced_fraction": 0.5094,
+        "rms_mean": 0.1645,
+        "intensity_mean": 76.339,
+        "intensity_std": 4.8462,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5006,
+        "shimmer": 9.6479,
+        "hnr": 5.0947,
+        "word_count": 6,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2479,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_LEWHAM01_44_20230528_145632",
+      "lap_number": 42,
+      "transcription": "Copy those who started on it are still out.",
+      "segments": [
+        {
+          "start": 2.468,
+          "end": 2.855,
+          "hnr": 7.941,
+          "centroid": 664.1,
+          "channel": "engineer",
+          "duration_s": 0.387
+        },
+        {
+          "start": 2.935,
+          "end": 3.308,
+          "hnr": 9.563,
+          "centroid": 1932.1,
+          "channel": "driver",
+          "duration_s": 0.373
+        }
+      ],
+      "driver_speech_s": 0.373,
+      "engineer_speech_s": 0.387,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_LEWHAM01_44_20230528_145751",
+      "lap_number": 43,
+      "transcription": "Money to pick up the pace.",
+      "segments": [
+        {
+          "start": 1.228,
+          "end": 2.308,
+          "hnr": 2.3,
+          "centroid": 1838.1,
+          "channel": "driver",
+          "duration_s": 1.08
+        }
+      ],
+      "driver_speech_s": 1.08,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.08,
+        "voiced_s": 0.987,
+        "f0_mean": 173.749,
+        "f0_std": 18.5293,
+        "f0_range": 58.48,
+        "voiced_fraction": 0.3133,
+        "rms_mean": 0.1835,
+        "intensity_mean": 76.925,
+        "intensity_std": 5.1234,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2526,
+        "shimmer": 9.8133,
+        "hnr": 2.0548,
+        "word_count": 6,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_LEWHAM01_44_20230528_145754",
+      "lap_number": 43,
+      "transcription": "This place looks okay. It's coming towards us, so don't worry about it.",
+      "segments": [
+        {
+          "start": 1.645,
+          "end": 3.672,
+          "hnr": 5.314,
+          "centroid": 1333.567,
+          "channel": "engineer",
+          "duration_s": 2.027
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.027,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.027,
+        "voiced_s": 1.88,
+        "f0_mean": 129.3556,
+        "f0_std": 29.8334,
+        "f0_range": 75.7496,
+        "voiced_fraction": 0.5031,
+        "rms_mean": 0.0637,
+        "intensity_mean": 66.2276,
+        "intensity_std": 5.89,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2004,
+        "shimmer": 14.9005,
+        "hnr": 5.8526,
+        "word_count": 13,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_LEWHAM01_44_20230528_150442",
+      "lap_number": 48,
+      "transcription": "Just seeing a couple of peaks, but not too bad.",
+      "segments": [],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_LEWHAM01_44_20230528_152525",
+      "lap_number": 61,
+      "transcription": "It's getting to a point, it's pretty dangerous out here. Okay, copy. Range should start to reduce turns 3 to 9.",
+      "segments": [
+        {
+          "start": 3.148,
+          "end": 3.935,
+          "hnr": 3.311,
+          "centroid": 2165.7,
+          "channel": "driver",
+          "duration_s": 0.787
+        },
+        {
+          "start": 4.535,
+          "end": 5.361,
+          "hnr": 5.09,
+          "centroid": 1490.4,
+          "channel": "engineer",
+          "duration_s": 0.826
+        },
+        {
+          "start": 5.881,
+          "end": 6.655,
+          "hnr": 4.023,
+          "centroid": 1363.5,
+          "channel": "engineer",
+          "duration_s": 0.774
+        }
+      ],
+      "driver_speech_s": 0.787,
+      "engineer_speech_s": 1.6,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.6,
+        "voiced_s": 1.507,
+        "f0_mean": 141.7155,
+        "f0_std": 18.0824,
+        "f0_range": 59.7135,
+        "voiced_fraction": 0.448,
+        "rms_mean": 0.101,
+        "intensity_mean": 70.8896,
+        "intensity_std": 6.112,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.6402,
+        "shimmer": 11.2506,
+        "hnr": 3.941,
+        "word_count": 14,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2453,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_LEWHAM01_44_20230528_154342",
+      "lap_number": 73,
+      "transcription": "I'm struggling for grip as it is, mate.",
+      "segments": [
+        {
+          "start": 1.471,
+          "end": 2.457,
+          "hnr": 4.307,
+          "centroid": 1943.0,
+          "channel": "driver",
+          "duration_s": 0.986
+        },
+        {
+          "start": 3.391,
+          "end": 5.177,
+          "hnr": -1.279,
+          "centroid": 1312.4,
+          "channel": "engineer",
+          "duration_s": 1.786
+        }
+      ],
+      "driver_speech_s": 0.986,
+      "engineer_speech_s": 1.786,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 0.986,
+        "voiced_s": 0.88,
+        "f0_mean": 149.1806,
+        "f0_std": 5.9049,
+        "f0_range": 20.3737,
+        "voiced_fraction": 0.56,
+        "rms_mean": 0.1902,
+        "intensity_mean": 77.1837,
+        "intensity_std": 5.3409,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0787,
+        "shimmer": 13.2644,
+        "hnr": 4.307,
+        "word_count": 3,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 1.786,
+        "voiced_s": 1.68,
+        "f0_mean": 92.6329,
+        "f0_std": 4.3375,
+        "f0_range": 11.1703,
+        "voiced_fraction": 0.2662,
+        "rms_mean": 0.049,
+        "intensity_mean": 66.674,
+        "intensity_std": 3.2389,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 0.7542,
+        "shimmer": 16.8104,
+        "hnr": 0.1067,
+        "word_count": 5,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    }
+  ]
+}

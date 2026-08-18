@@ -1,0 +1,635 @@
+{
+  "meta": {
+    "race_id": "2023_Australian_Grand_Prix",
+    "driver_id": "CARSAI01",
+    "driver_number": 55,
+    "session_key": 7787,
+    "meeting_key": 1143,
+    "gmt_offset": "10:00:00",
+    "location": "Melbourne",
+    "meeting_name": "Australian Grand Prix",
+    "driver_full_name": "Carlos SAINZ",
+    "driver_acronym": "SAI",
+    "team_name": "Ferrari",
+    "headshot_url": "https://www.formula1.com/content/dam/fom-website/drivers/C/CARSAI01_Carlos_Sainz/carsai01.png.transform/1col/image.png",
+    "source": "OpenF1 api.openf1.org/v1 (unofficial, not F1-affiliated)",
+    "track_outline": [
+      [
+        -2949,
+        333
+      ],
+      [
+        -2878,
+        266
+      ],
+      [
+        -2688,
+        85
+      ],
+      [
+        -2490,
+        -102
+      ],
+      [
+        -2340,
+        -245
+      ],
+      [
+        -2194,
+        -383
+      ],
+      [
+        -2024,
+        -545
+      ],
+      [
+        -1830,
+        -729
+      ],
+      [
+        -1733,
+        -821
+      ],
+      [
+        -1588,
+        -959
+      ],
+      [
+        -1420,
+        -1119
+      ],
+      [
+        -1152,
+        -1375
+      ],
+      [
+        -1092,
+        -1431
+      ],
+      [
+        -913,
+        -1601
+      ],
+      [
+        -862,
+        -1454
+      ],
+      [
+        -861,
+        -1454
+      ],
+      [
+        -738,
+        -1768
+      ],
+      [
+        -605,
+        -1894
+      ],
+      [
+        -420,
+        -2069
+      ],
+      [
+        -336,
+        -2151
+      ],
+      [
+        -172,
+        -2119
+      ],
+      [
+        -171,
+        -2120
+      ],
+      [
+        -119,
+        -2363
+      ],
+      [
+        -26,
+        -2455
+      ],
+      [
+        153,
+        -2631
+      ],
+      [
+        287,
+        -2762
+      ],
+      [
+        493,
+        -2963
+      ],
+      [
+        653,
+        -3120
+      ],
+      [
+        780,
+        -3245
+      ],
+      [
+        994,
+        -3454
+      ],
+      [
+        1206,
+        -3662
+      ],
+      [
+        1328,
+        -3781
+      ],
+      [
+        1465,
+        -3914
+      ],
+      [
+        1589,
+        -4034
+      ],
+      [
+        1686,
+        -4124
+      ],
+      [
+        1887,
+        -4288
+      ],
+      [
+        2009,
+        -4359
+      ],
+      [
+        2095,
+        -4395
+      ],
+      [
+        2212,
+        -4432
+      ],
+      [
+        2384,
+        -4461
+      ],
+      [
+        2530,
+        -4454
+      ],
+      [
+        2674,
+        -4411
+      ],
+      [
+        2843,
+        -4321
+      ],
+      [
+        2939,
+        -4244
+      ],
+      [
+        3026,
+        -4151
+      ],
+      [
+        3111,
+        -4020
+      ],
+      [
+        3151,
+        -3950
+      ],
+      [
+        3164,
+        -3929
+      ],
+      [
+        3227,
+        -3832
+      ]
+    ]
+  },
+  "clips": [
+    {
+      "clip_id": "2023_Australian_Grand_Prix_CARSAI01_55_20230402_055737",
+      "driver_id": "CARSAI01",
+      "driver_number": 55,
+      "message_timestamp_utc": "2023-04-02T04:58:01+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "Coco and Gasly are on soft for the next medium set of them.",
+      "transcription_chars": 59,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2023_Australian_Grand_Prix_CARSAI01_55_20230402_062809",
+      "driver_id": "CARSAI01",
+      "driver_number": 55,
+      "message_timestamp_utc": "2023-04-02T05:28:21.479000+00:00",
+      "lap_number": 8,
+      "lap_assignment_confidence": "high",
+      "transcription": "Red flag, red flag. No, no, wait, no, no.",
+      "transcription_chars": 41,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -171,
+        "y": -2120
+      },
+      "context": {
+        "lap_number": 8,
+        "date_start": "2023-04-02T05:15:22.394000+00:00",
+        "lap_duration": 1099.71,
+        "sector_durations": [
+          47.972,
+          43.451,
+          null
+        ],
+        "i1_speed": 123,
+        "i2_speed": 175,
+        "st_speed": 225,
+        "is_pit_out_lap": true,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 1,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 4,
+        "track_temp": 33.7,
+        "air_temp": 17.8,
+        "rainfall": false,
+        "humidity": 52.0,
+        "position": 8,
+        "gap_ahead": 0.292,
+        "gap_to_leader": 18.343,
+        "under_pressure": true,
+        "samples": 4082,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 26.4026,
+        "throttle_variance": 20.8454,
+        "brake_applications": 31,
+        "throttle_reversals": 96,
+        "throttle_mean": 6.623,
+        "speed_max": 235,
+        "speed_mean": 17.1627,
+        "lap_delta": null,
+        "excluded_reason": "out_lap"
+      }
+    },
+    {
+      "clip_id": "2023_Australian_Grand_Prix_CARSAI01_55_20230402_062922",
+      "driver_id": "CARSAI01",
+      "driver_number": 55,
+      "message_timestamp_utc": "2023-04-02T05:30:03.134274+00:00",
+      "lap_number": 8,
+      "lap_assignment_confidence": "high",
+      "transcription": "You think I can push to the end on the heart? Obviously, there will be a lot of fighting, so. Yeah, we'll monitor and we'll let you know. Maybe try and be aggressive at the start, but then two or three laps of slow intro.",
+      "transcription_chars": 221,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -172,
+        "y": -2119
+      },
+      "context": {
+        "lap_number": 8,
+        "date_start": "2023-04-02T05:15:22.394000+00:00",
+        "lap_duration": 1099.71,
+        "sector_durations": [
+          47.972,
+          43.451,
+          null
+        ],
+        "i1_speed": 123,
+        "i2_speed": 175,
+        "st_speed": 225,
+        "is_pit_out_lap": true,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 1,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 4,
+        "track_temp": 33.7,
+        "air_temp": 17.8,
+        "rainfall": false,
+        "humidity": 52.0,
+        "position": 8,
+        "gap_ahead": 0.292,
+        "gap_to_leader": 18.343,
+        "under_pressure": true,
+        "samples": 4082,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 26.4026,
+        "throttle_variance": 20.8454,
+        "brake_applications": 31,
+        "throttle_reversals": 96,
+        "throttle_mean": 6.623,
+        "speed_max": 235,
+        "speed_mean": 17.1627,
+        "lap_delta": null,
+        "excluded_reason": "out_lap"
+      }
+    },
+    {
+      "clip_id": "2023_Australian_Grand_Prix_CARSAI01_55_20230402_071416",
+      "driver_id": "CARSAI01",
+      "driver_number": 55,
+      "message_timestamp_utc": "2023-04-02T06:14:43.822000+00:00",
+      "lap_number": 36,
+      "lap_assignment_confidence": "high",
+      "transcription": "Yeah, I mean, let's talk to Fernando.",
+      "transcription_chars": 37,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 493,
+        "y": -2963
+      },
+      "context": {
+        "lap_number": 36,
+        "date_start": "2023-04-02T06:13:25.323000+00:00",
+        "lap_duration": 81.695,
+        "sector_durations": [
+          28.371,
+          18.238,
+          35.086
+        ],
+        "i1_speed": null,
+        "i2_speed": 298,
+        "st_speed": null,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 3,
+        "tyre_age": 29,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 30.6,
+        "air_temp": 17.9,
+        "rainfall": false,
+        "humidity": 55.0,
+        "position": 4,
+        "gap_ahead": 1.278,
+        "gap_to_leader": 11.695,
+        "under_pressure": false,
+        "samples": 311,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 37.0264,
+        "throttle_variance": 35.891,
+        "brake_applications": 10,
+        "throttle_reversals": 27,
+        "throttle_mean": 77.9871,
+        "speed_max": 305,
+        "speed_mean": 232.3505,
+        "lap_delta": 0.003,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Australian_Grand_Prix_CARSAI01_55_20230402_071424",
+      "driver_id": "CARSAI01",
+      "driver_number": 55,
+      "message_timestamp_utc": "2023-04-02T06:14:44.085489+00:00",
+      "lap_number": 36,
+      "lap_assignment_confidence": "high",
+      "transcription": "Yeah, I mean the time field is quite used. This thing has space, but it feels used. Copy that.",
+      "transcription_chars": 94,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 287,
+        "y": -2762
+      },
+      "context": {
+        "lap_number": 36,
+        "date_start": "2023-04-02T06:13:25.323000+00:00",
+        "lap_duration": 81.695,
+        "sector_durations": [
+          28.371,
+          18.238,
+          35.086
+        ],
+        "i1_speed": null,
+        "i2_speed": 298,
+        "st_speed": null,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 3,
+        "tyre_age": 29,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 30.6,
+        "air_temp": 17.9,
+        "rainfall": false,
+        "humidity": 55.0,
+        "position": 4,
+        "gap_ahead": 1.278,
+        "gap_to_leader": 11.695,
+        "under_pressure": false,
+        "samples": 311,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 37.0264,
+        "throttle_variance": 35.891,
+        "brake_applications": 10,
+        "throttle_reversals": 27,
+        "throttle_mean": 77.9871,
+        "speed_max": 305,
+        "speed_mean": 232.3505,
+        "lap_delta": 0.003,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Australian_Grand_Prix_CARSAI01_55_20230402_080717",
+      "driver_id": "CARSAI01",
+      "driver_number": 55,
+      "message_timestamp_utc": "2023-04-02T07:07:38.208000+00:00",
+      "lap_number": 57,
+      "lap_assignment_confidence": "high",
+      "transcription": "We changed tires, 100%. These ones were too cold.",
+      "transcription_chars": 49,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -862,
+        "y": -1454
+      },
+      "context": {
+        "lap_number": 57,
+        "date_start": "2023-04-02T07:00:02.447000+00:00",
+        "lap_duration": 1989.664,
+        "sector_durations": [
+          44.202,
+          30.937,
+          null
+        ],
+        "i1_speed": 142,
+        "i2_speed": 173,
+        "st_speed": 253,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "SOFT",
+        "stint_number": 4,
+        "tyre_age": 6,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 6,
+        "track_temp": 27.2,
+        "air_temp": 17.2,
+        "rainfall": false,
+        "humidity": 58.0,
+        "position": 5,
+        "gap_ahead": 0.478,
+        "gap_to_leader": 39.191,
+        "under_pressure": true,
+        "samples": 7390,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 20.6276,
+        "throttle_variance": 19.1078,
+        "brake_applications": 33,
+        "throttle_reversals": 77,
+        "throttle_mean": 5.2631,
+        "speed_max": 289,
+        "speed_mean": 9.6401,
+        "lap_delta": null,
+        "excluded_reason": "non_green"
+      }
+    },
+    {
+      "clip_id": "2023_Australian_Grand_Prix_CARSAI01_55_20230402_082940",
+      "driver_id": "CARSAI01",
+      "driver_number": 55,
+      "message_timestamp_utc": "2023-04-02T07:30:22.942000+00:00",
+      "lap_number": 57,
+      "lap_assignment_confidence": "high",
+      "transcription": "We have five seconds penalty. No, it cannot be, Ricky. Do I deserve to be out of the points? No, no, it's unacceptable. Tell them it is unacceptable. They need to wait until the race is finished and discuss with me. Stop it. No, please ask them, please, please, please, please to wait, to wait and discuss with me. Clearly, the penalty is not deserved, it's too severe.",
+      "transcription_chars": 369,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -861,
+        "y": -1454
+      },
+      "context": {
+        "lap_number": 57,
+        "date_start": "2023-04-02T07:00:02.447000+00:00",
+        "lap_duration": 1989.664,
+        "sector_durations": [
+          44.202,
+          30.937,
+          null
+        ],
+        "i1_speed": 142,
+        "i2_speed": 173,
+        "st_speed": 253,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "SOFT",
+        "stint_number": 4,
+        "tyre_age": 6,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 6,
+        "track_temp": 27.2,
+        "air_temp": 17.2,
+        "rainfall": false,
+        "humidity": 58.0,
+        "position": 5,
+        "gap_ahead": 0.478,
+        "gap_to_leader": 39.191,
+        "under_pressure": true,
+        "samples": 7390,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 20.6276,
+        "throttle_variance": 19.1078,
+        "brake_applications": 33,
+        "throttle_reversals": 77,
+        "throttle_mean": 5.2631,
+        "speed_max": 289,
+        "speed_mean": 9.6401,
+        "lap_delta": null,
+        "excluded_reason": "non_green"
+      }
+    },
+    {
+      "clip_id": "2023_Australian_Grand_Prix_CARSAI01_55_20230402_073954",
+      "driver_id": "CARSAI01",
+      "driver_number": 55,
+      "message_timestamp_utc": "2023-04-02T07:40:55.435000+00:00",
+      "lap_number": 58,
+      "lap_assignment_confidence": "high",
+      "transcription": "Please, guys, do something. Please. I cannot still believe it. We are P3 and P4, and they will put me out of the points for that, for a one lap incident. So unfair. I cannot believe they did this to me. It's clear, Carlos. It's clear. Let's finish that race and we discuss here. But let me at least discuss with the stewards in the stewards' room. Of course, we'll go and see them just after you get out of the car.",
+      "transcription_chars": 415,
+      "is_compilation": true,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": {
+        "lap_number": 58,
+        "date_start": "2023-04-02T07:33:12.049000+00:00",
+        "lap_duration": 167.016,
+        "sector_durations": [
+          59.062,
+          49.471,
+          58.483
+        ],
+        "i1_speed": 120,
+        "i2_speed": 144,
+        "st_speed": 122,
+        "is_pit_out_lap": true,
+        "pit_duration": null,
+        "compound": "SOFT",
+        "stint_number": 5,
+        "tyre_age": 5,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 18,
+        "track_temp": 24.3,
+        "air_temp": 16.9,
+        "rainfall": false,
+        "humidity": 59.0,
+        "position": 4,
+        "gap_ahead": 2.264,
+        "gap_to_leader": 5.886,
+        "under_pressure": false,
+        "samples": 1110,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 44.4564,
+        "throttle_variance": 27.1469,
+        "brake_applications": 56,
+        "throttle_reversals": 202,
+        "throttle_mean": 34.7757,
+        "speed_max": 302,
+        "speed_mean": 122.6081,
+        "lap_delta": null,
+        "excluded_reason": "out_lap"
+      }
+    }
+  ]
+}

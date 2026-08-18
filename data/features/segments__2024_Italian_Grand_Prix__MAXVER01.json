@@ -1,0 +1,618 @@
+{
+  "race_id": "2024_Italian_Grand_Prix",
+  "driver_id": "MAXVER01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 1150.5,
+    "driver": 2465.9
+  },
+  "decision_boundary_hz": 1808.2,
+  "separation_ratio": 2.855,
+  "segments_pooled": 39,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2024_Italian_Grand_Prix_MAXVER01_1_20240901_150504",
+      "lap_number": 2,
+      "transcription": "Who was Lily McCarthy? I mean I got the penalty for that so...",
+      "segments": [
+        {
+          "start": 3.057,
+          "end": 4.791,
+          "hnr": 9.534,
+          "centroid": 1069.5,
+          "channel": "engineer",
+          "duration_s": 1.734
+        },
+        {
+          "start": 5.511,
+          "end": 6.031,
+          "hnr": 10.125,
+          "centroid": 783.3,
+          "channel": "engineer",
+          "duration_s": 0.52
+        },
+        {
+          "start": 6.484,
+          "end": 7.204,
+          "hnr": 7.447,
+          "centroid": 763.5,
+          "channel": "engineer",
+          "duration_s": 0.72
+        },
+        {
+          "start": 7.217,
+          "end": 7.671,
+          "hnr": 5.333,
+          "centroid": 2139.9,
+          "channel": "driver",
+          "duration_s": 0.454
+        }
+      ],
+      "driver_speech_s": 0.454,
+      "engineer_speech_s": 2.974,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.974,
+        "voiced_s": 2.88,
+        "f0_mean": 207.1225,
+        "f0_std": 27.6335,
+        "f0_range": 53.7588,
+        "voiced_fraction": 0.735,
+        "rms_mean": 0.1828,
+        "intensity_mean": 76.0462,
+        "intensity_std": 6.5978,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.6985,
+        "shimmer": 10.0311,
+        "hnr": 9.154,
+        "word_count": 11,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2829,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2024_Italian_Grand_Prix_MAXVER01_1_20240901_151337",
+      "lap_number": 8,
+      "transcription": "Just keep it there for the moment Max, let them push that medium tire hard.",
+      "segments": [
+        {
+          "start": 2.685,
+          "end": 3.525,
+          "hnr": 4.172,
+          "centroid": 1747.2,
+          "channel": "engineer",
+          "duration_s": 0.84
+        },
+        {
+          "start": 4.525,
+          "end": 5.979,
+          "hnr": 2.667,
+          "centroid": 2380.3,
+          "channel": "driver",
+          "duration_s": 1.454
+        }
+      ],
+      "driver_speech_s": 1.454,
+      "engineer_speech_s": 0.84,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.454,
+        "voiced_s": 1.36,
+        "f0_mean": 98.1681,
+        "f0_std": 5.9237,
+        "f0_range": 17.793,
+        "voiced_fraction": 0.2832,
+        "rms_mean": 0.104,
+        "intensity_mean": 71.6118,
+        "intensity_std": 5.5814,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5355,
+        "shimmer": 8.2737,
+        "hnr": 2.1064,
+        "word_count": 10,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 0.84,
+        "voiced_s": 0.733,
+        "f0_mean": 151.3844,
+        "f0_std": 45.7736,
+        "f0_range": 122.2145,
+        "voiced_fraction": 0.4062,
+        "rms_mean": 0.1354,
+        "intensity_mean": 74.4029,
+        "intensity_std": 5.3495,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 4.8246,
+        "shimmer": 14.6165,
+        "hnr": 3.0791,
+        "word_count": 5,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Italian_Grand_Prix_MAXVER01_1_20240901_153657",
+      "lap_number": 24,
+      "transcription": "So, how do we do this then? We just get on by the Namex.",
+      "segments": [
+        {
+          "start": 3.469,
+          "end": 4.603,
+          "hnr": 11.17,
+          "centroid": 1641.6,
+          "channel": "engineer",
+          "duration_s": 1.134
+        },
+        {
+          "start": 6.029,
+          "end": 6.629,
+          "hnr": 5.575,
+          "centroid": 1689.6,
+          "channel": "engineer",
+          "duration_s": 0.6
+        },
+        {
+          "start": 6.643,
+          "end": 7.829,
+          "hnr": 3.348,
+          "centroid": 2147.2,
+          "channel": "driver",
+          "duration_s": 1.186
+        }
+      ],
+      "driver_speech_s": 1.186,
+      "engineer_speech_s": 1.734,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.186,
+        "voiced_s": 1.08,
+        "f0_mean": 104.5217,
+        "f0_std": 7.0932,
+        "f0_range": 19.4966,
+        "voiced_fraction": 0.4725,
+        "rms_mean": 0.0897,
+        "intensity_mean": 70.5366,
+        "intensity_std": 5.3384,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5297,
+        "shimmer": 10.5235,
+        "hnr": 3.103,
+        "word_count": 6,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 1.734,
+        "voiced_s": 1.64,
+        "f0_mean": 180.5722,
+        "f0_std": 45.8468,
+        "f0_range": 113.1271,
+        "voiced_fraction": 0.7111,
+        "rms_mean": 0.182,
+        "intensity_mean": 76.455,
+        "intensity_std": 6.0939,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8362,
+        "shimmer": 10.2399,
+        "hnr": 9.2971,
+        "word_count": 8,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4513,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Italian_Grand_Prix_MAXVER01_1_20240901_154937",
+      "lap_number": 33,
+      "transcription": "We've had to disable some PU performance which is why you may have noticed the clips increase. Hopefully we'll get that back for you later.",
+      "segments": [
+        {
+          "start": 0.573,
+          "end": 1.733,
+          "hnr": 1.699,
+          "centroid": 2131.7,
+          "channel": "driver",
+          "duration_s": 1.16
+        },
+        {
+          "start": 2.613,
+          "end": 3.747,
+          "hnr": 5.404,
+          "centroid": 1463.9,
+          "channel": "engineer",
+          "duration_s": 1.134
+        },
+        {
+          "start": 3.827,
+          "end": 4.627,
+          "hnr": 2.296,
+          "centroid": 2263.3,
+          "channel": "driver",
+          "duration_s": 0.8
+        },
+        {
+          "start": 4.773,
+          "end": 5.56,
+          "hnr": 5.428,
+          "centroid": 1476.2,
+          "channel": "engineer",
+          "duration_s": 0.787
+        },
+        {
+          "start": 6.267,
+          "end": 6.813,
+          "hnr": 4.22,
+          "centroid": 1661.5,
+          "channel": "engineer",
+          "duration_s": 0.546
+        }
+      ],
+      "driver_speech_s": 1.96,
+      "engineer_speech_s": 2.467,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.96,
+        "voiced_s": 1.867,
+        "f0_mean": 145.177,
+        "f0_std": 35.381,
+        "f0_range": 128.8143,
+        "voiced_fraction": 0.3268,
+        "rms_mean": 0.1184,
+        "intensity_mean": 73.7442,
+        "intensity_std": 4.6323,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3209,
+        "shimmer": 14.052,
+        "hnr": 1.9305,
+        "word_count": 11,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": 0.5165,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 2.467,
+        "voiced_s": 2.373,
+        "f0_mean": 106.1564,
+        "f0_std": 9.5977,
+        "f0_range": 24.9399,
+        "voiced_fraction": 0.5361,
+        "rms_mean": 0.1146,
+        "intensity_mean": 72.4651,
+        "intensity_std": 6.0957,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8462,
+        "shimmer": 10.621,
+        "hnr": 5.2823,
+        "word_count": 14,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4126,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2024_Italian_Grand_Prix_MAXVER01_1_20240901_155456",
+      "lap_number": 37,
+      "transcription": "When it's possible to defend, do you want me to race him? Yes, please, yeah.",
+      "segments": [
+        {
+          "start": 4.2,
+          "end": 5.747,
+          "hnr": 10.116,
+          "centroid": 1180.0,
+          "channel": "engineer",
+          "duration_s": 1.547
+        },
+        {
+          "start": 6.013,
+          "end": 6.933,
+          "hnr": 10.889,
+          "centroid": 1132.9,
+          "channel": "engineer",
+          "duration_s": 0.92
+        },
+        {
+          "start": 7.693,
+          "end": 8.427,
+          "hnr": 3.565,
+          "centroid": 1762.0,
+          "channel": "engineer",
+          "duration_s": 0.734
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.201,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.201,
+        "voiced_s": 3.067,
+        "f0_mean": 184.7729,
+        "f0_std": 35.7869,
+        "f0_range": 137.0442,
+        "voiced_fraction": 0.6522,
+        "rms_mean": 0.1244,
+        "intensity_mean": 72.3208,
+        "intensity_std": 6.7035,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.4253,
+        "shimmer": 10.8922,
+        "hnr": 8.8655,
+        "word_count": 15,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2427,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2024_Italian_Grand_Prix_MAXVER01_1_20240901_161140",
+      "lap_number": 49,
+      "transcription": "Can people in the background please be awake? I know this is a position, but it's important. Yes, copy that, Max.",
+      "segments": [
+        {
+          "start": 5.029,
+          "end": 7.656,
+          "hnr": 8.63,
+          "centroid": 981.533,
+          "channel": "engineer",
+          "duration_s": 2.627
+        },
+        {
+          "start": 7.989,
+          "end": 10.869,
+          "hnr": 11.28,
+          "centroid": 1355.85,
+          "channel": "engineer",
+          "duration_s": 2.88
+        },
+        {
+          "start": 11.243,
+          "end": 12.003,
+          "hnr": 8.805,
+          "centroid": 914.5,
+          "channel": "engineer",
+          "duration_s": 0.76
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 6.267,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 6.267,
+        "voiced_s": 5.907,
+        "f0_mean": 212.3424,
+        "f0_std": 19.7394,
+        "f0_range": 53.7866,
+        "voiced_fraction": 0.6185,
+        "rms_mean": 0.1749,
+        "intensity_mean": 73.9081,
+        "intensity_std": 8.5377,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2142,
+        "shimmer": 7.9114,
+        "hnr": 14.4447,
+        "word_count": 21,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1014,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2024_Italian_Grand_Prix_MAXVER01_1_20240901_162843",
+      "lap_number": 53,
+      "transcription": "Good job, Max. That was a P6. Top three Leclerc, Piastri, Norris. That was a good drive, Max. I'm sorry we couldn't give you a better car this weekend, but a very good drive from you. Yeah, tough race. I guess everything went against us. I mean, not the power we wanted, not the pace, not the pit stops. But yeah, we have to work hard to change the car around. Yeah, we will. We will.",
+      "segments": [
+        {
+          "start": 2.472,
+          "end": 3.965,
+          "hnr": -1.701,
+          "centroid": 2825.8,
+          "channel": "driver",
+          "duration_s": 1.493
+        },
+        {
+          "start": 6.379,
+          "end": 7.179,
+          "hnr": 1.537,
+          "centroid": 3212.7,
+          "channel": "driver",
+          "duration_s": 0.8
+        },
+        {
+          "start": 7.205,
+          "end": 7.925,
+          "hnr": 7.412,
+          "centroid": 1584.8,
+          "channel": "engineer",
+          "duration_s": 0.72
+        },
+        {
+          "start": 8.165,
+          "end": 8.659,
+          "hnr": 4.121,
+          "centroid": 2043.6,
+          "channel": "driver",
+          "duration_s": 0.494
+        },
+        {
+          "start": 9.672,
+          "end": 10.379,
+          "hnr": 5.982,
+          "centroid": 1754.9,
+          "channel": "engineer",
+          "duration_s": 0.707
+        },
+        {
+          "start": 12.152,
+          "end": 12.619,
+          "hnr": 7.255,
+          "centroid": 1831.5,
+          "channel": "driver",
+          "duration_s": 0.467
+        },
+        {
+          "start": 17.179,
+          "end": 17.645,
+          "hnr": 6.948,
+          "centroid": 2881.2,
+          "channel": "driver",
+          "duration_s": 0.466
+        },
+        {
+          "start": 19.232,
+          "end": 19.645,
+          "hnr": 8.911,
+          "centroid": 3268.2,
+          "channel": "driver",
+          "duration_s": 0.413
+        },
+        {
+          "start": 21.899,
+          "end": 22.579,
+          "hnr": 17.814,
+          "centroid": 524.1,
+          "channel": "engineer",
+          "duration_s": 0.68
+        },
+        {
+          "start": 23.152,
+          "end": 23.685,
+          "hnr": 15.551,
+          "centroid": 579.5,
+          "channel": "engineer",
+          "duration_s": 0.533
+        },
+        {
+          "start": 27.739,
+          "end": 28.152,
+          "hnr": 12.874,
+          "centroid": 473.3,
+          "channel": "engineer",
+          "duration_s": 0.413
+        },
+        {
+          "start": 28.725,
+          "end": 29.645,
+          "hnr": 12.458,
+          "centroid": 598.5,
+          "channel": "engineer",
+          "duration_s": 0.92
+        },
+        {
+          "start": 30.725,
+          "end": 31.552,
+          "hnr": 10.161,
+          "centroid": 1064.3,
+          "channel": "engineer",
+          "duration_s": 0.827
+        }
+      ],
+      "driver_speech_s": 4.133,
+      "engineer_speech_s": 4.8,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 4.133,
+        "voiced_s": 4.027,
+        "f0_mean": 128.081,
+        "f0_std": 25.1891,
+        "f0_range": 57.9074,
+        "voiced_fraction": 0.2813,
+        "rms_mean": 0.0678,
+        "intensity_mean": 67.9333,
+        "intensity_std": 4.7057,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5525,
+        "shimmer": 10.7779,
+        "hnr": 1.4024,
+        "word_count": 35,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": 0.7593,
+        "word_count_estimated": true,
+        "segments_spliced": 6
+      },
+      "engineer_prosody": {
+        "duration_s": 4.8,
+        "voiced_s": 4.653,
+        "f0_mean": 153.4511,
+        "f0_std": 18.202,
+        "f0_range": 57.0403,
+        "voiced_fraction": 0.7507,
+        "rms_mean": 0.1239,
+        "intensity_mean": 72.7423,
+        "intensity_std": 6.4413,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4625,
+        "shimmer": 7.8694,
+        "hnr": 11.8206,
+        "word_count": 41,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.8029,
+        "word_count_estimated": true,
+        "segments_spliced": 7
+      }
+    },
+    {
+      "clip_id": "2024_Italian_Grand_Prix_MAXVER01_1_20240901_162918",
+      "lap_number": 53,
+      "transcription": "Thank you.",
+      "segments": [
+        {
+          "start": 0.057,
+          "end": 1.324,
+          "hnr": null,
+          "centroid": null,
+          "channel": "unknown",
+          "duration_s": 1.267
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    }
+  ]
+}

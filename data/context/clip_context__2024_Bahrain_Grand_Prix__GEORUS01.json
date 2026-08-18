@@ -1,0 +1,897 @@
+{
+  "meta": {
+    "race_id": "2024_Bahrain_Grand_Prix",
+    "driver_id": "GEORUS01",
+    "driver_number": 63,
+    "session_key": 9472,
+    "meeting_key": 1229,
+    "gmt_offset": "03:00:00",
+    "location": "Sakhir",
+    "meeting_name": "Bahrain Grand Prix",
+    "driver_full_name": "George RUSSELL",
+    "driver_acronym": "RUS",
+    "team_name": "Mercedes",
+    "headshot_url": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/G/GEORUS01_George_Russell/georus01.png.transform/1col/image.png",
+    "source": "OpenF1 api.openf1.org/v1 (unofficial, not F1-affiliated)",
+    "track_outline": [
+      [
+        2289,
+        2933
+      ],
+      [
+        2291,
+        2989
+      ],
+      [
+        2292,
+        2848
+      ],
+      [
+        2295,
+        2823
+      ],
+      [
+        2296,
+        3049
+      ],
+      [
+        2299,
+        3080
+      ],
+      [
+        2307,
+        2753
+      ],
+      [
+        2313,
+        3186
+      ],
+      [
+        2321,
+        2701
+      ],
+      [
+        2332,
+        2669
+      ],
+      [
+        2333,
+        3309
+      ],
+      [
+        2344,
+        2642
+      ],
+      [
+        2368,
+        3486
+      ],
+      [
+        2373,
+        2584
+      ],
+      [
+        2396,
+        3611
+      ],
+      [
+        2428,
+        2506
+      ],
+      [
+        2434,
+        3785
+      ],
+      [
+        2454,
+        3879
+      ],
+      [
+        2472,
+        3965
+      ],
+      [
+        2489,
+        2465
+      ],
+      [
+        2489,
+        4043
+      ],
+      [
+        2498,
+        2462
+      ],
+      [
+        2529,
+        4213
+      ],
+      [
+        2533,
+        2456
+      ],
+      [
+        2538,
+        2456
+      ],
+      [
+        2553,
+        4316
+      ],
+      [
+        2573,
+        2457
+      ],
+      [
+        2583,
+        4445
+      ],
+      [
+        2612,
+        -576
+      ],
+      [
+        2612,
+        4576
+      ],
+      [
+        2616,
+        2465
+      ],
+      [
+        2625,
+        4637
+      ],
+      [
+        2645,
+        2473
+      ],
+      [
+        2659,
+        4810
+      ],
+      [
+        2677,
+        2485
+      ],
+      [
+        2680,
+        4922
+      ],
+      [
+        2691,
+        2491
+      ],
+      [
+        2699,
+        -531
+      ],
+      [
+        2726,
+        5218
+      ],
+      [
+        2731,
+        2513
+      ],
+      [
+        2741,
+        5349
+      ],
+      [
+        2751,
+        2526
+      ],
+      [
+        2755,
+        5604
+      ],
+      [
+        2783,
+        2552
+      ],
+      [
+        2788,
+        2557
+      ],
+      [
+        2829,
+        -448
+      ],
+      [
+        2839,
+        2609
+      ],
+      [
+        2844,
+        2614
+      ],
+      [
+        2881,
+        2659
+      ],
+      [
+        2891,
+        2671
+      ],
+      [
+        2921,
+        2707
+      ],
+      [
+        2927,
+        -367
+      ],
+      [
+        2967,
+        2767
+      ],
+      [
+        2983,
+        2787
+      ],
+      [
+        3007,
+        -289
+      ],
+      [
+        3027,
+        2848
+      ],
+      [
+        3052,
+        2883
+      ],
+      [
+        3080,
+        -205
+      ],
+      [
+        3124,
+        2996
+      ],
+      [
+        3128,
+        3003
+      ],
+      [
+        3149,
+        -112
+      ],
+      [
+        3184,
+        3096
+      ],
+      [
+        3234,
+        3181
+      ],
+      [
+        3235,
+        29
+      ],
+      [
+        3248,
+        3207
+      ],
+      [
+        3300,
+        161
+      ],
+      [
+        3335,
+        3351
+      ],
+      [
+        3337,
+        3355
+      ],
+      [
+        3379,
+        346
+      ],
+      [
+        3388,
+        3438
+      ],
+      [
+        3398,
+        3452
+      ],
+      [
+        3448,
+        527
+      ],
+      [
+        3465,
+        3554
+      ],
+      [
+        3473,
+        588
+      ],
+      [
+        3511,
+        3621
+      ],
+      [
+        3532,
+        721
+      ],
+      [
+        3571,
+        3701
+      ],
+      [
+        3613,
+        3752
+      ],
+      [
+        3667,
+        953
+      ],
+      [
+        3667,
+        3812
+      ],
+      [
+        3679,
+        3824
+      ],
+      [
+        3754,
+        3895
+      ],
+      [
+        3756,
+        1075
+      ],
+      [
+        3783,
+        3919
+      ],
+      [
+        3836,
+        1169
+      ],
+      [
+        3838,
+        3960
+      ],
+      [
+        3956,
+        4033
+      ],
+      [
+        4006,
+        1325
+      ],
+      [
+        4038,
+        4074
+      ],
+      [
+        4110,
+        1393
+      ],
+      [
+        4207,
+        1446
+      ],
+      [
+        4218,
+        4141
+      ],
+      [
+        4250,
+        4150
+      ],
+      [
+        4337,
+        4169
+      ],
+      [
+        4383,
+        1522
+      ],
+      [
+        4485,
+        1557
+      ],
+      [
+        4542,
+        4189
+      ],
+      [
+        4680,
+        1602
+      ],
+      [
+        4729,
+        4188
+      ],
+      [
+        4809,
+        4186
+      ],
+      [
+        4880,
+        1615
+      ],
+      [
+        4919,
+        4185
+      ],
+      [
+        5000,
+        1607
+      ],
+      [
+        5085,
+        4196
+      ],
+      [
+        5246,
+        4237
+      ],
+      [
+        5265,
+        1545
+      ],
+      [
+        5343,
+        4286
+      ],
+      [
+        5408,
+        1489
+      ],
+      [
+        5457,
+        4370
+      ],
+      [
+        5518,
+        4427
+      ],
+      [
+        5528,
+        1432
+      ],
+      [
+        5643,
+        4576
+      ],
+      [
+        5678,
+        1357
+      ],
+      [
+        5694,
+        4653
+      ],
+      [
+        5803,
+        4833
+      ],
+      [
+        5864,
+        4932
+      ],
+      [
+        5902,
+        1247
+      ],
+      [
+        5977,
+        5095
+      ],
+      [
+        6038,
+        1183
+      ],
+      [
+        6060,
+        -285
+      ],
+      [
+        6063,
+        5209
+      ],
+      [
+        6119,
+        5278
+      ],
+      [
+        6160,
+        -229
+      ],
+      [
+        6225,
+        1089
+      ],
+      [
+        6259,
+        5431
+      ],
+      [
+        6275,
+        -156
+      ],
+      [
+        6321,
+        5491
+      ],
+      [
+        6326,
+        1028
+      ],
+      [
+        6331,
+        -115
+      ],
+      [
+        6413,
+        965
+      ],
+      [
+        6494,
+        893
+      ],
+      [
+        6530,
+        75
+      ],
+      [
+        6532,
+        5669
+      ],
+      [
+        6559,
+        816
+      ],
+      [
+        6573,
+        137
+      ],
+      [
+        6605,
+        194
+      ],
+      [
+        6619,
+        705
+      ],
+      [
+        6644,
+        293
+      ],
+      [
+        6652,
+        586
+      ],
+      [
+        6656,
+        341
+      ],
+      [
+        6664,
+        490
+      ],
+      [
+        6732,
+        5819
+      ],
+      [
+        6794,
+        5863
+      ],
+      [
+        6880,
+        5924
+      ],
+      [
+        6964,
+        5982
+      ]
+    ]
+  },
+  "clips": [
+    {
+      "clip_id": "2024_Bahrain_Grand_Prix_GEORUS01_63_20240302_142333",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2024-03-02T14:24:02.682000+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "Finland at bottom and into 11.",
+      "transcription_chars": 30,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2024_Bahrain_Grand_Prix_GEORUS01_63_20240302_142628",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2024-03-02T14:26:53.156000+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "Okay, sliding. Twelve. Cool.",
+      "transcription_chars": 28,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2024_Bahrain_Grand_Prix_GEORUS01_63_20240302_142925",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2024-03-02T14:29:41.464000+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "I'd like to stick with this green nine setup.",
+      "transcription_chars": 45,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": 19.5,
+        "category": "Other",
+        "flag": null,
+        "scope": null,
+        "sector": null,
+        "message": "PIT EXIT CLOSED"
+      },
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2024_Bahrain_Grand_Prix_GEORUS01_63_20240302_150720",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2024-03-02T15:07:32.513000+00:00",
+      "lap_number": 3,
+      "lap_assignment_confidence": "high",
+      "transcription": "Green three position, four urgent.",
+      "transcription_chars": 34,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": {
+        "seconds_after_radio": -7.3,
+        "direction": "made",
+        "other_driver_number": 16,
+        "position": 2
+      },
+      "track_position": {
+        "x": 4218,
+        "y": 4141
+      },
+      "context": {
+        "lap_number": 3,
+        "date_start": "2024-03-02T15:06:58.696000+00:00",
+        "lap_duration": 96.406,
+        "sector_durations": [
+          30.367,
+          42.202,
+          23.837
+        ],
+        "i1_speed": 232,
+        "i2_speed": 250,
+        "st_speed": 318,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "SOFT",
+        "stint_number": 1,
+        "tyre_age": 5,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 23.8,
+        "air_temp": 18.3,
+        "rainfall": false,
+        "humidity": 49.0,
+        "position": 2,
+        "gap_ahead": 0.73,
+        "gap_to_leader": 2.283,
+        "under_pressure": true,
+        "samples": 352,
+        "drs_open_fraction": 0.1193,
+        "drs_eligible": true,
+        "brake_variance": 39.257,
+        "throttle_variance": 43.2548,
+        "brake_applications": 8,
+        "throttle_reversals": 25,
+        "throttle_mean": 63.821,
+        "speed_max": 321,
+        "speed_mean": 201.0114,
+        "lap_delta": -1.332,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Bahrain_Grand_Prix_GEORUS01_63_20240302_152039",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2024-03-02T15:21:13.764000+00:00",
+      "lap_number": 11,
+      "lap_assignment_confidence": "high",
+      "transcription": "Think about Plan A minus one.",
+      "transcription_chars": 29,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": {
+        "seconds_after_radio": 35.0,
+        "direction": "lost",
+        "other_driver_number": 4,
+        "position": 4
+      },
+      "track_position": {
+        "x": 5902,
+        "y": 1247
+      },
+      "context": {
+        "lap_number": 11,
+        "date_start": "2024-03-02T15:20:00.058000+00:00",
+        "lap_duration": 100.515,
+        "sector_durations": [
+          31.392,
+          42.646,
+          26.477
+        ],
+        "i1_speed": 229,
+        "i2_speed": 251,
+        "st_speed": 284,
+        "is_pit_out_lap": false,
+        "pit_duration": 24.7,
+        "compound": "SOFT",
+        "stint_number": 1,
+        "tyre_age": 13,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 3,
+        "track_temp": 23.5,
+        "air_temp": 18.2,
+        "rainfall": false,
+        "humidity": 50.0,
+        "position": 3,
+        "gap_ahead": 7.867,
+        "gap_to_leader": 7.867,
+        "under_pressure": false,
+        "samples": 372,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 41.6337,
+        "throttle_variance": 43.508,
+        "brake_applications": 9,
+        "throttle_reversals": 23,
+        "throttle_mean": 59.0914,
+        "speed_max": 298,
+        "speed_mean": 189.8414,
+        "lap_delta": null,
+        "excluded_reason": "pit"
+      }
+    },
+    {
+      "clip_id": "2024_Bahrain_Grand_Prix_GEORUS01_63_20240302_152906",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2024-03-02T15:29:12.881000+00:00",
+      "lap_number": 16,
+      "lap_assignment_confidence": "high",
+      "transcription": "Guys, you need to advise me what to do here. I'm not a pipe, I've got all this stuff. You have eaten.",
+      "transcription_chars": 101,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": {
+        "seconds_after_radio": -37.3,
+        "direction": "made",
+        "other_driver_number": 14,
+        "position": 3
+      },
+      "track_position": {
+        "x": 2289,
+        "y": 2933
+      },
+      "context": {
+        "lap_number": 16,
+        "date_start": "2024-03-02T15:28:30.769000+00:00",
+        "lap_duration": 96.683,
+        "sector_durations": [
+          31.03,
+          42.084,
+          23.569
+        ],
+        "i1_speed": 227,
+        "i2_speed": 257,
+        "st_speed": 295,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 4,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 23.2,
+        "air_temp": 18.1,
+        "rainfall": false,
+        "humidity": 50.0,
+        "position": 4,
+        "gap_ahead": 1.475,
+        "gap_to_leader": 33.303,
+        "under_pressure": false,
+        "samples": 368,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 41.0596,
+        "throttle_variance": 43.2433,
+        "brake_applications": 8,
+        "throttle_reversals": 17,
+        "throttle_mean": 66.1685,
+        "speed_max": 297,
+        "speed_mean": 201.1467,
+        "lap_delta": -0.239,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Bahrain_Grand_Prix_GEORUS01_63_20240302_165105",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2024-03-02T16:39:57.675000+00:00",
+      "lap_number": 57,
+      "lap_assignment_confidence": "high",
+      "transcription": "Difficult afternoon, a lot to learn there. Need to look at that data on and understand what happened with those temps. That was quite hampering in the end. Yeah, really challenging afternoon. That first spin and a half was very, very tough.",
+      "transcription_chars": 240,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": {
+        "lap_number": 57,
+        "date_start": "2024-03-02T16:34:38.198000+00:00",
+        "lap_duration": 96.44,
+        "sector_durations": [
+          30.765,
+          42.018,
+          23.657
+        ],
+        "i1_speed": 235,
+        "i2_speed": 261,
+        "st_speed": 300,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 3,
+        "tyre_age": 25,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 7,
+        "track_temp": 22.0,
+        "air_temp": 17.7,
+        "rainfall": false,
+        "humidity": 51.0,
+        "position": 5,
+        "gap_ahead": 7.003,
+        "gap_to_leader": 45.271,
+        "under_pressure": false,
+        "samples": 1008,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": true,
+        "brake_variance": 30.1581,
+        "throttle_variance": 36.7117,
+        "brake_applications": 14,
+        "throttle_reversals": 58,
+        "throttle_mean": 30.4067,
+        "speed_max": 305,
+        "speed_mean": 137.3046,
+        "lap_delta": null,
+        "excluded_reason": "non_green"
+      }
+    }
+  ]
+}

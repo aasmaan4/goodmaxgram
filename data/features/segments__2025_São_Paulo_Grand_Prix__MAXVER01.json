@@ -1,0 +1,492 @@
+{
+  "race_id": "2025_S\u00e3o_Paulo_Grand_Prix",
+  "driver_id": "MAXVER01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 1199.4,
+    "driver": 2010.6
+  },
+  "decision_boundary_hz": 1605.0,
+  "separation_ratio": 2.855,
+  "segments_pooled": 29,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2025_S\u00e3o_Paulo_Grand_Prix_MAXVER01_1_20251109_132146",
+      "lap_number": null,
+      "transcription": "Guys, there's a little bit here. Yep, Anderson could be dropped at 10 4, 10 12.",
+      "segments": [
+        {
+          "start": 2.312,
+          "end": 2.765,
+          "hnr": 2.845,
+          "centroid": 1887.8,
+          "channel": "driver",
+          "duration_s": 0.453
+        },
+        {
+          "start": 2.832,
+          "end": 3.405,
+          "hnr": 12.544,
+          "centroid": 1259.4,
+          "channel": "engineer",
+          "duration_s": 0.573
+        },
+        {
+          "start": 3.739,
+          "end": 4.139,
+          "hnr": 11.392,
+          "centroid": 648.9,
+          "channel": "engineer",
+          "duration_s": 0.4
+        },
+        {
+          "start": 4.499,
+          "end": 4.885,
+          "hnr": null,
+          "centroid": 1974.9,
+          "channel": "driver",
+          "duration_s": 0.386
+        },
+        {
+          "start": 7.552,
+          "end": 8.019,
+          "hnr": 3.917,
+          "centroid": 852.8,
+          "channel": "engineer",
+          "duration_s": 0.467
+        },
+        {
+          "start": 8.552,
+          "end": 9.272,
+          "hnr": 4.385,
+          "centroid": 1588.4,
+          "channel": "engineer",
+          "duration_s": 0.72
+        }
+      ],
+      "driver_speech_s": 0.839,
+      "engineer_speech_s": 2.16,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 0.839,
+        "voiced_s": 0.733,
+        "f0_mean": 184.8254,
+        "f0_std": 12.5871,
+        "f0_range": 35.1543,
+        "voiced_fraction": 0.2812,
+        "rms_mean": 0.1561,
+        "intensity_mean": 72.7194,
+        "intensity_std": 6.6757,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.4186,
+        "shimmer": 16.5768,
+        "hnr": 2.7785,
+        "word_count": 4,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6739,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 2.16,
+        "voiced_s": 2.067,
+        "f0_mean": 165.9511,
+        "f0_std": 43.1588,
+        "f0_range": 118.8073,
+        "voiced_fraction": 0.7041,
+        "rms_mean": 0.2737,
+        "intensity_mean": 79.7114,
+        "intensity_std": 6.1345,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.6113,
+        "shimmer": 10.3069,
+        "hnr": 7.6054,
+        "word_count": 12,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6646,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2025_S\u00e3o_Paulo_Grand_Prix_MAXVER01_1_20251109_141541",
+      "lap_number": 8,
+      "transcription": "So we think we picked up a front right puncture max, and that was the reason for the box.",
+      "segments": [
+        {
+          "start": 3.099,
+          "end": 4.205,
+          "hnr": 5.65,
+          "centroid": 1550.7,
+          "channel": "engineer",
+          "duration_s": 1.106
+        },
+        {
+          "start": 4.219,
+          "end": 4.699,
+          "hnr": 3.207,
+          "centroid": 1858.8,
+          "channel": "driver",
+          "duration_s": 0.48
+        },
+        {
+          "start": 4.952,
+          "end": 6.765,
+          "hnr": 2.55,
+          "centroid": 1590.1,
+          "channel": "engineer",
+          "duration_s": 1.813
+        }
+      ],
+      "driver_speech_s": 0.48,
+      "engineer_speech_s": 2.919,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.919,
+        "voiced_s": 2.813,
+        "f0_mean": 109.9802,
+        "f0_std": 14.21,
+        "f0_range": 44.0692,
+        "voiced_fraction": 0.5043,
+        "rms_mean": 0.1719,
+        "intensity_mean": 75.8104,
+        "intensity_std": 6.3619,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.4393,
+        "shimmer": 14.3703,
+        "hnr": 3.6908,
+        "word_count": 16,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2038,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2025_S\u00e3o_Paulo_Grand_Prix_MAXVER01_1_20251109_151023",
+      "lap_number": 52,
+      "transcription": "Something I didn't think I'd say, Max, at the end of the pit lane earlier. You are now race leader.",
+      "segments": [
+        {
+          "start": 1.953,
+          "end": 3.38,
+          "hnr": 4.889,
+          "centroid": 1270.95,
+          "channel": "engineer",
+          "duration_s": 1.427
+        },
+        {
+          "start": 4.367,
+          "end": 7.06,
+          "hnr": 5.331,
+          "centroid": 1097.6,
+          "channel": "engineer",
+          "duration_s": 2.693
+        },
+        {
+          "start": 7.473,
+          "end": 8.247,
+          "hnr": 6.262,
+          "centroid": 1478.4,
+          "channel": "engineer",
+          "duration_s": 0.774
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 4.894,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 4.894,
+        "voiced_s": 4.76,
+        "f0_mean": 121.9788,
+        "f0_std": 31.3834,
+        "f0_range": 99.4485,
+        "voiced_fraction": 0.6082,
+        "rms_mean": 0.1671,
+        "intensity_mean": 75.6994,
+        "intensity_std": 6.024,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2425,
+        "shimmer": 12.2165,
+        "hnr": 5.3169,
+        "word_count": 20,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2224,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2025_S\u00e3o_Paulo_Grand_Prix_MAXVER01_1_20251109_151738",
+      "lap_number": 57,
+      "transcription": "It's been a fairly vulnerable tire this mate, so yeah, do your best. I will not take the loose.",
+      "segments": [
+        {
+          "start": 9.589,
+          "end": 12.189,
+          "hnr": 4.092,
+          "centroid": 1291.35,
+          "channel": "engineer",
+          "duration_s": 2.6
+        },
+        {
+          "start": 12.709,
+          "end": 13.149,
+          "hnr": 3.699,
+          "centroid": 1555.4,
+          "channel": "engineer",
+          "duration_s": 0.44
+        },
+        {
+          "start": 13.523,
+          "end": 14.483,
+          "hnr": 8.131,
+          "centroid": 1025.4,
+          "channel": "engineer",
+          "duration_s": 0.96
+        },
+        {
+          "start": 14.669,
+          "end": 15.123,
+          "hnr": 11.953,
+          "centroid": 2694.7,
+          "channel": "driver",
+          "duration_s": 0.454
+        }
+      ],
+      "driver_speech_s": 0.454,
+      "engineer_speech_s": 4.0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 4.0,
+        "voiced_s": 3.867,
+        "f0_mean": 135.1723,
+        "f0_std": 57.604,
+        "f0_range": 132.1803,
+        "voiced_fraction": 0.5615,
+        "rms_mean": 0.209,
+        "intensity_mean": 77.4959,
+        "intensity_std": 5.7794,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1362,
+        "shimmer": 9.8164,
+        "hnr": 5.1664,
+        "word_count": 17,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1827,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2025_S\u00e3o_Paulo_Grand_Prix_MAXVER01_1_20251109_152028",
+      "lap_number": 60,
+      "transcription": "Key two is on here, Max, assuming you can control the deck.",
+      "segments": [
+        {
+          "start": 3.989,
+          "end": 5.523,
+          "hnr": 5.454,
+          "centroid": 1164.9,
+          "channel": "engineer",
+          "duration_s": 1.534
+        },
+        {
+          "start": 6.123,
+          "end": 8.069,
+          "hnr": 2.568,
+          "centroid": 1287.2,
+          "channel": "engineer",
+          "duration_s": 1.946
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.48,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.48,
+        "voiced_s": 3.347,
+        "f0_mean": 112.9024,
+        "f0_std": 18.8444,
+        "f0_range": 60.4199,
+        "voiced_fraction": 0.4727,
+        "rms_mean": 0.1866,
+        "intensity_mean": 75.7626,
+        "intensity_std": 7.0936,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.4648,
+        "shimmer": 10.6198,
+        "hnr": 4.4548,
+        "word_count": 12,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1471,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2025_S\u00e3o_Paulo_Grand_Prix_MAXVER01_1_20251109_152507",
+      "lap_number": 64,
+      "transcription": "Good job, mate. Round the outside, round the inside.",
+      "segments": [
+        {
+          "start": 3.685,
+          "end": 5.832,
+          "hnr": 2.081,
+          "centroid": 1317.45,
+          "channel": "engineer",
+          "duration_s": 2.147
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.147,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.147,
+        "voiced_s": 1.947,
+        "f0_mean": 85.1614,
+        "f0_std": 5.0526,
+        "f0_range": 15.823,
+        "voiced_fraction": 0.4464,
+        "rms_mean": 0.1611,
+        "intensity_mean": 74.9545,
+        "intensity_std": 7.2042,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.621,
+        "shimmer": 14.9364,
+        "hnr": 2.6951,
+        "word_count": 9,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2025_S\u00e3o_Paulo_Grand_Prix_MAXVER01_1_20251109_153741",
+      "lap_number": 71,
+      "transcription": "Nah, it's done, sir. That's a really, really good race for us. And we at least try, you know.",
+      "segments": [
+        {
+          "start": 4.095,
+          "end": 4.535,
+          "hnr": 9.285,
+          "centroid": 903.0,
+          "channel": "engineer",
+          "duration_s": 0.44
+        },
+        {
+          "start": 6.668,
+          "end": 7.095,
+          "hnr": 14.017,
+          "centroid": 1981.9,
+          "channel": "driver",
+          "duration_s": 0.427
+        },
+        {
+          "start": 8.548,
+          "end": 9.188,
+          "hnr": null,
+          "centroid": 1821.3,
+          "channel": "driver",
+          "duration_s": 0.64
+        },
+        {
+          "start": 9.268,
+          "end": 9.908,
+          "hnr": 12.897,
+          "centroid": 733.7,
+          "channel": "engineer",
+          "duration_s": 0.64
+        },
+        {
+          "start": 10.641,
+          "end": 11.255,
+          "hnr": 10.462,
+          "centroid": 1854.9,
+          "channel": "driver",
+          "duration_s": 0.614
+        },
+        {
+          "start": 11.281,
+          "end": 11.841,
+          "hnr": 11.647,
+          "centroid": 726.8,
+          "channel": "engineer",
+          "duration_s": 0.56
+        }
+      ],
+      "driver_speech_s": 1.681,
+      "engineer_speech_s": 1.64,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.681,
+        "voiced_s": 1.587,
+        "f0_mean": 204.5696,
+        "f0_std": 31.3633,
+        "f0_range": 89.201,
+        "voiced_fraction": 0.4275,
+        "rms_mean": 0.2284,
+        "intensity_mean": 75.1013,
+        "intensity_std": 8.6676,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.2841,
+        "shimmer": 7.1562,
+        "hnr": 11.8566,
+        "word_count": 10,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6335,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": {
+        "duration_s": 1.64,
+        "voiced_s": 1.547,
+        "f0_mean": 178.725,
+        "f0_std": 36.018,
+        "f0_range": 103.1896,
+        "voiced_fraction": 0.8359,
+        "rms_mean": 0.2068,
+        "intensity_mean": 77.7537,
+        "intensity_std": 6.3979,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.3947,
+        "shimmer": 8.9111,
+        "hnr": 11.9528,
+        "word_count": 9,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7883,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    }
+  ]
+}

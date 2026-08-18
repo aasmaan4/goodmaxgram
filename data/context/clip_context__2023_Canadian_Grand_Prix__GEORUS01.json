@@ -1,0 +1,1388 @@
+{
+  "meta": {
+    "race_id": "2023_Canadian_Grand_Prix",
+    "driver_id": "GEORUS01",
+    "driver_number": 63,
+    "session_key": 9110,
+    "meeting_key": 1212,
+    "gmt_offset": "-04:00:00",
+    "location": "Montr\u00e9al",
+    "meeting_name": "Canadian Grand Prix",
+    "driver_full_name": "George RUSSELL",
+    "driver_acronym": "RUS",
+    "team_name": "Mercedes",
+    "headshot_url": "https://www.formula1.com/content/dam/fom-website/drivers/G/GEORUS01_George_Russell/georus01.png.transform/1col/image.png",
+    "source": "OpenF1 api.openf1.org/v1 (unofficial, not F1-affiliated)",
+    "track_outline": [
+      [
+        -944,
+        2589
+      ],
+      [
+        -942,
+        2684
+      ],
+      [
+        -939,
+        2807
+      ],
+      [
+        -927,
+        3087
+      ],
+      [
+        -926,
+        2214
+      ],
+      [
+        -919,
+        3194
+      ],
+      [
+        -890,
+        2038
+      ],
+      [
+        -806,
+        1794
+      ],
+      [
+        -697,
+        1572
+      ],
+      [
+        -580,
+        1422
+      ],
+      [
+        -457,
+        1307
+      ],
+      [
+        -345,
+        1217
+      ],
+      [
+        -264,
+        1152
+      ],
+      [
+        -164,
+        1073
+      ],
+      [
+        -39,
+        969
+      ],
+      [
+        107,
+        829
+      ],
+      [
+        196,
+        732
+      ],
+      [
+        272,
+        642
+      ],
+      [
+        328,
+        575
+      ],
+      [
+        395,
+        492
+      ],
+      [
+        455,
+        417
+      ],
+      [
+        510,
+        349
+      ],
+      [
+        592,
+        246
+      ],
+      [
+        660,
+        153
+      ],
+      [
+        684,
+        116
+      ],
+      [
+        713,
+        59
+      ],
+      [
+        733,
+        6
+      ],
+      [
+        739,
+        -15
+      ],
+      [
+        742,
+        -517
+      ],
+      [
+        743,
+        -541
+      ],
+      [
+        745,
+        -582
+      ],
+      [
+        745,
+        -482
+      ],
+      [
+        745,
+        -479
+      ],
+      [
+        746,
+        -465
+      ],
+      [
+        749,
+        -603
+      ],
+      [
+        753,
+        -77
+      ],
+      [
+        755,
+        -410
+      ],
+      [
+        756,
+        -95
+      ],
+      [
+        758,
+        -106
+      ],
+      [
+        760,
+        -373
+      ],
+      [
+        763,
+        -652
+      ],
+      [
+        765,
+        -339
+      ],
+      [
+        766,
+        -168
+      ],
+      [
+        766,
+        -167
+      ],
+      [
+        767,
+        -316
+      ],
+      [
+        767,
+        -311
+      ],
+      [
+        769,
+        -668
+      ],
+      [
+        769,
+        -275
+      ],
+      [
+        769,
+        -238
+      ],
+      [
+        770,
+        -241
+      ],
+      [
+        780,
+        -693
+      ],
+      [
+        796,
+        -722
+      ],
+      [
+        809,
+        -746
+      ],
+      [
+        813,
+        -751
+      ],
+      [
+        840,
+        -790
+      ],
+      [
+        861,
+        -817
+      ],
+      [
+        878,
+        -839
+      ],
+      [
+        910,
+        -876
+      ],
+      [
+        929,
+        -896
+      ],
+      [
+        980,
+        -947
+      ],
+      [
+        1002,
+        -968
+      ],
+      [
+        1022,
+        -986
+      ],
+      [
+        1073,
+        -1031
+      ],
+      [
+        1100,
+        -1053
+      ],
+      [
+        1135,
+        -1082
+      ],
+      [
+        1142,
+        -1088
+      ],
+      [
+        1171,
+        -1112
+      ],
+      [
+        1228,
+        -1157
+      ],
+      [
+        1263,
+        -1185
+      ],
+      [
+        1334,
+        -1243
+      ],
+      [
+        1370,
+        -1272
+      ],
+      [
+        1409,
+        -1304
+      ],
+      [
+        1470,
+        -1353
+      ],
+      [
+        1486,
+        -1366
+      ],
+      [
+        1545,
+        -1414
+      ],
+      [
+        1564,
+        -1429
+      ],
+      [
+        1602,
+        -1459
+      ],
+      [
+        1671,
+        -1514
+      ],
+      [
+        1731,
+        -1559
+      ],
+      [
+        1739,
+        -1565
+      ],
+      [
+        1798,
+        -1610
+      ],
+      [
+        1851,
+        -1648
+      ],
+      [
+        1854,
+        -1651
+      ],
+      [
+        1938,
+        -1710
+      ],
+      [
+        1997,
+        -1752
+      ],
+      [
+        2042,
+        -1783
+      ],
+      [
+        2114,
+        -1830
+      ],
+      [
+        2133,
+        -1843
+      ],
+      [
+        2237,
+        -1907
+      ],
+      [
+        2269,
+        -1925
+      ],
+      [
+        2281,
+        7081
+      ],
+      [
+        2284,
+        -1934
+      ],
+      [
+        2313,
+        6948
+      ],
+      [
+        2356,
+        6768
+      ],
+      [
+        2372,
+        -1980
+      ],
+      [
+        2386,
+        6639
+      ],
+      [
+        2395,
+        4893
+      ],
+      [
+        2398,
+        4986
+      ],
+      [
+        2401,
+        4775
+      ],
+      [
+        2412,
+        -2000
+      ],
+      [
+        2415,
+        5095
+      ],
+      [
+        2416,
+        4654
+      ],
+      [
+        2419,
+        6500
+      ],
+      [
+        2444,
+        5177
+      ],
+      [
+        2451,
+        4468
+      ],
+      [
+        2456,
+        4444
+      ],
+      [
+        2469,
+        6288
+      ],
+      [
+        2470,
+        5229
+      ],
+      [
+        2472,
+        -2028
+      ],
+      [
+        2483,
+        4334
+      ],
+      [
+        2502,
+        6147
+      ],
+      [
+        2518,
+        4206
+      ],
+      [
+        2520,
+        5310
+      ],
+      [
+        2524,
+        6054
+      ],
+      [
+        2547,
+        5957
+      ],
+      [
+        2568,
+        4033
+      ],
+      [
+        2572,
+        5407
+      ],
+      [
+        2574,
+        5831
+      ],
+      [
+        2594,
+        3943
+      ],
+      [
+        2598,
+        5491
+      ],
+      [
+        2598,
+        5686
+      ],
+      [
+        2605,
+        5559
+      ],
+      [
+        2645,
+        -2096
+      ],
+      [
+        2652,
+        -2099
+      ],
+      [
+        2668,
+        3685
+      ],
+      [
+        2740,
+        3412
+      ],
+      [
+        2767,
+        3309
+      ],
+      [
+        2770,
+        -2139
+      ],
+      [
+        2781,
+        -2142
+      ],
+      [
+        2814,
+        3124
+      ],
+      [
+        2843,
+        -2163
+      ],
+      [
+        2848,
+        2989
+      ],
+      [
+        2904,
+        2768
+      ],
+      [
+        2929,
+        -2190
+      ],
+      [
+        2963,
+        2542
+      ],
+      [
+        2977,
+        2485
+      ],
+      [
+        2979,
+        -2205
+      ],
+      [
+        3017,
+        -2215
+      ],
+      [
+        3057,
+        2180
+      ],
+      [
+        3094,
+        -2235
+      ],
+      [
+        3101,
+        -2237
+      ],
+      [
+        3127,
+        1913
+      ],
+      [
+        3163,
+        1778
+      ],
+      [
+        3164,
+        2099
+      ],
+      [
+        3177,
+        2043
+      ],
+      [
+        3181,
+        2027
+      ],
+      [
+        3188,
+        1995
+      ],
+      [
+        3193,
+        1974
+      ],
+      [
+        3197,
+        1958
+      ],
+      [
+        3201,
+        1938
+      ],
+      [
+        3206,
+        1920
+      ],
+      [
+        3209,
+        1907
+      ],
+      [
+        3212,
+        1894
+      ],
+      [
+        3213,
+        1888
+      ],
+      [
+        3213,
+        1889
+      ],
+      [
+        3214,
+        1882
+      ],
+      [
+        3214,
+        1883
+      ],
+      [
+        3214,
+        1884
+      ],
+      [
+        3215,
+        1878
+      ],
+      [
+        3215,
+        1879
+      ],
+      [
+        3216,
+        1875
+      ],
+      [
+        3217,
+        1869
+      ],
+      [
+        3217,
+        1870
+      ],
+      [
+        3217,
+        1871
+      ],
+      [
+        3217,
+        1872
+      ],
+      [
+        3218,
+        1565
+      ],
+      [
+        3218,
+        1865
+      ],
+      [
+        3218,
+        1866
+      ],
+      [
+        3251,
+        -2262
+      ],
+      [
+        3265,
+        1369
+      ],
+      [
+        3272,
+        -2264
+      ],
+      [
+        3328,
+        1070
+      ],
+      [
+        3351,
+        -2270
+      ],
+      [
+        3380,
+        701
+      ],
+      [
+        3387,
+        -2272
+      ],
+      [
+        3391,
+        545
+      ],
+      [
+        3392,
+        181
+      ],
+      [
+        3395,
+        322
+      ],
+      [
+        3405,
+        -2272
+      ],
+      [
+        3463,
+        -2273
+      ],
+      [
+        3469,
+        -2273
+      ],
+      [
+        3530,
+        -2271
+      ],
+      [
+        3557,
+        -2269
+      ],
+      [
+        3594,
+        -1648
+      ],
+      [
+        3644,
+        -2257
+      ],
+      [
+        3651,
+        -1682
+      ],
+      [
+        3653,
+        -2255
+      ],
+      [
+        3684,
+        -2246
+      ],
+      [
+        3700,
+        -2239
+      ],
+      [
+        3732,
+        -1725
+      ],
+      [
+        3748,
+        -2214
+      ],
+      [
+        3774,
+        -1750
+      ],
+      [
+        3776,
+        -2192
+      ],
+      [
+        3792,
+        -1762
+      ],
+      [
+        3802,
+        -2165
+      ],
+      [
+        3825,
+        -1787
+      ],
+      [
+        3827,
+        -2129
+      ],
+      [
+        3832,
+        -1794
+      ],
+      [
+        3839,
+        -2110
+      ],
+      [
+        3850,
+        -2086
+      ],
+      [
+        3853,
+        -2080
+      ],
+      [
+        3859,
+        -1825
+      ],
+      [
+        3861,
+        -1830
+      ],
+      [
+        3865,
+        -2051
+      ],
+      [
+        3877,
+        -2010
+      ],
+      [
+        3879,
+        -2004
+      ],
+      [
+        3881,
+        -1873
+      ],
+      [
+        3885,
+        -1888
+      ],
+      [
+        3888,
+        -1912
+      ],
+      [
+        3889,
+        -1923
+      ]
+    ]
+  },
+  "clips": [
+    {
+      "clip_id": "2023_Canadian_Grand_Prix_GEORUS01_63_20230618_181135",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2023-06-18T17:12:06.366000+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "Deceleration doesn't do great.",
+      "transcription_chars": 30,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2023_Canadian_Grand_Prix_GEORUS01_63_20230618_181316",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2023-06-18T17:13:47.005000+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "Currently is 10 kph, it's a crosswind from your left hand side between turns 11 to 13.",
+      "transcription_chars": 86,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2023_Canadian_Grand_Prix_GEORUS01_63_20230618_181400",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2023-06-18T17:14:20.574323+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "Currently is 10 kph. It's a crosswind from your left hand side between turns 11 to 13.",
+      "transcription_chars": 86,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2023_Canadian_Grand_Prix_GEORUS01_63_20230618_181416",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2023-06-18T17:14:55.597000+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "I don't feel like I'm going to decelerate you up on the brakes.",
+      "transcription_chars": 63,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2023_Canadian_Grand_Prix_GEORUS01_63_20230618_182033",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2023-06-18T17:21:01.638000+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "That's why I know what to do.",
+      "transcription_chars": 29,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": 18.4,
+        "category": "Flag",
+        "flag": "YELLOW",
+        "scope": "Sector",
+        "sector": 5,
+        "message": "YELLOW IN TRACK SECTOR 5"
+      },
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2023_Canadian_Grand_Prix_GEORUS01_63_20230618_185443",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2023-06-18T17:55:17.554000+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "The wind, as you can feel, is gusting around a little bit. I'll just try and keep you updated as the race goes on. If we get any changes in terms of direction, it's about 10 kph at the moment.",
+      "transcription_chars": 192,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2023_Canadian_Grand_Prix_GEORUS01_63_20230618_190820",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2023-06-18T18:08:36.306000+00:00",
+      "lap_number": 5,
+      "lap_assignment_confidence": "high",
+      "transcription": "Give me feedback on a strategy, ASAP! So currently, still plan A. So we just need to stay with Alonso. Let's not let him get away from us.",
+      "transcription_chars": 138,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 2472,
+        "y": -2028
+      },
+      "context": {
+        "lap_number": 5,
+        "date_start": "2023-06-18T18:08:25.759000+00:00",
+        "lap_duration": 77.64,
+        "sector_durations": [
+          21.708,
+          24.798,
+          31.134
+        ],
+        "i1_speed": 251,
+        "i2_speed": 275,
+        "st_speed": 304,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 1,
+        "tyre_age": 4,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 31.4,
+        "air_temp": 18.4,
+        "rainfall": false,
+        "humidity": 64.0,
+        "position": 4,
+        "gap_ahead": 1.593,
+        "gap_to_leader": 3.723,
+        "under_pressure": false,
+        "samples": 290,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 40.5081,
+        "throttle_variance": 42.5724,
+        "brake_applications": 7,
+        "throttle_reversals": 21,
+        "throttle_mean": 68.4448,
+        "speed_max": 305,
+        "speed_mean": 202.5138,
+        "lap_delta": 0.0,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Canadian_Grand_Prix_GEORUS01_63_20230618_192022",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2023-06-18T18:20:52.308000+00:00",
+      "lap_number": 12,
+      "lap_assignment_confidence": "high",
+      "transcription": "I'm out, guys. Sorry. Sorry.",
+      "transcription_chars": 28,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": 21.7,
+        "category": "Other",
+        "flag": null,
+        "scope": null,
+        "sector": null,
+        "message": "PIT LANE INCIDENT INVOLVING CARS 44 (HAM) AND 14 (ALO) NOTED - UNSAFE RELEASE"
+      },
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 3213,
+        "y": 1888
+      },
+      "context": {
+        "lap_number": 12,
+        "date_start": "2023-06-18T18:17:45.390000+00:00",
+        "lap_duration": 218.446,
+        "sector_durations": [
+          21.672,
+          36.391,
+          null
+        ],
+        "i1_speed": 251,
+        "i2_speed": 56,
+        "st_speed": 82,
+        "is_pit_out_lap": false,
+        "pit_duration": 88.9,
+        "compound": "MEDIUM",
+        "stint_number": 1,
+        "tyre_age": 11,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 5,
+        "track_temp": 31.6,
+        "air_temp": 18.7,
+        "rainfall": false,
+        "humidity": 62.0,
+        "position": 5,
+        "gap_ahead": 1.296,
+        "gap_to_leader": 5.969,
+        "under_pressure": false,
+        "samples": 817,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 26.0856,
+        "throttle_variance": 28.6429,
+        "brake_applications": 9,
+        "throttle_reversals": 42,
+        "throttle_mean": 14.5214,
+        "speed_max": 291,
+        "speed_mean": 72.0526,
+        "lap_delta": null,
+        "excluded_reason": "pit"
+      }
+    },
+    {
+      "clip_id": "2023_Canadian_Grand_Prix_GEORUS01_63_20230618_192318",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2023-06-18T18:23:07.493000+00:00",
+      "lap_number": 14,
+      "lap_assignment_confidence": "high",
+      "transcription": "And just feed back on the car. It's a bit bent, but it's okay.",
+      "transcription_chars": 62,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 455,
+        "y": 417
+      },
+      "context": {
+        "lap_number": 14,
+        "date_start": "2023-06-18T18:22:49.994000+00:00",
+        "lap_duration": 84.964,
+        "sector_durations": [
+          21.975,
+          26.575,
+          36.414
+        ],
+        "i1_speed": 232,
+        "i2_speed": 270,
+        "st_speed": 282,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 2,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 1,
+        "track_temp": 34.3,
+        "air_temp": 19.0,
+        "rainfall": false,
+        "humidity": 60.0,
+        "position": 19,
+        "gap_ahead": 45.503,
+        "gap_to_leader": 67.523,
+        "under_pressure": false,
+        "samples": 315,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 40.9216,
+        "throttle_variance": 43.3331,
+        "brake_applications": 8,
+        "throttle_reversals": 25,
+        "throttle_mean": 58.7556,
+        "speed_max": 286,
+        "speed_mean": 184.3016,
+        "lap_delta": -15.071,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Canadian_Grand_Prix_GEORUS01_63_20230618_194643",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2023-06-18T18:46:38.752391+00:00",
+      "lap_number": 31,
+      "lap_assignment_confidence": "high",
+      "transcription": "If this continues like this, don't knock away and overtake. It's just too punched. Yeah, so George, we're hoping that these cars in front aren't going to have to stop again and move out of our way.",
+      "transcription_chars": 197,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 1938,
+        "y": -1710
+      },
+      "context": {
+        "lap_number": 31,
+        "date_start": "2023-06-18T18:46:27+00:00",
+        "lap_duration": 78.326,
+        "sector_durations": [
+          21.963,
+          25.028,
+          31.335
+        ],
+        "i1_speed": 242,
+        "i2_speed": 281,
+        "st_speed": 323,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 19,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 29.5,
+        "air_temp": 19.1,
+        "rainfall": false,
+        "humidity": 63.0,
+        "position": 17,
+        "gap_ahead": 0.922,
+        "gap_to_leader": 35.179,
+        "under_pressure": true,
+        "samples": 291,
+        "drs_open_fraction": 0.2234,
+        "drs_eligible": true,
+        "brake_variance": 40.9469,
+        "throttle_variance": 43.7548,
+        "brake_applications": 7,
+        "throttle_reversals": 23,
+        "throttle_mean": 59.6495,
+        "speed_max": 325,
+        "speed_mean": 196.1409,
+        "lap_delta": 0.0,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Canadian_Grand_Prix_GEORUS01_63_20230618_201139",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2023-06-18T19:12:16.754000+00:00",
+      "lap_number": 50,
+      "lap_assignment_confidence": "high",
+      "transcription": "Don't think we're going to be able to pass with their straight line speed. Okay, copy that. So, your focus right now needs to be on this brake front left brake.",
+      "transcription_chars": 160,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 2594,
+        "y": 3943
+      },
+      "context": {
+        "lap_number": 50,
+        "date_start": "2023-06-18T19:11:03.536000+00:00",
+        "lap_duration": 77.63,
+        "sector_durations": [
+          21.833,
+          24.859,
+          30.938
+        ],
+        "i1_speed": 253,
+        "i2_speed": 281,
+        "st_speed": 326,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 38,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 30.2,
+        "air_temp": 19.2,
+        "rainfall": false,
+        "humidity": 62.0,
+        "position": 9,
+        "gap_ahead": 0.901,
+        "gap_to_leader": 34.082,
+        "under_pressure": true,
+        "samples": 296,
+        "drs_open_fraction": 0.2264,
+        "drs_eligible": true,
+        "brake_variance": 40.2013,
+        "throttle_variance": 44.0601,
+        "brake_applications": 7,
+        "throttle_reversals": 23,
+        "throttle_mean": 59.8885,
+        "speed_max": 327,
+        "speed_mean": 199.3885,
+        "lap_delta": 0.0,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Canadian_Grand_Prix_GEORUS01_63_20230618_201731",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2023-06-18T19:17:49.389000+00:00",
+      "lap_number": 54,
+      "lap_assignment_confidence": "high",
+      "transcription": "So we think we're going to have to retire this car. The front left brake wear is too high. Show me what you want me to do. So call the car, just call the brakes down, and we'll box the end of this lap.",
+      "transcription_chars": 201,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": 2.6,
+        "category": "Flag",
+        "flag": "BLUE",
+        "scope": "Driver",
+        "sector": null,
+        "message": "WAVED BLUE FLAG FOR CAR 20 (MAG) TIMED AT 15:17:51"
+      },
+      "overtake_nearby": {
+        "seconds_after_radio": 2.3,
+        "direction": "lost",
+        "other_driver_number": 27,
+        "position": 15
+      },
+      "track_position": {
+        "x": 3214,
+        "y": 1884
+      },
+      "context": {
+        "lap_number": 54,
+        "date_start": "2023-06-18T19:16:13.672000+00:00",
+        "lap_duration": null,
+        "sector_durations": [
+          21.714,
+          25.089,
+          null
+        ],
+        "i1_speed": 259,
+        "i2_speed": 233,
+        "st_speed": 254,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": null,
+        "stint_number": null,
+        "tyre_age": null,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 29.1,
+        "air_temp": 19.0,
+        "rainfall": false,
+        "humidity": 64.0,
+        "position": 9,
+        "gap_ahead": 0.866,
+        "gap_to_leader": 40.696,
+        "under_pressure": true,
+        "samples": 1134,
+        "drs_open_fraction": 0.0212,
+        "drs_eligible": true,
+        "brake_variance": 48.4176,
+        "throttle_variance": 46.9501,
+        "brake_applications": 9,
+        "throttle_reversals": 33,
+        "throttle_mean": 38.321,
+        "speed_max": 301,
+        "speed_mean": 51.5335,
+        "lap_delta": null,
+        "excluded_reason": "no_lap_time"
+      }
+    },
+    {
+      "clip_id": "2023_Canadian_Grand_Prix_GEORUS01_63_20230618_201834",
+      "driver_id": "GEORUS01",
+      "driver_number": 63,
+      "message_timestamp_utc": "2023-06-18T19:18:22.997000+00:00",
+      "lap_number": 54,
+      "lap_assignment_confidence": "high",
+      "transcription": "So sorry everyone. Nothing more to say. Sorry.",
+      "transcription_chars": 46,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": {
+        "seconds_after_radio": -28.2,
+        "direction": "lost",
+        "other_driver_number": 24,
+        "position": 16
+      },
+      "track_position": {
+        "x": 3218,
+        "y": 1866
+      },
+      "context": {
+        "lap_number": 54,
+        "date_start": "2023-06-18T19:16:13.672000+00:00",
+        "lap_duration": null,
+        "sector_durations": [
+          21.714,
+          25.089,
+          null
+        ],
+        "i1_speed": 259,
+        "i2_speed": 233,
+        "st_speed": 254,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": null,
+        "stint_number": null,
+        "tyre_age": null,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 29.1,
+        "air_temp": 19.0,
+        "rainfall": false,
+        "humidity": 64.0,
+        "position": 9,
+        "gap_ahead": 0.866,
+        "gap_to_leader": 40.696,
+        "under_pressure": true,
+        "samples": 1134,
+        "drs_open_fraction": 0.0212,
+        "drs_eligible": true,
+        "brake_variance": 48.4176,
+        "throttle_variance": 46.9501,
+        "brake_applications": 9,
+        "throttle_reversals": 33,
+        "throttle_mean": 38.321,
+        "speed_max": 301,
+        "speed_mean": 51.5335,
+        "lap_delta": null,
+        "excluded_reason": "no_lap_time"
+      }
+    }
+  ]
+}

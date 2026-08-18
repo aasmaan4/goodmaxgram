@@ -1,0 +1,2224 @@
+{
+  "meta": {
+    "race_id": "2024_Japanese_Grand_Prix",
+    "driver_id": "CHALEC01",
+    "driver_number": 16,
+    "session_key": 9496,
+    "meeting_key": 1232,
+    "gmt_offset": "09:00:00",
+    "location": "Suzuka",
+    "meeting_name": "Japanese Grand Prix",
+    "driver_full_name": "Charles LECLERC",
+    "driver_acronym": "LEC",
+    "team_name": "Ferrari",
+    "headshot_url": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/C/CHALEC01_Charles_Leclerc/chalec01.png.transform/1col/image.png",
+    "source": "OpenF1 api.openf1.org/v1 (unofficial, not F1-affiliated)",
+    "track_outline": [
+      [
+        -13706,
+        2125
+      ],
+      [
+        -13704,
+        2205
+      ],
+      [
+        -13693,
+        2284
+      ],
+      [
+        -13688,
+        1998
+      ],
+      [
+        -13683,
+        2323
+      ],
+      [
+        -13671,
+        1935
+      ],
+      [
+        -13627,
+        2461
+      ],
+      [
+        -13623,
+        1810
+      ],
+      [
+        -13535,
+        2581
+      ],
+      [
+        -13533,
+        1650
+      ],
+      [
+        -13463,
+        2641
+      ],
+      [
+        -13454,
+        1548
+      ],
+      [
+        -13419,
+        2670
+      ],
+      [
+        -13330,
+        2716
+      ],
+      [
+        -13308,
+        1396
+      ],
+      [
+        -13230,
+        1324
+      ],
+      [
+        -13155,
+        1261
+      ],
+      [
+        -13136,
+        2783
+      ],
+      [
+        -13029,
+        1162
+      ],
+      [
+        -12970,
+        2817
+      ],
+      [
+        -12866,
+        1041
+      ],
+      [
+        -12795,
+        2833
+      ],
+      [
+        -12767,
+        968
+      ],
+      [
+        -12671,
+        2835
+      ],
+      [
+        -12665,
+        895
+      ],
+      [
+        -12557,
+        819
+      ],
+      [
+        -12502,
+        2820
+      ],
+      [
+        -12415,
+        723
+      ],
+      [
+        -12328,
+        2766
+      ],
+      [
+        -12269,
+        627
+      ],
+      [
+        -12247,
+        2722
+      ],
+      [
+        -12145,
+        2645
+      ],
+      [
+        -12038,
+        2520
+      ],
+      [
+        -11948,
+        2367
+      ],
+      [
+        -11897,
+        2271
+      ],
+      [
+        -11805,
+        2090
+      ],
+      [
+        -11697,
+        1844
+      ],
+      [
+        -11634,
+        1697
+      ],
+      [
+        -11553,
+        1506
+      ],
+      [
+        -11384,
+        1124
+      ],
+      [
+        -11316,
+        999
+      ],
+      [
+        -11248,
+        891
+      ],
+      [
+        -11125,
+        723
+      ],
+      [
+        -11011,
+        590
+      ],
+      [
+        -10829,
+        411
+      ],
+      [
+        -10718,
+        320
+      ],
+      [
+        125,
+        -2889
+      ],
+      [
+        127,
+        -2797
+      ],
+      [
+        137,
+        -2980
+      ],
+      [
+        144,
+        -2701
+      ],
+      [
+        177,
+        -3104
+      ],
+      [
+        214,
+        -3177
+      ],
+      [
+        214,
+        -2506
+      ],
+      [
+        278,
+        -3275
+      ],
+      [
+        332,
+        -3340
+      ],
+      [
+        400,
+        -3409
+      ],
+      [
+        511,
+        -3500
+      ],
+      [
+        679,
+        -3599
+      ],
+      [
+        815,
+        -3649
+      ],
+      [
+        824,
+        -3652
+      ],
+      [
+        944,
+        -3677
+      ],
+      [
+        992,
+        -3683
+      ],
+      [
+        1027,
+        -3687
+      ],
+      [
+        1096,
+        -3693
+      ],
+      [
+        1111,
+        -3694
+      ],
+      [
+        1164,
+        -431
+      ],
+      [
+        1219,
+        -3700
+      ],
+      [
+        1320,
+        -3706
+      ],
+      [
+        1327,
+        -3706
+      ],
+      [
+        1328,
+        -406
+      ],
+      [
+        1371,
+        -457
+      ],
+      [
+        1443,
+        -3715
+      ],
+      [
+        1459,
+        -562
+      ],
+      [
+        1503,
+        -3723
+      ],
+      [
+        1519,
+        -3726
+      ],
+      [
+        1611,
+        -740
+      ],
+      [
+        1649,
+        -3758
+      ],
+      [
+        1703,
+        -3778
+      ],
+      [
+        1706,
+        -851
+      ],
+      [
+        1787,
+        -3817
+      ],
+      [
+        1837,
+        -3847
+      ],
+      [
+        1889,
+        -1065
+      ],
+      [
+        1940,
+        -3921
+      ],
+      [
+        1972,
+        -3949
+      ],
+      [
+        1991,
+        -3969
+      ],
+      [
+        2016,
+        -1214
+      ],
+      [
+        2063,
+        -4048
+      ],
+      [
+        2071,
+        -1278
+      ],
+      [
+        2080,
+        -4068
+      ],
+      [
+        2130,
+        -4145
+      ],
+      [
+        2140,
+        -4164
+      ],
+      [
+        2142,
+        -4167
+      ],
+      [
+        2158,
+        -4203
+      ],
+      [
+        2165,
+        -1389
+      ],
+      [
+        2169,
+        -4229
+      ],
+      [
+        2173,
+        -4239
+      ],
+      [
+        2180,
+        -4255
+      ],
+      [
+        2180,
+        -1406
+      ],
+      [
+        2213,
+        -4363
+      ],
+      [
+        2223,
+        -4398
+      ],
+      [
+        2253,
+        -4504
+      ],
+      [
+        2257,
+        -4519
+      ],
+      [
+        2266,
+        -4549
+      ],
+      [
+        2276,
+        -1518
+      ],
+      [
+        2289,
+        -4628
+      ],
+      [
+        2291,
+        -4637
+      ],
+      [
+        2309,
+        -4695
+      ],
+      [
+        2334,
+        -4784
+      ],
+      [
+        2342,
+        -4813
+      ],
+      [
+        2346,
+        -4828
+      ],
+      [
+        2347,
+        -1600
+      ],
+      [
+        2350,
+        -1604
+      ],
+      [
+        2387,
+        -4946
+      ],
+      [
+        2388,
+        -4952
+      ],
+      [
+        2391,
+        -4956
+      ],
+      [
+        2439,
+        -5051
+      ],
+      [
+        2458,
+        -5083
+      ],
+      [
+        2458,
+        -1731
+      ],
+      [
+        2488,
+        -5122
+      ],
+      [
+        2531,
+        -5173
+      ],
+      [
+        2538,
+        -5181
+      ],
+      [
+        2542,
+        -1829
+      ],
+      [
+        2567,
+        -5208
+      ],
+      [
+        2619,
+        -5254
+      ],
+      [
+        2622,
+        -1922
+      ],
+      [
+        2629,
+        -5260
+      ],
+      [
+        2636,
+        -5266
+      ],
+      [
+        2675,
+        -1983
+      ],
+      [
+        2705,
+        -5312
+      ],
+      [
+        2722,
+        -5322
+      ],
+      [
+        2732,
+        -5328
+      ],
+      [
+        2766,
+        -2090
+      ],
+      [
+        2777,
+        -5351
+      ],
+      [
+        2812,
+        -5367
+      ],
+      [
+        2838,
+        -2174
+      ],
+      [
+        2848,
+        -2187
+      ],
+      [
+        2872,
+        -5389
+      ],
+      [
+        2892,
+        -5395
+      ],
+      [
+        2932,
+        -2284
+      ],
+      [
+        2933,
+        -5405
+      ],
+      [
+        2974,
+        -5413
+      ],
+      [
+        2977,
+        -2555
+      ],
+      [
+        2986,
+        -5416
+      ],
+      [
+        3015,
+        -2599
+      ],
+      [
+        3024,
+        -2392
+      ],
+      [
+        3038,
+        -5423
+      ],
+      [
+        3048,
+        -2636
+      ],
+      [
+        3064,
+        -2655
+      ],
+      [
+        3073,
+        -2666
+      ],
+      [
+        3075,
+        -5427
+      ],
+      [
+        3077,
+        -2671
+      ],
+      [
+        3084,
+        -2679
+      ],
+      [
+        3088,
+        -2467
+      ],
+      [
+        3092,
+        -2687
+      ],
+      [
+        3099,
+        -2696
+      ],
+      [
+        3101,
+        -5429
+      ],
+      [
+        3103,
+        -2700
+      ],
+      [
+        3105,
+        -2703
+      ],
+      [
+        3106,
+        -2490
+      ],
+      [
+        3107,
+        -2705
+      ],
+      [
+        3107,
+        -2490
+      ],
+      [
+        3108,
+        -2706
+      ],
+      [
+        3117,
+        -2717
+      ],
+      [
+        3126,
+        -2728
+      ],
+      [
+        3147,
+        -2751
+      ],
+      [
+        3149,
+        -2538
+      ],
+      [
+        3159,
+        -2766
+      ],
+      [
+        3168,
+        -5433
+      ],
+      [
+        3182,
+        -2793
+      ],
+      [
+        3200,
+        -2813
+      ],
+      [
+        3211,
+        -2611
+      ],
+      [
+        3217,
+        -5435
+      ],
+      [
+        3218,
+        -5436
+      ],
+      [
+        3224,
+        -2840
+      ],
+      [
+        3235,
+        -2639
+      ],
+      [
+        3259,
+        -2881
+      ],
+      [
+        3296,
+        -2710
+      ],
+      [
+        3297,
+        -2926
+      ],
+      [
+        3310,
+        -5443
+      ],
+      [
+        3322,
+        -5445
+      ],
+      [
+        3326,
+        -2745
+      ],
+      [
+        3330,
+        -2750
+      ],
+      [
+        3364,
+        -3002
+      ],
+      [
+        3398,
+        -3043
+      ],
+      [
+        3406,
+        -5455
+      ],
+      [
+        3421,
+        -3069
+      ],
+      [
+        3453,
+        -3106
+      ],
+      [
+        3473,
+        -2917
+      ],
+      [
+        3475,
+        -2920
+      ],
+      [
+        3478,
+        -2923
+      ],
+      [
+        3479,
+        -3136
+      ],
+      [
+        3526,
+        -3191
+      ],
+      [
+        3545,
+        -5489
+      ],
+      [
+        3553,
+        -5491
+      ],
+      [
+        3561,
+        -3231
+      ],
+      [
+        3598,
+        -5507
+      ],
+      [
+        3614,
+        -3081
+      ],
+      [
+        3616,
+        -3295
+      ],
+      [
+        3657,
+        -5535
+      ],
+      [
+        3662,
+        -3348
+      ],
+      [
+        3684,
+        -3163
+      ],
+      [
+        3693,
+        -3384
+      ],
+      [
+        3728,
+        -3424
+      ],
+      [
+        3734,
+        -3222
+      ],
+      [
+        3763,
+        -3465
+      ],
+      [
+        3765,
+        -5598
+      ],
+      [
+        3779,
+        -5607
+      ],
+      [
+        3779,
+        -3275
+      ],
+      [
+        3792,
+        -3498
+      ],
+      [
+        3794,
+        -3293
+      ],
+      [
+        3795,
+        -5618
+      ],
+      [
+        3818,
+        -3529
+      ],
+      [
+        3830,
+        -3335
+      ],
+      [
+        3845,
+        -3558
+      ],
+      [
+        3874,
+        -3386
+      ],
+      [
+        3879,
+        -3595
+      ],
+      [
+        3882,
+        -3396
+      ],
+      [
+        3916,
+        -5721
+      ],
+      [
+        3916,
+        -3436
+      ],
+      [
+        3921,
+        -3641
+      ],
+      [
+        3993,
+        -3527
+      ],
+      [
+        4016,
+        -5829
+      ],
+      [
+        4018,
+        -5831
+      ],
+      [
+        4055,
+        -3600
+      ],
+      [
+        4071,
+        -5896
+      ],
+      [
+        4079,
+        -3628
+      ],
+      [
+        4104,
+        -3658
+      ],
+      [
+        4105,
+        -5939
+      ],
+      [
+        4155,
+        -6009
+      ],
+      [
+        4185,
+        -3754
+      ],
+      [
+        4205,
+        -3778
+      ],
+      [
+        4206,
+        -6082
+      ],
+      [
+        4209,
+        -3783
+      ],
+      [
+        4245,
+        -6141
+      ],
+      [
+        4281,
+        -3868
+      ],
+      [
+        4288,
+        -6212
+      ],
+      [
+        4305,
+        -3896
+      ],
+      [
+        4313,
+        -3905
+      ],
+      [
+        4343,
+        -6306
+      ],
+      [
+        4362,
+        -6341
+      ],
+      [
+        4374,
+        -6361
+      ],
+      [
+        4394,
+        -6398
+      ],
+      [
+        4400,
+        -4006
+      ],
+      [
+        4407,
+        -6420
+      ],
+      [
+        4415,
+        -6433
+      ],
+      [
+        4443,
+        -4057
+      ],
+      [
+        4445,
+        -6488
+      ],
+      [
+        4465,
+        -6523
+      ],
+      [
+        4465,
+        -4084
+      ],
+      [
+        4482,
+        -6553
+      ],
+      [
+        4517,
+        -6615
+      ],
+      [
+        4536,
+        -6650
+      ],
+      [
+        4544,
+        -6662
+      ],
+      [
+        4550,
+        -4183
+      ],
+      [
+        4580,
+        -6725
+      ],
+      [
+        4584,
+        -6732
+      ],
+      [
+        4592,
+        -6746
+      ],
+      [
+        4604,
+        -4247
+      ],
+      [
+        4614,
+        -4259
+      ],
+      [
+        4625,
+        -6799
+      ],
+      [
+        4646,
+        -6833
+      ],
+      [
+        4681,
+        -6887
+      ],
+      [
+        4689,
+        -4347
+      ],
+      [
+        4699,
+        -6917
+      ],
+      [
+        4701,
+        -6918
+      ],
+      [
+        4718,
+        -6945
+      ],
+      [
+        4744,
+        -4411
+      ],
+      [
+        4754,
+        -6997
+      ],
+      [
+        4773,
+        -7023
+      ],
+      [
+        4778,
+        -7027
+      ],
+      [
+        4805,
+        -4483
+      ],
+      [
+        4819,
+        -7079
+      ],
+      [
+        4838,
+        -7098
+      ],
+      [
+        4841,
+        -4525
+      ],
+      [
+        4857,
+        -7119
+      ],
+      [
+        4890,
+        -7149
+      ],
+      [
+        4901,
+        -4595
+      ],
+      [
+        4937,
+        -7187
+      ],
+      [
+        4984,
+        -7217
+      ],
+      [
+        4993,
+        -7223
+      ],
+      [
+        4994,
+        -7224
+      ],
+      [
+        4995,
+        -7224
+      ],
+      [
+        5024,
+        -4739
+      ],
+      [
+        5060,
+        -4781
+      ],
+      [
+        5078,
+        -7262
+      ],
+      [
+        5094,
+        -7269
+      ],
+      [
+        5098,
+        -7270
+      ],
+      [
+        5100,
+        -4827
+      ],
+      [
+        5107,
+        -7273
+      ],
+      [
+        5176,
+        -7292
+      ],
+      [
+        5178,
+        -7292
+      ],
+      [
+        5182,
+        -7292
+      ],
+      [
+        5189,
+        -7294
+      ],
+      [
+        5213,
+        -7298
+      ],
+      [
+        5230,
+        -4981
+      ],
+      [
+        5240,
+        -4994
+      ],
+      [
+        5246,
+        -5001
+      ],
+      [
+        5250,
+        -7303
+      ],
+      [
+        5286,
+        -7306
+      ],
+      [
+        5314,
+        -7307
+      ],
+      [
+        5316,
+        -5082
+      ],
+      [
+        5317,
+        -7306
+      ],
+      [
+        5329,
+        -7307
+      ],
+      [
+        5331,
+        -5100
+      ],
+      [
+        5346,
+        -5117
+      ],
+      [
+        5382,
+        -7304
+      ],
+      [
+        5401,
+        -7303
+      ],
+      [
+        5425,
+        -7300
+      ],
+      [
+        5436,
+        -5225
+      ],
+      [
+        5465,
+        -5259
+      ],
+      [
+        5466,
+        -7294
+      ],
+      [
+        5476,
+        -7291
+      ],
+      [
+        5507,
+        -5309
+      ],
+      [
+        5523,
+        -5328
+      ],
+      [
+        5534,
+        -7277
+      ],
+      [
+        5563,
+        -7268
+      ],
+      [
+        5573,
+        -5388
+      ],
+      [
+        5578,
+        -7262
+      ],
+      [
+        5593,
+        -7256
+      ],
+      [
+        5632,
+        -7239
+      ],
+      [
+        5655,
+        -7227
+      ],
+      [
+        5657,
+        -7226
+      ],
+      [
+        5677,
+        -5513
+      ],
+      [
+        5689,
+        -5528
+      ],
+      [
+        5691,
+        -7206
+      ],
+      [
+        5698,
+        -7202
+      ],
+      [
+        5705,
+        -5547
+      ],
+      [
+        5742,
+        -7170
+      ],
+      [
+        5764,
+        -7151
+      ],
+      [
+        5770,
+        -5628
+      ],
+      [
+        5772,
+        -7144
+      ],
+      [
+        5784,
+        -7131
+      ],
+      [
+        5786,
+        -5650
+      ],
+      [
+        5839,
+        -7067
+      ],
+      [
+        5841,
+        -7066
+      ],
+      [
+        5854,
+        -5737
+      ],
+      [
+        5858,
+        -5742
+      ],
+      [
+        5865,
+        -7029
+      ],
+      [
+        5876,
+        -7010
+      ],
+      [
+        5903,
+        -6956
+      ],
+      [
+        5911,
+        -6939
+      ],
+      [
+        5914,
+        -6930
+      ],
+      [
+        5915,
+        -6927
+      ],
+      [
+        5919,
+        -5832
+      ],
+      [
+        5923,
+        -6909
+      ],
+      [
+        5932,
+        -6884
+      ],
+      [
+        5942,
+        -6857
+      ],
+      [
+        5949,
+        -5889
+      ],
+      [
+        5953,
+        -5896
+      ],
+      [
+        5963,
+        -6787
+      ],
+      [
+        5966,
+        -6776
+      ],
+      [
+        5972,
+        -6754
+      ],
+      [
+        5976,
+        -6741
+      ],
+      [
+        5988,
+        -5975
+      ],
+      [
+        6002,
+        -6637
+      ],
+      [
+        6003,
+        -6637
+      ],
+      [
+        6004,
+        -6631
+      ],
+      [
+        6007,
+        -6034
+      ],
+      [
+        6016,
+        -6065
+      ],
+      [
+        6032,
+        -6505
+      ],
+      [
+        6033,
+        -6141
+      ],
+      [
+        6035,
+        -6495
+      ],
+      [
+        6037,
+        -6481
+      ],
+      [
+        6050,
+        -6293
+      ],
+      [
+        6050,
+        -6288
+      ],
+      [
+        6050,
+        -6280
+      ],
+      [
+        6050,
+        -6275
+      ]
+    ]
+  },
+  "clips": [
+    {
+      "clip_id": "2024_Japanese_Grand_Prix_CHALEC01_16_20240407_061348",
+      "driver_id": "CHALEC01",
+      "driver_number": 16,
+      "message_timestamp_utc": "2024-04-07T05:14:32.010000+00:00",
+      "lap_number": 2,
+      "lap_assignment_confidence": "high",
+      "transcription": "So they are repairing the barriers. Okay, we believe around 15 to 20 minutes. Okay, and they will give us a 10 minute warning and it will be a standing start. Yes, you can.",
+      "transcription_chars": 172,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 3073,
+        "y": -2666
+      },
+      "context": {
+        "lap_number": 2,
+        "date_start": "2024-04-07T05:06:17.113000+00:00",
+        "lap_duration": 1711.605,
+        "sector_durations": [
+          null,
+          47.727,
+          46.919
+        ],
+        "i1_speed": 254,
+        "i2_speed": 260,
+        "st_speed": 148,
+        "is_pit_out_lap": true,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 2,
+        "tyre_age": 0,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 9,
+        "track_temp": 39.9,
+        "air_temp": 22.5,
+        "rainfall": false,
+        "humidity": 39.0,
+        "position": 7,
+        "gap_ahead": 1.621,
+        "gap_to_leader": 21.41,
+        "under_pressure": false,
+        "samples": 5850,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 48.8206,
+        "throttle_variance": 46.8743,
+        "brake_applications": 16,
+        "throttle_reversals": 28,
+        "throttle_mean": 31.2827,
+        "speed_max": 46,
+        "speed_mean": 0.5533,
+        "lap_delta": null,
+        "excluded_reason": "out_lap"
+      }
+    },
+    {
+      "clip_id": "2024_Japanese_Grand_Prix_CHALEC01_16_20240407_063719",
+      "driver_id": "CHALEC01",
+      "driver_number": 16,
+      "message_timestamp_utc": "2024-04-07T05:37:43.676000+00:00",
+      "lap_number": 4,
+      "lap_assignment_confidence": "high",
+      "transcription": "And reset brake balance when you can.",
+      "transcription_chars": 37,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": -8.7,
+        "category": "Drs",
+        "flag": null,
+        "scope": null,
+        "sector": null,
+        "message": "DRS ENABLED"
+      },
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 1649,
+        "y": -3758
+      },
+      "context": {
+        "lap_number": 4,
+        "date_start": "2024-04-07T05:37:21.634000+00:00",
+        "lap_duration": 98.268,
+        "sector_durations": [
+          35.805,
+          43.656,
+          18.807
+        ],
+        "i1_speed": null,
+        "i2_speed": 297,
+        "st_speed": 301,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 2,
+        "tyre_age": 2,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 1,
+        "track_temp": 39.0,
+        "air_temp": 22.5,
+        "rainfall": false,
+        "humidity": 37.0,
+        "position": 7,
+        "gap_ahead": 0.575,
+        "gap_to_leader": 4.426,
+        "under_pressure": true,
+        "samples": 367,
+        "drs_open_fraction": 0.0218,
+        "drs_eligible": true,
+        "brake_variance": 37.4697,
+        "throttle_variance": 41.0538,
+        "brake_applications": 12,
+        "throttle_reversals": 35,
+        "throttle_mean": 65.1117,
+        "speed_max": 306,
+        "speed_mean": 214.2916,
+        "lap_delta": 0.124,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Japanese_Grand_Prix_CHALEC01_16_20240407_064342",
+      "driver_id": "CHALEC01",
+      "driver_number": 16,
+      "message_timestamp_utc": "2024-04-07T05:43:59.651000+00:00",
+      "lap_number": 8,
+      "lap_assignment_confidence": "high",
+      "transcription": "And we are going plan A, plan A, and time phase update when you can.",
+      "transcription_chars": 68,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 4744,
+        "y": -4411
+      },
+      "context": {
+        "lap_number": 8,
+        "date_start": "2024-04-07T05:43:53.991000+00:00",
+        "lap_duration": 97.92,
+        "sector_durations": [
+          35.499,
+          43.706,
+          18.715
+        ],
+        "i1_speed": 273,
+        "i2_speed": 299,
+        "st_speed": 302,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 2,
+        "tyre_age": 6,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 38.7,
+        "air_temp": 22.4,
+        "rainfall": false,
+        "humidity": 40.0,
+        "position": 6,
+        "gap_ahead": 1.166,
+        "gap_to_leader": 9.98,
+        "under_pressure": false,
+        "samples": 368,
+        "drs_open_fraction": 0.019,
+        "drs_eligible": true,
+        "brake_variance": 39.4602,
+        "throttle_variance": 39.8266,
+        "brake_applications": 12,
+        "throttle_reversals": 33,
+        "throttle_mean": 65.3614,
+        "speed_max": 307,
+        "speed_mean": 209.3723,
+        "lap_delta": -0.267,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Japanese_Grand_Prix_CHALEC01_16_20240407_064717",
+      "driver_id": "CHALEC01",
+      "driver_number": 16,
+      "message_timestamp_utc": "2024-04-07T05:47:25.171727+00:00",
+      "lap_number": 10,
+      "lap_assignment_confidence": "high",
+      "transcription": "And very good job on Tanesh.",
+      "transcription_chars": 28,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 4206,
+        "y": -6082
+      },
+      "context": {
+        "lap_number": 10,
+        "date_start": "2024-04-07T05:47:10.148000+00:00",
+        "lap_duration": 99.034,
+        "sector_durations": [
+          36.074,
+          44.059,
+          18.901
+        ],
+        "i1_speed": null,
+        "i2_speed": 299,
+        "st_speed": 301,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 2,
+        "tyre_age": 8,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 39.0,
+        "air_temp": 22.1,
+        "rainfall": false,
+        "humidity": 40.0,
+        "position": 6,
+        "gap_ahead": 0.577,
+        "gap_to_leader": 11.606,
+        "under_pressure": true,
+        "samples": 373,
+        "drs_open_fraction": 0.0938,
+        "drs_eligible": true,
+        "brake_variance": 39.4676,
+        "throttle_variance": 40.4526,
+        "brake_applications": 12,
+        "throttle_reversals": 37,
+        "throttle_mean": 64.5791,
+        "speed_max": 324,
+        "speed_mean": 210.5952,
+        "lap_delta": 0.151,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Japanese_Grand_Prix_CHALEC01_16_20240407_065558",
+      "driver_id": "CHALEC01",
+      "driver_number": 16,
+      "message_timestamp_utc": "2024-04-07T05:56:31.220000+00:00",
+      "lap_number": 15,
+      "lap_assignment_confidence": "high",
+      "transcription": "And how many labs you can do at this space?",
+      "transcription_chars": 43,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": {
+        "seconds_after_radio": 35.7,
+        "direction": "made",
+        "other_driver_number": 55,
+        "position": 3
+      },
+      "track_position": {
+        "x": -13419,
+        "y": 2670
+      },
+      "context": {
+        "lap_number": 15,
+        "date_start": "2024-04-07T05:55:24.379000+00:00",
+        "lap_duration": 98.172,
+        "sector_durations": [
+          35.721,
+          43.614,
+          18.837
+        ],
+        "i1_speed": 273,
+        "i2_speed": 294,
+        "st_speed": 294,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 2,
+        "tyre_age": 13,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 36.1,
+        "air_temp": 21.6,
+        "rainfall": false,
+        "humidity": 41.0,
+        "position": 4,
+        "gap_ahead": 7.665,
+        "gap_to_leader": 17.036,
+        "under_pressure": false,
+        "samples": 359,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 35.748,
+        "throttle_variance": 37.7312,
+        "brake_applications": 11,
+        "throttle_reversals": 33,
+        "throttle_mean": 69.8078,
+        "speed_max": 302,
+        "speed_mean": 211.2284,
+        "lap_delta": 0.0,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Japanese_Grand_Prix_CHALEC01_16_20240407_065601",
+      "driver_id": "CHALEC01",
+      "driver_number": 16,
+      "message_timestamp_utc": "2024-04-07T05:56:31.220000+00:00",
+      "lap_number": 15,
+      "lap_assignment_confidence": "high",
+      "transcription": "For now it's constant, but I don't know when the transfer will come.",
+      "transcription_chars": 68,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": {
+        "seconds_after_radio": 35.7,
+        "direction": "made",
+        "other_driver_number": 55,
+        "position": 3
+      },
+      "track_position": {
+        "x": -13419,
+        "y": 2670
+      },
+      "context": {
+        "lap_number": 15,
+        "date_start": "2024-04-07T05:55:24.379000+00:00",
+        "lap_duration": 98.172,
+        "sector_durations": [
+          35.721,
+          43.614,
+          18.837
+        ],
+        "i1_speed": 273,
+        "i2_speed": 294,
+        "st_speed": 294,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 2,
+        "tyre_age": 13,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 36.1,
+        "air_temp": 21.6,
+        "rainfall": false,
+        "humidity": 41.0,
+        "position": 4,
+        "gap_ahead": 7.665,
+        "gap_to_leader": 17.036,
+        "under_pressure": false,
+        "samples": 359,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 35.748,
+        "throttle_variance": 37.7312,
+        "brake_applications": 11,
+        "throttle_reversals": 33,
+        "throttle_mean": 69.8078,
+        "speed_max": 302,
+        "speed_mean": 211.2284,
+        "lap_delta": 0.0,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Japanese_Grand_Prix_CHALEC01_16_20240407_065827",
+      "driver_id": "CHALEC01",
+      "driver_number": 16,
+      "message_timestamp_utc": "2024-04-07T05:58:47.285000+00:00",
+      "lap_number": 17,
+      "lap_assignment_confidence": "high",
+      "transcription": "And investigating to do plan C.",
+      "transcription_chars": 31,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": {
+        "seconds_after_radio": -2.5,
+        "direction": "made",
+        "other_driver_number": 1,
+        "position": 1
+      },
+      "track_position": {
+        "x": 5346,
+        "y": -5117
+      },
+      "context": {
+        "lap_number": 17,
+        "date_start": "2024-04-07T05:58:40.347000+00:00",
+        "lap_duration": 97.856,
+        "sector_durations": [
+          35.435,
+          43.554,
+          18.867
+        ],
+        "i1_speed": 274,
+        "i2_speed": 292,
+        "st_speed": 295,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 2,
+        "tyre_age": 15,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 35.0,
+        "air_temp": 21.3,
+        "rainfall": false,
+        "humidity": 42.0,
+        "position": 1,
+        "gap_ahead": 14.958,
+        "gap_to_leader": 14.958,
+        "under_pressure": false,
+        "samples": 374,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 36.451,
+        "throttle_variance": 37.7522,
+        "brake_applications": 14,
+        "throttle_reversals": 37,
+        "throttle_mean": 68.7941,
+        "speed_max": 300,
+        "speed_mean": 211.1578,
+        "lap_delta": 0.0,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Japanese_Grand_Prix_CHALEC01_16_20240407_071445",
+      "driver_id": "CHALEC01",
+      "driver_number": 16,
+      "message_timestamp_utc": "2024-04-07T06:15:20.243000+00:00",
+      "lap_number": 27,
+      "lap_assignment_confidence": "high",
+      "transcription": "Tires will recover. Be sure to try one for last.",
+      "transcription_chars": 48,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": -3.2,
+        "category": "Other",
+        "flag": null,
+        "scope": null,
+        "sector": null,
+        "message": "CAR 16 (LEC) TIME 1:43.175 DELETED - TRACK LIMITS AT TURN 9 LAP 26 15:14:02"
+      },
+      "overtake_nearby": {
+        "seconds_after_radio": -1.7,
+        "direction": "lost",
+        "other_driver_number": 81,
+        "position": 5
+      },
+      "track_position": {
+        "x": 3159,
+        "y": -2766
+      },
+      "context": {
+        "lap_number": 27,
+        "date_start": "2024-04-07T06:15:03.886000+00:00",
+        "lap_duration": 115.623,
+        "sector_durations": [
+          54.455,
+          42.624,
+          18.544
+        ],
+        "i1_speed": 276,
+        "i2_speed": 295,
+        "st_speed": 293,
+        "is_pit_out_lap": true,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 3,
+        "tyre_age": 0,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 1,
+        "track_temp": 35.7,
+        "air_temp": 21.3,
+        "rainfall": false,
+        "humidity": 46.0,
+        "position": 4,
+        "gap_ahead": 2.885,
+        "gap_to_leader": 12.912,
+        "under_pressure": false,
+        "samples": 448,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 38.4855,
+        "throttle_variance": 36.6031,
+        "brake_applications": 13,
+        "throttle_reversals": 51,
+        "throttle_mean": 69.2054,
+        "speed_max": 302,
+        "speed_mean": 179.6562,
+        "lap_delta": null,
+        "excluded_reason": "out_lap"
+      }
+    },
+    {
+      "clip_id": "2024_Japanese_Grand_Prix_CHALEC01_16_20240407_071959",
+      "driver_id": "CHALEC01",
+      "driver_number": 16,
+      "message_timestamp_utc": "2024-04-07T06:20:29.593000+00:00",
+      "lap_number": 30,
+      "lap_assignment_confidence": "high",
+      "transcription": "So, Piastri and Alonso in front, they need to stop again.",
+      "transcription_chars": 57,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 2812,
+        "y": -5367
+      },
+      "context": {
+        "lap_number": 30,
+        "date_start": "2024-04-07T06:20:11.930000+00:00",
+        "lap_duration": 96.225,
+        "sector_durations": [
+          34.913,
+          42.847,
+          18.465
+        ],
+        "i1_speed": null,
+        "i2_speed": 297,
+        "st_speed": 296,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 3,
+        "tyre_age": 3,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 36.4,
+        "air_temp": 21.4,
+        "rainfall": false,
+        "humidity": 48.0,
+        "position": 5,
+        "gap_ahead": 5.149,
+        "gap_to_leader": 33.242,
+        "under_pressure": false,
+        "samples": 370,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 38.5085,
+        "throttle_variance": 38.4374,
+        "brake_applications": 12,
+        "throttle_reversals": 29,
+        "throttle_mean": 68.2838,
+        "speed_max": 304,
+        "speed_mean": 214.1324,
+        "lap_delta": 0.024,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Japanese_Grand_Prix_CHALEC01_16_20240407_072022",
+      "driver_id": "CHALEC01",
+      "driver_number": 16,
+      "message_timestamp_utc": "2024-04-07T06:20:29.593000+00:00",
+      "lap_number": 30,
+      "lap_assignment_confidence": "high",
+      "transcription": "Everyone in front needs to stop again.",
+      "transcription_chars": 38,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 2812,
+        "y": -5367
+      },
+      "context": {
+        "lap_number": 30,
+        "date_start": "2024-04-07T06:20:11.930000+00:00",
+        "lap_duration": 96.225,
+        "sector_durations": [
+          34.913,
+          42.847,
+          18.465
+        ],
+        "i1_speed": null,
+        "i2_speed": 297,
+        "st_speed": 296,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 3,
+        "tyre_age": 3,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 36.4,
+        "air_temp": 21.4,
+        "rainfall": false,
+        "humidity": 48.0,
+        "position": 5,
+        "gap_ahead": 5.149,
+        "gap_to_leader": 33.242,
+        "under_pressure": false,
+        "samples": 370,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 38.5085,
+        "throttle_variance": 38.4374,
+        "brake_applications": 12,
+        "throttle_reversals": 29,
+        "throttle_mean": 68.2838,
+        "speed_max": 304,
+        "speed_mean": 214.1324,
+        "lap_delta": 0.024,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Japanese_Grand_Prix_CHALEC01_16_20240407_072607",
+      "driver_id": "CHALEC01",
+      "driver_number": 16,
+      "message_timestamp_utc": "2024-04-07T06:26:45.623000+00:00",
+      "lap_number": 34,
+      "lap_assignment_confidence": "high",
+      "transcription": "So we see that you are increasing status. Just keep looking after the tires, please.",
+      "transcription_chars": 84,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": {
+        "seconds_after_radio": -4.8,
+        "direction": "made",
+        "other_driver_number": 14,
+        "position": 4
+      },
+      "track_position": {
+        "x": 6002,
+        "y": -6637
+      },
+      "context": {
+        "lap_number": 34,
+        "date_start": "2024-04-07T06:26:36.400000+00:00",
+        "lap_duration": 96.32,
+        "sector_durations": [
+          34.925,
+          42.872,
+          18.523
+        ],
+        "i1_speed": 277,
+        "i2_speed": 296,
+        "st_speed": 297,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 3,
+        "tyre_age": 7,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 1,
+        "track_temp": 36.5,
+        "air_temp": 21.2,
+        "rainfall": false,
+        "humidity": 47.0,
+        "position": 3,
+        "gap_ahead": 0.871,
+        "gap_to_leader": null,
+        "under_pressure": true,
+        "samples": 350,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 39.1168,
+        "throttle_variance": 39.5506,
+        "brake_applications": 12,
+        "throttle_reversals": 29,
+        "throttle_mean": 66.4543,
+        "speed_max": 304,
+        "speed_mean": 213.2886,
+        "lap_delta": 0.176,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Japanese_Grand_Prix_CHALEC01_16_20240407_081201",
+      "driver_id": "CHALEC01",
+      "driver_number": 16,
+      "message_timestamp_utc": "2024-04-07T07:02:23.164000+00:00",
+      "lap_number": 53,
+      "lap_assignment_confidence": "high",
+      "transcription": "V4, good job. Good job, Charles. Good job. Good work. You've been voted driver of the day. Thank you. Thank you. V4. Thought we could have done something better at one point. It's life. Yeah, me too, but really good recovery.",
+      "transcription_chars": 225,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 1164,
+        "y": -431
+      },
+      "context": {
+        "lap_number": 53,
+        "date_start": "2024-04-07T06:56:57.489000+00:00",
+        "lap_duration": 95.044,
+        "sector_durations": [
+          34.141,
+          42.505,
+          18.398
+        ],
+        "i1_speed": 282,
+        "i2_speed": 299,
+        "st_speed": 301,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 3,
+        "tyre_age": 26,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 4,
+        "track_temp": 31.3,
+        "air_temp": 19.6,
+        "rainfall": false,
+        "humidity": 56.0,
+        "position": 4,
+        "gap_ahead": 5.836,
+        "gap_to_leader": 26.741,
+        "under_pressure": false,
+        "samples": 1116,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 34.2576,
+        "throttle_variance": 36.0495,
+        "brake_applications": 17,
+        "throttle_reversals": 65,
+        "throttle_mean": 35.9776,
+        "speed_max": 306,
+        "speed_mean": 138.8504,
+        "lap_delta": null,
+        "excluded_reason": "non_green"
+      }
+    }
+  ]
+}

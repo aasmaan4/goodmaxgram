@@ -1,0 +1,415 @@
+{
+  "race_id": "2024_Austrian_Grand_Prix",
+  "driver_id": "GEORUS01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 1295.8,
+    "driver": 2388.6
+  },
+  "decision_boundary_hz": 1842.2,
+  "separation_ratio": 3.681,
+  "segments_pooled": 24,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2024_Austrian_Grand_Prix_GEORUS01_63_20240630_142524",
+      "lap_number": null,
+      "transcription": "Just check the steering, right? Looks like I've got quite a lot of play. Copy that. So, George, data on steering all looks good to us. Obviously, it is very windy out there. I've seen up to 30 km. Yeah, I think that's a big factor. Let's just give it a one to run the grid.",
+      "segments": [
+        {
+          "start": 1.467,
+          "end": 7.947,
+          "hnr": -1.424,
+          "centroid": 1927.9,
+          "channel": "driver",
+          "duration_s": 6.48
+        },
+        {
+          "start": 7.96,
+          "end": 9.027,
+          "hnr": 7.594,
+          "centroid": 1356.3,
+          "channel": "engineer",
+          "duration_s": 1.067
+        },
+        {
+          "start": 12.2,
+          "end": 12.573,
+          "hnr": 10.28,
+          "centroid": 1433.8,
+          "channel": "engineer",
+          "duration_s": 0.373
+        },
+        {
+          "start": 19.56,
+          "end": 20.213,
+          "hnr": 4.957,
+          "centroid": 1254.2,
+          "channel": "engineer",
+          "duration_s": 0.653
+        },
+        {
+          "start": 21.947,
+          "end": 22.307,
+          "hnr": 4.108,
+          "centroid": 2613.5,
+          "channel": "driver",
+          "duration_s": 0.36
+        },
+        {
+          "start": 22.32,
+          "end": 22.68,
+          "hnr": 9.973,
+          "centroid": 1581.0,
+          "channel": "engineer",
+          "duration_s": 0.36
+        }
+      ],
+      "driver_speech_s": 6.84,
+      "engineer_speech_s": 2.453,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 6.84,
+        "voiced_s": 6.747,
+        "f0_mean": 181.027,
+        "f0_std": 24.9076,
+        "f0_range": 82.5835,
+        "voiced_fraction": 0.1489,
+        "rms_mean": 0.0948,
+        "intensity_mean": 71.2191,
+        "intensity_std": 4.9498,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4666,
+        "shimmer": 11.9178,
+        "hnr": -1.0987,
+        "word_count": 41,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": 0.6718,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 2.453,
+        "voiced_s": 2.173,
+        "f0_mean": 148.7793,
+        "f0_std": 24.1813,
+        "f0_range": 75.5349,
+        "voiced_fraction": 0.6373,
+        "rms_mean": 0.0971,
+        "intensity_mean": 70.2691,
+        "intensity_std": 7.4031,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.1398,
+        "shimmer": 9.121,
+        "hnr": 7.3052,
+        "word_count": 15,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.8334,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2024_Austrian_Grand_Prix_GEORUS01_63_20240630_142815",
+      "lap_number": null,
+      "transcription": "We saw a forty kph tailwind gust in turn three.",
+      "segments": [
+        {
+          "start": 2.909,
+          "end": 3.683,
+          "hnr": 6.651,
+          "centroid": 1659.1,
+          "channel": "engineer",
+          "duration_s": 0.774
+        },
+        {
+          "start": 3.976,
+          "end": 4.376,
+          "hnr": 4.052,
+          "centroid": 1689.9,
+          "channel": "engineer",
+          "duration_s": 0.4
+        },
+        {
+          "start": 5.989,
+          "end": 6.363,
+          "hnr": 2.485,
+          "centroid": 2624.3,
+          "channel": "driver",
+          "duration_s": 0.374
+        },
+        {
+          "start": 7.749,
+          "end": 8.136,
+          "hnr": 6.839,
+          "centroid": 589.8,
+          "channel": "engineer",
+          "duration_s": 0.387
+        }
+      ],
+      "driver_speech_s": 0.374,
+      "engineer_speech_s": 1.561,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.561,
+        "voiced_s": 1.467,
+        "f0_mean": 93.3445,
+        "f0_std": 8.5562,
+        "f0_range": 24.0119,
+        "voiced_fraction": 0.562,
+        "rms_mean": 0.1256,
+        "intensity_mean": 71.789,
+        "intensity_std": 6.5927,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2044,
+        "shimmer": 14.274,
+        "hnr": 5.7644,
+        "word_count": 8,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7014,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2024_Austrian_Grand_Prix_GEORUS01_63_20240630_153931",
+      "lap_number": 31,
+      "transcription": "Keep your posture, time for re-performance. Still something about that.",
+      "segments": [
+        {
+          "start": 0.459,
+          "end": 4.192,
+          "hnr": 4.978,
+          "centroid": 1389.133,
+          "channel": "engineer",
+          "duration_s": 3.733
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.733,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.733,
+        "voiced_s": 3.573,
+        "f0_mean": 184.6483,
+        "f0_std": 30.4559,
+        "f0_range": 120.4817,
+        "voiced_fraction": 0.3559,
+        "rms_mean": 0.0841,
+        "intensity_mean": 68.4649,
+        "intensity_std": 6.3515,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.3954,
+        "shimmer": 10.8012,
+        "hnr": 3.4554,
+        "word_count": 10,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Austrian_Grand_Prix_GEORUS01_63_20240630_154658",
+      "lap_number": 38,
+      "transcription": "And wind rotated, more of a tailwind, entry four, entry nine.",
+      "segments": [
+        {
+          "start": 0.752,
+          "end": 1.325,
+          "hnr": 6.631,
+          "centroid": 1010.2,
+          "channel": "engineer",
+          "duration_s": 0.573
+        },
+        {
+          "start": 1.619,
+          "end": 2.032,
+          "hnr": 4.569,
+          "centroid": 1617.5,
+          "channel": "engineer",
+          "duration_s": 0.413
+        },
+        {
+          "start": 4.352,
+          "end": 4.845,
+          "hnr": 3.918,
+          "centroid": 1175.9,
+          "channel": "engineer",
+          "duration_s": 0.493
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.479,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.479,
+        "voiced_s": 1.373,
+        "f0_mean": 104.0039,
+        "f0_std": 15.1957,
+        "f0_range": 44.8138,
+        "voiced_fraction": 0.6087,
+        "rms_mean": 0.0869,
+        "intensity_mean": 67.2587,
+        "intensity_std": 6.6006,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1368,
+        "shimmer": 12.534,
+        "hnr": 4.6581,
+        "word_count": 11,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6387,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2024_Austrian_Grand_Prix_GEORUS01_63_20240630_160102",
+      "lap_number": 49,
+      "transcription": "That medium was dropping a lot towards the end.",
+      "segments": [
+        {
+          "start": 0.351,
+          "end": 2.431,
+          "hnr": 5.559,
+          "centroid": 1278.55,
+          "channel": "engineer",
+          "duration_s": 2.08
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.08,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.08,
+        "voiced_s": 1.96,
+        "f0_mean": 155.5675,
+        "f0_std": 22.7027,
+        "f0_range": 84.4617,
+        "voiced_fraction": 0.6196,
+        "rms_mean": 0.0848,
+        "intensity_mean": 68.8927,
+        "intensity_std": 6.2967,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.421,
+        "shimmer": 12.1142,
+        "hnr": 5.5257,
+        "word_count": 9,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Austrian_Grand_Prix_GEORUS01_63_20240630_160140",
+      "lap_number": 50,
+      "transcription": "That medium was dropping a lot towards the end.",
+      "segments": [
+        {
+          "start": 0.789,
+          "end": 2.296,
+          "hnr": 6.016,
+          "centroid": 1237.6,
+          "channel": "engineer",
+          "duration_s": 1.507
+        },
+        {
+          "start": 3.456,
+          "end": 4.229,
+          "hnr": 5.75,
+          "centroid": 1142.0,
+          "channel": "engineer",
+          "duration_s": 0.773
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.28,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.28,
+        "voiced_s": 2.12,
+        "f0_mean": 154.2232,
+        "f0_std": 22.4033,
+        "f0_range": 82.9529,
+        "voiced_fraction": 0.6089,
+        "rms_mean": 0.0908,
+        "intensity_mean": 68.9767,
+        "intensity_std": 6.8272,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5377,
+        "shimmer": 12.8771,
+        "hnr": 6.1362,
+        "word_count": 9,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3372,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Austrian_Grand_Prix_GEORUS01_63_20240630_162032",
+      "lap_number": 66,
+      "transcription": "George, you can win this. You can win this, George. Just have a f drive!",
+      "segments": [
+        {
+          "start": 5.628,
+          "end": 6.628,
+          "hnr": 34.337,
+          "centroid": 908.4,
+          "channel": "engineer",
+          "duration_s": 1.0
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.0,
+        "voiced_s": 0.907,
+        "f0_mean": 210.8331,
+        "f0_std": 19.2877,
+        "f0_range": 56.3332,
+        "voiced_fraction": 0.8947,
+        "rms_mean": 0.1329,
+        "intensity_mean": 75.2583,
+        "intensity_std": 3.734,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 0.8441,
+        "shimmer": 5.8476,
+        "hnr": 34.3371,
+        "word_count": 15,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    }
+  ]
+}

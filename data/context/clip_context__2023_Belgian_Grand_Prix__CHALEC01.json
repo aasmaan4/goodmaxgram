@@ -1,0 +1,729 @@
+{
+  "meta": {
+    "race_id": "2023_Belgian_Grand_Prix",
+    "driver_id": "CHALEC01",
+    "driver_number": 16,
+    "session_key": 9141,
+    "meeting_key": 1216,
+    "gmt_offset": "02:00:00",
+    "location": "Spa-Francorchamps",
+    "meeting_name": "Belgian Grand Prix",
+    "driver_full_name": "Charles LECLERC",
+    "driver_acronym": "LEC",
+    "team_name": "Ferrari",
+    "headshot_url": "https://www.formula1.com/content/dam/fom-website/drivers/C/CHALEC01_Charles_Leclerc/chalec01.png.transform/1col/image.png",
+    "source": "OpenF1 api.openf1.org/v1 (unofficial, not F1-affiliated)",
+    "track_outline": [
+      [
+        1142,
+        -12203
+      ],
+      [
+        1188,
+        -12071
+      ],
+      [
+        1215,
+        -11990
+      ],
+      [
+        1256,
+        -11867
+      ],
+      [
+        1334,
+        -11623
+      ],
+      [
+        1346,
+        -11587
+      ],
+      [
+        1358,
+        -11547
+      ],
+      [
+        1406,
+        -11399
+      ],
+      [
+        1422,
+        -11350
+      ],
+      [
+        1461,
+        -11229
+      ],
+      [
+        1484,
+        -11157
+      ],
+      [
+        1510,
+        -11077
+      ],
+      [
+        1535,
+        -10997
+      ],
+      [
+        1582,
+        -10849
+      ],
+      [
+        1583,
+        -10846
+      ],
+      [
+        1624,
+        -10720
+      ],
+      [
+        1656,
+        -10620
+      ],
+      [
+        1663,
+        -10599
+      ],
+      [
+        1700,
+        -10484
+      ],
+      [
+        1728,
+        -10395
+      ],
+      [
+        1738,
+        -10363
+      ],
+      [
+        1776,
+        -10243
+      ],
+      [
+        1852,
+        -10001
+      ],
+      [
+        1877,
+        -9926
+      ],
+      [
+        1945,
+        -9750
+      ],
+      [
+        1975,
+        -9681
+      ],
+      [
+        2003,
+        -9620
+      ],
+      [
+        2081,
+        -9465
+      ],
+      [
+        2093,
+        -9443
+      ],
+      [
+        2153,
+        -9345
+      ],
+      [
+        2158,
+        -9337
+      ],
+      [
+        2219,
+        -9248
+      ],
+      [
+        2229,
+        -9235
+      ],
+      [
+        2373,
+        -9061
+      ],
+      [
+        2374,
+        -9059
+      ],
+      [
+        2517,
+        -8922
+      ],
+      [
+        2558,
+        -8888
+      ],
+      [
+        2710,
+        -8776
+      ],
+      [
+        2736,
+        -8759
+      ],
+      [
+        2879,
+        -8676
+      ],
+      [
+        2910,
+        -8661
+      ],
+      [
+        2965,
+        -8635
+      ],
+      [
+        3091,
+        -8588
+      ],
+      [
+        3181,
+        -8566
+      ],
+      [
+        3274,
+        -8551
+      ],
+      [
+        3364,
+        -8542
+      ],
+      [
+        3390,
+        -8540
+      ],
+      [
+        3535,
+        -8535
+      ],
+      [
+        3543,
+        -8535
+      ],
+      [
+        3750,
+        -8539
+      ],
+      [
+        3754,
+        -8539
+      ],
+      [
+        3885,
+        -8546
+      ],
+      [
+        4062,
+        -8563
+      ],
+      [
+        4104,
+        -8570
+      ],
+      [
+        4190,
+        -8591
+      ],
+      [
+        4224,
+        -8602
+      ],
+      [
+        4383,
+        -8678
+      ],
+      [
+        4455,
+        -8723
+      ],
+      [
+        4586,
+        -8827
+      ],
+      [
+        4626,
+        -8866
+      ],
+      [
+        4731,
+        -8984
+      ],
+      [
+        4737,
+        -8993
+      ],
+      [
+        4816,
+        -9111
+      ],
+      [
+        4903,
+        -9289
+      ],
+      [
+        4911,
+        -9310
+      ],
+      [
+        4964,
+        -9463
+      ],
+      [
+        4988,
+        -9547
+      ],
+      [
+        5001,
+        -9599
+      ],
+      [
+        5029,
+        -9719
+      ],
+      [
+        5035,
+        -9747
+      ],
+      [
+        5056,
+        -9844
+      ],
+      [
+        5068,
+        -9895
+      ],
+      [
+        5094,
+        -10016
+      ],
+      [
+        5109,
+        -10081
+      ],
+      [
+        5139,
+        -10218
+      ],
+      [
+        5143,
+        -10235
+      ],
+      [
+        5176,
+        -10389
+      ],
+      [
+        5199,
+        -10495
+      ],
+      [
+        5202,
+        -10511
+      ],
+      [
+        5231,
+        -10648
+      ],
+      [
+        5237,
+        -10679
+      ],
+      [
+        5279,
+        -10875
+      ],
+      [
+        5298,
+        -10968
+      ],
+      [
+        5327,
+        -11104
+      ],
+      [
+        5336,
+        -11145
+      ],
+      [
+        5364,
+        -11278
+      ],
+      [
+        5366,
+        -11283
+      ],
+      [
+        5392,
+        -11395
+      ],
+      [
+        5411,
+        -11475
+      ],
+      [
+        5439,
+        -11591
+      ],
+      [
+        5440,
+        -11598
+      ],
+      [
+        5476,
+        -11741
+      ],
+      [
+        5485,
+        -11777
+      ],
+      [
+        5521,
+        -11917
+      ],
+      [
+        5548,
+        -12013
+      ],
+      [
+        5592,
+        -12161
+      ]
+    ]
+  },
+  "clips": [
+    {
+      "clip_id": "2023_Belgian_Grand_Prix_CHALEC01_16_20230730_135755",
+      "driver_id": "CHALEC01",
+      "driver_number": 16,
+      "message_timestamp_utc": "2023-07-30T12:58:13.492000+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "So, top four we are on soft. First one on medium is Piastri. Seven cars total with medium, and no one hard.",
+      "transcription_chars": 107,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2023_Belgian_Grand_Prix_CHALEC01_16_20230730_143237",
+      "driver_id": "CHALEC01",
+      "driver_number": 16,
+      "message_timestamp_utc": "2023-07-30T13:33:21.532000+00:00",
+      "lap_number": 16,
+      "lap_assignment_confidence": "high",
+      "transcription": "Weather update. So, light rain expected in five minutes, arriving from turn 14 and lasting around 10 minutes.",
+      "transcription_chars": 109,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": 25.5,
+        "category": "Other",
+        "flag": null,
+        "scope": null,
+        "sector": null,
+        "message": "CAR 22 (TSU) TIME 1:52.963 DELETED - TRACK LIMITS AT TURN 9 LAP 14 15:29:44"
+      },
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 3091,
+        "y": -8588
+      },
+      "context": {
+        "lap_number": 16,
+        "date_start": "2023-07-30T13:32:18.282000+00:00",
+        "lap_duration": 112.064,
+        "sector_durations": [
+          32.475,
+          49.179,
+          30.41
+        ],
+        "i1_speed": 305,
+        "i2_speed": 190,
+        "st_speed": 306,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 2,
+        "tyre_age": 2,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 1,
+        "track_temp": 28.3,
+        "air_temp": 18.2,
+        "rainfall": false,
+        "humidity": 61.0,
+        "position": 3,
+        "gap_ahead": 4.818,
+        "gap_to_leader": 5.931,
+        "under_pressure": false,
+        "samples": 417,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 36.2737,
+        "throttle_variance": 39.1667,
+        "brake_applications": 10,
+        "throttle_reversals": 31,
+        "throttle_mean": 70.1655,
+        "speed_max": 317,
+        "speed_mean": 222.2926,
+        "lap_delta": -0.052,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Belgian_Grand_Prix_CHALEC01_16_20230730_143838",
+      "driver_id": "CHALEC01",
+      "driver_number": 16,
+      "message_timestamp_utc": "2023-07-30T13:38:57.387000+00:00",
+      "lap_number": 19,
+      "lap_assignment_confidence": "high",
+      "transcription": "And this rain will last for around 10 minutes.",
+      "transcription_chars": 46,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 3535,
+        "y": -8535
+      },
+      "context": {
+        "lap_number": 19,
+        "date_start": "2023-07-30T13:37:54.769000+00:00",
+        "lap_duration": 112.868,
+        "sector_durations": [
+          32.426,
+          49.609,
+          30.833
+        ],
+        "i1_speed": 305,
+        "i2_speed": 192,
+        "st_speed": null,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 2,
+        "tyre_age": 5,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 28.2,
+        "air_temp": 18.1,
+        "rainfall": false,
+        "humidity": 61.0,
+        "position": 3,
+        "gap_ahead": 6.526,
+        "gap_to_leader": 8.852,
+        "under_pressure": false,
+        "samples": 420,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 34.9927,
+        "throttle_variance": 37.0054,
+        "brake_applications": 9,
+        "throttle_reversals": 31,
+        "throttle_mean": 72.1476,
+        "speed_max": 316,
+        "speed_mean": 222.2595,
+        "lap_delta": 0.0,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Belgian_Grand_Prix_CHALEC01_16_20230730_152843",
+      "driver_id": "CHALEC01",
+      "driver_number": 16,
+      "message_timestamp_utc": "2023-07-30T14:29:10.135000+00:00",
+      "lap_number": 44,
+      "lap_assignment_confidence": "high",
+      "transcription": "Good job. You've done a good job. Well managed.",
+      "transcription_chars": 47,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": 21.9,
+        "category": "Flag",
+        "flag": "CLEAR",
+        "scope": "Sector",
+        "sector": 16,
+        "message": "CLEAR IN TRACK SECTOR 16"
+      },
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": {
+        "lap_number": 44,
+        "date_start": "2023-07-30T14:24:55.232000+00:00",
+        "lap_duration": 113.706,
+        "sector_durations": [
+          32.56,
+          50.379,
+          30.767
+        ],
+        "i1_speed": 307,
+        "i2_speed": 192,
+        "st_speed": 307,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "SOFT",
+        "stint_number": 3,
+        "tyre_age": 15,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 8,
+        "track_temp": 28.4,
+        "air_temp": 18.8,
+        "rainfall": false,
+        "humidity": 61.0,
+        "position": 3,
+        "gap_ahead": 7.756,
+        "gap_to_leader": 29.132,
+        "under_pressure": false,
+        "samples": 867,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 47.2604,
+        "throttle_variance": 46.8603,
+        "brake_applications": 15,
+        "throttle_reversals": 39,
+        "throttle_mean": 49.0058,
+        "speed_max": 318,
+        "speed_mean": 119.1626,
+        "lap_delta": null,
+        "excluded_reason": "non_green"
+      }
+    },
+    {
+      "clip_id": "2023_Belgian_Grand_Prix_CHALEC01_16_20230730_152856",
+      "driver_id": "CHALEC01",
+      "driver_number": 16,
+      "message_timestamp_utc": "2023-07-30T14:29:10.838000+00:00",
+      "lap_number": 44,
+      "lap_assignment_confidence": "high",
+      "transcription": "Good job. You've done a good job. Well managed. And P3, P3, reminder no in lab, no in lab.",
+      "transcription_chars": 90,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": 21.2,
+        "category": "Flag",
+        "flag": "CLEAR",
+        "scope": "Sector",
+        "sector": 16,
+        "message": "CLEAR IN TRACK SECTOR 16"
+      },
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": {
+        "lap_number": 44,
+        "date_start": "2023-07-30T14:24:55.232000+00:00",
+        "lap_duration": 113.706,
+        "sector_durations": [
+          32.56,
+          50.379,
+          30.767
+        ],
+        "i1_speed": 307,
+        "i2_speed": 192,
+        "st_speed": 307,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "SOFT",
+        "stint_number": 3,
+        "tyre_age": 15,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 8,
+        "track_temp": 28.4,
+        "air_temp": 18.8,
+        "rainfall": false,
+        "humidity": 61.0,
+        "position": 3,
+        "gap_ahead": 7.756,
+        "gap_to_leader": 29.132,
+        "under_pressure": false,
+        "samples": 867,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 47.2604,
+        "throttle_variance": 46.8603,
+        "brake_applications": 15,
+        "throttle_reversals": 39,
+        "throttle_mean": 49.0058,
+        "speed_max": 318,
+        "speed_mean": 119.1626,
+        "lap_delta": null,
+        "excluded_reason": "non_green"
+      }
+    },
+    {
+      "clip_id": "2023_Belgian_Grand_Prix_CHALEC01_16_20230730_152914",
+      "driver_id": "CHALEC01",
+      "driver_number": 16,
+      "message_timestamp_utc": "2023-07-30T14:29:45.244000+00:00",
+      "lap_number": 44,
+      "lap_assignment_confidence": "high",
+      "transcription": "Thank you.",
+      "transcription_chars": 10,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": -13.2,
+        "category": "Flag",
+        "flag": "CLEAR",
+        "scope": "Sector",
+        "sector": 16,
+        "message": "CLEAR IN TRACK SECTOR 16"
+      },
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": {
+        "lap_number": 44,
+        "date_start": "2023-07-30T14:24:55.232000+00:00",
+        "lap_duration": 113.706,
+        "sector_durations": [
+          32.56,
+          50.379,
+          30.767
+        ],
+        "i1_speed": 307,
+        "i2_speed": 192,
+        "st_speed": 307,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "SOFT",
+        "stint_number": 3,
+        "tyre_age": 15,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 8,
+        "track_temp": 28.4,
+        "air_temp": 18.8,
+        "rainfall": false,
+        "humidity": 61.0,
+        "position": 3,
+        "gap_ahead": 7.756,
+        "gap_to_leader": 29.132,
+        "under_pressure": false,
+        "samples": 867,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 47.2604,
+        "throttle_variance": 46.8603,
+        "brake_applications": 15,
+        "throttle_reversals": 39,
+        "throttle_mean": 49.0058,
+        "speed_max": 318,
+        "speed_mean": 119.1626,
+        "lap_delta": null,
+        "excluded_reason": "non_green"
+      }
+    }
+  ]
+}

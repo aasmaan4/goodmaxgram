@@ -1,0 +1,390 @@
+{
+  "race_id": "2023_Spanish_Grand_Prix",
+  "driver_id": "OSCPIA01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 802.9,
+    "driver": 2763.7
+  },
+  "decision_boundary_hz": 1783.3,
+  "separation_ratio": 4.9,
+  "segments_pooled": 24,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Spanish_Grand_Prix_OSCPIA01_81_20230604_131557",
+      "lap_number": null,
+      "transcription": "And Oscar will need a big lift into turn 10 for PU temperatures to protect the launch. How's the front wing flap? Copy. Front wing feels okay. I think it's a bit on the nose, but it's kind of ready for the front left a little bit, so I think it's in a sensible place.",
+      "segments": [
+        {
+          "start": 0.111,
+          "end": 0.924,
+          "hnr": 7.299,
+          "centroid": 890.4,
+          "channel": "engineer",
+          "duration_s": 0.813
+        },
+        {
+          "start": 4.431,
+          "end": 4.964,
+          "hnr": 8.663,
+          "centroid": 706.8,
+          "channel": "engineer",
+          "duration_s": 0.533
+        },
+        {
+          "start": 6.657,
+          "end": 10.977,
+          "hnr": 4.497,
+          "centroid": 2799.6,
+          "channel": "driver",
+          "duration_s": 4.32
+        },
+        {
+          "start": 10.991,
+          "end": 13.031,
+          "hnr": 10.411,
+          "centroid": 1164.8,
+          "channel": "engineer",
+          "duration_s": 2.04
+        },
+        {
+          "start": 13.497,
+          "end": 19.657,
+          "hnr": 6.495,
+          "centroid": 2124.2,
+          "channel": "driver",
+          "duration_s": 6.16
+        }
+      ],
+      "driver_speech_s": 10.48,
+      "engineer_speech_s": 3.386,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 10.48,
+        "voiced_s": 10.373,
+        "f0_mean": 125.1571,
+        "f0_std": 20.3299,
+        "f0_range": 82.2346,
+        "voiced_fraction": 0.3269,
+        "rms_mean": 0.0561,
+        "intensity_mean": 65.3912,
+        "intensity_std": 5.6076,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1237,
+        "shimmer": 10.0552,
+        "hnr": 2.804,
+        "word_count": 42,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1938,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 3.386,
+        "voiced_s": 3.28,
+        "f0_mean": 126.2888,
+        "f0_std": 11.5045,
+        "f0_range": 37.3195,
+        "voiced_fraction": 0.5393,
+        "rms_mean": 0.0769,
+        "intensity_mean": 67.4444,
+        "intensity_std": 7.2112,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7272,
+        "shimmer": 9.8008,
+        "hnr": 8.3552,
+        "word_count": 13,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7379,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Spanish_Grand_Prix_OSCPIA01_81_20230604_143516",
+      "lap_number": 24,
+      "transcription": "And Oscar confirming the tyre degradation is all thermal, not worried about wear, not worried about graining on this tyre, it's all about thermal management.",
+      "segments": [
+        {
+          "start": 1.336,
+          "end": 2.269,
+          "hnr": 5.164,
+          "centroid": 887.0,
+          "channel": "engineer",
+          "duration_s": 0.933
+        },
+        {
+          "start": 2.936,
+          "end": 3.696,
+          "hnr": 6.997,
+          "centroid": 873.5,
+          "channel": "engineer",
+          "duration_s": 0.76
+        },
+        {
+          "start": 4.736,
+          "end": 6.256,
+          "hnr": 8.674,
+          "centroid": 630.35,
+          "channel": "engineer",
+          "duration_s": 1.52
+        },
+        {
+          "start": 6.949,
+          "end": 7.469,
+          "hnr": 9.357,
+          "centroid": 613.0,
+          "channel": "engineer",
+          "duration_s": 0.52
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.733,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.733,
+        "voiced_s": 3.533,
+        "f0_mean": 117.5497,
+        "f0_std": 13.1294,
+        "f0_range": 32.4675,
+        "voiced_fraction": 0.6847,
+        "rms_mean": 0.1053,
+        "intensity_mean": 71.0539,
+        "intensity_std": 6.4197,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9028,
+        "shimmer": 11.7799,
+        "hnr": 7.8316,
+        "word_count": 25,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3913,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2023_Spanish_Grand_Prix_OSCPIA01_81_20230604_150351",
+      "lap_number": 45,
+      "transcription": "Okay Oscar this is P11 there are opportunities ahead with cars who pitted before you",
+      "segments": [
+        {
+          "start": 1.285,
+          "end": 3.432,
+          "hnr": 7.683,
+          "centroid": 579.867,
+          "channel": "engineer",
+          "duration_s": 2.147
+        },
+        {
+          "start": 4.445,
+          "end": 4.819,
+          "hnr": 6.417,
+          "centroid": 644.2,
+          "channel": "engineer",
+          "duration_s": 0.374
+        },
+        {
+          "start": 5.152,
+          "end": 5.632,
+          "hnr": 8.134,
+          "centroid": 552.8,
+          "channel": "engineer",
+          "duration_s": 0.48
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.001,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.001,
+        "voiced_s": 2.84,
+        "f0_mean": 114.9131,
+        "f0_std": 12.9121,
+        "f0_range": 48.1098,
+        "voiced_fraction": 0.5274,
+        "rms_mean": 0.1507,
+        "intensity_mean": 73.839,
+        "intensity_std": 7.0627,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9431,
+        "shimmer": 9.0217,
+        "hnr": 7.0488,
+        "word_count": 15,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3096,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Spanish_Grand_Prix_OSCPIA01_81_20230604_150842",
+      "lap_number": 49,
+      "transcription": "Here we have blue flags, Leclerc is one second behind Verstappen.",
+      "segments": [
+        {
+          "start": 1.565,
+          "end": 2.592,
+          "hnr": 3.597,
+          "centroid": 1043.6,
+          "channel": "engineer",
+          "duration_s": 1.027
+        },
+        {
+          "start": 3.205,
+          "end": 3.845,
+          "hnr": 7.376,
+          "centroid": 1152.3,
+          "channel": "engineer",
+          "duration_s": 0.64
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.667,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.667,
+        "voiced_s": 1.573,
+        "f0_mean": 122.9627,
+        "f0_std": 13.756,
+        "f0_range": 46.9893,
+        "voiced_fraction": 0.5231,
+        "rms_mean": 0.1283,
+        "intensity_mean": 72.2257,
+        "intensity_std": 6.2008,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.4944,
+        "shimmer": 14.9939,
+        "hnr": 5.3193,
+        "word_count": 11,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2689,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Spanish_Grand_Prix_OSCPIA01_81_20230604_150919",
+      "lap_number": 49,
+      "transcription": "Mustapen is on old tyres, he's not that quick, Hofsky. You may be able to stay in his DRS.",
+      "segments": [
+        {
+          "start": 2.081,
+          "end": 3.215,
+          "hnr": 8.736,
+          "centroid": 654.65,
+          "channel": "engineer",
+          "duration_s": 1.134
+        },
+        {
+          "start": 3.668,
+          "end": 5.828,
+          "hnr": 7.213,
+          "centroid": 862.15,
+          "channel": "engineer",
+          "duration_s": 2.16
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.294,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.294,
+        "voiced_s": 3.067,
+        "f0_mean": 123.1615,
+        "f0_std": 14.2805,
+        "f0_range": 40.9404,
+        "voiced_fraction": 0.7038,
+        "rms_mean": 0.1359,
+        "intensity_mean": 72.8919,
+        "intensity_std": 7.5056,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0629,
+        "shimmer": 10.2633,
+        "hnr": 7.561,
+        "word_count": 19,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1209,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Spanish_Grand_Prix_OSCPIA01_81_20230604_152545",
+      "lap_number": 62,
+      "transcription": "Is fuel still okay? Fuel is okay.",
+      "segments": [
+        {
+          "start": 1.629,
+          "end": 3.723,
+          "hnr": 1.177,
+          "centroid": 1776.5,
+          "channel": "engineer",
+          "duration_s": 2.094
+        },
+        {
+          "start": 3.989,
+          "end": 4.456,
+          "hnr": null,
+          "centroid": 3367.4,
+          "channel": "driver",
+          "duration_s": 0.467
+        },
+        {
+          "start": 4.683,
+          "end": 5.069,
+          "hnr": 8.85,
+          "centroid": 521.3,
+          "channel": "engineer",
+          "duration_s": 0.386
+        }
+      ],
+      "driver_speech_s": 0.467,
+      "engineer_speech_s": 2.48,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.48,
+        "voiced_s": 2.387,
+        "f0_mean": 120.4319,
+        "f0_std": 20.4182,
+        "f0_range": 53.8717,
+        "voiced_fraction": 0.5026,
+        "rms_mean": 0.1007,
+        "intensity_mean": 71.7966,
+        "intensity_std": 4.7252,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3596,
+        "shimmer": 12.924,
+        "hnr": 2.4601,
+        "word_count": 6,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2791,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    }
+  ]
+}

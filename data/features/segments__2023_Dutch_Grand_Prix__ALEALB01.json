@@ -1,0 +1,846 @@
+{
+  "race_id": "2023_Dutch_Grand_Prix",
+  "driver_id": "ALEALB01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 727.4,
+    "driver": 1899.3
+  },
+  "decision_boundary_hz": 1313.4,
+  "separation_ratio": 3.706,
+  "segments_pooled": 47,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_ALEALB01_23_20230827_141808",
+      "lap_number": null,
+      "transcription": "And Alex, we have a slow left front puncture.",
+      "segments": [
+        {
+          "start": 3.615,
+          "end": 5.055,
+          "hnr": 6.213,
+          "centroid": 536.7,
+          "channel": "engineer",
+          "duration_s": 1.44
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.44,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.44,
+        "voiced_s": 1.333,
+        "f0_mean": 127.2697,
+        "f0_std": 27.899,
+        "f0_range": 85.5806,
+        "voiced_fraction": 0.5179,
+        "rms_mean": 0.1242,
+        "intensity_mean": 71.508,
+        "intensity_std": 6.7151,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2984,
+        "shimmer": 11.2134,
+        "hnr": 6.6943,
+        "word_count": 9,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_ALEALB01_23_20230827_132103",
+      "lap_number": null,
+      "transcription": "Can we also just check my seat? There's a bit of heat coming up around my bum.",
+      "segments": [
+        {
+          "start": 1.843,
+          "end": 2.309,
+          "hnr": 6.243,
+          "centroid": 1297.2,
+          "channel": "engineer",
+          "duration_s": 0.466
+        },
+        {
+          "start": 2.896,
+          "end": 3.389,
+          "hnr": 8.612,
+          "centroid": 793.0,
+          "channel": "engineer",
+          "duration_s": 0.493
+        },
+        {
+          "start": 3.496,
+          "end": 3.896,
+          "hnr": 1.367,
+          "centroid": 2339.5,
+          "channel": "driver",
+          "duration_s": 0.4
+        },
+        {
+          "start": 4.296,
+          "end": 4.656,
+          "hnr": 4.354,
+          "centroid": 1554.8,
+          "channel": "driver",
+          "duration_s": 0.36
+        }
+      ],
+      "driver_speech_s": 0.76,
+      "engineer_speech_s": 0.959,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 0.959,
+        "voiced_s": 0.853,
+        "f0_mean": 113.8296,
+        "f0_std": 16.191,
+        "f0_range": 51.7698,
+        "voiced_fraction": 0.7534,
+        "rms_mean": 0.0953,
+        "intensity_mean": 70.9628,
+        "intensity_std": 4.8769,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4939,
+        "shimmer": 7.4353,
+        "hnr": 7.5242,
+        "word_count": 9,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3797,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_ALEALB01_23_20230827_140523",
+      "lap_number": 2,
+      "transcription": "Okay, six cars have pitted for Inter, but our aim is still to survive. Just three laps.",
+      "segments": [
+        {
+          "start": 1.643,
+          "end": 2.203,
+          "hnr": 3.761,
+          "centroid": 2349.6,
+          "channel": "driver",
+          "duration_s": 0.56
+        },
+        {
+          "start": 2.349,
+          "end": 2.763,
+          "hnr": 7.489,
+          "centroid": 562.1,
+          "channel": "engineer",
+          "duration_s": 0.414
+        },
+        {
+          "start": 4.243,
+          "end": 5.043,
+          "hnr": 7.871,
+          "centroid": 529.6,
+          "channel": "engineer",
+          "duration_s": 0.8
+        },
+        {
+          "start": 6.496,
+          "end": 6.909,
+          "hnr": 10.078,
+          "centroid": 557.8,
+          "channel": "engineer",
+          "duration_s": 0.413
+        }
+      ],
+      "driver_speech_s": 0.56,
+      "engineer_speech_s": 1.627,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.627,
+        "voiced_s": 1.533,
+        "f0_mean": 133.095,
+        "f0_std": 13.4975,
+        "f0_range": 27.8632,
+        "voiced_fraction": 0.5906,
+        "rms_mean": 0.137,
+        "intensity_mean": 73.0353,
+        "intensity_std": 6.773,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1962,
+        "shimmer": 12.9173,
+        "hnr": 8.5341,
+        "word_count": 13,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6432,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_ALEALB01_23_20230827_140907",
+      "lap_number": 4,
+      "transcription": "And then Magnussen behind on Inter. So Alexis is really good. These guys are going to have to pit again soon for dry.",
+      "segments": [
+        {
+          "start": 1.495,
+          "end": 2.601,
+          "hnr": 6.259,
+          "centroid": 636.4,
+          "channel": "engineer",
+          "duration_s": 1.106
+        },
+        {
+          "start": 4.668,
+          "end": 6.228,
+          "hnr": 5.276,
+          "centroid": 540.55,
+          "channel": "engineer",
+          "duration_s": 1.56
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.666,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.666,
+        "voiced_s": 2.493,
+        "f0_mean": 119.3112,
+        "f0_std": 10.2945,
+        "f0_range": 30.9401,
+        "voiced_fraction": 0.6238,
+        "rms_mean": 0.1224,
+        "intensity_mean": 72.4403,
+        "intensity_std": 6.6856,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.6166,
+        "shimmer": 17.012,
+        "hnr": 6.0388,
+        "word_count": 23,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4367,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_ALEALB01_23_20230827_141904",
+      "lap_number": 11,
+      "transcription": "HPP on, HPP on, and some people are now pitting back onto dries. They're going to struggle with warm up.",
+      "segments": [
+        {
+          "start": 1.496,
+          "end": 1.856,
+          "hnr": 2.058,
+          "centroid": 793.1,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 3.016,
+          "end": 3.376,
+          "hnr": 9.106,
+          "centroid": 549.8,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 3.816,
+          "end": 4.376,
+          "hnr": 3.389,
+          "centroid": 847.0,
+          "channel": "engineer",
+          "duration_s": 0.56
+        },
+        {
+          "start": 5.163,
+          "end": 5.536,
+          "hnr": 10.564,
+          "centroid": 556.2,
+          "channel": "engineer",
+          "duration_s": 0.373
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.653,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.653,
+        "voiced_s": 1.547,
+        "f0_mean": 142.556,
+        "f0_std": 16.4814,
+        "f0_range": 57.051,
+        "voiced_fraction": 0.6279,
+        "rms_mean": 0.1444,
+        "intensity_mean": 74.1063,
+        "intensity_std": 5.7107,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.4392,
+        "shimmer": 12.5607,
+        "hnr": 6.6491,
+        "word_count": 20,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5908,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_ALEALB01_23_20230827_143458",
+      "lap_number": 21,
+      "transcription": "So starting lap 21, our current plan is plan B plus 10, but that should be achievable.",
+      "segments": [
+        {
+          "start": 2.007,
+          "end": 2.487,
+          "hnr": 5.188,
+          "centroid": 968.6,
+          "channel": "engineer",
+          "duration_s": 0.48
+        },
+        {
+          "start": 2.78,
+          "end": 3.22,
+          "hnr": 9.381,
+          "centroid": 382.7,
+          "channel": "engineer",
+          "duration_s": 0.44
+        },
+        {
+          "start": 3.847,
+          "end": 4.207,
+          "hnr": 6.67,
+          "centroid": 497.0,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 7.74,
+          "end": 8.487,
+          "hnr": 2.675,
+          "centroid": 848.2,
+          "channel": "engineer",
+          "duration_s": 0.747
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.027,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.027,
+        "voiced_s": 1.92,
+        "f0_mean": 122.4298,
+        "f0_std": 9.7174,
+        "f0_range": 22.9467,
+        "voiced_fraction": 0.5346,
+        "rms_mean": 0.1122,
+        "intensity_mean": 71.5003,
+        "intensity_std": 5.9395,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.27,
+        "shimmer": 12.1679,
+        "hnr": 5.3651,
+        "word_count": 17,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6872,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_ALEALB01_23_20230827_143816",
+      "lap_number": 23,
+      "transcription": "What the f was that? Get a copy, Alex. We saw it. We're on it.",
+      "segments": [
+        {
+          "start": 3.109,
+          "end": 4.243,
+          "hnr": 36.723,
+          "centroid": 622.3,
+          "channel": "engineer",
+          "duration_s": 1.134
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.134,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.134,
+        "voiced_s": 1.04,
+        "f0_mean": 200.7187,
+        "f0_std": 26.5444,
+        "f0_range": 101.1367,
+        "voiced_fraction": 0.8621,
+        "rms_mean": 0.2875,
+        "intensity_mean": 81.5986,
+        "intensity_std": 4.982,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.2793,
+        "shimmer": 4.4406,
+        "hnr": 37.2906,
+        "word_count": 15,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_ALEALB01_23_20230827_143905",
+      "lap_number": 24,
+      "transcription": "What the f was that? Get a copy, Alex. We saw it. We're on it. Alex, we've reported it. Let's just get him next lap.",
+      "segments": [
+        {
+          "start": 2.645,
+          "end": 3.779,
+          "hnr": 37.697,
+          "centroid": 612.9,
+          "channel": "engineer",
+          "duration_s": 1.134
+        },
+        {
+          "start": 7.005,
+          "end": 7.432,
+          "hnr": 3.894,
+          "centroid": 566.4,
+          "channel": "engineer",
+          "duration_s": 0.427
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.561,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.561,
+        "voiced_s": 1.467,
+        "f0_mean": 191.0164,
+        "f0_std": 36.7428,
+        "f0_range": 135.4056,
+        "voiced_fraction": 0.7273,
+        "rms_mean": 0.2497,
+        "intensity_mean": 79.0854,
+        "intensity_std": 6.1523,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.3134,
+        "shimmer": 4.5508,
+        "hnr": 28.9827,
+        "word_count": 25,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6739,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_ALEALB01_23_20230827_145655",
+      "lap_number": 38,
+      "transcription": "Alex, we're in a really good place, so we're still extending. This is an awesome job.",
+      "segments": [
+        {
+          "start": 3.191,
+          "end": 4.377,
+          "hnr": 6.277,
+          "centroid": 635.7,
+          "channel": "engineer",
+          "duration_s": 1.186
+        },
+        {
+          "start": 5.017,
+          "end": 5.417,
+          "hnr": 6.752,
+          "centroid": 498.8,
+          "channel": "engineer",
+          "duration_s": 0.4
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.586,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.586,
+        "voiced_s": 1.44,
+        "f0_mean": 126.6548,
+        "f0_std": 6.5969,
+        "f0_range": 21.3034,
+        "voiced_fraction": 0.6504,
+        "rms_mean": 0.1337,
+        "intensity_mean": 72.5026,
+        "intensity_std": 7.0576,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1024,
+        "shimmer": 14.3435,
+        "hnr": 6.3264,
+        "word_count": 16,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2875,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_ALEALB01_23_20230827_151229",
+      "lap_number": 50,
+      "transcription": "Okay, Alex, so now P8. Hamilton and Piestri pitted behind us. Car ahead is Russell, four seconds on a really used hard. So at the moment, Alex, we think we're racing for P6, so P6 is on. Keep me updated about pace. Copy. If you can keep doing 15 zeros, that's perfect. That's too quick for us. Okay, copy, we'll discuss it.",
+      "segments": [
+        {
+          "start": 5.217,
+          "end": 6.124,
+          "hnr": 9.008,
+          "centroid": 771.05,
+          "channel": "engineer",
+          "duration_s": 0.907
+        },
+        {
+          "start": 7.111,
+          "end": 7.617,
+          "hnr": 12.394,
+          "centroid": 533.0,
+          "channel": "engineer",
+          "duration_s": 0.506
+        },
+        {
+          "start": 13.911,
+          "end": 16.111,
+          "hnr": 2.294,
+          "centroid": 1866.7,
+          "channel": "driver",
+          "duration_s": 2.2
+        },
+        {
+          "start": 19.431,
+          "end": 19.857,
+          "hnr": 12.238,
+          "centroid": 616.9,
+          "channel": "engineer",
+          "duration_s": 0.426
+        },
+        {
+          "start": 22.604,
+          "end": 23.164,
+          "hnr": -0.515,
+          "centroid": 2290.0,
+          "channel": "driver",
+          "duration_s": 0.56
+        }
+      ],
+      "driver_speech_s": 2.76,
+      "engineer_speech_s": 1.839,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.76,
+        "voiced_s": 2.667,
+        "f0_mean": 164.226,
+        "f0_std": 68.2457,
+        "f0_range": 182.3351,
+        "voiced_fraction": 0.447,
+        "rms_mean": 0.1457,
+        "intensity_mean": 73.2432,
+        "intensity_std": 5.8401,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3184,
+        "shimmer": 15.8944,
+        "hnr": 1.6632,
+        "word_count": 37,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": 0.7017,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 1.839,
+        "voiced_s": 1.707,
+        "f0_mean": 133.6341,
+        "f0_std": 12.5093,
+        "f0_range": 37.2915,
+        "voiced_fraction": 0.8542,
+        "rms_mean": 0.1279,
+        "intensity_mean": 72.4392,
+        "intensity_std": 6.8768,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.6272,
+        "shimmer": 12.2499,
+        "hnr": 10.5292,
+        "word_count": 25,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.8744,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_ALEALB01_23_20230827_151915",
+      "lap_number": 56,
+      "transcription": "Copy.",
+      "segments": [
+        {
+          "start": 1.468,
+          "end": 3.401,
+          "hnr": 22.865,
+          "centroid": 1407.6,
+          "channel": "driver",
+          "duration_s": 1.933
+        }
+      ],
+      "driver_speech_s": 1.933,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.933,
+        "voiced_s": 1.827,
+        "f0_mean": 188.7677,
+        "f0_std": 25.6227,
+        "f0_range": 34.491,
+        "voiced_fraction": 0.3775,
+        "rms_mean": 0.1405,
+        "intensity_mean": 71.9486,
+        "intensity_std": 7.1708,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4266,
+        "shimmer": 6.2732,
+        "hnr": 22.9909,
+        "word_count": 1,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_ALEALB01_23_20230827_153603",
+      "lap_number": 64,
+      "transcription": "So, Alex, we're going to get at least 10 minutes warning. If you want to jump out of the car, you can.",
+      "segments": [
+        {
+          "start": 1.629,
+          "end": 2.043,
+          "hnr": 3.202,
+          "centroid": 1396.3,
+          "channel": "driver",
+          "duration_s": 0.414
+        },
+        {
+          "start": 2.083,
+          "end": 2.589,
+          "hnr": 3.607,
+          "centroid": 1178.0,
+          "channel": "engineer",
+          "duration_s": 0.506
+        },
+        {
+          "start": 2.869,
+          "end": 3.523,
+          "hnr": 7.462,
+          "centroid": 781.4,
+          "channel": "engineer",
+          "duration_s": 0.654
+        }
+      ],
+      "driver_speech_s": 0.414,
+      "engineer_speech_s": 1.16,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.16,
+        "voiced_s": 1.053,
+        "f0_mean": 126.8355,
+        "f0_std": 9.9424,
+        "f0_range": 28.4182,
+        "voiced_fraction": 0.6292,
+        "rms_mean": 0.0616,
+        "intensity_mean": 66.9158,
+        "intensity_std": 5.3854,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.9294,
+        "shimmer": 15.2652,
+        "hnr": 4.9922,
+        "word_count": 16,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1944,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_ALEALB01_23_20230827_153654",
+      "lap_number": 64,
+      "transcription": "So sorry about all the changes at the end. We're just trying to prepare the car for these missions. We're trying to get as much tempo as we could. We've got another couple more ready for the restart. So can you go green 9 position 7 please? And then when that's done green 8 position 1. And tyre switch to inter which may change to full wet later on.",
+      "segments": [
+        {
+          "start": 1.363,
+          "end": 1.936,
+          "hnr": 4.513,
+          "centroid": 1898.6,
+          "channel": "driver",
+          "duration_s": 0.573
+        },
+        {
+          "start": 2.203,
+          "end": 3.176,
+          "hnr": 5.408,
+          "centroid": 1113.0,
+          "channel": "engineer",
+          "duration_s": 0.973
+        },
+        {
+          "start": 3.469,
+          "end": 3.923,
+          "hnr": 2.238,
+          "centroid": 1202.7,
+          "channel": "engineer",
+          "duration_s": 0.454
+        },
+        {
+          "start": 4.296,
+          "end": 4.776,
+          "hnr": 6.212,
+          "centroid": 1052.3,
+          "channel": "engineer",
+          "duration_s": 0.48
+        },
+        {
+          "start": 7.776,
+          "end": 8.816,
+          "hnr": 5.811,
+          "centroid": 700.9,
+          "channel": "engineer",
+          "duration_s": 1.04
+        },
+        {
+          "start": 11.669,
+          "end": 12.309,
+          "hnr": 4.051,
+          "centroid": 2521.0,
+          "channel": "driver",
+          "duration_s": 0.64
+        },
+        {
+          "start": 14.269,
+          "end": 14.723,
+          "hnr": 5.631,
+          "centroid": 1479.4,
+          "channel": "driver",
+          "duration_s": 0.454
+        },
+        {
+          "start": 15.776,
+          "end": 16.336,
+          "hnr": 7.81,
+          "centroid": 1122.8,
+          "channel": "engineer",
+          "duration_s": 0.56
+        },
+        {
+          "start": 18.389,
+          "end": 18.789,
+          "hnr": 5.976,
+          "centroid": 1788.8,
+          "channel": "driver",
+          "duration_s": 0.4
+        }
+      ],
+      "driver_speech_s": 2.067,
+      "engineer_speech_s": 3.507,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.067,
+        "voiced_s": 1.973,
+        "f0_mean": 140.2913,
+        "f0_std": 57.8777,
+        "f0_range": 230.9426,
+        "voiced_fraction": 0.3889,
+        "rms_mean": 0.0538,
+        "intensity_mean": 64.8416,
+        "intensity_std": 4.9072,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2398,
+        "shimmer": 13.5895,
+        "hnr": 4.6889,
+        "word_count": 26,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.8814,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      },
+      "engineer_prosody": {
+        "duration_s": 3.507,
+        "voiced_s": 3.36,
+        "f0_mean": 130.862,
+        "f0_std": 15.0573,
+        "f0_range": 40.1613,
+        "voiced_fraction": 0.4801,
+        "rms_mean": 0.0612,
+        "intensity_mean": 66.2082,
+        "intensity_std": 6.0235,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.9952,
+        "shimmer": 14.2603,
+        "hnr": 3.8963,
+        "word_count": 43,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7519,
+        "word_count_estimated": true,
+        "segments_spliced": 5
+      }
+    },
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_ALEALB01_23_20230827_162306",
+      "lap_number": 70,
+      "transcription": "Mode 9 when you can for performance.",
+      "segments": [
+        {
+          "start": 2.307,
+          "end": 2.68,
+          "hnr": 8.368,
+          "centroid": 635.6,
+          "channel": "engineer",
+          "duration_s": 0.373
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.373,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    }
+  ]
+}

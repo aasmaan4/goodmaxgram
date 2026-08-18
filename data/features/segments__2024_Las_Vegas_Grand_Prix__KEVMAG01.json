@@ -1,0 +1,455 @@
+{
+  "race_id": "2024_Las_Vegas_Grand_Prix",
+  "driver_id": "KEVMAG01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 920.0,
+    "driver": 1805.8
+  },
+  "decision_boundary_hz": 1362.9,
+  "separation_ratio": 3.594,
+  "segments_pooled": 23,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2024_Las_Vegas_Grand_Prix_KEVMAG01_20_20241123_232047",
+      "lap_number": null,
+      "transcription": "When you come to a stop, node RS for the start.",
+      "segments": [
+        {
+          "start": 1.419,
+          "end": 3.379,
+          "hnr": 5.937,
+          "centroid": 1320.3,
+          "channel": "engineer",
+          "duration_s": 1.96
+        },
+        {
+          "start": 3.392,
+          "end": 3.779,
+          "hnr": 8.121,
+          "centroid": 1617.5,
+          "channel": "driver",
+          "duration_s": 0.387
+        }
+      ],
+      "driver_speech_s": 0.387,
+      "engineer_speech_s": 1.96,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.96,
+        "voiced_s": 1.867,
+        "f0_mean": 117.8102,
+        "f0_std": 13.6697,
+        "f0_range": 43.7401,
+        "voiced_fraction": 0.4052,
+        "rms_mean": 0.0929,
+        "intensity_mean": 69.8902,
+        "intensity_std": 6.853,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8774,
+        "shimmer": 10.7345,
+        "hnr": 5.9458,
+        "word_count": 9,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Las_Vegas_Grand_Prix_KEVMAG01_20_20241124_000632",
+      "lap_number": 2,
+      "transcription": "Long way to go. So five cars behind Perez, first one.",
+      "segments": [
+        {
+          "start": 1.241,
+          "end": 1.601,
+          "hnr": 5.983,
+          "centroid": 652.6,
+          "channel": "engineer",
+          "duration_s": 0.36
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.36,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Las_Vegas_Grand_Prix_KEVMAG01_20_20241123_221339",
+      "lap_number": 7,
+      "transcription": "Lawson moving in a straight line when I was sleep dreaming. You know, he was reacting.",
+      "segments": [
+        {
+          "start": 2.335,
+          "end": 3.148,
+          "hnr": 11.085,
+          "centroid": 1102.0,
+          "channel": "engineer",
+          "duration_s": 0.813
+        },
+        {
+          "start": 4.015,
+          "end": 5.455,
+          "hnr": 7.323,
+          "centroid": 1902.4,
+          "channel": "driver",
+          "duration_s": 1.44
+        },
+        {
+          "start": 6.441,
+          "end": 7.015,
+          "hnr": 8.373,
+          "centroid": 1443.2,
+          "channel": "driver",
+          "duration_s": 0.574
+        }
+      ],
+      "driver_speech_s": 2.014,
+      "engineer_speech_s": 0.813,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.014,
+        "voiced_s": 1.92,
+        "f0_mean": 192.3133,
+        "f0_std": 28.0142,
+        "f0_range": 91.9887,
+        "voiced_fraction": 0.7975,
+        "rms_mean": 0.1417,
+        "intensity_mean": 75.2418,
+        "intensity_std": 5.2147,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0176,
+        "shimmer": 9.1848,
+        "hnr": 7.4867,
+        "word_count": 11,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3287,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 0.813,
+        "voiced_s": 0.707,
+        "f0_mean": 206.7781,
+        "f0_std": 15.3923,
+        "f0_range": 53.5091,
+        "voiced_fraction": 0.8226,
+        "rms_mean": 0.1391,
+        "intensity_mean": 73.688,
+        "intensity_std": 7.6577,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5747,
+        "shimmer": 5.9916,
+        "hnr": 10.4737,
+        "word_count": 5,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Las_Vegas_Grand_Prix_KEVMAG01_20_20241124_003249",
+      "lap_number": 18,
+      "transcription": "The hearts do need management, Kev. The hearts do need management.",
+      "segments": [
+        {
+          "start": 1.377,
+          "end": 1.897,
+          "hnr": 8.05,
+          "centroid": 2187.4,
+          "channel": "driver",
+          "duration_s": 0.52
+        },
+        {
+          "start": 2.457,
+          "end": 2.911,
+          "hnr": 3.262,
+          "centroid": 1707.0,
+          "channel": "driver",
+          "duration_s": 0.454
+        },
+        {
+          "start": 3.204,
+          "end": 3.591,
+          "hnr": 7.034,
+          "centroid": 1653.1,
+          "channel": "driver",
+          "duration_s": 0.387
+        },
+        {
+          "start": 3.977,
+          "end": 4.444,
+          "hnr": 3.439,
+          "centroid": 1476.9,
+          "channel": "driver",
+          "duration_s": 0.467
+        }
+      ],
+      "driver_speech_s": 1.828,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.828,
+        "voiced_s": 1.733,
+        "f0_mean": 130.7299,
+        "f0_std": 13.5478,
+        "f0_range": 43.6169,
+        "voiced_fraction": 0.5664,
+        "rms_mean": 0.093,
+        "intensity_mean": 70.779,
+        "intensity_std": 5.8171,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9304,
+        "shimmer": 9.8345,
+        "hnr": 4.9432,
+        "word_count": 11,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.404,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Las_Vegas_Grand_Prix_KEVMAG01_20_20241124_013457",
+      "lap_number": 50,
+      "transcription": "I thought that was a brilliant drive from you, mate. In the circumstances, P12 is not enough of a result for that. Thanks very much.",
+      "segments": [
+        {
+          "start": 0.173,
+          "end": 0.773,
+          "hnr": 8.24,
+          "centroid": 890.2,
+          "channel": "engineer",
+          "duration_s": 0.6
+        },
+        {
+          "start": 1.08,
+          "end": 1.813,
+          "hnr": 8.139,
+          "centroid": 775.4,
+          "channel": "engineer",
+          "duration_s": 0.733
+        },
+        {
+          "start": 3.16,
+          "end": 3.72,
+          "hnr": 3.857,
+          "centroid": 2285.7,
+          "channel": "driver",
+          "duration_s": 0.56
+        },
+        {
+          "start": 3.76,
+          "end": 4.227,
+          "hnr": 5.024,
+          "centroid": 977.5,
+          "channel": "engineer",
+          "duration_s": 0.467
+        },
+        {
+          "start": 4.493,
+          "end": 5.013,
+          "hnr": 6.007,
+          "centroid": 1967.5,
+          "channel": "driver",
+          "duration_s": 0.52
+        },
+        {
+          "start": 5.227,
+          "end": 6.147,
+          "hnr": 4.575,
+          "centroid": 771.0,
+          "channel": "engineer",
+          "duration_s": 0.92
+        },
+        {
+          "start": 7.507,
+          "end": 7.907,
+          "hnr": 5.518,
+          "centroid": 1176.0,
+          "channel": "engineer",
+          "duration_s": 0.4
+        }
+      ],
+      "driver_speech_s": 1.08,
+      "engineer_speech_s": 3.12,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.08,
+        "voiced_s": 0.987,
+        "f0_mean": 108.2728,
+        "f0_std": 6.8411,
+        "f0_range": 19.0912,
+        "voiced_fraction": 0.3133,
+        "rms_mean": 0.0825,
+        "intensity_mean": 69.9412,
+        "intensity_std": 5.7157,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.443,
+        "shimmer": 15.3201,
+        "hnr": 4.208,
+        "word_count": 6,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4172,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 3.12,
+        "voiced_s": 3.027,
+        "f0_mean": 109.068,
+        "f0_std": 8.6428,
+        "f0_range": 26.9418,
+        "voiced_fraction": 0.6138,
+        "rms_mean": 0.098,
+        "intensity_mean": 71.122,
+        "intensity_std": 5.9112,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1759,
+        "shimmer": 16.1293,
+        "hnr": 6.4188,
+        "word_count": 19,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5966,
+        "word_count_estimated": true,
+        "segments_spliced": 5
+      }
+    },
+    {
+      "clip_id": "2024_Las_Vegas_Grand_Prix_KEVMAG01_20_20241124_013506",
+      "lap_number": 50,
+      "transcription": "So, Kev, you were the only guy able to do a one stop race. You did excellent management of the tyres. Yeah, yeah, yeah. That's not a good thing. That's not a good thing. Well, that's another thing, yeah.",
+      "segments": [
+        {
+          "start": 1.059,
+          "end": 2.125,
+          "hnr": 8.508,
+          "centroid": 678.45,
+          "channel": "engineer",
+          "duration_s": 1.066
+        },
+        {
+          "start": 3.112,
+          "end": 3.672,
+          "hnr": 7.238,
+          "centroid": 1052.3,
+          "channel": "engineer",
+          "duration_s": 0.56
+        },
+        {
+          "start": 4.019,
+          "end": 4.459,
+          "hnr": 4.315,
+          "centroid": 2098.5,
+          "channel": "driver",
+          "duration_s": 0.44
+        },
+        {
+          "start": 5.672,
+          "end": 7.165,
+          "hnr": 4.882,
+          "centroid": 1524.4,
+          "channel": "driver",
+          "duration_s": 1.493
+        },
+        {
+          "start": 7.192,
+          "end": 10.672,
+          "hnr": 5.025,
+          "centroid": 965.3,
+          "channel": "engineer",
+          "duration_s": 3.48
+        }
+      ],
+      "driver_speech_s": 1.933,
+      "engineer_speech_s": 5.106,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.933,
+        "voiced_s": 1.827,
+        "f0_mean": 112.6251,
+        "f0_std": 20.0109,
+        "f0_range": 55.7819,
+        "voiced_fraction": 0.4172,
+        "rms_mean": 0.1068,
+        "intensity_mean": 71.357,
+        "intensity_std": 5.9441,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.676,
+        "shimmer": 13.0957,
+        "hnr": 4.6123,
+        "word_count": 11,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3856,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 5.106,
+        "voiced_s": 4.987,
+        "f0_mean": 118.1436,
+        "f0_std": 12.0583,
+        "f0_range": 35.7495,
+        "voiced_fraction": 0.4321,
+        "rms_mean": 0.0982,
+        "intensity_mean": 69.3218,
+        "intensity_std": 7.0701,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1571,
+        "shimmer": 12.648,
+        "hnr": 5.717,
+        "word_count": 28,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4688,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2024_Las_Vegas_Grand_Prix_KEVMAG01_20_20241124_013518",
+      "lap_number": 50,
+      "transcription": "Thank you.",
+      "segments": [
+        {
+          "start": 0.055,
+          "end": 1.015,
+          "hnr": null,
+          "centroid": null,
+          "channel": "unknown",
+          "duration_s": 0.96
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    }
+  ]
+}

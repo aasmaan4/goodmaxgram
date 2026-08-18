@@ -1,0 +1,406 @@
+{
+  "race_id": "2024_Monaco_Grand_Prix",
+  "driver_id": "OSCPIA01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 838.0,
+    "driver": 1853.0
+  },
+  "decision_boundary_hz": 1345.5,
+  "separation_ratio": 4.848,
+  "segments_pooled": 24,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2024_Monaco_Grand_Prix_OSCPIA01_81_20240525_171518",
+      "lap_number": null,
+      "transcription": "Sorry for all the wolves.",
+      "segments": [
+        {
+          "start": 1.535,
+          "end": 2.561,
+          "hnr": 10.461,
+          "centroid": 904.1,
+          "channel": "engineer",
+          "duration_s": 1.026
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.026,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.026,
+        "voiced_s": 0.92,
+        "f0_mean": 152.2119,
+        "f0_std": 15.7204,
+        "f0_range": 44.9551,
+        "voiced_fraction": 0.8101,
+        "rms_mean": 0.1071,
+        "intensity_mean": 72.4769,
+        "intensity_std": 5.1785,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7068,
+        "shimmer": 8.6497,
+        "hnr": 10.5349,
+        "word_count": 5,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Monaco_Grand_Prix_OSCPIA01_81_20240526_153355",
+      "lap_number": null,
+      "transcription": "Check the floor on the right side. Add some contact. Is everyone okay in the crash? I believe everyone is okay.",
+      "segments": [
+        {
+          "start": 7.417,
+          "end": 7.871,
+          "hnr": 13.301,
+          "centroid": 685.0,
+          "channel": "engineer",
+          "duration_s": 0.454
+        },
+        {
+          "start": 9.164,
+          "end": 9.577,
+          "hnr": 5.49,
+          "centroid": 1185.9,
+          "channel": "engineer",
+          "duration_s": 0.413
+        },
+        {
+          "start": 11.191,
+          "end": 11.591,
+          "hnr": 11.141,
+          "centroid": 960.0,
+          "channel": "engineer",
+          "duration_s": 0.4
+        },
+        {
+          "start": 14.031,
+          "end": 14.977,
+          "hnr": 9.35,
+          "centroid": 531.0,
+          "channel": "engineer",
+          "duration_s": 0.946
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.213,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.213,
+        "voiced_s": 2.107,
+        "f0_mean": 117.6165,
+        "f0_std": 11.0966,
+        "f0_range": 33.9285,
+        "voiced_fraction": 0.7816,
+        "rms_mean": 0.0694,
+        "intensity_mean": 68.5414,
+        "intensity_std": 5.5344,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4626,
+        "shimmer": 10.7136,
+        "hnr": 9.8497,
+        "word_count": 21,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7073,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2024_Monaco_Grand_Prix_OSCPIA01_81_20240526_155317",
+      "lap_number": 7,
+      "transcription": "Oscar, we do see the impact of the damage. It looks like the error balance is sensible at least.",
+      "segments": [
+        {
+          "start": 4.003,
+          "end": 4.576,
+          "hnr": 8.659,
+          "centroid": 685.0,
+          "channel": "engineer",
+          "duration_s": 0.573
+        },
+        {
+          "start": 5.923,
+          "end": 6.696,
+          "hnr": 11.702,
+          "centroid": 603.4,
+          "channel": "engineer",
+          "duration_s": 0.773
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.346,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.346,
+        "voiced_s": 1.24,
+        "f0_mean": 126.4063,
+        "f0_std": 10.0871,
+        "f0_range": 33.1419,
+        "voiced_fraction": 0.8173,
+        "rms_mean": 0.1235,
+        "intensity_mean": 73.3841,
+        "intensity_std": 4.6466,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6072,
+        "shimmer": 10.21,
+        "hnr": 10.5531,
+        "word_count": 19,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5002,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Monaco_Grand_Prix_OSCPIA01_81_20240526_162958",
+      "lap_number": 35,
+      "transcription": "I feel like that strategy from Ferrari to try and catch us out with Carlos because I don't really get why they'd want to keep Russell in the window. The medium of Sainz was damaged on lap one, so he does not have a medium, only this hard and some soft. We think they want to avoid Lando trying anything.",
+      "segments": [
+        {
+          "start": 3.549,
+          "end": 4.323,
+          "hnr": 6.94,
+          "centroid": 1015.4,
+          "channel": "engineer",
+          "duration_s": 0.774
+        },
+        {
+          "start": 6.123,
+          "end": 6.483,
+          "hnr": 8.738,
+          "centroid": 894.0,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 7.603,
+          "end": 7.963,
+          "hnr": 3.753,
+          "centroid": 1970.4,
+          "channel": "driver",
+          "duration_s": 0.36
+        },
+        {
+          "start": 10.163,
+          "end": 11.736,
+          "hnr": 9.206,
+          "centroid": 739.8,
+          "channel": "engineer",
+          "duration_s": 1.573
+        },
+        {
+          "start": 12.936,
+          "end": 13.376,
+          "hnr": 8.524,
+          "centroid": 1575.3,
+          "channel": "driver",
+          "duration_s": 0.44
+        },
+        {
+          "start": 19.269,
+          "end": 20.456,
+          "hnr": 9.529,
+          "centroid": 757.2,
+          "channel": "engineer",
+          "duration_s": 1.187
+        },
+        {
+          "start": 20.669,
+          "end": 21.029,
+          "hnr": 3.308,
+          "centroid": 1633.4,
+          "channel": "driver",
+          "duration_s": 0.36
+        },
+        {
+          "start": 21.549,
+          "end": 21.909,
+          "hnr": 10.324,
+          "centroid": 482.7,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 22.269,
+          "end": 23.149,
+          "hnr": 10.149,
+          "centroid": 758.65,
+          "channel": "engineer",
+          "duration_s": 0.88
+        }
+      ],
+      "driver_speech_s": 1.16,
+      "engineer_speech_s": 5.134,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.16,
+        "voiced_s": 1.04,
+        "f0_mean": 128.5158,
+        "f0_std": 14.8412,
+        "f0_range": 51.5012,
+        "voiced_fraction": 0.4045,
+        "rms_mean": 0.0689,
+        "intensity_mean": 66.9975,
+        "intensity_std": 6.3034,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9058,
+        "shimmer": 15.1621,
+        "hnr": 5.0625,
+        "word_count": 11,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.9136,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": {
+        "duration_s": 5.134,
+        "voiced_s": 4.973,
+        "f0_mean": 126.3114,
+        "f0_std": 10.0951,
+        "f0_range": 36.8488,
+        "voiced_fraction": 0.7764,
+        "rms_mean": 0.0831,
+        "intensity_mean": 68.4917,
+        "intensity_std": 6.4254,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6148,
+        "shimmer": 10.5472,
+        "hnr": 9.6136,
+        "word_count": 49,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7381,
+        "word_count_estimated": true,
+        "segments_spliced": 6
+      }
+    },
+    {
+      "clip_id": "2024_Monaco_Grand_Prix_OSCPIA01_81_20240526_163651",
+      "lap_number": 40,
+      "transcription": "Doesn't really seem to be slowing down. They must be worried about something. Otherwise, I feel like it'd just be slowing down.",
+      "segments": [
+        {
+          "start": 3.18,
+          "end": 5.753,
+          "hnr": 4.562,
+          "centroid": 2120.4,
+          "channel": "driver",
+          "duration_s": 2.573
+        },
+        {
+          "start": 6.7,
+          "end": 7.273,
+          "hnr": 9.54,
+          "centroid": 942.7,
+          "channel": "engineer",
+          "duration_s": 0.573
+        },
+        {
+          "start": 9.073,
+          "end": 10.113,
+          "hnr": 6.507,
+          "centroid": 1058.1,
+          "channel": "engineer",
+          "duration_s": 1.04
+        },
+        {
+          "start": 10.167,
+          "end": 10.527,
+          "hnr": 4.566,
+          "centroid": 1965.6,
+          "channel": "driver",
+          "duration_s": 0.36
+        }
+      ],
+      "driver_speech_s": 2.933,
+      "engineer_speech_s": 1.613,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.933,
+        "voiced_s": 2.827,
+        "f0_mean": 128.4764,
+        "f0_std": 19.2839,
+        "f0_range": 76.4064,
+        "voiced_fraction": 0.4589,
+        "rms_mean": 0.0826,
+        "intensity_mean": 68.4902,
+        "intensity_std": 6.3532,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3495,
+        "shimmer": 13.7328,
+        "hnr": 4.3373,
+        "word_count": 14,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6008,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 1.613,
+        "voiced_s": 1.507,
+        "f0_mean": 121.4254,
+        "f0_std": 6.4522,
+        "f0_range": 19.302,
+        "voiced_fraction": 0.7698,
+        "rms_mean": 0.0719,
+        "intensity_mean": 68.6151,
+        "intensity_std": 5.5286,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7222,
+        "shimmer": 14.1249,
+        "hnr": 7.6194,
+        "word_count": 8,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5274,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Monaco_Grand_Prix_OSCPIA01_81_20240526_173226",
+      "lap_number": 78,
+      "transcription": "P2, lovely job. P2 in Monaco. I'll take it. Thanks everyone. Yeah, thanks everyone. Nice to get on the podium, thank you. Clearly still some things to work on.",
+      "segments": [
+        {
+          "start": 9.084,
+          "end": 9.511,
+          "hnr": 12.163,
+          "centroid": 1162.5,
+          "channel": "engineer",
+          "duration_s": 0.427
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.427,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    }
+  ]
+}

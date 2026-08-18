@@ -1,0 +1,513 @@
+{
+  "race_id": "2023_United_States_Grand_Prix",
+  "driver_id": "CARSAI01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 932.9,
+    "driver": 1759.8
+  },
+  "decision_boundary_hz": 1346.4,
+  "separation_ratio": 3.963,
+  "segments_pooled": 30,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_United_States_Grand_Prix_CARSAI01_55_20231022_201017",
+      "lap_number": 5,
+      "transcription": "I'm at 1.4 behind with the RS, 0.4. Yeah, he's too quick. Understood. Yeah, and him is Max 1.2.",
+      "segments": [
+        {
+          "start": 0.883,
+          "end": 1.709,
+          "hnr": 7.315,
+          "centroid": 994.0,
+          "channel": "engineer",
+          "duration_s": 0.826
+        },
+        {
+          "start": 2.016,
+          "end": 2.403,
+          "hnr": 4.525,
+          "centroid": 1832.8,
+          "channel": "driver",
+          "duration_s": 0.387
+        },
+        {
+          "start": 3.443,
+          "end": 4.203,
+          "hnr": 1.628,
+          "centroid": 1617.0,
+          "channel": "driver",
+          "duration_s": 0.76
+        },
+        {
+          "start": 6.309,
+          "end": 6.896,
+          "hnr": 5.397,
+          "centroid": 1532.4,
+          "channel": "driver",
+          "duration_s": 0.587
+        },
+        {
+          "start": 7.176,
+          "end": 7.549,
+          "hnr": 6.594,
+          "centroid": 1991.6,
+          "channel": "driver",
+          "duration_s": 0.373
+        }
+      ],
+      "driver_speech_s": 2.107,
+      "engineer_speech_s": 0.826,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.107,
+        "voiced_s": 2.013,
+        "f0_mean": 119.2957,
+        "f0_std": 11.5701,
+        "f0_range": 41.1989,
+        "voiced_fraction": 0.4545,
+        "rms_mean": 0.101,
+        "intensity_mean": 71.3099,
+        "intensity_std": 6.1213,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9811,
+        "shimmer": 13.0675,
+        "hnr": 4.1652,
+        "word_count": 14,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6192,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      },
+      "engineer_prosody": {
+        "duration_s": 0.826,
+        "voiced_s": 0.72,
+        "f0_mean": 127.3255,
+        "f0_std": 13.0251,
+        "f0_range": 36.1347,
+        "voiced_fraction": 0.5714,
+        "rms_mean": 0.1049,
+        "intensity_mean": 70.0103,
+        "intensity_std": 7.9213,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6624,
+        "shimmer": 9.0735,
+        "hnr": 7.4107,
+        "word_count": 5,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_CARSAI01_55_20231022_201800",
+      "lap_number": 9,
+      "transcription": "They are sliding a bit too much the front left in 16. The rest is here. Yeah, I can't kill it, but I'm trying to give you a rest of it something more. Good.",
+      "segments": [
+        {
+          "start": 0.365,
+          "end": 5.579,
+          "hnr": 2.935,
+          "centroid": 1551.9,
+          "channel": "driver",
+          "duration_s": 5.214
+        },
+        {
+          "start": 6.605,
+          "end": 8.419,
+          "hnr": 3.234,
+          "centroid": 1968.3,
+          "channel": "driver",
+          "duration_s": 1.814
+        }
+      ],
+      "driver_speech_s": 7.028,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 7.028,
+        "voiced_s": 6.933,
+        "f0_mean": 129.7499,
+        "f0_std": 28.9782,
+        "f0_range": 80.5796,
+        "voiced_fraction": 0.3596,
+        "rms_mean": 0.1096,
+        "intensity_mean": 71.3583,
+        "intensity_std": 5.92,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5891,
+        "shimmer": 10.2564,
+        "hnr": 2.9563,
+        "word_count": 34,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1274,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_CARSAI01_55_20231022_202924",
+      "lap_number": 16,
+      "transcription": "Yeah, check me with your flap. Okay, copy that and try to manage the throttle, the ball 17, 18. I will adjust with flap 0.1, 0.2 up. Let me know. 0.1. Copy, understood.",
+      "segments": [
+        {
+          "start": 0.524,
+          "end": 0.951,
+          "hnr": 0.004,
+          "centroid": 1662.5,
+          "channel": "driver",
+          "duration_s": 0.427
+        },
+        {
+          "start": 5.457,
+          "end": 5.924,
+          "hnr": 9.072,
+          "centroid": 1209.5,
+          "channel": "engineer",
+          "duration_s": 0.467
+        },
+        {
+          "start": 7.071,
+          "end": 8.071,
+          "hnr": 8.082,
+          "centroid": 909.0,
+          "channel": "engineer",
+          "duration_s": 1.0
+        },
+        {
+          "start": 11.777,
+          "end": 12.404,
+          "hnr": 1.562,
+          "centroid": 1631.7,
+          "channel": "driver",
+          "duration_s": 0.627
+        }
+      ],
+      "driver_speech_s": 1.054,
+      "engineer_speech_s": 1.467,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.054,
+        "voiced_s": 0.96,
+        "f0_mean": 141.4927,
+        "f0_std": 19.6738,
+        "f0_range": 55.882,
+        "voiced_fraction": 0.3086,
+        "rms_mean": 0.1041,
+        "intensity_mean": 72.4687,
+        "intensity_std": 4.7372,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.8165,
+        "shimmer": 14.2449,
+        "hnr": 0.8461,
+        "word_count": 14,
+        "insufficient_speech": true,
+        "low_snr": true,
+        "pause_ratio_timeline": 0.9113,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 1.467,
+        "voiced_s": 1.32,
+        "f0_mean": 100.3158,
+        "f0_std": 4.7251,
+        "f0_range": 14.8151,
+        "voiced_fraction": 0.7193,
+        "rms_mean": 0.0735,
+        "intensity_mean": 68.737,
+        "intensity_std": 6.3857,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4056,
+        "shimmer": 11.4016,
+        "hnr": 7.8858,
+        "word_count": 19,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4388,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_CARSAI01_55_20231022_205452",
+      "lap_number": 30,
+      "transcription": "What not do I need to go to? Extend for now, extend, that's the best bet. What not is extend, Ricky, be clear. Switch Sierra, switch Sierra plus two.",
+      "segments": [
+        {
+          "start": 6.937,
+          "end": 7.351,
+          "hnr": 2.531,
+          "centroid": 2069.6,
+          "channel": "driver",
+          "duration_s": 0.414
+        },
+        {
+          "start": 8.017,
+          "end": 8.431,
+          "hnr": 6.89,
+          "centroid": 697.2,
+          "channel": "engineer",
+          "duration_s": 0.414
+        },
+        {
+          "start": 12.777,
+          "end": 15.404,
+          "hnr": 7.449,
+          "centroid": 1746.6,
+          "channel": "driver",
+          "duration_s": 2.627
+        }
+      ],
+      "driver_speech_s": 3.041,
+      "engineer_speech_s": 0.414,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 3.041,
+        "voiced_s": 2.947,
+        "f0_mean": 130.4291,
+        "f0_std": 16.9307,
+        "f0_range": 43.1152,
+        "voiced_fraction": 0.3083,
+        "rms_mean": 0.0724,
+        "intensity_mean": 67.243,
+        "intensity_std": 6.3352,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9851,
+        "shimmer": 10.465,
+        "hnr": 4.3069,
+        "word_count": 26,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6408,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_CARSAI01_55_20231022_213114",
+      "lap_number": 52,
+      "transcription": "I see Norris is slow, no? Yeah, one second slower than us. Push. Let's go. Let's go.",
+      "segments": [
+        {
+          "start": 2.792,
+          "end": 3.165,
+          "hnr": 6.643,
+          "centroid": 961.9,
+          "channel": "engineer",
+          "duration_s": 0.373
+        },
+        {
+          "start": 6.779,
+          "end": 9.165,
+          "hnr": 7.095,
+          "centroid": 1763.15,
+          "channel": "driver",
+          "duration_s": 2.386
+        },
+        {
+          "start": 9.392,
+          "end": 9.939,
+          "hnr": 1.844,
+          "centroid": 1151.2,
+          "channel": "engineer",
+          "duration_s": 0.547
+        },
+        {
+          "start": 10.979,
+          "end": 11.352,
+          "hnr": 5.272,
+          "centroid": 1150.5,
+          "channel": "engineer",
+          "duration_s": 0.373
+        }
+      ],
+      "driver_speech_s": 2.386,
+      "engineer_speech_s": 1.293,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.386,
+        "voiced_s": 2.28,
+        "f0_mean": 132.0197,
+        "f0_std": 44.1947,
+        "f0_range": 41.953,
+        "voiced_fraction": 0.4064,
+        "rms_mean": 0.0841,
+        "intensity_mean": 69.0271,
+        "intensity_std": 5.8659,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1283,
+        "shimmer": 9.3506,
+        "hnr": 6.9217,
+        "word_count": 11,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 1.293,
+        "voiced_s": 1.173,
+        "f0_mean": 163.3472,
+        "f0_std": 43.6604,
+        "f0_range": 180.5863,
+        "voiced_fraction": 0.33,
+        "rms_mean": 0.1239,
+        "intensity_mean": 72.083,
+        "intensity_std": 6.0191,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.5916,
+        "shimmer": 10.6047,
+        "hnr": 3.8175,
+        "word_count": 6,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.8489,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_CARSAI01_55_20231022_213220",
+      "lap_number": 52,
+      "transcription": "You think you can do it? I'm gonna try for time. Let's go, let's go.",
+      "segments": [
+        {
+          "start": 3.297,
+          "end": 4.204,
+          "hnr": 7.143,
+          "centroid": 658.05,
+          "channel": "engineer",
+          "duration_s": 0.907
+        },
+        {
+          "start": 4.911,
+          "end": 5.297,
+          "hnr": 3.662,
+          "centroid": 890.3,
+          "channel": "engineer",
+          "duration_s": 0.386
+        },
+        {
+          "start": 6.351,
+          "end": 7.471,
+          "hnr": 5.359,
+          "centroid": 1256.45,
+          "channel": "engineer",
+          "duration_s": 1.12
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.413,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.413,
+        "voiced_s": 2.253,
+        "f0_mean": 136.7054,
+        "f0_std": 24.9823,
+        "f0_range": 72.6486,
+        "voiced_fraction": 0.5474,
+        "rms_mean": 0.1175,
+        "intensity_mean": 71.9263,
+        "intensity_std": 6.7034,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.4488,
+        "shimmer": 10.2297,
+        "hnr": 5.6035,
+        "word_count": 15,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4219,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_United_States_Grand_Prix_CARSAI01_55_20231022_214750",
+      "lap_number": 56,
+      "transcription": "Yeah, that was a strong race. Surprised. To be close to the Montlarender. Good job. My mods lock.",
+      "segments": [
+        {
+          "start": 1.167,
+          "end": 1.74,
+          "hnr": 7.251,
+          "centroid": 760.9,
+          "channel": "engineer",
+          "duration_s": 0.573
+        },
+        {
+          "start": 1.993,
+          "end": 2.433,
+          "hnr": 12.167,
+          "centroid": 1240.4,
+          "channel": "engineer",
+          "duration_s": 0.44
+        },
+        {
+          "start": 5.807,
+          "end": 6.273,
+          "hnr": 13.933,
+          "centroid": 523.2,
+          "channel": "engineer",
+          "duration_s": 0.466
+        },
+        {
+          "start": 9.687,
+          "end": 10.313,
+          "hnr": -0.658,
+          "centroid": 633.4,
+          "channel": "engineer",
+          "duration_s": 0.626
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.105,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.105,
+        "voiced_s": 2.0,
+        "f0_mean": 125.1805,
+        "f0_std": 13.045,
+        "f0_range": 35.5189,
+        "voiced_fraction": 0.6121,
+        "rms_mean": 0.1005,
+        "intensity_mean": 69.8649,
+        "intensity_std": 6.2958,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6136,
+        "shimmer": 8.8384,
+        "hnr": 10.4904,
+        "word_count": 18,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7698,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    }
+  ]
+}

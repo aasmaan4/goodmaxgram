@@ -70,15 +70,15 @@
     }
   ],
   "text_sentiment": {
-    "score": null,
-    "model_name": "not-run"
+    "score": 0.9763,
+    "model_name": "vaderSentiment"
   },
   "fusion": {
     "arousal": -1.4754,
-    "valence": 0.2536,
-    "label": "UNCERTAIN",
-    "confidence": 0.0,
-    "uncertain_reason": "no_speech",
+    "valence": 0.5437,
+    "label": "CALM",
+    "confidence": 0.564,
+    "uncertain_reason": null,
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -140,6 +140,8 @@
     ],
     "channel_mismatch": true,
     "effort_quality": null,
+    "trend_arousal": -0.1191,
+    "trend_valence": 0.4867,
     "arousal_ci": {
       "low": -3.053,
       "high": -1.684,
@@ -177,9 +179,10 @@
     "whisper_hallucination_suspected": false,
     "low_snr": false,
     "baseline_unstable": false,
-    "insufficient_speech": true,
+    "insufficient_speech": false,
     "confounded": false,
-    "speaker_suspect": false
+    "speaker_probability": 0.997,
+    "voiced_s": 1.4
   },
   "meta": {
     "schema_version": "1.0.0",
@@ -192,7 +195,7 @@
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-14T13:23:55+00:00",
+    "computed_at": "2026-08-18T11:19:21+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 1.494,
@@ -660,17 +663,15 @@
   },
   "advisory": {
     "radio_window": "OPEN",
-    "window_reason": "No restriction from this reading: there was not enough readable speech in this transmission; the state reading was refused, not produced; confidence 0.0 is below the 0.35 floor. Comms stay open deliberately \u2014 restricting a call on a reading this project has already called weak is the one failure that could do harm.",
+    "window_reason": "Close to this driver's normal. Good window for a full briefing.",
     "word_budget": 26,
     "intent": "unknown",
     "hazard_terms": [],
     "downplay_terms": [],
-    "overrides": [
-      "degraded"
-    ],
+    "overrides": [],
     "action": {
-      "headline": "No comms call from this clip \u2014 listen to it yourself.",
-      "rationale": "This is what the tool is for: it has surfaced a moment and declined to draw a conclusion from it. The audio and the transcript are on screen for exactly this case."
+      "headline": "Normal comms.",
+      "rationale": "Nothing in this transmission changes how you would already be working."
     },
     "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }

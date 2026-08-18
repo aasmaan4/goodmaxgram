@@ -1,0 +1,984 @@
+{
+  "meta": {
+    "race_id": "2024_Mexico_City_Grand_Prix",
+    "driver_id": "NICHUL01",
+    "driver_number": 27,
+    "session_key": 9625,
+    "meeting_key": 1248,
+    "gmt_offset": "-06:00:00",
+    "location": "Mexico City",
+    "meeting_name": "Mexico City Grand Prix",
+    "driver_full_name": "Nico HULKENBERG",
+    "driver_acronym": "HUL",
+    "team_name": "Haas F1 Team",
+    "headshot_url": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/N/NICHUL01_Nico_Hulkenberg/nichul01.png.transform/1col/image.png",
+    "source": "OpenF1 api.openf1.org/v1 (unofficial, not F1-affiliated)",
+    "track_outline": [
+      [
+        -878,
+        83
+      ],
+      [
+        -842,
+        84
+      ],
+      [
+        -798,
+        78
+      ],
+      [
+        -758,
+        64
+      ],
+      [
+        -729,
+        48
+      ],
+      [
+        -687,
+        13
+      ],
+      [
+        -654,
+        -33
+      ],
+      [
+        -634,
+        -80
+      ],
+      [
+        -627,
+        -1023
+      ],
+      [
+        -626,
+        -1096
+      ],
+      [
+        -625,
+        -938
+      ],
+      [
+        -621,
+        -1164
+      ],
+      [
+        -621,
+        -863
+      ],
+      [
+        -614,
+        -1224
+      ],
+      [
+        -612,
+        -748
+      ],
+      [
+        -611,
+        -181
+      ],
+      [
+        -604,
+        -595
+      ],
+      [
+        -603,
+        -235
+      ],
+      [
+        -600,
+        -1304
+      ],
+      [
+        -600,
+        -504
+      ],
+      [
+        -597,
+        -320
+      ],
+      [
+        -596,
+        -378
+      ],
+      [
+        -583,
+        -1364
+      ],
+      [
+        -542,
+        -1458
+      ],
+      [
+        -512,
+        -1503
+      ],
+      [
+        -469,
+        -1556
+      ],
+      [
+        -380,
+        -1637
+      ],
+      [
+        -275,
+        -1699
+      ],
+      [
+        -266,
+        -1703
+      ],
+      [
+        -122,
+        -1750
+      ],
+      [
+        -107,
+        -1754
+      ],
+      [
+        -24,
+        -1769
+      ],
+      [
+        1,
+        -1774
+      ],
+      [
+        135,
+        -1790
+      ],
+      [
+        168,
+        -1794
+      ],
+      [
+        282,
+        -1807
+      ],
+      [
+        377,
+        -1818
+      ],
+      [
+        488,
+        -1830
+      ],
+      [
+        550,
+        -1837
+      ],
+      [
+        687,
+        -1853
+      ],
+      [
+        734,
+        -1858
+      ],
+      [
+        783,
+        -1864
+      ],
+      [
+        944,
+        -1881
+      ],
+      [
+        1124,
+        -1901
+      ],
+      [
+        1237,
+        -1913
+      ],
+      [
+        1252,
+        -1915
+      ],
+      [
+        1414,
+        -1933
+      ],
+      [
+        1545,
+        -1947
+      ],
+      [
+        1641,
+        -1958
+      ],
+      [
+        1767,
+        -1973
+      ],
+      [
+        1832,
+        -1980
+      ],
+      [
+        2006,
+        -2002
+      ],
+      [
+        2017,
+        -2004
+      ],
+      [
+        2157,
+        -2023
+      ],
+      [
+        2209,
+        -2031
+      ],
+      [
+        2371,
+        -2055
+      ],
+      [
+        2469,
+        -2071
+      ],
+      [
+        2479,
+        -2073
+      ],
+      [
+        2665,
+        -2106
+      ],
+      [
+        2809,
+        -2134
+      ],
+      [
+        2857,
+        -2144
+      ],
+      [
+        3027,
+        -2182
+      ],
+      [
+        3141,
+        -2210
+      ],
+      [
+        3351,
+        -2269
+      ],
+      [
+        3449,
+        -2299
+      ],
+      [
+        3489,
+        -2311
+      ],
+      [
+        3596,
+        -2347
+      ],
+      [
+        3739,
+        -2399
+      ],
+      [
+        3841,
+        -2440
+      ],
+      [
+        3964,
+        -2494
+      ],
+      [
+        4178,
+        -2596
+      ],
+      [
+        4259,
+        -2637
+      ],
+      [
+        4447,
+        -2740
+      ],
+      [
+        4611,
+        -2843
+      ],
+      [
+        4795,
+        -3011
+      ],
+      [
+        4871,
+        -3118
+      ],
+      [
+        4944,
+        -3258
+      ],
+      [
+        4996,
+        -3376
+      ],
+      [
+        5048,
+        -3510
+      ],
+      [
+        5102,
+        -3625
+      ],
+      [
+        5155,
+        -3717
+      ],
+      [
+        5214,
+        -3802
+      ],
+      [
+        5334,
+        -3932
+      ],
+      [
+        5405,
+        -3987
+      ],
+      [
+        5494,
+        -4034
+      ],
+      [
+        5625,
+        -4078
+      ],
+      [
+        5771,
+        -4108
+      ],
+      [
+        5987,
+        -4123
+      ],
+      [
+        6093,
+        -4125
+      ],
+      [
+        6266,
+        -4128
+      ],
+      [
+        6434,
+        -4141
+      ],
+      [
+        10721,
+        -266
+      ],
+      [
+        10877,
+        -288
+      ],
+      [
+        10990,
+        -306
+      ],
+      [
+        11072,
+        -323
+      ],
+      [
+        11156,
+        -3875
+      ],
+      [
+        11221,
+        -365
+      ],
+      [
+        11311,
+        -3637
+      ],
+      [
+        11324,
+        -410
+      ],
+      [
+        11380,
+        -442
+      ],
+      [
+        11401,
+        -3493
+      ],
+      [
+        11461,
+        -505
+      ],
+      [
+        11487,
+        -3353
+      ],
+      [
+        11526,
+        -580
+      ],
+      [
+        11537,
+        -3267
+      ],
+      [
+        11551,
+        -622
+      ],
+      [
+        11565,
+        -1240
+      ],
+      [
+        11569,
+        -1162
+      ],
+      [
+        11576,
+        -1324
+      ],
+      [
+        11576,
+        -679
+      ],
+      [
+        11581,
+        -1086
+      ],
+      [
+        11590,
+        -1364
+      ],
+      [
+        11591,
+        -3173
+      ],
+      [
+        11592,
+        -1031
+      ],
+      [
+        11592,
+        -728
+      ],
+      [
+        11606,
+        -934
+      ],
+      [
+        11607,
+        -923
+      ],
+      [
+        11607,
+        -801
+      ],
+      [
+        11610,
+        -848
+      ],
+      [
+        11611,
+        -1407
+      ],
+      [
+        11645,
+        -3069
+      ],
+      [
+        11656,
+        -1470
+      ],
+      [
+        11710,
+        -1518
+      ],
+      [
+        11720,
+        -2916
+      ],
+      [
+        11792,
+        -2755
+      ],
+      [
+        11815,
+        -1588
+      ],
+      [
+        11865,
+        -2568
+      ],
+      [
+        11891,
+        -1643
+      ],
+      [
+        11907,
+        -2445
+      ],
+      [
+        11942,
+        -2330
+      ],
+      [
+        11948,
+        -1704
+      ],
+      [
+        11967,
+        -2238
+      ],
+      [
+        12003,
+        -2079
+      ],
+      [
+        12012,
+        -2010
+      ]
+    ]
+  },
+  "clips": [
+    {
+      "clip_id": "2024_Mexico_City_Grand_Prix_NICHUL01_27_20241027_152242",
+      "driver_id": "NICHUL01",
+      "driver_number": 27,
+      "message_timestamp_utc": "2024-10-27T20:22:57.722000+00:00",
+      "lap_number": 11,
+      "lap_assignment_confidence": "high",
+      "transcription": "I don't feel too happy. We always talk the same time. I mean, the front is not good, but the rear also. Struggling.",
+      "transcription_chars": 115,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -542,
+        "y": -1458
+      },
+      "context": {
+        "lap_number": 11,
+        "date_start": "2024-10-27T20:21:52.219000+00:00",
+        "lap_duration": 82.933,
+        "sector_durations": [
+          29.035,
+          32.445,
+          21.453
+        ],
+        "i1_speed": 283,
+        "i2_speed": 283,
+        "st_speed": 339,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 1,
+        "tyre_age": 10,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 1,
+        "track_temp": 36.6,
+        "air_temp": 20.1,
+        "rainfall": false,
+        "humidity": 50.0,
+        "position": 8,
+        "gap_ahead": 1.125,
+        "gap_to_leader": 6.301,
+        "under_pressure": false,
+        "samples": 306,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 41.574,
+        "throttle_variance": 43.2592,
+        "brake_applications": 10,
+        "throttle_reversals": 35,
+        "throttle_mean": 53.5033,
+        "speed_max": 338,
+        "speed_mean": 182.4869,
+        "lap_delta": 0.025,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Mexico_City_Grand_Prix_NICHUL01_27_20241027_154701",
+      "driver_id": "NICHUL01",
+      "driver_number": 27,
+      "message_timestamp_utc": "2024-10-27T20:47:11.058000+00:00",
+      "lap_number": 29,
+      "lap_assignment_confidence": "high",
+      "transcription": "This is a bit of a weird time.",
+      "transcription_chars": 30,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": {
+        "seconds_after_radio": -14.7,
+        "direction": "made",
+        "other_driver_number": 44,
+        "position": 6
+      },
+      "track_position": {
+        "x": 11710,
+        "y": -1518
+      },
+      "context": {
+        "lap_number": 29,
+        "date_start": "2024-10-27T20:46:52.401000+00:00",
+        "lap_duration": 86.75,
+        "sector_durations": [
+          29.224,
+          32.678,
+          24.848
+        ],
+        "i1_speed": 287,
+        "i2_speed": 281,
+        "st_speed": null,
+        "is_pit_out_lap": false,
+        "pit_duration": 23.077,
+        "compound": "MEDIUM",
+        "stint_number": 1,
+        "tyre_age": 28,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 39.3,
+        "air_temp": 21.0,
+        "rainfall": false,
+        "humidity": 49.0,
+        "position": 6,
+        "gap_ahead": 3.427,
+        "gap_to_leader": 36.416,
+        "under_pressure": false,
+        "samples": 322,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 43.2112,
+        "throttle_variance": 42.8717,
+        "brake_applications": 12,
+        "throttle_reversals": 37,
+        "throttle_mean": 53.3696,
+        "speed_max": 329,
+        "speed_mean": 175.2516,
+        "lap_delta": null,
+        "excluded_reason": "pit"
+      }
+    },
+    {
+      "clip_id": "2024_Mexico_City_Grand_Prix_NICHUL01_27_20241027_160803",
+      "driver_id": "NICHUL01",
+      "driver_number": 27,
+      "message_timestamp_utc": "2024-10-27T21:08:46.582000+00:00",
+      "lap_number": 44,
+      "lap_assignment_confidence": "high",
+      "transcription": "Okay, Nico, 28 laps to go. There's no more hard runners to overtake, so we are where we are. Piastri behind is quicker, but he's still like 10 behind. We'll see what kind of progress he makes.",
+      "transcription_chars": 192,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 3596,
+        "y": -2347
+      },
+      "context": {
+        "lap_number": 44,
+        "date_start": "2024-10-27T21:07:48.762000+00:00",
+        "lap_duration": 81.578,
+        "sector_durations": [
+          28.8,
+          31.768,
+          21.01
+        ],
+        "i1_speed": 289,
+        "i2_speed": 283,
+        "st_speed": 328,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 14,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 35.8,
+        "air_temp": 20.4,
+        "rainfall": false,
+        "humidity": 49.0,
+        "position": 8,
+        "gap_ahead": 3.983,
+        "gap_to_leader": 52.431,
+        "under_pressure": false,
+        "samples": 305,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 40.0,
+        "throttle_variance": 43.5922,
+        "brake_applications": 11,
+        "throttle_reversals": 33,
+        "throttle_mean": 55.7213,
+        "speed_max": 329,
+        "speed_mean": 188.9607,
+        "lap_delta": -0.153,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Mexico_City_Grand_Prix_NICHUL01_27_20241027_165544",
+      "driver_id": "NICHUL01",
+      "driver_number": 27,
+      "message_timestamp_utc": "2024-10-27T21:54:43.002000+00:00",
+      "lap_number": 70,
+      "lap_assignment_confidence": "high",
+      "transcription": "Looks like Kevin is gonna make it, right? Yes, Kevin's gonna hold on for P7.",
+      "transcription_chars": 76,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": -0.0,
+        "category": "Other",
+        "flag": null,
+        "scope": null,
+        "sector": null,
+        "message": "FIA STEWARDS: 10 SECOND TIME PENALTY FOR CAR 43 (COL) - CAUSING A COLLISION"
+      },
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": {
+        "lap_number": 70,
+        "date_start": "2024-10-27T21:43:07.802000+00:00",
+        "lap_duration": 85.874,
+        "sector_durations": [
+          29.071,
+          34.552,
+          22.251
+        ],
+        "i1_speed": 269,
+        "i2_speed": 293,
+        "st_speed": null,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 40,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 4,
+        "track_temp": 30.7,
+        "air_temp": 19.7,
+        "rainfall": false,
+        "humidity": 53.0,
+        "position": 9,
+        "gap_ahead": 13.999,
+        "gap_to_leader": 77.866,
+        "under_pressure": false,
+        "samples": 819,
+        "drs_open_fraction": 0.0208,
+        "drs_eligible": true,
+        "brake_variance": 30.6561,
+        "throttle_variance": 31.5124,
+        "brake_applications": 15,
+        "throttle_reversals": 93,
+        "throttle_mean": 24.9915,
+        "speed_max": 331,
+        "speed_mean": 133.3736,
+        "lap_delta": 4.811,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Mexico_City_Grand_Prix_NICHUL01_27_20241027_165550",
+      "driver_id": "NICHUL01",
+      "driver_number": 27,
+      "message_timestamp_utc": "2024-10-27T21:54:43.002000+00:00",
+      "lap_number": 70,
+      "lap_assignment_confidence": "high",
+      "transcription": "Awesome job, team. Nice weekend. Very, very good feeling. But I don't know, feeling wise, we need to have a deep look because we just didn't have the pace. Yeah, we agree, Nico. It's been the same struggle all weekend, so I think we'll work on some car stuff for next week. Just couldn't quite get what you wanted out of it. So, very good to get the P9.",
+      "transcription_chars": 353,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": -0.0,
+        "category": "Other",
+        "flag": null,
+        "scope": null,
+        "sector": null,
+        "message": "FIA STEWARDS: 10 SECOND TIME PENALTY FOR CAR 43 (COL) - CAUSING A COLLISION"
+      },
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": {
+        "lap_number": 70,
+        "date_start": "2024-10-27T21:43:07.802000+00:00",
+        "lap_duration": 85.874,
+        "sector_durations": [
+          29.071,
+          34.552,
+          22.251
+        ],
+        "i1_speed": 269,
+        "i2_speed": 293,
+        "st_speed": null,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 40,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 4,
+        "track_temp": 30.7,
+        "air_temp": 19.7,
+        "rainfall": false,
+        "humidity": 53.0,
+        "position": 9,
+        "gap_ahead": 13.999,
+        "gap_to_leader": 77.866,
+        "under_pressure": false,
+        "samples": 819,
+        "drs_open_fraction": 0.0208,
+        "drs_eligible": true,
+        "brake_variance": 30.6561,
+        "throttle_variance": 31.5124,
+        "brake_applications": 15,
+        "throttle_reversals": 93,
+        "throttle_mean": 24.9915,
+        "speed_max": 331,
+        "speed_mean": 133.3736,
+        "lap_delta": 4.811,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Mexico_City_Grand_Prix_NICHUL01_27_20241027_165618",
+      "driver_id": "NICHUL01",
+      "driver_number": 27,
+      "message_timestamp_utc": "2024-10-27T21:54:43.002000+00:00",
+      "lap_number": 70,
+      "lap_assignment_confidence": "high",
+      "transcription": "That's Kevin confirmed in P7, so double points again.",
+      "transcription_chars": 53,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": -0.0,
+        "category": "Other",
+        "flag": null,
+        "scope": null,
+        "sector": null,
+        "message": "FIA STEWARDS: 10 SECOND TIME PENALTY FOR CAR 43 (COL) - CAUSING A COLLISION"
+      },
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": {
+        "lap_number": 70,
+        "date_start": "2024-10-27T21:43:07.802000+00:00",
+        "lap_duration": 85.874,
+        "sector_durations": [
+          29.071,
+          34.552,
+          22.251
+        ],
+        "i1_speed": 269,
+        "i2_speed": 293,
+        "st_speed": null,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 40,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 4,
+        "track_temp": 30.7,
+        "air_temp": 19.7,
+        "rainfall": false,
+        "humidity": 53.0,
+        "position": 9,
+        "gap_ahead": 13.999,
+        "gap_to_leader": 77.866,
+        "under_pressure": false,
+        "samples": 819,
+        "drs_open_fraction": 0.0208,
+        "drs_eligible": true,
+        "brake_variance": 30.6561,
+        "throttle_variance": 31.5124,
+        "brake_applications": 15,
+        "throttle_reversals": 93,
+        "throttle_mean": 24.9915,
+        "speed_max": 331,
+        "speed_mean": 133.3736,
+        "lap_delta": 4.811,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Mexico_City_Grand_Prix_NICHUL01_27_20241027_165624",
+      "driver_id": "NICHUL01",
+      "driver_number": 27,
+      "message_timestamp_utc": "2024-10-27T21:54:43.002000+00:00",
+      "lap_number": 70,
+      "lap_assignment_confidence": "high",
+      "transcription": "Congrats team, awesome job, you deserve it, well done. Yeah, awesome.",
+      "transcription_chars": 69,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": -0.0,
+        "category": "Other",
+        "flag": null,
+        "scope": null,
+        "sector": null,
+        "message": "FIA STEWARDS: 10 SECOND TIME PENALTY FOR CAR 43 (COL) - CAUSING A COLLISION"
+      },
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": {
+        "lap_number": 70,
+        "date_start": "2024-10-27T21:43:07.802000+00:00",
+        "lap_duration": 85.874,
+        "sector_durations": [
+          29.071,
+          34.552,
+          22.251
+        ],
+        "i1_speed": 269,
+        "i2_speed": 293,
+        "st_speed": null,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 40,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 4,
+        "track_temp": 30.7,
+        "air_temp": 19.7,
+        "rainfall": false,
+        "humidity": 53.0,
+        "position": 9,
+        "gap_ahead": 13.999,
+        "gap_to_leader": 77.866,
+        "under_pressure": false,
+        "samples": 819,
+        "drs_open_fraction": 0.0208,
+        "drs_eligible": true,
+        "brake_variance": 30.6561,
+        "throttle_variance": 31.5124,
+        "brake_applications": 15,
+        "throttle_reversals": 93,
+        "throttle_mean": 24.9915,
+        "speed_max": 331,
+        "speed_mean": 133.3736,
+        "lap_delta": 4.811,
+        "excluded_reason": null
+      }
+    }
+  ]
+}

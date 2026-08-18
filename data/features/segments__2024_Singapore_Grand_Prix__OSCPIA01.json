@@ -1,0 +1,458 @@
+{
+  "race_id": "2024_Singapore_Grand_Prix",
+  "driver_id": "OSCPIA01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 907.3,
+    "driver": 1794.4
+  },
+  "decision_boundary_hz": 1350.8,
+  "separation_ratio": 3.789,
+  "segments_pooled": 27,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2024_Singapore_Grand_Prix_OSCPIA01_81_20240922_201936",
+      "lap_number": 10,
+      "transcription": "Oscar looks like plan B at the moment. Plan B.",
+      "segments": [
+        {
+          "start": 3.272,
+          "end": 4.085,
+          "hnr": 4.374,
+          "centroid": 925.0,
+          "channel": "engineer",
+          "duration_s": 0.813
+        },
+        {
+          "start": 4.845,
+          "end": 5.259,
+          "hnr": 6.888,
+          "centroid": 712.4,
+          "channel": "engineer",
+          "duration_s": 0.414
+        },
+        {
+          "start": 5.272,
+          "end": 5.752,
+          "hnr": 3.688,
+          "centroid": 1422.9,
+          "channel": "driver",
+          "duration_s": 0.48
+        }
+      ],
+      "driver_speech_s": 0.48,
+      "engineer_speech_s": 1.227,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.227,
+        "voiced_s": 1.133,
+        "f0_mean": 125.7317,
+        "f0_std": 22.1659,
+        "f0_range": 66.5997,
+        "voiced_fraction": 0.5895,
+        "rms_mean": 0.1413,
+        "intensity_mean": 73.8065,
+        "intensity_std": 6.1802,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.8629,
+        "shimmer": 13.6526,
+        "hnr": 5.3742,
+        "word_count": 7,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3825,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Singapore_Grand_Prix_OSCPIA01_81_20240922_204918",
+      "lap_number": 28,
+      "transcription": "Okay, mate, this is the race. Let's go.",
+      "segments": [
+        {
+          "start": 3.575,
+          "end": 4.348,
+          "hnr": 8.503,
+          "centroid": 1060.1,
+          "channel": "engineer",
+          "duration_s": 0.773
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.773,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Singapore_Grand_Prix_OSCPIA01_81_20240922_205833",
+      "lap_number": 34,
+      "transcription": "The target lap will be the plan C target lap. It will be the lap for plan C. Copy. Front ride, starting to struggle a bit.",
+      "segments": [
+        {
+          "start": 3.125,
+          "end": 3.592,
+          "hnr": 7.275,
+          "centroid": 780.0,
+          "channel": "engineer",
+          "duration_s": 0.467
+        },
+        {
+          "start": 4.885,
+          "end": 5.352,
+          "hnr": 6.96,
+          "centroid": 2109.1,
+          "channel": "driver",
+          "duration_s": 0.467
+        },
+        {
+          "start": 7.739,
+          "end": 8.392,
+          "hnr": 2.323,
+          "centroid": 1632.5,
+          "channel": "driver",
+          "duration_s": 0.653
+        },
+        {
+          "start": 9.072,
+          "end": 9.872,
+          "hnr": 5.467,
+          "centroid": 1778.0,
+          "channel": "driver",
+          "duration_s": 0.8
+        }
+      ],
+      "driver_speech_s": 1.92,
+      "engineer_speech_s": 0.467,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.92,
+        "voiced_s": 1.8,
+        "f0_mean": 136.4751,
+        "f0_std": 19.5104,
+        "f0_range": 70.6977,
+        "voiced_fraction": 0.5067,
+        "rms_mean": 0.121,
+        "intensity_mean": 72.0967,
+        "intensity_std": 6.0723,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.2895,
+        "shimmer": 9.997,
+        "hnr": 4.3989,
+        "word_count": 21,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.615,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Singapore_Grand_Prix_OSCPIA01_81_20240922_205943",
+      "lap_number": 35,
+      "transcription": "Oscar, we're tempted to stay out. That would mean you had to overtake Hamilton after the stop. How would that be? I'm sorry, it's a great idea.",
+      "segments": [
+        {
+          "start": 5.241,
+          "end": 6.001,
+          "hnr": 6.028,
+          "centroid": 902.5,
+          "channel": "engineer",
+          "duration_s": 0.76
+        },
+        {
+          "start": 9.281,
+          "end": 10.401,
+          "hnr": 5.77,
+          "centroid": 1275.4,
+          "channel": "engineer",
+          "duration_s": 1.12
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.88,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.88,
+        "voiced_s": 1.787,
+        "f0_mean": 139.5046,
+        "f0_std": 22.852,
+        "f0_range": 87.7734,
+        "voiced_fraction": 0.7007,
+        "rms_mean": 0.139,
+        "intensity_mean": 73.4066,
+        "intensity_std": 6.2801,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2029,
+        "shimmer": 11.1098,
+        "hnr": 5.6973,
+        "word_count": 27,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6357,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Singapore_Grand_Prix_OSCPIA01_81_20240922_210421",
+      "lap_number": 38,
+      "transcription": "Getting very tricky now.",
+      "segments": [
+        {
+          "start": 2.925,
+          "end": 3.965,
+          "hnr": 4.074,
+          "centroid": 1296.7,
+          "channel": "engineer",
+          "duration_s": 1.04
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.04,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.04,
+        "voiced_s": 0.947,
+        "f0_mean": 132.7046,
+        "f0_std": 21.0947,
+        "f0_range": 67.9436,
+        "voiced_fraction": 0.6375,
+        "rms_mean": 0.1346,
+        "intensity_mean": 73.691,
+        "intensity_std": 6.2673,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.385,
+        "shimmer": 14.6226,
+        "hnr": 3.9338,
+        "word_count": 4,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Singapore_Grand_Prix_OSCPIA01_81_20240922_214806",
+      "lap_number": 62,
+      "transcription": "Yes, let's go. P3. Well done, mate. Really good. Thank you. Well done on the strategy. Worked out nice. And enjoy a little break.",
+      "segments": [
+        {
+          "start": 2.751,
+          "end": 3.511,
+          "hnr": 4.565,
+          "centroid": 1348.3,
+          "channel": "engineer",
+          "duration_s": 0.76
+        },
+        {
+          "start": 4.564,
+          "end": 4.937,
+          "hnr": 7.649,
+          "centroid": 845.1,
+          "channel": "engineer",
+          "duration_s": 0.373
+        },
+        {
+          "start": 6.591,
+          "end": 7.377,
+          "hnr": 12.635,
+          "centroid": 656.1,
+          "channel": "engineer",
+          "duration_s": 0.786
+        },
+        {
+          "start": 10.524,
+          "end": 10.937,
+          "hnr": 11.444,
+          "centroid": 642.6,
+          "channel": "engineer",
+          "duration_s": 0.413
+        },
+        {
+          "start": 11.817,
+          "end": 12.271,
+          "hnr": 10.343,
+          "centroid": 659.4,
+          "channel": "engineer",
+          "duration_s": 0.454
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.786,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.786,
+        "voiced_s": 2.653,
+        "f0_mean": 144.6179,
+        "f0_std": 23.5675,
+        "f0_range": 86.5246,
+        "voiced_fraction": 0.6986,
+        "rms_mean": 0.1465,
+        "intensity_mean": 74.4988,
+        "intensity_std": 6.0084,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6209,
+        "shimmer": 9.3246,
+        "hnr": 9.6631,
+        "word_count": 24,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7074,
+        "word_count_estimated": true,
+        "segments_spliced": 5
+      }
+    },
+    {
+      "clip_id": "2024_Singapore_Grand_Prix_OSCPIA01_81_20240922_215754",
+      "lap_number": 62,
+      "transcription": "Yes, I just got a P3. Well done, mate. Really good. Yep, well done, everyone. I think that was the best I could have done today. So, thank you. Well done on the strategy. Worked out nicely. And, yeah, great points for the team. So, thank you. And enjoy a little break.",
+      "segments": [
+        {
+          "start": 1.747,
+          "end": 2.587,
+          "hnr": 4.517,
+          "centroid": 1333.6,
+          "channel": "engineer",
+          "duration_s": 0.84
+        },
+        {
+          "start": 3.64,
+          "end": 4.013,
+          "hnr": 7.745,
+          "centroid": 849.6,
+          "channel": "engineer",
+          "duration_s": 0.373
+        },
+        {
+          "start": 6.36,
+          "end": 6.987,
+          "hnr": 10.023,
+          "centroid": 1033.8,
+          "channel": "engineer",
+          "duration_s": 0.627
+        },
+        {
+          "start": 7.707,
+          "end": 9.013,
+          "hnr": 10.311,
+          "centroid": 977.25,
+          "channel": "engineer",
+          "duration_s": 1.306
+        },
+        {
+          "start": 9.573,
+          "end": 10.133,
+          "hnr": 6.86,
+          "centroid": 1980.9,
+          "channel": "driver",
+          "duration_s": 0.56
+        },
+        {
+          "start": 11.0,
+          "end": 11.547,
+          "hnr": 14.72,
+          "centroid": 540.3,
+          "channel": "engineer",
+          "duration_s": 0.547
+        },
+        {
+          "start": 14.947,
+          "end": 15.427,
+          "hnr": 11.774,
+          "centroid": 942.8,
+          "channel": "engineer",
+          "duration_s": 0.48
+        },
+        {
+          "start": 16.48,
+          "end": 16.84,
+          "hnr": 8.53,
+          "centroid": 1842.7,
+          "channel": "driver",
+          "duration_s": 0.36
+        },
+        {
+          "start": 19.04,
+          "end": 19.44,
+          "hnr": 11.462,
+          "centroid": 642.0,
+          "channel": "engineer",
+          "duration_s": 0.4
+        },
+        {
+          "start": 20.333,
+          "end": 20.773,
+          "hnr": 10.475,
+          "centroid": 653.6,
+          "channel": "engineer",
+          "duration_s": 0.44
+        }
+      ],
+      "driver_speech_s": 0.92,
+      "engineer_speech_s": 5.013,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 0.92,
+        "voiced_s": 0.827,
+        "f0_mean": 134.9139,
+        "f0_std": 9.1525,
+        "f0_range": 28.7338,
+        "voiced_fraction": 0.6857,
+        "rms_mean": 0.0662,
+        "intensity_mean": 68.7881,
+        "intensity_std": 4.4996,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8442,
+        "shimmer": 11.3596,
+        "hnr": 6.3735,
+        "word_count": 8,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.8734,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 5.013,
+        "voiced_s": 4.8,
+        "f0_mean": 138.66,
+        "f0_std": 18.9408,
+        "f0_range": 41.2302,
+        "voiced_fraction": 0.7789,
+        "rms_mean": 0.1378,
+        "intensity_mean": 74.0018,
+        "intensity_std": 6.2695,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4572,
+        "shimmer": 8.474,
+        "hnr": 10.336,
+        "word_count": 44,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7365,
+        "word_count_estimated": true,
+        "segments_spliced": 8
+      }
+    }
+  ]
+}

@@ -1,0 +1,703 @@
+{
+  "race_id": "2024_Japanese_Grand_Prix",
+  "driver_id": "CHALEC01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 736.6,
+    "driver": 1903.1
+  },
+  "decision_boundary_hz": 1319.9,
+  "separation_ratio": 3.381,
+  "segments_pooled": 41,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2024_Japanese_Grand_Prix_CHALEC01_16_20240407_061348",
+      "lap_number": 2,
+      "transcription": "So they are repairing the barriers. Okay, we believe around 15 to 20 minutes. Okay, and they will give us a 10 minute warning and it will be a standing start. Yes, you can.",
+      "segments": [
+        {
+          "start": 5.829,
+          "end": 6.469,
+          "hnr": 13.43,
+          "centroid": 1067.8,
+          "channel": "engineer",
+          "duration_s": 0.64
+        },
+        {
+          "start": 6.829,
+          "end": 7.363,
+          "hnr": 10.297,
+          "centroid": 1904.2,
+          "channel": "driver",
+          "duration_s": 0.534
+        },
+        {
+          "start": 7.789,
+          "end": 8.816,
+          "hnr": 13.624,
+          "centroid": 469.85,
+          "channel": "engineer",
+          "duration_s": 1.027
+        },
+        {
+          "start": 11.856,
+          "end": 12.336,
+          "hnr": 9.895,
+          "centroid": 711.1,
+          "channel": "engineer",
+          "duration_s": 0.48
+        },
+        {
+          "start": 12.949,
+          "end": 13.789,
+          "hnr": 11.53,
+          "centroid": 688.8,
+          "channel": "engineer",
+          "duration_s": 0.84
+        },
+        {
+          "start": 14.696,
+          "end": 15.069,
+          "hnr": 14.083,
+          "centroid": 468.9,
+          "channel": "engineer",
+          "duration_s": 0.373
+        },
+        {
+          "start": 15.496,
+          "end": 15.896,
+          "hnr": 10.139,
+          "centroid": 474.8,
+          "channel": "engineer",
+          "duration_s": 0.4
+        }
+      ],
+      "driver_speech_s": 0.534,
+      "engineer_speech_s": 3.76,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.76,
+        "voiced_s": 3.627,
+        "f0_mean": 138.2866,
+        "f0_std": 16.2669,
+        "f0_range": 47.2166,
+        "voiced_fraction": 0.899,
+        "rms_mean": 0.0992,
+        "intensity_mean": 71.5103,
+        "intensity_std": 5.336,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.375,
+        "shimmer": 9.7736,
+        "hnr": 12.4822,
+        "word_count": 30,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6265,
+        "word_count_estimated": true,
+        "segments_spliced": 6
+      }
+    },
+    {
+      "clip_id": "2024_Japanese_Grand_Prix_CHALEC01_16_20240407_063719",
+      "lap_number": 4,
+      "transcription": "And reset brake balance when you can.",
+      "segments": [
+        {
+          "start": 1.712,
+          "end": 2.392,
+          "hnr": 10.284,
+          "centroid": 1232.0,
+          "channel": "engineer",
+          "duration_s": 0.68
+        },
+        {
+          "start": 3.005,
+          "end": 3.632,
+          "hnr": 12.225,
+          "centroid": 842.0,
+          "channel": "engineer",
+          "duration_s": 0.627
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.307,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.307,
+        "voiced_s": 1.213,
+        "f0_mean": 140.0071,
+        "f0_std": 19.0137,
+        "f0_range": 56.67,
+        "voiced_fraction": 0.7426,
+        "rms_mean": 0.0834,
+        "intensity_mean": 70.1905,
+        "intensity_std": 4.3477,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6169,
+        "shimmer": 8.8654,
+        "hnr": 10.9,
+        "word_count": 7,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3193,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Japanese_Grand_Prix_CHALEC01_16_20240407_064342",
+      "lap_number": 8,
+      "transcription": "And we are going plan A, plan A, and time phase update when you can.",
+      "segments": [
+        {
+          "start": 1.924,
+          "end": 2.724,
+          "hnr": 10.459,
+          "centroid": 501.9,
+          "channel": "engineer",
+          "duration_s": 0.8
+        },
+        {
+          "start": 4.457,
+          "end": 4.817,
+          "hnr": 9.761,
+          "centroid": 635.9,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 7.391,
+          "end": 7.897,
+          "hnr": 9.712,
+          "centroid": 591.6,
+          "channel": "engineer",
+          "duration_s": 0.506
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.666,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.666,
+        "voiced_s": 1.56,
+        "f0_mean": 125.1292,
+        "f0_std": 22.4615,
+        "f0_range": 72.0824,
+        "voiced_fraction": 0.7538,
+        "rms_mean": 0.1298,
+        "intensity_mean": 73.7141,
+        "intensity_std": 5.6996,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9672,
+        "shimmer": 11.3005,
+        "hnr": 10.2476,
+        "word_count": 15,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7211,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2024_Japanese_Grand_Prix_CHALEC01_16_20240407_064717",
+      "lap_number": 10,
+      "transcription": "And very good job on Tanesh.",
+      "segments": [
+        {
+          "start": 1.747,
+          "end": 2.493,
+          "hnr": 13.065,
+          "centroid": 561.7,
+          "channel": "engineer",
+          "duration_s": 0.746
+        },
+        {
+          "start": 2.693,
+          "end": 3.4,
+          "hnr": 8.837,
+          "centroid": 1638.4,
+          "channel": "driver",
+          "duration_s": 0.707
+        }
+      ],
+      "driver_speech_s": 0.707,
+      "engineer_speech_s": 0.746,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Japanese_Grand_Prix_CHALEC01_16_20240407_065558",
+      "lap_number": 15,
+      "transcription": "And how many labs you can do at this space?",
+      "segments": [
+        {
+          "start": 1.631,
+          "end": 2.911,
+          "hnr": 11.209,
+          "centroid": 780.8,
+          "channel": "engineer",
+          "duration_s": 1.28
+        },
+        {
+          "start": 2.937,
+          "end": 3.484,
+          "hnr": 6.997,
+          "centroid": 1787.2,
+          "channel": "driver",
+          "duration_s": 0.547
+        }
+      ],
+      "driver_speech_s": 0.547,
+      "engineer_speech_s": 1.28,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.28,
+        "voiced_s": 1.147,
+        "f0_mean": 145.7647,
+        "f0_std": 7.3648,
+        "f0_range": 21.9276,
+        "voiced_fraction": 0.6869,
+        "rms_mean": 0.1401,
+        "intensity_mean": 73.3634,
+        "intensity_std": 7.6348,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0437,
+        "shimmer": 9.1043,
+        "hnr": 11.3996,
+        "word_count": 7,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Japanese_Grand_Prix_CHALEC01_16_20240407_065601",
+      "lap_number": 15,
+      "transcription": "For now it's constant, but I don't know when the transfer will come.",
+      "segments": [
+        {
+          "start": 2.669,
+          "end": 3.509,
+          "hnr": 11.988,
+          "centroid": 623.7,
+          "channel": "engineer",
+          "duration_s": 0.84
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.84,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 0.84,
+        "voiced_s": 0.733,
+        "f0_mean": 151.6872,
+        "f0_std": 5.4144,
+        "f0_range": 17.6692,
+        "voiced_fraction": 0.9062,
+        "rms_mean": 0.1641,
+        "intensity_mean": 76.7666,
+        "intensity_std": 5.2887,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2525,
+        "shimmer": 10.9936,
+        "hnr": 11.1467,
+        "word_count": 13,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Japanese_Grand_Prix_CHALEC01_16_20240407_065827",
+      "lap_number": 17,
+      "transcription": "And investigating to do plan C.",
+      "segments": [
+        {
+          "start": 1.216,
+          "end": 2.376,
+          "hnr": 11.137,
+          "centroid": 967.0,
+          "channel": "engineer",
+          "duration_s": 1.16
+        },
+        {
+          "start": 3.363,
+          "end": 3.869,
+          "hnr": 3.063,
+          "centroid": 3204.6,
+          "channel": "driver",
+          "duration_s": 0.506
+        }
+      ],
+      "driver_speech_s": 0.506,
+      "engineer_speech_s": 1.16,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.16,
+        "voiced_s": 1.053,
+        "f0_mean": 152.2491,
+        "f0_std": 9.5087,
+        "f0_range": 26.8186,
+        "voiced_fraction": 0.764,
+        "rms_mean": 0.147,
+        "intensity_mean": 75.4495,
+        "intensity_std": 5.2478,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7962,
+        "shimmer": 8.6188,
+        "hnr": 11.5198,
+        "word_count": 4,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Japanese_Grand_Prix_CHALEC01_16_20240407_071445",
+      "lap_number": 27,
+      "transcription": "Tires will recover. Be sure to try one for last.",
+      "segments": [
+        {
+          "start": 1.139,
+          "end": 1.832,
+          "hnr": 13.275,
+          "centroid": 618.1,
+          "channel": "engineer",
+          "duration_s": 0.693
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.693,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Japanese_Grand_Prix_CHALEC01_16_20240407_071959",
+      "lap_number": 30,
+      "transcription": "So, Piastri and Alonso in front, they need to stop again.",
+      "segments": [
+        {
+          "start": 1.631,
+          "end": 2.017,
+          "hnr": 10.468,
+          "centroid": 2029.9,
+          "channel": "driver",
+          "duration_s": 0.386
+        },
+        {
+          "start": 3.311,
+          "end": 4.057,
+          "hnr": 10.603,
+          "centroid": 1424.0,
+          "channel": "driver",
+          "duration_s": 0.746
+        },
+        {
+          "start": 4.337,
+          "end": 4.764,
+          "hnr": 12.562,
+          "centroid": 862.0,
+          "channel": "engineer",
+          "duration_s": 0.427
+        }
+      ],
+      "driver_speech_s": 1.132,
+      "engineer_speech_s": 0.427,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.132,
+        "voiced_s": 1.027,
+        "f0_mean": 162.9808,
+        "f0_std": 16.4181,
+        "f0_range": 31.542,
+        "voiced_fraction": 0.6207,
+        "rms_mean": 0.1609,
+        "intensity_mean": 77.1147,
+        "intensity_std": 3.8373,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.338,
+        "shimmer": 5.6112,
+        "hnr": 10.7227,
+        "word_count": 8,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5334,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Japanese_Grand_Prix_CHALEC01_16_20240407_072022",
+      "lap_number": 30,
+      "transcription": "Everyone in front needs to stop again.",
+      "segments": [
+        {
+          "start": 2.392,
+          "end": 3.339,
+          "hnr": 12.18,
+          "centroid": 953.0,
+          "channel": "engineer",
+          "duration_s": 0.947
+        },
+        {
+          "start": 3.685,
+          "end": 4.392,
+          "hnr": 8.052,
+          "centroid": 1688.3,
+          "channel": "driver",
+          "duration_s": 0.707
+        }
+      ],
+      "driver_speech_s": 0.707,
+      "engineer_speech_s": 0.947,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 0.947,
+        "voiced_s": 0.853,
+        "f0_mean": 155.6183,
+        "f0_std": 21.3232,
+        "f0_range": 64.1302,
+        "voiced_fraction": 0.8611,
+        "rms_mean": 0.166,
+        "intensity_mean": 76.7184,
+        "intensity_std": 5.0439,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.0904,
+        "shimmer": 6.7325,
+        "hnr": 12.3255,
+        "word_count": 4,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Japanese_Grand_Prix_CHALEC01_16_20240407_072607",
+      "lap_number": 34,
+      "transcription": "So we see that you are increasing status. Just keep looking after the tires, please.",
+      "segments": [
+        {
+          "start": 1.613,
+          "end": 2.24,
+          "hnr": 8.56,
+          "centroid": 1809.7,
+          "channel": "driver",
+          "duration_s": 0.627
+        },
+        {
+          "start": 2.293,
+          "end": 3.227,
+          "hnr": 12.009,
+          "centroid": 868.75,
+          "channel": "engineer",
+          "duration_s": 0.934
+        },
+        {
+          "start": 3.253,
+          "end": 3.693,
+          "hnr": 8.746,
+          "centroid": 1648.3,
+          "channel": "driver",
+          "duration_s": 0.44
+        },
+        {
+          "start": 4.267,
+          "end": 4.627,
+          "hnr": 8.789,
+          "centroid": 2514.9,
+          "channel": "driver",
+          "duration_s": 0.36
+        }
+      ],
+      "driver_speech_s": 1.427,
+      "engineer_speech_s": 0.934,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.427,
+        "voiced_s": 1.333,
+        "f0_mean": 151.9323,
+        "f0_std": 20.7653,
+        "f0_range": 69.4163,
+        "voiced_fraction": 0.5405,
+        "rms_mean": 0.1293,
+        "intensity_mean": 74.7278,
+        "intensity_std": 4.8673,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6211,
+        "shimmer": 8.97,
+        "hnr": 8.5842,
+        "word_count": 9,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5265,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": {
+        "duration_s": 0.934,
+        "voiced_s": 0.693,
+        "f0_mean": 140.629,
+        "f0_std": 6.5468,
+        "f0_range": 12.7869,
+        "voiced_fraction": 0.7887,
+        "rms_mean": 0.1214,
+        "intensity_mean": 68.8018,
+        "intensity_std": 15.4988,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 0.9652,
+        "shimmer": 7.3679,
+        "hnr": 11.9914,
+        "word_count": 6,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Japanese_Grand_Prix_CHALEC01_16_20240407_081201",
+      "lap_number": 53,
+      "transcription": "V4, good job. Good job, Charles. Good job. Good work. You've been voted driver of the day. Thank you. Thank you. V4. Thought we could have done something better at one point. It's life. Yeah, me too, but really good recovery.",
+      "segments": [
+        {
+          "start": 1.551,
+          "end": 4.857,
+          "hnr": 0.956,
+          "centroid": 1631.2,
+          "channel": "driver",
+          "duration_s": 3.306
+        },
+        {
+          "start": 5.511,
+          "end": 8.137,
+          "hnr": 2.779,
+          "centroid": 962.6,
+          "channel": "engineer",
+          "duration_s": 2.626
+        },
+        {
+          "start": 8.924,
+          "end": 11.177,
+          "hnr": 6.359,
+          "centroid": 1557.0,
+          "channel": "driver",
+          "duration_s": 2.253
+        },
+        {
+          "start": 11.471,
+          "end": 12.337,
+          "hnr": 10.541,
+          "centroid": 645.9,
+          "channel": "engineer",
+          "duration_s": 0.866
+        },
+        {
+          "start": 16.804,
+          "end": 17.431,
+          "hnr": 79.129,
+          "centroid": 400.8,
+          "channel": "engineer",
+          "duration_s": 0.627
+        },
+        {
+          "start": 27.537,
+          "end": 28.071,
+          "hnr": 12.057,
+          "centroid": 732.1,
+          "channel": "engineer",
+          "duration_s": 0.534
+        },
+        {
+          "start": 29.884,
+          "end": 30.991,
+          "hnr": 6.288,
+          "centroid": 924.3,
+          "channel": "engineer",
+          "duration_s": 1.107
+        }
+      ],
+      "driver_speech_s": 5.559,
+      "engineer_speech_s": 5.76,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 5.559,
+        "voiced_s": 5.453,
+        "f0_mean": 139.479,
+        "f0_std": 30.601,
+        "f0_range": 97.9423,
+        "voiced_fraction": 0.2222,
+        "rms_mean": 0.0561,
+        "intensity_mean": 66.8576,
+        "intensity_std": 4.4104,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6978,
+        "shimmer": 9.8166,
+        "hnr": 3.2621,
+        "word_count": 20,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4225,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 5.76,
+        "voiced_s": 5.667,
+        "f0_mean": 143.4432,
+        "f0_std": 48.0886,
+        "f0_range": 109.1282,
+        "voiced_fraction": 0.5252,
+        "rms_mean": 0.0575,
+        "intensity_mean": 66.3401,
+        "intensity_std": 5.7548,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6873,
+        "shimmer": 7.129,
+        "hnr": 13.4209,
+        "word_count": 21,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7739,
+        "word_count_estimated": true,
+        "segments_spliced": 5
+      }
+    }
+  ]
+}

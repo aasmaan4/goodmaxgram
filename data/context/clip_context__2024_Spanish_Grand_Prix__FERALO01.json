@@ -1,0 +1,975 @@
+{
+  "meta": {
+    "race_id": "2024_Spanish_Grand_Prix",
+    "driver_id": "FERALO01",
+    "driver_number": 14,
+    "session_key": 9539,
+    "meeting_key": 1238,
+    "gmt_offset": "02:00:00",
+    "location": "Barcelona",
+    "meeting_name": "Spanish Grand Prix",
+    "driver_full_name": "Fernando ALONSO",
+    "driver_acronym": "ALO",
+    "team_name": "Aston Martin",
+    "headshot_url": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/F/FERALO01_Fernando_Alonso/feralo01.png.transform/1col/image.png",
+    "source": "OpenF1 api.openf1.org/v1 (unofficial, not F1-affiliated)",
+    "track_outline": [
+      [
+        -3811,
+        -6802
+      ],
+      [
+        -3709,
+        -6843
+      ],
+      [
+        -3560,
+        -6912
+      ],
+      [
+        -3522,
+        -6929
+      ],
+      [
+        -3438,
+        -6962
+      ],
+      [
+        -3347,
+        -6987
+      ],
+      [
+        -3271,
+        -6995
+      ],
+      [
+        -3149,
+        -6982
+      ],
+      [
+        -3083,
+        -6960
+      ],
+      [
+        -3011,
+        -6925
+      ],
+      [
+        -2935,
+        -6873
+      ],
+      [
+        -2832,
+        -6785
+      ],
+      [
+        -2724,
+        -6667
+      ],
+      [
+        -2619,
+        -6532
+      ],
+      [
+        -2509,
+        -6371
+      ],
+      [
+        -2438,
+        -6255
+      ],
+      [
+        -2325,
+        -6059
+      ],
+      [
+        -2190,
+        -5816
+      ],
+      [
+        -2078,
+        -5614
+      ],
+      [
+        -2037,
+        -5542
+      ],
+      [
+        -1971,
+        -5426
+      ],
+      [
+        -1844,
+        -5209
+      ],
+      [
+        -1661,
+        -4912
+      ],
+      [
+        -1597,
+        -4814
+      ],
+      [
+        -1469,
+        -4622
+      ],
+      [
+        -1253,
+        -4301
+      ],
+      [
+        -1103,
+        -4078
+      ],
+      [
+        -1030,
+        2768
+      ],
+      [
+        -1014,
+        2820
+      ],
+      [
+        -977,
+        2912
+      ],
+      [
+        -935,
+        -3828
+      ],
+      [
+        -918,
+        3017
+      ],
+      [
+        -821,
+        3142
+      ],
+      [
+        -795,
+        -3620
+      ],
+      [
+        -767,
+        3197
+      ],
+      [
+        -708,
+        3252
+      ],
+      [
+        -684,
+        -3453
+      ],
+      [
+        -621,
+        3324
+      ],
+      [
+        -591,
+        -3315
+      ],
+      [
+        -487,
+        3429
+      ],
+      [
+        -426,
+        -3066
+      ],
+      [
+        -420,
+        3480
+      ],
+      [
+        -312,
+        3569
+      ],
+      [
+        -297,
+        -2873
+      ],
+      [
+        -273,
+        -2525
+      ],
+      [
+        -253,
+        -2495
+      ],
+      [
+        -227,
+        -2456
+      ],
+      [
+        -208,
+        3658
+      ],
+      [
+        -189,
+        -2401
+      ],
+      [
+        -167,
+        -2368
+      ],
+      [
+        -160,
+        -2665
+      ],
+      [
+        -123,
+        -2301
+      ],
+      [
+        -96,
+        -2260
+      ],
+      [
+        -74,
+        -2227
+      ],
+      [
+        -55,
+        3787
+      ],
+      [
+        -39,
+        -2479
+      ],
+      [
+        -36,
+        -2167
+      ],
+      [
+        -14,
+        -2134
+      ],
+      [
+        -9,
+        -2432
+      ],
+      [
+        35,
+        -2056
+      ],
+      [
+        40,
+        -2354
+      ],
+      [
+        49,
+        -2034
+      ],
+      [
+        79,
+        -2293
+      ],
+      [
+        85,
+        -1978
+      ],
+      [
+        86,
+        3902
+      ],
+      [
+        126,
+        -1915
+      ],
+      [
+        167,
+        3961
+      ],
+      [
+        172,
+        -1844
+      ],
+      [
+        208,
+        -1788
+      ],
+      [
+        237,
+        -2044
+      ],
+      [
+        243,
+        -2034
+      ],
+      [
+        251,
+        4015
+      ],
+      [
+        272,
+        -1989
+      ],
+      [
+        283,
+        -1672
+      ],
+      [
+        311,
+        -1627
+      ],
+      [
+        338,
+        -1586
+      ],
+      [
+        348,
+        -1868
+      ],
+      [
+        368,
+        -1838
+      ],
+      [
+        373,
+        -1531
+      ],
+      [
+        400,
+        -1490
+      ],
+      [
+        445,
+        -1419
+      ],
+      [
+        462,
+        -1689
+      ],
+      [
+        486,
+        -1357
+      ],
+      [
+        503,
+        -1330
+      ],
+      [
+        516,
+        -1604
+      ],
+      [
+        528,
+        -1292
+      ],
+      [
+        534,
+        4124
+      ],
+      [
+        547,
+        -1262
+      ],
+      [
+        549,
+        -1552
+      ],
+      [
+        557,
+        -1247
+      ],
+      [
+        566,
+        -1234
+      ],
+      [
+        573,
+        4130
+      ],
+      [
+        577,
+        -1216
+      ],
+      [
+        588,
+        -1198
+      ],
+      [
+        594,
+        -1189
+      ],
+      [
+        598,
+        -1183
+      ],
+      [
+        604,
+        -1173
+      ],
+      [
+        605,
+        -1173
+      ],
+      [
+        605,
+        -1172
+      ],
+      [
+        606,
+        -1170
+      ],
+      [
+        611,
+        -1162
+      ],
+      [
+        638,
+        -1413
+      ],
+      [
+        645,
+        -1401
+      ],
+      [
+        749,
+        -1237
+      ],
+      [
+        758,
+        -1223
+      ],
+      [
+        827,
+        -1114
+      ],
+      [
+        856,
+        4127
+      ],
+      [
+        862,
+        -1060
+      ],
+      [
+        914,
+        -978
+      ],
+      [
+        1007,
+        -832
+      ],
+      [
+        1034,
+        -788
+      ],
+      [
+        1083,
+        -711
+      ],
+      [
+        1100,
+        4065
+      ],
+      [
+        1120,
+        -653
+      ],
+      [
+        1188,
+        -546
+      ],
+      [
+        1188,
+        4030
+      ],
+      [
+        1218,
+        -499
+      ],
+      [
+        1294,
+        -380
+      ],
+      [
+        1312,
+        3972
+      ],
+      [
+        1373,
+        3940
+      ],
+      [
+        1386,
+        -236
+      ],
+      [
+        1393,
+        3929
+      ],
+      [
+        1453,
+        -131
+      ],
+      [
+        1499,
+        3868
+      ],
+      [
+        1503,
+        -53
+      ],
+      [
+        1552,
+        3836
+      ],
+      [
+        1603,
+        3804
+      ],
+      [
+        1626,
+        138
+      ],
+      [
+        1765,
+        3700
+      ],
+      [
+        1787,
+        3686
+      ],
+      [
+        1799,
+        405
+      ],
+      [
+        1895,
+        3616
+      ],
+      [
+        1961,
+        653
+      ],
+      [
+        1962,
+        654
+      ],
+      [
+        1984,
+        3559
+      ],
+      [
+        1991,
+        3555
+      ],
+      [
+        2078,
+        3500
+      ],
+      [
+        2114,
+        889
+      ],
+      [
+        2209,
+        3415
+      ],
+      [
+        2272,
+        1132
+      ],
+      [
+        2302,
+        3353
+      ],
+      [
+        2340,
+        3326
+      ],
+      [
+        2365,
+        1275
+      ],
+      [
+        2439,
+        1387
+      ],
+      [
+        2457,
+        1416
+      ],
+      [
+        2499,
+        1479
+      ],
+      [
+        2519,
+        3184
+      ],
+      [
+        2520,
+        3183
+      ],
+      [
+        2554,
+        3151
+      ],
+      [
+        2556,
+        1566
+      ],
+      [
+        2569,
+        3137
+      ],
+      [
+        2574,
+        1594
+      ],
+      [
+        2622,
+        1670
+      ],
+      [
+        2677,
+        3021
+      ],
+      [
+        2681,
+        1767
+      ],
+      [
+        2698,
+        1797
+      ],
+      [
+        2739,
+        2935
+      ],
+      [
+        2746,
+        1885
+      ],
+      [
+        2756,
+        2907
+      ],
+      [
+        2792,
+        2836
+      ],
+      [
+        2800,
+        2817
+      ],
+      [
+        2810,
+        2024
+      ],
+      [
+        2810,
+        2025
+      ],
+      [
+        2847,
+        2136
+      ],
+      [
+        2853,
+        2660
+      ],
+      [
+        2855,
+        2651
+      ],
+      [
+        2856,
+        2174
+      ],
+      [
+        2866,
+        2598
+      ],
+      [
+        2877,
+        2287
+      ],
+      [
+        2882,
+        2477
+      ],
+      [
+        2885,
+        2391
+      ],
+      [
+        2885,
+        2425
+      ]
+    ]
+  },
+  "clips": [
+    {
+      "clip_id": "2024_Spanish_Grand_Prix_FERALO01_14_20240623_145801",
+      "driver_id": "FERALO01",
+      "driver_number": 14,
+      "message_timestamp_utc": "2024-06-23T12:58:29.195460+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "Okay, so everybody is on soft tires except for Hamilton P3 on a medium and Albon P Pit Lane on a medium. Two people medium, Hamilton P3, Albon Pit Lane.",
+      "transcription_chars": 152,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2024_Spanish_Grand_Prix_FERALO01_14_20240623_152742",
+      "driver_id": "FERALO01",
+      "driver_number": 14,
+      "message_timestamp_utc": "2024-06-23T13:28:01.007000+00:00",
+      "lap_number": 18,
+      "lap_assignment_confidence": "high",
+      "transcription": "Maybe we need more aerobance. A bit more aerobance, copy, a bit more aerobance.",
+      "transcription_chars": 79,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 2439,
+        "y": 1387
+      },
+      "context": {
+        "lap_number": 18,
+        "date_start": "2024-06-23T13:26:41.360000+00:00",
+        "lap_duration": 82.186,
+        "sector_durations": [
+          24.046,
+          33.283,
+          24.857
+        ],
+        "i1_speed": 266,
+        "i2_speed": 273,
+        "st_speed": 308,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "SOFT",
+        "stint_number": 1,
+        "tyre_age": 17,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 40.6,
+        "air_temp": 24.7,
+        "rainfall": false,
+        "humidity": 62.0,
+        "position": 8,
+        "gap_ahead": 1.986,
+        "gap_to_leader": 26.34,
+        "under_pressure": false,
+        "samples": 301,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 38.644,
+        "throttle_variance": 41.2745,
+        "brake_applications": 8,
+        "throttle_reversals": 23,
+        "throttle_mean": 64.8704,
+        "speed_max": 309,
+        "speed_mean": 204.5482,
+        "lap_delta": -0.36,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Spanish_Grand_Prix_FERALO01_14_20240623_152920",
+      "driver_id": "FERALO01",
+      "driver_number": 14,
+      "message_timestamp_utc": "2024-06-23T13:29:42.191000+00:00",
+      "lap_number": 20,
+      "lap_assignment_confidence": "high",
+      "transcription": "Maybe we need more aerobalance. A bit more aerobalance, copy, a bit more aerobalance. Fernando, just repeat on plan A or B, did you say? No, only more aerobalance. Copy, copy. Okay, Fernando, use everything from the tires now, you can use everything.",
+      "transcription_chars": 250,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": 21.8,
+        "category": "Other",
+        "flag": null,
+        "scope": null,
+        "sector": null,
+        "message": "TURN 1 INCIDENT INVOLVING CARS 44 (HAM) AND 55 (SAI) NOTED"
+      },
+      "overtake_nearby": {
+        "seconds_after_radio": 0.5,
+        "direction": "lost",
+        "other_driver_number": 24,
+        "position": 13
+      },
+      "track_position": {
+        "x": 445,
+        "y": -1419
+      },
+      "context": {
+        "lap_number": 20,
+        "date_start": "2024-06-23T13:29:28.821000+00:00",
+        "lap_duration": 98.729,
+        "sector_durations": [
+          42.269,
+          32.491,
+          23.969
+        ],
+        "i1_speed": 255,
+        "i2_speed": 260,
+        "st_speed": 253,
+        "is_pit_out_lap": true,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 2,
+        "tyre_age": 1,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 1,
+        "track_temp": 39.2,
+        "air_temp": 24.1,
+        "rainfall": false,
+        "humidity": 65.0,
+        "position": 10,
+        "gap_ahead": 5.458,
+        "gap_to_leader": 28.501,
+        "under_pressure": false,
+        "samples": 376,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 38.7085,
+        "throttle_variance": 39.9,
+        "brake_applications": 8,
+        "throttle_reversals": 33,
+        "throttle_mean": 60.0319,
+        "speed_max": 283,
+        "speed_mean": 171.3298,
+        "lap_delta": null,
+        "excluded_reason": "out_lap"
+      }
+    },
+    {
+      "clip_id": "2024_Spanish_Grand_Prix_FERALO01_14_20240623_153546",
+      "driver_id": "FERALO01",
+      "driver_number": 14,
+      "message_timestamp_utc": "2024-06-23T13:36:23.091000+00:00",
+      "lap_number": 24,
+      "lap_assignment_confidence": "high",
+      "transcription": "Joe ahead of Lance is on 10 lap Boulder mediums and he did push very hard at the start of his stint.",
+      "transcription_chars": 100,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 1765,
+        "y": 3700
+      },
+      "context": {
+        "lap_number": 24,
+        "date_start": "2024-06-23T13:35:09.170000+00:00",
+        "lap_duration": 81.14,
+        "sector_durations": [
+          23.937,
+          32.668,
+          24.535
+        ],
+        "i1_speed": 258,
+        "i2_speed": 262,
+        "st_speed": 305,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 2,
+        "tyre_age": 5,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 1,
+        "track_temp": 42.3,
+        "air_temp": 24.0,
+        "rainfall": false,
+        "humidity": 62.0,
+        "position": 15,
+        "gap_ahead": 1.906,
+        "gap_to_leader": 44.404,
+        "under_pressure": false,
+        "samples": 315,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 37.9627,
+        "throttle_variance": 41.8921,
+        "brake_applications": 7,
+        "throttle_reversals": 21,
+        "throttle_mean": 61.6032,
+        "speed_max": 307,
+        "speed_mean": 204.673,
+        "lap_delta": 0.0,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Spanish_Grand_Prix_FERALO01_14_20240623_161936",
+      "driver_id": "FERALO01",
+      "driver_number": 14,
+      "message_timestamp_utc": "2024-06-23T14:19:52.605000+00:00",
+      "lap_number": 57,
+      "lap_assignment_confidence": "high",
+      "transcription": "So, Fernando, Holkeberg is 15 seconds ahead and he has a five second penalty. It's probably a bit too much, but just so you know.",
+      "transcription_chars": 129,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": 3.4,
+        "category": "Flag",
+        "flag": "BLUE",
+        "scope": "Driver",
+        "sector": null,
+        "message": "WAVED BLUE FLAG FOR CAR 14 (ALO) TIMED AT 16:19:55"
+      },
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -1844,
+        "y": -5209
+      },
+      "context": {
+        "lap_number": 57,
+        "date_start": "2024-06-23T14:19:45.790000+00:00",
+        "lap_duration": 81.003,
+        "sector_durations": [
+          23.178,
+          33.794,
+          24.031
+        ],
+        "i1_speed": 260,
+        "i2_speed": 280,
+        "st_speed": 302,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 3,
+        "tyre_age": 11,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 2,
+        "track_temp": 41.1,
+        "air_temp": 24.3,
+        "rainfall": false,
+        "humidity": 62.0,
+        "position": 12,
+        "gap_ahead": 15.489,
+        "gap_to_leader": 76.751,
+        "under_pressure": false,
+        "samples": 309,
+        "drs_open_fraction": 0.0421,
+        "drs_eligible": true,
+        "brake_variance": 38.2507,
+        "throttle_variance": 41.3085,
+        "brake_applications": 8,
+        "throttle_reversals": 27,
+        "throttle_mean": 61.4434,
+        "speed_max": 305,
+        "speed_mean": 203.6893,
+        "lap_delta": 1.648,
+        "excluded_reason": null
+      }
+    }
+  ]
+}

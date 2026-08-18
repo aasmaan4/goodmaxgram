@@ -1,0 +1,189 @@
+{
+  "race_id": "2024_Japanese_Grand_Prix",
+  "driver_id": "GUAZHO01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 1059.1,
+    "driver": 2344.6
+  },
+  "decision_boundary_hz": 1701.8,
+  "separation_ratio": 2.924,
+  "segments_pooled": 10,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2024_Japanese_Grand_Prix_GUAZHO01_24_20240407_060526",
+      "lap_number": null,
+      "transcription": "Yeah, it was a good start, but I was boxed in with Magnussen, so I couldn't. Sargent got me back. Just keep going.",
+      "segments": [
+        {
+          "start": 1.723,
+          "end": 2.443,
+          "hnr": 9.024,
+          "centroid": 1687.9,
+          "channel": "engineer",
+          "duration_s": 0.72
+        },
+        {
+          "start": 2.656,
+          "end": 3.083,
+          "hnr": 3.695,
+          "centroid": 2828.5,
+          "channel": "driver",
+          "duration_s": 0.427
+        }
+      ],
+      "driver_speech_s": 0.427,
+      "engineer_speech_s": 0.72,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Japanese_Grand_Prix_GUAZHO01_24_20240407_061011",
+      "lap_number": 2,
+      "transcription": "I guess the driver is okay. Yep.",
+      "segments": [
+        {
+          "start": 2.747,
+          "end": 3.387,
+          "hnr": 8.681,
+          "centroid": 1815.7,
+          "channel": "driver",
+          "duration_s": 0.64
+        }
+      ],
+      "driver_speech_s": 0.64,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Japanese_Grand_Prix_GUAZHO01_24_20240407_061017",
+      "lap_number": 2,
+      "transcription": "Yeah, okay, confirm with the driver, Joe.",
+      "segments": [
+        {
+          "start": 1.751,
+          "end": 3.537,
+          "hnr": 9.569,
+          "centroid": 758.033,
+          "channel": "engineer",
+          "duration_s": 1.786
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.786,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.786,
+        "voiced_s": 1.56,
+        "f0_mean": 129.2659,
+        "f0_std": 13.1001,
+        "f0_range": 39.2809,
+        "voiced_fraction": 0.777,
+        "rms_mean": 0.1443,
+        "intensity_mean": 73.9204,
+        "intensity_std": 7.9854,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5807,
+        "shimmer": 10.0135,
+        "hnr": 9.5869,
+        "word_count": 7,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Japanese_Grand_Prix_GUAZHO01_24_20240407_061132",
+      "lap_number": 2,
+      "transcription": "Yeah, it was a good start, but it was boxed in with Magnussen, so I couldn't. Sargent got me back. Let's keep going.",
+      "segments": [
+        {
+          "start": 2.737,
+          "end": 3.457,
+          "hnr": 8.971,
+          "centroid": 1694.8,
+          "channel": "engineer",
+          "duration_s": 0.72
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.72,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Japanese_Grand_Prix_GUAZHO01_24_20240407_062424",
+      "lap_number": 2,
+      "transcription": "It's going to be a standing restart.",
+      "segments": [
+        {
+          "start": 3.376,
+          "end": 4.776,
+          "hnr": 7.827,
+          "centroid": 878.35,
+          "channel": "engineer",
+          "duration_s": 1.4
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.4,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.4,
+        "voiced_s": 1.28,
+        "f0_mean": 147.1808,
+        "f0_std": 25.6858,
+        "f0_range": 85.2865,
+        "voiced_fraction": 0.7339,
+        "rms_mean": 0.1184,
+        "intensity_mean": 72.6307,
+        "intensity_std": 6.1288,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.8001,
+        "shimmer": 13.7261,
+        "hnr": 7.1042,
+        "word_count": 7,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Japanese_Grand_Prix_GUAZHO01_24_20240407_064316",
+      "lap_number": 7,
+      "transcription": "I'm getting stuck out.",
+      "segments": [
+        {
+          "start": 1.816,
+          "end": 2.563,
+          "hnr": 4.78,
+          "centroid": 2389.6,
+          "channel": "driver",
+          "duration_s": 0.747
+        }
+      ],
+      "driver_speech_s": 0.747,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    }
+  ]
+}

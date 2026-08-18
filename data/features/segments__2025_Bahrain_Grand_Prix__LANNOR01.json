@@ -1,0 +1,545 @@
+{
+  "race_id": "2025_Bahrain_Grand_Prix",
+  "driver_id": "LANNOR01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 824.2,
+    "driver": 1798.5
+  },
+  "decision_boundary_hz": 1311.4,
+  "separation_ratio": 3.275,
+  "segments_pooled": 49,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2025_Bahrain_Grand_Prix_LANNOR01_4_20250413_181549",
+      "lap_number": 8,
+      "transcription": "So, Lando, we've been given a five second penalty for out of position on the grid. If we can get past Russell, we need to try. We will recover these positions.",
+      "segments": [
+        {
+          "start": 2.725,
+          "end": 4.272,
+          "hnr": 9.189,
+          "centroid": 746.3,
+          "channel": "engineer",
+          "duration_s": 1.547
+        },
+        {
+          "start": 4.672,
+          "end": 6.299,
+          "hnr": 6.96,
+          "centroid": 932.95,
+          "channel": "engineer",
+          "duration_s": 1.627
+        },
+        {
+          "start": 6.979,
+          "end": 8.859,
+          "hnr": 9.736,
+          "centroid": 804.2,
+          "channel": "engineer",
+          "duration_s": 1.88
+        },
+        {
+          "start": 9.299,
+          "end": 11.019,
+          "hnr": 9.571,
+          "centroid": 730.4,
+          "channel": "engineer",
+          "duration_s": 1.72
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 6.774,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 6.774,
+        "voiced_s": 6.453,
+        "f0_mean": 140.3145,
+        "f0_std": 16.6122,
+        "f0_range": 36.0009,
+        "voiced_fraction": 0.6487,
+        "rms_mean": 0.1221,
+        "intensity_mean": 71.8772,
+        "intensity_std": 7.2953,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2211,
+        "shimmer": 11.1009,
+        "hnr": 8.8377,
+        "word_count": 31,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1833,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2025_Bahrain_Grand_Prix_LANNOR01_4_20250413_184810",
+      "lap_number": 28,
+      "transcription": "Okay, Lando, the pace is good. Look, look, just a pressure ties. Neither of the cars ahead have another medium. That's our opportunity. Stay with them, mate. Doing well.",
+      "segments": [
+        {
+          "start": 2.684,
+          "end": 4.351,
+          "hnr": 9.424,
+          "centroid": 566.867,
+          "channel": "engineer",
+          "duration_s": 1.667
+        },
+        {
+          "start": 4.924,
+          "end": 7.097,
+          "hnr": 8.832,
+          "centroid": 749.25,
+          "channel": "engineer",
+          "duration_s": 2.173
+        },
+        {
+          "start": 7.617,
+          "end": 9.071,
+          "hnr": 8.049,
+          "centroid": 816.75,
+          "channel": "engineer",
+          "duration_s": 1.454
+        },
+        {
+          "start": 9.511,
+          "end": 11.044,
+          "hnr": 9.707,
+          "centroid": 689.2,
+          "channel": "engineer",
+          "duration_s": 1.533
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 6.827,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 6.827,
+        "voiced_s": 6.08,
+        "f0_mean": 138.4571,
+        "f0_std": 11.6705,
+        "f0_range": 39.3577,
+        "voiced_fraction": 0.6206,
+        "rms_mean": 0.1355,
+        "intensity_mean": 70.8143,
+        "intensity_std": 10.1896,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3729,
+        "shimmer": 10.5031,
+        "hnr": 8.971,
+        "word_count": 29,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1834,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2025_Bahrain_Grand_Prix_LANNOR01_4_20250413_185135",
+      "lap_number": 30,
+      "transcription": "Why is my right red light on? I can't turn it off.",
+      "segments": [
+        {
+          "start": 2.975,
+          "end": 3.401,
+          "hnr": 7.305,
+          "centroid": 1544.9,
+          "channel": "driver",
+          "duration_s": 0.426
+        },
+        {
+          "start": 3.415,
+          "end": 3.881,
+          "hnr": 6.815,
+          "centroid": 1187.0,
+          "channel": "engineer",
+          "duration_s": 0.466
+        },
+        {
+          "start": 4.441,
+          "end": 5.041,
+          "hnr": 6.849,
+          "centroid": 1374.6,
+          "channel": "driver",
+          "duration_s": 0.6
+        },
+        {
+          "start": 5.335,
+          "end": 6.148,
+          "hnr": 3.339,
+          "centroid": 1577.3,
+          "channel": "driver",
+          "duration_s": 0.813
+        },
+        {
+          "start": 6.815,
+          "end": 7.735,
+          "hnr": 8.5,
+          "centroid": 862.0,
+          "channel": "engineer",
+          "duration_s": 0.92
+        }
+      ],
+      "driver_speech_s": 1.839,
+      "engineer_speech_s": 1.386,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.839,
+        "voiced_s": 1.733,
+        "f0_mean": 134.9625,
+        "f0_std": 23.8975,
+        "f0_range": 85.3793,
+        "voiced_fraction": 0.5972,
+        "rms_mean": 0.1237,
+        "intensity_mean": 72.4559,
+        "intensity_std": 6.9935,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6719,
+        "shimmer": 13.5987,
+        "hnr": 5.2378,
+        "word_count": 7,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4204,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": {
+        "duration_s": 1.386,
+        "voiced_s": 1.28,
+        "f0_mean": 138.5736,
+        "f0_std": 11.6933,
+        "f0_range": 31.926,
+        "voiced_fraction": 0.7009,
+        "rms_mean": 0.1267,
+        "intensity_mean": 72.2031,
+        "intensity_std": 6.9883,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.3374,
+        "shimmer": 12.2973,
+        "hnr": 7.8962,
+        "word_count": 5,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6792,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2025_Bahrain_Grand_Prix_LANNOR01_4_20250413_190144",
+      "lap_number": 35,
+      "transcription": "Orlando, Russell's already worried about the soft for this length of stint. Yeah, I don't think he should be. I mean, the soft was mega. I think it's a good size.",
+      "segments": [
+        {
+          "start": 3.896,
+          "end": 7.256,
+          "hnr": 8.794,
+          "centroid": 646.75,
+          "channel": "engineer",
+          "duration_s": 3.36
+        },
+        {
+          "start": 8.176,
+          "end": 8.709,
+          "hnr": 10.709,
+          "centroid": 1160.4,
+          "channel": "engineer",
+          "duration_s": 0.533
+        },
+        {
+          "start": 9.323,
+          "end": 9.683,
+          "hnr": 6.586,
+          "centroid": 1137.2,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 10.523,
+          "end": 10.909,
+          "hnr": 9.128,
+          "centroid": 1272.0,
+          "channel": "engineer",
+          "duration_s": 0.386
+        },
+        {
+          "start": 11.816,
+          "end": 12.629,
+          "hnr": 4.171,
+          "centroid": 2443.1,
+          "channel": "driver",
+          "duration_s": 0.813
+        }
+      ],
+      "driver_speech_s": 0.813,
+      "engineer_speech_s": 4.639,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 0.813,
+        "voiced_s": 0.707,
+        "f0_mean": 120.5712,
+        "f0_std": 3.9877,
+        "f0_range": 11.9717,
+        "voiced_fraction": 0.4032,
+        "rms_mean": 0.1067,
+        "intensity_mean": 72.2253,
+        "intensity_std": 5.4235,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8791,
+        "shimmer": 10.3237,
+        "hnr": 4.643,
+        "word_count": 5,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 4.639,
+        "voiced_s": 4.44,
+        "f0_mean": 139.1742,
+        "f0_std": 15.6679,
+        "f0_range": 51.6576,
+        "voiced_fraction": 0.7527,
+        "rms_mean": 0.1618,
+        "intensity_mean": 74.9246,
+        "intensity_std": 6.9075,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8142,
+        "shimmer": 10.9828,
+        "hnr": 9.8439,
+        "word_count": 26,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3385,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2025_Bahrain_Grand_Prix_LANNOR01_4_20250413_192636",
+      "lap_number": 50,
+      "transcription": "He pushed me off. Yeah, that was very clear. He pushed you off. I was all the way on the outside, like fully alongside on the apex. I was like wheel to wheel, front wheels and front wheels.",
+      "segments": [
+        {
+          "start": 2.111,
+          "end": 2.777,
+          "hnr": 5.257,
+          "centroid": 1937.4,
+          "channel": "driver",
+          "duration_s": 0.666
+        },
+        {
+          "start": 2.991,
+          "end": 4.897,
+          "hnr": 8.361,
+          "centroid": 746.867,
+          "channel": "engineer",
+          "duration_s": 1.906
+        },
+        {
+          "start": 5.084,
+          "end": 6.737,
+          "hnr": 6.831,
+          "centroid": 1834.45,
+          "channel": "driver",
+          "duration_s": 1.653
+        },
+        {
+          "start": 6.991,
+          "end": 7.844,
+          "hnr": 8.025,
+          "centroid": 1208.65,
+          "channel": "engineer",
+          "duration_s": 0.853
+        },
+        {
+          "start": 10.444,
+          "end": 10.911,
+          "hnr": 6.622,
+          "centroid": 1892.7,
+          "channel": "driver",
+          "duration_s": 0.467
+        },
+        {
+          "start": 11.004,
+          "end": 11.844,
+          "hnr": 8.291,
+          "centroid": 1286.6,
+          "channel": "engineer",
+          "duration_s": 0.84
+        },
+        {
+          "start": 12.391,
+          "end": 12.844,
+          "hnr": 7.073,
+          "centroid": 1747.8,
+          "channel": "driver",
+          "duration_s": 0.453
+        }
+      ],
+      "driver_speech_s": 3.239,
+      "engineer_speech_s": 3.599,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 3.239,
+        "voiced_s": 3.133,
+        "f0_mean": 149.4571,
+        "f0_std": 23.4794,
+        "f0_range": 69.1676,
+        "voiced_fraction": 0.6406,
+        "rms_mean": 0.116,
+        "intensity_mean": 71.8114,
+        "intensity_std": 6.8682,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6259,
+        "shimmer": 10.4229,
+        "hnr": 6.9652,
+        "word_count": 18,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6982,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      },
+      "engineer_prosody": {
+        "duration_s": 3.599,
+        "voiced_s": 3.4,
+        "f0_mean": 138.9573,
+        "f0_std": 16.8566,
+        "f0_range": 62.7823,
+        "voiced_fraction": 0.6655,
+        "rms_mean": 0.1174,
+        "intensity_mean": 71.8719,
+        "intensity_std": 6.9546,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.592,
+        "shimmer": 10.3489,
+        "hnr": 7.6441,
+        "word_count": 20,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5935,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2025_Bahrain_Grand_Prix_LANNOR01_4_20250413_193256",
+      "lap_number": 54,
+      "transcription": "Lando, we've had our third strike track limits. Black white flag. No more track limits.",
+      "segments": [
+        {
+          "start": 3.525,
+          "end": 4.765,
+          "hnr": 11.987,
+          "centroid": 545.3,
+          "channel": "engineer",
+          "duration_s": 1.24
+        },
+        {
+          "start": 6.072,
+          "end": 6.525,
+          "hnr": 7.271,
+          "centroid": 633.0,
+          "channel": "engineer",
+          "duration_s": 0.453
+        },
+        {
+          "start": 7.032,
+          "end": 7.739,
+          "hnr": 17.65,
+          "centroid": 467.6,
+          "channel": "engineer",
+          "duration_s": 0.707
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.4,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.4,
+        "voiced_s": 2.307,
+        "f0_mean": 143.7598,
+        "f0_std": 11.2574,
+        "f0_range": 36.8774,
+        "voiced_fraction": 0.7884,
+        "rms_mean": 0.1623,
+        "intensity_mean": 74.8373,
+        "intensity_std": 6.9511,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5827,
+        "shimmer": 7.8444,
+        "hnr": 13.3459,
+        "word_count": 15,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4305,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2025_Bahrain_Grand_Prix_LANNOR01_4_20250413_193545",
+      "lap_number": 55,
+      "transcription": "We can only use DRS when we're 100% sure we're within it.",
+      "segments": [
+        {
+          "start": 3.177,
+          "end": 6.591,
+          "hnr": 10.336,
+          "centroid": 855.46,
+          "channel": "engineer",
+          "duration_s": 3.414
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.414,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.414,
+        "voiced_s": 3.04,
+        "f0_mean": 150.9645,
+        "f0_std": 18.1198,
+        "f0_range": 59.499,
+        "voiced_fraction": 0.6519,
+        "rms_mean": 0.1498,
+        "intensity_mean": 72.2028,
+        "intensity_std": 10.0752,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4952,
+        "shimmer": 10.725,
+        "hnr": 10.5226,
+        "word_count": 12,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,932 @@
+{
+  "race_id": "2023_Monaco_Grand_Prix",
+  "driver_id": "FERALO01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 1181.1,
+    "driver": 2460.5
+  },
+  "decision_boundary_hz": 1820.8,
+  "separation_ratio": 3.702,
+  "segments_pooled": 65,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_FERALO01_14_20230527_162158",
+      "lap_number": null,
+      "transcription": "I cannot push any harder than this, so at least for whatever position we are in, this is the maximum. The staff has done you, mate, sorry, by 800s. Yeah, well done, guys. Don't be disappointed. This is magic. Yeah, well done, mate. Yeah, imagine two months ago if we think about this. So, well done, everyone.",
+      "segments": [
+        {
+          "start": 1.52,
+          "end": 2.027,
+          "hnr": 6.318,
+          "centroid": 934.3,
+          "channel": "engineer",
+          "duration_s": 0.507
+        },
+        {
+          "start": 2.387,
+          "end": 3.693,
+          "hnr": 5.167,
+          "centroid": 1509.1,
+          "channel": "engineer",
+          "duration_s": 1.306
+        },
+        {
+          "start": 4.4,
+          "end": 5.427,
+          "hnr": 6.955,
+          "centroid": 2502.4,
+          "channel": "driver",
+          "duration_s": 1.027
+        },
+        {
+          "start": 6.0,
+          "end": 8.08,
+          "hnr": 6.92,
+          "centroid": 1374.9,
+          "channel": "engineer",
+          "duration_s": 2.08
+        },
+        {
+          "start": 10.147,
+          "end": 10.64,
+          "hnr": 2.344,
+          "centroid": 2006.8,
+          "channel": "driver",
+          "duration_s": 0.493
+        },
+        {
+          "start": 11.8,
+          "end": 12.693,
+          "hnr": 8.693,
+          "centroid": 1075.8,
+          "channel": "engineer",
+          "duration_s": 0.893
+        },
+        {
+          "start": 13.827,
+          "end": 14.987,
+          "hnr": 7.5,
+          "centroid": 1528.5,
+          "channel": "engineer",
+          "duration_s": 1.16
+        },
+        {
+          "start": 15.853,
+          "end": 17.013,
+          "hnr": 5.906,
+          "centroid": 1629.0,
+          "channel": "engineer",
+          "duration_s": 1.16
+        },
+        {
+          "start": 17.107,
+          "end": 17.707,
+          "hnr": 3.763,
+          "centroid": 2959.3,
+          "channel": "driver",
+          "duration_s": 0.6
+        },
+        {
+          "start": 19.133,
+          "end": 19.627,
+          "hnr": 8.581,
+          "centroid": 769.5,
+          "channel": "engineer",
+          "duration_s": 0.494
+        },
+        {
+          "start": 21.253,
+          "end": 21.733,
+          "hnr": 4.608,
+          "centroid": 1282.2,
+          "channel": "engineer",
+          "duration_s": 0.48
+        },
+        {
+          "start": 22.227,
+          "end": 22.587,
+          "hnr": 9.419,
+          "centroid": 985.7,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 24.093,
+          "end": 24.6,
+          "hnr": 10.282,
+          "centroid": 1539.7,
+          "channel": "engineer",
+          "duration_s": 0.507
+        },
+        {
+          "start": 27.093,
+          "end": 27.76,
+          "hnr": 9.661,
+          "centroid": 818.8,
+          "channel": "engineer",
+          "duration_s": 0.667
+        }
+      ],
+      "driver_speech_s": 2.12,
+      "engineer_speech_s": 9.614,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.12,
+        "voiced_s": 2.027,
+        "f0_mean": 183.5871,
+        "f0_std": 61.3336,
+        "f0_range": 214.5824,
+        "voiced_fraction": 0.3494,
+        "rms_mean": 0.1156,
+        "intensity_mean": 70.5073,
+        "intensity_std": 7.3883,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1804,
+        "shimmer": 9.2797,
+        "hnr": 4.543,
+        "word_count": 10,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.8407,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": {
+        "duration_s": 9.614,
+        "voiced_s": 9.44,
+        "f0_mean": 144.995,
+        "f0_std": 27.6579,
+        "f0_range": 83.0709,
+        "voiced_fraction": 0.6775,
+        "rms_mean": 0.1209,
+        "intensity_mean": 71.6498,
+        "intensity_std": 6.8339,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6627,
+        "shimmer": 10.7334,
+        "hnr": 7.1874,
+        "word_count": 47,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6336,
+        "word_count_estimated": true,
+        "segments_spliced": 11
+      }
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_FERALO01_14_20230528_140132",
+      "lap_number": null,
+      "transcription": "We'll take another break if you can. Happy with another break if you can. We'll take another break if you can. We're okay for seven burnouts. We're all good.",
+      "segments": [],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_FERALO01_14_20230528_140939",
+      "lap_number": 6,
+      "transcription": "By attempts, tell me when they stabilize. Yeah, copy will do, not yet.",
+      "segments": [
+        {
+          "start": 0.055,
+          "end": 0.921,
+          "hnr": 3.267,
+          "centroid": 1332.4,
+          "channel": "engineer",
+          "duration_s": 0.866
+        },
+        {
+          "start": 1.948,
+          "end": 4.508,
+          "hnr": 4.492,
+          "centroid": 1516.2,
+          "channel": "engineer",
+          "duration_s": 2.56
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.426,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.426,
+        "voiced_s": 3.32,
+        "f0_mean": 127.9444,
+        "f0_std": 32.3287,
+        "f0_range": 83.5222,
+        "voiced_fraction": 0.6236,
+        "rms_mean": 0.1096,
+        "intensity_mean": 70.9913,
+        "intensity_std": 5.6353,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.1568,
+        "shimmer": 10.8727,
+        "hnr": 4.35,
+        "word_count": 13,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2306,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_FERALO01_14_20230528_140946",
+      "lap_number": 6,
+      "transcription": "Thank you.",
+      "segments": [
+        {
+          "start": 0.057,
+          "end": 1.084,
+          "hnr": null,
+          "centroid": null,
+          "channel": "unknown",
+          "duration_s": 1.027
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_FERALO01_14_20230528_141532",
+      "lap_number": 10,
+      "transcription": "Which axle you're wearing? So, Fernando, it's all about the rears, the left rear, it's all about that. So, we're happy to use the fronts to protect the rears.",
+      "segments": [
+        {
+          "start": 4.456,
+          "end": 6.989,
+          "hnr": 2.484,
+          "centroid": 1572.4,
+          "channel": "engineer",
+          "duration_s": 2.533
+        },
+        {
+          "start": 8.163,
+          "end": 9.016,
+          "hnr": 9.315,
+          "centroid": 788.0,
+          "channel": "engineer",
+          "duration_s": 0.853
+        },
+        {
+          "start": 9.416,
+          "end": 11.469,
+          "hnr": 9.601,
+          "centroid": 1011.9,
+          "channel": "engineer",
+          "duration_s": 2.053
+        },
+        {
+          "start": 12.523,
+          "end": 13.016,
+          "hnr": 12.907,
+          "centroid": 2027.7,
+          "channel": "driver",
+          "duration_s": 0.493
+        }
+      ],
+      "driver_speech_s": 0.493,
+      "engineer_speech_s": 5.439,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 5.439,
+        "voiced_s": 5.213,
+        "f0_mean": 138.2353,
+        "f0_std": 33.2074,
+        "f0_range": 101.6303,
+        "voiced_fraction": 0.6157,
+        "rms_mean": 0.1594,
+        "intensity_mean": 74.3686,
+        "intensity_std": 6.5028,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6556,
+        "shimmer": 10.9362,
+        "hnr": 6.3931,
+        "word_count": 27,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2244,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_FERALO01_14_20230528_141936",
+      "lap_number": 13,
+      "transcription": "Maybe puncher on the left, right.",
+      "segments": [
+        {
+          "start": 4.859,
+          "end": 7.299,
+          "hnr": 4.386,
+          "centroid": 1332.6,
+          "channel": "engineer",
+          "duration_s": 2.44
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.44,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.44,
+        "voiced_s": 2.347,
+        "f0_mean": 187.5048,
+        "f0_std": 55.2198,
+        "f0_range": 164.9754,
+        "voiced_fraction": 0.7188,
+        "rms_mean": 0.189,
+        "intensity_mean": 77.0011,
+        "intensity_std": 5.364,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.3668,
+        "shimmer": 8.3086,
+        "hnr": 4.3974,
+        "word_count": 6,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_FERALO01_14_20230528_141946",
+      "lap_number": 14,
+      "transcription": "All looks okay. On the front. All okay. All okay.",
+      "segments": [
+        {
+          "start": 2.0,
+          "end": 4.213,
+          "hnr": 4.794,
+          "centroid": 1171.7,
+          "channel": "engineer",
+          "duration_s": 2.213
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.213,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.213,
+        "voiced_s": 2.107,
+        "f0_mean": 135.5874,
+        "f0_std": 51.7062,
+        "f0_range": 148.7274,
+        "voiced_fraction": 0.6954,
+        "rms_mean": 0.1079,
+        "intensity_mean": 71.2837,
+        "intensity_std": 5.3028,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.1689,
+        "shimmer": 9.002,
+        "hnr": 4.031,
+        "word_count": 10,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_FERALO01_14_20230528_142019",
+      "lap_number": 14,
+      "transcription": "Did you have some contact, Fernando? Negative. Yep. Everything's looking okay here, Fernando. Everything looking okay?",
+      "segments": [
+        {
+          "start": 2.188,
+          "end": 2.641,
+          "hnr": 7.86,
+          "centroid": 1593.2,
+          "channel": "engineer",
+          "duration_s": 0.453
+        },
+        {
+          "start": 4.081,
+          "end": 4.841,
+          "hnr": 4.366,
+          "centroid": 1468.6,
+          "channel": "engineer",
+          "duration_s": 0.76
+        },
+        {
+          "start": 6.548,
+          "end": 8.201,
+          "hnr": 8.102,
+          "centroid": 800.333,
+          "channel": "engineer",
+          "duration_s": 1.653
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.866,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.866,
+        "voiced_s": 2.693,
+        "f0_mean": 123.1238,
+        "f0_std": 29.1883,
+        "f0_range": 106.0849,
+        "voiced_fraction": 0.6726,
+        "rms_mean": 0.095,
+        "intensity_mean": 68.5736,
+        "intensity_std": 7.1521,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9851,
+        "shimmer": 14.3038,
+        "hnr": 7.2293,
+        "word_count": 16,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5234,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_FERALO01_14_20230528_150013",
+      "lap_number": 45,
+      "transcription": "So, in about five laps, we'll start nibbling at the back of those guys.",
+      "segments": [
+        {
+          "start": 4.072,
+          "end": 4.472,
+          "hnr": 9.553,
+          "centroid": 2211.0,
+          "channel": "driver",
+          "duration_s": 0.4
+        }
+      ],
+      "driver_speech_s": 0.4,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_FERALO01_14_20230528_150158",
+      "lap_number": 46,
+      "transcription": "So, what are the threats basically? So, mainly rain in about 15 laps potentially.",
+      "segments": [
+        {
+          "start": 1.992,
+          "end": 5.032,
+          "hnr": 4.843,
+          "centroid": 1303.7,
+          "channel": "engineer",
+          "duration_s": 3.04
+        },
+        {
+          "start": 5.459,
+          "end": 6.365,
+          "hnr": 7.894,
+          "centroid": 1346.7,
+          "channel": "engineer",
+          "duration_s": 0.906
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.946,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.946,
+        "voiced_s": 3.84,
+        "f0_mean": 140.0001,
+        "f0_std": 49.817,
+        "f0_range": 128.881,
+        "voiced_fraction": 0.6282,
+        "rms_mean": 0.0831,
+        "intensity_mean": 69.3376,
+        "intensity_std": 5.3221,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6177,
+        "shimmer": 11.3247,
+        "hnr": 5.916,
+        "word_count": 14,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.0976,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_FERALO01_14_20230528_150639",
+      "lap_number": 50,
+      "transcription": "So Verstappen has mentioned a bit of rain, small spots of rain turn six to eight.",
+      "segments": [
+        {
+          "start": 1.511,
+          "end": 2.191,
+          "hnr": 2.93,
+          "centroid": 1521.8,
+          "channel": "engineer",
+          "duration_s": 0.68
+        },
+        {
+          "start": 3.977,
+          "end": 4.457,
+          "hnr": 6.306,
+          "centroid": 1276.3,
+          "channel": "engineer",
+          "duration_s": 0.48
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.16,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.16,
+        "voiced_s": 1.04,
+        "f0_mean": 129.9406,
+        "f0_std": 13.0046,
+        "f0_range": 40.6547,
+        "voiced_fraction": 0.4382,
+        "rms_mean": 0.0872,
+        "intensity_mean": 69.6533,
+        "intensity_std": 6.1948,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9572,
+        "shimmer": 13.0745,
+        "hnr": 4.4259,
+        "word_count": 16,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6062,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_FERALO01_14_20230528_153219",
+      "lap_number": 66,
+      "transcription": "Yeah, I will do. So last lap, Ockham's 2.2 seconds slower than you. He's got a lot of pressure from the two Mercedes behind him.",
+      "segments": [
+        {
+          "start": 1.125,
+          "end": 2.392,
+          "hnr": 6.879,
+          "centroid": 1194.65,
+          "channel": "engineer",
+          "duration_s": 1.267
+        },
+        {
+          "start": 3.352,
+          "end": 3.992,
+          "hnr": 10.347,
+          "centroid": 1687.4,
+          "channel": "engineer",
+          "duration_s": 0.64
+        },
+        {
+          "start": 4.419,
+          "end": 5.325,
+          "hnr": 3.718,
+          "centroid": 1267.15,
+          "channel": "engineer",
+          "duration_s": 0.906
+        },
+        {
+          "start": 5.659,
+          "end": 6.019,
+          "hnr": 4.721,
+          "centroid": 1759.4,
+          "channel": "engineer",
+          "duration_s": 0.36
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.173,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.173,
+        "voiced_s": 2.973,
+        "f0_mean": 114.8831,
+        "f0_std": 9.2781,
+        "f0_range": 28.0292,
+        "voiced_fraction": 0.568,
+        "rms_mean": 0.0895,
+        "intensity_mean": 68.9397,
+        "intensity_std": 7.0088,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.462,
+        "shimmer": 11.6293,
+        "hnr": 6.5736,
+        "word_count": 25,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3517,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_FERALO01_14_20230528_153938",
+      "lap_number": 70,
+      "transcription": "The most damage is done after the tunnel breaking for 10 and the last two corners. That's where you do the most damage to the turrets.",
+      "segments": [
+        {
+          "start": 1.308,
+          "end": 1.721,
+          "hnr": 6.891,
+          "centroid": 1281.4,
+          "channel": "engineer",
+          "duration_s": 0.413
+        },
+        {
+          "start": 2.188,
+          "end": 2.615,
+          "hnr": 8.216,
+          "centroid": 890.9,
+          "channel": "engineer",
+          "duration_s": 0.427
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.84,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 0.84,
+        "voiced_s": 0.733,
+        "f0_mean": 144.4854,
+        "f0_std": 34.8202,
+        "f0_range": 118.4375,
+        "voiced_fraction": 0.5625,
+        "rms_mean": 0.1091,
+        "intensity_mean": 71.6111,
+        "intensity_std": 6.5127,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.6796,
+        "shimmer": 7.9742,
+        "hnr": 7.6307,
+        "word_count": 26,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3573,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_FERALO01_14_20230528_154222",
+      "lap_number": 72,
+      "transcription": "So, for now, we really think the best place to save some tyre temp is 1314 and exit of the last corner traction.",
+      "segments": [
+        {
+          "start": 1.588,
+          "end": 2.348,
+          "hnr": 6.544,
+          "centroid": 691.7,
+          "channel": "engineer",
+          "duration_s": 0.76
+        },
+        {
+          "start": 2.575,
+          "end": 3.375,
+          "hnr": 2.339,
+          "centroid": 2490.1,
+          "channel": "driver",
+          "duration_s": 0.8
+        },
+        {
+          "start": 3.468,
+          "end": 3.841,
+          "hnr": 9.185,
+          "centroid": 695.0,
+          "channel": "engineer",
+          "duration_s": 0.373
+        },
+        {
+          "start": 4.935,
+          "end": 5.361,
+          "hnr": 7.929,
+          "centroid": 1333.9,
+          "channel": "engineer",
+          "duration_s": 0.426
+        },
+        {
+          "start": 6.148,
+          "end": 6.961,
+          "hnr": 5.535,
+          "centroid": 1240.4,
+          "channel": "engineer",
+          "duration_s": 0.813
+        }
+      ],
+      "driver_speech_s": 0.8,
+      "engineer_speech_s": 2.372,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 0.8,
+        "voiced_s": 0.707,
+        "f0_mean": 115.2014,
+        "f0_std": 6.0281,
+        "f0_range": 18.89,
+        "voiced_fraction": 0.3443,
+        "rms_mean": 0.1027,
+        "intensity_mean": 71.7221,
+        "intensity_std": 5.3352,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2235,
+        "shimmer": 9.4554,
+        "hnr": 1.9385,
+        "word_count": 6,
+        "insufficient_speech": true,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 2.372,
+        "voiced_s": 2.253,
+        "f0_mean": 118.9882,
+        "f0_std": 10.3828,
+        "f0_range": 32.9957,
+        "voiced_fraction": 0.6129,
+        "rms_mean": 0.1354,
+        "intensity_mean": 73.5979,
+        "intensity_std": 6.288,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5326,
+        "shimmer": 12.0436,
+        "hnr": 6.8172,
+        "word_count": 17,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5585,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_FERALO01_14_20230528_160854",
+      "lap_number": 78,
+      "transcription": "Yep, that's a podium, baby. Well done, guys. Not an easy race. Well executed. Bravo! Well done, mate. Well done. That's P2. We're getting there. Next race, P1. Well done. Yes, yes, yes. I'm very happy, mate. I know it's not a win, but I said it was not easy to drive with the rain. Yeah, exactly. Well done, guys. Bravo!",
+      "segments": [
+        {
+          "start": 2.513,
+          "end": 2.873,
+          "hnr": 3.871,
+          "centroid": 1196.4,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 3.367,
+          "end": 4.353,
+          "hnr": 6.773,
+          "centroid": 940.3,
+          "channel": "engineer",
+          "duration_s": 0.986
+        },
+        {
+          "start": 4.767,
+          "end": 10.593,
+          "hnr": 2.938,
+          "centroid": 1537.3,
+          "channel": "engineer",
+          "duration_s": 5.826
+        },
+        {
+          "start": 12.26,
+          "end": 12.7,
+          "hnr": 6.948,
+          "centroid": 803.8,
+          "channel": "engineer",
+          "duration_s": 0.44
+        },
+        {
+          "start": 13.687,
+          "end": 14.233,
+          "hnr": 5.453,
+          "centroid": 1256.0,
+          "channel": "engineer",
+          "duration_s": 0.546
+        },
+        {
+          "start": 14.38,
+          "end": 14.753,
+          "hnr": 10.949,
+          "centroid": 3026.1,
+          "channel": "driver",
+          "duration_s": 0.373
+        },
+        {
+          "start": 17.46,
+          "end": 18.46,
+          "hnr": 7.821,
+          "centroid": 1031.2,
+          "channel": "engineer",
+          "duration_s": 1.0
+        },
+        {
+          "start": 18.82,
+          "end": 19.753,
+          "hnr": 6.944,
+          "centroid": 1285.2,
+          "channel": "engineer",
+          "duration_s": 0.933
+        },
+        {
+          "start": 20.38,
+          "end": 21.487,
+          "hnr": 7.458,
+          "centroid": 931.4,
+          "channel": "engineer",
+          "duration_s": 1.107
+        },
+        {
+          "start": 21.953,
+          "end": 23.073,
+          "hnr": 8.098,
+          "centroid": 1127.6,
+          "channel": "engineer",
+          "duration_s": 1.12
+        },
+        {
+          "start": 23.54,
+          "end": 24.033,
+          "hnr": 7.832,
+          "centroid": 929.2,
+          "channel": "engineer",
+          "duration_s": 0.493
+        },
+        {
+          "start": 24.927,
+          "end": 25.527,
+          "hnr": 6.896,
+          "centroid": 1103.0,
+          "channel": "engineer",
+          "duration_s": 0.6
+        },
+        {
+          "start": 25.927,
+          "end": 29.553,
+          "hnr": 6.753,
+          "centroid": 1011.275,
+          "channel": "engineer",
+          "duration_s": 3.626
+        }
+      ],
+      "driver_speech_s": 0.373,
+      "engineer_speech_s": 17.037,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 17.037,
+        "voiced_s": 16.773,
+        "f0_mean": 161.961,
+        "f0_std": 49.8041,
+        "f0_range": 149.6361,
+        "voiced_fraction": 0.5659,
+        "rms_mean": 0.1607,
+        "intensity_mean": 73.434,
+        "intensity_std": 7.4927,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5578,
+        "shimmer": 8.8738,
+        "hnr": 5.2443,
+        "word_count": 60,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3699,
+        "word_count_estimated": true,
+        "segments_spliced": 12
+      }
+    }
+  ]
+}

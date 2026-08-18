@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "race_id": "2024_Hungarian_Grand_Prix",
+    "driver_id": "NICHUL01",
+    "driver_number": 27,
+    "session_key": 9566,
+    "meeting_key": 1241,
+    "gmt_offset": "02:00:00",
+    "location": "Budapest",
+    "meeting_name": "Hungarian Grand Prix",
+    "driver_full_name": "Nico HULKENBERG",
+    "driver_acronym": "HUL",
+    "team_name": "Haas F1 Team",
+    "headshot_url": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/N/NICHUL01_Nico_Hulkenberg/nichul01.png.transform/1col/image.png",
+    "source": "OpenF1 api.openf1.org/v1 (unofficial, not F1-affiliated)",
+    "track_outline": [
+      [
+        1606,
+        -223
+      ],
+      [
+        1655,
+        -254
+      ],
+      [
+        1708,
+        -278
+      ],
+      [
+        1791,
+        -298
+      ],
+      [
+        1831,
+        -301
+      ],
+      [
+        1866,
+        -298
+      ],
+      [
+        1908,
+        -290
+      ],
+      [
+        1979,
+        -263
+      ],
+      [
+        2045,
+        -225
+      ],
+      [
+        2090,
+        -193
+      ],
+      [
+        2150,
+        -142
+      ],
+      [
+        2206,
+        -88
+      ],
+      [
+        2235,
+        -57
+      ],
+      [
+        2272,
+        -15
+      ],
+      [
+        2332,
+        56
+      ],
+      [
+        2384,
+        119
+      ],
+      [
+        2398,
+        136
+      ],
+      [
+        2437,
+        183
+      ]
+    ]
+  },
+  "clips": [
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_NICHUL01_27_20240721_145754",
+      "driver_id": "NICHUL01",
+      "driver_number": 27,
+      "message_timestamp_utc": "2024-07-21T12:58:38.765000+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "Okay, Nico, two and a half minutes till we go. Cars ahead on soft is Alonzo Stroll, and then behind Albon and Kevin, soft. Okay, and then in the back, Perez, Russell, Gasly on hard. Everyone else on medium.",
+      "transcription_chars": 206,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_NICHUL01_27_20240721_165126",
+      "driver_id": "NICHUL01",
+      "driver_number": 27,
+      "message_timestamp_utc": "2024-07-21T14:43:39.207000+00:00",
+      "lap_number": 69,
+      "lap_assignment_confidence": "high",
+      "transcription": "I guess we kind of lost the bet at the start already, but like you say, the pace was obviously been more difficult with the long stints, but it didn't look like we had enough.",
+      "transcription_chars": 175,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 1606,
+        "y": -223
+      },
+      "context": {
+        "lap_number": 69,
+        "date_start": "2024-07-21T14:40:08.925000+00:00",
+        "lap_duration": 85.294,
+        "sector_durations": [
+          30.34,
+          30.567,
+          24.387
+        ],
+        "i1_speed": null,
+        "i2_speed": 240,
+        "st_speed": null,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 3,
+        "tyre_age": 39,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 1,
+        "track_temp": 48.1,
+        "air_temp": 30.3,
+        "rainfall": false,
+        "humidity": 42.0,
+        "position": 13,
+        "gap_ahead": 18.058,
+        "gap_to_leader": null,
+        "under_pressure": false,
+        "samples": 798,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 33.528,
+        "throttle_variance": 35.7691,
+        "brake_applications": 13,
+        "throttle_reversals": 53,
+        "throttle_mean": 28.599,
+        "speed_max": 306,
+        "speed_mean": 136.7995,
+        "lap_delta": 0.0,
+        "excluded_reason": null
+      }
+    }
+  ]
+}

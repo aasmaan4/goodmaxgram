@@ -3650,8 +3650,8 @@
       "lap_number": null,
       "label": "CALM",
       "arousal": -0.4943,
-      "valence": 0.0946,
-      "confidence": 0.499,
+      "valence": 0.2383,
+      "confidence": 0.515,
       "arousal_ci": {
         "low": -1.029,
         "high": -0.0609,
@@ -3665,8 +3665,8 @@
       "lap_number": null,
       "label": "CALM",
       "arousal": -1.0054,
-      "valence": 0.1873,
-      "confidence": 0.622,
+      "valence": 0.3309,
+      "confidence": 0.562,
       "arousal_ci": {
         "low": -1.8855,
         "high": -0.5249,
@@ -3680,8 +3680,8 @@
       "lap_number": 8,
       "label": "UNCERTAIN",
       "arousal": 2.5622,
-      "valence": 0.4785,
-      "confidence": 0.176,
+      "valence": 0.6222,
+      "confidence": 0.003,
       "arousal_ci": {
         "low": 2.3343,
         "high": 3.1167,
@@ -3698,7 +3698,7 @@
       "lap_number": 17,
       "label": "UNCERTAIN",
       "arousal": -1.0897,
-      "valence": 0.1436,
+      "valence": 0.3809,
       "confidence": 0.0,
       "arousal_ci": {
         "low": -1.9379,
@@ -3716,8 +3716,8 @@
       "lap_number": 22,
       "label": "UNCERTAIN",
       "arousal": 1.56,
-      "valence": -0.1355,
-      "confidence": 0.258,
+      "valence": -0.0173,
+      "confidence": 0.006,
       "arousal_ci": {
         "low": 1.3498,
         "high": 2.0178,
@@ -3732,10 +3732,10 @@
       "clip_id": "2023_Miami_Grand_Prix_MAXVER01_1_20230507_212004",
       "message_timestamp_utc": "2023-05-07T20:20:16.026000+00:00",
       "lap_number": 31,
-      "label": "FATIGUED",
+      "label": "CALM",
       "arousal": -0.721,
-      "valence": -0.0269,
-      "confidence": 0.578,
+      "valence": 0.1167,
+      "confidence": 0.607,
       "arousal_ci": {
         "low": -1.1735,
         "high": -0.2855,
@@ -3752,8 +3752,8 @@
       "lap_number": 34,
       "label": "UNCERTAIN",
       "arousal": 0.8827,
-      "valence": 0.1341,
-      "confidence": 0.0,
+      "valence": 0.3935,
+      "confidence": 0.285,
       "arousal_ci": {
         "low": 0.3534,
         "high": 1.3491,
@@ -3770,8 +3770,8 @@
       "lap_number": 40,
       "label": "UNCERTAIN",
       "arousal": 0.2078,
-      "valence": -0.5298,
-      "confidence": 0.0,
+      "valence": -0.3522,
+      "confidence": 0.221,
       "arousal_ci": {
         "low": -0.2467,
         "high": 0.6937,
@@ -3788,8 +3788,8 @@
       "lap_number": 42,
       "label": "CALM",
       "arousal": 0.0219,
-      "valence": 0.3054,
-      "confidence": 0.982,
+      "valence": 0.5279,
+      "confidence": 0.93,
       "arousal_ci": {
         "low": -0.4229,
         "high": 0.4693,
@@ -3806,7 +3806,7 @@
       "lap_number": 44,
       "label": "UNCERTAIN",
       "arousal": -0.9887,
-      "valence": -0.0296,
+      "valence": 0.2146,
       "confidence": 0.0,
       "arousal_ci": {
         "low": -1.3798,
@@ -4484,7 +4484,7 @@
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-14T13:23:28+00:00",
+    "computed_at": "2026-08-18T11:17:34+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 2.04,

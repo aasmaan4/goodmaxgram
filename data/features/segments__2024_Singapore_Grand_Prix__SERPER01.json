@@ -1,0 +1,214 @@
+{
+  "race_id": "2024_Singapore_Grand_Prix",
+  "driver_id": "SERPER01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 713.3,
+    "driver": 1744.4
+  },
+  "decision_boundary_hz": 1228.9,
+  "separation_ratio": 6.814,
+  "segments_pooled": 9,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2024_Singapore_Grand_Prix_SERPER01_11_20240922_201818",
+      "lap_number": 9,
+      "transcription": "You can see it, Copend was struggling. Let's have him.",
+      "segments": [
+        {
+          "start": 4.121,
+          "end": 4.748,
+          "hnr": 4.52,
+          "centroid": 1846.4,
+          "channel": "driver",
+          "duration_s": 0.627
+        }
+      ],
+      "driver_speech_s": 0.627,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Singapore_Grand_Prix_SERPER01_11_20240922_202910",
+      "lap_number": 16,
+      "transcription": "It's very difficult to find Colorado. Copy.",
+      "segments": [
+        {
+          "start": 3.441,
+          "end": 4.081,
+          "hnr": 9.405,
+          "centroid": 660.0,
+          "channel": "engineer",
+          "duration_s": 0.64
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.64,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Singapore_Grand_Prix_SERPER01_11_20240922_212117",
+      "lap_number": 47,
+      "transcription": "Yeah, the first crash of mine. I just type on scene like I can't go. Copy that. Keep your head down. Do what you can.",
+      "segments": [
+        {
+          "start": 2.869,
+          "end": 3.269,
+          "hnr": 9.367,
+          "centroid": 537.2,
+          "channel": "engineer",
+          "duration_s": 0.4
+        },
+        {
+          "start": 3.549,
+          "end": 4.163,
+          "hnr": 7.974,
+          "centroid": 942.8,
+          "channel": "engineer",
+          "duration_s": 0.614
+        },
+        {
+          "start": 5.309,
+          "end": 5.909,
+          "hnr": 7.735,
+          "centroid": 1562.1,
+          "channel": "driver",
+          "duration_s": 0.6
+        },
+        {
+          "start": 8.456,
+          "end": 8.883,
+          "hnr": 7.562,
+          "centroid": 1564.1,
+          "channel": "driver",
+          "duration_s": 0.427
+        }
+      ],
+      "driver_speech_s": 1.027,
+      "engineer_speech_s": 1.014,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.027,
+        "voiced_s": 0.933,
+        "f0_mean": 171.5431,
+        "f0_std": 12.8329,
+        "f0_range": 32.1069,
+        "voiced_fraction": 0.6456,
+        "rms_mean": 0.0856,
+        "intensity_mean": 70.3796,
+        "intensity_std": 5.2044,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5571,
+        "shimmer": 8.9338,
+        "hnr": 6.8643,
+        "word_count": 13,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7126,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 1.014,
+        "voiced_s": 0.92,
+        "f0_mean": 155.9932,
+        "f0_std": 19.9438,
+        "f0_range": 60.3025,
+        "voiced_fraction": 0.6795,
+        "rms_mean": 0.1073,
+        "intensity_mean": 70.8687,
+        "intensity_std": 7.0049,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.9134,
+        "shimmer": 10.592,
+        "hnr": 7.6457,
+        "word_count": 12,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2164,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Singapore_Grand_Prix_SERPER01_11_20240922_213745",
+      "lap_number": 57,
+      "transcription": "We do have Norris behind. We're getting flashing blues at present. Let's be sensible where we land through. Go on, keep pushing.",
+      "segments": [
+        {
+          "start": 6.325,
+          "end": 7.552,
+          "hnr": 5.675,
+          "centroid": 1891.2,
+          "channel": "driver",
+          "duration_s": 1.227
+        },
+        {
+          "start": 8.005,
+          "end": 8.392,
+          "hnr": 2.306,
+          "centroid": 1772.5,
+          "channel": "driver",
+          "duration_s": 0.387
+        }
+      ],
+      "driver_speech_s": 1.614,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.614,
+        "voiced_s": 1.52,
+        "f0_mean": 145.5384,
+        "f0_std": 10.8004,
+        "f0_range": 44.1779,
+        "voiced_fraction": 0.3889,
+        "rms_mean": 0.113,
+        "intensity_mean": 72.0508,
+        "intensity_std": 6.6012,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.1539,
+        "shimmer": 10.9217,
+        "hnr": 4.5805,
+        "word_count": 22,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2192,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Singapore_Grand_Prix_SERPER01_11_20240922_214945",
+      "lap_number": 61,
+      "transcription": "I look trickier there. Yeah, it's not tricky, mate. No bait at all.",
+      "segments": [
+        {
+          "start": 1.469,
+          "end": 1.976,
+          "hnr": 7.209,
+          "centroid": 1829.9,
+          "channel": "driver",
+          "duration_s": 0.507
+        }
+      ],
+      "driver_speech_s": 0.507,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    }
+  ]
+}

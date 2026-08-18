@@ -1,0 +1,997 @@
+{
+  "meta": {
+    "race_id": "2024_Hungarian_Grand_Prix",
+    "driver_id": "FERALO01",
+    "driver_number": 14,
+    "session_key": 9566,
+    "meeting_key": 1241,
+    "gmt_offset": "02:00:00",
+    "location": "Budapest",
+    "meeting_name": "Hungarian Grand Prix",
+    "driver_full_name": "Fernando ALONSO",
+    "driver_acronym": "ALO",
+    "team_name": "Aston Martin",
+    "headshot_url": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/F/FERALO01_Fernando_Alonso/feralo01.png.transform/1col/image.png",
+    "source": "OpenF1 api.openf1.org/v1 (unofficial, not F1-affiliated)",
+    "track_outline": [
+      [
+        -6085,
+        3871
+      ],
+      [
+        -6080,
+        3926
+      ],
+      [
+        -6079,
+        3813
+      ],
+      [
+        -6053,
+        4002
+      ],
+      [
+        -6045,
+        3704
+      ],
+      [
+        -6005,
+        4062
+      ],
+      [
+        -6003,
+        3623
+      ],
+      [
+        -5991,
+        3606
+      ],
+      [
+        -5973,
+        4088
+      ],
+      [
+        -5949,
+        3547
+      ],
+      [
+        -5933,
+        4111
+      ],
+      [
+        -5889,
+        4129
+      ],
+      [
+        -5886,
+        3473
+      ],
+      [
+        -5813,
+        4150
+      ],
+      [
+        -5779,
+        3365
+      ],
+      [
+        -5756,
+        4158
+      ],
+      [
+        -5708,
+        4162
+      ],
+      [
+        -5623,
+        4163
+      ],
+      [
+        -5568,
+        4162
+      ],
+      [
+        -5504,
+        4157
+      ],
+      [
+        -5457,
+        4153
+      ],
+      [
+        -5404,
+        4147
+      ],
+      [
+        -5382,
+        4144
+      ],
+      [
+        -5340,
+        4138
+      ],
+      [
+        -5335,
+        4137
+      ],
+      [
+        -5321,
+        4135
+      ],
+      [
+        -5278,
+        4128
+      ],
+      [
+        -5265,
+        4126
+      ],
+      [
+        -5244,
+        4122
+      ],
+      [
+        -5191,
+        4112
+      ],
+      [
+        -5137,
+        4101
+      ],
+      [
+        -5131,
+        4100
+      ],
+      [
+        -5055,
+        4082
+      ],
+      [
+        -5034,
+        4077
+      ],
+      [
+        -5009,
+        4070
+      ],
+      [
+        -4937,
+        4051
+      ],
+      [
+        -4921,
+        4046
+      ],
+      [
+        -4862,
+        4028
+      ],
+      [
+        -4817,
+        4014
+      ],
+      [
+        -4807,
+        4011
+      ],
+      [
+        -4716,
+        3979
+      ],
+      [
+        -4649,
+        3953
+      ],
+      [
+        -4648,
+        3952
+      ],
+      [
+        -4592,
+        3930
+      ],
+      [
+        -4563,
+        3917
+      ],
+      [
+        -4543,
+        3908
+      ],
+      [
+        -4498,
+        3888
+      ],
+      [
+        -4437,
+        3858
+      ],
+      [
+        -4410,
+        3845
+      ],
+      [
+        -4371,
+        3825
+      ],
+      [
+        -4341,
+        3809
+      ],
+      [
+        -4313,
+        3793
+      ],
+      [
+        -4224,
+        3741
+      ],
+      [
+        -4193,
+        3721
+      ],
+      [
+        -4162,
+        3701
+      ],
+      [
+        -4057,
+        3630
+      ],
+      [
+        -4035,
+        3614
+      ],
+      [
+        -3969,
+        3566
+      ],
+      [
+        -3952,
+        3554
+      ],
+      [
+        -3940,
+        3545
+      ],
+      [
+        -3793,
+        3431
+      ],
+      [
+        -3788,
+        3426
+      ],
+      [
+        -3743,
+        3391
+      ],
+      [
+        -3734,
+        3383
+      ],
+      [
+        -3678,
+        3337
+      ],
+      [
+        -3596,
+        3268
+      ],
+      [
+        -3544,
+        3223
+      ],
+      [
+        -3489,
+        3177
+      ],
+      [
+        -3447,
+        3140
+      ],
+      [
+        -3408,
+        3106
+      ],
+      [
+        -3301,
+        3013
+      ],
+      [
+        -3276,
+        2991
+      ],
+      [
+        -3266,
+        2982
+      ],
+      [
+        -3158,
+        2887
+      ],
+      [
+        -3140,
+        2871
+      ],
+      [
+        -3093,
+        2830
+      ],
+      [
+        -3042,
+        2786
+      ],
+      [
+        -2995,
+        2745
+      ],
+      [
+        -2934,
+        2692
+      ],
+      [
+        -2898,
+        2660
+      ],
+      [
+        -2892,
+        2655
+      ],
+      [
+        -2808,
+        2584
+      ],
+      [
+        -2789,
+        2567
+      ],
+      [
+        -2708,
+        2501
+      ],
+      [
+        -2656,
+        2460
+      ],
+      [
+        -2614,
+        2428
+      ],
+      [
+        -2602,
+        2419
+      ],
+      [
+        -2600,
+        2418
+      ],
+      [
+        -2485,
+        2336
+      ],
+      [
+        -2455,
+        2317
+      ],
+      [
+        -2423,
+        2298
+      ],
+      [
+        -2408,
+        2289
+      ],
+      [
+        -2335,
+        2249
+      ],
+      [
+        -2329,
+        2246
+      ],
+      [
+        -2308,
+        2236
+      ],
+      [
+        -2239,
+        2207
+      ],
+      [
+        -2225,
+        2202
+      ],
+      [
+        -2223,
+        2201
+      ],
+      [
+        -2157,
+        2182
+      ],
+      [
+        -2153,
+        2180
+      ],
+      [
+        -2137,
+        2177
+      ],
+      [
+        -2038,
+        3693
+      ],
+      [
+        -2018,
+        2167
+      ],
+      [
+        -2006,
+        2167
+      ],
+      [
+        -1995,
+        3570
+      ],
+      [
+        -1983,
+        3539
+      ],
+      [
+        -1935,
+        3437
+      ],
+      [
+        -1923,
+        3412
+      ],
+      [
+        -1920,
+        2180
+      ],
+      [
+        -1917,
+        2182
+      ],
+      [
+        -1875,
+        3325
+      ],
+      [
+        -1862,
+        2200
+      ],
+      [
+        -1860,
+        3299
+      ],
+      [
+        -1830,
+        2215
+      ],
+      [
+        -1815,
+        3222
+      ],
+      [
+        -1796,
+        2234
+      ],
+      [
+        -1771,
+        3148
+      ],
+      [
+        -1752,
+        2268
+      ],
+      [
+        -1740,
+        2278
+      ],
+      [
+        -1703,
+        3019
+      ],
+      [
+        -1700,
+        2323
+      ],
+      [
+        -1696,
+        3006
+      ],
+      [
+        -1662,
+        2378
+      ],
+      [
+        -1662,
+        2379
+      ],
+      [
+        -1661,
+        2925
+      ],
+      [
+        -1648,
+        2405
+      ],
+      [
+        -1639,
+        2423
+      ],
+      [
+        -1635,
+        2854
+      ],
+      [
+        -1621,
+        2470
+      ],
+      [
+        -1617,
+        2486
+      ],
+      [
+        -1617,
+        2790
+      ],
+      [
+        -1608,
+        2747
+      ],
+      [
+        -1602,
+        2561
+      ],
+      [
+        -1602,
+        2704
+      ],
+      [
+        -1600,
+        2580
+      ],
+      [
+        -1598,
+        2649
+      ],
+      [
+        -1597,
+        2629
+      ],
+      [
+        2532,
+        7014
+      ],
+      [
+        2605,
+        6885
+      ],
+      [
+        2700,
+        6770
+      ],
+      [
+        2788,
+        6696
+      ],
+      [
+        2881,
+        6646
+      ],
+      [
+        2958,
+        6619
+      ],
+      [
+        3062,
+        6598
+      ],
+      [
+        3268,
+        6580
+      ],
+      [
+        3412,
+        6566
+      ],
+      [
+        3527,
+        6546
+      ],
+      [
+        3692,
+        6482
+      ],
+      [
+        3771,
+        6428
+      ],
+      [
+        3824,
+        4753
+      ],
+      [
+        3825,
+        4632
+      ],
+      [
+        3831,
+        4533
+      ],
+      [
+        3838,
+        6371
+      ],
+      [
+        3841,
+        4917
+      ],
+      [
+        3861,
+        4299
+      ],
+      [
+        3892,
+        5162
+      ],
+      [
+        3897,
+        4160
+      ],
+      [
+        3897,
+        6310
+      ],
+      [
+        3950,
+        4013
+      ],
+      [
+        3950,
+        5368
+      ],
+      [
+        3951,
+        6237
+      ],
+      [
+        3967,
+        5427
+      ],
+      [
+        3980,
+        6185
+      ],
+      [
+        4008,
+        5587
+      ],
+      [
+        4014,
+        6101
+      ],
+      [
+        4027,
+        3860
+      ],
+      [
+        4034,
+        6019
+      ],
+      [
+        4035,
+        5729
+      ],
+      [
+        4041,
+        5972
+      ],
+      [
+        4044,
+        5824
+      ],
+      [
+        4072,
+        3791
+      ],
+      [
+        4178,
+        3647
+      ],
+      [
+        4289,
+        2134
+      ],
+      [
+        4358,
+        3399
+      ],
+      [
+        4390,
+        3346
+      ],
+      [
+        4410,
+        2298
+      ],
+      [
+        4463,
+        3199
+      ],
+      [
+        4481,
+        2434
+      ],
+      [
+        4502,
+        3093
+      ],
+      [
+        4528,
+        2575
+      ],
+      [
+        4536,
+        2956
+      ],
+      [
+        4548,
+        2723
+      ],
+      [
+        4549,
+        2840
+      ]
+    ]
+  },
+  "clips": [
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_FERALO01_14_20240721_150920",
+      "driver_id": "FERALO01",
+      "driver_number": 14,
+      "message_timestamp_utc": "2024-07-21T13:09:44.035000+00:00",
+      "lap_number": 5,
+      "lap_assignment_confidence": "high",
+      "transcription": "Copy, everything feels better than expected.",
+      "transcription_chars": 44,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 3967,
+        "y": 5427
+      },
+      "context": {
+        "lap_number": 5,
+        "date_start": "2024-07-21T13:08:49.832000+00:00",
+        "lap_duration": 85.978,
+        "sector_durations": [
+          30.794,
+          31.186,
+          23.998
+        ],
+        "i1_speed": 270,
+        "i2_speed": 232,
+        "st_speed": 288,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "SOFT",
+        "stint_number": 1,
+        "tyre_age": 6,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 46.8,
+        "air_temp": 28.8,
+        "rainfall": false,
+        "humidity": 45.0,
+        "position": 7,
+        "gap_ahead": 2.559,
+        "gap_to_leader": 11.578,
+        "under_pressure": false,
+        "samples": 327,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 41.6419,
+        "throttle_variance": 43.1429,
+        "brake_applications": 11,
+        "throttle_reversals": 27,
+        "throttle_mean": 53.2752,
+        "speed_max": 296,
+        "speed_mean": 181.4954,
+        "lap_delta": -0.016,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_FERALO01_14_20240721_152247",
+      "driver_id": "FERALO01",
+      "driver_number": 14,
+      "message_timestamp_utc": "2024-07-21T13:23:34.782000+00:00",
+      "lap_number": 15,
+      "lap_assignment_confidence": "high",
+      "transcription": "At the moment, Lance is about a second behind us if he pits, and Sonoda is about three and a half behind us. Yeah, I don't want to know, man. I know. We lost the race with everybody.",
+      "transcription_chars": 182,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": {
+        "seconds_after_radio": -10.3,
+        "direction": "made",
+        "other_driver_number": 18,
+        "position": 13
+      },
+      "track_position": {
+        "x": -4592,
+        "y": 3930
+      },
+      "context": {
+        "lap_number": 15,
+        "date_start": "2024-07-21T13:23:20.982000+00:00",
+        "lap_duration": 85.375,
+        "sector_durations": [
+          30.607,
+          30.953,
+          23.815
+        ],
+        "i1_speed": 276,
+        "i2_speed": 235,
+        "st_speed": 289,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 2,
+        "tyre_age": 8,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 44.1,
+        "air_temp": 28.8,
+        "rainfall": false,
+        "humidity": 48.0,
+        "position": 13,
+        "gap_ahead": 3.381,
+        "gap_to_leader": 42.166,
+        "under_pressure": false,
+        "samples": 311,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 41.7635,
+        "throttle_variance": 42.621,
+        "brake_applications": 11,
+        "throttle_reversals": 25,
+        "throttle_mean": 53.5659,
+        "speed_max": 298,
+        "speed_mean": 180.8521,
+        "lap_delta": -0.033,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_FERALO01_14_20240721_155304",
+      "driver_id": "FERALO01",
+      "driver_number": 14,
+      "message_timestamp_utc": "2024-07-21T13:53:25.823000+00:00",
+      "lap_number": 36,
+      "lap_assignment_confidence": "high",
+      "transcription": "I think as many laughs as we can do on free air is better.",
+      "transcription_chars": 58,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -2018,
+        "y": 2167
+      },
+      "context": {
+        "lap_number": 36,
+        "date_start": "2024-07-21T13:53:07.259000+00:00",
+        "lap_duration": 84.698,
+        "sector_durations": [
+          30.224,
+          30.371,
+          24.103
+        ],
+        "i1_speed": null,
+        "i2_speed": 239,
+        "st_speed": 286,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 2,
+        "tyre_age": 29,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 1,
+        "track_temp": 43.8,
+        "air_temp": 29.3,
+        "rainfall": false,
+        "humidity": 47.0,
+        "position": 7,
+        "gap_ahead": 31.01,
+        "gap_to_leader": 51.459,
+        "under_pressure": false,
+        "samples": 321,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 42.5094,
+        "throttle_variance": 43.0795,
+        "brake_applications": 12,
+        "throttle_reversals": 25,
+        "throttle_mean": 57.8567,
+        "speed_max": 295,
+        "speed_mean": 184.1215,
+        "lap_delta": -0.011,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Hungarian_Grand_Prix_FERALO01_14_20240721_161543",
+      "driver_id": "FERALO01",
+      "driver_number": 14,
+      "message_timestamp_utc": "2024-07-21T14:16:06.943000+00:00",
+      "lap_number": 52,
+      "lap_assignment_confidence": "high",
+      "transcription": "Where are the leaders? We will get it up or not.",
+      "transcription_chars": 48,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": -9.9,
+        "category": "Flag",
+        "flag": "BLUE",
+        "scope": "Driver",
+        "sector": null,
+        "message": "WAVED BLUE FLAG FOR CAR 24 (ZHO) TIMED AT 16:15:57"
+      },
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -2137,
+        "y": 2177
+      },
+      "context": {
+        "lap_number": 52,
+        "date_start": "2024-07-21T14:15:48.507000+00:00",
+        "lap_duration": 83.063,
+        "sector_durations": [
+          29.762,
+          29.691,
+          23.61
+        ],
+        "i1_speed": 276,
+        "i2_speed": 241,
+        "st_speed": 293,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 3,
+        "tyre_age": 15,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 2,
+        "track_temp": 44.9,
+        "air_temp": 29.2,
+        "rainfall": false,
+        "humidity": 45.0,
+        "position": 10,
+        "gap_ahead": 5.069,
+        "gap_to_leader": 57.339,
+        "under_pressure": false,
+        "samples": 297,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 41.347,
+        "throttle_variance": 43.8466,
+        "brake_applications": 11,
+        "throttle_reversals": 25,
+        "throttle_mean": 55.1751,
+        "speed_max": 298,
+        "speed_mean": 189.3232,
+        "lap_delta": -0.103,
+        "excluded_reason": null
+      }
+    }
+  ]
+}

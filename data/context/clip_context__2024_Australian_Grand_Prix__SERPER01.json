@@ -1,0 +1,831 @@
+{
+  "meta": {
+    "race_id": "2024_Australian_Grand_Prix",
+    "driver_id": "SERPER01",
+    "driver_number": 11,
+    "session_key": 9488,
+    "meeting_key": 1231,
+    "gmt_offset": "11:00:00",
+    "location": "Melbourne",
+    "meeting_name": "Australian Grand Prix",
+    "driver_full_name": "Sergio PEREZ",
+    "driver_acronym": "PER",
+    "team_name": "Red Bull Racing",
+    "headshot_url": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/S/SERPER01_Sergio_Perez/serper01.png.transform/1col/image.png",
+    "source": "OpenF1 api.openf1.org/v1 (unofficial, not F1-affiliated)",
+    "track_outline": [
+      [
+        709,
+        2854
+      ],
+      [
+        772,
+        2731
+      ],
+      [
+        839,
+        2611
+      ],
+      [
+        946,
+        2437
+      ],
+      [
+        1023,
+        2324
+      ],
+      [
+        1051,
+        -3510
+      ],
+      [
+        1160,
+        2149
+      ],
+      [
+        1261,
+        2034
+      ],
+      [
+        1461,
+        1827
+      ],
+      [
+        1594,
+        1699
+      ],
+      [
+        1718,
+        1585
+      ],
+      [
+        1958,
+        1375
+      ],
+      [
+        2176,
+        1195
+      ],
+      [
+        2352,
+        1060
+      ],
+      [
+        2519,
+        943
+      ],
+      [
+        2611,
+        889
+      ],
+      [
+        2789,
+        815
+      ],
+      [
+        2885,
+        798
+      ],
+      [
+        3000,
+        795
+      ],
+      [
+        3156,
+        810
+      ],
+      [
+        3279,
+        827
+      ],
+      [
+        3389,
+        842
+      ],
+      [
+        3561,
+        862
+      ],
+      [
+        3746,
+        870
+      ],
+      [
+        3930,
+        861
+      ],
+      [
+        4307,
+        -4757
+      ],
+      [
+        4351,
+        -4843
+      ],
+      [
+        4372,
+        662
+      ],
+      [
+        4422,
+        -4972
+      ],
+      [
+        4553,
+        -5171
+      ],
+      [
+        4569,
+        497
+      ],
+      [
+        4583,
+        484
+      ],
+      [
+        4618,
+        -5253
+      ],
+      [
+        4688,
+        394
+      ],
+      [
+        4695,
+        -5336
+      ],
+      [
+        4717,
+        369
+      ],
+      [
+        4790,
+        -5418
+      ],
+      [
+        4909,
+        209
+      ],
+      [
+        4914,
+        204
+      ],
+      [
+        4947,
+        -5512
+      ],
+      [
+        5067,
+        -5549
+      ],
+      [
+        5084,
+        64
+      ],
+      [
+        5085,
+        63
+      ],
+      [
+        5206,
+        -5562
+      ],
+      [
+        5207,
+        -38
+      ],
+      [
+        5256,
+        -81
+      ],
+      [
+        5375,
+        -5549
+      ],
+      [
+        5431,
+        -230
+      ],
+      [
+        5435,
+        -5538
+      ],
+      [
+        5441,
+        -240
+      ],
+      [
+        5590,
+        -366
+      ],
+      [
+        5664,
+        -430
+      ],
+      [
+        5683,
+        -447
+      ],
+      [
+        5751,
+        -5450
+      ],
+      [
+        5829,
+        -580
+      ],
+      [
+        5894,
+        -644
+      ],
+      [
+        5915,
+        -664
+      ],
+      [
+        5982,
+        -5394
+      ],
+      [
+        6048,
+        -809
+      ],
+      [
+        6074,
+        -838
+      ],
+      [
+        6094,
+        -862
+      ],
+      [
+        6137,
+        -5352
+      ],
+      [
+        6145,
+        -927
+      ],
+      [
+        6244,
+        -1064
+      ],
+      [
+        6253,
+        -1076
+      ],
+      [
+        6255,
+        -5322
+      ],
+      [
+        6353,
+        -1234
+      ],
+      [
+        6371,
+        -5294
+      ],
+      [
+        6420,
+        -1347
+      ],
+      [
+        6423,
+        -5282
+      ],
+      [
+        6494,
+        -1488
+      ],
+      [
+        6503,
+        -5264
+      ],
+      [
+        6525,
+        -1551
+      ],
+      [
+        6564,
+        -5249
+      ],
+      [
+        6576,
+        -1662
+      ],
+      [
+        6627,
+        -1781
+      ],
+      [
+        6657,
+        -1857
+      ],
+      [
+        6660,
+        -5226
+      ],
+      [
+        6696,
+        -5217
+      ],
+      [
+        6708,
+        -1992
+      ],
+      [
+        6730,
+        -2054
+      ],
+      [
+        6741,
+        -5205
+      ],
+      [
+        6801,
+        -2253
+      ],
+      [
+        6805,
+        -2264
+      ],
+      [
+        6816,
+        -2294
+      ],
+      [
+        6829,
+        -5181
+      ],
+      [
+        6871,
+        -2450
+      ],
+      [
+        6876,
+        -2469
+      ],
+      [
+        6896,
+        -5163
+      ],
+      [
+        6897,
+        -5163
+      ],
+      [
+        6938,
+        -2652
+      ],
+      [
+        6960,
+        -2719
+      ],
+      [
+        6966,
+        -5144
+      ],
+      [
+        6974,
+        -5142
+      ],
+      [
+        7009,
+        -2870
+      ],
+      [
+        7031,
+        -2937
+      ],
+      [
+        7071,
+        -5113
+      ],
+      [
+        7081,
+        -3092
+      ],
+      [
+        7094,
+        -3135
+      ],
+      [
+        7129,
+        -5097
+      ],
+      [
+        7130,
+        -5096
+      ],
+      [
+        7140,
+        -3279
+      ],
+      [
+        7149,
+        -3305
+      ],
+      [
+        7161,
+        -5087
+      ],
+      [
+        7191,
+        -3433
+      ],
+      [
+        7197,
+        -5075
+      ],
+      [
+        7230,
+        -5066
+      ],
+      [
+        7235,
+        -3568
+      ],
+      [
+        7247,
+        -3603
+      ],
+      [
+        7251,
+        -5058
+      ],
+      [
+        7276,
+        -3692
+      ],
+      [
+        7325,
+        -5030
+      ],
+      [
+        7329,
+        -3863
+      ],
+      [
+        7355,
+        -3953
+      ],
+      [
+        7365,
+        -3988
+      ],
+      [
+        7380,
+        -5002
+      ],
+      [
+        7402,
+        -4132
+      ],
+      [
+        7410,
+        -4170
+      ],
+      [
+        7414,
+        -4978
+      ],
+      [
+        7433,
+        -4290
+      ],
+      [
+        7447,
+        -4943
+      ],
+      [
+        7448,
+        -4373
+      ],
+      [
+        7449,
+        -4381
+      ],
+      [
+        7465,
+        -4915
+      ],
+      [
+        7465,
+        -4462
+      ],
+      [
+        7477,
+        -4526
+      ],
+      [
+        7480,
+        -4878
+      ],
+      [
+        7483,
+        -4870
+      ],
+      [
+        7490,
+        -4596
+      ],
+      [
+        7496,
+        -4814
+      ],
+      [
+        7497,
+        -4808
+      ],
+      [
+        7499,
+        -4662
+      ],
+      [
+        7501,
+        -4688
+      ],
+      [
+        7502,
+        -4758
+      ]
+    ]
+  },
+  "clips": [
+    {
+      "clip_id": "2024_Australian_Grand_Prix_SERPER01_11_20240324_032519",
+      "driver_id": "SERPER01",
+      "driver_number": 11,
+      "message_timestamp_utc": "2024-03-24T03:25:37+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "Mode six, mode six.",
+      "transcription_chars": 19,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2024_Australian_Grand_Prix_SERPER01_11_20240324_040139",
+      "driver_id": "SERPER01",
+      "driver_number": 11,
+      "message_timestamp_utc": "2024-03-24T04:02:13.579000+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "Think about your bias offset. Bias offset.",
+      "transcription_chars": 42,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2024_Australian_Grand_Prix_SERPER01_11_20240324_041457",
+      "driver_id": "SERPER01",
+      "driver_number": 11,
+      "message_timestamp_utc": "2024-03-24T04:15:18.926000+00:00",
+      "lap_number": 9,
+      "lap_assignment_confidence": "high",
+      "transcription": "Mode six, Mode six.",
+      "transcription_chars": 19,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": {
+        "seconds_after_radio": 31.3,
+        "direction": "made",
+        "other_driver_number": 81,
+        "position": 4
+      },
+      "track_position": {
+        "x": 4569,
+        "y": 497
+      },
+      "context": {
+        "lap_number": 9,
+        "date_start": "2024-03-24T04:14:27.407000+00:00",
+        "lap_duration": 82.97,
+        "sector_durations": [
+          28.758,
+          18.147,
+          36.065
+        ],
+        "i1_speed": 273,
+        "i2_speed": 302,
+        "st_speed": 311,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 1,
+        "tyre_age": 8,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 39.1,
+        "air_temp": 20.5,
+        "rainfall": false,
+        "humidity": 43.0,
+        "position": 5,
+        "gap_ahead": 3.989,
+        "gap_to_leader": 8.26,
+        "under_pressure": false,
+        "samples": 309,
+        "drs_open_fraction": 0.0809,
+        "drs_eligible": true,
+        "brake_variance": 36.8279,
+        "throttle_variance": 40.2225,
+        "brake_applications": 8,
+        "throttle_reversals": 21,
+        "throttle_mean": 73.2492,
+        "speed_max": 315,
+        "speed_mean": 227.0453,
+        "lap_delta": 0.049,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Australian_Grand_Prix_SERPER01_11_20240324_043642",
+      "driver_id": "SERPER01",
+      "driver_number": 11,
+      "message_timestamp_utc": "2024-03-24T04:36:53.096000+00:00",
+      "lap_number": 24,
+      "lap_assignment_confidence": "high",
+      "transcription": "Yeah, I think in Papala, we're tired. Generally, there is a very similar situation.",
+      "transcription_chars": 83,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 6974,
+        "y": -5142
+      },
+      "context": {
+        "lap_number": 24,
+        "date_start": "2024-03-24T04:35:51.652000+00:00",
+        "lap_duration": 81.527,
+        "sector_durations": [
+          28.583,
+          17.881,
+          35.063
+        ],
+        "i1_speed": 278,
+        "i2_speed": 303,
+        "st_speed": 294,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 10,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 38.8,
+        "air_temp": 21.0,
+        "rainfall": false,
+        "humidity": 44.0,
+        "position": 6,
+        "gap_ahead": 3.61,
+        "gap_to_leader": 18.832,
+        "under_pressure": false,
+        "samples": 306,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 36.3671,
+        "throttle_variance": 39.5731,
+        "brake_applications": 6,
+        "throttle_reversals": 21,
+        "throttle_mean": 74.5,
+        "speed_max": 312,
+        "speed_mean": 228.4739,
+        "lap_delta": -0.322,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Australian_Grand_Prix_SERPER01_11_20240324_051625",
+      "driver_id": "SERPER01",
+      "driver_number": 11,
+      "message_timestamp_utc": "2024-03-24T05:16:34.878000+00:00",
+      "lap_number": 53,
+      "lap_assignment_confidence": "high",
+      "transcription": "I'm picking up my braces from the child.",
+      "transcription_chars": 40,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": 28.1,
+        "category": "Flag",
+        "flag": "BLUE",
+        "scope": "Driver",
+        "sector": null,
+        "message": "WAVED BLUE FLAG FOR CAR 3 (RIC) TIMED AT 16:17:03"
+      },
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 7329,
+        "y": -3863
+      },
+      "context": {
+        "lap_number": 53,
+        "date_start": "2024-03-24T05:15:37.402000+00:00",
+        "lap_duration": 81.544,
+        "sector_durations": [
+          28.466,
+          17.814,
+          35.264
+        ],
+        "i1_speed": null,
+        "i2_speed": 303,
+        "st_speed": null,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 3,
+        "tyre_age": 18,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 38.1,
+        "air_temp": 21.9,
+        "rainfall": false,
+        "humidity": 42.0,
+        "position": 5,
+        "gap_ahead": 13.094,
+        "gap_to_leader": 32.921,
+        "under_pressure": false,
+        "samples": 311,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 34.8515,
+        "throttle_variance": 39.6024,
+        "brake_applications": 7,
+        "throttle_reversals": 21,
+        "throttle_mean": 74.8842,
+        "speed_max": 312,
+        "speed_mean": 231.8617,
+        "lap_delta": 0.0,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Australian_Grand_Prix_SERPER01_11_20240324_053031",
+      "driver_id": "SERPER01",
+      "driver_number": 11,
+      "message_timestamp_utc": "2024-03-24T05:28:02.700000+00:00",
+      "lap_number": 58,
+      "lap_assignment_confidence": "high",
+      "transcription": "Yeah, not our finest race, Checo. Sorry about that. Plenty of lessons out of today. Yep, definitely. Let's get them back in, Suzuka.",
+      "transcription_chars": 132,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 1051,
+        "y": -3510
+      },
+      "context": {
+        "lap_number": 58,
+        "date_start": "2024-03-24T05:22:34.196000+00:00",
+        "lap_duration": 121.742,
+        "sector_durations": [
+          42.725,
+          40.289,
+          38.728
+        ],
+        "i1_speed": 125,
+        "i2_speed": 294,
+        "st_speed": 204,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 3,
+        "tyre_age": 23,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 26,
+        "track_temp": 37.4,
+        "air_temp": 21.6,
+        "rainfall": false,
+        "humidity": 43.0,
+        "position": 5,
+        "gap_ahead": 23.16,
+        "gap_to_leader": 45.93,
+        "under_pressure": false,
+        "samples": 1128,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 33.0719,
+        "throttle_variance": 33.0385,
+        "brake_applications": 19,
+        "throttle_reversals": 104,
+        "throttle_mean": 24.1862,
+        "speed_max": 296,
+        "speed_mean": 122.2535,
+        "lap_delta": null,
+        "excluded_reason": "non_green"
+      }
+    }
+  ]
+}

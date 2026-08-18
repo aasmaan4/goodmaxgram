@@ -1,0 +1,868 @@
+{
+  "race_id": "2024_Las_Vegas_Grand_Prix",
+  "driver_id": "NICHUL01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 826.0,
+    "driver": 1798.9
+  },
+  "decision_boundary_hz": 1312.5,
+  "separation_ratio": 3.56,
+  "segments_pooled": 47,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2024_Las_Vegas_Grand_Prix_NICHUL01_27_20241124_002142",
+      "lap_number": 11,
+      "transcription": "We're watching the people, Nico, who have pinned it already. We're monitoring everything.",
+      "segments": [
+        {
+          "start": 0.909,
+          "end": 1.349,
+          "hnr": 9.679,
+          "centroid": 519.7,
+          "channel": "engineer",
+          "duration_s": 0.44
+        },
+        {
+          "start": 2.283,
+          "end": 4.749,
+          "hnr": 8.379,
+          "centroid": 699.25,
+          "channel": "engineer",
+          "duration_s": 2.466
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.906,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.906,
+        "voiced_s": 2.773,
+        "f0_mean": 116.6243,
+        "f0_std": 24.2886,
+        "f0_range": 25.6157,
+        "voiced_fraction": 0.7336,
+        "rms_mean": 0.139,
+        "intensity_mean": 73.9069,
+        "intensity_std": 6.4219,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0668,
+        "shimmer": 11.7937,
+        "hnr": 8.8709,
+        "word_count": 13,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2432,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Las_Vegas_Grand_Prix_NICHUL01_27_20241124_002946",
+      "lap_number": 16,
+      "transcription": "Feels very weird to personal balance.",
+      "segments": [
+        {
+          "start": 1.257,
+          "end": 4.017,
+          "hnr": 1.56,
+          "centroid": 1755.3,
+          "channel": "driver",
+          "duration_s": 2.76
+        }
+      ],
+      "driver_speech_s": 2.76,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.76,
+        "voiced_s": 2.667,
+        "f0_mean": 159.5186,
+        "f0_std": 57.0513,
+        "f0_range": 208.016,
+        "voiced_fraction": 0.4009,
+        "rms_mean": 0.1161,
+        "intensity_mean": 73.4899,
+        "intensity_std": 3.9928,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.0181,
+        "shimmer": 14.3835,
+        "hnr": 1.4137,
+        "word_count": 6,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Las_Vegas_Grand_Prix_NICHUL01_27_20241124_003336",
+      "lap_number": 18,
+      "transcription": "Starters. We think a lot of people are converting to two stop, especially the hard starters. These two guys ahead both have older hards than you, they have done one stop already.",
+      "segments": [
+        {
+          "start": 0.963,
+          "end": 1.336,
+          "hnr": 5.493,
+          "centroid": 1952.1,
+          "channel": "driver",
+          "duration_s": 0.373
+        },
+        {
+          "start": 1.403,
+          "end": 2.043,
+          "hnr": 7.921,
+          "centroid": 731.5,
+          "channel": "engineer",
+          "duration_s": 0.64
+        },
+        {
+          "start": 2.456,
+          "end": 2.963,
+          "hnr": 6.63,
+          "centroid": 670.7,
+          "channel": "engineer",
+          "duration_s": 0.507
+        },
+        {
+          "start": 2.976,
+          "end": 3.496,
+          "hnr": 6.24,
+          "centroid": 1800.4,
+          "channel": "driver",
+          "duration_s": 0.52
+        },
+        {
+          "start": 3.749,
+          "end": 4.469,
+          "hnr": 5.577,
+          "centroid": 1339.8,
+          "channel": "driver",
+          "duration_s": 0.72
+        },
+        {
+          "start": 5.536,
+          "end": 6.443,
+          "hnr": 5.975,
+          "centroid": 1494.8,
+          "channel": "driver",
+          "duration_s": 0.907
+        },
+        {
+          "start": 6.989,
+          "end": 10.336,
+          "hnr": 6.584,
+          "centroid": 1544.3,
+          "channel": "driver",
+          "duration_s": 3.347
+        }
+      ],
+      "driver_speech_s": 5.867,
+      "engineer_speech_s": 1.147,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 5.867,
+        "voiced_s": 5.773,
+        "f0_mean": 123.0727,
+        "f0_std": 22.7994,
+        "f0_range": 44.7406,
+        "voiced_fraction": 0.4807,
+        "rms_mean": 0.1169,
+        "intensity_mean": 72.5725,
+        "intensity_std": 5.843,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6128,
+        "shimmer": 10.4243,
+        "hnr": 6.1567,
+        "word_count": 27,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3741,
+        "word_count_estimated": true,
+        "segments_spliced": 5
+      },
+      "engineer_prosody": {
+        "duration_s": 1.147,
+        "voiced_s": 1.053,
+        "f0_mean": 140.5265,
+        "f0_std": 14.7297,
+        "f0_range": 49.786,
+        "voiced_fraction": 0.75,
+        "rms_mean": 0.0998,
+        "intensity_mean": 71.8699,
+        "intensity_std": 4.7957,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9699,
+        "shimmer": 12.1441,
+        "hnr": 7.7307,
+        "word_count": 5,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2647,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Las_Vegas_Grand_Prix_NICHUL01_27_20241124_003347",
+      "lap_number": 18,
+      "transcription": "We think a lot of people are converting to two stop, especially the hard starters. These two guys ahead both have older hards than you, they have done one stop already.",
+      "segments": [
+        {
+          "start": 1.112,
+          "end": 1.739,
+          "hnr": 7.663,
+          "centroid": 720.4,
+          "channel": "engineer",
+          "duration_s": 0.627
+        },
+        {
+          "start": 2.165,
+          "end": 2.659,
+          "hnr": 6.69,
+          "centroid": 639.8,
+          "channel": "engineer",
+          "duration_s": 0.494
+        },
+        {
+          "start": 2.685,
+          "end": 3.192,
+          "hnr": 6.155,
+          "centroid": 1762.3,
+          "channel": "driver",
+          "duration_s": 0.507
+        },
+        {
+          "start": 3.459,
+          "end": 4.165,
+          "hnr": 5.436,
+          "centroid": 1368.5,
+          "channel": "driver",
+          "duration_s": 0.706
+        },
+        {
+          "start": 5.245,
+          "end": 6.139,
+          "hnr": 6.08,
+          "centroid": 1460.5,
+          "channel": "driver",
+          "duration_s": 0.894
+        },
+        {
+          "start": 6.685,
+          "end": 7.339,
+          "hnr": 10.236,
+          "centroid": 790.0,
+          "channel": "engineer",
+          "duration_s": 0.654
+        },
+        {
+          "start": 7.352,
+          "end": 10.032,
+          "hnr": 5.171,
+          "centroid": 1813.4,
+          "channel": "driver",
+          "duration_s": 2.68
+        }
+      ],
+      "driver_speech_s": 4.787,
+      "engineer_speech_s": 1.775,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 4.787,
+        "voiced_s": 4.693,
+        "f0_mean": 118.5888,
+        "f0_std": 13.7329,
+        "f0_range": 40.8853,
+        "voiced_fraction": 0.4776,
+        "rms_mean": 0.112,
+        "intensity_mean": 72.3488,
+        "intensity_std": 5.549,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5918,
+        "shimmer": 10.3564,
+        "hnr": 5.6605,
+        "word_count": 23,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3484,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      },
+      "engineer_prosody": {
+        "duration_s": 1.775,
+        "voiced_s": 1.68,
+        "f0_mean": 137.4999,
+        "f0_std": 14.0682,
+        "f0_range": 43.168,
+        "voiced_fraction": 0.7194,
+        "rms_mean": 0.1158,
+        "intensity_mean": 72.8153,
+        "intensity_std": 5.235,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0059,
+        "shimmer": 9.9414,
+        "hnr": 8.0504,
+        "word_count": 8,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.715,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2024_Las_Vegas_Grand_Prix_NICHUL01_27_20241124_003614",
+      "lap_number": 20,
+      "transcription": "Good job. Start the lift earlier for turn 11. You don't have to lift as much, just lift earlier.",
+      "segments": [
+        {
+          "start": 1.107,
+          "end": 3.747,
+          "hnr": 6.122,
+          "centroid": 1593.15,
+          "channel": "driver",
+          "duration_s": 2.64
+        },
+        {
+          "start": 3.76,
+          "end": 5.053,
+          "hnr": 6.598,
+          "centroid": 835.3,
+          "channel": "engineer",
+          "duration_s": 1.293
+        },
+        {
+          "start": 5.08,
+          "end": 6.96,
+          "hnr": 5.662,
+          "centroid": 1715.6,
+          "channel": "driver",
+          "duration_s": 1.88
+        }
+      ],
+      "driver_speech_s": 4.52,
+      "engineer_speech_s": 1.293,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 4.52,
+        "voiced_s": 4.24,
+        "f0_mean": 135.243,
+        "f0_std": 17.3537,
+        "f0_range": 55.3511,
+        "voiced_fraction": 0.3939,
+        "rms_mean": 0.1251,
+        "intensity_mean": 72.2262,
+        "intensity_std": 7.382,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.3534,
+        "shimmer": 8.0395,
+        "hnr": 5.9187,
+        "word_count": 15,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2277,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 1.293,
+        "voiced_s": 1.187,
+        "f0_mean": 130.0698,
+        "f0_std": 6.8857,
+        "f0_range": 20.2632,
+        "voiced_fraction": 0.59,
+        "rms_mean": 0.1065,
+        "intensity_mean": 70.1275,
+        "intensity_std": 8.0342,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4636,
+        "shimmer": 13.0594,
+        "hnr": 7.5999,
+        "word_count": 4,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Las_Vegas_Grand_Prix_NICHUL01_27_20241124_005309",
+      "lap_number": 30,
+      "transcription": "Thoughts are on the way out again. What do you want to do with Flap?",
+      "segments": [
+        {
+          "start": 1.045,
+          "end": 5.219,
+          "hnr": 3.851,
+          "centroid": 1569.4,
+          "channel": "driver",
+          "duration_s": 4.174
+        }
+      ],
+      "driver_speech_s": 4.174,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 4.174,
+        "voiced_s": 4.08,
+        "f0_mean": 127.4672,
+        "f0_std": 21.1221,
+        "f0_range": 68.23,
+        "voiced_fraction": 0.3939,
+        "rms_mean": 0.124,
+        "intensity_mean": 71.7905,
+        "intensity_std": 6.1805,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2557,
+        "shimmer": 11.4296,
+        "hnr": 3.5448,
+        "word_count": 15,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Las_Vegas_Grand_Prix_NICHUL01_27_20241124_010456",
+      "lap_number": 37,
+      "transcription": "There's some plastic debris on track exit turn twelve big white thing",
+      "segments": [
+        {
+          "start": 1.964,
+          "end": 2.337,
+          "hnr": 4.007,
+          "centroid": 2282.1,
+          "channel": "driver",
+          "duration_s": 0.373
+        },
+        {
+          "start": 3.151,
+          "end": 3.884,
+          "hnr": 6.396,
+          "centroid": 1002.6,
+          "channel": "engineer",
+          "duration_s": 0.733
+        },
+        {
+          "start": 4.511,
+          "end": 6.711,
+          "hnr": 4.747,
+          "centroid": 1301.6,
+          "channel": "engineer",
+          "duration_s": 2.2
+        }
+      ],
+      "driver_speech_s": 0.373,
+      "engineer_speech_s": 2.933,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.933,
+        "voiced_s": 2.827,
+        "f0_mean": 116.6552,
+        "f0_std": 6.5624,
+        "f0_range": 19.9347,
+        "voiced_fraction": 0.4372,
+        "rms_mean": 0.115,
+        "intensity_mean": 71.8912,
+        "intensity_std": 6.2296,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6918,
+        "shimmer": 11.2496,
+        "hnr": 4.9761,
+        "word_count": 11,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1761,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Las_Vegas_Grand_Prix_NICHUL01_27_20241124_010602",
+      "lap_number": 38,
+      "transcription": "How many laps my ties are pressure?",
+      "segments": [
+        {
+          "start": 1.204,
+          "end": 3.244,
+          "hnr": 4.822,
+          "centroid": 1512.8,
+          "channel": "driver",
+          "duration_s": 2.04
+        }
+      ],
+      "driver_speech_s": 2.04,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.04,
+        "voiced_s": 1.947,
+        "f0_mean": 129.4466,
+        "f0_std": 18.0054,
+        "f0_range": 66.9069,
+        "voiced_fraction": 0.4688,
+        "rms_mean": 0.092,
+        "intensity_mean": 69.0342,
+        "intensity_std": 6.3456,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5565,
+        "shimmer": 11.9633,
+        "hnr": 4.346,
+        "word_count": 7,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Las_Vegas_Grand_Prix_NICHUL01_27_20241124_010611",
+      "lap_number": 38,
+      "transcription": "Yours are four laps fresher than Sonoda.",
+      "segments": [
+        {
+          "start": 0.925,
+          "end": 2.192,
+          "hnr": 9.786,
+          "centroid": 990.1,
+          "channel": "engineer",
+          "duration_s": 1.267
+        },
+        {
+          "start": 2.205,
+          "end": 3.619,
+          "hnr": 6.253,
+          "centroid": 1806.4,
+          "channel": "driver",
+          "duration_s": 1.414
+        }
+      ],
+      "driver_speech_s": 1.414,
+      "engineer_speech_s": 1.267,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.414,
+        "voiced_s": 1.32,
+        "f0_mean": 134.0951,
+        "f0_std": 7.7042,
+        "f0_range": 23.6393,
+        "voiced_fraction": 0.5,
+        "rms_mean": 0.133,
+        "intensity_mean": 73.8687,
+        "intensity_std": 6.4919,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8118,
+        "shimmer": 13.6059,
+        "hnr": 6.3352,
+        "word_count": 4,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 1.267,
+        "voiced_s": 1.173,
+        "f0_mean": 150.171,
+        "f0_std": 14.6951,
+        "f0_range": 48.3549,
+        "voiced_fraction": 0.5612,
+        "rms_mean": 0.1314,
+        "intensity_mean": 72.8961,
+        "intensity_std": 7.3369,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.0868,
+        "shimmer": 6.667,
+        "hnr": 10.0627,
+        "word_count": 3,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Las_Vegas_Grand_Prix_NICHUL01_27_20241124_011348",
+      "lap_number": 43,
+      "transcription": "Eight to go Nico, we gotta get it to the end.",
+      "segments": [
+        {
+          "start": 1.161,
+          "end": 3.335,
+          "hnr": 6.906,
+          "centroid": 906.1,
+          "channel": "engineer",
+          "duration_s": 2.174
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.174,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.174,
+        "voiced_s": 2.08,
+        "f0_mean": 134.5036,
+        "f0_std": 10.2338,
+        "f0_range": 13.4648,
+        "voiced_fraction": 0.6765,
+        "rms_mean": 0.1453,
+        "intensity_mean": 74.5487,
+        "intensity_std": 6.1079,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8313,
+        "shimmer": 11.5821,
+        "hnr": 6.9065,
+        "word_count": 11,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Las_Vegas_Grand_Prix_NICHUL01_27_20241124_013519",
+      "lap_number": 50,
+      "transcription": "Man, awesome. You're the tire managing guy now.",
+      "segments": [
+        {
+          "start": 0.403,
+          "end": 2.189,
+          "hnr": 5.933,
+          "centroid": 1293.2,
+          "channel": "engineer",
+          "duration_s": 1.786
+        },
+        {
+          "start": 2.496,
+          "end": 3.869,
+          "hnr": 8.535,
+          "centroid": 902.0,
+          "channel": "engineer",
+          "duration_s": 1.373
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.159,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.159,
+        "voiced_s": 3.053,
+        "f0_mean": 130.7374,
+        "f0_std": 15.9181,
+        "f0_range": 45.4951,
+        "voiced_fraction": 0.498,
+        "rms_mean": 0.1239,
+        "intensity_mean": 70.9483,
+        "intensity_std": 7.7018,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6204,
+        "shimmer": 10.7756,
+        "hnr": 7.817,
+        "word_count": 8,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.0886,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Las_Vegas_Grand_Prix_NICHUL01_27_20241124_013524",
+      "lap_number": 50,
+      "transcription": "Ah boys, feels nice. Good job all weekend guys. Car was pretty good. Thank you. Thanks very much. Yeah fantastic Nico, great racing. Thank you.",
+      "segments": [
+        {
+          "start": 1.333,
+          "end": 2.133,
+          "hnr": 7.16,
+          "centroid": 1756.4,
+          "channel": "driver",
+          "duration_s": 0.8
+        },
+        {
+          "start": 3.2,
+          "end": 4.0,
+          "hnr": 4.503,
+          "centroid": 2685.6,
+          "channel": "driver",
+          "duration_s": 0.8
+        },
+        {
+          "start": 4.933,
+          "end": 6.013,
+          "hnr": 8.832,
+          "centroid": 721.05,
+          "channel": "engineer",
+          "duration_s": 1.08
+        },
+        {
+          "start": 6.187,
+          "end": 8.373,
+          "hnr": 5.545,
+          "centroid": 1982.1,
+          "channel": "driver",
+          "duration_s": 2.186
+        },
+        {
+          "start": 9.64,
+          "end": 10.0,
+          "hnr": 5.589,
+          "centroid": 816.0,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 11.08,
+          "end": 12.2,
+          "hnr": 3.007,
+          "centroid": 2570.0,
+          "channel": "driver",
+          "duration_s": 1.12
+        },
+        {
+          "start": 12.947,
+          "end": 13.547,
+          "hnr": 0.888,
+          "centroid": 1913.7,
+          "channel": "driver",
+          "duration_s": 0.6
+        },
+        {
+          "start": 14.04,
+          "end": 14.827,
+          "hnr": 3.632,
+          "centroid": 1649.4,
+          "channel": "driver",
+          "duration_s": 0.787
+        },
+        {
+          "start": 14.88,
+          "end": 15.267,
+          "hnr": 10.433,
+          "centroid": 654.7,
+          "channel": "engineer",
+          "duration_s": 0.387
+        },
+        {
+          "start": 15.84,
+          "end": 16.28,
+          "hnr": 5.072,
+          "centroid": 1885.5,
+          "channel": "driver",
+          "duration_s": 0.44
+        },
+        {
+          "start": 16.867,
+          "end": 17.267,
+          "hnr": 5.179,
+          "centroid": 896.9,
+          "channel": "engineer",
+          "duration_s": 0.4
+        }
+      ],
+      "driver_speech_s": 6.733,
+      "engineer_speech_s": 2.227,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 6.733,
+        "voiced_s": 6.293,
+        "f0_mean": 122.3665,
+        "f0_std": 20.9037,
+        "f0_range": 80.095,
+        "voiced_fraction": 0.3551,
+        "rms_mean": 0.0938,
+        "intensity_mean": 68.5974,
+        "intensity_std": 7.2253,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9023,
+        "shimmer": 10.9091,
+        "hnr": 5.1012,
+        "word_count": 19,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5495,
+        "word_count_estimated": true,
+        "segments_spliced": 7
+      },
+      "engineer_prosody": {
+        "duration_s": 2.227,
+        "voiced_s": 2.12,
+        "f0_mean": 126.8015,
+        "f0_std": 10.4246,
+        "f0_range": 33.1774,
+        "voiced_fraction": 0.4571,
+        "rms_mean": 0.116,
+        "intensity_mean": 69.8312,
+        "intensity_std": 8.144,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2421,
+        "shimmer": 11.4867,
+        "hnr": 8.3892,
+        "word_count": 6,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.8194,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2024_Las_Vegas_Grand_Prix_NICHUL01_27_20241124_013543",
+      "lap_number": 50,
+      "transcription": "Thank you.",
+      "segments": [
+        {
+          "start": 0.056,
+          "end": 1.109,
+          "hnr": null,
+          "centroid": null,
+          "channel": "unknown",
+          "duration_s": 1.053
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    }
+  ]
+}

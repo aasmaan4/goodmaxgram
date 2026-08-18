@@ -1,0 +1,405 @@
+{
+  "race_id": "2023_Austrian_Grand_Prix",
+  "driver_id": "KEVMAG01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 825.2,
+    "driver": 1926.4
+  },
+  "decision_boundary_hz": 1375.8,
+  "separation_ratio": 3.946,
+  "segments_pooled": 24,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Austrian_Grand_Prix_KEVMAG01_20_20230702_140356",
+      "lap_number": null,
+      "transcription": "I have a curse problem.",
+      "segments": [
+        {
+          "start": 1.697,
+          "end": 2.084,
+          "hnr": 5.68,
+          "centroid": 1025.1,
+          "channel": "engineer",
+          "duration_s": 0.387
+        },
+        {
+          "start": 2.124,
+          "end": 2.791,
+          "hnr": 7.049,
+          "centroid": 1450.0,
+          "channel": "driver",
+          "duration_s": 0.667
+        }
+      ],
+      "driver_speech_s": 0.667,
+      "engineer_speech_s": 0.387,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Austrian_Grand_Prix_KEVMAG01_20_20230702_140904",
+      "lap_number": 5,
+      "transcription": "The breeze pierced me off at the exit of 10-4.",
+      "segments": [
+        {
+          "start": 2.911,
+          "end": 3.311,
+          "hnr": 5.414,
+          "centroid": 2092.8,
+          "channel": "driver",
+          "duration_s": 0.4
+        }
+      ],
+      "driver_speech_s": 0.4,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Austrian_Grand_Prix_KEVMAG01_20_20230702_140918",
+      "lap_number": 5,
+      "transcription": "Copy that, Kev. We're on it.",
+      "segments": [
+        {
+          "start": 1.443,
+          "end": 1.829,
+          "hnr": 5.635,
+          "centroid": 1086.8,
+          "channel": "engineer",
+          "duration_s": 0.386
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.386,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Austrian_Grand_Prix_KEVMAG01_20_20230702_141125",
+      "lap_number": 7,
+      "transcription": "Just saving my tires at the moment.",
+      "segments": [
+        {
+          "start": 1.471,
+          "end": 2.577,
+          "hnr": 4.42,
+          "centroid": 1992.6,
+          "channel": "driver",
+          "duration_s": 1.106
+        }
+      ],
+      "driver_speech_s": 1.106,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.106,
+        "voiced_s": 1.0,
+        "f0_mean": 132.4502,
+        "f0_std": 8.3773,
+        "f0_range": 28.7406,
+        "voiced_fraction": 0.6471,
+        "rms_mean": 0.1459,
+        "intensity_mean": 74.8975,
+        "intensity_std": 6.0709,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9656,
+        "shimmer": 10.2156,
+        "hnr": 4.4197,
+        "word_count": 7,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Austrian_Grand_Prix_KEVMAG01_20_20230702_141708",
+      "lap_number": 11,
+      "transcription": "I'm just waiting for the avatar to lose the rest.",
+      "segments": [
+        {
+          "start": 1.668,
+          "end": 2.321,
+          "hnr": 6.381,
+          "centroid": 1704.2,
+          "channel": "driver",
+          "duration_s": 0.653
+        },
+        {
+          "start": 2.401,
+          "end": 2.921,
+          "hnr": 9.5,
+          "centroid": 599.6,
+          "channel": "engineer",
+          "duration_s": 0.52
+        },
+        {
+          "start": 5.028,
+          "end": 6.388,
+          "hnr": 6.671,
+          "centroid": 2127.1,
+          "channel": "driver",
+          "duration_s": 1.36
+        }
+      ],
+      "driver_speech_s": 2.013,
+      "engineer_speech_s": 0.52,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.013,
+        "voiced_s": 1.907,
+        "f0_mean": 148.1274,
+        "f0_std": 9.2802,
+        "f0_range": 29.0152,
+        "voiced_fraction": 0.6709,
+        "rms_mean": 0.2123,
+        "intensity_mean": 78.5715,
+        "intensity_std": 5.0718,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8351,
+        "shimmer": 9.2297,
+        "hnr": 6.6267,
+        "word_count": 8,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5735,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Austrian_Grand_Prix_KEVMAG01_20_20230702_144646",
+      "lap_number": 35,
+      "transcription": "The breeze just completely pushed me off again. What the?",
+      "segments": [
+        {
+          "start": 2.228,
+          "end": 2.855,
+          "hnr": 14.974,
+          "centroid": 727.9,
+          "channel": "engineer",
+          "duration_s": 0.627
+        },
+        {
+          "start": 5.041,
+          "end": 6.001,
+          "hnr": 40.195,
+          "centroid": 644.25,
+          "channel": "engineer",
+          "duration_s": 0.96
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.587,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.587,
+        "voiced_s": 1.467,
+        "f0_mean": 193.796,
+        "f0_std": 24.6164,
+        "f0_range": 87.497,
+        "voiced_fraction": 0.8699,
+        "rms_mean": 0.2063,
+        "intensity_mean": 78.0063,
+        "intensity_std": 6.5813,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.1796,
+        "shimmer": 3.1772,
+        "hnr": 35.4189,
+        "word_count": 10,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5794,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Austrian_Grand_Prix_KEVMAG01_20_20230702_153752",
+      "lap_number": 70,
+      "transcription": "Okay, Kev, that's the checkered flag.",
+      "segments": [
+        {
+          "start": 2.668,
+          "end": 3.281,
+          "hnr": 2.404,
+          "centroid": 2046.7,
+          "channel": "driver",
+          "duration_s": 0.613
+        }
+      ],
+      "driver_speech_s": 0.613,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Austrian_Grand_Prix_KEVMAG01_20_20230702_153757",
+      "lap_number": 70,
+      "transcription": "Okay, we were P19 after all of that effort.",
+      "segments": [
+        {
+          "start": 1.112,
+          "end": 3.659,
+          "hnr": 6.075,
+          "centroid": 762.025,
+          "channel": "engineer",
+          "duration_s": 2.547
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.547,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.547,
+        "voiced_s": 2.16,
+        "f0_mean": 100.7851,
+        "f0_std": 7.6608,
+        "f0_range": 24.1201,
+        "voiced_fraction": 0.515,
+        "rms_mean": 0.0792,
+        "intensity_mean": 66.1025,
+        "intensity_std": 10.0657,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1239,
+        "shimmer": 17.6439,
+        "hnr": 6.4453,
+        "word_count": 9,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Austrian_Grand_Prix_KEVMAG01_20_20230702_153802",
+      "lap_number": 70,
+      "transcription": "Yeah, so far, man. I did my best, but yeah. Yeah. Yeah, we got some work to do. Yeah, I'm just okay. Mode in, please, rather than mode slow, please. Mode in.",
+      "segments": [
+        {
+          "start": 2.924,
+          "end": 3.324,
+          "hnr": 8.266,
+          "centroid": 718.1,
+          "channel": "engineer",
+          "duration_s": 0.4
+        },
+        {
+          "start": 4.657,
+          "end": 5.084,
+          "hnr": 9.107,
+          "centroid": 606.3,
+          "channel": "engineer",
+          "duration_s": 0.427
+        },
+        {
+          "start": 5.457,
+          "end": 5.844,
+          "hnr": 8.754,
+          "centroid": 545.2,
+          "channel": "engineer",
+          "duration_s": 0.387
+        },
+        {
+          "start": 7.351,
+          "end": 7.871,
+          "hnr": 7.605,
+          "centroid": 1281.3,
+          "channel": "engineer",
+          "duration_s": 0.52
+        },
+        {
+          "start": 10.257,
+          "end": 10.924,
+          "hnr": 3.148,
+          "centroid": 1664.7,
+          "channel": "driver",
+          "duration_s": 0.667
+        },
+        {
+          "start": 11.964,
+          "end": 12.977,
+          "hnr": 6.482,
+          "centroid": 1138.5,
+          "channel": "engineer",
+          "duration_s": 1.013
+        },
+        {
+          "start": 13.377,
+          "end": 13.791,
+          "hnr": 2.353,
+          "centroid": 2332.8,
+          "channel": "driver",
+          "duration_s": 0.414
+        }
+      ],
+      "driver_speech_s": 1.081,
+      "engineer_speech_s": 2.747,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.081,
+        "voiced_s": 0.987,
+        "f0_mean": 106.7824,
+        "f0_std": 32.7292,
+        "f0_range": 121.1916,
+        "voiced_fraction": 0.4217,
+        "rms_mean": 0.1087,
+        "intensity_mean": 72.816,
+        "intensity_std": 4.7934,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.0523,
+        "shimmer": 13.5248,
+        "hnr": 2.8128,
+        "word_count": 9,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6941,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 2.747,
+        "voiced_s": 2.573,
+        "f0_mean": 107.6305,
+        "f0_std": 9.7866,
+        "f0_range": 28.0823,
+        "voiced_fraction": 0.7546,
+        "rms_mean": 0.0886,
+        "intensity_mean": 68.8273,
+        "intensity_std": 7.564,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0179,
+        "shimmer": 12.6074,
+        "hnr": 7.6135,
+        "word_count": 23,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7267,
+        "word_count_estimated": true,
+        "segments_spliced": 5
+      }
+    }
+  ]
+}

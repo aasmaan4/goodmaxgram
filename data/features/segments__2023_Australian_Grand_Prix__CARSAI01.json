@@ -1,0 +1,450 @@
+{
+  "race_id": "2023_Australian_Grand_Prix",
+  "driver_id": "CARSAI01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 979.5,
+    "driver": 2156.3
+  },
+  "decision_boundary_hz": 1567.9,
+  "separation_ratio": 2.39,
+  "segments_pooled": 29,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Australian_Grand_Prix_CARSAI01_55_20230402_055737",
+      "lap_number": null,
+      "transcription": "Coco and Gasly are on soft for the next medium set of them.",
+      "segments": [
+        {
+          "start": 1.321,
+          "end": 6.988,
+          "hnr": 2.931,
+          "centroid": 2951.05,
+          "channel": "driver",
+          "duration_s": 5.667
+        }
+      ],
+      "driver_speech_s": 5.667,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 5.667,
+        "voiced_s": 5.507,
+        "f0_mean": 123.5868,
+        "f0_std": 16.9325,
+        "f0_range": 53.5002,
+        "voiced_fraction": 0.2956,
+        "rms_mean": 0.0555,
+        "intensity_mean": 65.3655,
+        "intensity_std": 5.3859,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8737,
+        "shimmer": 13.2048,
+        "hnr": 3.028,
+        "word_count": 13,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Australian_Grand_Prix_CARSAI01_55_20230402_062809",
+      "lap_number": 8,
+      "transcription": "Red flag, red flag. No, no, wait, no, no.",
+      "segments": [
+        {
+          "start": 2.947,
+          "end": 3.787,
+          "hnr": 7.977,
+          "centroid": 1053.2,
+          "channel": "engineer",
+          "duration_s": 0.84
+        },
+        {
+          "start": 4.88,
+          "end": 5.427,
+          "hnr": 9.601,
+          "centroid": 538.0,
+          "channel": "engineer",
+          "duration_s": 0.547
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.387,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.387,
+        "voiced_s": 1.293,
+        "f0_mean": 168.989,
+        "f0_std": 60.3223,
+        "f0_range": 180.7632,
+        "voiced_fraction": 0.972,
+        "rms_mean": 0.1148,
+        "intensity_mean": 71.9875,
+        "intensity_std": 5.5449,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.4301,
+        "shimmer": 12.3262,
+        "hnr": 8.8073,
+        "word_count": 9,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4407,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Australian_Grand_Prix_CARSAI01_55_20230402_062922",
+      "lap_number": 8,
+      "transcription": "You think I can push to the end on the heart? Obviously, there will be a lot of fighting, so. Yeah, we'll monitor and we'll let you know. Maybe try and be aggressive at the start, but then two or three laps of slow intro.",
+      "segments": [
+        {
+          "start": 1.217,
+          "end": 1.604,
+          "hnr": 7.941,
+          "centroid": 771.1,
+          "channel": "engineer",
+          "duration_s": 0.387
+        },
+        {
+          "start": 4.631,
+          "end": 5.257,
+          "hnr": 12.638,
+          "centroid": 399.5,
+          "channel": "engineer",
+          "duration_s": 0.626
+        },
+        {
+          "start": 7.071,
+          "end": 9.991,
+          "hnr": 8.622,
+          "centroid": 1129.333,
+          "channel": "engineer",
+          "duration_s": 2.92
+        },
+        {
+          "start": 13.071,
+          "end": 13.551,
+          "hnr": 12.711,
+          "centroid": 436.7,
+          "channel": "engineer",
+          "duration_s": 0.48
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 4.413,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 4.413,
+        "voiced_s": 3.987,
+        "f0_mean": 110.0536,
+        "f0_std": 10.0443,
+        "f0_range": 30.6137,
+        "voiced_fraction": 0.6343,
+        "rms_mean": 0.07,
+        "intensity_mean": 65.9148,
+        "intensity_std": 8.5074,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4394,
+        "shimmer": 10.9615,
+        "hnr": 10.4845,
+        "word_count": 45,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6422,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2023_Australian_Grand_Prix_CARSAI01_55_20230402_071416",
+      "lap_number": 36,
+      "transcription": "Yeah, I mean, let's talk to Fernando.",
+      "segments": [
+        {
+          "start": 1.189,
+          "end": 1.683,
+          "hnr": 7.315,
+          "centroid": 1520.8,
+          "channel": "engineer",
+          "duration_s": 0.494
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.494,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Australian_Grand_Prix_CARSAI01_55_20230402_071424",
+      "lap_number": 36,
+      "transcription": "Yeah, I mean the time field is quite used. This thing has space, but it feels used. Copy that.",
+      "segments": [
+        {
+          "start": 1.551,
+          "end": 2.351,
+          "hnr": 5.842,
+          "centroid": 1465.0,
+          "channel": "engineer",
+          "duration_s": 0.8
+        },
+        {
+          "start": 2.671,
+          "end": 6.004,
+          "hnr": 6.077,
+          "centroid": 1825.1,
+          "channel": "driver",
+          "duration_s": 3.333
+        },
+        {
+          "start": 6.977,
+          "end": 8.177,
+          "hnr": 5.216,
+          "centroid": 1369.5,
+          "channel": "engineer",
+          "duration_s": 1.2
+        },
+        {
+          "start": 8.951,
+          "end": 9.444,
+          "hnr": 5.658,
+          "centroid": 1805.9,
+          "channel": "driver",
+          "duration_s": 0.493
+        },
+        {
+          "start": 9.471,
+          "end": 9.844,
+          "hnr": 6.138,
+          "centroid": 1364.2,
+          "channel": "engineer",
+          "duration_s": 0.373
+        }
+      ],
+      "driver_speech_s": 3.826,
+      "engineer_speech_s": 2.373,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 3.826,
+        "voiced_s": 3.72,
+        "f0_mean": 145.2854,
+        "f0_std": 20.5416,
+        "f0_range": 73.1763,
+        "voiced_fraction": 0.3102,
+        "rms_mean": 0.056,
+        "intensity_mean": 64.2834,
+        "intensity_std": 6.2502,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.386,
+        "shimmer": 12.147,
+        "hnr": 5.3936,
+        "word_count": 12,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4351,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 2.373,
+        "voiced_s": 2.267,
+        "f0_mean": 144.0949,
+        "f0_std": 14.7415,
+        "f0_range": 46.7658,
+        "voiced_fraction": 0.3763,
+        "rms_mean": 0.0745,
+        "intensity_mean": 66.6247,
+        "intensity_std": 6.7961,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3737,
+        "shimmer": 10.1951,
+        "hnr": 5.7584,
+        "word_count": 7,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7139,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Australian_Grand_Prix_CARSAI01_55_20230402_080717",
+      "lap_number": 57,
+      "transcription": "We changed tires, 100%. These ones were too cold.",
+      "segments": [
+        {
+          "start": 1.405,
+          "end": 1.779,
+          "hnr": 5.63,
+          "centroid": 1312.7,
+          "channel": "engineer",
+          "duration_s": 0.374
+        },
+        {
+          "start": 1.979,
+          "end": 2.365,
+          "hnr": 9.126,
+          "centroid": 1864.6,
+          "channel": "driver",
+          "duration_s": 0.386
+        }
+      ],
+      "driver_speech_s": 0.386,
+      "engineer_speech_s": 0.374,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Australian_Grand_Prix_CARSAI01_55_20230402_082940",
+      "lap_number": 57,
+      "transcription": "We have five seconds penalty. No, it cannot be, Ricky. Do I deserve to be out of the points? No, no, it's unacceptable. Tell them it is unacceptable. They need to wait until the race is finished and discuss with me. Stop it. No, please ask them, please, please, please, please to wait, to wait and discuss with me. Clearly, the penalty is not deserved, it's too severe.",
+      "segments": [
+        {
+          "start": 2.884,
+          "end": 3.244,
+          "hnr": 8.11,
+          "centroid": 867.0,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 10.497,
+          "end": 10.857,
+          "hnr": 9.987,
+          "centroid": 810.3,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 15.311,
+          "end": 15.871,
+          "hnr": 10.37,
+          "centroid": 558.7,
+          "channel": "engineer",
+          "duration_s": 0.56
+        },
+        {
+          "start": 21.724,
+          "end": 22.231,
+          "hnr": 7.37,
+          "centroid": 1086.9,
+          "channel": "engineer",
+          "duration_s": 0.507
+        },
+        {
+          "start": 22.791,
+          "end": 23.271,
+          "hnr": 11.083,
+          "centroid": 1688.6,
+          "channel": "driver",
+          "duration_s": 0.48
+        },
+        {
+          "start": 23.324,
+          "end": 24.204,
+          "hnr": 10.044,
+          "centroid": 1535.8,
+          "channel": "engineer",
+          "duration_s": 0.88
+        },
+        {
+          "start": 24.337,
+          "end": 24.831,
+          "hnr": 10.092,
+          "centroid": 2007.8,
+          "channel": "driver",
+          "duration_s": 0.494
+        },
+        {
+          "start": 24.977,
+          "end": 25.524,
+          "hnr": 17.892,
+          "centroid": 472.8,
+          "channel": "engineer",
+          "duration_s": 0.547
+        },
+        {
+          "start": 28.297,
+          "end": 28.777,
+          "hnr": 17.0,
+          "centroid": 522.0,
+          "channel": "engineer",
+          "duration_s": 0.48
+        },
+        {
+          "start": 30.484,
+          "end": 30.897,
+          "hnr": 8.304,
+          "centroid": 541.5,
+          "channel": "engineer",
+          "duration_s": 0.413
+        }
+      ],
+      "driver_speech_s": 0.974,
+      "engineer_speech_s": 4.107,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 0.974,
+        "voiced_s": 0.88,
+        "f0_mean": 224.2253,
+        "f0_std": 22.9152,
+        "f0_range": 70.856,
+        "voiced_fraction": 0.6216,
+        "rms_mean": 0.0818,
+        "intensity_mean": 69.9407,
+        "intensity_std": 5.2302,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5891,
+        "shimmer": 7.4482,
+        "hnr": 8.5802,
+        "word_count": 13,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5225,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 4.107,
+        "voiced_s": 3.947,
+        "f0_mean": 190.4588,
+        "f0_std": 38.0892,
+        "f0_range": 124.8333,
+        "voiced_fraction": 0.7662,
+        "rms_mean": 0.0938,
+        "intensity_mean": 70.0536,
+        "intensity_std": 6.9751,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8324,
+        "shimmer": 7.921,
+        "hnr": 10.8838,
+        "word_count": 55,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.8534,
+        "word_count_estimated": true,
+        "segments_spliced": 8
+      }
+    }
+  ]
+}

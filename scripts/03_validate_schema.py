@@ -389,9 +389,39 @@ def validate_session(payload: dict, where: str = "session") -> list[str]:
     return warnings
 
 
+def validate_circuit(payload: dict, where: str = "circuit") -> list[str]:
+    """One real lap of position, in the order it was driven.
+
+    A third fixture kind, added with the corpus sweep. It is not a scored payload and has
+    no schema.md section — it is a trace, and the only thing that can be wrong with it is
+    being unusable as one. `useCircuit` reads `outline` and nothing else, and TrackMap
+    draws it straight through without reordering, so an outline that is empty, or carries
+    anything but [x, y] pairs, is a map that renders as a smear with no error anywhere.
+    """
+    warnings: list[str] = []
+    _require_keys(payload, ["race_id", "grand_prix", "outline", "traced_from", "source"], where)
+    _require(isinstance(payload["outline"], list) and payload["outline"],
+             f"{where}.outline is empty — a circuit fixture with no lap is not a fixture")
+    for i, point in enumerate(payload["outline"]):
+        _require(
+            isinstance(point, list) and len(point) == 2
+            and all(isinstance(c, (int, float)) for c in point),
+            f"{where}.outline[{i}] is not an [x, y] pair: {point!r}",
+        )
+    _require_keys(payload["traced_from"], ["driver_number", "samples"], f"{where}.traced_from")
+    # The trace is one driver's lap by construction. Fewer samples than this and the
+    # outline reads as a polygon rather than a circuit.
+    if len(payload["outline"]) < 50:
+        warnings.append(f"only {len(payload['outline'])} outline points — the map will look angular")
+    return warnings
+
+
 def _validate_file(path: pathlib.Path) -> bool:
     payload = json.loads(path.read_text())
-    if "clips" in payload and "correlation" in payload:
+    # Dispatch on SHAPE, not on filename, so a fixture is validated as what it contains.
+    if "outline" in payload and "traced_from" in payload:
+        kind, validate = "circuit", validate_circuit
+    elif "clips" in payload and "correlation" in payload:
         kind, validate = "session", validate_session
     elif "grid" in payload and "sliders" in payload:
         kind, validate = "perturb", validate_perturb

@@ -1,0 +1,216 @@
+{
+  "race_id": "2024_Italian_Grand_Prix",
+  "driver_id": "CHALEC01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 1532.9,
+    "driver": 2514.0
+  },
+  "decision_boundary_hz": 2023.5,
+  "separation_ratio": 2.493,
+  "segments_pooled": 10,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2024_Italian_Grand_Prix_CHALEC01_16_20240901_145557",
+      "lap_number": null,
+      "transcription": "Update on weather, Charles. So, low chance of rain for now.",
+      "segments": [
+        {
+          "start": 0.656,
+          "end": 2.509,
+          "hnr": 5.364,
+          "centroid": 2831.15,
+          "channel": "driver",
+          "duration_s": 1.853
+        },
+        {
+          "start": 3.216,
+          "end": 3.803,
+          "hnr": 11.661,
+          "centroid": 1884.5,
+          "channel": "engineer",
+          "duration_s": 0.587
+        },
+        {
+          "start": 3.856,
+          "end": 4.443,
+          "hnr": 6.73,
+          "centroid": 2067.5,
+          "channel": "driver",
+          "duration_s": 0.587
+        },
+        {
+          "start": 4.936,
+          "end": 5.483,
+          "hnr": 5.386,
+          "centroid": 2664.7,
+          "channel": "driver",
+          "duration_s": 0.547
+        }
+      ],
+      "driver_speech_s": 2.987,
+      "engineer_speech_s": 0.587,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.987,
+        "voiced_s": 2.867,
+        "f0_mean": 171.0598,
+        "f0_std": 48.6644,
+        "f0_range": 114.4822,
+        "voiced_fraction": 0.3957,
+        "rms_mean": 0.0667,
+        "intensity_mean": 66.3122,
+        "intensity_std": 6.0636,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.0428,
+        "shimmer": 12.4663,
+        "hnr": 5.8438,
+        "word_count": 9,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3812,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Italian_Grand_Prix_CHALEC01_16_20240901_152422",
+      "lap_number": 15,
+      "transcription": "So Norris is in, he should pit in traffic. Let's do some good laps.",
+      "segments": [
+        {
+          "start": 0.592,
+          "end": 2.085,
+          "hnr": 7.606,
+          "centroid": 1541.3,
+          "channel": "engineer",
+          "duration_s": 1.493
+        },
+        {
+          "start": 2.685,
+          "end": 3.445,
+          "hnr": 7.116,
+          "centroid": 2175.6,
+          "channel": "driver",
+          "duration_s": 0.76
+        }
+      ],
+      "driver_speech_s": 0.76,
+      "engineer_speech_s": 1.493,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.493,
+        "voiced_s": 1.387,
+        "f0_mean": 168.9257,
+        "f0_std": 20.4877,
+        "f0_range": 63.9308,
+        "voiced_fraction": 0.6638,
+        "rms_mean": 0.079,
+        "intensity_mean": 69.252,
+        "intensity_std": 5.0946,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1423,
+        "shimmer": 12.2111,
+        "hnr": 7.8137,
+        "word_count": 9,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Italian_Grand_Prix_CHALEC01_16_20240901_152652",
+      "lap_number": 17,
+      "transcription": "What was that? Where do we pitch if we undercut?",
+      "segments": [],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Italian_Grand_Prix_CHALEC01_16_20240901_154627",
+      "lap_number": 31,
+      "transcription": "Norris starting to struggle. This is when Red Bull started to have draining around lap 15 of the stint.",
+      "segments": [
+        {
+          "start": 2.577,
+          "end": 7.991,
+          "hnr": 5.988,
+          "centroid": 1601.45,
+          "channel": "engineer",
+          "duration_s": 5.414
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 5.414,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 5.414,
+        "voiced_s": 5.307,
+        "f0_mean": 154.4374,
+        "f0_std": 22.5232,
+        "f0_range": 70.7799,
+        "voiced_fraction": 0.4674,
+        "rms_mean": 0.0682,
+        "intensity_mean": 67.8151,
+        "intensity_std": 5.6616,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.3064,
+        "shimmer": 9.9344,
+        "hnr": 6.0136,
+        "word_count": 19,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Italian_Grand_Prix_CHALEC01_16_20240901_160915",
+      "lap_number": 47,
+      "transcription": "And brake balance plus one. Leave me alone with this. If I don't do things you ask, don't ask 10 times.",
+      "segments": [
+        {
+          "start": 3.815,
+          "end": 4.228,
+          "hnr": 7.555,
+          "centroid": 1036.0,
+          "channel": "engineer",
+          "duration_s": 0.413
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.413,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Italian_Grand_Prix_CHALEC01_16_20240901_162131",
+      "lap_number": 53,
+      "transcription": "It's a great strategy, actually. It's a great strategy, actually. The machine is really good. Thank you, thank you, thank you, thank you.",
+      "segments": [],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    }
+  ]
+}

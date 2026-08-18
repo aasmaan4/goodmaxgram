@@ -1,0 +1,531 @@
+{
+  "race_id": "2023_Dutch_Grand_Prix",
+  "driver_id": "LANSTR01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 1157.0,
+    "driver": 2269.2
+  },
+  "decision_boundary_hz": 1713.1,
+  "separation_ratio": 2.862,
+  "segments_pooled": 49,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_LANSTR01_18_20230827_131212",
+      "lap_number": null,
+      "transcription": "Okay, Lance, that was within our numbers. Turn 7 management, turn 7 management was within our targets. There's strong tailwind there. It's 15 up to 20 kph in 7 tailwind.",
+      "segments": [
+        {
+          "start": 1.524,
+          "end": 2.177,
+          "hnr": 6.951,
+          "centroid": 1002.2,
+          "channel": "engineer",
+          "duration_s": 0.653
+        },
+        {
+          "start": 2.737,
+          "end": 3.404,
+          "hnr": 13.936,
+          "centroid": 646.8,
+          "channel": "engineer",
+          "duration_s": 0.667
+        },
+        {
+          "start": 3.711,
+          "end": 5.644,
+          "hnr": 7.921,
+          "centroid": 1454.067,
+          "channel": "engineer",
+          "duration_s": 1.933
+        },
+        {
+          "start": 5.897,
+          "end": 8.151,
+          "hnr": 10.818,
+          "centroid": 926.867,
+          "channel": "engineer",
+          "duration_s": 2.254
+        },
+        {
+          "start": 8.497,
+          "end": 8.951,
+          "hnr": -1.589,
+          "centroid": 2981.0,
+          "channel": "driver",
+          "duration_s": 0.454
+        },
+        {
+          "start": 9.671,
+          "end": 10.124,
+          "hnr": -0.532,
+          "centroid": 2066.1,
+          "channel": "driver",
+          "duration_s": 0.453
+        },
+        {
+          "start": 10.164,
+          "end": 12.284,
+          "hnr": 5.772,
+          "centroid": 1372.75,
+          "channel": "engineer",
+          "duration_s": 2.12
+        }
+      ],
+      "driver_speech_s": 0.907,
+      "engineer_speech_s": 7.627,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 0.907,
+        "voiced_s": 0.813,
+        "f0_mean": 210.2395,
+        "f0_std": 6.3847,
+        "f0_range": 15.4766,
+        "voiced_fraction": 0.0725,
+        "rms_mean": 0.069,
+        "intensity_mean": 68.7892,
+        "intensity_std": 4.5353,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.4329,
+        "shimmer": 9.9239,
+        "hnr": -1.3834,
+        "word_count": 3,
+        "insufficient_speech": true,
+        "low_snr": true,
+        "pause_ratio_timeline": 0.4425,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 7.627,
+        "voiced_s": 7.267,
+        "f0_mean": 176.3019,
+        "f0_std": 22.5619,
+        "f0_range": 61.3644,
+        "voiced_fraction": 0.6359,
+        "rms_mean": 0.1013,
+        "intensity_mean": 70.5068,
+        "intensity_std": 6.914,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9178,
+        "shimmer": 11.3889,
+        "hnr": 8.6993,
+        "word_count": 27,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2912,
+        "word_count_estimated": true,
+        "segments_spliced": 5
+      }
+    },
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_LANSTR01_18_20230827_140033",
+      "lap_number": null,
+      "transcription": "Okay, Lance, make some space before turn one and then lean on the tyres up to turn two.",
+      "segments": [
+        {
+          "start": 1.443,
+          "end": 4.403,
+          "hnr": 6.036,
+          "centroid": 1605.4,
+          "channel": "engineer",
+          "duration_s": 2.96
+        },
+        {
+          "start": 4.669,
+          "end": 6.936,
+          "hnr": 9.486,
+          "centroid": 1028.65,
+          "channel": "engineer",
+          "duration_s": 2.267
+        },
+        {
+          "start": 7.216,
+          "end": 7.723,
+          "hnr": -1.893,
+          "centroid": 2576.5,
+          "channel": "driver",
+          "duration_s": 0.507
+        }
+      ],
+      "driver_speech_s": 0.507,
+      "engineer_speech_s": 5.227,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 5.227,
+        "voiced_s": 5.12,
+        "f0_mean": 169.2606,
+        "f0_std": 34.2287,
+        "f0_range": 146.7544,
+        "voiced_fraction": 0.5422,
+        "rms_mean": 0.0978,
+        "intensity_mean": 70.6814,
+        "intensity_std": 5.8758,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2513,
+        "shimmer": 11.1359,
+        "hnr": 7.5563,
+        "word_count": 16,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.0484,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_LANSTR01_18_20230827_140357",
+      "lap_number": 1,
+      "transcription": "Raining hard at Talk Eleven.",
+      "segments": [],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_LANSTR01_18_20230827_142956",
+      "lap_number": 18,
+      "transcription": "Once it's cool, Lance, once it's cool, keep your delta positive. Safety car stays out, which is a bit hard. We've done 18 laps, Lance, long way to go, there's more rain coming. Jun feels this is the best tyre for the conditions. We think this is the best tyre for the conditions and the context of the race. So make sure your brakes are working well.",
+      "segments": [
+        {
+          "start": 1.403,
+          "end": 3.243,
+          "hnr": 6.262,
+          "centroid": 1189.2,
+          "channel": "engineer",
+          "duration_s": 1.84
+        },
+        {
+          "start": 4.976,
+          "end": 7.323,
+          "hnr": 4.351,
+          "centroid": 1861.0,
+          "channel": "driver",
+          "duration_s": 2.347
+        },
+        {
+          "start": 7.656,
+          "end": 11.043,
+          "hnr": 8.642,
+          "centroid": 1050.575,
+          "channel": "engineer",
+          "duration_s": 3.387
+        },
+        {
+          "start": 11.403,
+          "end": 12.643,
+          "hnr": 12.074,
+          "centroid": 1227.0,
+          "channel": "engineer",
+          "duration_s": 1.24
+        },
+        {
+          "start": 14.656,
+          "end": 15.176,
+          "hnr": 8.953,
+          "centroid": 1394.2,
+          "channel": "engineer",
+          "duration_s": 0.52
+        },
+        {
+          "start": 15.923,
+          "end": 16.469,
+          "hnr": 11.132,
+          "centroid": 1349.8,
+          "channel": "engineer",
+          "duration_s": 0.546
+        },
+        {
+          "start": 18.776,
+          "end": 19.349,
+          "hnr": 9.546,
+          "centroid": 1379.7,
+          "channel": "engineer",
+          "duration_s": 0.573
+        }
+      ],
+      "driver_speech_s": 2.347,
+      "engineer_speech_s": 8.106,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.347,
+        "voiced_s": 2.253,
+        "f0_mean": 194.9391,
+        "f0_std": 23.9839,
+        "f0_range": 79.308,
+        "voiced_fraction": 0.4728,
+        "rms_mean": 0.0803,
+        "intensity_mean": 68.9572,
+        "intensity_std": 5.8868,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4949,
+        "shimmer": 10.5144,
+        "hnr": 2.8138,
+        "word_count": 15,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 8.106,
+        "voiced_s": 7.96,
+        "f0_mean": 201.9396,
+        "f0_std": 41.6671,
+        "f0_range": 129.9951,
+        "voiced_fraction": 0.5333,
+        "rms_mean": 0.0624,
+        "intensity_mean": 66.0957,
+        "intensity_std": 6.0877,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2043,
+        "shimmer": 12.715,
+        "hnr": 9.0493,
+        "word_count": 52,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5483,
+        "word_count_estimated": true,
+        "segments_spliced": 6
+      }
+    },
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_LANSTR01_18_20230827_144502",
+      "lap_number": 28,
+      "transcription": "Radio off talking low. The tyres, whatever. Radio off talking low speed. Who's on older tyres in front of me? Leclerc, five lap older.",
+      "segments": [
+        {
+          "start": 2.92,
+          "end": 3.347,
+          "hnr": 9.747,
+          "centroid": 533.3,
+          "channel": "engineer",
+          "duration_s": 0.427
+        },
+        {
+          "start": 4.307,
+          "end": 8.387,
+          "hnr": -0.762,
+          "centroid": 1686.7,
+          "channel": "engineer",
+          "duration_s": 4.08
+        },
+        {
+          "start": 9.2,
+          "end": 9.627,
+          "hnr": 9.996,
+          "centroid": 521.2,
+          "channel": "engineer",
+          "duration_s": 0.427
+        },
+        {
+          "start": 10.08,
+          "end": 10.467,
+          "hnr": 11.508,
+          "centroid": 1067.9,
+          "channel": "engineer",
+          "duration_s": 0.387
+        },
+        {
+          "start": 11.28,
+          "end": 14.04,
+          "hnr": 8.439,
+          "centroid": 1380.8,
+          "channel": "engineer",
+          "duration_s": 2.76
+        },
+        {
+          "start": 14.467,
+          "end": 17.48,
+          "hnr": 8.276,
+          "centroid": 1199.1,
+          "channel": "engineer",
+          "duration_s": 3.013
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 11.094,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 11.094,
+        "voiced_s": 10.92,
+        "f0_mean": 171.6318,
+        "f0_std": 37.0523,
+        "f0_range": 150.4663,
+        "voiced_fraction": 0.4129,
+        "rms_mean": 0.1097,
+        "intensity_mean": 70.9088,
+        "intensity_std": 6.2375,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6619,
+        "shimmer": 10.7899,
+        "hnr": 3.7906,
+        "word_count": 24,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.238,
+        "word_count_estimated": true,
+        "segments_spliced": 6
+      }
+    },
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_LANSTR01_18_20230827_152608",
+      "lap_number": 60,
+      "transcription": "Okay, Lance, 13 to go, 13 to go. Other teams thinking extreme wet. It could be extreme wet. We're considering it. Started terrain.",
+      "segments": [
+        {
+          "start": 1.255,
+          "end": 1.895,
+          "hnr": 8.915,
+          "centroid": 1500.5,
+          "channel": "engineer",
+          "duration_s": 0.64
+        },
+        {
+          "start": 2.268,
+          "end": 2.641,
+          "hnr": 9.359,
+          "centroid": 889.8,
+          "channel": "engineer",
+          "duration_s": 0.373
+        },
+        {
+          "start": 3.495,
+          "end": 7.601,
+          "hnr": 5.537,
+          "centroid": 1193.0,
+          "channel": "engineer",
+          "duration_s": 4.106
+        },
+        {
+          "start": 7.641,
+          "end": 9.121,
+          "hnr": 4.541,
+          "centroid": 1861.6,
+          "channel": "driver",
+          "duration_s": 1.48
+        },
+        {
+          "start": 9.988,
+          "end": 11.468,
+          "hnr": 3.296,
+          "centroid": 1593.9,
+          "channel": "engineer",
+          "duration_s": 1.48
+        }
+      ],
+      "driver_speech_s": 1.48,
+      "engineer_speech_s": 6.599,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.48,
+        "voiced_s": 1.373,
+        "f0_mean": 177.7983,
+        "f0_std": 20.3755,
+        "f0_range": 65.7392,
+        "voiced_fraction": 0.287,
+        "rms_mean": 0.0865,
+        "intensity_mean": 69.2297,
+        "intensity_std": 5.8828,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.0835,
+        "shimmer": 15.056,
+        "hnr": 4.5525,
+        "word_count": 4,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 6.599,
+        "voiced_s": 6.387,
+        "f0_mean": 155.3997,
+        "f0_std": 34.4411,
+        "f0_range": 104.6619,
+        "voiced_fraction": 0.5935,
+        "rms_mean": 0.1056,
+        "intensity_mean": 71.0355,
+        "intensity_std": 6.544,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7757,
+        "shimmer": 11.8443,
+        "hnr": 5.4812,
+        "word_count": 19,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3539,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_LANSTR01_18_20230827_161526",
+      "lap_number": 65,
+      "transcription": "Still expecting two laps behind the safety car lines. Keep the tyre temps up as much as you can, tyres and brakes.",
+      "segments": [
+        {
+          "start": 1.845,
+          "end": 5.019,
+          "hnr": 5.826,
+          "centroid": 853.0,
+          "channel": "engineer",
+          "duration_s": 3.174
+        },
+        {
+          "start": 5.405,
+          "end": 5.952,
+          "hnr": 4.913,
+          "centroid": 1268.7,
+          "channel": "engineer",
+          "duration_s": 0.547
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.721,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.721,
+        "voiced_s": 3.453,
+        "f0_mean": 148.1208,
+        "f0_std": 36.5288,
+        "f0_range": 130.1926,
+        "voiced_fraction": 0.4524,
+        "rms_mean": 0.0811,
+        "intensity_mean": 68.0595,
+        "intensity_std": 7.1258,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 4.2093,
+        "shimmer": 15.9854,
+        "hnr": 5.3055,
+        "word_count": 22,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.094,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    }
+  ]
+}

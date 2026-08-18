@@ -1,0 +1,292 @@
+{
+  "race_id": "2023_Abu_Dhabi_Grand_Prix",
+  "driver_id": "CHALEC01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 811.0,
+    "driver": 1898.4
+  },
+  "decision_boundary_hz": 1354.7,
+  "separation_ratio": 4.552,
+  "segments_pooled": 21,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Abu_Dhabi_Grand_Prix_CHALEC01_16_20231126_133452",
+      "lap_number": 21,
+      "transcription": "And signs will let you by.",
+      "segments": [
+        {
+          "start": 2.659,
+          "end": 5.232,
+          "hnr": 2.936,
+          "centroid": 1615.4,
+          "channel": "driver",
+          "duration_s": 2.573
+        }
+      ],
+      "driver_speech_s": 2.573,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.573,
+        "voiced_s": 2.467,
+        "f0_mean": 152.7157,
+        "f0_std": 31.9801,
+        "f0_range": 77.772,
+        "voiced_fraction": 0.4604,
+        "rms_mean": 0.1201,
+        "intensity_mean": 74.5891,
+        "intensity_std": 3.3635,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4566,
+        "shimmer": 9.5628,
+        "hnr": 2.9695,
+        "word_count": 6,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Abu_Dhabi_Grand_Prix_CHALEC01_16_20231126_141120",
+      "lap_number": 46,
+      "transcription": "And just a reminder, we have two strikes for track limits. Understood.",
+      "segments": [
+        {
+          "start": 2.787,
+          "end": 5.8,
+          "hnr": 6.942,
+          "centroid": 1165.4,
+          "channel": "engineer",
+          "duration_s": 3.013
+        },
+        {
+          "start": 6.147,
+          "end": 6.907,
+          "hnr": 5.671,
+          "centroid": 1289.8,
+          "channel": "engineer",
+          "duration_s": 0.76
+        },
+        {
+          "start": 7.467,
+          "end": 7.933,
+          "hnr": 12.392,
+          "centroid": 412.9,
+          "channel": "engineer",
+          "duration_s": 0.466
+        },
+        {
+          "start": 7.947,
+          "end": 9.027,
+          "hnr": 0.785,
+          "centroid": 2193.9,
+          "channel": "driver",
+          "duration_s": 1.08
+        },
+        {
+          "start": 9.453,
+          "end": 9.907,
+          "hnr": 8.359,
+          "centroid": 1023.0,
+          "channel": "engineer",
+          "duration_s": 0.454
+        }
+      ],
+      "driver_speech_s": 1.08,
+      "engineer_speech_s": 4.693,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.08,
+        "voiced_s": 0.987,
+        "f0_mean": 163.5066,
+        "f0_std": 12.7211,
+        "f0_range": 37.3476,
+        "voiced_fraction": 0.2169,
+        "rms_mean": 0.1002,
+        "intensity_mean": 71.9946,
+        "intensity_std": 5.4801,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3353,
+        "shimmer": 12.015,
+        "hnr": 0.9859,
+        "word_count": 2,
+        "insufficient_speech": true,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 4.693,
+        "voiced_s": 4.547,
+        "f0_mean": 158.6734,
+        "f0_std": 27.9007,
+        "f0_range": 79.3168,
+        "voiced_fraction": 0.5349,
+        "rms_mean": 0.1118,
+        "intensity_mean": 72.1228,
+        "intensity_std": 6.0597,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9051,
+        "shimmer": 8.1089,
+        "hnr": 7.4059,
+        "word_count": 10,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3409,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2023_Abu_Dhabi_Grand_Prix_CHALEC01_16_20231126_141905",
+      "lap_number": 51,
+      "transcription": "Yeah, let me know how much is the gap between Paris and Russell, so maybe we can make them fight a bit more towards the end if we see that we are not second in the constructors. Understood?",
+      "segments": [
+        {
+          "start": 3.337,
+          "end": 13.911,
+          "hnr": 8.244,
+          "centroid": 660.7,
+          "channel": "engineer",
+          "duration_s": 10.574
+        },
+        {
+          "start": 14.351,
+          "end": 18.204,
+          "hnr": 3.822,
+          "centroid": 1099.2,
+          "channel": "engineer",
+          "duration_s": 3.853
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 14.427,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 14.427,
+        "voiced_s": 13.947,
+        "f0_mean": 147.6585,
+        "f0_std": 36.0681,
+        "f0_range": 113.9171,
+        "voiced_fraction": 0.5743,
+        "rms_mean": 0.1162,
+        "intensity_mean": 71.1899,
+        "intensity_std": 7.0734,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3811,
+        "shimmer": 11.7201,
+        "hnr": 6.716,
+        "word_count": 38,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.0296,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Abu_Dhabi_Grand_Prix_CHALEC01_16_20231126_142833",
+      "lap_number": 57,
+      "transcription": "Tell me the gap between Checo and Russell. If there's less than five seconds, I'll give him the sneakstream and I'll let him pass for the last sector. He's got five seconds anyway.",
+      "segments": [
+        {
+          "start": 3.352,
+          "end": 4.125,
+          "hnr": 2.769,
+          "centroid": 934.5,
+          "channel": "engineer",
+          "duration_s": 0.773
+        },
+        {
+          "start": 4.939,
+          "end": 5.485,
+          "hnr": 9.467,
+          "centroid": 1885.9,
+          "channel": "driver",
+          "duration_s": 0.546
+        },
+        {
+          "start": 7.339,
+          "end": 8.019,
+          "hnr": 9.514,
+          "centroid": 604.0,
+          "channel": "engineer",
+          "duration_s": 0.68
+        },
+        {
+          "start": 9.565,
+          "end": 11.099,
+          "hnr": 4.559,
+          "centroid": 802.5,
+          "channel": "engineer",
+          "duration_s": 1.534
+        },
+        {
+          "start": 11.739,
+          "end": 12.792,
+          "hnr": 6.975,
+          "centroid": 853.9,
+          "channel": "engineer",
+          "duration_s": 1.053
+        },
+        {
+          "start": 13.045,
+          "end": 13.979,
+          "hnr": 6.78,
+          "centroid": 709.2,
+          "channel": "engineer",
+          "duration_s": 0.934
+        },
+        {
+          "start": 14.499,
+          "end": 14.885,
+          "hnr": 5.772,
+          "centroid": 640.8,
+          "channel": "engineer",
+          "duration_s": 0.386
+        }
+      ],
+      "driver_speech_s": 0.546,
+      "engineer_speech_s": 5.36,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 5.36,
+        "voiced_s": 5.267,
+        "f0_mean": 185.4342,
+        "f0_std": 30.4844,
+        "f0_range": 92.3089,
+        "voiced_fraction": 0.4188,
+        "rms_mean": 0.1163,
+        "intensity_mean": 70.4571,
+        "intensity_std": 6.9148,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.4505,
+        "shimmer": 12.106,
+        "hnr": 5.5148,
+        "word_count": 30,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5352,
+        "word_count_estimated": true,
+        "segments_spliced": 6
+      }
+    }
+  ]
+}

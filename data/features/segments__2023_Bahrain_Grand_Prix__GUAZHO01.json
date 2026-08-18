@@ -1,0 +1,264 @@
+{
+  "race_id": "2023_Bahrain_Grand_Prix",
+  "driver_id": "GUAZHO01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 1158.3,
+    "driver": 2446.4
+  },
+  "decision_boundary_hz": 1802.3,
+  "separation_ratio": 3.372,
+  "segments_pooled": 11,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Bahrain_Grand_Prix_GUAZHO01_24_20230305_151859",
+      "lap_number": 10,
+      "transcription": "We are a bit stuck here on the train. Just keep focus.",
+      "segments": [
+        {
+          "start": 1.311,
+          "end": 3.297,
+          "hnr": 1.958,
+          "centroid": 2680.6,
+          "channel": "driver",
+          "duration_s": 1.986
+        },
+        {
+          "start": 3.964,
+          "end": 4.497,
+          "hnr": 11.1,
+          "centroid": 1762.3,
+          "channel": "engineer",
+          "duration_s": 0.533
+        }
+      ],
+      "driver_speech_s": 1.986,
+      "engineer_speech_s": 0.533,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.986,
+        "voiced_s": 1.88,
+        "f0_mean": 171.8233,
+        "f0_std": 12.0414,
+        "f0_range": 40.014,
+        "voiced_fraction": 0.3742,
+        "rms_mean": 0.1166,
+        "intensity_mean": 72.9421,
+        "intensity_std": 4.8971,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 0.9927,
+        "shimmer": 8.8387,
+        "hnr": 1.585,
+        "word_count": 9,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Bahrain_Grand_Prix_GUAZHO01_24_20230305_154237",
+      "lap_number": 24,
+      "transcription": "Good job. I'm still not close enough. Good job.",
+      "segments": [
+        {
+          "start": 0.267,
+          "end": 0.64,
+          "hnr": 6.649,
+          "centroid": 950.5,
+          "channel": "engineer",
+          "duration_s": 0.373
+        },
+        {
+          "start": 3.627,
+          "end": 6.253,
+          "hnr": 2.76,
+          "centroid": 2652.1,
+          "channel": "driver",
+          "duration_s": 2.626
+        },
+        {
+          "start": 8.227,
+          "end": 8.6,
+          "hnr": 6.857,
+          "centroid": 938.9,
+          "channel": "engineer",
+          "duration_s": 0.373
+        }
+      ],
+      "driver_speech_s": 2.626,
+      "engineer_speech_s": 0.746,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.626,
+        "voiced_s": 2.52,
+        "f0_mean": 163.5285,
+        "f0_std": 42.1445,
+        "f0_range": 108.3677,
+        "voiced_fraction": 0.401,
+        "rms_mean": 0.0864,
+        "intensity_mean": 70.1134,
+        "intensity_std": 4.786,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 0.9843,
+        "shimmer": 9.9029,
+        "hnr": 1.6656,
+        "word_count": 7,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Bahrain_Grand_Prix_GUAZHO01_24_20230305_154252",
+      "lap_number": 24,
+      "transcription": "I'm still not close enough.",
+      "segments": [
+        {
+          "start": 1.417,
+          "end": 3.871,
+          "hnr": 2.802,
+          "centroid": 2620.6,
+          "channel": "driver",
+          "duration_s": 2.454
+        },
+        {
+          "start": 3.991,
+          "end": 4.364,
+          "hnr": 6.804,
+          "centroid": 952.9,
+          "channel": "engineer",
+          "duration_s": 0.373
+        }
+      ],
+      "driver_speech_s": 2.454,
+      "engineer_speech_s": 0.373,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.454,
+        "voiced_s": 2.36,
+        "f0_mean": 163.7642,
+        "f0_std": 42.1966,
+        "f0_range": 108.937,
+        "voiced_fraction": 0.4145,
+        "rms_mean": 0.0891,
+        "intensity_mean": 70.4442,
+        "intensity_std": 4.7848,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 0.9391,
+        "shimmer": 9.4307,
+        "hnr": 2.0723,
+        "word_count": 4,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Bahrain_Grand_Prix_GUAZHO01_24_20230305_155524",
+      "lap_number": 32,
+      "transcription": "Copy Joe, keep pushing for now.",
+      "segments": [
+        {
+          "start": 1.259,
+          "end": 3.965,
+          "hnr": 5.321,
+          "centroid": 1171.8,
+          "channel": "engineer",
+          "duration_s": 2.706
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.706,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.706,
+        "voiced_s": 2.413,
+        "f0_mean": 169.3806,
+        "f0_std": 16.1876,
+        "f0_range": 43.5181,
+        "voiced_fraction": 0.4131,
+        "rms_mean": 0.0929,
+        "intensity_mean": 69.404,
+        "intensity_std": 6.9156,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6364,
+        "shimmer": 10.9486,
+        "hnr": 4.1722,
+        "word_count": 6,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Bahrain_Grand_Prix_GUAZHO01_24_20230305_163627",
+      "lap_number": 55,
+      "transcription": "What tire are these? They don't feel so much grip. Soft tire is one leopard.",
+      "segments": [
+        {
+          "start": 1.243,
+          "end": 3.856,
+          "hnr": 4.418,
+          "centroid": 1832.2,
+          "channel": "driver",
+          "duration_s": 2.613
+        },
+        {
+          "start": 4.109,
+          "end": 4.723,
+          "hnr": 8.967,
+          "centroid": 1159.9,
+          "channel": "engineer",
+          "duration_s": 0.614
+        }
+      ],
+      "driver_speech_s": 2.613,
+      "engineer_speech_s": 0.614,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.613,
+        "voiced_s": 2.507,
+        "f0_mean": 196.5234,
+        "f0_std": 35.1179,
+        "f0_range": 96.9395,
+        "voiced_fraction": 0.4417,
+        "rms_mean": 0.0969,
+        "intensity_mean": 70.0564,
+        "intensity_std": 5.7306,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.1871,
+        "shimmer": 10.1861,
+        "hnr": 3.0501,
+        "word_count": 12,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    }
+  ]
+}

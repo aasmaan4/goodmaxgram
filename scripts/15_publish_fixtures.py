@@ -44,7 +44,14 @@ def main() -> None:
     clip_ids: dict[str, list[str]] = {}
 
     for path in sources:
-        payload = advise_into(json.loads(path.read_text()))
+        payload = json.loads(path.read_text())
+        # Only touch the files this script has something to say about. It globs every
+        # fixture, but only a clip payload gets an advisory — and a blind rewrite reformats
+        # the rest, which mattered once the corpus grew 61 circuit traces: those are written
+        # compact and came back 1,100 lines each, burying the advisory diff under whitespace.
+        if "fusion" not in payload:
+            continue
+        advise_into(payload)
         path.write_text(json.dumps(payload, indent=2) + "\n")
         block = payload.get("advisory")
         if block:

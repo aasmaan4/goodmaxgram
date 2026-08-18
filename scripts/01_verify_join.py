@@ -76,15 +76,32 @@ def openf1(endpoint: str, optional: bool = False, **params) -> list[dict]:
 
     url = f"{OPENF1}/{endpoint}?{qs}"
     time.sleep(REQUEST_SPACING_S)
-    try:
-        with urllib.request.urlopen(url, timeout=60) as resp:
-            payload = json.loads(resp.read())
-    except urllib.error.HTTPError as exc:
-        if exc.code == 404 and optional:
-            print(f"    {endpoint}: 404, treating as no rows (optional)")
-            cached.write_text("[]")
-            return []
-        raise
+
+    # 429 is retried with exponential backoff rather than raised. REQUEST_SPACING_S keeps a
+    # SINGLE process under the documented limit, but the corpus sweep now runs several
+    # workers at once (13_sweep.py --shard) and their combined rate is over it. Without
+    # this, the first 429 killed a stage, the sweep recorded that weekend as failed and
+    # moved on — so a rate limit silently became a missing race rather than a slower one.
+    payload = None
+    for attempt in range(6):
+        try:
+            with urllib.request.urlopen(url, timeout=60) as resp:
+                payload = json.loads(resp.read())
+            break
+        except urllib.error.HTTPError as exc:
+            if exc.code == 404 and optional:
+                print(f"    {endpoint}: 404, treating as no rows (optional)")
+                cached.write_text("[]")
+                return []
+            if exc.code == 429:
+                backoff = REQUEST_SPACING_S * 2 ** (attempt + 1)
+                print(f"    {endpoint}: 429, backing off {backoff:.0f}s")
+                time.sleep(backoff)
+                continue
+            raise
+    if payload is None:
+        raise SystemExit(f"{endpoint}: still rate-limited after 6 attempts")
+
     cached.write_text(json.dumps(payload))
     print(f"    fetched {endpoint} ({len(payload)} rows) -> cached")
     return payload

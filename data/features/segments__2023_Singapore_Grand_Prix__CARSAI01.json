@@ -1,0 +1,564 @@
+{
+  "race_id": "2023_Singapore_Grand_Prix",
+  "driver_id": "CARSAI01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 853.7,
+    "driver": 1799.9
+  },
+  "decision_boundary_hz": 1326.8,
+  "separation_ratio": 3.723,
+  "segments_pooled": 47,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Singapore_Grand_Prix_CARSAI01_55_20230917_132058",
+      "lap_number": 11,
+      "transcription": "I could go forever at this place.",
+      "segments": [
+        {
+          "start": 3.988,
+          "end": 4.935,
+          "hnr": 1.163,
+          "centroid": 1892.9,
+          "channel": "driver",
+          "duration_s": 0.947
+        }
+      ],
+      "driver_speech_s": 0.947,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 0.947,
+        "voiced_s": 0.853,
+        "f0_mean": 138.7941,
+        "f0_std": 6.1355,
+        "f0_range": 17.8597,
+        "voiced_fraction": 0.3472,
+        "rms_mean": 0.1173,
+        "intensity_mean": 73.7602,
+        "intensity_std": 5.1527,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9971,
+        "shimmer": 8.8008,
+        "hnr": 1.0041,
+        "word_count": 7,
+        "insufficient_speech": true,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Singapore_Grand_Prix_CARSAI01_55_20230917_134156",
+      "lap_number": 22,
+      "transcription": "What do you think is the plan for this? The plan is to keep the pack together so don't pull away. It should be doable. If Max behind on used hard, and watch for debris still. Debris on track still.",
+      "segments": [
+        {
+          "start": 4.32,
+          "end": 6.533,
+          "hnr": 8.804,
+          "centroid": 815.533,
+          "channel": "engineer",
+          "duration_s": 2.213
+        },
+        {
+          "start": 7.093,
+          "end": 9.453,
+          "hnr": 10.219,
+          "centroid": 665.75,
+          "channel": "engineer",
+          "duration_s": 2.36
+        },
+        {
+          "start": 9.88,
+          "end": 15.333,
+          "hnr": 7.372,
+          "centroid": 667.15,
+          "channel": "engineer",
+          "duration_s": 5.453
+        },
+        {
+          "start": 16.56,
+          "end": 17.013,
+          "hnr": 8.185,
+          "centroid": 614.8,
+          "channel": "engineer",
+          "duration_s": 0.453
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 10.479,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 10.479,
+        "voiced_s": 9.853,
+        "f0_mean": 112.4178,
+        "f0_std": 20.1861,
+        "f0_range": 63.8865,
+        "voiced_fraction": 0.6982,
+        "rms_mean": 0.1,
+        "intensity_mean": 69.0374,
+        "intensity_std": 8.6407,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7422,
+        "shimmer": 10.8139,
+        "hnr": 8.6912,
+        "word_count": 40,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1744,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2023_Singapore_Grand_Prix_CARSAI01_55_20230917_134649",
+      "lap_number": 25,
+      "transcription": "Arasol one second behind. If you keep the pack bounced up, he cannot do two stops. Arasol cannot do two stops.",
+      "segments": [
+        {
+          "start": 3.016,
+          "end": 4.483,
+          "hnr": 8.449,
+          "centroid": 870.75,
+          "channel": "engineer",
+          "duration_s": 1.467
+        },
+        {
+          "start": 7.683,
+          "end": 8.043,
+          "hnr": 2.535,
+          "centroid": 1275.6,
+          "channel": "engineer",
+          "duration_s": 0.36
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.827,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.827,
+        "voiced_s": 1.693,
+        "f0_mean": 112.4926,
+        "f0_std": 13.8044,
+        "f0_range": 49.2484,
+        "voiced_fraction": 0.6224,
+        "rms_mean": 0.0788,
+        "intensity_mean": 69.0413,
+        "intensity_std": 6.0307,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9184,
+        "shimmer": 12.8475,
+        "hnr": 7.624,
+        "word_count": 21,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6366,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Singapore_Grand_Prix_CARSAI01_55_20230917_140828",
+      "lap_number": 38,
+      "transcription": "Let me know when you think it's good to push. I still have one second of facing her. Yes, sir.",
+      "segments": [
+        {
+          "start": 3.724,
+          "end": 4.431,
+          "hnr": 3.946,
+          "centroid": 1558.7,
+          "channel": "driver",
+          "duration_s": 0.707
+        },
+        {
+          "start": 4.764,
+          "end": 5.391,
+          "hnr": 2.555,
+          "centroid": 1684.1,
+          "channel": "driver",
+          "duration_s": 0.627
+        },
+        {
+          "start": 5.724,
+          "end": 6.164,
+          "hnr": 4.336,
+          "centroid": 1484.6,
+          "channel": "driver",
+          "duration_s": 0.44
+        },
+        {
+          "start": 6.751,
+          "end": 7.351,
+          "hnr": 2.532,
+          "centroid": 1937.4,
+          "channel": "driver",
+          "duration_s": 0.6
+        },
+        {
+          "start": 7.991,
+          "end": 10.124,
+          "hnr": -0.159,
+          "centroid": 2132.5,
+          "channel": "driver",
+          "duration_s": 2.133
+        }
+      ],
+      "driver_speech_s": 4.507,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 4.507,
+        "voiced_s": 4.413,
+        "f0_mean": 119.6656,
+        "f0_std": 18.3301,
+        "f0_range": 51.4465,
+        "voiced_fraction": 0.3081,
+        "rms_mean": 0.07,
+        "intensity_mean": 67.0306,
+        "intensity_std": 6.3513,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6287,
+        "shimmer": 16.755,
+        "hnr": 1.9589,
+        "word_count": 20,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": 0.2958,
+        "word_count_estimated": true,
+        "segments_spliced": 5
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Singapore_Grand_Prix_CARSAI01_55_20230917_142659",
+      "lap_number": 48,
+      "transcription": "Read faster if you can till the end.",
+      "segments": [
+        {
+          "start": 3.468,
+          "end": 3.908,
+          "hnr": 4.613,
+          "centroid": 1433.5,
+          "channel": "driver",
+          "duration_s": 0.44
+        },
+        {
+          "start": 4.455,
+          "end": 5.028,
+          "hnr": -2.067,
+          "centroid": 1777.9,
+          "channel": "driver",
+          "duration_s": 0.573
+        },
+        {
+          "start": 5.681,
+          "end": 7.828,
+          "hnr": 3.518,
+          "centroid": 1820.85,
+          "channel": "driver",
+          "duration_s": 2.147
+        }
+      ],
+      "driver_speech_s": 3.16,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 3.16,
+        "voiced_s": 3.027,
+        "f0_mean": 118.5821,
+        "f0_std": 16.8162,
+        "f0_range": 40.6104,
+        "voiced_fraction": 0.2771,
+        "rms_mean": 0.0806,
+        "intensity_mean": 67.6025,
+        "intensity_std": 6.6938,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4032,
+        "shimmer": 11.7018,
+        "hnr": 3.2682,
+        "word_count": 8,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2752,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Singapore_Grand_Prix_CARSAI01_55_20230917_144032",
+      "lap_number": 57,
+      "transcription": "Copy that.",
+      "segments": [
+        {
+          "start": 3.228,
+          "end": 3.641,
+          "hnr": 1.136,
+          "centroid": 956.6,
+          "channel": "engineer",
+          "duration_s": 0.413
+        },
+        {
+          "start": 4.375,
+          "end": 4.775,
+          "hnr": 7.019,
+          "centroid": 866.6,
+          "channel": "engineer",
+          "duration_s": 0.4
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.813,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 0.813,
+        "voiced_s": 0.707,
+        "f0_mean": 142.9314,
+        "f0_std": 6.5059,
+        "f0_range": 21.9917,
+        "voiced_fraction": 0.5968,
+        "rms_mean": 0.1147,
+        "intensity_mean": 73.9461,
+        "intensity_std": 4.0223,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.7193,
+        "shimmer": 16.2175,
+        "hnr": 3.8798,
+        "word_count": 2,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4745,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Singapore_Grand_Prix_CARSAI01_55_20230917_144255",
+      "lap_number": 58,
+      "transcription": "Rando 0.8 behind, 0.8 with DRS, Russell no DRS. Yeah, it's on purpose. Copy that.",
+      "segments": [
+        {
+          "start": 5.272,
+          "end": 6.325,
+          "hnr": 4.836,
+          "centroid": 2120.15,
+          "channel": "driver",
+          "duration_s": 1.053
+        },
+        {
+          "start": 6.632,
+          "end": 7.525,
+          "hnr": 3.381,
+          "centroid": 1990.7,
+          "channel": "driver",
+          "duration_s": 0.893
+        }
+      ],
+      "driver_speech_s": 1.946,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.946,
+        "voiced_s": 1.8,
+        "f0_mean": 115.1348,
+        "f0_std": 18.6843,
+        "f0_range": 55.494,
+        "voiced_fraction": 0.375,
+        "rms_mean": 0.0789,
+        "intensity_mean": 68.7753,
+        "intensity_std": 6.8884,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6708,
+        "shimmer": 11.7175,
+        "hnr": 3.9516,
+        "word_count": 15,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1363,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Singapore_Grand_Prix_CARSAI01_55_20230917_145110",
+      "lap_number": 63,
+      "transcription": "And P1, baby, P1. Vamos! Vamos, Fred! Vamos, Ricky! What a mega job you did there! What a smart race! You know what? This is my first smooth operation in Ferrari! Smooth operator!",
+      "segments": [
+        {
+          "start": 3.192,
+          "end": 6.632,
+          "hnr": 8.514,
+          "centroid": 1137.433,
+          "channel": "engineer",
+          "duration_s": 3.44
+        },
+        {
+          "start": 8.805,
+          "end": 9.232,
+          "hnr": 11.487,
+          "centroid": 977.2,
+          "channel": "engineer",
+          "duration_s": 0.427
+        },
+        {
+          "start": 10.472,
+          "end": 15.005,
+          "hnr": 8.979,
+          "centroid": 976.45,
+          "channel": "engineer",
+          "duration_s": 4.533
+        },
+        {
+          "start": 16.099,
+          "end": 16.579,
+          "hnr": 6.223,
+          "centroid": 954.9,
+          "channel": "engineer",
+          "duration_s": 0.48
+        },
+        {
+          "start": 17.499,
+          "end": 19.739,
+          "hnr": 12.938,
+          "centroid": 876.6,
+          "channel": "engineer",
+          "duration_s": 2.24
+        },
+        {
+          "start": 20.632,
+          "end": 23.032,
+          "hnr": 9.94,
+          "centroid": 611.9,
+          "channel": "engineer",
+          "duration_s": 2.4
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 13.52,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 13.52,
+        "voiced_s": 12.88,
+        "f0_mean": 188.1035,
+        "f0_std": 65.3564,
+        "f0_range": 215.2708,
+        "voiced_fraction": 0.718,
+        "rms_mean": 0.1099,
+        "intensity_mean": 71.4014,
+        "intensity_std": 6.98,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6724,
+        "shimmer": 9.0632,
+        "hnr": 9.7551,
+        "word_count": 33,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3185,
+        "word_count_estimated": true,
+        "segments_spliced": 6
+      }
+    },
+    {
+      "clip_id": "2023_Singapore_Grand_Prix_CARSAI01_55_20230917_145442",
+      "lap_number": 63,
+      "transcription": "Ricky! We won Singapore, my friend! You're like, great! You're like crying! What a ledge!",
+      "segments": [
+        {
+          "start": 1.913,
+          "end": 2.687,
+          "hnr": 5.416,
+          "centroid": 2067.4,
+          "channel": "driver",
+          "duration_s": 0.774
+        },
+        {
+          "start": 4.94,
+          "end": 6.313,
+          "hnr": 10.82,
+          "centroid": 1475.5,
+          "channel": "driver",
+          "duration_s": 1.373
+        },
+        {
+          "start": 6.58,
+          "end": 7.26,
+          "hnr": 3.157,
+          "centroid": 1607.9,
+          "channel": "driver",
+          "duration_s": 0.68
+        },
+        {
+          "start": 7.513,
+          "end": 8.233,
+          "hnr": 13.349,
+          "centroid": 1469.2,
+          "channel": "driver",
+          "duration_s": 0.72
+        },
+        {
+          "start": 9.553,
+          "end": 9.98,
+          "hnr": 2.073,
+          "centroid": 1499.7,
+          "channel": "driver",
+          "duration_s": 0.427
+        },
+        {
+          "start": 11.3,
+          "end": 11.887,
+          "hnr": 0.974,
+          "centroid": 2037.1,
+          "channel": "driver",
+          "duration_s": 0.587
+        }
+      ],
+      "driver_speech_s": 4.561,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 4.561,
+        "voiced_s": 4.44,
+        "f0_mean": 255.3283,
+        "f0_std": 52.6661,
+        "f0_range": 169.6916,
+        "voiced_fraction": 0.4515,
+        "rms_mean": 0.0916,
+        "intensity_mean": 68.3241,
+        "intensity_std": 7.6967,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4955,
+        "shimmer": 8.1323,
+        "hnr": 7.7699,
+        "word_count": 15,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5427,
+        "word_count_estimated": true,
+        "segments_spliced": 6
+      },
+      "engineer_prosody": null
+    }
+  ]
+}

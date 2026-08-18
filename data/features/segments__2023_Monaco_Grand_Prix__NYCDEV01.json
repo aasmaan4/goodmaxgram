@@ -1,0 +1,315 @@
+{
+  "race_id": "2023_Monaco_Grand_Prix",
+  "driver_id": "NYCDEV01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 931.3,
+    "driver": 2375.0
+  },
+  "decision_boundary_hz": 1653.2,
+  "separation_ratio": 7.727,
+  "segments_pooled": 17,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_NYCDEV01_21_20230528_131146",
+      "lap_number": null,
+      "transcription": "Box, box, box, box, and keep the pace up for timings.",
+      "segments": [],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_NYCDEV01_21_20230528_131611",
+      "lap_number": null,
+      "transcription": "Copy that and drink system tests before you jump out.",
+      "segments": [
+        {
+          "start": 1.253,
+          "end": 1.733,
+          "hnr": 6.148,
+          "centroid": 1229.9,
+          "channel": "engineer",
+          "duration_s": 0.48
+        },
+        {
+          "start": 2.04,
+          "end": 2.4,
+          "hnr": 11.198,
+          "centroid": 1588.4,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 3.013,
+          "end": 3.507,
+          "hnr": 9.114,
+          "centroid": 892.4,
+          "channel": "engineer",
+          "duration_s": 0.494
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.334,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.334,
+        "voiced_s": 1.24,
+        "f0_mean": 189.8723,
+        "f0_std": 33.7788,
+        "f0_range": 99.4043,
+        "voiced_fraction": 0.6893,
+        "rms_mean": 0.1303,
+        "intensity_mean": 72.8195,
+        "intensity_std": 6.5046,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1939,
+        "shimmer": 14.584,
+        "hnr": 8.4421,
+        "word_count": 10,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4082,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_NYCDEV01_21_20230528_141211",
+      "lap_number": 8,
+      "transcription": "And Nick, we can look after the rear tires a bit more in exit 1011. It's the worst place, exit 1011.",
+      "segments": [
+        {
+          "start": 1.6,
+          "end": 2.16,
+          "hnr": 7.634,
+          "centroid": 772.8,
+          "channel": "engineer",
+          "duration_s": 0.56
+        },
+        {
+          "start": 2.933,
+          "end": 3.893,
+          "hnr": 12.916,
+          "centroid": 693.9,
+          "channel": "engineer",
+          "duration_s": 0.96
+        },
+        {
+          "start": 4.32,
+          "end": 5.28,
+          "hnr": 11.431,
+          "centroid": 770.9,
+          "channel": "engineer",
+          "duration_s": 0.96
+        },
+        {
+          "start": 6.093,
+          "end": 6.573,
+          "hnr": 7.527,
+          "centroid": 902.5,
+          "channel": "engineer",
+          "duration_s": 0.48
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.96,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.96,
+        "voiced_s": 2.773,
+        "f0_mean": 186.8246,
+        "f0_std": 33.5986,
+        "f0_range": 96.0157,
+        "voiced_fraction": 0.7811,
+        "rms_mean": 0.0922,
+        "intensity_mean": 69.3155,
+        "intensity_std": 7.0617,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7669,
+        "shimmer": 12.3198,
+        "hnr": 10.3731,
+        "word_count": 21,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4048,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_NYCDEV01_21_20230528_142812",
+      "lap_number": 19,
+      "transcription": "Okay, Albon has pitted for hard mode 3 when you can. Next car is Botas 5 behind.",
+      "segments": [
+        {
+          "start": 1.187,
+          "end": 1.84,
+          "hnr": 5.289,
+          "centroid": 916.2,
+          "channel": "engineer",
+          "duration_s": 0.653
+        },
+        {
+          "start": 3.267,
+          "end": 3.64,
+          "hnr": 6.416,
+          "centroid": 2486.1,
+          "channel": "driver",
+          "duration_s": 0.373
+        },
+        {
+          "start": 4.84,
+          "end": 5.227,
+          "hnr": 9.506,
+          "centroid": 1384.0,
+          "channel": "engineer",
+          "duration_s": 0.387
+        }
+      ],
+      "driver_speech_s": 0.373,
+      "engineer_speech_s": 1.04,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.04,
+        "voiced_s": 0.947,
+        "f0_mean": 182.1359,
+        "f0_std": 24.6642,
+        "f0_range": 49.7922,
+        "voiced_fraction": 0.55,
+        "rms_mean": 0.1183,
+        "intensity_mean": 72.7443,
+        "intensity_std": 5.8947,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2137,
+        "shimmer": 13.7331,
+        "hnr": 6.5817,
+        "word_count": 13,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7426,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_NYCDEV01_21_20230528_145021",
+      "lap_number": 36,
+      "transcription": "Yeah, my tie is...",
+      "segments": [
+        {
+          "start": 1.403,
+          "end": 3.229,
+          "hnr": 19.983,
+          "centroid": 898.6,
+          "channel": "engineer",
+          "duration_s": 1.826
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.826,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.826,
+        "voiced_s": 1.72,
+        "f0_mean": 172.9419,
+        "f0_std": 24.0225,
+        "f0_range": 58.6606,
+        "voiced_fraction": 0.5175,
+        "rms_mean": 0.2252,
+        "intensity_mean": 78.6106,
+        "intensity_std": 5.3931,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.3836,
+        "shimmer": 6.42,
+        "hnr": 19.9833,
+        "word_count": 4,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Monaco_Grand_Prix_NYCDEV01_21_20230528_150622",
+      "lap_number": 48,
+      "transcription": "Organic heads up, we have a cell of rain developing around 10 minutes from the track. We keep an eye on it.",
+      "segments": [
+        {
+          "start": 1.188,
+          "end": 1.668,
+          "hnr": 5.658,
+          "centroid": 783.8,
+          "channel": "engineer",
+          "duration_s": 0.48
+        },
+        {
+          "start": 2.255,
+          "end": 2.748,
+          "hnr": 10.323,
+          "centroid": 2263.9,
+          "channel": "driver",
+          "duration_s": 0.493
+        },
+        {
+          "start": 4.361,
+          "end": 4.721,
+          "hnr": 11.302,
+          "centroid": 723.6,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 6.548,
+          "end": 6.908,
+          "hnr": 9.21,
+          "centroid": 948.3,
+          "channel": "engineer",
+          "duration_s": 0.36
+        }
+      ],
+      "driver_speech_s": 0.493,
+      "engineer_speech_s": 1.2,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.2,
+        "voiced_s": 1.093,
+        "f0_mean": 176.8144,
+        "f0_std": 19.6304,
+        "f0_range": 62.5607,
+        "voiced_fraction": 0.7826,
+        "rms_mean": 0.1001,
+        "intensity_mean": 71.0166,
+        "intensity_std": 5.3683,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6582,
+        "shimmer": 13.3046,
+        "hnr": 8.9575,
+        "word_count": 16,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7902,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    }
+  ]
+}

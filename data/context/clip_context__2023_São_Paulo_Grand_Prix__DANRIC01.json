@@ -1,0 +1,482 @@
+{
+  "meta": {
+    "race_id": "2023_S\u00e3o_Paulo_Grand_Prix",
+    "driver_id": "DANRIC01",
+    "driver_number": 3,
+    "session_key": 9205,
+    "meeting_key": 1224,
+    "gmt_offset": "-03:00:00",
+    "location": "S\u00e3o Paulo",
+    "meeting_name": "S\u00e3o Paulo Grand Prix",
+    "driver_full_name": "Daniel RICCIARDO",
+    "driver_acronym": "RIC",
+    "team_name": "AlphaTauri",
+    "headshot_url": null,
+    "source": "OpenF1 api.openf1.org/v1 (unofficial, not F1-affiliated)",
+    "track_outline": [
+      [
+        -3703,
+        -4346
+      ],
+      [
+        -2881,
+        -7431
+      ],
+      [
+        -2880,
+        -7434
+      ],
+      [
+        -1091,
+        -8239
+      ],
+      [
+        -1007,
+        -8270
+      ],
+      [
+        -919,
+        -8299
+      ],
+      [
+        -719,
+        -8341
+      ],
+      [
+        -586,
+        -8355
+      ],
+      [
+        -506,
+        -8354
+      ],
+      [
+        -291,
+        -8334
+      ],
+      [
+        -150,
+        -8304
+      ],
+      [
+        -44,
+        -8269
+      ],
+      [
+        60,
+        -8225
+      ],
+      [
+        141,
+        -8186
+      ],
+      [
+        252,
+        -8120
+      ],
+      [
+        360,
+        -8044
+      ],
+      [
+        452,
+        -7967
+      ],
+      [
+        595,
+        -7823
+      ],
+      [
+        698,
+        -7693
+      ],
+      [
+        993,
+        -7065
+      ],
+      [
+        1023,
+        -6959
+      ],
+      [
+        1089,
+        -6701
+      ],
+      [
+        1148,
+        -6467
+      ],
+      [
+        1167,
+        -6393
+      ],
+      [
+        1216,
+        -6200
+      ],
+      [
+        1278,
+        -5943
+      ],
+      [
+        1307,
+        -5822
+      ],
+      [
+        1354,
+        -5622
+      ],
+      [
+        1366,
+        -5576
+      ],
+      [
+        1399,
+        -5436
+      ],
+      [
+        1479,
+        -5109
+      ],
+      [
+        1531,
+        -4900
+      ],
+      [
+        1588,
+        -4679
+      ],
+      [
+        1644,
+        -4457
+      ],
+      [
+        1698,
+        -4248
+      ],
+      [
+        1789,
+        -3894
+      ],
+      [
+        1814,
+        -3797
+      ],
+      [
+        1878,
+        -3554
+      ],
+      [
+        1931,
+        -3353
+      ],
+      [
+        1978,
+        -3176
+      ],
+      [
+        2031,
+        -2978
+      ],
+      [
+        2101,
+        -2713
+      ],
+      [
+        2158,
+        -2502
+      ],
+      [
+        2163,
+        -2486
+      ],
+      [
+        2223,
+        -2266
+      ],
+      [
+        2284,
+        -2051
+      ],
+      [
+        2335,
+        -1867
+      ],
+      [
+        2369,
+        -1737
+      ],
+      [
+        2391,
+        -1626
+      ],
+      [
+        2401,
+        -1541
+      ]
+    ]
+  },
+  "clips": [
+    {
+      "clip_id": "2023_S\u00e3o_Paulo_Grand_Prix_DANRIC01_3_20231105_161621",
+      "driver_id": "DANRIC01",
+      "driver_number": 3,
+      "message_timestamp_utc": "2023-11-05T16:16:42.233000+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "Turn 10 with the tailwinds, we'll have to look after it. Yeah, no worries. I was exploring a bit as well.",
+      "transcription_chars": 105,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2023_S\u00e3o_Paulo_Grand_Prix_DANRIC01_3_20231105_172303",
+      "driver_id": "DANRIC01",
+      "driver_number": 3,
+      "message_timestamp_utc": "2023-11-05T17:23:55.027000+00:00",
+      "lap_number": 2,
+      "lap_assignment_confidence": "high",
+      "transcription": "Okay, yeah, debris hit my rear wing. That's broken. Yeah, I tried to miss it. I think it was a piece of a tire in the air, but it got my rear wing. Yeah, copy that.",
+      "transcription_chars": 164,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -2881,
+        "y": -7431
+      },
+      "context": {
+        "lap_number": 2,
+        "date_start": "2023-11-05T17:05:52.555000+00:00",
+        "lap_duration": 1679.112,
+        "sector_durations": [
+          null,
+          42.106,
+          43.355
+        ],
+        "i1_speed": 270,
+        "i2_speed": 222,
+        "st_speed": null,
+        "is_pit_out_lap": true,
+        "pit_duration": 32.7,
+        "compound": "SOFT",
+        "stint_number": 2,
+        "tyre_age": 3,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 3,
+        "track_temp": 47.1,
+        "air_temp": 20.6,
+        "rainfall": false,
+        "humidity": 60.0,
+        "position": 17,
+        "gap_ahead": 0.798,
+        "gap_to_leader": 23.617,
+        "under_pressure": true,
+        "samples": 5700,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 50.7512,
+        "throttle_variance": 50.7469,
+        "brake_applications": 4,
+        "throttle_reversals": 3,
+        "throttle_mean": 63.0825,
+        "speed_max": 73,
+        "speed_mean": 0.6742,
+        "lap_delta": null,
+        "excluded_reason": "pit"
+      }
+    },
+    {
+      "clip_id": "2023_S\u00e3o_Paulo_Grand_Prix_DANRIC01_3_20231105_172959",
+      "driver_id": "DANRIC01",
+      "driver_number": 3,
+      "message_timestamp_utc": "2023-11-05T17:30:39.225000+00:00",
+      "lap_number": 2,
+      "lap_assignment_confidence": "high",
+      "transcription": "Thank you guys for repairing the cowl.",
+      "transcription_chars": 38,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": 6.8,
+        "category": "Other",
+        "flag": null,
+        "scope": null,
+        "sector": null,
+        "message": "ALL CARS MAY OVERTAKE THE SAFETY CAR"
+      },
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -2880,
+        "y": -7434
+      },
+      "context": {
+        "lap_number": 2,
+        "date_start": "2023-11-05T17:05:52.555000+00:00",
+        "lap_duration": 1679.112,
+        "sector_durations": [
+          null,
+          42.106,
+          43.355
+        ],
+        "i1_speed": 270,
+        "i2_speed": 222,
+        "st_speed": null,
+        "is_pit_out_lap": true,
+        "pit_duration": 32.7,
+        "compound": "SOFT",
+        "stint_number": 2,
+        "tyre_age": 3,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 3,
+        "track_temp": 47.1,
+        "air_temp": 20.6,
+        "rainfall": false,
+        "humidity": 60.0,
+        "position": 17,
+        "gap_ahead": 0.798,
+        "gap_to_leader": 23.617,
+        "under_pressure": true,
+        "samples": 5700,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 50.7512,
+        "throttle_variance": 50.7469,
+        "brake_applications": 4,
+        "throttle_reversals": 3,
+        "throttle_mean": 63.0825,
+        "speed_max": 73,
+        "speed_mean": 0.6742,
+        "lap_delta": null,
+        "excluded_reason": "pit"
+      }
+    },
+    {
+      "clip_id": "2023_S\u00e3o_Paulo_Grand_Prix_DANRIC01_3_20231105_175203",
+      "driver_id": "DANRIC01",
+      "driver_number": 3,
+      "message_timestamp_utc": "2023-11-05T17:52:33.132000+00:00",
+      "lap_number": 17,
+      "lap_assignment_confidence": "high",
+      "transcription": "Does Yuki have a problem or he made a mistake? Made a mistake, made a mistake. Let's try to clear Sergeant and then we help Yuki.",
+      "transcription_chars": 129,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": -19.1,
+        "category": "Flag",
+        "flag": "BLUE",
+        "scope": "Driver",
+        "sector": null,
+        "message": "WAVED BLUE FLAG FOR CAR 3 (RIC) TIMED AT 14:52:14"
+      },
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 1278,
+        "y": -5943
+      },
+      "context": {
+        "lap_number": 17,
+        "date_start": "2023-11-05T17:52:17.585000+00:00",
+        "lap_duration": 76.812,
+        "sector_durations": [
+          19.527,
+          39.697,
+          17.588
+        ],
+        "i1_speed": 307,
+        "i2_speed": 244,
+        "st_speed": 305,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "SOFT",
+        "stint_number": 3,
+        "tyre_age": 18,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 48.7,
+        "air_temp": 21.0,
+        "rainfall": false,
+        "humidity": 56.0,
+        "position": 15,
+        "gap_ahead": 58.288,
+        "gap_to_leader": null,
+        "under_pressure": false,
+        "samples": 282,
+        "drs_open_fraction": 0.0248,
+        "drs_eligible": false,
+        "brake_variance": 40.4193,
+        "throttle_variance": 42.8317,
+        "brake_applications": 8,
+        "throttle_reversals": 23,
+        "throttle_mean": 61.4184,
+        "speed_max": 326,
+        "speed_mean": 196.6099,
+        "lap_delta": -0.39,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_S\u00e3o_Paulo_Grand_Prix_DANRIC01_3_20231105_191140",
+      "driver_id": "DANRIC01",
+      "driver_number": 3,
+      "message_timestamp_utc": "2023-11-05T19:04:12.848000+00:00",
+      "lap_number": 70,
+      "lap_assignment_confidence": "high",
+      "transcription": "I think you should be pleased where we are, and we've got good races coming. A lot to look forward to. The luck wasn't with us.",
+      "transcription_chars": 127,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -3703,
+        "y": -4346
+      },
+      "context": {
+        "lap_number": 70,
+        "date_start": "2023-11-05T19:00:07.773000+00:00",
+        "lap_duration": 74.326,
+        "sector_durations": [
+          19.064,
+          38.189,
+          17.073
+        ],
+        "i1_speed": 320,
+        "i2_speed": 246,
+        "st_speed": 306,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "SOFT",
+        "stint_number": 5,
+        "tyre_age": 14,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 1,
+        "track_temp": 36.5,
+        "air_temp": 19.8,
+        "rainfall": false,
+        "humidity": 60.0,
+        "position": 13,
+        "gap_ahead": 41.27,
+        "gap_to_leader": null,
+        "under_pressure": false,
+        "samples": 924,
+        "drs_open_fraction": 0.0368,
+        "drs_eligible": true,
+        "brake_variance": 39.9349,
+        "throttle_variance": 37.5436,
+        "brake_applications": 14,
+        "throttle_reversals": 58,
+        "throttle_mean": 29.7175,
+        "speed_max": 322,
+        "speed_mean": 127.395,
+        "lap_delta": 0.311,
+        "excluded_reason": null
+      }
+    }
+  ]
+}

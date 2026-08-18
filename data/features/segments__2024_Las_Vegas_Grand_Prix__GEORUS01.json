@@ -1,0 +1,945 @@
+{
+  "race_id": "2024_Las_Vegas_Grand_Prix",
+  "driver_id": "GEORUS01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 1265.1,
+    "driver": 2270.6
+  },
+  "decision_boundary_hz": 1767.8,
+  "separation_ratio": 2.958,
+  "segments_pooled": 65,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2024_Las_Vegas_Grand_Prix_GEORUS01_63_20241123_232611",
+      "lap_number": null,
+      "transcription": "It's almost like straight off of a star it goes into a D-rate.",
+      "segments": [
+        {
+          "start": 2.013,
+          "end": 3.067,
+          "hnr": 6.29,
+          "centroid": 1505.0,
+          "channel": "engineer",
+          "duration_s": 1.054
+        },
+        {
+          "start": 3.427,
+          "end": 3.92,
+          "hnr": 4.457,
+          "centroid": 1515.3,
+          "channel": "engineer",
+          "duration_s": 0.493
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.547,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.547,
+        "voiced_s": 1.347,
+        "f0_mean": 196.5935,
+        "f0_std": 32.765,
+        "f0_range": 104.8687,
+        "voiced_fraction": 0.5417,
+        "rms_mean": 0.0993,
+        "intensity_mean": 69.6761,
+        "intensity_std": 7.6405,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0074,
+        "shimmer": 8.795,
+        "hnr": 5.9789,
+        "word_count": 13,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1888,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Las_Vegas_Grand_Prix_GEORUS01_63_20241124_000819",
+      "lap_number": 3,
+      "transcription": "Okay, now point nine. The clerk pushing a little bit more here.",
+      "segments": [],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Las_Vegas_Grand_Prix_GEORUS01_63_20241124_001504",
+      "lap_number": 7,
+      "transcription": "Still got scope on diff entry, wish to protect that.",
+      "segments": [
+        {
+          "start": 1.976,
+          "end": 2.523,
+          "hnr": 4.694,
+          "centroid": 2557.5,
+          "channel": "driver",
+          "duration_s": 0.547
+        }
+      ],
+      "driver_speech_s": 0.547,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Las_Vegas_Grand_Prix_GEORUS01_63_20241124_002257",
+      "lap_number": 12,
+      "transcription": "They've got some more laps in them. They are definitely dropping. A bit of a target, it's okay.",
+      "segments": [
+        {
+          "start": 1.433,
+          "end": 2.047,
+          "hnr": 1.97,
+          "centroid": 1500.0,
+          "channel": "engineer",
+          "duration_s": 0.614
+        },
+        {
+          "start": 6.74,
+          "end": 7.327,
+          "hnr": 7.734,
+          "centroid": 1630.0,
+          "channel": "engineer",
+          "duration_s": 0.587
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.201,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.201,
+        "voiced_s": 1.107,
+        "f0_mean": 181.2558,
+        "f0_std": 12.0599,
+        "f0_range": 37.1757,
+        "voiced_fraction": 0.5376,
+        "rms_mean": 0.1171,
+        "intensity_mean": 71.9796,
+        "intensity_std": 5.9731,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7491,
+        "shimmer": 12.1997,
+        "hnr": 3.8829,
+        "word_count": 18,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7962,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Las_Vegas_Grand_Prix_GEORUS01_63_20241124_002305",
+      "lap_number": 12,
+      "transcription": "Yeah, we think the safe thing, mate, to keep the position ahead of Verstappen, not come out on top of him.",
+      "segments": [
+        {
+          "start": 1.979,
+          "end": 2.472,
+          "hnr": 5.147,
+          "centroid": 2309.9,
+          "channel": "driver",
+          "duration_s": 0.493
+        },
+        {
+          "start": 3.792,
+          "end": 4.165,
+          "hnr": 5.495,
+          "centroid": 1901.6,
+          "channel": "driver",
+          "duration_s": 0.373
+        }
+      ],
+      "driver_speech_s": 0.866,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 0.866,
+        "voiced_s": 0.76,
+        "f0_mean": 118.5549,
+        "f0_std": 14.7605,
+        "f0_range": 45.1757,
+        "voiced_fraction": 0.3636,
+        "rms_mean": 0.1086,
+        "intensity_mean": 70.1013,
+        "intensity_std": 6.8738,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.2774,
+        "shimmer": 10.8354,
+        "hnr": 5.2552,
+        "word_count": 21,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6038,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Las_Vegas_Grand_Prix_GEORUS01_63_20241124_003329",
+      "lap_number": 19,
+      "transcription": "Position two. Could you just give me a post of what you want me to do? Time 10 11. I'm still managing a lot there.",
+      "segments": [
+        {
+          "start": 0.495,
+          "end": 1.481,
+          "hnr": 6.988,
+          "centroid": 1512.3,
+          "channel": "engineer",
+          "duration_s": 0.986
+        },
+        {
+          "start": 1.855,
+          "end": 3.041,
+          "hnr": 3.016,
+          "centroid": 1478.8,
+          "channel": "engineer",
+          "duration_s": 1.186
+        },
+        {
+          "start": 3.748,
+          "end": 4.255,
+          "hnr": 4.006,
+          "centroid": 1556.9,
+          "channel": "engineer",
+          "duration_s": 0.507
+        },
+        {
+          "start": 4.775,
+          "end": 5.681,
+          "hnr": 3.926,
+          "centroid": 1350.5,
+          "channel": "engineer",
+          "duration_s": 0.906
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.585,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.585,
+        "voiced_s": 3.28,
+        "f0_mean": 174.5578,
+        "f0_std": 40.7028,
+        "f0_range": 133.0178,
+        "voiced_fraction": 0.5159,
+        "rms_mean": 0.103,
+        "intensity_mean": 69.684,
+        "intensity_std": 9.4136,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.5894,
+        "shimmer": 11.91,
+        "hnr": 4.3078,
+        "word_count": 25,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3087,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2024_Las_Vegas_Grand_Prix_GEORUS01_63_20241124_003413",
+      "lap_number": 19,
+      "transcription": "They're happy to reduce some of the management turn 10, turn 11.",
+      "segments": [
+        {
+          "start": 2.031,
+          "end": 2.444,
+          "hnr": 4.293,
+          "centroid": 1140.0,
+          "channel": "engineer",
+          "duration_s": 0.413
+        },
+        {
+          "start": 3.111,
+          "end": 3.577,
+          "hnr": 5.721,
+          "centroid": 2583.0,
+          "channel": "driver",
+          "duration_s": 0.466
+        },
+        {
+          "start": 5.071,
+          "end": 5.644,
+          "hnr": 6.496,
+          "centroid": 920.8,
+          "channel": "engineer",
+          "duration_s": 0.573
+        }
+      ],
+      "driver_speech_s": 0.466,
+      "engineer_speech_s": 0.986,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 0.986,
+        "voiced_s": 0.88,
+        "f0_mean": 101.8691,
+        "f0_std": 14.7224,
+        "f0_range": 47.1658,
+        "voiced_fraction": 0.4933,
+        "rms_mean": 0.1011,
+        "intensity_mean": 70.9492,
+        "intensity_std": 5.896,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.6889,
+        "shimmer": 12.1655,
+        "hnr": 5.9056,
+        "word_count": 8,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7271,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Las_Vegas_Grand_Prix_GEORUS01_63_20241124_004613",
+      "lap_number": 26,
+      "transcription": "Understate creeping up 10-12 pipes.",
+      "segments": [
+        {
+          "start": 1.072,
+          "end": 2.072,
+          "hnr": 2.723,
+          "centroid": 1585.4,
+          "channel": "engineer",
+          "duration_s": 1.0
+        },
+        {
+          "start": 3.219,
+          "end": 3.885,
+          "hnr": 3.787,
+          "centroid": 1168.6,
+          "channel": "engineer",
+          "duration_s": 0.666
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.666,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.666,
+        "voiced_s": 1.52,
+        "f0_mean": 208.1984,
+        "f0_std": 35.5924,
+        "f0_range": 158.7735,
+        "voiced_fraction": 0.4154,
+        "rms_mean": 0.1262,
+        "intensity_mean": 73.2312,
+        "intensity_std": 6.1852,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3663,
+        "shimmer": 9.2424,
+        "hnr": 3.1561,
+        "word_count": 5,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4077,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Las_Vegas_Grand_Prix_GEORUS01_63_20241124_005105",
+      "lap_number": 30,
+      "transcription": "So we'll be plan B here.",
+      "segments": [
+        {
+          "start": 1.175,
+          "end": 1.761,
+          "hnr": 14.342,
+          "centroid": 1373.6,
+          "channel": "engineer",
+          "duration_s": 0.586
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.586,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Las_Vegas_Grand_Prix_GEORUS01_63_20241124_005152",
+      "lap_number": 30,
+      "transcription": "From right through Battle Town 1.",
+      "segments": [
+        {
+          "start": 1.325,
+          "end": 1.832,
+          "hnr": 9.641,
+          "centroid": 975.7,
+          "channel": "engineer",
+          "duration_s": 0.507
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.507,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Las_Vegas_Grand_Prix_GEORUS01_63_20241124_005254",
+      "lap_number": 31,
+      "transcription": "Yeah, we're gonna keep an eye on the left hand side of the map of the field, just okay, just this day in 37-6.",
+      "segments": [
+        {
+          "start": 1.324,
+          "end": 4.284,
+          "hnr": 4.606,
+          "centroid": 1505.867,
+          "channel": "engineer",
+          "duration_s": 2.96
+        },
+        {
+          "start": 4.417,
+          "end": 5.004,
+          "hnr": 4.661,
+          "centroid": 2665.2,
+          "channel": "driver",
+          "duration_s": 0.587
+        },
+        {
+          "start": 5.311,
+          "end": 5.964,
+          "hnr": 4.333,
+          "centroid": 2571.6,
+          "channel": "driver",
+          "duration_s": 0.653
+        }
+      ],
+      "driver_speech_s": 1.24,
+      "engineer_speech_s": 2.96,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.24,
+        "voiced_s": 1.133,
+        "f0_mean": 203.0073,
+        "f0_std": 29.9139,
+        "f0_range": 35.3043,
+        "voiced_fraction": 0.4583,
+        "rms_mean": 0.0778,
+        "intensity_mean": 68.368,
+        "intensity_std": 5.9221,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.4004,
+        "shimmer": 10.3682,
+        "hnr": 3.6243,
+        "word_count": 7,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1984,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 2.96,
+        "voiced_s": 2.8,
+        "f0_mean": 201.6971,
+        "f0_std": 24.9555,
+        "f0_range": 46.3774,
+        "voiced_fraction": 0.5622,
+        "rms_mean": 0.0996,
+        "intensity_mean": 70.1545,
+        "intensity_std": 6.8813,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.4644,
+        "shimmer": 9.0728,
+        "hnr": 5.3168,
+        "word_count": 17,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Las_Vegas_Grand_Prix_GEORUS01_63_20241124_005804",
+      "lap_number": 33,
+      "transcription": "Information George, if there was a safety car, we would only have the soft tyre to go to.",
+      "segments": [
+        {
+          "start": 1.004,
+          "end": 1.844,
+          "hnr": 8.753,
+          "centroid": 992.6,
+          "channel": "engineer",
+          "duration_s": 0.84
+        },
+        {
+          "start": 2.924,
+          "end": 5.177,
+          "hnr": 10.404,
+          "centroid": 873.867,
+          "channel": "engineer",
+          "duration_s": 2.253
+        },
+        {
+          "start": 5.217,
+          "end": 5.777,
+          "hnr": 4.986,
+          "centroid": 2881.4,
+          "channel": "driver",
+          "duration_s": 0.56
+        },
+        {
+          "start": 6.191,
+          "end": 6.564,
+          "hnr": 7.333,
+          "centroid": 932.6,
+          "channel": "engineer",
+          "duration_s": 0.373
+        },
+        {
+          "start": 7.857,
+          "end": 9.751,
+          "hnr": 2.308,
+          "centroid": 1539.6,
+          "channel": "engineer",
+          "duration_s": 1.894
+        }
+      ],
+      "driver_speech_s": 0.56,
+      "engineer_speech_s": 5.36,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 5.36,
+        "voiced_s": 4.973,
+        "f0_mean": 122.6867,
+        "f0_std": 33.6107,
+        "f0_range": 106.7644,
+        "voiced_fraction": 0.5224,
+        "rms_mean": 0.0739,
+        "intensity_mean": 67.4463,
+        "intensity_std": 6.8815,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2828,
+        "shimmer": 11.2686,
+        "hnr": 6.4722,
+        "word_count": 16,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3872,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2024_Las_Vegas_Grand_Prix_GEORUS01_63_20241124_005916",
+      "lap_number": 34,
+      "transcription": "Just remember discipline on this tyre whilst we're introducing it.",
+      "segments": [
+        {
+          "start": 2.215,
+          "end": 2.668,
+          "hnr": 5.938,
+          "centroid": 1062.9,
+          "channel": "engineer",
+          "duration_s": 0.453
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.453,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Las_Vegas_Grand_Prix_GEORUS01_63_20241124_010434",
+      "lap_number": 38,
+      "transcription": "My dash delta doesn't seem to be updated. We can't do it.",
+      "segments": [
+        {
+          "start": 2.828,
+          "end": 3.375,
+          "hnr": 3.31,
+          "centroid": 1886.5,
+          "channel": "driver",
+          "duration_s": 0.547
+        },
+        {
+          "start": 3.801,
+          "end": 4.428,
+          "hnr": 2.877,
+          "centroid": 1832.1,
+          "channel": "driver",
+          "duration_s": 0.627
+        },
+        {
+          "start": 5.468,
+          "end": 5.855,
+          "hnr": 6.454,
+          "centroid": 1003.7,
+          "channel": "engineer",
+          "duration_s": 0.387
+        }
+      ],
+      "driver_speech_s": 1.174,
+      "engineer_speech_s": 0.387,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.174,
+        "voiced_s": 1.08,
+        "f0_mean": 209.5621,
+        "f0_std": 24.5916,
+        "f0_range": 95.7224,
+        "voiced_fraction": 0.5222,
+        "rms_mean": 0.0987,
+        "intensity_mean": 70.8605,
+        "intensity_std": 5.6854,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9865,
+        "shimmer": 8.6643,
+        "hnr": 2.5464,
+        "word_count": 9,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2663,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Las_Vegas_Grand_Prix_GEORUS01_63_20241123_231736",
+      "lap_number": 46,
+      "transcription": "George, just keep picking up the pace here.",
+      "segments": [
+        {
+          "start": 3.764,
+          "end": 4.137,
+          "hnr": 4.706,
+          "centroid": 519.8,
+          "channel": "engineer",
+          "duration_s": 0.373
+        },
+        {
+          "start": 4.991,
+          "end": 5.404,
+          "hnr": 3.807,
+          "centroid": 1873.2,
+          "channel": "driver",
+          "duration_s": 0.413
+        }
+      ],
+      "driver_speech_s": 0.413,
+      "engineer_speech_s": 0.373,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Las_Vegas_Grand_Prix_GEORUS01_63_20241123_232813",
+      "lap_number": 50,
+      "transcription": "Vegas, baby! Vegas! Viva Las Vegas, baby. Viva! Woohoohoo! Oh, boys and girls! Wow! Come on! Where are they? Superb drive today. Faultless.",
+      "segments": [
+        {
+          "start": 3.133,
+          "end": 5.293,
+          "hnr": 12.739,
+          "centroid": 1529.167,
+          "channel": "engineer",
+          "duration_s": 2.16
+        },
+        {
+          "start": 5.693,
+          "end": 7.547,
+          "hnr": 21.16,
+          "centroid": 1116.35,
+          "channel": "engineer",
+          "duration_s": 1.854
+        },
+        {
+          "start": 8.6,
+          "end": 10.36,
+          "hnr": 14.179,
+          "centroid": 2184.9,
+          "channel": "driver",
+          "duration_s": 1.76
+        },
+        {
+          "start": 10.787,
+          "end": 11.2,
+          "hnr": 8.138,
+          "centroid": 630.2,
+          "channel": "engineer",
+          "duration_s": 0.413
+        },
+        {
+          "start": 12.987,
+          "end": 14.493,
+          "hnr": 10.723,
+          "centroid": 1208.8,
+          "channel": "engineer",
+          "duration_s": 1.506
+        },
+        {
+          "start": 14.933,
+          "end": 19.093,
+          "hnr": 14.402,
+          "centroid": 1194.133,
+          "channel": "engineer",
+          "duration_s": 4.16
+        },
+        {
+          "start": 19.56,
+          "end": 20.08,
+          "hnr": 7.856,
+          "centroid": 1069.4,
+          "channel": "engineer",
+          "duration_s": 0.52
+        }
+      ],
+      "driver_speech_s": 1.76,
+      "engineer_speech_s": 10.613,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.76,
+        "voiced_s": 1.653,
+        "f0_mean": 280.3105,
+        "f0_std": 81.6022,
+        "f0_range": 191.9087,
+        "voiced_fraction": 0.708,
+        "rms_mean": 0.1229,
+        "intensity_mean": 73.4824,
+        "intensity_std": 5.7413,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.1004,
+        "shimmer": 5.563,
+        "hnr": 12.9683,
+        "word_count": 3,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 10.613,
+        "voiced_s": 10.04,
+        "f0_mean": 293.1876,
+        "f0_std": 70.9489,
+        "f0_range": 235.4294,
+        "voiced_fraction": 0.8392,
+        "rms_mean": 0.1147,
+        "intensity_mean": 71.9428,
+        "intensity_std": 6.992,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.0591,
+        "shimmer": 4.5153,
+        "hnr": 14.5458,
+        "word_count": 20,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3738,
+        "word_count_estimated": true,
+        "segments_spliced": 6
+      }
+    },
+    {
+      "clip_id": "2024_Las_Vegas_Grand_Prix_GEORUS01_63_20241124_013441",
+      "lap_number": 50,
+      "transcription": "I just want to say just a really big thanks to everybody who worked so hard to bring new parts to the car. I know we had a tough couple of races.",
+      "segments": [
+        {
+          "start": 0.152,
+          "end": 1.899,
+          "hnr": 7.079,
+          "centroid": 1951.5,
+          "channel": "driver",
+          "duration_s": 1.747
+        },
+        {
+          "start": 3.205,
+          "end": 3.605,
+          "hnr": 5.615,
+          "centroid": 1238.1,
+          "channel": "engineer",
+          "duration_s": 0.4
+        },
+        {
+          "start": 4.259,
+          "end": 4.712,
+          "hnr": 7.436,
+          "centroid": 1430.5,
+          "channel": "engineer",
+          "duration_s": 0.453
+        },
+        {
+          "start": 5.645,
+          "end": 6.112,
+          "hnr": 9.996,
+          "centroid": 1414.6,
+          "channel": "engineer",
+          "duration_s": 0.467
+        },
+        {
+          "start": 6.832,
+          "end": 7.459,
+          "hnr": 5.244,
+          "centroid": 1395.1,
+          "channel": "engineer",
+          "duration_s": 0.627
+        },
+        {
+          "start": 7.859,
+          "end": 8.232,
+          "hnr": 7.507,
+          "centroid": 1236.6,
+          "channel": "engineer",
+          "duration_s": 0.373
+        },
+        {
+          "start": 9.019,
+          "end": 9.645,
+          "hnr": 7.022,
+          "centroid": 2319.2,
+          "channel": "driver",
+          "duration_s": 0.626
+        }
+      ],
+      "driver_speech_s": 2.373,
+      "engineer_speech_s": 2.32,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.373,
+        "voiced_s": 2.267,
+        "f0_mean": 156.7262,
+        "f0_std": 8.6504,
+        "f0_range": 26.8674,
+        "voiced_fraction": 0.4892,
+        "rms_mean": 0.0855,
+        "intensity_mean": 70.2664,
+        "intensity_std": 4.6049,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4166,
+        "shimmer": 11.2634,
+        "hnr": 6.6648,
+        "word_count": 16,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.75,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 2.32,
+        "voiced_s": 2.227,
+        "f0_mean": 152.7485,
+        "f0_std": 7.4421,
+        "f0_range": 25.7625,
+        "voiced_fraction": 0.7308,
+        "rms_mean": 0.1052,
+        "intensity_mean": 72.2262,
+        "intensity_std": 5.2085,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.294,
+        "shimmer": 9.6345,
+        "hnr": 6.7487,
+        "word_count": 16,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5385,
+        "word_count_estimated": true,
+        "segments_spliced": 5
+      }
+    },
+    {
+      "clip_id": "2024_Las_Vegas_Grand_Prix_GEORUS01_63_20241124_013452",
+      "lap_number": 50,
+      "transcription": "I'll see you in the casino later.",
+      "segments": [
+        {
+          "start": 2.173,
+          "end": 2.973,
+          "hnr": 4.437,
+          "centroid": 1427.7,
+          "channel": "engineer",
+          "duration_s": 0.8
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.8,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 0.8,
+        "voiced_s": 0.707,
+        "f0_mean": 96.7847,
+        "f0_std": 3.6258,
+        "f0_range": 10.6576,
+        "voiced_fraction": 0.4918,
+        "rms_mean": 0.1567,
+        "intensity_mean": 76.2675,
+        "intensity_std": 4.7734,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.2906,
+        "shimmer": 14.7139,
+        "hnr": 4.3997,
+        "word_count": 7,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Las_Vegas_Grand_Prix_GEORUS01_63_20241124_013456",
+      "lap_number": 50,
+      "transcription": "Thank you.",
+      "segments": [
+        {
+          "start": 0.055,
+          "end": 1.255,
+          "hnr": null,
+          "centroid": null,
+          "channel": "unknown",
+          "duration_s": 1.2
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    }
+  ]
+}

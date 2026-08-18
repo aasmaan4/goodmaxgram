@@ -1,0 +1,1000 @@
+{
+  "race_id": "2024_Canadian_Grand_Prix",
+  "driver_id": "GEORUS01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 1019.5,
+    "driver": 1672.3
+  },
+  "decision_boundary_hz": 1345.9,
+  "separation_ratio": 2.88,
+  "segments_pooled": 74,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2024_Canadian_Grand_Prix_GEORUS01_63_20240609_132149",
+      "lap_number": null,
+      "transcription": "The brake and deceleration feel very poor at low pressure.",
+      "segments": [
+        {
+          "start": 3.151,
+          "end": 3.844,
+          "hnr": 8.144,
+          "centroid": 1983.7,
+          "channel": "driver",
+          "duration_s": 0.693
+        },
+        {
+          "start": 4.337,
+          "end": 4.724,
+          "hnr": 11.899,
+          "centroid": 742.3,
+          "channel": "engineer",
+          "duration_s": 0.387
+        },
+        {
+          "start": 5.057,
+          "end": 5.497,
+          "hnr": 1.342,
+          "centroid": 1340.7,
+          "channel": "engineer",
+          "duration_s": 0.44
+        }
+      ],
+      "driver_speech_s": 0.693,
+      "engineer_speech_s": 0.827,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 0.827,
+        "voiced_s": 0.733,
+        "f0_mean": 156.9182,
+        "f0_std": 7.9548,
+        "f0_range": 24.9053,
+        "voiced_fraction": 0.4127,
+        "rms_mean": 0.0948,
+        "intensity_mean": 71.2492,
+        "intensity_std": 5.1619,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.1784,
+        "shimmer": 6.4422,
+        "hnr": 5.7719,
+        "word_count": 5,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2871,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Canadian_Grand_Prix_GEORUS01_63_20240609_140611",
+      "lap_number": null,
+      "transcription": "So, this level of rain is the worst we expect.",
+      "segments": [
+        {
+          "start": 3.653,
+          "end": 4.72,
+          "hnr": 7.794,
+          "centroid": 926.9,
+          "channel": "engineer",
+          "duration_s": 1.067
+        },
+        {
+          "start": 4.987,
+          "end": 5.507,
+          "hnr": 11.126,
+          "centroid": 1078.5,
+          "channel": "engineer",
+          "duration_s": 0.52
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.587,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.587,
+        "voiced_s": 1.493,
+        "f0_mean": 99.0214,
+        "f0_std": 6.6562,
+        "f0_range": 21.1453,
+        "voiced_fraction": 0.7398,
+        "rms_mean": 0.0922,
+        "intensity_mean": 70.8124,
+        "intensity_std": 5.3368,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7566,
+        "shimmer": 13.1286,
+        "hnr": 8.16,
+        "word_count": 10,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.144,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Canadian_Grand_Prix_GEORUS01_63_20240609_141734",
+      "lap_number": null,
+      "transcription": "You still want me looking for water? Temps are not quite there yet. Yeah, just keep an eye on those casing temps, so just keep them where they currently are.",
+      "segments": [
+        {
+          "start": 0.724,
+          "end": 1.084,
+          "hnr": 5.914,
+          "centroid": 1628.5,
+          "channel": "driver",
+          "duration_s": 0.36
+        },
+        {
+          "start": 1.444,
+          "end": 1.871,
+          "hnr": 12.186,
+          "centroid": 807.2,
+          "channel": "engineer",
+          "duration_s": 0.427
+        },
+        {
+          "start": 4.777,
+          "end": 5.497,
+          "hnr": 6.015,
+          "centroid": 1175.9,
+          "channel": "engineer",
+          "duration_s": 0.72
+        },
+        {
+          "start": 9.431,
+          "end": 10.284,
+          "hnr": 7.595,
+          "centroid": 915.75,
+          "channel": "engineer",
+          "duration_s": 0.853
+        }
+      ],
+      "driver_speech_s": 0.36,
+      "engineer_speech_s": 2.0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.0,
+        "voiced_s": 1.88,
+        "f0_mean": 146.7125,
+        "f0_std": 47.9495,
+        "f0_range": 136.6314,
+        "voiced_fraction": 0.707,
+        "rms_mean": 0.0854,
+        "intensity_mean": 69.3224,
+        "intensity_std": 6.4074,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8002,
+        "shimmer": 11.1176,
+        "hnr": 6.7318,
+        "word_count": 25,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7738,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2024_Canadian_Grand_Prix_GEORUS01_63_20240609_142219",
+      "lap_number": null,
+      "transcription": "And George, expecting another rain shower 20 minutes from now. Just tell me what you'd like me to do then. These signs are going to wear very quick. Just be careful not to tear the inter.",
+      "segments": [
+        {
+          "start": 4.189,
+          "end": 4.856,
+          "hnr": 8.643,
+          "centroid": 992.6,
+          "channel": "engineer",
+          "duration_s": 0.667
+        },
+        {
+          "start": 4.923,
+          "end": 5.309,
+          "hnr": 7.417,
+          "centroid": 1376.6,
+          "channel": "driver",
+          "duration_s": 0.386
+        },
+        {
+          "start": 7.656,
+          "end": 8.923,
+          "hnr": 6.306,
+          "centroid": 1105.5,
+          "channel": "engineer",
+          "duration_s": 1.267
+        },
+        {
+          "start": 10.536,
+          "end": 11.923,
+          "hnr": 6.086,
+          "centroid": 1383.5,
+          "channel": "driver",
+          "duration_s": 1.387
+        },
+        {
+          "start": 13.389,
+          "end": 13.749,
+          "hnr": 3.216,
+          "centroid": 1011.9,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 14.016,
+          "end": 14.496,
+          "hnr": 4.88,
+          "centroid": 1265.2,
+          "channel": "engineer",
+          "duration_s": 0.48
+        }
+      ],
+      "driver_speech_s": 1.773,
+      "engineer_speech_s": 2.774,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.773,
+        "voiced_s": 1.667,
+        "f0_mean": 137.1191,
+        "f0_std": 36.1226,
+        "f0_range": 84.3969,
+        "voiced_fraction": 0.7246,
+        "rms_mean": 0.0939,
+        "intensity_mean": 69.1899,
+        "intensity_std": 7.4869,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.701,
+        "shimmer": 9.9733,
+        "hnr": 6.6427,
+        "word_count": 14,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7467,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 2.774,
+        "voiced_s": 2.653,
+        "f0_mean": 139.2498,
+        "f0_std": 41.2618,
+        "f0_range": 93.4657,
+        "voiced_fraction": 0.6972,
+        "rms_mean": 0.0885,
+        "intensity_mean": 69.3032,
+        "intensity_std": 6.4409,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0751,
+        "shimmer": 12.5312,
+        "hnr": 6.3306,
+        "word_count": 22,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7309,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2024_Canadian_Grand_Prix_GEORUS01_63_20240609_142345",
+      "lap_number": null,
+      "transcription": "I think it will probably be slicked within 20 minutes. Yeah, that's exactly when the rain's expected to hit.",
+      "segments": [
+        {
+          "start": 2.833,
+          "end": 3.513,
+          "hnr": 6.362,
+          "centroid": 1179.2,
+          "channel": "engineer",
+          "duration_s": 0.68
+        },
+        {
+          "start": 3.527,
+          "end": 5.073,
+          "hnr": 3.564,
+          "centroid": 1602.3,
+          "channel": "driver",
+          "duration_s": 1.546
+        },
+        {
+          "start": 5.98,
+          "end": 7.033,
+          "hnr": 6.744,
+          "centroid": 1571.0,
+          "channel": "driver",
+          "duration_s": 1.053
+        }
+      ],
+      "driver_speech_s": 2.599,
+      "engineer_speech_s": 0.68,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.599,
+        "voiced_s": 2.467,
+        "f0_mean": 146.4001,
+        "f0_std": 47.5496,
+        "f0_range": 135.306,
+        "voiced_fraction": 0.5098,
+        "rms_mean": 0.0984,
+        "intensity_mean": 70.9728,
+        "intensity_std": 6.1875,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8142,
+        "shimmer": 12.6383,
+        "hnr": 4.9861,
+        "word_count": 15,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2587,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Canadian_Grand_Prix_GEORUS01_63_20240609_143717",
+      "lap_number": null,
+      "transcription": "If it's not the one and two, it's dry. But if it's going to rain, let's put it in a box in. So, wet when the rain comes. Yeah, copy that, George. Understand, but do not wish to fit a new inter on this drying track. No, of course, of course.",
+      "segments": [
+        {
+          "start": 1.135,
+          "end": 1.521,
+          "hnr": 7.224,
+          "centroid": 959.1,
+          "channel": "engineer",
+          "duration_s": 0.386
+        },
+        {
+          "start": 2.068,
+          "end": 2.641,
+          "hnr": 6.897,
+          "centroid": 1744.5,
+          "channel": "driver",
+          "duration_s": 0.573
+        },
+        {
+          "start": 2.655,
+          "end": 3.121,
+          "hnr": 10.011,
+          "centroid": 1034.1,
+          "channel": "engineer",
+          "duration_s": 0.466
+        },
+        {
+          "start": 4.788,
+          "end": 6.841,
+          "hnr": 5.154,
+          "centroid": 1497.6,
+          "channel": "driver",
+          "duration_s": 2.053
+        },
+        {
+          "start": 6.908,
+          "end": 7.361,
+          "hnr": 6.62,
+          "centroid": 1148.2,
+          "channel": "engineer",
+          "duration_s": 0.453
+        },
+        {
+          "start": 8.201,
+          "end": 9.175,
+          "hnr": 8.037,
+          "centroid": 926.35,
+          "channel": "engineer",
+          "duration_s": 0.974
+        },
+        {
+          "start": 13.175,
+          "end": 13.708,
+          "hnr": 11.018,
+          "centroid": 924.4,
+          "channel": "engineer",
+          "duration_s": 0.533
+        },
+        {
+          "start": 14.121,
+          "end": 14.495,
+          "hnr": 6.982,
+          "centroid": 1247.5,
+          "channel": "engineer",
+          "duration_s": 0.374
+        },
+        {
+          "start": 17.441,
+          "end": 18.041,
+          "hnr": 4.955,
+          "centroid": 978.5,
+          "channel": "engineer",
+          "duration_s": 0.6
+        }
+      ],
+      "driver_speech_s": 2.626,
+      "engineer_speech_s": 3.786,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.626,
+        "voiced_s": 2.52,
+        "f0_mean": 143.765,
+        "f0_std": 54.1804,
+        "f0_range": 149.0674,
+        "voiced_fraction": 0.8309,
+        "rms_mean": 0.1046,
+        "intensity_mean": 72.1146,
+        "intensity_std": 5.0784,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.0838,
+        "shimmer": 8.3187,
+        "hnr": 5.5816,
+        "word_count": 21,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4498,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 3.786,
+        "voiced_s": 3.64,
+        "f0_mean": 159.9962,
+        "f0_std": 38.8984,
+        "f0_range": 104.7356,
+        "voiced_fraction": 0.6957,
+        "rms_mean": 0.1133,
+        "intensity_mean": 72.018,
+        "intensity_std": 6.1882,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7748,
+        "shimmer": 7.9776,
+        "hnr": 7.8962,
+        "word_count": 30,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7761,
+        "word_count_estimated": true,
+        "segments_spliced": 7
+      }
+    },
+    {
+      "clip_id": "2024_Canadian_Grand_Prix_GEORUS01_63_20240609_150233",
+      "lap_number": null,
+      "transcription": "He let me know Norris turned five if he's managing or if he was doing it in turn, a simp one. Yeah, Norris is managing turn five. If it's the end of the rain. Yeah, A for now.",
+      "segments": [
+        {
+          "start": 2.165,
+          "end": 2.685,
+          "hnr": 10.1,
+          "centroid": 917.8,
+          "channel": "engineer",
+          "duration_s": 0.52
+        },
+        {
+          "start": 4.579,
+          "end": 5.659,
+          "hnr": 11.154,
+          "centroid": 1151.95,
+          "channel": "engineer",
+          "duration_s": 1.08
+        },
+        {
+          "start": 8.392,
+          "end": 10.672,
+          "hnr": 5.274,
+          "centroid": 1095.8,
+          "channel": "engineer",
+          "duration_s": 2.28
+        },
+        {
+          "start": 12.459,
+          "end": 18.925,
+          "hnr": -0.996,
+          "centroid": 1148.15,
+          "channel": "engineer",
+          "duration_s": 6.466
+        },
+        {
+          "start": 19.499,
+          "end": 20.392,
+          "hnr": 9.89,
+          "centroid": 1195.35,
+          "channel": "engineer",
+          "duration_s": 0.893
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 11.239,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 11.239,
+        "voiced_s": 11.053,
+        "f0_mean": 144.9479,
+        "f0_std": 52.6866,
+        "f0_range": 131.0797,
+        "voiced_fraction": 0.394,
+        "rms_mean": 0.0833,
+        "intensity_mean": 69.3888,
+        "intensity_std": 5.5743,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.0803,
+        "shimmer": 7.7634,
+        "hnr": 3.5257,
+        "word_count": 38,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3834,
+        "word_count_estimated": true,
+        "segments_spliced": 5
+      }
+    },
+    {
+      "clip_id": "2024_Canadian_Grand_Prix_GEORUS01_63_20240609_150429",
+      "lap_number": null,
+      "transcription": "She's going to be town one and two again. Still very wet, everywhere else is dry. Yeah, A firm.",
+      "segments": [
+        {
+          "start": 2.977,
+          "end": 3.991,
+          "hnr": 5.033,
+          "centroid": 1184.6,
+          "channel": "engineer",
+          "duration_s": 1.014
+        },
+        {
+          "start": 4.311,
+          "end": 4.751,
+          "hnr": 6.855,
+          "centroid": 1187.3,
+          "channel": "engineer",
+          "duration_s": 0.44
+        },
+        {
+          "start": 5.457,
+          "end": 6.977,
+          "hnr": 7.774,
+          "centroid": 930.6,
+          "channel": "engineer",
+          "duration_s": 1.52
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.974,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.974,
+        "voiced_s": 2.827,
+        "f0_mean": 181.3401,
+        "f0_std": 37.691,
+        "f0_range": 122.3425,
+        "voiced_fraction": 0.6667,
+        "rms_mean": 0.159,
+        "intensity_mean": 74.8326,
+        "intensity_std": 6.8286,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5056,
+        "shimmer": 6.721,
+        "hnr": 6.5629,
+        "word_count": 19,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2565,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2024_Canadian_Grand_Prix_GEORUS01_63_20240609_150518",
+      "lap_number": null,
+      "transcription": "So, just keep an eye on those casing temps. I have seen you driving the rain already, I have seen you driving offline. This is going to be town one and two again. Still very wet, everywhere else is dry.",
+      "segments": [
+        {
+          "start": 2.613,
+          "end": 3.013,
+          "hnr": 6.09,
+          "centroid": 1239.2,
+          "channel": "engineer",
+          "duration_s": 0.4
+        },
+        {
+          "start": 3.907,
+          "end": 5.32,
+          "hnr": 3.429,
+          "centroid": 1753.1,
+          "channel": "driver",
+          "duration_s": 1.413
+        },
+        {
+          "start": 5.347,
+          "end": 5.773,
+          "hnr": 5.967,
+          "centroid": 723.9,
+          "channel": "engineer",
+          "duration_s": 0.426
+        },
+        {
+          "start": 8.067,
+          "end": 9.36,
+          "hnr": 5.924,
+          "centroid": 1138.3,
+          "channel": "engineer",
+          "duration_s": 1.293
+        },
+        {
+          "start": 9.667,
+          "end": 10.12,
+          "hnr": 7.361,
+          "centroid": 1218.8,
+          "channel": "engineer",
+          "duration_s": 0.453
+        },
+        {
+          "start": 10.827,
+          "end": 12.347,
+          "hnr": 8.616,
+          "centroid": 926.65,
+          "channel": "engineer",
+          "duration_s": 1.52
+        },
+        {
+          "start": 12.96,
+          "end": 15.427,
+          "hnr": -0.056,
+          "centroid": 791.333,
+          "channel": "engineer",
+          "duration_s": 2.467
+        }
+      ],
+      "driver_speech_s": 1.413,
+      "engineer_speech_s": 6.559,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.413,
+        "voiced_s": 1.307,
+        "f0_mean": 107.1275,
+        "f0_std": 12.7043,
+        "f0_range": 36.5053,
+        "voiced_fraction": 0.4364,
+        "rms_mean": 0.071,
+        "intensity_mean": 68.7412,
+        "intensity_std": 4.4717,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.455,
+        "shimmer": 12.8024,
+        "hnr": 3.6598,
+        "word_count": 7,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 6.559,
+        "voiced_s": 6.387,
+        "f0_mean": 154.5392,
+        "f0_std": 54.2796,
+        "f0_range": 124.9349,
+        "voiced_fraction": 0.4587,
+        "rms_mean": 0.0885,
+        "intensity_mean": 67.9295,
+        "intensity_std": 7.4521,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.607,
+        "shimmer": 7.7323,
+        "hnr": 5.8341,
+        "word_count": 33,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4881,
+        "word_count_estimated": true,
+        "segments_spliced": 6
+      }
+    },
+    {
+      "clip_id": "2024_Canadian_Grand_Prix_GEORUS01_63_20240609_150819",
+      "lap_number": null,
+      "transcription": "A lot of time from Norris. Avoid in action, one and a half seconds.",
+      "segments": [
+        {
+          "start": 3.375,
+          "end": 4.308,
+          "hnr": 8.486,
+          "centroid": 972.9,
+          "channel": "engineer",
+          "duration_s": 0.933
+        },
+        {
+          "start": 4.881,
+          "end": 5.375,
+          "hnr": 8.857,
+          "centroid": 2236.1,
+          "channel": "driver",
+          "duration_s": 0.494
+        },
+        {
+          "start": 6.201,
+          "end": 7.575,
+          "hnr": 7.842,
+          "centroid": 985.15,
+          "channel": "engineer",
+          "duration_s": 1.374
+        }
+      ],
+      "driver_speech_s": 0.494,
+      "engineer_speech_s": 2.307,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.307,
+        "voiced_s": 2.147,
+        "f0_mean": 179.5825,
+        "f0_std": 7.788,
+        "f0_range": 26.9826,
+        "voiced_fraction": 0.6685,
+        "rms_mean": 0.1085,
+        "intensity_mean": 71.3482,
+        "intensity_std": 6.5242,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7069,
+        "shimmer": 9.3834,
+        "hnr": 8.2771,
+        "word_count": 12,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4507,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Canadian_Grand_Prix_GEORUS01_63_20240609_151917",
+      "lap_number": null,
+      "transcription": "Check pressures. Something didn't feel right. Pressure's okay. Pressure's not good.",
+      "segments": [
+        {
+          "start": 0.669,
+          "end": 2.803,
+          "hnr": 9.285,
+          "centroid": 813.733,
+          "channel": "engineer",
+          "duration_s": 2.134
+        },
+        {
+          "start": 6.923,
+          "end": 8.749,
+          "hnr": 4.738,
+          "centroid": 999.0,
+          "channel": "engineer",
+          "duration_s": 1.826
+        },
+        {
+          "start": 9.109,
+          "end": 10.776,
+          "hnr": 1.567,
+          "centroid": 1011.0,
+          "channel": "engineer",
+          "duration_s": 1.667
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 5.627,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 5.627,
+        "voiced_s": 5.427,
+        "f0_mean": 111.0726,
+        "f0_std": 42.5477,
+        "f0_range": 150.4673,
+        "voiced_fraction": 0.5615,
+        "rms_mean": 0.0724,
+        "intensity_mean": 67.3203,
+        "intensity_std": 5.8278,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.2535,
+        "shimmer": 11.5709,
+        "hnr": 3.8466,
+        "word_count": 11,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4433,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2024_Canadian_Grand_Prix_GEORUS01_63_20240609_152115",
+      "lap_number": null,
+      "transcription": "Focus, George, focus.",
+      "segments": [
+        {
+          "start": 2.376,
+          "end": 3.496,
+          "hnr": 73.385,
+          "centroid": 450.1,
+          "channel": "engineer",
+          "duration_s": 1.12
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.12,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.12,
+        "voiced_s": 1.027,
+        "f0_mean": 197.3606,
+        "f0_std": 17.0123,
+        "f0_range": 0.0048,
+        "voiced_fraction": 0.9651,
+        "rms_mean": 0.0773,
+        "intensity_mean": 71.7185,
+        "intensity_std": 2.1172,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 0.064,
+        "shimmer": 0.0726,
+        "hnr": 66.5981,
+        "word_count": 3,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Canadian_Grand_Prix_GEORUS01_63_20240609_154622",
+      "lap_number": null,
+      "transcription": "We are racing, just remember, it goes without saying, keep it clean, please.",
+      "segments": [
+        {
+          "start": 4.268,
+          "end": 5.001,
+          "hnr": 9.329,
+          "centroid": 1157.0,
+          "channel": "engineer",
+          "duration_s": 0.733
+        },
+        {
+          "start": 5.548,
+          "end": 6.761,
+          "hnr": 5.742,
+          "centroid": 1273.6,
+          "channel": "engineer",
+          "duration_s": 1.213
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.946,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.946,
+        "voiced_s": 1.787,
+        "f0_mean": 107.0346,
+        "f0_std": 19.3016,
+        "f0_range": 53.1004,
+        "voiced_fraction": 0.6118,
+        "rms_mean": 0.1304,
+        "intensity_mean": 72.247,
+        "intensity_std": 7.7778,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.378,
+        "shimmer": 10.1873,
+        "hnr": 7.2764,
+        "word_count": 13,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2194,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Canadian_Grand_Prix_GEORUS01_63_20240609_155105",
+      "lap_number": null,
+      "transcription": "P3, solid work. Felt like a tough day in the office. Ogly race on my behalf. Ogly race on my behalf. Sorry for that. Very sorry for that.",
+      "segments": [
+        {
+          "start": 1.859,
+          "end": 2.259,
+          "hnr": 5.359,
+          "centroid": 1160.9,
+          "channel": "engineer",
+          "duration_s": 0.4
+        },
+        {
+          "start": 2.819,
+          "end": 3.605,
+          "hnr": 6.216,
+          "centroid": 1025.5,
+          "channel": "engineer",
+          "duration_s": 0.786
+        },
+        {
+          "start": 9.152,
+          "end": 9.592,
+          "hnr": 6.713,
+          "centroid": 804.4,
+          "channel": "engineer",
+          "duration_s": 0.44
+        },
+        {
+          "start": 9.619,
+          "end": 10.072,
+          "hnr": 8.057,
+          "centroid": 1758.0,
+          "channel": "driver",
+          "duration_s": 0.453
+        },
+        {
+          "start": 11.272,
+          "end": 11.792,
+          "hnr": 6.558,
+          "centroid": 1283.2,
+          "channel": "engineer",
+          "duration_s": 0.52
+        },
+        {
+          "start": 13.965,
+          "end": 14.765,
+          "hnr": 6.059,
+          "centroid": 780.1,
+          "channel": "engineer",
+          "duration_s": 0.8
+        }
+      ],
+      "driver_speech_s": 0.453,
+      "engineer_speech_s": 2.946,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.946,
+        "voiced_s": 2.84,
+        "f0_mean": 133.9036,
+        "f0_std": 26.9423,
+        "f0_range": 103.7007,
+        "voiced_fraction": 0.4138,
+        "rms_mean": 0.0868,
+        "intensity_mean": 69.0226,
+        "intensity_std": 5.8725,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7594,
+        "shimmer": 11.5853,
+        "hnr": 6.2623,
+        "word_count": 24,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7717,
+        "word_count_estimated": true,
+        "segments_spliced": 5
+      }
+    }
+  ]
+}

@@ -1,0 +1,1168 @@
+{
+  "race_id": "2023_Mexico_City_Grand_Prix",
+  "driver_id": "LEWHAM01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 1213.6,
+    "driver": 2229.3
+  },
+  "decision_boundary_hz": 1721.5,
+  "separation_ratio": 2.823,
+  "segments_pooled": 57,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_LEWHAM01_44_20231029_191836",
+      "lap_number": null,
+      "transcription": "Thank you.",
+      "segments": [
+        {
+          "start": 0.053,
+          "end": 1.04,
+          "hnr": -5.27,
+          "centroid": 3379.0,
+          "channel": "driver",
+          "duration_s": 0.987
+        }
+      ],
+      "driver_speech_s": 0.987,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 0.987,
+        "voiced_s": 0.893,
+        "f0_mean": null,
+        "f0_std": null,
+        "f0_range": null,
+        "voiced_fraction": 0.0,
+        "rms_mean": 0.2592,
+        "intensity_mean": 82.2317,
+        "intensity_std": 0.3519,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": null,
+        "shimmer": null,
+        "hnr": -5.3856,
+        "word_count": 2,
+        "insufficient_speech": true,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_LEWHAM01_44_20231029_201555",
+      "lap_number": 9,
+      "transcription": "Kyle's running hot. Yeah, copy. Just stay on top of your dash.",
+      "segments": [
+        {
+          "start": 2.177,
+          "end": 3.404,
+          "hnr": 1.349,
+          "centroid": 1065.5,
+          "channel": "engineer",
+          "duration_s": 1.227
+        },
+        {
+          "start": 5.457,
+          "end": 6.404,
+          "hnr": 3.07,
+          "centroid": 1879.7,
+          "channel": "driver",
+          "duration_s": 0.947
+        }
+      ],
+      "driver_speech_s": 0.947,
+      "engineer_speech_s": 1.227,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 0.947,
+        "voiced_s": 0.853,
+        "f0_mean": 117.0898,
+        "f0_std": 5.7536,
+        "f0_range": 19.749,
+        "voiced_fraction": 0.2917,
+        "rms_mean": 0.1059,
+        "intensity_mean": 71.9267,
+        "intensity_std": 5.801,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4691,
+        "shimmer": 9.5462,
+        "hnr": 3.2017,
+        "word_count": 5,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 1.227,
+        "voiced_s": 1.133,
+        "f0_mean": 152.2505,
+        "f0_std": 21.1292,
+        "f0_range": 64.6207,
+        "voiced_fraction": 0.3368,
+        "rms_mean": 0.1633,
+        "intensity_mean": 77.2527,
+        "intensity_std": 3.8625,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9976,
+        "shimmer": 12.7114,
+        "hnr": 1.374,
+        "word_count": 7,
+        "insufficient_speech": true,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_LEWHAM01_44_20231029_201920",
+      "lap_number": 12,
+      "transcription": "Circuitless brakes under control traction metrics are looking good though.",
+      "segments": [
+        {
+          "start": 1.699,
+          "end": 2.112,
+          "hnr": 1.94,
+          "centroid": 1217.2,
+          "channel": "engineer",
+          "duration_s": 0.413
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.413,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_LEWHAM01_44_20231029_202140",
+      "lap_number": 14,
+      "transcription": "So good job on the brakes Lewis, let's just try and bank a little bit more margin.",
+      "segments": [
+        {
+          "start": 1.163,
+          "end": 1.549,
+          "hnr": 3.583,
+          "centroid": 840.9,
+          "channel": "engineer",
+          "duration_s": 0.386
+        },
+        {
+          "start": 1.883,
+          "end": 2.763,
+          "hnr": 4.14,
+          "centroid": 2039.9,
+          "channel": "driver",
+          "duration_s": 0.88
+        },
+        {
+          "start": 3.376,
+          "end": 3.883,
+          "hnr": 9.815,
+          "centroid": 751.2,
+          "channel": "engineer",
+          "duration_s": 0.507
+        }
+      ],
+      "driver_speech_s": 0.88,
+      "engineer_speech_s": 0.893,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 0.88,
+        "voiced_s": 0.773,
+        "f0_mean": 135.09,
+        "f0_std": 18.265,
+        "f0_range": 50.1663,
+        "voiced_fraction": 0.3582,
+        "rms_mean": 0.18,
+        "intensity_mean": 76.5212,
+        "intensity_std": 5.7983,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2027,
+        "shimmer": 8.4819,
+        "hnr": 3.9484,
+        "word_count": 8,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 0.893,
+        "voiced_s": 0.787,
+        "f0_mean": 126.4294,
+        "f0_std": 8.24,
+        "f0_range": 28.5289,
+        "voiced_fraction": 0.5882,
+        "rms_mean": 0.1963,
+        "intensity_mean": 77.3913,
+        "intensity_std": 5.6268,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9919,
+        "shimmer": 11.0629,
+        "hnr": 7.4494,
+        "word_count": 9,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6717,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_LEWHAM01_44_20231029_202439",
+      "lap_number": 16,
+      "transcription": "Give us a balance check when you can. Balance is great, mate.",
+      "segments": [
+        {
+          "start": 1.724,
+          "end": 2.511,
+          "hnr": 3.211,
+          "centroid": 1071.5,
+          "channel": "engineer",
+          "duration_s": 0.787
+        },
+        {
+          "start": 2.871,
+          "end": 3.244,
+          "hnr": 6.058,
+          "centroid": 808.4,
+          "channel": "engineer",
+          "duration_s": 0.373
+        },
+        {
+          "start": 3.884,
+          "end": 5.244,
+          "hnr": 1.609,
+          "centroid": 2382.3,
+          "channel": "driver",
+          "duration_s": 1.36
+        }
+      ],
+      "driver_speech_s": 1.36,
+      "engineer_speech_s": 1.16,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.36,
+        "voiced_s": 1.267,
+        "f0_mean": 124.1053,
+        "f0_std": 6.2572,
+        "f0_range": 20.359,
+        "voiced_fraction": 0.1429,
+        "rms_mean": 0.1944,
+        "intensity_mean": 79.1416,
+        "intensity_std": 2.7394,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.7021,
+        "shimmer": 9.5832,
+        "hnr": 1.4704,
+        "word_count": 6,
+        "insufficient_speech": true,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 1.16,
+        "voiced_s": 1.053,
+        "f0_mean": 113.0415,
+        "f0_std": 10.6606,
+        "f0_range": 35.6974,
+        "voiced_fraction": 0.4944,
+        "rms_mean": 0.1359,
+        "intensity_mean": 74.1423,
+        "intensity_std": 5.6401,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9295,
+        "shimmer": 13.641,
+        "hnr": 4.11,
+        "word_count": 6,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2368,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_LEWHAM01_44_20231029_202657",
+      "lap_number": 17,
+      "transcription": "And this will keep our powder dry for another couple of laps. Let the deck come to us.",
+      "segments": [
+        {
+          "start": 2.845,
+          "end": 4.525,
+          "hnr": 4.788,
+          "centroid": 850.6,
+          "channel": "engineer",
+          "duration_s": 1.68
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.68,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.68,
+        "voiced_s": 1.56,
+        "f0_mean": 127.6557,
+        "f0_std": 31.2295,
+        "f0_range": 82.9066,
+        "voiced_fraction": 0.626,
+        "rms_mean": 0.1804,
+        "intensity_mean": 75.7808,
+        "intensity_std": 6.4799,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.4995,
+        "shimmer": 9.3659,
+        "hnr": 4.0966,
+        "word_count": 18,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_LEWHAM01_44_20231029_203252",
+      "lap_number": 22,
+      "transcription": "Tire's still good, pretty much. Copy, thank you.",
+      "segments": [
+        {
+          "start": 1.12,
+          "end": 3.48,
+          "hnr": 2.816,
+          "centroid": 2198.3,
+          "channel": "driver",
+          "duration_s": 2.36
+        }
+      ],
+      "driver_speech_s": 2.36,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.36,
+        "voiced_s": 2.267,
+        "f0_mean": 177.959,
+        "f0_std": 30.2607,
+        "f0_range": 76.9919,
+        "voiced_fraction": 0.2108,
+        "rms_mean": 0.2623,
+        "intensity_mean": 80.9454,
+        "intensity_std": 3.9284,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0845,
+        "shimmer": 7.4203,
+        "hnr": 2.8162,
+        "word_count": 8,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_LEWHAM01_44_20231029_204814",
+      "lap_number": 33,
+      "transcription": "A long way to go in this race. I can make it up this time. Every chance, Lewis.",
+      "segments": [
+        {
+          "start": 1.817,
+          "end": 3.511,
+          "hnr": 2.592,
+          "centroid": 1276.4,
+          "channel": "engineer",
+          "duration_s": 1.694
+        },
+        {
+          "start": 3.724,
+          "end": 5.484,
+          "hnr": 2.397,
+          "centroid": 2377.1,
+          "channel": "driver",
+          "duration_s": 1.76
+        },
+        {
+          "start": 5.751,
+          "end": 6.164,
+          "hnr": 4.757,
+          "centroid": 910.9,
+          "channel": "engineer",
+          "duration_s": 0.413
+        },
+        {
+          "start": 6.177,
+          "end": 6.551,
+          "hnr": 4.44,
+          "centroid": 2466.9,
+          "channel": "driver",
+          "duration_s": 0.374
+        }
+      ],
+      "driver_speech_s": 2.134,
+      "engineer_speech_s": 2.107,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.134,
+        "voiced_s": 2.04,
+        "f0_mean": 154.2853,
+        "f0_std": 44.0362,
+        "f0_range": 85.9372,
+        "voiced_fraction": 0.3234,
+        "rms_mean": 0.1939,
+        "intensity_mean": 78.4434,
+        "intensity_std": 4.2298,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.6048,
+        "shimmer": 13.0462,
+        "hnr": 3.0692,
+        "word_count": 9,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2451,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 2.107,
+        "voiced_s": 2.013,
+        "f0_mean": 130.1518,
+        "f0_std": 12.5906,
+        "f0_range": 34.2403,
+        "voiced_fraction": 0.4061,
+        "rms_mean": 0.1753,
+        "intensity_mean": 76.6217,
+        "intensity_std": 5.44,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8158,
+        "shimmer": 12.7589,
+        "hnr": 3.1329,
+        "word_count": 9,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5153,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_LEWHAM01_44_20231029_205757",
+      "lap_number": 35,
+      "transcription": "These guys got fresher tyres than me. Might be in trouble. I'm still on the straight. No, I think the tyre offset isn't enough. Mankinson, okay? Yeah, he's out of the car.",
+      "segments": [
+        {
+          "start": 0.055,
+          "end": 4.601,
+          "hnr": 3.495,
+          "centroid": 1447.45,
+          "channel": "engineer",
+          "duration_s": 4.546
+        },
+        {
+          "start": 5.655,
+          "end": 6.201,
+          "hnr": 3.581,
+          "centroid": 1542.9,
+          "channel": "engineer",
+          "duration_s": 0.546
+        },
+        {
+          "start": 7.121,
+          "end": 8.175,
+          "hnr": 5.019,
+          "centroid": 1671.6,
+          "channel": "engineer",
+          "duration_s": 1.054
+        },
+        {
+          "start": 8.641,
+          "end": 9.401,
+          "hnr": 3.94,
+          "centroid": 780.1,
+          "channel": "engineer",
+          "duration_s": 0.76
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 6.906,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 6.906,
+        "voiced_s": 6.56,
+        "f0_mean": 127.1816,
+        "f0_std": 18.283,
+        "f0_range": 53.3632,
+        "voiced_fraction": 0.3625,
+        "rms_mean": 0.1312,
+        "intensity_mean": 72.9316,
+        "intensity_std": 7.3312,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0138,
+        "shimmer": 10.4191,
+        "hnr": 3.6158,
+        "word_count": 32,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2611,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_LEWHAM01_44_20231029_212316",
+      "lap_number": 41,
+      "transcription": "Nice work Lewis, that gap at 1.0 to Leclerc, just make sure you stay on top of the brakes.",
+      "segments": [
+        {
+          "start": 0.92,
+          "end": 1.667,
+          "hnr": 5.258,
+          "centroid": 1482.7,
+          "channel": "engineer",
+          "duration_s": 0.747
+        },
+        {
+          "start": 2.227,
+          "end": 2.853,
+          "hnr": 4.051,
+          "centroid": 1421.6,
+          "channel": "engineer",
+          "duration_s": 0.626
+        },
+        {
+          "start": 3.467,
+          "end": 4.507,
+          "hnr": 1.855,
+          "centroid": 1278.3,
+          "channel": "engineer",
+          "duration_s": 1.04
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.413,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.413,
+        "voiced_s": 2.253,
+        "f0_mean": 113.5284,
+        "f0_std": 13.7609,
+        "f0_range": 46.1163,
+        "voiced_fraction": 0.4263,
+        "rms_mean": 0.1643,
+        "intensity_mean": 74.6645,
+        "intensity_std": 6.4752,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1199,
+        "shimmer": 14.8589,
+        "hnr": 3.2257,
+        "word_count": 19,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3273,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_LEWHAM01_44_20231029_212435",
+      "lap_number": 42,
+      "transcription": "This keeps at it. This is the PSLS thing.",
+      "segments": [
+        {
+          "start": 1.935,
+          "end": 2.548,
+          "hnr": 3.468,
+          "centroid": 1286.1,
+          "channel": "engineer",
+          "duration_s": 0.613
+        },
+        {
+          "start": 3.108,
+          "end": 4.748,
+          "hnr": 1.759,
+          "centroid": 2800.9,
+          "channel": "driver",
+          "duration_s": 1.64
+        }
+      ],
+      "driver_speech_s": 1.64,
+      "engineer_speech_s": 0.613,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.64,
+        "voiced_s": 1.547,
+        "f0_mean": 118.0553,
+        "f0_std": 26.9087,
+        "f0_range": 61.9078,
+        "voiced_fraction": 0.0469,
+        "rms_mean": 0.1369,
+        "intensity_mean": 76.5751,
+        "intensity_std": 1.5061,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1668,
+        "shimmer": 12.7544,
+        "hnr": 1.7594,
+        "word_count": 7,
+        "insufficient_speech": true,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_LEWHAM01_44_20231029_212552",
+      "lap_number": 42,
+      "transcription": "That's a long way on this side. Got every opportunity here, mate.",
+      "segments": [
+        {
+          "start": 2.923,
+          "end": 4.976,
+          "hnr": 3.372,
+          "centroid": 2139.5,
+          "channel": "driver",
+          "duration_s": 2.053
+        },
+        {
+          "start": 5.709,
+          "end": 6.749,
+          "hnr": 3.54,
+          "centroid": 1170.45,
+          "channel": "engineer",
+          "duration_s": 1.04
+        }
+      ],
+      "driver_speech_s": 2.053,
+      "engineer_speech_s": 1.04,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.053,
+        "voiced_s": 1.947,
+        "f0_mean": 157.8966,
+        "f0_std": 27.5563,
+        "f0_range": 104.3185,
+        "voiced_fraction": 0.4161,
+        "rms_mean": 0.1962,
+        "intensity_mean": 79.246,
+        "intensity_std": 2.6404,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9741,
+        "shimmer": 10.6068,
+        "hnr": 3.064,
+        "word_count": 8,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 1.04,
+        "voiced_s": 0.933,
+        "f0_mean": 111.2613,
+        "f0_std": 13.8222,
+        "f0_range": 29.2635,
+        "voiced_fraction": 0.5875,
+        "rms_mean": 0.1764,
+        "intensity_mean": 75.836,
+        "intensity_std": 6.6131,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.4719,
+        "shimmer": 15.1892,
+        "hnr": 3.5953,
+        "word_count": 4,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_LEWHAM01_44_20231029_213142",
+      "lap_number": 47,
+      "transcription": "Can I bring out some fuel? Stand by.",
+      "segments": [
+        {
+          "start": 0.987,
+          "end": 3.04,
+          "hnr": 3.317,
+          "centroid": 1672.4,
+          "channel": "engineer",
+          "duration_s": 2.053
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.053,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.053,
+        "voiced_s": 1.947,
+        "f0_mean": 139.0561,
+        "f0_std": 49.1713,
+        "f0_range": 142.5598,
+        "voiced_fraction": 0.4224,
+        "rms_mean": 0.241,
+        "intensity_mean": 80.8433,
+        "intensity_std": 3.1018,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.1333,
+        "shimmer": 10.2138,
+        "hnr": 3.3161,
+        "word_count": 8,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_LEWHAM01_44_20231029_215013",
+      "lap_number": 60,
+      "transcription": "And we love, sir. It'll be 11 when you cross the line. Think about maybe backing up ahead. Speed is 12 seconds to the start.",
+      "segments": [
+        {
+          "start": 1.551,
+          "end": 2.697,
+          "hnr": 3.59,
+          "centroid": 1257.2,
+          "channel": "engineer",
+          "duration_s": 1.146
+        },
+        {
+          "start": 3.111,
+          "end": 4.617,
+          "hnr": 6.324,
+          "centroid": 943.4,
+          "channel": "engineer",
+          "duration_s": 1.506
+        },
+        {
+          "start": 5.364,
+          "end": 6.871,
+          "hnr": 1.832,
+          "centroid": 1530.1,
+          "channel": "engineer",
+          "duration_s": 1.507
+        },
+        {
+          "start": 8.071,
+          "end": 8.671,
+          "hnr": 3.747,
+          "centroid": 2024.8,
+          "channel": "driver",
+          "duration_s": 0.6
+        }
+      ],
+      "driver_speech_s": 0.6,
+      "engineer_speech_s": 4.159,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 4.159,
+        "voiced_s": 4.053,
+        "f0_mean": 153.1574,
+        "f0_std": 34.6509,
+        "f0_range": 112.4982,
+        "voiced_fraction": 0.4438,
+        "rms_mean": 0.2092,
+        "intensity_mean": 78.2418,
+        "intensity_std": 5.3625,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.5334,
+        "shimmer": 13.3047,
+        "hnr": 3.6691,
+        "word_count": 22,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2182,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_LEWHAM01_44_20231029_215932",
+      "lap_number": 67,
+      "transcription": "And if you want to have a crack at the fastest, that will probably leave it towards the end. We can give you the modes and there will be no temp issues. Your gap is 8.8 now to Leclerc.",
+      "segments": [
+        {
+          "start": 0.256,
+          "end": 0.909,
+          "hnr": 4.606,
+          "centroid": 734.7,
+          "channel": "engineer",
+          "duration_s": 0.653
+        },
+        {
+          "start": 1.256,
+          "end": 1.763,
+          "hnr": 2.798,
+          "centroid": 2064.9,
+          "channel": "driver",
+          "duration_s": 0.507
+        },
+        {
+          "start": 1.923,
+          "end": 2.429,
+          "hnr": 5.599,
+          "centroid": 655.8,
+          "channel": "engineer",
+          "duration_s": 0.506
+        },
+        {
+          "start": 2.763,
+          "end": 3.389,
+          "hnr": 4.818,
+          "centroid": 1254.2,
+          "channel": "engineer",
+          "duration_s": 0.626
+        },
+        {
+          "start": 3.723,
+          "end": 4.136,
+          "hnr": 3.494,
+          "centroid": 1597.8,
+          "channel": "engineer",
+          "duration_s": 0.413
+        },
+        {
+          "start": 4.989,
+          "end": 5.483,
+          "hnr": 1.107,
+          "centroid": 2076.1,
+          "channel": "driver",
+          "duration_s": 0.494
+        }
+      ],
+      "driver_speech_s": 1.001,
+      "engineer_speech_s": 2.198,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.001,
+        "voiced_s": 0.907,
+        "f0_mean": 116.6507,
+        "f0_std": 11.2497,
+        "f0_range": 33.9067,
+        "voiced_fraction": 0.3636,
+        "rms_mean": 0.1463,
+        "intensity_mean": 74.5443,
+        "intensity_std": 4.9587,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 3.2982,
+        "shimmer": 14.9104,
+        "hnr": 1.8311,
+        "word_count": 12,
+        "insufficient_speech": true,
+        "low_snr": true,
+        "pause_ratio_timeline": 0.7632,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 2.198,
+        "voiced_s": 2.093,
+        "f0_mean": 106.9191,
+        "f0_std": 8.7515,
+        "f0_range": 18.034,
+        "voiced_fraction": 0.5581,
+        "rms_mean": 0.1574,
+        "intensity_mean": 75.0706,
+        "intensity_std": 5.7941,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9504,
+        "shimmer": 13.0984,
+        "hnr": 4.669,
+        "word_count": 27,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4335,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_LEWHAM01_44_20231029_220048",
+      "lap_number": 68,
+      "transcription": "There's some debris. Copy, okay, yeah, we saw stroll spin in the stadium section.",
+      "segments": [
+        {
+          "start": 0.992,
+          "end": 2.499,
+          "hnr": 2.484,
+          "centroid": 1386.9,
+          "channel": "engineer",
+          "duration_s": 1.507
+        },
+        {
+          "start": 4.019,
+          "end": 5.205,
+          "hnr": 3.404,
+          "centroid": 2053.6,
+          "channel": "driver",
+          "duration_s": 1.186
+        }
+      ],
+      "driver_speech_s": 1.186,
+      "engineer_speech_s": 1.507,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.186,
+        "voiced_s": 1.08,
+        "f0_mean": 136.4697,
+        "f0_std": 25.3231,
+        "f0_range": 71.2717,
+        "voiced_fraction": 0.5165,
+        "rms_mean": 0.1698,
+        "intensity_mean": 76.8389,
+        "intensity_std": 4.5271,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2792,
+        "shimmer": 12.655,
+        "hnr": 3.245,
+        "word_count": 6,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 1.507,
+        "voiced_s": 1.413,
+        "f0_mean": 100.677,
+        "f0_std": 25.3256,
+        "f0_range": 71.2756,
+        "voiced_fraction": 0.6239,
+        "rms_mean": 0.2095,
+        "intensity_mean": 79.0939,
+        "intensity_std": 3.7839,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9643,
+        "shimmer": 14.8116,
+        "hnr": 2.6561,
+        "word_count": 8,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_LEWHAM01_44_20231029_220743",
+      "lap_number": 71,
+      "transcription": "Yes, guys. Yes. I'm so happy with that, man. Thank you so much for the great pistol, great strategy. Typical weekend, but come away with good points. That's mega. Thank you.",
+      "segments": [
+        {
+          "start": 2.592,
+          "end": 14.725,
+          "hnr": 2.603,
+          "centroid": 1615.4,
+          "channel": "engineer",
+          "duration_s": 12.133
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 12.133,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 12.133,
+        "voiced_s": 11.973,
+        "f0_mean": 161.1649,
+        "f0_std": 28.8095,
+        "f0_range": 75.5461,
+        "voiced_fraction": 0.3588,
+        "rms_mean": 0.1783,
+        "intensity_mean": 75.8711,
+        "intensity_std": 6.3639,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6438,
+        "shimmer": 8.186,
+        "hnr": 3.1528,
+        "word_count": 31,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_LEWHAM01_44_20231029_221009",
+      "lap_number": 71,
+      "transcription": "Get in there, Lewis. What a bloody brilliant drive that was, mate. So that's P2, and you got the fastest lap, pal. That was just perfection, mate. Beautifully managed, absolute masterclass. Lois, fantastic. Now we just need to give you a car that can win. The driving was perfection. Hey, Soto, we'll get there. Trust faith in me, guys.",
+      "segments": [
+        {
+          "start": 1.149,
+          "end": 2.123,
+          "hnr": 9.357,
+          "centroid": 1800.1,
+          "channel": "driver",
+          "duration_s": 0.974
+        },
+        {
+          "start": 4.109,
+          "end": 4.683,
+          "hnr": 7.871,
+          "centroid": 1141.2,
+          "channel": "engineer",
+          "duration_s": 0.574
+        },
+        {
+          "start": 5.616,
+          "end": 6.043,
+          "hnr": 6.083,
+          "centroid": 1756.6,
+          "channel": "driver",
+          "duration_s": 0.427
+        },
+        {
+          "start": 6.069,
+          "end": 6.949,
+          "hnr": 8.114,
+          "centroid": 1170.85,
+          "channel": "engineer",
+          "duration_s": 0.88
+        },
+        {
+          "start": 8.683,
+          "end": 9.349,
+          "hnr": 6.396,
+          "centroid": 1454.0,
+          "channel": "engineer",
+          "duration_s": 0.666
+        },
+        {
+          "start": 11.883,
+          "end": 12.349,
+          "hnr": 3.428,
+          "centroid": 1513.2,
+          "channel": "engineer",
+          "duration_s": 0.466
+        },
+        {
+          "start": 14.176,
+          "end": 14.629,
+          "hnr": 9.273,
+          "centroid": 1100.3,
+          "channel": "engineer",
+          "duration_s": 0.453
+        },
+        {
+          "start": 15.056,
+          "end": 15.469,
+          "hnr": 6.606,
+          "centroid": 1456.4,
+          "channel": "engineer",
+          "duration_s": 0.413
+        },
+        {
+          "start": 16.416,
+          "end": 17.109,
+          "hnr": 6.315,
+          "centroid": 601.7,
+          "channel": "engineer",
+          "duration_s": 0.693
+        },
+        {
+          "start": 19.989,
+          "end": 24.789,
+          "hnr": 3.917,
+          "centroid": 1479.0,
+          "channel": "engineer",
+          "duration_s": 4.8
+        }
+      ],
+      "driver_speech_s": 1.401,
+      "engineer_speech_s": 8.945,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.401,
+        "voiced_s": 1.307,
+        "f0_mean": 179.7539,
+        "f0_std": 20.8319,
+        "f0_range": 81.4683,
+        "voiced_fraction": 0.633,
+        "rms_mean": 0.1199,
+        "intensity_mean": 72.5518,
+        "intensity_std": 5.9627,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.559,
+        "shimmer": 9.6659,
+        "hnr": 8.5055,
+        "word_count": 8,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7137,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 8.945,
+        "voiced_s": 8.8,
+        "f0_mean": 140.5754,
+        "f0_std": 40.3277,
+        "f0_range": 93.6478,
+        "voiced_fraction": 0.4312,
+        "rms_mean": 0.1136,
+        "intensity_mean": 71.5602,
+        "intensity_std": 6.3886,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9266,
+        "shimmer": 12.0671,
+        "hnr": 4.8531,
+        "word_count": 51,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5675,
+        "word_count_estimated": true,
+        "segments_spliced": 8
+      }
+    }
+  ]
+}

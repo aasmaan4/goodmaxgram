@@ -186,7 +186,8 @@
     "baseline_unstable": true,
     "insufficient_speech": false,
     "confounded": false,
-    "speaker_probability": 0.023
+    "speaker_probability": 0.023,
+    "voiced_s": 1.867
   },
   "meta": {
     "schema_version": "1.0.0",
@@ -199,7 +200,7 @@
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-17T00:30:22+00:00",
+    "computed_at": "2026-08-18T11:22:30+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 1.96,
@@ -656,8 +657,8 @@
       "degraded"
     ],
     "action": {
-      "headline": "No comms call from this clip \u2014 listen to it yourself.",
-      "rationale": "This is what the tool is for: it has surfaced a moment and declined to draw a conclusion from it. The audio and the transcript are on screen for exactly this case."
+      "headline": "No reading to act on. If you need to know, ask \u2014 one closed question.",
+      "rationale": "The tool surfaced this moment and declined to draw a conclusion from it, which is the honest outcome and not a failure. But \"no reading\" is not the same as \"nothing to do\": the cheapest way to find out is a question the driver can answer in one word while driving \u2014 \"tyres okay?\", \"happy with balance?\" \u2014 and then listen to the answer rather than the words. The audio and the transcript are on screen for that."
     },
     "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }

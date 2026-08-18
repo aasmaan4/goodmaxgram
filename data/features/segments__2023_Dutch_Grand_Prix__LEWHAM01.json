@@ -1,0 +1,440 @@
+{
+  "race_id": "2023_Dutch_Grand_Prix",
+  "driver_id": "LEWHAM01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 1325.1,
+    "driver": 2567.9
+  },
+  "decision_boundary_hz": 1946.5,
+  "separation_ratio": 3.503,
+  "segments_pooled": 21,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_LEWHAM01_44_20230827_150738",
+      "lap_number": 3,
+      "transcription": "We should have come in, man. This is very wet. Copy, Lewis. So we're going to stay out. We're going to have to brave this, I think.",
+      "segments": [
+        {
+          "start": 3.965,
+          "end": 6.299,
+          "hnr": 4.383,
+          "centroid": 2315.4,
+          "channel": "driver",
+          "duration_s": 2.334
+        },
+        {
+          "start": 6.805,
+          "end": 7.552,
+          "hnr": 9.835,
+          "centroid": 1263.7,
+          "channel": "engineer",
+          "duration_s": 0.747
+        }
+      ],
+      "driver_speech_s": 2.334,
+      "engineer_speech_s": 0.747,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.334,
+        "voiced_s": 2.24,
+        "f0_mean": 124.5338,
+        "f0_std": 5.2056,
+        "f0_range": 17.1599,
+        "voiced_fraction": 0.4153,
+        "rms_mean": 0.1025,
+        "intensity_mean": 71.1573,
+        "intensity_std": 5.8784,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1899,
+        "shimmer": 9.7931,
+        "hnr": 4.4755,
+        "word_count": 20,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_LEWHAM01_44_20230827_143618",
+      "lap_number": 22,
+      "transcription": "I do have reports that Leclerc may have had some damage, so missing some rear downforce. Leclerc car ahead. He was 1.7 slower than before the safety car.",
+      "segments": [
+        {
+          "start": 6.428,
+          "end": 7.068,
+          "hnr": 9.389,
+          "centroid": 518.4,
+          "channel": "engineer",
+          "duration_s": 0.64
+        },
+        {
+          "start": 8.988,
+          "end": 10.015,
+          "hnr": 1.948,
+          "centroid": 2515.7,
+          "channel": "driver",
+          "duration_s": 1.027
+        },
+        {
+          "start": 11.135,
+          "end": 11.601,
+          "hnr": 8.844,
+          "centroid": 855.8,
+          "channel": "engineer",
+          "duration_s": 0.466
+        },
+        {
+          "start": 13.028,
+          "end": 13.575,
+          "hnr": 7.783,
+          "centroid": 418.6,
+          "channel": "engineer",
+          "duration_s": 0.547
+        },
+        {
+          "start": 14.268,
+          "end": 14.721,
+          "hnr": 6.944,
+          "centroid": 2369.2,
+          "channel": "driver",
+          "duration_s": 0.453
+        }
+      ],
+      "driver_speech_s": 1.48,
+      "engineer_speech_s": 1.653,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.48,
+        "voiced_s": 1.373,
+        "f0_mean": 125.9231,
+        "f0_std": 30.8231,
+        "f0_range": 79.6735,
+        "voiced_fraction": 0.3478,
+        "rms_mean": 0.153,
+        "intensity_mean": 74.4838,
+        "intensity_std": 6.1206,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.7744,
+        "shimmer": 10.7097,
+        "hnr": 2.4862,
+        "word_count": 13,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7418,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 1.653,
+        "voiced_s": 1.547,
+        "f0_mean": 100.8271,
+        "f0_std": 12.5464,
+        "f0_range": 39.3311,
+        "voiced_fraction": 0.6589,
+        "rms_mean": 0.0997,
+        "intensity_mean": 70.5788,
+        "intensity_std": 5.5963,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9308,
+        "shimmer": 11.6906,
+        "hnr": 9.0077,
+        "word_count": 15,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7687,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_LEWHAM01_44_20230827_144235",
+      "lap_number": 26,
+      "transcription": "Nice look loose, next car Norris, a one second ahead.",
+      "segments": [
+        {
+          "start": 1.776,
+          "end": 3.589,
+          "hnr": 3.661,
+          "centroid": 1445.267,
+          "channel": "engineer",
+          "duration_s": 1.813
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.813,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.813,
+        "voiced_s": 1.547,
+        "f0_mean": 113.8919,
+        "f0_std": 27.9919,
+        "f0_range": 62.2174,
+        "voiced_fraction": 0.3944,
+        "rms_mean": 0.1124,
+        "intensity_mean": 70.2033,
+        "intensity_std": 9.4383,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0997,
+        "shimmer": 12.4712,
+        "hnr": 3.8717,
+        "word_count": 10,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_LEWHAM01_44_20230827_145133",
+      "lap_number": 33,
+      "transcription": "Small bit of grain in the rush, man. Okay, copy.",
+      "segments": [
+        {
+          "start": 1.377,
+          "end": 3.417,
+          "hnr": 1.572,
+          "centroid": 1821.6,
+          "channel": "engineer",
+          "duration_s": 2.04
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.04,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.04,
+        "voiced_s": 1.947,
+        "f0_mean": 167.6279,
+        "f0_std": 14.078,
+        "f0_range": 40.7914,
+        "voiced_fraction": 0.25,
+        "rms_mean": 0.1315,
+        "intensity_mean": 74.3305,
+        "intensity_std": 4.291,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.361,
+        "shimmer": 10.9008,
+        "hnr": 1.4072,
+        "word_count": 10,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_LEWHAM01_44_20230827_145812",
+      "lap_number": 38,
+      "transcription": "And Losevi gives a balance check. Balance check. That's pretty good. A little bit about Losevi.",
+      "segments": [
+        {
+          "start": 1.508,
+          "end": 2.068,
+          "hnr": 3.443,
+          "centroid": 1246.1,
+          "channel": "engineer",
+          "duration_s": 0.56
+        },
+        {
+          "start": 4.041,
+          "end": 6.468,
+          "hnr": 1.851,
+          "centroid": 3071.3,
+          "channel": "driver",
+          "duration_s": 2.427
+        }
+      ],
+      "driver_speech_s": 2.427,
+      "engineer_speech_s": 0.56,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.427,
+        "voiced_s": 2.333,
+        "f0_mean": 167.4691,
+        "f0_std": 14.7434,
+        "f0_range": 49.3351,
+        "voiced_fraction": 0.0995,
+        "rms_mean": 0.1938,
+        "intensity_mean": 79.1432,
+        "intensity_std": 2.2837,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.897,
+        "shimmer": 12.0777,
+        "hnr": 1.7566,
+        "word_count": 13,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_LEWHAM01_44_20230827_152209",
+      "lap_number": 57,
+      "transcription": "So, this rain is looking imminent and it will be heavy, so, you can use the tyres.",
+      "segments": [
+        {
+          "start": 1.751,
+          "end": 2.257,
+          "hnr": 3.195,
+          "centroid": 1504.7,
+          "channel": "engineer",
+          "duration_s": 0.506
+        },
+        {
+          "start": 4.604,
+          "end": 5.231,
+          "hnr": 9.32,
+          "centroid": 1770.0,
+          "channel": "engineer",
+          "duration_s": 0.627
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.133,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.133,
+        "voiced_s": 1.027,
+        "f0_mean": 111.6648,
+        "f0_std": 8.3152,
+        "f0_range": 24.5594,
+        "voiced_fraction": 0.4023,
+        "rms_mean": 0.0758,
+        "intensity_mean": 68.6123,
+        "intensity_std": 5.7204,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7087,
+        "shimmer": 11.2652,
+        "hnr": 6.3529,
+        "word_count": 17,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6744,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_LEWHAM01_44_20230827_152523",
+      "lap_number": 60,
+      "transcription": "So, George left platform with a much different fire strategy, too. Yeah, we're trying to get the message to him. Should be this straight.",
+      "segments": [
+        {
+          "start": 1.496,
+          "end": 6.829,
+          "hnr": 2.384,
+          "centroid": 1629.55,
+          "channel": "engineer",
+          "duration_s": 5.333
+        },
+        {
+          "start": 7.149,
+          "end": 8.296,
+          "hnr": 5.053,
+          "centroid": 1174.9,
+          "channel": "engineer",
+          "duration_s": 1.147
+        },
+        {
+          "start": 8.816,
+          "end": 9.269,
+          "hnr": 5.812,
+          "centroid": 1514.0,
+          "channel": "engineer",
+          "duration_s": 0.453
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 6.933,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 6.933,
+        "voiced_s": 6.76,
+        "f0_mean": 162.4879,
+        "f0_std": 30.7354,
+        "f0_range": 114.6554,
+        "voiced_fraction": 0.3539,
+        "rms_mean": 0.1538,
+        "intensity_mean": 74.2065,
+        "intensity_std": 6.1742,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1911,
+        "shimmer": 9.2419,
+        "hnr": 2.8284,
+        "word_count": 24,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1081,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_LEWHAM01_44_20230827_162636",
+      "lap_number": 61,
+      "transcription": "And so George left platform on a much different tie strategy too.",
+      "segments": [
+        {
+          "start": 1.831,
+          "end": 5.644,
+          "hnr": 2.515,
+          "centroid": 1668.6,
+          "channel": "engineer",
+          "duration_s": 3.813
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.813,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.813,
+        "voiced_s": 3.707,
+        "f0_mean": 175.3216,
+        "f0_std": 24.6443,
+        "f0_range": 86.6682,
+        "voiced_fraction": 0.4536,
+        "rms_mean": 0.2316,
+        "intensity_mean": 77.5024,
+        "intensity_std": 6.8016,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8794,
+        "shimmer": 7.5931,
+        "hnr": 2.3856,
+        "word_count": 12,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    }
+  ]
+}

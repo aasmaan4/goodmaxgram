@@ -70,12 +70,12 @@
     }
   ],
   "text_sentiment": {
-    "score": null,
-    "model_name": "not-run"
+    "score": 0.624,
+    "model_name": "vaderSentiment"
   },
   "fusion": {
     "arousal": -1.0897,
-    "valence": 0.1436,
+    "valence": 0.3809,
     "label": "UNCERTAIN",
     "confidence": 0.0,
     "uncertain_reason": "no_speech",
@@ -128,6 +128,8 @@
     ],
     "channel_mismatch": true,
     "effort_quality": null,
+    "trend_arousal": -0.1062,
+    "trend_valence": 0.3753,
     "arousal_ci": {
       "low": -1.9379,
       "high": -0.6304,
@@ -170,7 +172,8 @@
     "baseline_unstable": false,
     "insufficient_speech": true,
     "confounded": false,
-    "speaker_suspect": false
+    "speaker_probability": 0.871,
+    "voiced_s": 1.453
   },
   "meta": {
     "schema_version": "1.0.0",
@@ -183,7 +186,7 @@
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-14T13:23:28+00:00",
+    "computed_at": "2026-08-18T11:17:34+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 1.547,
@@ -645,8 +648,8 @@
       "degraded"
     ],
     "action": {
-      "headline": "No comms call from this clip \u2014 listen to it yourself.",
-      "rationale": "This is what the tool is for: it has surfaced a moment and declined to draw a conclusion from it. The audio and the transcript are on screen for exactly this case."
+      "headline": "No reading to act on. If you need to know, ask \u2014 one closed question.",
+      "rationale": "The tool surfaced this moment and declined to draw a conclusion from it, which is the honest outcome and not a failure. But \"no reading\" is not the same as \"nothing to do\": the cheapest way to find out is a question the driver can answer in one word while driving \u2014 \"tyres okay?\", \"happy with balance?\" \u2014 and then listen to the answer rather than the words. The audio and the transcript are on screen for that."
     },
     "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }

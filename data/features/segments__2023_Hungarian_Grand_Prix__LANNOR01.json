@@ -1,0 +1,785 @@
+{
+  "race_id": "2023_Hungarian_Grand_Prix",
+  "driver_id": "LANNOR01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 930.6,
+    "driver": 1718.1
+  },
+  "decision_boundary_hz": 1324.3,
+  "separation_ratio": 2.715,
+  "segments_pooled": 51,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Hungarian_Grand_Prix_LANNOR01_4_20230723_131730",
+      "lap_number": null,
+      "transcription": "I went a little on the exit curve in turn 4, so right side, just for checking the floor.",
+      "segments": [
+        {
+          "start": 2.607,
+          "end": 2.967,
+          "hnr": 9.623,
+          "centroid": 1004.8,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 3.087,
+          "end": 4.033,
+          "hnr": 10.713,
+          "centroid": 1360.8,
+          "channel": "driver",
+          "duration_s": 0.946
+        },
+        {
+          "start": 5.033,
+          "end": 5.753,
+          "hnr": 16.388,
+          "centroid": 1306.2,
+          "channel": "engineer",
+          "duration_s": 0.72
+        },
+        {
+          "start": 6.007,
+          "end": 7.153,
+          "hnr": 10.298,
+          "centroid": 1698.85,
+          "channel": "driver",
+          "duration_s": 1.146
+        },
+        {
+          "start": 7.86,
+          "end": 8.22,
+          "hnr": 8.332,
+          "centroid": 1711.3,
+          "channel": "driver",
+          "duration_s": 0.36
+        },
+        {
+          "start": 8.713,
+          "end": 9.807,
+          "hnr": 13.227,
+          "centroid": 947.5,
+          "channel": "engineer",
+          "duration_s": 1.094
+        }
+      ],
+      "driver_speech_s": 2.452,
+      "engineer_speech_s": 2.174,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.452,
+        "voiced_s": 2.32,
+        "f0_mean": 128.1062,
+        "f0_std": 9.6807,
+        "f0_range": 33.9002,
+        "voiced_fraction": 0.6943,
+        "rms_mean": 0.0633,
+        "intensity_mean": 67.7321,
+        "intensity_std": 5.1553,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5429,
+        "shimmer": 8.3667,
+        "hnr": 8.9712,
+        "word_count": 10,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5223,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": {
+        "duration_s": 2.174,
+        "voiced_s": 2.04,
+        "f0_mean": 129.9873,
+        "f0_std": 14.1199,
+        "f0_range": 42.7864,
+        "voiced_fraction": 0.6529,
+        "rms_mean": 0.0751,
+        "intensity_mean": 68.3323,
+        "intensity_std": 6.359,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.2031,
+        "shimmer": 6.3619,
+        "hnr": 13.5125,
+        "word_count": 9,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6981,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Hungarian_Grand_Prix_LANNOR01_4_20230723_135750",
+      "lap_number": null,
+      "transcription": "Okay, Lando, tire information all cars around you starting on the medium. Perez and Russell both starting on the hard. Then in the back half of the grid, Sainz, Stroll, Gasly, and Tsunoda on the soft. Have a good race.",
+      "segments": [
+        {
+          "start": 1.453,
+          "end": 1.84,
+          "hnr": 5.889,
+          "centroid": 545.2,
+          "channel": "engineer",
+          "duration_s": 0.387
+        },
+        {
+          "start": 3.28,
+          "end": 3.68,
+          "hnr": 7.966,
+          "centroid": 1056.4,
+          "channel": "engineer",
+          "duration_s": 0.4
+        },
+        {
+          "start": 5.693,
+          "end": 6.08,
+          "hnr": 6.844,
+          "centroid": 937.3,
+          "channel": "engineer",
+          "duration_s": 0.387
+        },
+        {
+          "start": 14.333,
+          "end": 14.867,
+          "hnr": 3.527,
+          "centroid": 1138.6,
+          "channel": "engineer",
+          "duration_s": 0.534
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.708,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.708,
+        "voiced_s": 1.613,
+        "f0_mean": 106.0141,
+        "f0_std": 14.9696,
+        "f0_range": 48.7725,
+        "voiced_fraction": 0.6241,
+        "rms_mean": 0.1079,
+        "intensity_mean": 70.6632,
+        "intensity_std": 5.834,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.8462,
+        "shimmer": 12.3728,
+        "hnr": 5.7878,
+        "word_count": 40,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.8727,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2023_Hungarian_Grand_Prix_LANNOR01_4_20230723_145628",
+      "lap_number": 38,
+      "transcription": "Okay, Lando, what are your thoughts on plan A versus plan C? Yeah, it depends what everyone else is like, to be honest. The tyres are not bad, but they don't feel that good. Okay, understood.",
+      "segments": [
+        {
+          "start": 3.471,
+          "end": 3.924,
+          "hnr": 4.094,
+          "centroid": 679.7,
+          "channel": "engineer",
+          "duration_s": 0.453
+        },
+        {
+          "start": 4.737,
+          "end": 5.417,
+          "hnr": 6.887,
+          "centroid": 689.4,
+          "channel": "engineer",
+          "duration_s": 0.68
+        },
+        {
+          "start": 5.644,
+          "end": 6.111,
+          "hnr": 6.151,
+          "centroid": 1508.8,
+          "channel": "driver",
+          "duration_s": 0.467
+        },
+        {
+          "start": 8.111,
+          "end": 8.897,
+          "hnr": 5.514,
+          "centroid": 1969.8,
+          "channel": "driver",
+          "duration_s": 0.786
+        },
+        {
+          "start": 9.231,
+          "end": 10.257,
+          "hnr": 9.521,
+          "centroid": 1238.5,
+          "channel": "engineer",
+          "duration_s": 1.026
+        },
+        {
+          "start": 11.217,
+          "end": 11.684,
+          "hnr": 7.168,
+          "centroid": 1314.6,
+          "channel": "engineer",
+          "duration_s": 0.467
+        },
+        {
+          "start": 13.097,
+          "end": 13.924,
+          "hnr": 5.536,
+          "centroid": 1198.1,
+          "channel": "engineer",
+          "duration_s": 0.827
+        },
+        {
+          "start": 14.777,
+          "end": 15.177,
+          "hnr": 6.118,
+          "centroid": 1302.9,
+          "channel": "engineer",
+          "duration_s": 0.4
+        },
+        {
+          "start": 15.204,
+          "end": 15.671,
+          "hnr": 3.274,
+          "centroid": 1948.6,
+          "channel": "driver",
+          "duration_s": 0.467
+        }
+      ],
+      "driver_speech_s": 1.72,
+      "engineer_speech_s": 3.853,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.72,
+        "voiced_s": 1.613,
+        "f0_mean": 148.3018,
+        "f0_std": 41.118,
+        "f0_range": 115.1684,
+        "voiced_fraction": 0.5,
+        "rms_mean": 0.0808,
+        "intensity_mean": 68.5897,
+        "intensity_std": 5.2599,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4205,
+        "shimmer": 8.7122,
+        "hnr": 3.7714,
+        "word_count": 11,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.8285,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": {
+        "duration_s": 3.853,
+        "voiced_s": 3.72,
+        "f0_mean": 156.1803,
+        "f0_std": 38.4726,
+        "f0_range": 115.786,
+        "voiced_fraction": 0.6328,
+        "rms_mean": 0.0861,
+        "intensity_mean": 69.489,
+        "intensity_std": 5.8717,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0619,
+        "shimmer": 11.2707,
+        "hnr": 6.9948,
+        "word_count": 25,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6709,
+        "word_count_estimated": true,
+        "segments_spliced": 6
+      }
+    },
+    {
+      "clip_id": "2023_Hungarian_Grand_Prix_LANNOR01_4_20230723_151124",
+      "lap_number": 49,
+      "transcription": "Perez has fitted a used medium. Our ties are newer than his. We need ties at the end. Yeah, I know. I'm trying to manage everything, I'm pushing everything.",
+      "segments": [
+        {
+          "start": 13.059,
+          "end": 13.499,
+          "hnr": 5.719,
+          "centroid": 1039.1,
+          "channel": "engineer",
+          "duration_s": 0.44
+        },
+        {
+          "start": 13.579,
+          "end": 14.099,
+          "hnr": 5.796,
+          "centroid": 1894.7,
+          "channel": "driver",
+          "duration_s": 0.52
+        },
+        {
+          "start": 14.592,
+          "end": 17.059,
+          "hnr": 7.443,
+          "centroid": 1187.1,
+          "channel": "engineer",
+          "duration_s": 2.467
+        },
+        {
+          "start": 17.072,
+          "end": 18.912,
+          "hnr": 4.055,
+          "centroid": 1543.4,
+          "channel": "driver",
+          "duration_s": 1.84
+        }
+      ],
+      "driver_speech_s": 2.36,
+      "engineer_speech_s": 2.907,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.36,
+        "voiced_s": 2.267,
+        "f0_mean": 142.6181,
+        "f0_std": 30.0967,
+        "f0_range": 96.7019,
+        "voiced_fraction": 0.3784,
+        "rms_mean": 0.0556,
+        "intensity_mean": 65.3703,
+        "intensity_std": 5.5567,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.7431,
+        "shimmer": 13.4852,
+        "hnr": 4.0469,
+        "word_count": 13,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5575,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 2.907,
+        "voiced_s": 2.813,
+        "f0_mean": 170.8604,
+        "f0_std": 53.6372,
+        "f0_range": 163.6744,
+        "voiced_fraction": 0.5415,
+        "rms_mean": 0.0915,
+        "intensity_mean": 67.596,
+        "intensity_std": 7.7128,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4517,
+        "shimmer": 7.1294,
+        "hnr": 7.142,
+        "word_count": 16,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2732,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Hungarian_Grand_Prix_LANNOR01_4_20230723_152109",
+      "lap_number": 56,
+      "transcription": "Got two pairs, 6.6. Yeah, I don't, I don't, I'm pushing, mate.",
+      "segments": [
+        {
+          "start": 5.257,
+          "end": 8.617,
+          "hnr": 6.421,
+          "centroid": 2001.233,
+          "channel": "driver",
+          "duration_s": 3.36
+        }
+      ],
+      "driver_speech_s": 3.36,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 3.36,
+        "voiced_s": 3.173,
+        "f0_mean": 219.0938,
+        "f0_std": 49.0488,
+        "f0_range": 159.6089,
+        "voiced_fraction": 0.5434,
+        "rms_mean": 0.1229,
+        "intensity_mean": 71.5856,
+        "intensity_std": 7.3286,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6622,
+        "shimmer": 7.7984,
+        "hnr": 6.9459,
+        "word_count": 12,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Hungarian_Grand_Prix_LANNOR01_4_20230723_152635",
+      "lap_number": 60,
+      "transcription": "They have to get out of the way, he's had so many blue flags. He's not racing for anything.",
+      "segments": [
+        {
+          "start": 1.269,
+          "end": 2.283,
+          "hnr": 82.715,
+          "centroid": 407.7,
+          "channel": "engineer",
+          "duration_s": 1.014
+        },
+        {
+          "start": 3.723,
+          "end": 4.296,
+          "hnr": 7.812,
+          "centroid": 992.4,
+          "channel": "engineer",
+          "duration_s": 0.573
+        },
+        {
+          "start": 4.749,
+          "end": 5.229,
+          "hnr": 10.931,
+          "centroid": 1178.3,
+          "channel": "engineer",
+          "duration_s": 0.48
+        },
+        {
+          "start": 6.456,
+          "end": 8.323,
+          "hnr": 3.201,
+          "centroid": 1569.7,
+          "channel": "driver",
+          "duration_s": 1.867
+        }
+      ],
+      "driver_speech_s": 1.867,
+      "engineer_speech_s": 2.067,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.867,
+        "voiced_s": 1.773,
+        "f0_mean": 171.776,
+        "f0_std": 28.675,
+        "f0_range": 83.2072,
+        "voiced_fraction": 0.3082,
+        "rms_mean": 0.0971,
+        "intensity_mean": 69.5332,
+        "intensity_std": 5.752,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.74,
+        "shimmer": 12.5566,
+        "hnr": 3.2863,
+        "word_count": 9,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 2.067,
+        "voiced_s": 1.973,
+        "f0_mean": 203.3253,
+        "f0_std": 19.5687,
+        "f0_range": 73.7493,
+        "voiced_fraction": 0.8951,
+        "rms_mean": 0.1005,
+        "intensity_mean": 72.3282,
+        "intensity_std": 4.808,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 0.9079,
+        "shimmer": 3.5372,
+        "hnr": 47.9307,
+        "word_count": 10,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.478,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Hungarian_Grand_Prix_LANNOR01_4_20230723_154246",
+      "lap_number": 70,
+      "transcription": "Yeah, baby.",
+      "segments": [
+        {
+          "start": 6.321,
+          "end": 7.641,
+          "hnr": 38.824,
+          "centroid": 823.8,
+          "channel": "engineer",
+          "duration_s": 1.32
+        },
+        {
+          "start": 9.188,
+          "end": 9.881,
+          "hnr": 10.301,
+          "centroid": 1475.6,
+          "channel": "driver",
+          "duration_s": 0.693
+        }
+      ],
+      "driver_speech_s": 0.693,
+      "engineer_speech_s": 1.32,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.32,
+        "voiced_s": 1.187,
+        "f0_mean": 301.2976,
+        "f0_std": 75.5664,
+        "f0_range": 173.1846,
+        "voiced_fraction": 0.902,
+        "rms_mean": 0.2881,
+        "intensity_mean": 80.7909,
+        "intensity_std": 6.7816,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 0.7237,
+        "shimmer": 2.9738,
+        "hnr": 38.0864,
+        "word_count": 1,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Hungarian_Grand_Prix_LANNOR01_4_20230723_154414",
+      "lap_number": 70,
+      "transcription": "Let's go! Yeah, baby! Yes! What a race. Good job, everyone. I'm tired, actually. Well done. Another insane result. Good job, everyone. Again, to everyone back in the factory. I love you all. Thanks for the hard work. Let's keep pushing. We're not too far away. Let's keep it going.",
+      "segments": [
+        {
+          "start": 3.485,
+          "end": 4.819,
+          "hnr": 37.435,
+          "centroid": 831.25,
+          "channel": "engineer",
+          "duration_s": 1.334
+        },
+        {
+          "start": 6.365,
+          "end": 7.059,
+          "hnr": 10.204,
+          "centroid": 1473.9,
+          "channel": "driver",
+          "duration_s": 0.694
+        },
+        {
+          "start": 12.699,
+          "end": 13.325,
+          "hnr": 13.915,
+          "centroid": 908.8,
+          "channel": "engineer",
+          "duration_s": 0.626
+        },
+        {
+          "start": 15.165,
+          "end": 15.912,
+          "hnr": 77.131,
+          "centroid": 400.5,
+          "channel": "engineer",
+          "duration_s": 0.747
+        },
+        {
+          "start": 18.005,
+          "end": 18.725,
+          "hnr": 9.1,
+          "centroid": 865.7,
+          "channel": "engineer",
+          "duration_s": 0.72
+        },
+        {
+          "start": 20.365,
+          "end": 20.939,
+          "hnr": 13.471,
+          "centroid": 812.2,
+          "channel": "engineer",
+          "duration_s": 0.574
+        },
+        {
+          "start": 21.259,
+          "end": 21.645,
+          "hnr": 11.561,
+          "centroid": 795.8,
+          "channel": "engineer",
+          "duration_s": 0.386
+        },
+        {
+          "start": 25.712,
+          "end": 26.272,
+          "hnr": 12.421,
+          "centroid": 733.3,
+          "channel": "engineer",
+          "duration_s": 0.56
+        },
+        {
+          "start": 28.299,
+          "end": 28.739,
+          "hnr": 13.501,
+          "centroid": 843.1,
+          "channel": "engineer",
+          "duration_s": 0.44
+        }
+      ],
+      "driver_speech_s": 0.694,
+      "engineer_speech_s": 5.387,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 5.387,
+        "voiced_s": 5.227,
+        "f0_mean": 211.7702,
+        "f0_std": 64.2217,
+        "f0_range": 212.9448,
+        "voiced_fraction": 0.9344,
+        "rms_mean": 0.1693,
+        "intensity_mean": 74.701,
+        "intensity_std": 6.2643,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.0207,
+        "shimmer": 4.3684,
+        "hnr": 28.8642,
+        "word_count": 44,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7867,
+        "word_count_estimated": true,
+        "segments_spliced": 8
+      }
+    },
+    {
+      "clip_id": "2023_Hungarian_Grand_Prix_LANNOR01_4_20230723_154450",
+      "lap_number": 70,
+      "transcription": "Okay, mate. Another pitch to you. Great job, man. Great job. Vamos.",
+      "segments": [
+        {
+          "start": 1.631,
+          "end": 2.044,
+          "hnr": 3.283,
+          "centroid": 1395.0,
+          "channel": "driver",
+          "duration_s": 0.413
+        },
+        {
+          "start": 2.697,
+          "end": 3.071,
+          "hnr": 8.87,
+          "centroid": 1128.6,
+          "channel": "engineer",
+          "duration_s": 0.374
+        },
+        {
+          "start": 4.857,
+          "end": 5.377,
+          "hnr": 8.151,
+          "centroid": 1954.1,
+          "channel": "driver",
+          "duration_s": 0.52
+        }
+      ],
+      "driver_speech_s": 0.933,
+      "engineer_speech_s": 0.374,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 0.933,
+        "voiced_s": 0.813,
+        "f0_mean": 195.5064,
+        "f0_std": 54.8129,
+        "f0_range": 138.8561,
+        "voiced_fraction": 0.5775,
+        "rms_mean": 0.1123,
+        "intensity_mean": 71.6079,
+        "intensity_std": 6.1318,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4037,
+        "shimmer": 9.953,
+        "hnr": 6.1072,
+        "word_count": 9,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7509,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Hungarian_Grand_Prix_LANNOR01_4_20230723_154507",
+      "lap_number": 70,
+      "transcription": "I think I speak in the name of everybody. Thank you very much. Really well managed. Two podiums in a row. That's fantastic results. Well done.",
+      "segments": [
+        {
+          "start": 1.045,
+          "end": 2.619,
+          "hnr": 6.615,
+          "centroid": 939.7,
+          "channel": "engineer",
+          "duration_s": 1.574
+        },
+        {
+          "start": 3.672,
+          "end": 4.259,
+          "hnr": 6.704,
+          "centroid": 850.7,
+          "channel": "engineer",
+          "duration_s": 0.587
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.161,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.161,
+        "voiced_s": 2.027,
+        "f0_mean": 97.2482,
+        "f0_std": 4.9081,
+        "f0_range": 15.728,
+        "voiced_fraction": 0.7515,
+        "rms_mean": 0.1072,
+        "intensity_mean": 71.8443,
+        "intensity_std": 5.93,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.103,
+        "shimmer": 14.5386,
+        "hnr": 5.9602,
+        "word_count": 26,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3276,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    }
+  ]
+}

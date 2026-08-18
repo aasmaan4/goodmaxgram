@@ -1,0 +1,887 @@
+{
+  "meta": {
+    "race_id": "2023_Belgian_Grand_Prix",
+    "driver_id": "LANSTR01",
+    "driver_number": 18,
+    "session_key": 9141,
+    "meeting_key": 1216,
+    "gmt_offset": "02:00:00",
+    "location": "Spa-Francorchamps",
+    "meeting_name": "Belgian Grand Prix",
+    "driver_full_name": "Lance STROLL",
+    "driver_acronym": "STR",
+    "team_name": "Aston Martin",
+    "headshot_url": "https://www.formula1.com/content/dam/fom-website/drivers/L/LANSTR01_Lance_Stroll/lanstr01.png.transform/1col/image.png",
+    "source": "OpenF1 api.openf1.org/v1 (unofficial, not F1-affiliated)",
+    "track_outline": [
+      [
+        4459,
+        -8727
+      ],
+      [
+        4544,
+        -8791
+      ],
+      [
+        4625,
+        -8864
+      ],
+      [
+        4700,
+        -8946
+      ],
+      [
+        4722,
+        -15360
+      ],
+      [
+        4722,
+        -15264
+      ],
+      [
+        4725,
+        -15376
+      ],
+      [
+        4727,
+        -15226
+      ],
+      [
+        4736,
+        -15431
+      ],
+      [
+        4740,
+        -15443
+      ],
+      [
+        4741,
+        -15166
+      ],
+      [
+        4747,
+        -15465
+      ],
+      [
+        4777,
+        -15530
+      ],
+      [
+        4789,
+        -15050
+      ],
+      [
+        4799,
+        -9083
+      ],
+      [
+        4802,
+        -15567
+      ],
+      [
+        4805,
+        -15021
+      ],
+      [
+        4807,
+        -15575
+      ],
+      [
+        4824,
+        -14993
+      ],
+      [
+        4835,
+        -15609
+      ],
+      [
+        4861,
+        -14943
+      ],
+      [
+        4880,
+        -15653
+      ],
+      [
+        4903,
+        -14895
+      ],
+      [
+        4905,
+        -9294
+      ],
+      [
+        4912,
+        -15680
+      ],
+      [
+        4930,
+        -15693
+      ],
+      [
+        4938,
+        -14860
+      ],
+      [
+        4952,
+        -9425
+      ],
+      [
+        4953,
+        -14847
+      ],
+      [
+        4969,
+        -15717
+      ],
+      [
+        4995,
+        -9577
+      ],
+      [
+        5014,
+        -9655
+      ],
+      [
+        5021,
+        -14789
+      ],
+      [
+        5025,
+        -15742
+      ],
+      [
+        5039,
+        -15747
+      ],
+      [
+        5063,
+        -9873
+      ],
+      [
+        5066,
+        -14754
+      ],
+      [
+        5113,
+        -15763
+      ],
+      [
+        5129,
+        -10174
+      ],
+      [
+        5130,
+        -14709
+      ],
+      [
+        5141,
+        -15767
+      ],
+      [
+        5150,
+        -14695
+      ],
+      [
+        5169,
+        -10358
+      ],
+      [
+        5194,
+        -10472
+      ],
+      [
+        5197,
+        -15770
+      ],
+      [
+        5211,
+        -14656
+      ],
+      [
+        5232,
+        -15768
+      ],
+      [
+        5232,
+        -14644
+      ],
+      [
+        5238,
+        -10685
+      ],
+      [
+        5268,
+        -15764
+      ],
+      [
+        5301,
+        -14603
+      ],
+      [
+        5326,
+        -15749
+      ],
+      [
+        5337,
+        -15746
+      ],
+      [
+        5342,
+        -14581
+      ],
+      [
+        5413,
+        -11485
+      ],
+      [
+        5419,
+        -14540
+      ],
+      [
+        5441,
+        -11600
+      ],
+      [
+        5461,
+        -15691
+      ],
+      [
+        5469,
+        -11714
+      ],
+      [
+        5485,
+        -14507
+      ],
+      [
+        5527,
+        -11937
+      ],
+      [
+        5537,
+        -15651
+      ],
+      [
+        5544,
+        -14475
+      ],
+      [
+        5547,
+        -15646
+      ],
+      [
+        5557,
+        -12046
+      ],
+      [
+        5604,
+        -14442
+      ],
+      [
+        5606,
+        -12205
+      ],
+      [
+        5615,
+        -15607
+      ],
+      [
+        5638,
+        -14423
+      ],
+      [
+        5650,
+        -12334
+      ],
+      [
+        5654,
+        -15585
+      ],
+      [
+        5676,
+        -15572
+      ],
+      [
+        5700,
+        -12468
+      ],
+      [
+        5711,
+        -12496
+      ],
+      [
+        5712,
+        -14379
+      ],
+      [
+        5721,
+        -12521
+      ],
+      [
+        5722,
+        -14372
+      ],
+      [
+        5730,
+        -12544
+      ],
+      [
+        5776,
+        -15509
+      ],
+      [
+        5784,
+        -12679
+      ],
+      [
+        5786,
+        -15503
+      ],
+      [
+        5795,
+        -14323
+      ],
+      [
+        5795,
+        -14322
+      ],
+      [
+        5843,
+        -12823
+      ],
+      [
+        5850,
+        -12840
+      ],
+      [
+        5909,
+        -14226
+      ],
+      [
+        5914,
+        -12991
+      ],
+      [
+        5916,
+        -15411
+      ],
+      [
+        5930,
+        -13029
+      ],
+      [
+        5933,
+        -14203
+      ],
+      [
+        5946,
+        -14189
+      ],
+      [
+        5959,
+        -15378
+      ],
+      [
+        5959,
+        -13096
+      ],
+      [
+        6005,
+        -14117
+      ],
+      [
+        6006,
+        -13210
+      ],
+      [
+        6034,
+        -13282
+      ],
+      [
+        6034,
+        -13280
+      ],
+      [
+        6051,
+        -15306
+      ],
+      [
+        6054,
+        -14040
+      ],
+      [
+        6072,
+        -15290
+      ],
+      [
+        6075,
+        -13998
+      ],
+      [
+        6083,
+        -13432
+      ],
+      [
+        6085,
+        -13439
+      ],
+      [
+        6093,
+        -13951
+      ],
+      [
+        6100,
+        -13927
+      ],
+      [
+        6115,
+        -13580
+      ],
+      [
+        6115,
+        -13575
+      ],
+      [
+        6127,
+        -13741
+      ],
+      [
+        6127,
+        -13735
+      ],
+      [
+        6229,
+        -15166
+      ],
+      [
+        6231,
+        -15165
+      ],
+      [
+        6331,
+        -15087
+      ],
+      [
+        6363,
+        -15062
+      ],
+      [
+        6474,
+        -14977
+      ],
+      [
+        6634,
+        -14855
+      ],
+      [
+        6759,
+        -14761
+      ],
+      [
+        6824,
+        -14713
+      ],
+      [
+        6996,
+        -14587
+      ],
+      [
+        7113,
+        -14505
+      ],
+      [
+        7310,
+        -14370
+      ],
+      [
+        7431,
+        -14289
+      ],
+      [
+        7519,
+        -14229
+      ],
+      [
+        7683,
+        -14111
+      ],
+      [
+        7791,
+        -12422
+      ],
+      [
+        7794,
+        -12488
+      ],
+      [
+        7795,
+        -12332
+      ],
+      [
+        7805,
+        -13998
+      ],
+      [
+        7807,
+        -12571
+      ],
+      [
+        7812,
+        -12236
+      ],
+      [
+        7831,
+        -12176
+      ],
+      [
+        7835,
+        -12685
+      ],
+      [
+        7865,
+        -12775
+      ],
+      [
+        7869,
+        -12100
+      ],
+      [
+        7914,
+        -12906
+      ],
+      [
+        7917,
+        -13848
+      ],
+      [
+        7945,
+        -12988
+      ],
+      [
+        7963,
+        -13762
+      ],
+      [
+        7976,
+        -13072
+      ],
+      [
+        8026,
+        -13247
+      ],
+      [
+        8038,
+        -13532
+      ],
+      [
+        8039,
+        -13321
+      ],
+      [
+        8045,
+        -13459
+      ]
+    ]
+  },
+  "clips": [
+    {
+      "clip_id": "2023_Belgian_Grand_Prix_LANSTR01_18_20230730_144643",
+      "driver_id": "LANSTR01",
+      "driver_number": 18,
+      "message_timestamp_utc": "2023-07-30T13:47:22.741000+00:00",
+      "lap_number": 23,
+      "lap_assignment_confidence": "high",
+      "transcription": "So, O'Rouge is a bit wet from Fernando. Russell just fitted slicks. Russell exiting the pits, new slicks. This is not going to be long lance, it's about surviving.",
+      "transcription_chars": 163,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 5650,
+        "y": -12334
+      },
+      "context": {
+        "lap_number": 23,
+        "date_start": "2023-07-30T13:46:27.007000+00:00",
+        "lap_duration": 111.394,
+        "sector_durations": [
+          32.412,
+          48.968,
+          30.014
+        ],
+        "i1_speed": 305,
+        "i2_speed": 194,
+        "st_speed": 292,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "SOFT",
+        "stint_number": 2,
+        "tyre_age": 2,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 1,
+        "track_temp": 25.3,
+        "air_temp": 17.3,
+        "rainfall": true,
+        "humidity": 65.0,
+        "position": 17,
+        "gap_ahead": 3.94,
+        "gap_to_leader": 63.216,
+        "under_pressure": false,
+        "samples": 409,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 36.7871,
+        "throttle_variance": 39.699,
+        "brake_applications": 9,
+        "throttle_reversals": 27,
+        "throttle_mean": 70.0024,
+        "speed_max": 317,
+        "speed_mean": 225.8875,
+        "lap_delta": -0.2,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Belgian_Grand_Prix_LANSTR01_18_20230730_145951",
+      "driver_id": "LANSTR01",
+      "driver_number": 18,
+      "message_timestamp_utc": "2023-07-30T14:00:11.689824+00:00",
+      "lap_number": 30,
+      "lap_assignment_confidence": "high",
+      "transcription": "Lance, soft or medium? Medium.",
+      "transcription_chars": 30,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 6634,
+        "y": -14855
+      },
+      "context": {
+        "lap_number": 30,
+        "date_start": "2023-07-30T13:59:28.217000+00:00",
+        "lap_duration": 112.035,
+        "sector_durations": [
+          32.693,
+          49.074,
+          30.268
+        ],
+        "i1_speed": 305,
+        "i2_speed": 190,
+        "st_speed": null,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "SOFT",
+        "stint_number": 2,
+        "tyre_age": 9,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 29.5,
+        "air_temp": 17.6,
+        "rainfall": false,
+        "humidity": 66.0,
+        "position": 8,
+        "gap_ahead": 3.878,
+        "gap_to_leader": 63.564,
+        "under_pressure": false,
+        "samples": 410,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 34.5972,
+        "throttle_variance": 40.4947,
+        "brake_applications": 8,
+        "throttle_reversals": 25,
+        "throttle_mean": 68.6171,
+        "speed_max": 316,
+        "speed_mean": 223.378,
+        "lap_delta": 0.0,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Belgian_Grand_Prix_LANSTR01_18_20230730_151452",
+      "driver_id": "LANSTR01",
+      "driver_number": 18,
+      "message_timestamp_utc": "2023-07-30T14:15:17.582000+00:00",
+      "lap_number": 38,
+      "lap_assignment_confidence": "high",
+      "transcription": "That was good. We need this to get these tyres to the end. Norris, same situation as you. We're P8, we're trying to get to the end. Come on.",
+      "transcription_chars": 140,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 5021,
+        "y": -14789
+      },
+      "context": {
+        "lap_number": 38,
+        "date_start": "2023-07-30T14:14:26.910000+00:00",
+        "lap_duration": 112.315,
+        "sector_durations": [
+          32.57,
+          49.262,
+          30.483
+        ],
+        "i1_speed": 306,
+        "i2_speed": 190,
+        "st_speed": 306,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "SOFT",
+        "stint_number": 2,
+        "tyre_age": 17,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 1,
+        "track_temp": 29.1,
+        "air_temp": 18.8,
+        "rainfall": false,
+        "humidity": 60.0,
+        "position": 9,
+        "gap_ahead": 3.891,
+        "gap_to_leader": 61.383,
+        "under_pressure": false,
+        "samples": 436,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 34.4495,
+        "throttle_variance": 41.2067,
+        "brake_applications": 6,
+        "throttle_reversals": 25,
+        "throttle_mean": 65.9312,
+        "speed_max": 317,
+        "speed_mean": 221.0734,
+        "lap_delta": -0.29,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_Belgian_Grand_Prix_LANSTR01_18_20230730_153613",
+      "driver_id": "LANSTR01",
+      "driver_number": 18,
+      "message_timestamp_utc": "2023-07-30T14:32:30.836000+00:00",
+      "lap_number": 44,
+      "lap_assignment_confidence": "high",
+      "transcription": "That's P9. So bad. No balance. There's so much deg. Yeah, copy. It's a horrible, horrible race.",
+      "transcription_chars": 95,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": 0.2,
+        "category": "Other",
+        "flag": null,
+        "scope": null,
+        "sector": null,
+        "message": "DRS ENABLED IN ZONE 2"
+      },
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": {
+        "lap_number": 44,
+        "date_start": "2023-07-30T14:25:43.200000+00:00",
+        "lap_duration": 112.778,
+        "sector_durations": [
+          32.599,
+          49.706,
+          30.473
+        ],
+        "i1_speed": 316,
+        "i2_speed": 188,
+        "st_speed": 308,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "SOFT",
+        "stint_number": 2,
+        "tyre_age": 23,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 8,
+        "track_temp": 28.4,
+        "air_temp": 18.8,
+        "rainfall": false,
+        "humidity": 61.0,
+        "position": 9,
+        "gap_ahead": 3.763,
+        "gap_to_leader": 77.14099999999999,
+        "under_pressure": false,
+        "samples": 694,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 40.2553,
+        "throttle_variance": 46.04,
+        "brake_applications": 15,
+        "throttle_reversals": 45,
+        "throttle_mean": 47.1787,
+        "speed_max": 319,
+        "speed_mean": 151.4092,
+        "lap_delta": null,
+        "excluded_reason": "non_green"
+      }
+    },
+    {
+      "clip_id": "2023_Belgian_Grand_Prix_LANSTR01_18_20230730_153627",
+      "driver_id": "LANSTR01",
+      "driver_number": 18,
+      "message_timestamp_utc": "2023-07-30T14:32:30.836000+00:00",
+      "lap_number": 44,
+      "lap_assignment_confidence": "high",
+      "transcription": "Thank you.",
+      "transcription_chars": 10,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": 0.2,
+        "category": "Other",
+        "flag": null,
+        "scope": null,
+        "sector": null,
+        "message": "DRS ENABLED IN ZONE 2"
+      },
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": {
+        "lap_number": 44,
+        "date_start": "2023-07-30T14:25:43.200000+00:00",
+        "lap_duration": 112.778,
+        "sector_durations": [
+          32.599,
+          49.706,
+          30.473
+        ],
+        "i1_speed": 316,
+        "i2_speed": 188,
+        "st_speed": 308,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "SOFT",
+        "stint_number": 2,
+        "tyre_age": 23,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 8,
+        "track_temp": 28.4,
+        "air_temp": 18.8,
+        "rainfall": false,
+        "humidity": 61.0,
+        "position": 9,
+        "gap_ahead": 3.763,
+        "gap_to_leader": 77.14099999999999,
+        "under_pressure": false,
+        "samples": 694,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 40.2553,
+        "throttle_variance": 46.04,
+        "brake_applications": 15,
+        "throttle_reversals": 45,
+        "throttle_mean": 47.1787,
+        "speed_max": 319,
+        "speed_mean": 151.4092,
+        "lap_delta": null,
+        "excluded_reason": "non_green"
+      }
+    }
+  ]
+}

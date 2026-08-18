@@ -1,0 +1,989 @@
+{
+  "meta": {
+    "race_id": "2024_Miami_Grand_Prix",
+    "driver_id": "NICHUL01",
+    "driver_number": 27,
+    "session_key": 9507,
+    "meeting_key": 1234,
+    "gmt_offset": "-04:00:00",
+    "location": "Miami",
+    "meeting_name": "Miami Grand Prix",
+    "driver_full_name": "Nico HULKENBERG",
+    "driver_acronym": "HUL",
+    "team_name": "Haas F1 Team",
+    "headshot_url": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/N/NICHUL01_Nico_Hulkenberg/nichul01.png.transform/1col/image.png",
+    "source": "OpenF1 api.openf1.org/v1 (unofficial, not F1-affiliated)",
+    "track_outline": [
+      [
+        -4342,
+        -3036
+      ],
+      [
+        -4275,
+        -2923
+      ],
+      [
+        -4136,
+        -2762
+      ],
+      [
+        -4070,
+        -2705
+      ],
+      [
+        -3990,
+        -2647
+      ],
+      [
+        -3837,
+        -2564
+      ],
+      [
+        -3635,
+        -2490
+      ],
+      [
+        -3600,
+        -2481
+      ],
+      [
+        -3401,
+        -2443
+      ],
+      [
+        -3166,
+        -2451
+      ],
+      [
+        -3040,
+        -2480
+      ],
+      [
+        -2927,
+        -2523
+      ],
+      [
+        -2832,
+        -2572
+      ],
+      [
+        -2754,
+        -2625
+      ],
+      [
+        -2635,
+        818
+      ],
+      [
+        -2635,
+        858
+      ],
+      [
+        -2631,
+        886
+      ],
+      [
+        -2616,
+        -2743
+      ],
+      [
+        -2614,
+        935
+      ],
+      [
+        -2600,
+        710
+      ],
+      [
+        -2596,
+        701
+      ],
+      [
+        -2588,
+        971
+      ],
+      [
+        -2571,
+        663
+      ],
+      [
+        -2542,
+        1011
+      ],
+      [
+        -2530,
+        615
+      ],
+      [
+        -2513,
+        -2832
+      ],
+      [
+        -2509,
+        1028
+      ],
+      [
+        -2491,
+        579
+      ],
+      [
+        -2460,
+        1046
+      ],
+      [
+        -2457,
+        552
+      ],
+      [
+        -2402,
+        1060
+      ],
+      [
+        -2400,
+        509
+      ],
+      [
+        -2381,
+        495
+      ],
+      [
+        -2365,
+        -2937
+      ],
+      [
+        -2335,
+        469
+      ],
+      [
+        -2321,
+        1072
+      ],
+      [
+        -2294,
+        447
+      ],
+      [
+        -2253,
+        -3003
+      ],
+      [
+        -2251,
+        425
+      ],
+      [
+        -2190,
+        389
+      ],
+      [
+        -2167,
+        374
+      ],
+      [
+        -2165,
+        -3042
+      ],
+      [
+        -2068,
+        311
+      ],
+      [
+        -2034,
+        -3081
+      ],
+      [
+        -1979,
+        254
+      ],
+      [
+        -1928,
+        -3094
+      ],
+      [
+        -1907,
+        210
+      ],
+      [
+        -1776,
+        -3089
+      ],
+      [
+        -1717,
+        125
+      ],
+      [
+        -1668,
+        -3069
+      ],
+      [
+        -1593,
+        96
+      ],
+      [
+        -1530,
+        -3021
+      ],
+      [
+        -1451,
+        -2984
+      ],
+      [
+        -1418,
+        93
+      ],
+      [
+        -1300,
+        116
+      ],
+      [
+        -1297,
+        -2895
+      ],
+      [
+        -1277,
+        122
+      ],
+      [
+        -1139,
+        -2802
+      ],
+      [
+        -1095,
+        187
+      ],
+      [
+        -1058,
+        -2763
+      ],
+      [
+        -933,
+        262
+      ],
+      [
+        -839,
+        -2697
+      ],
+      [
+        -711,
+        368
+      ],
+      [
+        -627,
+        -2681
+      ],
+      [
+        -541,
+        449
+      ],
+      [
+        -392,
+        515
+      ],
+      [
+        -380,
+        -2705
+      ],
+      [
+        -274,
+        554
+      ],
+      [
+        -150,
+        585
+      ],
+      [
+        -109,
+        -2795
+      ],
+      [
+        48,
+        616
+      ],
+      [
+        164,
+        625
+      ],
+      [
+        240,
+        -2973
+      ],
+      [
+        311,
+        632
+      ],
+      [
+        463,
+        -3100
+      ],
+      [
+        639,
+        -3210
+      ],
+      [
+        696,
+        606
+      ],
+      [
+        886,
+        -3368
+      ],
+      [
+        978,
+        534
+      ],
+      [
+        1018,
+        -3453
+      ],
+      [
+        1096,
+        494
+      ],
+      [
+        1151,
+        -3538
+      ],
+      [
+        1242,
+        443
+      ],
+      [
+        1283,
+        -3622
+      ],
+      [
+        1375,
+        -3681
+      ],
+      [
+        1551,
+        299
+      ],
+      [
+        1597,
+        -3822
+      ],
+      [
+        1714,
+        -3896
+      ],
+      [
+        1812,
+        145
+      ],
+      [
+        1858,
+        -3983
+      ],
+      [
+        1991,
+        -4056
+      ],
+      [
+        2002,
+        24
+      ],
+      [
+        2166,
+        -4139
+      ],
+      [
+        2181,
+        -87
+      ],
+      [
+        2223,
+        -4509
+      ],
+      [
+        2276,
+        -4181
+      ],
+      [
+        2384,
+        -4558
+      ],
+      [
+        2402,
+        -227
+      ],
+      [
+        2457,
+        -4233
+      ],
+      [
+        2563,
+        -4611
+      ],
+      [
+        2626,
+        -368
+      ],
+      [
+        2810,
+        -483
+      ],
+      [
+        2891,
+        -4694
+      ],
+      [
+        3109,
+        -4736
+      ],
+      [
+        3168,
+        -703
+      ],
+      [
+        3380,
+        -4772
+      ],
+      [
+        3459,
+        -878
+      ],
+      [
+        3604,
+        -963
+      ],
+      [
+        3612,
+        -4790
+      ],
+      [
+        3749,
+        -4794
+      ],
+      [
+        3777,
+        -1060
+      ],
+      [
+        3906,
+        -1129
+      ],
+      [
+        4060,
+        -4788
+      ],
+      [
+        4063,
+        -1210
+      ],
+      [
+        4253,
+        -4777
+      ],
+      [
+        4321,
+        -1345
+      ],
+      [
+        4489,
+        -1432
+      ],
+      [
+        4549,
+        -4748
+      ],
+      [
+        4688,
+        -1540
+      ],
+      [
+        4798,
+        -1611
+      ],
+      [
+        4842,
+        -4705
+      ],
+      [
+        4869,
+        -1666
+      ],
+      [
+        4914,
+        -1708
+      ],
+      [
+        5012,
+        -4671
+      ],
+      [
+        5182,
+        -4630
+      ],
+      [
+        5367,
+        -4578
+      ],
+      [
+        5601,
+        -4505
+      ],
+      [
+        5734,
+        -4460
+      ],
+      [
+        6007,
+        -4368
+      ],
+      [
+        6322,
+        -4261
+      ],
+      [
+        6356,
+        -4250
+      ],
+      [
+        6604,
+        -4166
+      ],
+      [
+        6736,
+        -4121
+      ],
+      [
+        6885,
+        -4070
+      ],
+      [
+        7164,
+        -3969
+      ],
+      [
+        7213,
+        -3951
+      ],
+      [
+        7455,
+        -3854
+      ],
+      [
+        7584,
+        -3800
+      ],
+      [
+        7901,
+        -3661
+      ],
+      [
+        8027,
+        -3603
+      ],
+      [
+        8214,
+        -3515
+      ],
+      [
+        8370,
+        -3441
+      ],
+      [
+        8572,
+        -3344
+      ],
+      [
+        8726,
+        -3268
+      ],
+      [
+        8871,
+        -3193
+      ],
+      [
+        8976,
+        -3137
+      ],
+      [
+        9133,
+        -3049
+      ],
+      [
+        9278,
+        -2961
+      ],
+      [
+        9344,
+        -2918
+      ],
+      [
+        9436,
+        -2850
+      ],
+      [
+        9536,
+        -2758
+      ],
+      [
+        9573,
+        -2716
+      ],
+      [
+        9589,
+        -2697
+      ],
+      [
+        9591,
+        -2303
+      ],
+      [
+        9620,
+        -2337
+      ],
+      [
+        9647,
+        -2379
+      ],
+      [
+        9658,
+        -2572
+      ],
+      [
+        9673,
+        -2436
+      ],
+      [
+        9677,
+        -2489
+      ]
+    ]
+  },
+  "clips": [
+    {
+      "clip_id": "2024_Miami_Grand_Prix_NICHUL01_27_20240505_205720",
+      "driver_id": "NICHUL01",
+      "driver_number": 27,
+      "message_timestamp_utc": "2024-05-05T19:57:49.848380+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "There is some of this mirror lens. It's not clean. It's patchy.",
+      "transcription_chars": 63,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2024_Miami_Grand_Prix_NICHUL01_27_20240505_205856",
+      "driver_id": "NICHUL01",
+      "driver_number": 27,
+      "message_timestamp_utc": "2024-05-05T19:59:33.743000+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "Nico, can you go multifunction A grip 10, grip 10 please?",
+      "transcription_chars": 57,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2024_Miami_Grand_Prix_NICHUL01_27_20240505_211924",
+      "driver_id": "NICHUL01",
+      "driver_number": 27,
+      "message_timestamp_utc": "2024-05-05T20:19:57.599000+00:00",
+      "lap_number": 11,
+      "lap_assignment_confidence": "high",
+      "transcription": "Some awareness when we're racing would be good.",
+      "transcription_chars": 47,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 7455,
+        "y": -3854
+      },
+      "context": {
+        "lap_number": 11,
+        "date_start": "2024-05-05T20:19:12.655000+00:00",
+        "lap_duration": 94.756,
+        "sector_durations": [
+          32.566,
+          36.056,
+          26.134
+        ],
+        "i1_speed": 212,
+        "i2_speed": 182,
+        "st_speed": 318,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 1,
+        "tyre_age": 10,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 44.7,
+        "air_temp": 28.8,
+        "rainfall": false,
+        "humidity": 59.0,
+        "position": 8,
+        "gap_ahead": 0.478,
+        "gap_to_leader": 16.184,
+        "under_pressure": true,
+        "samples": 366,
+        "drs_open_fraction": 0.0464,
+        "drs_eligible": true,
+        "brake_variance": 41.3282,
+        "throttle_variance": 43.3036,
+        "brake_applications": 11,
+        "throttle_reversals": 25,
+        "throttle_mean": 61.9508,
+        "speed_max": 321,
+        "speed_mean": 204.3962,
+        "lap_delta": 0.0,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Miami_Grand_Prix_NICHUL01_27_20240505_213949",
+      "driver_id": "NICHUL01",
+      "driver_number": 27,
+      "message_timestamp_utc": "2024-05-05T20:40:26.910000+00:00",
+      "lap_number": 24,
+      "lap_assignment_confidence": "high",
+      "transcription": "Car behind is Ocon on New Hard and then Gasly and then Alonso New Medium.",
+      "transcription_chars": 73,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": {
+        "seconds_after_radio": 23.2,
+        "direction": "lost",
+        "other_driver_number": 31,
+        "position": 12
+      },
+      "track_position": {
+        "x": -1928,
+        "y": -3094
+      },
+      "context": {
+        "lap_number": 24,
+        "date_start": "2024-05-05T20:40:05.942000+00:00",
+        "lap_duration": 94.099,
+        "sector_durations": [
+          31.93,
+          36.272,
+          25.897
+        ],
+        "i1_speed": 213,
+        "i2_speed": 182,
+        "st_speed": 335,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "HARD",
+        "stint_number": 2,
+        "tyre_age": 11,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 45.4,
+        "air_temp": 28.5,
+        "rainfall": false,
+        "humidity": 59.0,
+        "position": 13,
+        "gap_ahead": 2.941,
+        "gap_to_leader": 43.71,
+        "under_pressure": false,
+        "samples": 364,
+        "drs_open_fraction": 0.0879,
+        "drs_eligible": true,
+        "brake_variance": 42.3068,
+        "throttle_variance": 43.4243,
+        "brake_applications": 9,
+        "throttle_reversals": 27,
+        "throttle_mean": 61.4533,
+        "speed_max": 339,
+        "speed_mean": 203.7747,
+        "lap_delta": -0.305,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2024_Miami_Grand_Prix_NICHUL01_27_20240505_215604",
+      "driver_id": "NICHUL01",
+      "driver_number": 27,
+      "message_timestamp_utc": "2024-05-05T20:56:20.979000+00:00",
+      "lap_number": 32,
+      "lap_assignment_confidence": "high",
+      "transcription": "Okay, safety car has left the leader. Remember mode RS for the restart. Mode RS. Norris is going slow into 17.",
+      "transcription_chars": 110,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": -20.0,
+        "category": "Flag",
+        "flag": "CLEAR",
+        "scope": "Track",
+        "sector": null,
+        "message": "TRACK CLEAR"
+      },
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 2002,
+        "y": 24
+      },
+      "context": {
+        "lap_number": 32,
+        "date_start": "2024-05-05T20:54:16.754000+00:00",
+        "lap_duration": 124.299,
+        "sector_durations": [
+          39.841,
+          55.455,
+          29.003
+        ],
+        "i1_speed": 79,
+        "i2_speed": 172,
+        "st_speed": 247,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 3,
+        "tyre_age": 3,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 2,
+        "track_temp": 43.6,
+        "air_temp": 28.3,
+        "rainfall": false,
+        "humidity": 61.0,
+        "position": 16,
+        "gap_ahead": 1.475,
+        "gap_to_leader": 39.28,
+        "under_pressure": false,
+        "samples": 467,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 38.047,
+        "throttle_variance": 40.3359,
+        "brake_applications": 15,
+        "throttle_reversals": 49,
+        "throttle_mean": 37.424,
+        "speed_max": 288,
+        "speed_mean": 157.3876,
+        "lap_delta": null,
+        "excluded_reason": "non_green"
+      }
+    },
+    {
+      "clip_id": "2024_Miami_Grand_Prix_NICHUL01_27_20240505_224230",
+      "driver_id": "NICHUL01",
+      "driver_number": 27,
+      "message_timestamp_utc": "2024-05-05T21:37:22.681000+00:00",
+      "lap_number": 57,
+      "lap_assignment_confidence": "high",
+      "transcription": "Nah, shame boys. But anyway, good effort, fun race, fun overtakes. Thank you. Just need to work on the first half of the race with full tanks. We were not competitive at all.",
+      "transcription_chars": 174,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -2167,
+        "y": 374
+      },
+      "context": {
+        "lap_number": 57,
+        "date_start": "2024-05-05T21:33:22.788000+00:00",
+        "lap_duration": 92.187,
+        "sector_durations": [
+          31.216,
+          35.232,
+          25.739
+        ],
+        "i1_speed": 216,
+        "i2_speed": 186,
+        "st_speed": 329,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 3,
+        "tyre_age": 28,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 3,
+        "track_temp": 40.6,
+        "air_temp": 28.4,
+        "rainfall": false,
+        "humidity": 60.0,
+        "position": 11,
+        "gap_ahead": 1.323,
+        "gap_to_leader": 40.177,
+        "under_pressure": false,
+        "samples": 884,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": true,
+        "brake_variance": 31.9486,
+        "throttle_variance": 36.9015,
+        "brake_applications": 14,
+        "throttle_reversals": 85,
+        "throttle_mean": 33.2681,
+        "speed_max": 330,
+        "speed_mean": 154.086,
+        "lap_delta": null,
+        "excluded_reason": "non_green"
+      }
+    },
+    {
+      "clip_id": "2024_Miami_Grand_Prix_NICHUL01_27_20240505_224246",
+      "driver_id": "NICHUL01",
+      "driver_number": 27,
+      "message_timestamp_utc": "2024-05-05T21:37:22.681000+00:00",
+      "lap_number": 57,
+      "lap_assignment_confidence": "high",
+      "transcription": "He did some nice overtakes. It was fun to watch for us too. Thank you. Thanks, Giza.",
+      "transcription_chars": 84,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -2167,
+        "y": 374
+      },
+      "context": {
+        "lap_number": 57,
+        "date_start": "2024-05-05T21:33:22.788000+00:00",
+        "lap_duration": 92.187,
+        "sector_durations": [
+          31.216,
+          35.232,
+          25.739
+        ],
+        "i1_speed": 216,
+        "i2_speed": 186,
+        "st_speed": 329,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 3,
+        "tyre_age": 28,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 3,
+        "track_temp": 40.6,
+        "air_temp": 28.4,
+        "rainfall": false,
+        "humidity": 60.0,
+        "position": 11,
+        "gap_ahead": 1.323,
+        "gap_to_leader": 40.177,
+        "under_pressure": false,
+        "samples": 884,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": true,
+        "brake_variance": 31.9486,
+        "throttle_variance": 36.9015,
+        "brake_applications": 14,
+        "throttle_reversals": 85,
+        "throttle_mean": 33.2681,
+        "speed_max": 330,
+        "speed_mean": 154.086,
+        "lap_delta": null,
+        "excluded_reason": "non_green"
+      }
+    }
+  ]
+}

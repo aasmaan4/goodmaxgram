@@ -70,15 +70,15 @@
     }
   ],
   "text_sentiment": {
-    "score": null,
-    "model_name": "not-run"
+    "score": 0.3612,
+    "model_name": "vaderSentiment"
   },
   "fusion": {
     "arousal": 0.3724,
-    "valence": 0.2103,
-    "label": "CALM",
-    "confidence": 0.45,
-    "uncertain_reason": null,
+    "valence": 0.4082,
+    "label": "UNCERTAIN",
+    "confidence": 0.336,
+    "uncertain_reason": "low_confidence",
     "contributions": [
       {
         "feature": "ser_arousal",
@@ -128,6 +128,8 @@
     ],
     "channel_mismatch": false,
     "effort_quality": null,
+    "trend_arousal": 0.2064,
+    "trend_valence": 0.2889,
     "arousal_ci": {
       "low": -0.2004,
       "high": 1.0712,
@@ -175,7 +177,8 @@
     "baseline_unstable": true,
     "insufficient_speech": false,
     "confounded": false,
-    "speaker_suspect": false
+    "speaker_probability": 0.787,
+    "voiced_s": 2.16
   },
   "meta": {
     "schema_version": "1.0.0",
@@ -188,7 +191,7 @@
       "audio": "MikCil/f1-team-radio (CC BY 4.0)",
       "context": "OpenF1 (unofficial community API)"
     },
-    "computed_at": "2026-08-14T13:23:15+00:00",
+    "computed_at": "2026-08-18T11:17:05+00:00",
     "speaker_separation": {
       "method": "global 2-means over per-segment spectral centroid",
       "driver_speech_s": 2.266,
@@ -631,7 +634,7 @@
   },
   "advisory": {
     "radio_window": "OPEN",
-    "window_reason": "No restriction from this reading: this driver's baseline is provisional, so the deviation is not reliable. Comms stay open deliberately \u2014 restricting a call on a reading this project has already called weak is the one failure that could do harm.",
+    "window_reason": "No restriction from this reading: the state reading was refused, not produced; confidence 0.336 is below the 0.35 floor; this driver's baseline is provisional, so the deviation is not reliable. Comms stay open deliberately \u2014 restricting a call on a reading this project has already called weak is the one failure that could do harm.",
     "word_budget": 26,
     "intent": "unknown",
     "hazard_terms": [],
@@ -640,8 +643,8 @@
       "degraded"
     ],
     "action": {
-      "headline": "No comms call from this clip \u2014 listen to it yourself.",
-      "rationale": "This is what the tool is for: it has surfaced a moment and declined to draw a conclusion from it. The audio and the transcript are on screen for exactly this case."
+      "headline": "No reading to act on. If you need to know, ask \u2014 one closed question.",
+      "rationale": "The tool surfaced this moment and declined to draw a conclusion from it, which is the honest outcome and not a failure. But \"no reading\" is not the same as \"nothing to do\": the cheapest way to find out is a question the driver can answer in one word while driving \u2014 \"tyres okay?\", \"happy with balance?\" \u2014 and then listen to the answer rather than the words. The audio and the transcript are on screen for that."
     },
     "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }

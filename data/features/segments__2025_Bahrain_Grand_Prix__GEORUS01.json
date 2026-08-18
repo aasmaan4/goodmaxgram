@@ -1,0 +1,418 @@
+{
+  "race_id": "2025_Bahrain_Grand_Prix",
+  "driver_id": "GEORUS01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 1043.0,
+    "driver": 1853.7
+  },
+  "decision_boundary_hz": 1448.3,
+  "separation_ratio": 3.154,
+  "segments_pooled": 33,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2025_Bahrain_Grand_Prix_GEORUS01_63_20250413_171157",
+      "lap_number": null,
+      "transcription": "Thank you.",
+      "segments": [
+        {
+          "start": 1.419,
+          "end": 2.232,
+          "hnr": 79.215,
+          "centroid": 399.8,
+          "channel": "engineer",
+          "duration_s": 0.813
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.813,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 0.813,
+        "voiced_s": 0.707,
+        "f0_mean": 200.0045,
+        "f0_std": 0.0228,
+        "f0_range": 0.0028,
+        "voiced_fraction": 1.0,
+        "rms_mean": 0.6825,
+        "intensity_mean": 90.976,
+        "intensity_std": 0.0037,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 0.0022,
+        "shimmer": 0.0172,
+        "hnr": 79.9941,
+        "word_count": 2,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2025_Bahrain_Grand_Prix_GEORUS01_63_20250413_190030",
+      "lap_number": 34,
+      "transcription": "24 laps on a soft is pretty audacious.",
+      "segments": [
+        {
+          "start": 3.563,
+          "end": 4.509,
+          "hnr": 8.194,
+          "centroid": 1598.3,
+          "channel": "driver",
+          "duration_s": 0.946
+        },
+        {
+          "start": 4.576,
+          "end": 5.363,
+          "hnr": 8.919,
+          "centroid": 1159.0,
+          "channel": "engineer",
+          "duration_s": 0.787
+        },
+        {
+          "start": 6.136,
+          "end": 6.883,
+          "hnr": 4.903,
+          "centroid": 2100.8,
+          "channel": "driver",
+          "duration_s": 0.747
+        }
+      ],
+      "driver_speech_s": 1.693,
+      "engineer_speech_s": 0.787,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.693,
+        "voiced_s": 1.573,
+        "f0_mean": 183.6683,
+        "f0_std": 12.0586,
+        "f0_range": 40.4147,
+        "voiced_fraction": 0.6742,
+        "rms_mean": 0.1723,
+        "intensity_mean": 76.2998,
+        "intensity_std": 6.0495,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6953,
+        "shimmer": 10.2706,
+        "hnr": 6.6558,
+        "word_count": 5,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4901,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2025_Bahrain_Grand_Prix_GEORUS01_63_20250413_191901",
+      "lap_number": 45,
+      "transcription": "Sir George, we have an issue affecting DRS. It's a timing issue only. I can give you a default to override it. Yeah, once we do it, you have to wait until I tell you you can use DRS.",
+      "segments": [
+        {
+          "start": 2.925,
+          "end": 4.752,
+          "hnr": 8.236,
+          "centroid": 1257.05,
+          "channel": "engineer",
+          "duration_s": 1.827
+        },
+        {
+          "start": 5.352,
+          "end": 6.392,
+          "hnr": 5.665,
+          "centroid": 1575.25,
+          "channel": "driver",
+          "duration_s": 1.04
+        },
+        {
+          "start": 6.605,
+          "end": 8.392,
+          "hnr": 5.524,
+          "centroid": 1236.6,
+          "channel": "engineer",
+          "duration_s": 1.787
+        },
+        {
+          "start": 8.472,
+          "end": 8.939,
+          "hnr": 6.741,
+          "centroid": 2168.6,
+          "channel": "driver",
+          "duration_s": 0.467
+        },
+        {
+          "start": 9.165,
+          "end": 10.099,
+          "hnr": 5.342,
+          "centroid": 998.6,
+          "channel": "engineer",
+          "duration_s": 0.934
+        },
+        {
+          "start": 11.019,
+          "end": 12.272,
+          "hnr": 5.555,
+          "centroid": 933.6,
+          "channel": "engineer",
+          "duration_s": 1.253
+        },
+        {
+          "start": 12.845,
+          "end": 13.219,
+          "hnr": 6.614,
+          "centroid": 1027.1,
+          "channel": "engineer",
+          "duration_s": 0.374
+        },
+        {
+          "start": 14.592,
+          "end": 14.965,
+          "hnr": 3.58,
+          "centroid": 1298.9,
+          "channel": "engineer",
+          "duration_s": 0.373
+        },
+        {
+          "start": 14.992,
+          "end": 16.525,
+          "hnr": 5.28,
+          "centroid": 2040.55,
+          "channel": "driver",
+          "duration_s": 1.533
+        }
+      ],
+      "driver_speech_s": 3.04,
+      "engineer_speech_s": 6.548,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 3.04,
+        "voiced_s": 2.893,
+        "f0_mean": 107.9496,
+        "f0_std": 11.178,
+        "f0_range": 41.5201,
+        "voiced_fraction": 0.6,
+        "rms_mean": 0.0826,
+        "intensity_mean": 69.652,
+        "intensity_std": 5.9678,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6208,
+        "shimmer": 10.455,
+        "hnr": 5.215,
+        "word_count": 12,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7279,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": {
+        "duration_s": 6.548,
+        "voiced_s": 6.333,
+        "f0_mean": 127.223,
+        "f0_std": 24.9819,
+        "f0_range": 76.2532,
+        "voiced_fraction": 0.6365,
+        "rms_mean": 0.1003,
+        "intensity_mean": 70.7667,
+        "intensity_std": 6.731,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8996,
+        "shimmer": 12.737,
+        "hnr": 6.0513,
+        "word_count": 27,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4561,
+        "word_count_estimated": true,
+        "segments_spliced": 6
+      }
+    },
+    {
+      "clip_id": "2025_Bahrain_Grand_Prix_GEORUS01_63_20250413_192725",
+      "lap_number": 50,
+      "transcription": "And, George, there is a chance we lose the dash. Just keep driving as normal if that happens. As long as the steering wheel doesn't fall off. I think you'll be alright.",
+      "segments": [
+        {
+          "start": 4.099,
+          "end": 4.472,
+          "hnr": 8.107,
+          "centroid": 1692.9,
+          "channel": "driver",
+          "duration_s": 0.373
+        },
+        {
+          "start": 4.485,
+          "end": 5.045,
+          "hnr": 9.476,
+          "centroid": 1108.4,
+          "channel": "engineer",
+          "duration_s": 0.56
+        },
+        {
+          "start": 5.165,
+          "end": 5.619,
+          "hnr": 6.039,
+          "centroid": 1899.5,
+          "channel": "driver",
+          "duration_s": 0.454
+        },
+        {
+          "start": 5.699,
+          "end": 6.739,
+          "hnr": 8.525,
+          "centroid": 1390.4,
+          "channel": "engineer",
+          "duration_s": 1.04
+        },
+        {
+          "start": 7.045,
+          "end": 8.032,
+          "hnr": 2.043,
+          "centroid": 1969.7,
+          "channel": "driver",
+          "duration_s": 0.987
+        },
+        {
+          "start": 8.059,
+          "end": 9.699,
+          "hnr": 4.405,
+          "centroid": 1186.15,
+          "channel": "engineer",
+          "duration_s": 1.64
+        },
+        {
+          "start": 10.805,
+          "end": 12.379,
+          "hnr": 7.247,
+          "centroid": 807.767,
+          "channel": "engineer",
+          "duration_s": 1.574
+        },
+        {
+          "start": 13.192,
+          "end": 14.112,
+          "hnr": 6.75,
+          "centroid": 866.3,
+          "channel": "engineer",
+          "duration_s": 0.92
+        }
+      ],
+      "driver_speech_s": 1.814,
+      "engineer_speech_s": 5.734,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.814,
+        "voiced_s": 1.587,
+        "f0_mean": 128.4559,
+        "f0_std": 10.717,
+        "f0_range": 33.873,
+        "voiced_fraction": 0.4014,
+        "rms_mean": 0.129,
+        "intensity_mean": 71.8951,
+        "intensity_std": 9.621,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5038,
+        "shimmer": 6.8016,
+        "hnr": 4.2823,
+        "word_count": 8,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5388,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": {
+        "duration_s": 5.734,
+        "voiced_s": 5.56,
+        "f0_mean": 133.3738,
+        "f0_std": 31.3243,
+        "f0_range": 86.636,
+        "voiced_fraction": 0.6571,
+        "rms_mean": 0.1372,
+        "intensity_mean": 73.7527,
+        "intensity_std": 6.2093,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.975,
+        "shimmer": 11.4324,
+        "hnr": 7.0318,
+        "word_count": 24,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4044,
+        "word_count_estimated": true,
+        "segments_spliced": 5
+      }
+    },
+    {
+      "clip_id": "2025_Bahrain_Grand_Prix_GEORUS01_63_20250413_193002",
+      "lap_number": 52,
+      "transcription": "What's going on? Blue default ten.",
+      "segments": [
+        {
+          "start": 2.669,
+          "end": 3.709,
+          "hnr": 53.437,
+          "centroid": 798.0,
+          "channel": "engineer",
+          "duration_s": 1.04
+        },
+        {
+          "start": 4.456,
+          "end": 5.016,
+          "hnr": 8.509,
+          "centroid": 1613.5,
+          "channel": "driver",
+          "duration_s": 0.56
+        },
+        {
+          "start": 6.016,
+          "end": 6.416,
+          "hnr": 3.686,
+          "centroid": 1205.6,
+          "channel": "engineer",
+          "duration_s": 0.4
+        }
+      ],
+      "driver_speech_s": 0.56,
+      "engineer_speech_s": 1.44,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.44,
+        "voiced_s": 1.333,
+        "f0_mean": 183.0724,
+        "f0_std": 28.8224,
+        "f0_range": 85.004,
+        "voiced_fraction": 0.8482,
+        "rms_mean": 0.2398,
+        "intensity_mean": 80.2112,
+        "intensity_std": 5.1115,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 0.8878,
+        "shimmer": 2.9655,
+        "hnr": 42.0887,
+        "word_count": 4,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6157,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    }
+  ]
+}

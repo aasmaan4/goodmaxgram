@@ -1,0 +1,312 @@
+{
+  "race_id": "2024_Spanish_Grand_Prix",
+  "driver_id": "FERALO01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 941.3,
+    "driver": 1879.2
+  },
+  "decision_boundary_hz": 1410.2,
+  "separation_ratio": 4.429,
+  "segments_pooled": 19,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2024_Spanish_Grand_Prix_FERALO01_14_20240623_145801",
+      "lap_number": null,
+      "transcription": "Okay, so everybody is on soft tires except for Hamilton P3 on a medium and Albon P Pit Lane on a medium. Two people medium, Hamilton P3, Albon Pit Lane.",
+      "segments": [
+        {
+          "start": 2.028,
+          "end": 2.721,
+          "hnr": 8.708,
+          "centroid": 767.1,
+          "channel": "engineer",
+          "duration_s": 0.693
+        },
+        {
+          "start": 3.228,
+          "end": 3.748,
+          "hnr": 8.377,
+          "centroid": 2318.5,
+          "channel": "driver",
+          "duration_s": 0.52
+        },
+        {
+          "start": 5.201,
+          "end": 6.241,
+          "hnr": 6.951,
+          "centroid": 784.0,
+          "channel": "engineer",
+          "duration_s": 1.04
+        },
+        {
+          "start": 7.388,
+          "end": 8.335,
+          "hnr": 7.392,
+          "centroid": 1101.75,
+          "channel": "engineer",
+          "duration_s": 0.947
+        },
+        {
+          "start": 12.121,
+          "end": 12.481,
+          "hnr": 8.413,
+          "centroid": 676.6,
+          "channel": "engineer",
+          "duration_s": 0.36
+        }
+      ],
+      "driver_speech_s": 0.52,
+      "engineer_speech_s": 3.04,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.04,
+        "voiced_s": 2.8,
+        "f0_mean": 109.3888,
+        "f0_std": 8.7584,
+        "f0_range": 23.6933,
+        "voiced_fraction": 0.7542,
+        "rms_mean": 0.0719,
+        "intensity_mean": 68.281,
+        "intensity_std": 6.1059,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6939,
+        "shimmer": 10.7137,
+        "hnr": 7.1743,
+        "word_count": 26,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7092,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2024_Spanish_Grand_Prix_FERALO01_14_20240623_152742",
+      "lap_number": 18,
+      "transcription": "Maybe we need more aerobance. A bit more aerobance, copy, a bit more aerobance.",
+      "segments": [
+        {
+          "start": 0.429,
+          "end": 2.483,
+          "hnr": 7.63,
+          "centroid": 889.1,
+          "channel": "engineer",
+          "duration_s": 2.054
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.054,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.054,
+        "voiced_s": 1.96,
+        "f0_mean": 147.0609,
+        "f0_std": 40.2563,
+        "f0_range": 112.6508,
+        "voiced_fraction": 0.7329,
+        "rms_mean": 0.1443,
+        "intensity_mean": 73.928,
+        "intensity_std": 6.5438,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6974,
+        "shimmer": 11.758,
+        "hnr": 7.5611,
+        "word_count": 14,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Spanish_Grand_Prix_FERALO01_14_20240623_152920",
+      "lap_number": 20,
+      "transcription": "Maybe we need more aerobalance. A bit more aerobalance, copy, a bit more aerobalance. Fernando, just repeat on plan A or B, did you say? No, only more aerobalance. Copy, copy. Okay, Fernando, use everything from the tires now, you can use everything.",
+      "segments": [
+        {
+          "start": 1.733,
+          "end": 3.773,
+          "hnr": 7.508,
+          "centroid": 891.3,
+          "channel": "engineer",
+          "duration_s": 2.04
+        },
+        {
+          "start": 8.507,
+          "end": 10.2,
+          "hnr": 7.224,
+          "centroid": 1024.3,
+          "channel": "engineer",
+          "duration_s": 1.693
+        },
+        {
+          "start": 12.68,
+          "end": 13.16,
+          "hnr": 7.5,
+          "centroid": 1654.0,
+          "channel": "driver",
+          "duration_s": 0.48
+        },
+        {
+          "start": 13.307,
+          "end": 14.267,
+          "hnr": 10.368,
+          "centroid": 963.9,
+          "channel": "engineer",
+          "duration_s": 0.96
+        },
+        {
+          "start": 16.867,
+          "end": 17.52,
+          "hnr": 7.648,
+          "centroid": 933.3,
+          "channel": "engineer",
+          "duration_s": 0.653
+        },
+        {
+          "start": 18.227,
+          "end": 18.693,
+          "hnr": 8.183,
+          "centroid": 736.8,
+          "channel": "engineer",
+          "duration_s": 0.466
+        }
+      ],
+      "driver_speech_s": 0.48,
+      "engineer_speech_s": 5.812,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 5.812,
+        "voiced_s": 5.56,
+        "f0_mean": 154.876,
+        "f0_std": 37.8647,
+        "f0_range": 136.2672,
+        "voiced_fraction": 0.7657,
+        "rms_mean": 0.1212,
+        "intensity_mean": 72.1465,
+        "intensity_std": 6.5391,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6758,
+        "shimmer": 11.0508,
+        "hnr": 8.0007,
+        "word_count": 40,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6573,
+        "word_count_estimated": true,
+        "segments_spliced": 5
+      }
+    },
+    {
+      "clip_id": "2024_Spanish_Grand_Prix_FERALO01_14_20240623_153546",
+      "lap_number": 24,
+      "transcription": "Joe ahead of Lance is on 10 lap Boulder mediums and he did push very hard at the start of his stint.",
+      "segments": [
+        {
+          "start": 0.659,
+          "end": 1.445,
+          "hnr": 7.519,
+          "centroid": 981.1,
+          "channel": "engineer",
+          "duration_s": 0.786
+        },
+        {
+          "start": 1.459,
+          "end": 6.912,
+          "hnr": 2.955,
+          "centroid": 1683.5,
+          "channel": "driver",
+          "duration_s": 5.453
+        }
+      ],
+      "driver_speech_s": 5.453,
+      "engineer_speech_s": 0.786,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 5.453,
+        "voiced_s": 5.347,
+        "f0_mean": 119.6015,
+        "f0_std": 3.9326,
+        "f0_range": 13.3571,
+        "voiced_fraction": 0.3187,
+        "rms_mean": 0.0914,
+        "intensity_mean": 69.2705,
+        "intensity_std": 6.0504,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.582,
+        "shimmer": 11.196,
+        "hnr": 2.8459,
+        "word_count": 19,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Spanish_Grand_Prix_FERALO01_14_20240623_161936",
+      "lap_number": 57,
+      "transcription": "So, Fernando, Holkeberg is 15 seconds ahead and he has a five second penalty. It's probably a bit too much, but just so you know.",
+      "segments": [
+        {
+          "start": 1.887,
+          "end": 6.433,
+          "hnr": 4.35,
+          "centroid": 1122.05,
+          "channel": "engineer",
+          "duration_s": 4.546
+        },
+        {
+          "start": 6.993,
+          "end": 7.527,
+          "hnr": 5.475,
+          "centroid": 1860.6,
+          "channel": "driver",
+          "duration_s": 0.534
+        }
+      ],
+      "driver_speech_s": 0.534,
+      "engineer_speech_s": 4.546,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 4.546,
+        "voiced_s": 4.427,
+        "f0_mean": 132.2211,
+        "f0_std": 19.7325,
+        "f0_range": 66.5539,
+        "voiced_fraction": 0.4417,
+        "rms_mean": 0.1051,
+        "intensity_mean": 71.0482,
+        "intensity_std": 5.7526,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0207,
+        "shimmer": 12.0324,
+        "hnr": 3.1845,
+        "word_count": 22,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    }
+  ]
+}

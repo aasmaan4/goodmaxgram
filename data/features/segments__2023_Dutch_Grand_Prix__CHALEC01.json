@@ -1,0 +1,327 @@
+{
+  "race_id": "2023_Dutch_Grand_Prix",
+  "driver_id": "CHALEC01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 1226.0,
+    "driver": 2040.3
+  },
+  "decision_boundary_hz": 1633.1,
+  "separation_ratio": 2.587,
+  "segments_pooled": 15,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_CHALEC01_16_20230827_131501",
+      "lap_number": null,
+      "transcription": "So slightly better than previous lap, slower everywhere, just turn 10, you are faster than him. But we are talking small, something small. And we have win phase 7 to 8, similar to FP2.",
+      "segments": [
+        {
+          "start": 1.339,
+          "end": 8.459,
+          "hnr": 5.612,
+          "centroid": 1542.8,
+          "channel": "engineer",
+          "duration_s": 7.12
+        },
+        {
+          "start": 8.832,
+          "end": 12.405,
+          "hnr": 0.379,
+          "centroid": 2176.5,
+          "channel": "driver",
+          "duration_s": 3.573
+        },
+        {
+          "start": 13.072,
+          "end": 19.139,
+          "hnr": -0.361,
+          "centroid": 2100.35,
+          "channel": "driver",
+          "duration_s": 6.067
+        }
+      ],
+      "driver_speech_s": 9.64,
+      "engineer_speech_s": 7.12,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 9.64,
+        "voiced_s": 9.547,
+        "f0_mean": 144.663,
+        "f0_std": 29.2871,
+        "f0_range": 95.9827,
+        "voiced_fraction": 0.2878,
+        "rms_mean": 0.1096,
+        "intensity_mean": 72.8327,
+        "intensity_std": 4.6849,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.47,
+        "shimmer": 9.0465,
+        "hnr": 0.6486,
+        "word_count": 20,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": 0.0647,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 7.12,
+        "voiced_s": 7.027,
+        "f0_mean": 158.9005,
+        "f0_std": 18.3367,
+        "f0_range": 52.1512,
+        "voiced_fraction": 0.553,
+        "rms_mean": 0.1194,
+        "intensity_mean": 73.3547,
+        "intensity_std": 4.997,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.2177,
+        "shimmer": 7.2218,
+        "hnr": 5.5023,
+        "word_count": 14,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_CHALEC01_16_20230827_141101",
+      "lap_number": 6,
+      "transcription": "And more rain expected in six laps, light intensity.",
+      "segments": [
+        {
+          "start": 1.587,
+          "end": 7.88,
+          "hnr": 0.468,
+          "centroid": 2275.7,
+          "channel": "driver",
+          "duration_s": 6.293
+        }
+      ],
+      "driver_speech_s": 6.293,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 6.293,
+        "voiced_s": 6.187,
+        "f0_mean": 187.8062,
+        "f0_std": 20.2644,
+        "f0_range": 71.4777,
+        "voiced_fraction": 0.34,
+        "rms_mean": 0.1079,
+        "intensity_mean": 73.453,
+        "intensity_std": 3.8323,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4759,
+        "shimmer": 10.3404,
+        "hnr": 0.4375,
+        "word_count": 9,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_CHALEC01_16_20230827_144750",
+      "lap_number": 30,
+      "transcription": "Yeah, the exit of turn one is not an image. Whatever, I'm cycling so with the rear.",
+      "segments": [
+        {
+          "start": 1.644,
+          "end": 2.684,
+          "hnr": 1.219,
+          "centroid": 1747.5,
+          "channel": "driver",
+          "duration_s": 1.04
+        },
+        {
+          "start": 2.697,
+          "end": 8.671,
+          "hnr": 4.458,
+          "centroid": 1411.55,
+          "channel": "engineer",
+          "duration_s": 5.974
+        }
+      ],
+      "driver_speech_s": 1.04,
+      "engineer_speech_s": 5.974,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.04,
+        "voiced_s": 0.947,
+        "f0_mean": 143.0231,
+        "f0_std": 30.9952,
+        "f0_range": 77.7602,
+        "voiced_fraction": 0.475,
+        "rms_mean": 0.1259,
+        "intensity_mean": 74.3338,
+        "intensity_std": 5.3029,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3542,
+        "shimmer": 13.2351,
+        "hnr": 1.4561,
+        "word_count": 3,
+        "insufficient_speech": true,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 5.974,
+        "voiced_s": 5.88,
+        "f0_mean": 145.1578,
+        "f0_std": 33.6841,
+        "f0_range": 103.3873,
+        "voiced_fraction": 0.3565,
+        "rms_mean": 0.0941,
+        "intensity_mean": 70.6808,
+        "intensity_std": 6.243,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2765,
+        "shimmer": 11.9092,
+        "hnr": 1.2607,
+        "word_count": 14,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_CHALEC01_16_20230827_144953",
+      "lap_number": 32,
+      "transcription": "And we are expecting drops to a light shower in around 10 minutes.",
+      "segments": [
+        {
+          "start": 2.003,
+          "end": 6.349,
+          "hnr": 6.461,
+          "centroid": 1267.3,
+          "channel": "engineer",
+          "duration_s": 4.346
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 4.346,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 4.346,
+        "voiced_s": 4.16,
+        "f0_mean": 170.3518,
+        "f0_std": 16.5225,
+        "f0_range": 44.828,
+        "voiced_fraction": 0.5669,
+        "rms_mean": 0.1269,
+        "intensity_mean": 73.1748,
+        "intensity_std": 6.2145,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6931,
+        "shimmer": 8.4003,
+        "hnr": 5.7428,
+        "word_count": 13,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Dutch_Grand_Prix_CHALEC01_16_20230827_160325",
+      "lap_number": 42,
+      "transcription": "So the situation is getting worse, so we retire the car. We retire.",
+      "segments": [
+        {
+          "start": 3.017,
+          "end": 6.057,
+          "hnr": 4.685,
+          "centroid": 1627.9,
+          "channel": "engineer",
+          "duration_s": 3.04
+        },
+        {
+          "start": 6.484,
+          "end": 7.604,
+          "hnr": 12.188,
+          "centroid": 619.0,
+          "channel": "engineer",
+          "duration_s": 1.12
+        },
+        {
+          "start": 7.671,
+          "end": 9.044,
+          "hnr": 2.786,
+          "centroid": 1841.3,
+          "channel": "driver",
+          "duration_s": 1.373
+        }
+      ],
+      "driver_speech_s": 1.373,
+      "engineer_speech_s": 4.16,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.373,
+        "voiced_s": 1.267,
+        "f0_mean": 141.8006,
+        "f0_std": 20.5682,
+        "f0_range": 57.5314,
+        "voiced_fraction": 0.3868,
+        "rms_mean": 0.1231,
+        "intensity_mean": 73.712,
+        "intensity_std": 5.6223,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.3789,
+        "shimmer": 6.2896,
+        "hnr": 2.781,
+        "word_count": 3,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 4.16,
+        "voiced_s": 4.04,
+        "f0_mean": 157.3962,
+        "f0_std": 27.029,
+        "f0_range": 76.964,
+        "voiced_fraction": 0.535,
+        "rms_mean": 0.1597,
+        "intensity_mean": 75.5992,
+        "intensity_std": 5.8252,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.826,
+        "shimmer": 7.9037,
+        "hnr": 6.4782,
+        "word_count": 10,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.0931,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    }
+  ]
+}

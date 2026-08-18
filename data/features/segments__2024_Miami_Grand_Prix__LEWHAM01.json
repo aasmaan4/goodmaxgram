@@ -1,0 +1,696 @@
+{
+  "race_id": "2024_Miami_Grand_Prix",
+  "driver_id": "LEWHAM01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 887.7,
+    "driver": 1766.4
+  },
+  "decision_boundary_hz": 1327.0,
+  "separation_ratio": 2.808,
+  "segments_pooled": 29,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2024_Miami_Grand_Prix_LEWHAM01_44_20240505_205838",
+      "lap_number": null,
+      "transcription": "Just clean my mirrors please. Mirrors are dirty.",
+      "segments": [
+        {
+          "start": 1.631,
+          "end": 2.191,
+          "hnr": 7.756,
+          "centroid": 1079.7,
+          "channel": "engineer",
+          "duration_s": 0.56
+        },
+        {
+          "start": 3.831,
+          "end": 4.391,
+          "hnr": 7.045,
+          "centroid": 1379.4,
+          "channel": "driver",
+          "duration_s": 0.56
+        }
+      ],
+      "driver_speech_s": 0.56,
+      "engineer_speech_s": 0.56,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Miami_Grand_Prix_LEWHAM01_44_20240505_211420",
+      "lap_number": 8,
+      "transcription": "Winnie just had a big crash there. Yeah, copy, we saw that.",
+      "segments": [
+        {
+          "start": 2.457,
+          "end": 3.924,
+          "hnr": 2.013,
+          "centroid": 1044.4,
+          "channel": "engineer",
+          "duration_s": 1.467
+        },
+        {
+          "start": 4.631,
+          "end": 5.204,
+          "hnr": 5.581,
+          "centroid": 1165.5,
+          "channel": "engineer",
+          "duration_s": 0.573
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.04,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.04,
+        "voiced_s": 1.947,
+        "f0_mean": 132.8398,
+        "f0_std": 26.796,
+        "f0_range": 76.613,
+        "voiced_fraction": 0.5625,
+        "rms_mean": 0.1946,
+        "intensity_mean": 78.1721,
+        "intensity_std": 4.4375,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6158,
+        "shimmer": 12.4688,
+        "hnr": 2.8891,
+        "word_count": 12,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2574,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Miami_Grand_Prix_LEWHAM01_44_20240505_213506",
+      "lap_number": 21,
+      "transcription": "She can't re-lock it into time at 17.",
+      "segments": [],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Miami_Grand_Prix_LEWHAM01_44_20240505_213711",
+      "lap_number": 22,
+      "transcription": "The gap is 2.8 to him. Verstappen knocked the ball out off at turn 15.",
+      "segments": [
+        {
+          "start": 2.629,
+          "end": 3.043,
+          "hnr": 2.105,
+          "centroid": 1531.7,
+          "channel": "driver",
+          "duration_s": 0.414
+        },
+        {
+          "start": 3.456,
+          "end": 3.949,
+          "hnr": 8.024,
+          "centroid": 528.8,
+          "channel": "engineer",
+          "duration_s": 0.493
+        }
+      ],
+      "driver_speech_s": 0.414,
+      "engineer_speech_s": 0.493,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Miami_Grand_Prix_LEWHAM01_44_20240505_213907",
+      "lap_number": 23,
+      "transcription": "People stopping? Yeah, I think we might have got screwed by this.",
+      "segments": [
+        {
+          "start": 1.379,
+          "end": 1.805,
+          "hnr": 5.612,
+          "centroid": 1533.7,
+          "channel": "driver",
+          "duration_s": 0.426
+        },
+        {
+          "start": 4.059,
+          "end": 4.419,
+          "hnr": 4.815,
+          "centroid": 2131.4,
+          "channel": "driver",
+          "duration_s": 0.36
+        }
+      ],
+      "driver_speech_s": 0.786,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Miami_Grand_Prix_LEWHAM01_44_20240505_214027",
+      "lap_number": 24,
+      "transcription": "So, Lewis' race picture actually doesn't look like it's changed too much, just Alonso is now coming to the picture.",
+      "segments": [
+        {
+          "start": 1.229,
+          "end": 2.083,
+          "hnr": 5.629,
+          "centroid": 1698.6,
+          "channel": "driver",
+          "duration_s": 0.854
+        },
+        {
+          "start": 2.709,
+          "end": 3.189,
+          "hnr": 3.739,
+          "centroid": 1962.7,
+          "channel": "driver",
+          "duration_s": 0.48
+        },
+        {
+          "start": 3.883,
+          "end": 5.736,
+          "hnr": 5.058,
+          "centroid": 1773.35,
+          "channel": "driver",
+          "duration_s": 1.853
+        },
+        {
+          "start": 6.256,
+          "end": 6.669,
+          "hnr": 3.495,
+          "centroid": 1632.7,
+          "channel": "driver",
+          "duration_s": 0.413
+        }
+      ],
+      "driver_speech_s": 3.6,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 3.6,
+        "voiced_s": 3.453,
+        "f0_mean": 117.3437,
+        "f0_std": 17.9708,
+        "f0_range": 46.6441,
+        "voiced_fraction": 0.3825,
+        "rms_mean": 0.0932,
+        "intensity_mean": 70.6372,
+        "intensity_std": 6.0218,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.315,
+        "shimmer": 14.2221,
+        "hnr": 4.6785,
+        "word_count": 20,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3382,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Miami_Grand_Prix_LEWHAM01_44_20240505_214146",
+      "lap_number": 25,
+      "transcription": "That's so feel good.",
+      "segments": [
+        {
+          "start": 1.96,
+          "end": 2.373,
+          "hnr": 9.44,
+          "centroid": 500.3,
+          "channel": "engineer",
+          "duration_s": 0.413
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.413,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Miami_Grand_Prix_LEWHAM01_44_20240505_214333",
+      "lap_number": 26,
+      "transcription": "Impossible to see the curve now to chicane.",
+      "segments": [
+        {
+          "start": 1.911,
+          "end": 3.964,
+          "hnr": 3.347,
+          "centroid": 1128.8,
+          "channel": "engineer",
+          "duration_s": 2.053
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.053,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.053,
+        "voiced_s": 1.947,
+        "f0_mean": 131.189,
+        "f0_std": 29.6188,
+        "f0_range": 75.5723,
+        "voiced_fraction": 0.559,
+        "rms_mean": 0.2283,
+        "intensity_mean": 77.6043,
+        "intensity_std": 6.4149,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3141,
+        "shimmer": 9.5522,
+        "hnr": 3.3013,
+        "word_count": 8,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Miami_Grand_Prix_LEWHAM01_44_20240505_214836",
+      "lap_number": 29,
+      "transcription": "What position are we in? We lost money.",
+      "segments": [
+        {
+          "start": 1.779,
+          "end": 2.405,
+          "hnr": 6.902,
+          "centroid": 1262.0,
+          "channel": "engineer",
+          "duration_s": 0.626
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.626,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Miami_Grand_Prix_LEWHAM01_44_20240505_214840",
+      "lap_number": 29,
+      "transcription": "It's only one position, so P8.",
+      "segments": [
+        {
+          "start": 2.029,
+          "end": 2.389,
+          "hnr": 5.936,
+          "centroid": 463.7,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 2.403,
+          "end": 2.936,
+          "hnr": 1.927,
+          "centroid": 2502.5,
+          "channel": "driver",
+          "duration_s": 0.533
+        }
+      ],
+      "driver_speech_s": 0.533,
+      "engineer_speech_s": 0.36,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Miami_Grand_Prix_LEWHAM01_44_20240505_215935",
+      "lap_number": 35,
+      "transcription": "So there's Perez ahead, 1.5. Rest ahead of him on the hard tire.",
+      "segments": [
+        {
+          "start": 1.563,
+          "end": 2.296,
+          "hnr": 7.097,
+          "centroid": 994.6,
+          "channel": "engineer",
+          "duration_s": 0.733
+        },
+        {
+          "start": 3.069,
+          "end": 3.589,
+          "hnr": 4.699,
+          "centroid": 1458.1,
+          "channel": "driver",
+          "duration_s": 0.52
+        },
+        {
+          "start": 3.616,
+          "end": 4.176,
+          "hnr": 9.463,
+          "centroid": 605.3,
+          "channel": "engineer",
+          "duration_s": 0.56
+        },
+        {
+          "start": 4.203,
+          "end": 4.603,
+          "hnr": 2.833,
+          "centroid": 2290.4,
+          "channel": "driver",
+          "duration_s": 0.4
+        }
+      ],
+      "driver_speech_s": 0.92,
+      "engineer_speech_s": 1.293,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 0.92,
+        "voiced_s": 0.827,
+        "f0_mean": 122.5055,
+        "f0_std": 11.8222,
+        "f0_range": 40.5815,
+        "voiced_fraction": 0.4714,
+        "rms_mean": 0.1143,
+        "intensity_mean": 72.6924,
+        "intensity_std": 5.6027,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.8761,
+        "shimmer": 16.3722,
+        "hnr": 4.0106,
+        "word_count": 5,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4003,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 1.293,
+        "voiced_s": 1.187,
+        "f0_mean": 122.5983,
+        "f0_std": 13.8029,
+        "f0_range": 46.4293,
+        "voiced_fraction": 0.66,
+        "rms_mean": 0.1286,
+        "intensity_mean": 72.7593,
+        "intensity_std": 6.8315,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0811,
+        "shimmer": 12.1646,
+        "hnr": 7.7726,
+        "word_count": 8,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5052,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Miami_Grand_Prix_LEWHAM01_44_20240505_220105",
+      "lap_number": 36,
+      "transcription": "They gap soon over 1.7 behind to think about strategy 7.",
+      "segments": [
+        {
+          "start": 1.472,
+          "end": 2.059,
+          "hnr": 6.736,
+          "centroid": 1465.6,
+          "channel": "driver",
+          "duration_s": 0.587
+        }
+      ],
+      "driver_speech_s": 0.587,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Miami_Grand_Prix_LEWHAM01_44_20240505_221032",
+      "lap_number": 42,
+      "transcription": "Go ahead, Palmer, give it to me.",
+      "segments": [
+        {
+          "start": 2.765,
+          "end": 4.179,
+          "hnr": 4.562,
+          "centroid": 918.1,
+          "channel": "engineer",
+          "duration_s": 1.414
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.414,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.414,
+        "voiced_s": 1.32,
+        "f0_mean": 184.1948,
+        "f0_std": 33.4759,
+        "f0_range": 132.8205,
+        "voiced_fraction": 0.6455,
+        "rms_mean": 0.2292,
+        "intensity_mean": 78.2332,
+        "intensity_std": 6.0427,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.9657,
+        "shimmer": 8.2211,
+        "hnr": 4.643,
+        "word_count": 7,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Miami_Grand_Prix_LEWHAM01_44_20240505_221051",
+      "lap_number": 42,
+      "transcription": "If you've got capacity loose then stratate and use overtake.",
+      "segments": [
+        {
+          "start": 1.617,
+          "end": 2.817,
+          "hnr": 3.249,
+          "centroid": 2098.5,
+          "channel": "driver",
+          "duration_s": 1.2
+        },
+        {
+          "start": 3.351,
+          "end": 3.871,
+          "hnr": 6.478,
+          "centroid": 1389.2,
+          "channel": "driver",
+          "duration_s": 0.52
+        }
+      ],
+      "driver_speech_s": 1.72,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.72,
+        "voiced_s": 1.613,
+        "f0_mean": 113.8995,
+        "f0_std": 17.6721,
+        "f0_range": 63.6692,
+        "voiced_fraction": 0.4552,
+        "rms_mean": 0.0884,
+        "intensity_mean": 70.2005,
+        "intensity_std": 5.2524,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1938,
+        "shimmer": 19.9109,
+        "hnr": 4.3694,
+        "word_count": 10,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2369,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Miami_Grand_Prix_LEWHAM01_44_20240505_221456",
+      "lap_number": 45,
+      "transcription": "So they're not going to be that.",
+      "segments": [
+        {
+          "start": 0.321,
+          "end": 1.388,
+          "hnr": 13.382,
+          "centroid": 591.5,
+          "channel": "engineer",
+          "duration_s": 1.067
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.067,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.067,
+        "voiced_s": 0.973,
+        "f0_mean": 171.5354,
+        "f0_std": 9.0895,
+        "f0_range": 27.7924,
+        "voiced_fraction": 0.9756,
+        "rms_mean": 0.3249,
+        "intensity_mean": 83.653,
+        "intensity_std": 3.1855,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6249,
+        "shimmer": 5.3998,
+        "hnr": 13.3594,
+        "word_count": 7,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Miami_Grand_Prix_LEWHAM01_44_20240505_221459",
+      "lap_number": 45,
+      "transcription": "Yeah, copy that strong in the low speed.",
+      "segments": [
+        {
+          "start": 1.485,
+          "end": 2.605,
+          "hnr": 5.048,
+          "centroid": 1257.2,
+          "channel": "engineer",
+          "duration_s": 1.12
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.12,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.12,
+        "voiced_s": 1.027,
+        "f0_mean": 124.2733,
+        "f0_std": 24.3119,
+        "f0_range": 68.3998,
+        "voiced_fraction": 0.593,
+        "rms_mean": 0.1101,
+        "intensity_mean": 72.7535,
+        "intensity_std": 5.6371,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.7857,
+        "shimmer": 14.4652,
+        "hnr": 5.2158,
+        "word_count": 8,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Miami_Grand_Prix_LEWHAM01_44_20240505_221503",
+      "lap_number": 45,
+      "transcription": "Thank you.",
+      "segments": [
+        {
+          "start": 0.059,
+          "end": 1.059,
+          "hnr": null,
+          "centroid": null,
+          "channel": "unknown",
+          "duration_s": 1.0
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Miami_Grand_Prix_LEWHAM01_44_20240505_222636",
+      "lap_number": 53,
+      "transcription": "I'll just give you the stratate, it'll come back to you.",
+      "segments": [
+        {
+          "start": 1.253,
+          "end": 2.067,
+          "hnr": 3.703,
+          "centroid": 1640.9,
+          "channel": "driver",
+          "duration_s": 0.814
+        }
+      ],
+      "driver_speech_s": 0.814,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 0.814,
+        "voiced_s": 0.72,
+        "f0_mean": 158.328,
+        "f0_std": 36.5543,
+        "f0_range": 116.1302,
+        "voiced_fraction": 0.4677,
+        "rms_mean": 0.1099,
+        "intensity_mean": 72.1452,
+        "intensity_std": 5.9484,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 4.9711,
+        "shimmer": 26.6305,
+        "hnr": 3.7026,
+        "word_count": 11,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Miami_Grand_Prix_LEWHAM01_44_20240505_222641",
+      "lap_number": 53,
+      "transcription": "Thank you.",
+      "segments": [
+        {
+          "start": 0.055,
+          "end": 1.015,
+          "hnr": null,
+          "centroid": null,
+          "channel": "unknown",
+          "duration_s": 0.96
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    }
+  ]
+}

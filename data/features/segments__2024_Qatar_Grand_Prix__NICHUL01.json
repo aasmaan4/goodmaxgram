@@ -1,0 +1,849 @@
+{
+  "race_id": "2024_Qatar_Grand_Prix",
+  "driver_id": "NICHUL01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 914.4,
+    "driver": 1943.1
+  },
+  "decision_boundary_hz": 1428.8,
+  "separation_ratio": 3.71,
+  "segments_pooled": 42,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2024_Qatar_Grand_Prix_NICHUL01_27_20241201_092955",
+      "lap_number": null,
+      "transcription": "Okay, Nico, press the in button, cool the car to the grid, test your drink, static bite point learn when you arrive on the grid, and then P0 after you switch off. See you there.",
+      "segments": [
+        {
+          "start": 1.961,
+          "end": 3.095,
+          "hnr": 5.973,
+          "centroid": 1560.9,
+          "channel": "driver",
+          "duration_s": 1.134
+        },
+        {
+          "start": 3.428,
+          "end": 4.308,
+          "hnr": 8.207,
+          "centroid": 761.4,
+          "channel": "engineer",
+          "duration_s": 0.88
+        },
+        {
+          "start": 5.241,
+          "end": 5.935,
+          "hnr": 5.144,
+          "centroid": 2038.7,
+          "channel": "driver",
+          "duration_s": 0.694
+        },
+        {
+          "start": 6.241,
+          "end": 6.615,
+          "hnr": 3.83,
+          "centroid": 2814.7,
+          "channel": "driver",
+          "duration_s": 0.374
+        },
+        {
+          "start": 7.121,
+          "end": 8.428,
+          "hnr": 11.76,
+          "centroid": 505.4,
+          "channel": "engineer",
+          "duration_s": 1.307
+        },
+        {
+          "start": 8.908,
+          "end": 9.575,
+          "hnr": 9.321,
+          "centroid": 928.5,
+          "channel": "engineer",
+          "duration_s": 0.667
+        },
+        {
+          "start": 9.615,
+          "end": 10.788,
+          "hnr": 6.311,
+          "centroid": 1812.3,
+          "channel": "driver",
+          "duration_s": 1.173
+        }
+      ],
+      "driver_speech_s": 3.375,
+      "engineer_speech_s": 2.854,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 3.375,
+        "voiced_s": 3.28,
+        "f0_mean": 126.4399,
+        "f0_std": 34.3571,
+        "f0_range": 32.6597,
+        "voiced_fraction": 0.4644,
+        "rms_mean": 0.1355,
+        "intensity_mean": 73.5762,
+        "intensity_std": 6.3137,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2121,
+        "shimmer": 9.9261,
+        "hnr": 5.6095,
+        "word_count": 19,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6177,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      },
+      "engineer_prosody": {
+        "duration_s": 2.854,
+        "voiced_s": 2.76,
+        "f0_mean": 116.2389,
+        "f0_std": 7.0992,
+        "f0_range": 19.4619,
+        "voiced_fraction": 0.7244,
+        "rms_mean": 0.1615,
+        "intensity_mean": 75.8659,
+        "intensity_std": 5.4202,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.3101,
+        "shimmer": 8.4152,
+        "hnr": 10.2171,
+        "word_count": 16,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5357,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2024_Qatar_Grand_Prix_NICHUL01_27_20241201_185811",
+      "lap_number": null,
+      "transcription": "All other cars are on medium, you must be the only right one.",
+      "segments": [
+        {
+          "start": 1.417,
+          "end": 4.031,
+          "hnr": 8.814,
+          "centroid": 1116.8,
+          "channel": "engineer",
+          "duration_s": 2.614
+        },
+        {
+          "start": 4.351,
+          "end": 6.044,
+          "hnr": 4.773,
+          "centroid": 2095.3,
+          "channel": "driver",
+          "duration_s": 1.693
+        }
+      ],
+      "driver_speech_s": 1.693,
+      "engineer_speech_s": 2.614,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.693,
+        "voiced_s": 1.587,
+        "f0_mean": 122.1831,
+        "f0_std": 8.2466,
+        "f0_range": 27.244,
+        "voiced_fraction": 0.4242,
+        "rms_mean": 0.1084,
+        "intensity_mean": 71.1807,
+        "intensity_std": 6.3421,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.2761,
+        "shimmer": 11.2494,
+        "hnr": 4.7938,
+        "word_count": 5,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 2.614,
+        "voiced_s": 2.52,
+        "f0_mean": 135.8845,
+        "f0_std": 28.3561,
+        "f0_range": 39.9082,
+        "voiced_fraction": 0.5388,
+        "rms_mean": 0.1264,
+        "intensity_mean": 71.9208,
+        "intensity_std": 7.6368,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.5498,
+        "shimmer": 7.6996,
+        "hnr": 8.5897,
+        "word_count": 8,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Qatar_Grand_Prix_NICHUL01_27_20241201_100447",
+      "lap_number": 1,
+      "transcription": "Nico, do you think the front wing took a hit? We think maybe the front wing. There was a knock, I'm not sure. Okay, safety car, Nico.",
+      "segments": [
+        {
+          "start": 1.133,
+          "end": 1.533,
+          "hnr": 7.792,
+          "centroid": 711.1,
+          "channel": "engineer",
+          "duration_s": 0.4
+        },
+        {
+          "start": 2.187,
+          "end": 2.6,
+          "hnr": 5.226,
+          "centroid": 972.4,
+          "channel": "engineer",
+          "duration_s": 0.413
+        },
+        {
+          "start": 3.547,
+          "end": 4.84,
+          "hnr": 6.651,
+          "centroid": 949.0,
+          "channel": "engineer",
+          "duration_s": 1.293
+        },
+        {
+          "start": 5.613,
+          "end": 6.307,
+          "hnr": 7.353,
+          "centroid": 1466.9,
+          "channel": "driver",
+          "duration_s": 0.694
+        },
+        {
+          "start": 6.907,
+          "end": 7.32,
+          "hnr": 3.235,
+          "centroid": 1934.6,
+          "channel": "driver",
+          "duration_s": 0.413
+        },
+        {
+          "start": 8.467,
+          "end": 8.933,
+          "hnr": 6.535,
+          "centroid": 2318.6,
+          "channel": "driver",
+          "duration_s": 0.466
+        }
+      ],
+      "driver_speech_s": 1.573,
+      "engineer_speech_s": 2.106,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.573,
+        "voiced_s": 1.467,
+        "f0_mean": 119.8778,
+        "f0_std": 29.4613,
+        "f0_range": 88.129,
+        "voiced_fraction": 0.6148,
+        "rms_mean": 0.1077,
+        "intensity_mean": 70.3831,
+        "intensity_std": 6.9417,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4078,
+        "shimmer": 11.0718,
+        "hnr": 5.8168,
+        "word_count": 12,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5262,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": {
+        "duration_s": 2.106,
+        "voiced_s": 2.0,
+        "f0_mean": 135.3139,
+        "f0_std": 33.3712,
+        "f0_range": 119.0383,
+        "voiced_fraction": 0.6909,
+        "rms_mean": 0.0932,
+        "intensity_mean": 70.9631,
+        "intensity_std": 5.329,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0635,
+        "shimmer": 12.1094,
+        "hnr": 6.6188,
+        "word_count": 15,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4319,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2024_Qatar_Grand_Prix_NICHUL01_27_20241201_100759",
+      "lap_number": 2,
+      "transcription": "So, I think you'll catch up easily. It's still a safety car, and they're only just, yeah, they're not going fast, so you'll catch them. Cap is 20 seconds ahead.",
+      "segments": [
+        {
+          "start": 1.232,
+          "end": 3.232,
+          "hnr": 4.629,
+          "centroid": 1729.267,
+          "channel": "driver",
+          "duration_s": 2.0
+        },
+        {
+          "start": 3.245,
+          "end": 3.952,
+          "hnr": 7.239,
+          "centroid": 870.5,
+          "channel": "engineer",
+          "duration_s": 0.707
+        },
+        {
+          "start": 4.232,
+          "end": 4.992,
+          "hnr": 6.598,
+          "centroid": 2200.1,
+          "channel": "driver",
+          "duration_s": 0.76
+        },
+        {
+          "start": 5.605,
+          "end": 9.552,
+          "hnr": 4.128,
+          "centroid": 1894.55,
+          "channel": "driver",
+          "duration_s": 3.947
+        }
+      ],
+      "driver_speech_s": 6.707,
+      "engineer_speech_s": 0.707,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 6.707,
+        "voiced_s": 6.547,
+        "f0_mean": 114.7283,
+        "f0_std": 8.9534,
+        "f0_range": 19.9471,
+        "voiced_fraction": 0.3809,
+        "rms_mean": 0.0749,
+        "intensity_mean": 68.3537,
+        "intensity_std": 6.5488,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8176,
+        "shimmer": 12.4914,
+        "hnr": 5.3433,
+        "word_count": 27,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1939,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Qatar_Grand_Prix_NICHUL01_27_20241201_100940",
+      "lap_number": 3,
+      "transcription": "Yeah, we definitely have to make the ones that work now that we lost the other hard set. That's correct.",
+      "segments": [
+        {
+          "start": 1.433,
+          "end": 2.367,
+          "hnr": 6.617,
+          "centroid": 1507.9,
+          "channel": "driver",
+          "duration_s": 0.934
+        },
+        {
+          "start": 4.42,
+          "end": 6.273,
+          "hnr": 4.861,
+          "centroid": 2201.85,
+          "channel": "driver",
+          "duration_s": 1.853
+        }
+      ],
+      "driver_speech_s": 2.787,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.787,
+        "voiced_s": 2.667,
+        "f0_mean": 106.5108,
+        "f0_std": 18.1638,
+        "f0_range": 54.7514,
+        "voiced_fraction": 0.5662,
+        "rms_mean": 0.0609,
+        "intensity_mean": 64.906,
+        "intensity_std": 6.8933,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.603,
+        "shimmer": 10.1351,
+        "hnr": 5.3907,
+        "word_count": 20,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4242,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Qatar_Grand_Prix_NICHUL01_27_20241201_102336",
+      "lap_number": 12,
+      "transcription": "Very inconsistent front end in turn one through the whole apex. The front is just in and out, in and out.",
+      "segments": [
+        {
+          "start": 1.136,
+          "end": 2.109,
+          "hnr": 8.838,
+          "centroid": 1044.6,
+          "channel": "engineer",
+          "duration_s": 0.973
+        },
+        {
+          "start": 2.429,
+          "end": 2.963,
+          "hnr": 4.429,
+          "centroid": 2577.4,
+          "channel": "driver",
+          "duration_s": 0.534
+        },
+        {
+          "start": 3.563,
+          "end": 4.083,
+          "hnr": 5.004,
+          "centroid": 1264.0,
+          "channel": "engineer",
+          "duration_s": 0.52
+        },
+        {
+          "start": 4.803,
+          "end": 5.643,
+          "hnr": 3.022,
+          "centroid": 1270.6,
+          "channel": "engineer",
+          "duration_s": 0.84
+        },
+        {
+          "start": 5.683,
+          "end": 8.563,
+          "hnr": 3.172,
+          "centroid": 2083.9,
+          "channel": "driver",
+          "duration_s": 2.88
+        }
+      ],
+      "driver_speech_s": 3.414,
+      "engineer_speech_s": 2.333,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 3.414,
+        "voiced_s": 3.32,
+        "f0_mean": 120.7836,
+        "f0_std": 18.7429,
+        "f0_range": 51.9906,
+        "voiced_fraction": 0.3815,
+        "rms_mean": 0.0535,
+        "intensity_mean": 65.0124,
+        "intensity_std": 6.135,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2923,
+        "shimmer": 10.3652,
+        "hnr": 2.6268,
+        "word_count": 12,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4434,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 2.333,
+        "voiced_s": 2.213,
+        "f0_mean": 126.4131,
+        "f0_std": 39.9449,
+        "f0_range": 60.5091,
+        "voiced_fraction": 0.541,
+        "rms_mean": 0.0714,
+        "intensity_mean": 67.3502,
+        "intensity_std": 6.6348,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.898,
+        "shimmer": 11.8982,
+        "hnr": 5.8384,
+        "word_count": 9,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4824,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2024_Qatar_Grand_Prix_NICHUL01_27_20241201_102911",
+      "lap_number": 16,
+      "transcription": "Nico, the pack ahead is starting to slow. Sonoda, Baltas, they're doing 28s. You are catching them, but you were over the limit in high speed that lap.",
+      "segments": [
+        {
+          "start": 1.081,
+          "end": 9.055,
+          "hnr": 3.939,
+          "centroid": 1924.9,
+          "channel": "driver",
+          "duration_s": 7.974
+        }
+      ],
+      "driver_speech_s": 7.974,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 7.974,
+        "voiced_s": 7.88,
+        "f0_mean": 133.3317,
+        "f0_std": 9.9945,
+        "f0_range": 31.3049,
+        "voiced_fraction": 0.489,
+        "rms_mean": 0.117,
+        "intensity_mean": 73.4723,
+        "intensity_std": 4.6224,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4408,
+        "shimmer": 9.6022,
+        "hnr": 3.8888,
+        "word_count": 28,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Qatar_Grand_Prix_NICHUL01_27_20241201_103238",
+      "lap_number": 18,
+      "transcription": "I guess only in high speed I'm over the limit a bit. Nowhere else. That's right, 12, 13, 14. If you can pull it back there it would help.",
+      "segments": [
+        {
+          "start": 1.431,
+          "end": 2.724,
+          "hnr": 4.704,
+          "centroid": 1652.2,
+          "channel": "driver",
+          "duration_s": 1.293
+        },
+        {
+          "start": 3.177,
+          "end": 3.857,
+          "hnr": 8.166,
+          "centroid": 805.2,
+          "channel": "engineer",
+          "duration_s": 0.68
+        },
+        {
+          "start": 4.777,
+          "end": 6.417,
+          "hnr": 7.066,
+          "centroid": 1968.4,
+          "channel": "driver",
+          "duration_s": 1.64
+        },
+        {
+          "start": 8.391,
+          "end": 8.937,
+          "hnr": 11.505,
+          "centroid": 687.6,
+          "channel": "engineer",
+          "duration_s": 0.546
+        }
+      ],
+      "driver_speech_s": 2.933,
+      "engineer_speech_s": 1.226,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.933,
+        "voiced_s": 2.827,
+        "f0_mean": 114.2424,
+        "f0_std": 19.3459,
+        "f0_range": 52.7187,
+        "voiced_fraction": 0.4978,
+        "rms_mean": 0.0707,
+        "intensity_mean": 67.1592,
+        "intensity_std": 5.9452,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 0.8869,
+        "shimmer": 10.127,
+        "hnr": 5.6488,
+        "word_count": 20,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4118,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 1.226,
+        "voiced_s": 1.12,
+        "f0_mean": 117.6947,
+        "f0_std": 5.5731,
+        "f0_range": 20.3305,
+        "voiced_fraction": 0.8211,
+        "rms_mean": 0.0647,
+        "intensity_mean": 68.8712,
+        "intensity_std": 3.9948,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.3101,
+        "shimmer": 10.2698,
+        "hnr": 8.1937,
+        "word_count": 9,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7872,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2024_Qatar_Grand_Prix_NICHUL01_27_20241201_103519",
+      "lap_number": 20,
+      "transcription": "Yeah, I can't make progress here. As soon as I get closer, it's like I'm hitting a wall.",
+      "segments": [
+        {
+          "start": 1.979,
+          "end": 6.485,
+          "hnr": 4.23,
+          "centroid": 1604.05,
+          "channel": "driver",
+          "duration_s": 4.506
+        }
+      ],
+      "driver_speech_s": 4.506,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 4.506,
+        "voiced_s": 4.32,
+        "f0_mean": 136.3766,
+        "f0_std": 20.5912,
+        "f0_range": 82.4788,
+        "voiced_fraction": 0.4314,
+        "rms_mean": 0.134,
+        "intensity_mean": 72.5985,
+        "intensity_std": 6.7083,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.5924,
+        "shimmer": 9.1668,
+        "hnr": 4.0555,
+        "word_count": 18,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Qatar_Grand_Prix_NICHUL01_27_20241201_104046",
+      "lap_number": 24,
+      "transcription": "Oh man, this is boring.",
+      "segments": [
+        {
+          "start": 1.524,
+          "end": 3.871,
+          "hnr": 2.445,
+          "centroid": 1738.2,
+          "channel": "driver",
+          "duration_s": 2.347
+        }
+      ],
+      "driver_speech_s": 2.347,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.347,
+        "voiced_s": 2.253,
+        "f0_mean": 146.8053,
+        "f0_std": 21.284,
+        "f0_range": 53.482,
+        "voiced_fraction": 0.25,
+        "rms_mean": 0.0945,
+        "intensity_mean": 68.039,
+        "intensity_std": 7.1014,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.6451,
+        "shimmer": 8.4602,
+        "hnr": 1.9715,
+        "word_count": 5,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Qatar_Grand_Prix_NICHUL01_27_20241201_105147",
+      "lap_number": 32,
+      "transcription": "I haven't felt the car in clean air obviously.",
+      "segments": [
+        {
+          "start": 1.109,
+          "end": 3.789,
+          "hnr": 2.832,
+          "centroid": 1780.1,
+          "channel": "driver",
+          "duration_s": 2.68
+        }
+      ],
+      "driver_speech_s": 2.68,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.68,
+        "voiced_s": 2.587,
+        "f0_mean": 119.7679,
+        "f0_std": 19.2018,
+        "f0_range": 58.7469,
+        "voiced_fraction": 0.5118,
+        "rms_mean": 0.0998,
+        "intensity_mean": 70.0285,
+        "intensity_std": 6.3243,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6927,
+        "shimmer": 10.0946,
+        "hnr": 3.3523,
+        "word_count": 9,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Qatar_Grand_Prix_NICHUL01_27_20241201_110004",
+      "lap_number": 36,
+      "transcription": "I don't know. There was a wing mirror on the straight. I don't know if that's the issue. I don't know what the safety car was for.",
+      "segments": [
+        {
+          "start": 1.083,
+          "end": 6.376,
+          "hnr": 4.085,
+          "centroid": 1804.4,
+          "channel": "driver",
+          "duration_s": 5.293
+        }
+      ],
+      "driver_speech_s": 5.293,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 5.293,
+        "voiced_s": 5.187,
+        "f0_mean": 140.0798,
+        "f0_std": 13.1456,
+        "f0_range": 46.7775,
+        "voiced_fraction": 0.5548,
+        "rms_mean": 0.1343,
+        "intensity_mean": 75.1059,
+        "intensity_std": 4.0929,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.2716,
+        "shimmer": 8.6643,
+        "hnr": 4.0921,
+        "word_count": 27,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Qatar_Grand_Prix_NICHUL01_27_20241201_110949",
+      "lap_number": 40,
+      "transcription": "I lost it. Beached, sorry guys.",
+      "segments": [
+        {
+          "start": 1.947,
+          "end": 2.453,
+          "hnr": 3.268,
+          "centroid": 2085.4,
+          "channel": "driver",
+          "duration_s": 0.506
+        },
+        {
+          "start": 2.88,
+          "end": 3.68,
+          "hnr": 5.104,
+          "centroid": 2397.6,
+          "channel": "driver",
+          "duration_s": 0.8
+        }
+      ],
+      "driver_speech_s": 1.306,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.306,
+        "voiced_s": 1.187,
+        "f0_mean": 123.1906,
+        "f0_std": 62.8593,
+        "f0_range": 190.2461,
+        "voiced_fraction": 0.4554,
+        "rms_mean": 0.1316,
+        "intensity_mean": 74.3175,
+        "intensity_std": 5.3791,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0619,
+        "shimmer": 13.0125,
+        "hnr": 4.3933,
+        "word_count": 6,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2464,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    }
+  ]
+}

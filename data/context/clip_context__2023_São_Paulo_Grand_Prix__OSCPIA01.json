@@ -1,0 +1,959 @@
+{
+  "meta": {
+    "race_id": "2023_S\u00e3o_Paulo_Grand_Prix",
+    "driver_id": "OSCPIA01",
+    "driver_number": 81,
+    "session_key": 9205,
+    "meeting_key": 1224,
+    "gmt_offset": "-03:00:00",
+    "location": "S\u00e3o Paulo",
+    "meeting_name": "S\u00e3o Paulo Grand Prix",
+    "driver_full_name": "Oscar PIASTRI",
+    "driver_acronym": "PIA",
+    "team_name": "McLaren",
+    "headshot_url": "https://www.formula1.com/content/dam/fom-website/drivers/O/OSCPIA01_Oscar_Piastri/oscpia01.png.transform/1col/image.png",
+    "source": "OpenF1 api.openf1.org/v1 (unofficial, not F1-affiliated)",
+    "track_outline": [
+      [
+        -4141,
+        -2510
+      ],
+      [
+        -4139,
+        -2328
+      ],
+      [
+        -4138,
+        -2708
+      ],
+      [
+        -4122,
+        -1996
+      ],
+      [
+        -4120,
+        -3025
+      ],
+      [
+        -4112,
+        -1881
+      ],
+      [
+        -4100,
+        -3223
+      ],
+      [
+        -4095,
+        -1719
+      ],
+      [
+        -4065,
+        -3485
+      ],
+      [
+        -4060,
+        -3518
+      ],
+      [
+        -4059,
+        -1462
+      ],
+      [
+        -4034,
+        -1319
+      ],
+      [
+        -3999,
+        -3879
+      ],
+      [
+        -3999,
+        -1145
+      ],
+      [
+        -3979,
+        -1051
+      ],
+      [
+        -3973,
+        -4009
+      ],
+      [
+        -3944,
+        -895
+      ],
+      [
+        -3914,
+        -4286
+      ],
+      [
+        -3904,
+        -708
+      ],
+      [
+        -3892,
+        -4384
+      ],
+      [
+        -3863,
+        -524
+      ],
+      [
+        -3809,
+        -310
+      ],
+      [
+        -3796,
+        -4786
+      ],
+      [
+        -3761,
+        -146
+      ],
+      [
+        -3731,
+        -5049
+      ],
+      [
+        -3676,
+        -5263
+      ],
+      [
+        -3663,
+        130
+      ],
+      [
+        -3614,
+        -5508
+      ],
+      [
+        -3603,
+        271
+      ],
+      [
+        -3552,
+        381
+      ],
+      [
+        -3539,
+        -5803
+      ],
+      [
+        -3503,
+        -5094
+      ],
+      [
+        -3496,
+        -5966
+      ],
+      [
+        -3461,
+        -6097
+      ],
+      [
+        -3430,
+        -6212
+      ],
+      [
+        -3406,
+        645
+      ],
+      [
+        -3338,
+        -6556
+      ],
+      [
+        -3302,
+        -6688
+      ],
+      [
+        -3231,
+        -73
+      ],
+      [
+        -3229,
+        -6958
+      ],
+      [
+        -3228,
+        -151
+      ],
+      [
+        -3221,
+        43
+      ],
+      [
+        -3220,
+        -209
+      ],
+      [
+        -3197,
+        130
+      ],
+      [
+        -3184,
+        -7124
+      ],
+      [
+        -3178,
+        168
+      ],
+      [
+        -3177,
+        170
+      ],
+      [
+        -3172,
+        -387
+      ],
+      [
+        -3138,
+        219
+      ],
+      [
+        -3133,
+        -6490
+      ],
+      [
+        -3115,
+        -7373
+      ],
+      [
+        -3110,
+        -541
+      ],
+      [
+        -3098,
+        248
+      ],
+      [
+        -3094,
+        250
+      ],
+      [
+        -3047,
+        -7605
+      ],
+      [
+        -3039,
+        268
+      ],
+      [
+        -3035,
+        268
+      ],
+      [
+        -2996,
+        270
+      ],
+      [
+        -2986,
+        -765
+      ],
+      [
+        -2970,
+        269
+      ],
+      [
+        -2966,
+        -7852
+      ],
+      [
+        -2954,
+        266
+      ],
+      [
+        -2937,
+        -838
+      ],
+      [
+        -2921,
+        -7970
+      ],
+      [
+        -2910,
+        255
+      ],
+      [
+        -2880,
+        244
+      ],
+      [
+        -2862,
+        -8102
+      ],
+      [
+        -2851,
+        231
+      ],
+      [
+        -2832,
+        221
+      ],
+      [
+        -2820,
+        -8184
+      ],
+      [
+        -2801,
+        203
+      ],
+      [
+        -2798,
+        201
+      ],
+      [
+        -2795,
+        -1024
+      ],
+      [
+        -2767,
+        -8272
+      ],
+      [
+        -2739,
+        159
+      ],
+      [
+        -2703,
+        129
+      ],
+      [
+        -2701,
+        127
+      ],
+      [
+        -2671,
+        98
+      ],
+      [
+        -2666,
+        -1169
+      ],
+      [
+        -2655,
+        83
+      ],
+      [
+        -2638,
+        65
+      ],
+      [
+        -2609,
+        34
+      ],
+      [
+        -2603,
+        -1235
+      ],
+      [
+        -2594,
+        17
+      ],
+      [
+        -2566,
+        -15
+      ],
+      [
+        -2555,
+        -1285
+      ],
+      [
+        -2530,
+        -59
+      ],
+      [
+        -2525,
+        -65
+      ],
+      [
+        -2504,
+        -1340
+      ],
+      [
+        -2473,
+        -133
+      ],
+      [
+        -2463,
+        -146
+      ],
+      [
+        -2441,
+        -1412
+      ],
+      [
+        -2424,
+        -199
+      ],
+      [
+        -2421,
+        -205
+      ],
+      [
+        -2389,
+        -244
+      ],
+      [
+        -2342,
+        -1547
+      ],
+      [
+        -2341,
+        -304
+      ],
+      [
+        -2340,
+        -306
+      ],
+      [
+        -2308,
+        -1605
+      ],
+      [
+        -2287,
+        -369
+      ],
+      [
+        -2252,
+        -1726
+      ],
+      [
+        -2251,
+        -2092
+      ],
+      [
+        -2241,
+        -419
+      ],
+      [
+        -2231,
+        -2037
+      ],
+      [
+        -2228,
+        -1807
+      ],
+      [
+        -2220,
+        -442
+      ],
+      [
+        -2217,
+        -1951
+      ],
+      [
+        -2217,
+        -1888
+      ],
+      [
+        -2138,
+        -521
+      ],
+      [
+        -2118,
+        -536
+      ],
+      [
+        -2060,
+        -577
+      ],
+      [
+        -2005,
+        -607
+      ],
+      [
+        -1938,
+        -637
+      ],
+      [
+        -1750,
+        -689
+      ],
+      [
+        -1716,
+        -695
+      ],
+      [
+        -1526,
+        -715
+      ],
+      [
+        -1411,
+        -713
+      ],
+      [
+        -1295,
+        -699
+      ],
+      [
+        -1236,
+        -687
+      ],
+      [
+        -1108,
+        -648
+      ],
+      [
+        -971,
+        -589
+      ],
+      [
+        -851,
+        -519
+      ],
+      [
+        -670,
+        -371
+      ],
+      [
+        -581,
+        -273
+      ],
+      [
+        -469,
+        -120
+      ],
+      [
+        -404,
+        -15
+      ],
+      [
+        -298,
+        163
+      ],
+      [
+        -260,
+        227
+      ],
+      [
+        -188,
+        349
+      ],
+      [
+        -149,
+        414
+      ],
+      [
+        -62,
+        561
+      ],
+      [
+        -17,
+        638
+      ],
+      [
+        28,
+        718
+      ],
+      [
+        122,
+        890
+      ],
+      [
+        164,
+        974
+      ],
+      [
+        186,
+        1410
+      ],
+      [
+        189,
+        1034
+      ],
+      [
+        207,
+        1361
+      ],
+      [
+        216,
+        1122
+      ],
+      [
+        224,
+        1172
+      ],
+      [
+        224,
+        1295
+      ],
+      [
+        227,
+        1223
+      ]
+    ]
+  },
+  "clips": [
+    {
+      "clip_id": "2023_S\u00e3o_Paulo_Grand_Prix_OSCPIA01_81_20231105_170051",
+      "driver_id": "OSCPIA01",
+      "driver_number": 81,
+      "message_timestamp_utc": "2023-11-05T17:01:30.035947+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "Chaos Car Tire Info. Almost all the cars on soft tires. The only new medium starter is Sargent in P19. The new soft cars are Leclerc, Stroll, Hulkenberg, Magnussen, Ricardo, Bottas, and Joe. Have a good race. Thank you.",
+      "transcription_chars": 219,
+      "is_compilation": false,
+      "race_control_nearby": {
+        "offset_s": 16.0,
+        "category": "Flag",
+        "flag": "CLEAR",
+        "scope": "Sector",
+        "sector": 8,
+        "message": "CLEAR IN TRACK SECTOR 8"
+      },
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2023_S\u00e3o_Paulo_Grand_Prix_OSCPIA01_81_20231105_170708",
+      "driver_id": "OSCPIA01",
+      "driver_number": 81,
+      "message_timestamp_utc": "2023-11-05T17:07:41.069000+00:00",
+      "lap_number": 2,
+      "lap_assignment_confidence": "high",
+      "transcription": "Oscar, kill the engine. The car is not safe to continue.",
+      "transcription_chars": 56,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -3133,
+        "y": -6490
+      },
+      "context": {
+        "lap_number": 2,
+        "date_start": "2023-11-05T17:05:40.290000+00:00",
+        "lap_duration": 1684.821,
+        "sector_durations": [
+          null,
+          42.003,
+          38.889
+        ],
+        "i1_speed": 269,
+        "i2_speed": 214,
+        "st_speed": null,
+        "is_pit_out_lap": true,
+        "pit_duration": 38.4,
+        "compound": "MEDIUM",
+        "stint_number": 2,
+        "tyre_age": 0,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 3,
+        "track_temp": 47.1,
+        "air_temp": 20.6,
+        "rainfall": false,
+        "humidity": 60.0,
+        "position": 11,
+        "gap_ahead": 1.793,
+        "gap_to_leader": 14.99,
+        "under_pressure": false,
+        "samples": 5746,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 42.8689,
+        "throttle_variance": 44.2175,
+        "brake_applications": 5,
+        "throttle_reversals": 7,
+        "throttle_mean": 79.3087,
+        "speed_max": 70,
+        "speed_mean": 0.3681,
+        "lap_delta": null,
+        "excluded_reason": "pit"
+      }
+    },
+    {
+      "clip_id": "2023_S\u00e3o_Paulo_Grand_Prix_OSCPIA01_81_20231105_170809",
+      "driver_id": "OSCPIA01",
+      "driver_number": 81,
+      "message_timestamp_utc": "2023-11-05T17:08:49.881000+00:00",
+      "lap_number": 2,
+      "lap_assignment_confidence": "high",
+      "transcription": "Oscar, that is a red flag. We're going to see if we can repair the cart.",
+      "transcription_chars": 72,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -3133,
+        "y": -6490
+      },
+      "context": {
+        "lap_number": 2,
+        "date_start": "2023-11-05T17:05:40.290000+00:00",
+        "lap_duration": 1684.821,
+        "sector_durations": [
+          null,
+          42.003,
+          38.889
+        ],
+        "i1_speed": 269,
+        "i2_speed": 214,
+        "st_speed": null,
+        "is_pit_out_lap": true,
+        "pit_duration": 38.4,
+        "compound": "MEDIUM",
+        "stint_number": 2,
+        "tyre_age": 0,
+        "active_flag": "DISRUPTED",
+        "is_green": false,
+        "race_control_count": 3,
+        "track_temp": 47.1,
+        "air_temp": 20.6,
+        "rainfall": false,
+        "humidity": 60.0,
+        "position": 11,
+        "gap_ahead": 1.793,
+        "gap_to_leader": 14.99,
+        "under_pressure": false,
+        "samples": 5746,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 42.8689,
+        "throttle_variance": 44.2175,
+        "brake_applications": 5,
+        "throttle_reversals": 7,
+        "throttle_mean": 79.3087,
+        "speed_max": 70,
+        "speed_mean": 0.3681,
+        "lap_delta": null,
+        "excluded_reason": "pit"
+      }
+    },
+    {
+      "clip_id": "2023_S\u00e3o_Paulo_Grand_Prix_OSCPIA01_81_20231105_175807",
+      "driver_id": "OSCPIA01",
+      "driver_number": 81,
+      "message_timestamp_utc": "2023-11-05T17:58:44.286955+00:00",
+      "lap_number": 21,
+      "lap_assignment_confidence": "high",
+      "transcription": "Opportunity Oscar, lean on the front left more, turn 6-7.",
+      "transcription_chars": 57,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -3973,
+        "y": -4009
+      },
+      "context": {
+        "lap_number": 21,
+        "date_start": "2023-11-05T17:57:28.722000+00:00",
+        "lap_duration": 77.043,
+        "sector_durations": [
+          19.964,
+          39.353,
+          17.726
+        ],
+        "i1_speed": 304,
+        "i2_speed": 249,
+        "st_speed": null,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 3,
+        "tyre_age": 19,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 48.3,
+        "air_temp": 20.6,
+        "rainfall": false,
+        "humidity": 59.0,
+        "position": 16,
+        "gap_ahead": 3.504,
+        "gap_to_leader": null,
+        "under_pressure": false,
+        "samples": 286,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 37.058,
+        "throttle_variance": 43.1936,
+        "brake_applications": 6,
+        "throttle_reversals": 17,
+        "throttle_mean": 61.5874,
+        "speed_max": 305,
+        "speed_mean": 199.6329,
+        "lap_delta": -0.1,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_S\u00e3o_Paulo_Grand_Prix_OSCPIA01_81_20231105_180042",
+      "driver_id": "OSCPIA01",
+      "driver_number": 81,
+      "message_timestamp_utc": "2023-11-05T18:00:59.564000+00:00",
+      "lap_number": 23,
+      "lap_assignment_confidence": "high",
+      "transcription": "And how have the tyres, Oscar? How have the tyres? Not the grip. Don't have any grip. Copy.",
+      "transcription_chars": 91,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -1236,
+        "y": -687
+      },
+      "context": {
+        "lap_number": 23,
+        "date_start": "2023-11-05T18:00:03.189000+00:00",
+        "lap_duration": 77.143,
+        "sector_durations": [
+          19.826,
+          39.452,
+          17.865
+        ],
+        "i1_speed": 301,
+        "i2_speed": 248,
+        "st_speed": null,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "MEDIUM",
+        "stint_number": 3,
+        "tyre_age": 21,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 48.5,
+        "air_temp": 20.5,
+        "rainfall": false,
+        "humidity": 59.0,
+        "position": 16,
+        "gap_ahead": 4.303,
+        "gap_to_leader": null,
+        "under_pressure": false,
+        "samples": 282,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 36.9476,
+        "throttle_variance": 43.6301,
+        "brake_applications": 6,
+        "throttle_reversals": 17,
+        "throttle_mean": 60.3475,
+        "speed_max": 306,
+        "speed_mean": 198.1383,
+        "lap_delta": 0.0,
+        "excluded_reason": null
+      }
+    },
+    {
+      "clip_id": "2023_S\u00e3o_Paulo_Grand_Prix_OSCPIA01_81_20231105_183935",
+      "driver_id": "OSCPIA01",
+      "driver_number": 81,
+      "message_timestamp_utc": "2023-11-05T18:39:47.693000+00:00",
+      "lap_number": 53,
+      "lap_assignment_confidence": "high",
+      "transcription": "Oscar, do not interfere with Lando's race. Ocon is three and a half seconds behind.",
+      "transcription_chars": 83,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -3178,
+        "y": 168
+      },
+      "context": {
+        "lap_number": 53,
+        "date_start": "2023-11-05T18:38:40.678000+00:00",
+        "lap_duration": 93.762,
+        "sector_durations": [
+          36.675,
+          39.591,
+          17.496
+        ],
+        "i1_speed": 298,
+        "i2_speed": 251,
+        "st_speed": null,
+        "is_pit_out_lap": true,
+        "pit_duration": null,
+        "compound": "SOFT",
+        "stint_number": 5,
+        "tyre_age": 5,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 40.5,
+        "air_temp": 20.3,
+        "rainfall": false,
+        "humidity": 59.0,
+        "position": 14,
+        "gap_ahead": 7.775,
+        "gap_to_leader": null,
+        "under_pressure": false,
+        "samples": 358,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 37.8407,
+        "throttle_variance": 39.6282,
+        "brake_applications": 7,
+        "throttle_reversals": 23,
+        "throttle_mean": 54.0531,
+        "speed_max": 306,
+        "speed_mean": 164.5503,
+        "lap_delta": null,
+        "excluded_reason": "out_lap"
+      }
+    },
+    {
+      "clip_id": "2023_S\u00e3o_Paulo_Grand_Prix_OSCPIA01_81_20231105_191334",
+      "driver_id": "OSCPIA01",
+      "driver_number": 81,
+      "message_timestamp_utc": "2023-11-05T19:04:12.848000+00:00",
+      "lap_number": 69,
+      "lap_assignment_confidence": "high",
+      "transcription": "Sorry about that, Oscar. Frustrating day. Unfortunately, that was set in turn one, lap one, with not being able to unlap. Ricardo fared similarly. So we finished P14 with retirement behind us. Yeah, so before it began, but thank you very much to everyone who fixed the car. It was a very, very impressive effort. So thank you. I still learnt a lot from getting the laps in today. So thank you very much to everyone who helped fix it. Thank you. Yeah, agreed, Oscar. Fantastic job getting the car back out.",
+      "transcription_chars": 505,
+      "is_compilation": true,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": -3503,
+        "y": -5094
+      },
+      "context": {
+        "lap_number": 69,
+        "date_start": "2023-11-05T18:59:00.961000+00:00",
+        "lap_duration": 74.799,
+        "sector_durations": [
+          19.286,
+          38.182,
+          17.331
+        ],
+        "i1_speed": 303,
+        "i2_speed": 257,
+        "st_speed": null,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": "SOFT",
+        "stint_number": 5,
+        "tyre_age": 21,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 0,
+        "track_temp": 36.4,
+        "air_temp": 19.7,
+        "rainfall": false,
+        "humidity": 61.0,
+        "position": 14,
+        "gap_ahead": 7.217,
+        "gap_to_leader": null,
+        "under_pressure": false,
+        "samples": 1130,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 51.1948,
+        "throttle_variance": 44.8399,
+        "brake_applications": 15,
+        "throttle_reversals": 47,
+        "throttle_mean": 57.4027,
+        "speed_max": 306,
+        "speed_mean": 103.6451,
+        "lap_delta": 0.0,
+        "excluded_reason": null
+      }
+    }
+  ]
+}

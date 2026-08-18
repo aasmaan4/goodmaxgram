@@ -1,0 +1,187 @@
+{
+  "race_id": "2024_Australian_Grand_Prix",
+  "driver_id": "SERPER01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 758.9,
+    "driver": 2256.8
+  },
+  "decision_boundary_hz": 1507.9,
+  "separation_ratio": 17.827,
+  "segments_pooled": 7,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2024_Australian_Grand_Prix_SERPER01_11_20240324_032519",
+      "lap_number": null,
+      "transcription": "Mode six, mode six.",
+      "segments": [],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Australian_Grand_Prix_SERPER01_11_20240324_040139",
+      "lap_number": null,
+      "transcription": "Think about your bias offset. Bias offset.",
+      "segments": [
+        {
+          "start": 1.803,
+          "end": 2.189,
+          "hnr": 4.82,
+          "centroid": 2231.1,
+          "channel": "driver",
+          "duration_s": 0.386
+        },
+        {
+          "start": 2.883,
+          "end": 3.269,
+          "hnr": 6.18,
+          "centroid": 2282.6,
+          "channel": "driver",
+          "duration_s": 0.386
+        }
+      ],
+      "driver_speech_s": 0.772,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Australian_Grand_Prix_SERPER01_11_20240324_041457",
+      "lap_number": 9,
+      "transcription": "Mode six, Mode six.",
+      "segments": [],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2024_Australian_Grand_Prix_SERPER01_11_20240324_043642",
+      "lap_number": 24,
+      "transcription": "Yeah, I think in Papala, we're tired. Generally, there is a very similar situation.",
+      "segments": [
+        {
+          "start": 1.74,
+          "end": 2.273,
+          "hnr": 13.095,
+          "centroid": 615.6,
+          "channel": "engineer",
+          "duration_s": 0.533
+        },
+        {
+          "start": 6.567,
+          "end": 7.047,
+          "hnr": 11.526,
+          "centroid": 713.6,
+          "channel": "engineer",
+          "duration_s": 0.48
+        },
+        {
+          "start": 7.54,
+          "end": 8.073,
+          "hnr": 8.792,
+          "centroid": 745.8,
+          "channel": "engineer",
+          "duration_s": 0.533
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.546,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.546,
+        "voiced_s": 1.44,
+        "f0_mean": 180.455,
+        "f0_std": 27.1478,
+        "f0_range": 122.1211,
+        "voiced_fraction": 0.95,
+        "rms_mean": 0.1832,
+        "intensity_mean": 77.067,
+        "intensity_std": 5.0306,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7905,
+        "shimmer": 8.5925,
+        "hnr": 11.3089,
+        "word_count": 14,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7559,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2024_Australian_Grand_Prix_SERPER01_11_20240324_051625",
+      "lap_number": 53,
+      "transcription": "I'm picking up my braces from the child.",
+      "segments": [
+        {
+          "start": 1.735,
+          "end": 2.761,
+          "hnr": 11.672,
+          "centroid": 689.4,
+          "channel": "engineer",
+          "duration_s": 1.026
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.026,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.026,
+        "voiced_s": 0.92,
+        "f0_mean": 158.7245,
+        "f0_std": 8.101,
+        "f0_range": 22.8224,
+        "voiced_fraction": 0.8354,
+        "rms_mean": 0.2044,
+        "intensity_mean": 77.9889,
+        "intensity_std": 5.5666,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4407,
+        "shimmer": 9.2697,
+        "hnr": 11.7852,
+        "word_count": 8,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2024_Australian_Grand_Prix_SERPER01_11_20240324_053031",
+      "lap_number": 58,
+      "transcription": "Yeah, not our finest race, Checo. Sorry about that. Plenty of lessons out of today. Yep, definitely. Let's get them back in, Suzuka.",
+      "segments": [
+        {
+          "start": 3.405,
+          "end": 3.885,
+          "hnr": 8.545,
+          "centroid": 1030.3,
+          "channel": "engineer",
+          "duration_s": 0.48
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.48,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    }
+  ]
+}

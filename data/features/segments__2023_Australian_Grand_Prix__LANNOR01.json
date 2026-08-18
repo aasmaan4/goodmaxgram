@@ -1,0 +1,474 @@
+{
+  "race_id": "2023_Australian_Grand_Prix",
+  "driver_id": "LANNOR01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 897.8,
+    "driver": 2327.8
+  },
+  "decision_boundary_hz": 1612.8,
+  "separation_ratio": 4.218,
+  "segments_pooled": 26,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Australian_Grand_Prix_LANNOR01_4_20230402_061108",
+      "lap_number": 5,
+      "transcription": "I know we're currently thinking plan A. Yeah, go for it.",
+      "segments": [
+        {
+          "start": 3.548,
+          "end": 4.268,
+          "hnr": 4.048,
+          "centroid": 2731.4,
+          "channel": "driver",
+          "duration_s": 0.72
+        }
+      ],
+      "driver_speech_s": 0.72,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Australian_Grand_Prix_LANNOR01_4_20230402_063749",
+      "lap_number": 11,
+      "transcription": "Check the car, big hit.",
+      "segments": [
+        {
+          "start": 1.243,
+          "end": 1.723,
+          "hnr": 1.715,
+          "centroid": 2703.5,
+          "channel": "driver",
+          "duration_s": 0.48
+        }
+      ],
+      "driver_speech_s": 0.48,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Australian_Grand_Prix_LANNOR01_4_20230402_065816",
+      "lap_number": 25,
+      "transcription": "Car behind you now is Perez. Five seconds. I guess I'm not going to be fighting, right? Correct. We minimize losses.",
+      "segments": [
+        {
+          "start": 4.856,
+          "end": 6.669,
+          "hnr": 2.783,
+          "centroid": 2038.7,
+          "channel": "driver",
+          "duration_s": 1.813
+        },
+        {
+          "start": 7.683,
+          "end": 8.429,
+          "hnr": 10.309,
+          "centroid": 1271.8,
+          "channel": "engineer",
+          "duration_s": 0.746
+        }
+      ],
+      "driver_speech_s": 1.813,
+      "engineer_speech_s": 0.746,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.813,
+        "voiced_s": 1.707,
+        "f0_mean": 142.1408,
+        "f0_std": 13.3444,
+        "f0_range": 19.7399,
+        "voiced_fraction": 0.4155,
+        "rms_mean": 0.1133,
+        "intensity_mean": 70.9439,
+        "intensity_std": 6.595,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1913,
+        "shimmer": 10.495,
+        "hnr": 2.8176,
+        "word_count": 15,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Australian_Grand_Prix_LANNOR01_4_20230402_070017",
+      "lap_number": 26,
+      "transcription": "There's something loose, I think, between my feet and the bottom of the cockpit. Understood.",
+      "segments": [
+        {
+          "start": 1.764,
+          "end": 3.217,
+          "hnr": 1.601,
+          "centroid": 2613.8,
+          "channel": "driver",
+          "duration_s": 1.453
+        },
+        {
+          "start": 3.964,
+          "end": 5.057,
+          "hnr": 3.513,
+          "centroid": 2836.5,
+          "channel": "driver",
+          "duration_s": 1.093
+        },
+        {
+          "start": 7.711,
+          "end": 8.257,
+          "hnr": 6.093,
+          "centroid": 1862.9,
+          "channel": "driver",
+          "duration_s": 0.546
+        }
+      ],
+      "driver_speech_s": 3.092,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 3.092,
+        "voiced_s": 2.973,
+        "f0_mean": 145.8388,
+        "f0_std": 20.8736,
+        "f0_range": 79.5558,
+        "voiced_fraction": 0.2705,
+        "rms_mean": 0.085,
+        "intensity_mean": 68.2233,
+        "intensity_std": 6.4881,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2712,
+        "shimmer": 10.9284,
+        "hnr": 2.5286,
+        "word_count": 15,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.5238,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Australian_Grand_Prix_LANNOR01_4_20230402_071138",
+      "lap_number": 34,
+      "transcription": "With Perez behind, we are willing to race him for a bit, but do not lose sight of our objective, which is stint 2.",
+      "segments": [
+        {
+          "start": 1.337,
+          "end": 2.257,
+          "hnr": 10.421,
+          "centroid": 738.1,
+          "channel": "engineer",
+          "duration_s": 0.92
+        },
+        {
+          "start": 3.391,
+          "end": 3.871,
+          "hnr": 11.158,
+          "centroid": 491.9,
+          "channel": "engineer",
+          "duration_s": 0.48
+        },
+        {
+          "start": 3.897,
+          "end": 4.497,
+          "hnr": 8.103,
+          "centroid": 1954.6,
+          "channel": "driver",
+          "duration_s": 0.6
+        },
+        {
+          "start": 6.271,
+          "end": 6.977,
+          "hnr": 8.664,
+          "centroid": 1018.2,
+          "channel": "engineer",
+          "duration_s": 0.706
+        }
+      ],
+      "driver_speech_s": 0.6,
+      "engineer_speech_s": 2.106,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.106,
+        "voiced_s": 1.947,
+        "f0_mean": 152.7017,
+        "f0_std": 16.2269,
+        "f0_range": 53.9479,
+        "voiced_fraction": 0.7758,
+        "rms_mean": 0.1405,
+        "intensity_mean": 73.6596,
+        "intensity_std": 6.6814,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7245,
+        "shimmer": 10.0067,
+        "hnr": 9.8931,
+        "word_count": 19,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6266,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Australian_Grand_Prix_LANNOR01_4_20230402_073256",
+      "lap_number": 50,
+      "transcription": "You moved off, try to move. We're on it.",
+      "segments": [
+        {
+          "start": 2.216,
+          "end": 2.896,
+          "hnr": 4.021,
+          "centroid": 1339.9,
+          "channel": "engineer",
+          "duration_s": 0.68
+        },
+        {
+          "start": 3.216,
+          "end": 3.789,
+          "hnr": 6.103,
+          "centroid": 1011.0,
+          "channel": "engineer",
+          "duration_s": 0.573
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.253,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.253,
+        "voiced_s": 1.147,
+        "f0_mean": 132.0156,
+        "f0_std": 35.4162,
+        "f0_range": 109.9899,
+        "voiced_fraction": 0.5258,
+        "rms_mean": 0.1109,
+        "intensity_mean": 71.0017,
+        "intensity_std": 7.0628,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0189,
+        "shimmer": 9.036,
+        "hnr": 5.1356,
+        "word_count": 9,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2034,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Australian_Grand_Prix_LANNOR01_4_20230402_074427",
+      "lap_number": 55,
+      "transcription": "Lando, the thing in the cockpit, is it still there? Yeah, it was. Do you know why? Because I got my heels. Was it bothering you? I mean, I got used to it in the end. If you want to just leave it, you can just leave it.",
+      "segments": [
+        {
+          "start": 1.613,
+          "end": 2.573,
+          "hnr": 10.466,
+          "centroid": 818.15,
+          "channel": "engineer",
+          "duration_s": 0.96
+        },
+        {
+          "start": 4.92,
+          "end": 5.293,
+          "hnr": 13.777,
+          "centroid": 531.6,
+          "channel": "engineer",
+          "duration_s": 0.373
+        },
+        {
+          "start": 6.733,
+          "end": 7.133,
+          "hnr": 14.335,
+          "centroid": 2318.0,
+          "channel": "driver",
+          "duration_s": 0.4
+        },
+        {
+          "start": 7.493,
+          "end": 8.2,
+          "hnr": 7.567,
+          "centroid": 879.1,
+          "channel": "engineer",
+          "duration_s": 0.707
+        },
+        {
+          "start": 9.707,
+          "end": 10.307,
+          "hnr": 13.614,
+          "centroid": 2267.8,
+          "channel": "driver",
+          "duration_s": 0.6
+        },
+        {
+          "start": 16.44,
+          "end": 16.8,
+          "hnr": 8.889,
+          "centroid": 2089.9,
+          "channel": "driver",
+          "duration_s": 0.36
+        },
+        {
+          "start": 17.747,
+          "end": 18.253,
+          "hnr": 9.786,
+          "centroid": 1723.4,
+          "channel": "driver",
+          "duration_s": 0.506
+        }
+      ],
+      "driver_speech_s": 1.866,
+      "engineer_speech_s": 2.04,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.866,
+        "voiced_s": 1.76,
+        "f0_mean": 133.6436,
+        "f0_std": 6.8737,
+        "f0_range": 22.9396,
+        "voiced_fraction": 0.6164,
+        "rms_mean": 0.0476,
+        "intensity_mean": 65.6801,
+        "intensity_std": 4.245,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.0459,
+        "shimmer": 9.2486,
+        "hnr": 8.0437,
+        "word_count": 23,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.838,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      },
+      "engineer_prosody": {
+        "duration_s": 2.04,
+        "voiced_s": 1.84,
+        "f0_mean": 154.0611,
+        "f0_std": 28.9337,
+        "f0_range": 94.9002,
+        "voiced_fraction": 0.8438,
+        "rms_mean": 0.0895,
+        "intensity_mean": 69.7275,
+        "intensity_std": 6.9253,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0754,
+        "shimmer": 11.7994,
+        "hnr": 9.6213,
+        "word_count": 25,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6903,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Australian_Grand_Prix_LANNOR01_4_20230402_074357",
+      "lap_number": 58,
+      "transcription": "What, Alando? Strong finish there. Yes, thank you. Good job all weekend. First points on the board, so thank you very much. And let's keep going. Not far. Looking forward to Baku. Yep, agreed. Nice job.",
+      "segments": [
+        {
+          "start": 1.268,
+          "end": 1.801,
+          "hnr": 11.894,
+          "centroid": 489.6,
+          "channel": "engineer",
+          "duration_s": 0.533
+        },
+        {
+          "start": 3.308,
+          "end": 4.028,
+          "hnr": 9.468,
+          "centroid": 2793.3,
+          "channel": "driver",
+          "duration_s": 0.72
+        },
+        {
+          "start": 6.175,
+          "end": 6.748,
+          "hnr": 7.75,
+          "centroid": 1417.4,
+          "channel": "engineer",
+          "duration_s": 0.573
+        },
+        {
+          "start": 13.908,
+          "end": 14.428,
+          "hnr": 14.079,
+          "centroid": 1006.7,
+          "channel": "engineer",
+          "duration_s": 0.52
+        }
+      ],
+      "driver_speech_s": 0.72,
+      "engineer_speech_s": 1.626,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.626,
+        "voiced_s": 1.507,
+        "f0_mean": 137.1602,
+        "f0_std": 15.6489,
+        "f0_range": 28.6221,
+        "voiced_fraction": 0.7087,
+        "rms_mean": 0.0728,
+        "intensity_mean": 66.7662,
+        "intensity_std": 6.572,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.2084,
+        "shimmer": 8.3425,
+        "hnr": 11.8715,
+        "word_count": 25,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.8764,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Australian_Grand_Prix_LANNOR01_4_20230402_084406",
+      "lap_number": 58,
+      "transcription": "Thank you.",
+      "segments": [
+        {
+          "start": 0.057,
+          "end": 2.404,
+          "hnr": null,
+          "centroid": null,
+          "channel": "unknown",
+          "duration_s": 2.347
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "race_id": "2023_British_Grand_Prix",
+  "driver_id": "GUAZHO01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 1333.9,
+    "driver": 2474.3
+  },
+  "decision_boundary_hz": 1904.1,
+  "separation_ratio": 3.608,
+  "segments_pooled": 10,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_British_Grand_Prix_GUAZHO01_24_20230709_153127",
+      "lap_number": 18,
+      "transcription": "Fog wing minus one as discussed question",
+      "segments": [
+        {
+          "start": 2.163,
+          "end": 2.629,
+          "hnr": 9.309,
+          "centroid": 1448.5,
+          "channel": "engineer",
+          "duration_s": 0.466
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.466,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_British_Grand_Prix_GUAZHO01_24_20230709_154616",
+      "lap_number": 28,
+      "transcription": "This is the place I want to do. More than that, I want to step across here.",
+      "segments": [
+        {
+          "start": 1.419,
+          "end": 1.859,
+          "hnr": 4.541,
+          "centroid": 2837.9,
+          "channel": "driver",
+          "duration_s": 0.44
+        },
+        {
+          "start": 3.752,
+          "end": 4.285,
+          "hnr": 6.828,
+          "centroid": 1226.8,
+          "channel": "engineer",
+          "duration_s": 0.533
+        },
+        {
+          "start": 4.805,
+          "end": 5.272,
+          "hnr": 8.036,
+          "centroid": 1044.2,
+          "channel": "engineer",
+          "duration_s": 0.467
+        }
+      ],
+      "driver_speech_s": 0.44,
+      "engineer_speech_s": 1.0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.0,
+        "voiced_s": 0.907,
+        "f0_mean": 177.0856,
+        "f0_std": 17.5799,
+        "f0_range": 58.3371,
+        "voiced_fraction": 0.8158,
+        "rms_mean": 0.1604,
+        "intensity_mean": 75.6487,
+        "intensity_std": 6.2584,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.8242,
+        "shimmer": 8.7166,
+        "hnr": 7.4834,
+        "word_count": 12,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3421,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_British_Grand_Prix_GUAZHO01_24_20230709_155914",
+      "lap_number": 35,
+      "transcription": "Take my brakes, I had no braking, that's very good.",
+      "segments": [],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_British_Grand_Prix_GUAZHO01_24_20230709_160951",
+      "lap_number": 40,
+      "transcription": "No more, you tell me. Correct. No more overtake.",
+      "segments": [],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_British_Grand_Prix_GUAZHO01_24_20230709_161036",
+      "lap_number": 41,
+      "transcription": "Do I go sock night to recover or not?",
+      "segments": [
+        {
+          "start": 1.655,
+          "end": 2.441,
+          "hnr": 7.733,
+          "centroid": 1461.1,
+          "channel": "engineer",
+          "duration_s": 0.786
+        },
+        {
+          "start": 3.121,
+          "end": 3.895,
+          "hnr": 9.343,
+          "centroid": 1061.8,
+          "channel": "engineer",
+          "duration_s": 0.774
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 1.56,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.56,
+        "voiced_s": 1.467,
+        "f0_mean": 192.2748,
+        "f0_std": 26.0123,
+        "f0_range": 88.2823,
+        "voiced_fraction": 0.7521,
+        "rms_mean": 0.1506,
+        "intensity_mean": 74.6991,
+        "intensity_std": 6.6221,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.3873,
+        "shimmer": 8.2477,
+        "hnr": 8.8426,
+        "word_count": 9,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3036,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_British_Grand_Prix_GUAZHO01_24_20230709_164414",
+      "lap_number": 52,
+      "transcription": "Joe was another difficult race. We finished P15.",
+      "segments": [],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_British_Grand_Prix_GUAZHO01_24_20230709_164419",
+      "lap_number": 52,
+      "transcription": "Yeah, start at this one straight down with the tires locking up. And then we need to see what we can do with the tail.",
+      "segments": [
+        {
+          "start": 3.647,
+          "end": 4.073,
+          "hnr": 9.816,
+          "centroid": 1676.5,
+          "channel": "engineer",
+          "duration_s": 0.426
+        },
+        {
+          "start": 8.54,
+          "end": 9.207,
+          "hnr": 7.011,
+          "centroid": 2110.7,
+          "channel": "driver",
+          "duration_s": 0.667
+        },
+        {
+          "start": 9.46,
+          "end": 10.5,
+          "hnr": 9.585,
+          "centroid": 1376.25,
+          "channel": "engineer",
+          "duration_s": 1.04
+        }
+      ],
+      "driver_speech_s": 0.667,
+      "engineer_speech_s": 1.466,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.466,
+        "voiced_s": 1.333,
+        "f0_mean": 145.4376,
+        "f0_std": 12.8607,
+        "f0_range": 41.2349,
+        "voiced_fraction": 0.8246,
+        "rms_mean": 0.0579,
+        "intensity_mean": 66.889,
+        "intensity_std": 6.2108,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 0.9355,
+        "shimmer": 7.8009,
+        "hnr": 8.8658,
+        "word_count": 17,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.7861,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    }
+  ]
+}

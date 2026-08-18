@@ -80,3 +80,41 @@ frontend/public/field/
 frontend/public/audio/perturbed/
 # note: keep ignore list minimal and project-specific
 
+# --- added during the corpus sweep -----------------------------------------
+#
+# The OpenF1 response cache. The comment in 01_verify_join.py says the repo commits it,
+# and at eleven weekends that was reasonable. The corpus sweep took it to 1.5 GB — car_data
+# alone is most of it, and that pattern was already ignored below. It is a CACHE: every
+# byte is re-fetchable, and a re-run is nearly free precisely because it is on disk.
+data/context/raw/
+
+# Whole-grid car positions (scripts/19) and the transcoded web audio (scripts/14).
+# Both are large generated artefacts derived from data the repo already points at, and
+# both are rebuilt by a documented command. Grid alone is ~2.4 MB per race.
+#   python scripts/22_fetch_all_grids.py     -> data/fixtures/grid__*.json
+#   python scripts/14_build_audio_assets.py  -> frontend/public/audio/
+data/fixtures/grid__*.json
+frontend/public/audio/
+# The per-driver intermediate the grid fetch caches so a re-run is cheap. ~230 KB per
+# driver per race, and rebuilt by the same command as the fixture above.
+data/context/grid/
+
+# The seeded design canvas: ~2 MB of editor payload generated from the .dc.html sources
+# beside it, which ARE committed. Regenerate with the seed-canvas helper.
+design/*.html
+
+# Long-running sweep and fetch logs, written next to the fixtures they produce.
+data/fixtures/*.log
+data/fixtures/*.err
+*.log
+
+# Vendored tooling and scratch material that is not part of the project.
+node_env/
+node.zip
+caveman/
+ponytail/
+*.mp3
+*.mp4
+updateeee.pdf
+image*.png
+

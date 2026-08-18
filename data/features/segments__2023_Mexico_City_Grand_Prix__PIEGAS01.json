@@ -1,0 +1,754 @@
+{
+  "race_id": "2023_Mexico_City_Grand_Prix",
+  "driver_id": "PIEGAS01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 809.4,
+    "driver": 1528.5
+  },
+  "decision_boundary_hz": 1169.0,
+  "separation_ratio": 3.35,
+  "segments_pooled": 40,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_PIEGAS01_10_20231029_191249",
+      "lap_number": null,
+      "transcription": "So, Pierre, some stark feedback. The drop was on target, but you can feed in earlier, and the drive out was a bit aggressive.",
+      "segments": [
+        {
+          "start": 1.496,
+          "end": 2.016,
+          "hnr": 8.373,
+          "centroid": 1695.1,
+          "channel": "driver",
+          "duration_s": 0.52
+        },
+        {
+          "start": 4.696,
+          "end": 5.576,
+          "hnr": 11.663,
+          "centroid": 509.5,
+          "channel": "engineer",
+          "duration_s": 0.88
+        },
+        {
+          "start": 6.016,
+          "end": 6.603,
+          "hnr": 7.539,
+          "centroid": 752.6,
+          "channel": "engineer",
+          "duration_s": 0.587
+        },
+        {
+          "start": 7.083,
+          "end": 7.549,
+          "hnr": 7.729,
+          "centroid": 964.0,
+          "channel": "engineer",
+          "duration_s": 0.466
+        }
+      ],
+      "driver_speech_s": 0.52,
+      "engineer_speech_s": 1.933,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 1.933,
+        "voiced_s": 1.8,
+        "f0_mean": 121.6681,
+        "f0_std": 16.1106,
+        "f0_range": 60.2808,
+        "voiced_fraction": 0.7285,
+        "rms_mean": 0.1512,
+        "intensity_mean": 74.0193,
+        "intensity_std": 6.6438,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0193,
+        "shimmer": 9.2423,
+        "hnr": 9.8419,
+        "word_count": 19,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3225,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_PIEGAS01_10_20231029_201230",
+      "lap_number": 7,
+      "transcription": "Yeah, don't look at the video, it's really bad. If we could take some clean air, please, clean air. Yeah, I can.",
+      "segments": [
+        {
+          "start": 1.001,
+          "end": 3.348,
+          "hnr": 6.517,
+          "centroid": 849.8,
+          "channel": "engineer",
+          "duration_s": 2.347
+        },
+        {
+          "start": 4.188,
+          "end": 4.788,
+          "hnr": 10.186,
+          "centroid": 837.0,
+          "channel": "engineer",
+          "duration_s": 0.6
+        },
+        {
+          "start": 5.468,
+          "end": 5.881,
+          "hnr": 9.644,
+          "centroid": 682.4,
+          "channel": "engineer",
+          "duration_s": 0.413
+        },
+        {
+          "start": 6.441,
+          "end": 7.415,
+          "hnr": -0.491,
+          "centroid": 1579.9,
+          "channel": "driver",
+          "duration_s": 0.974
+        }
+      ],
+      "driver_speech_s": 0.974,
+      "engineer_speech_s": 3.36,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 0.974,
+        "voiced_s": 0.88,
+        "f0_mean": 153.5988,
+        "f0_std": 24.5358,
+        "f0_range": 70.3756,
+        "voiced_fraction": 0.3784,
+        "rms_mean": 0.1737,
+        "intensity_mean": 77.1192,
+        "intensity_std": 4.3895,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.5576,
+        "shimmer": 7.2493,
+        "hnr": -0.4716,
+        "word_count": 5,
+        "insufficient_speech": true,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": {
+        "duration_s": 3.36,
+        "voiced_s": 3.267,
+        "f0_mean": 150.7207,
+        "f0_std": 20.6663,
+        "f0_range": 58.5405,
+        "voiced_fraction": 0.7698,
+        "rms_mean": 0.2049,
+        "intensity_mean": 76.5495,
+        "intensity_std": 6.4134,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0282,
+        "shimmer": 8.4237,
+        "hnr": 7.6571,
+        "word_count": 17,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.3115,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_PIEGAS01_10_20231029_202153",
+      "lap_number": 13,
+      "transcription": "And Dag on Halkenberg does look high.",
+      "segments": [
+        {
+          "start": 1.8,
+          "end": 2.227,
+          "hnr": 4.477,
+          "centroid": 577.3,
+          "channel": "engineer",
+          "duration_s": 0.427
+        },
+        {
+          "start": 2.973,
+          "end": 3.413,
+          "hnr": 12.113,
+          "centroid": 863.1,
+          "channel": "engineer",
+          "duration_s": 0.44
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0.867,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 0.867,
+        "voiced_s": 0.773,
+        "f0_mean": 137.0018,
+        "f0_std": 13.3099,
+        "f0_range": 42.1016,
+        "voiced_fraction": 0.5455,
+        "rms_mean": 0.1032,
+        "intensity_mean": 71.3411,
+        "intensity_std": 5.2461,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.6732,
+        "shimmer": 7.7329,
+        "hnr": 8.3788,
+        "word_count": 7,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4625,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_PIEGAS01_10_20231029_203415",
+      "lap_number": 22,
+      "transcription": "I'm just losing too much being stuck behind, but I can't keep it close in the straight.",
+      "segments": [
+        {
+          "start": 1.057,
+          "end": 5.951,
+          "hnr": 3.961,
+          "centroid": 1010.4,
+          "channel": "engineer",
+          "duration_s": 4.894
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 4.894,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 4.894,
+        "voiced_s": 4.8,
+        "f0_mean": 170.2878,
+        "f0_std": 17.2937,
+        "f0_range": 46.653,
+        "voiced_fraction": 0.5077,
+        "rms_mean": 0.2192,
+        "intensity_mean": 77.358,
+        "intensity_std": 6.2782,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.3821,
+        "shimmer": 8.6845,
+        "hnr": 3.9958,
+        "word_count": 17,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_PIEGAS01_10_20231029_203900",
+      "lap_number": 26,
+      "transcription": "Is everything okay with the sock? Stand by.",
+      "segments": [
+        {
+          "start": 0.977,
+          "end": 4.657,
+          "hnr": 4.496,
+          "centroid": 909.2,
+          "channel": "engineer",
+          "duration_s": 3.68
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.68,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.68,
+        "voiced_s": 3.587,
+        "f0_mean": 171.2708,
+        "f0_std": 33.66,
+        "f0_range": 131.6897,
+        "voiced_fraction": 0.5326,
+        "rms_mean": 0.2285,
+        "intensity_mean": 78.0028,
+        "intensity_std": 6.115,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.4242,
+        "shimmer": 7.4783,
+        "hnr": 4.4674,
+        "word_count": 8,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_PIEGAS01_10_20231029_203917",
+      "lap_number": 26,
+      "transcription": "And Pierre, no issues from our side. We are recharging a bit.",
+      "segments": [
+        {
+          "start": 1.949,
+          "end": 4.589,
+          "hnr": 10.241,
+          "centroid": 844.2,
+          "channel": "engineer",
+          "duration_s": 2.64
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 2.64,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 2.64,
+        "voiced_s": 2.507,
+        "f0_mean": 125.9431,
+        "f0_std": 8.2603,
+        "f0_range": 23.6853,
+        "voiced_fraction": 0.7596,
+        "rms_mean": 0.1796,
+        "intensity_mean": 75.7483,
+        "intensity_std": 6.2855,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.4525,
+        "shimmer": 8.1028,
+        "hnr": 10.5265,
+        "word_count": 12,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_PIEGAS01_10_20231029_210930",
+      "lap_number": 35,
+      "transcription": "On the lap to grid, keep the carcasses up. Recharge off after 16. We'll do four burnouts from the exit of turn 17.",
+      "segments": [
+        {
+          "start": 1.125,
+          "end": 2.419,
+          "hnr": 10.945,
+          "centroid": 869.9,
+          "channel": "engineer",
+          "duration_s": 1.294
+        },
+        {
+          "start": 3.272,
+          "end": 3.685,
+          "hnr": 6.299,
+          "centroid": 1861.7,
+          "channel": "driver",
+          "duration_s": 0.413
+        },
+        {
+          "start": 4.605,
+          "end": 5.032,
+          "hnr": 6.904,
+          "centroid": 892.5,
+          "channel": "engineer",
+          "duration_s": 0.427
+        },
+        {
+          "start": 5.379,
+          "end": 6.299,
+          "hnr": 8.579,
+          "centroid": 1261.8,
+          "channel": "driver",
+          "duration_s": 0.92
+        },
+        {
+          "start": 6.312,
+          "end": 6.672,
+          "hnr": 8.738,
+          "centroid": 837.4,
+          "channel": "engineer",
+          "duration_s": 0.36
+        },
+        {
+          "start": 7.685,
+          "end": 8.312,
+          "hnr": 5.875,
+          "centroid": 2007.3,
+          "channel": "driver",
+          "duration_s": 0.627
+        }
+      ],
+      "driver_speech_s": 1.96,
+      "engineer_speech_s": 2.081,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.96,
+        "voiced_s": 1.867,
+        "f0_mean": 124.043,
+        "f0_std": 9.5354,
+        "f0_range": 32.836,
+        "voiced_fraction": 0.5948,
+        "rms_mean": 0.1374,
+        "intensity_mean": 73.2181,
+        "intensity_std": 5.7857,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.0494,
+        "shimmer": 9.7693,
+        "hnr": 6.9285,
+        "word_count": 11,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6111,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      },
+      "engineer_prosody": {
+        "duration_s": 2.081,
+        "voiced_s": 1.987,
+        "f0_mean": 131.601,
+        "f0_std": 6.9742,
+        "f0_range": 22.0299,
+        "voiced_fraction": 0.5767,
+        "rms_mean": 0.1553,
+        "intensity_mean": 74.1166,
+        "intensity_std": 7.044,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.0861,
+        "shimmer": 7.292,
+        "hnr": 9.8054,
+        "word_count": 12,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6248,
+        "word_count_estimated": true,
+        "segments_spliced": 3
+      }
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_PIEGAS01_10_20231029_211750",
+      "lap_number": 37,
+      "transcription": "Yeah, driver ability is a joke. Massive holes on bar and a start-up.",
+      "segments": [
+        {
+          "start": 0.937,
+          "end": 5.871,
+          "hnr": 4.09,
+          "centroid": 1408.5,
+          "channel": "driver",
+          "duration_s": 4.934
+        }
+      ],
+      "driver_speech_s": 4.934,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 4.934,
+        "voiced_s": 4.84,
+        "f0_mean": 151.6319,
+        "f0_std": 27.5126,
+        "f0_range": 96.9198,
+        "voiced_fraction": 0.5831,
+        "rms_mean": 0.2003,
+        "intensity_mean": 76.2336,
+        "intensity_std": 7.0971,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9158,
+        "shimmer": 6.2329,
+        "hnr": 4.037,
+        "word_count": 13,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_PIEGAS01_10_20231029_213406",
+      "lap_number": 48,
+      "transcription": "Copy that, mate. We just want to keep temperatures under check and save the tires. We can push at the end. Still a long way to go.",
+      "segments": [
+        {
+          "start": 1.032,
+          "end": 1.432,
+          "hnr": 7.299,
+          "centroid": 561.4,
+          "channel": "engineer",
+          "duration_s": 0.4
+        },
+        {
+          "start": 1.779,
+          "end": 2.325,
+          "hnr": 7.953,
+          "centroid": 1223.4,
+          "channel": "driver",
+          "duration_s": 0.546
+        },
+        {
+          "start": 3.179,
+          "end": 3.645,
+          "hnr": 9.757,
+          "centroid": 698.1,
+          "channel": "engineer",
+          "duration_s": 0.466
+        },
+        {
+          "start": 4.259,
+          "end": 4.632,
+          "hnr": 9.636,
+          "centroid": 1770.9,
+          "channel": "driver",
+          "duration_s": 0.373
+        },
+        {
+          "start": 4.819,
+          "end": 5.419,
+          "hnr": 10.024,
+          "centroid": 1135.7,
+          "channel": "engineer",
+          "duration_s": 0.6
+        },
+        {
+          "start": 7.445,
+          "end": 8.232,
+          "hnr": 11.85,
+          "centroid": 607.2,
+          "channel": "engineer",
+          "duration_s": 0.787
+        }
+      ],
+      "driver_speech_s": 0.919,
+      "engineer_speech_s": 2.253,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 0.919,
+        "voiced_s": 0.813,
+        "f0_mean": 126.6679,
+        "f0_std": 7.9286,
+        "f0_range": 23.5212,
+        "voiced_fraction": 0.7,
+        "rms_mean": 0.1209,
+        "intensity_mean": 73.4131,
+        "intensity_std": 5.0138,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.2098,
+        "shimmer": 9.9825,
+        "hnr": 8.4836,
+        "word_count": 8,
+        "insufficient_speech": true,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6779,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 2.253,
+        "voiced_s": 2.147,
+        "f0_mean": 129.7731,
+        "f0_std": 7.7969,
+        "f0_range": 26.959,
+        "voiced_fraction": 0.7006,
+        "rms_mean": 0.1652,
+        "intensity_mean": 75.6224,
+        "intensity_std": 6.0336,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.3976,
+        "shimmer": 9.8027,
+        "hnr": 10.222,
+        "word_count": 19,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.6871,
+        "word_count_estimated": true,
+        "segments_spliced": 4
+      }
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_PIEGAS01_10_20231029_214759",
+      "lap_number": 58,
+      "transcription": "And how are the tires? How are the tires? I'm good. I'm fine. We're in more pace again.",
+      "segments": [
+        {
+          "start": 1.029,
+          "end": 1.709,
+          "hnr": 11.368,
+          "centroid": 794.1,
+          "channel": "engineer",
+          "duration_s": 0.68
+        },
+        {
+          "start": 1.736,
+          "end": 2.256,
+          "hnr": 12.121,
+          "centroid": 1396.3,
+          "channel": "driver",
+          "duration_s": 0.52
+        },
+        {
+          "start": 2.803,
+          "end": 7.203,
+          "hnr": 2.623,
+          "centroid": 1244.3,
+          "channel": "driver",
+          "duration_s": 4.4
+        }
+      ],
+      "driver_speech_s": 4.92,
+      "engineer_speech_s": 0.68,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 4.92,
+        "voiced_s": 4.76,
+        "f0_mean": 148.9384,
+        "f0_std": 25.0526,
+        "f0_range": 86.1103,
+        "voiced_fraction": 0.5462,
+        "rms_mean": 0.1856,
+        "intensity_mean": 76.2059,
+        "intensity_std": 6.5155,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1456,
+        "shimmer": 6.0789,
+        "hnr": 4.0966,
+        "word_count": 16,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.1001,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Mexico_City_Grand_Prix_PIEGAS01_10_20231029_221738",
+      "lap_number": 71,
+      "transcription": "Unfortunately that safety car didn't help us. Yeah, I lost all the time with the safety car. Worst possible moment, but my drivability was shocking. If we can get recharge off, recharge off.",
+      "segments": [
+        {
+          "start": 2.872,
+          "end": 4.605,
+          "hnr": 6.669,
+          "centroid": 1119.4,
+          "channel": "engineer",
+          "duration_s": 1.733
+        },
+        {
+          "start": 5.152,
+          "end": 7.432,
+          "hnr": 16.872,
+          "centroid": 838.7,
+          "channel": "engineer",
+          "duration_s": 2.28
+        },
+        {
+          "start": 8.005,
+          "end": 9.419,
+          "hnr": 8.367,
+          "centroid": 912.7,
+          "channel": "engineer",
+          "duration_s": 1.414
+        },
+        {
+          "start": 9.979,
+          "end": 10.819,
+          "hnr": 10.457,
+          "centroid": 654.2,
+          "channel": "engineer",
+          "duration_s": 0.84
+        },
+        {
+          "start": 10.832,
+          "end": 11.979,
+          "hnr": 4.841,
+          "centroid": 1354.4,
+          "channel": "driver",
+          "duration_s": 1.147
+        },
+        {
+          "start": 12.085,
+          "end": 13.672,
+          "hnr": 4.859,
+          "centroid": 940.0,
+          "channel": "engineer",
+          "duration_s": 1.587
+        },
+        {
+          "start": 13.912,
+          "end": 14.912,
+          "hnr": 5.402,
+          "centroid": 1823.0,
+          "channel": "driver",
+          "duration_s": 1.0
+        }
+      ],
+      "driver_speech_s": 2.147,
+      "engineer_speech_s": 7.854,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 2.147,
+        "voiced_s": 2.053,
+        "f0_mean": 123.4273,
+        "f0_std": 17.6816,
+        "f0_range": 54.1107,
+        "voiced_fraction": 0.4464,
+        "rms_mean": 0.1331,
+        "intensity_mean": 71.521,
+        "intensity_std": 6.8735,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 2.1496,
+        "shimmer": 9.1769,
+        "hnr": 4.9251,
+        "word_count": 7,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.4738,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 7.854,
+        "voiced_s": 7.693,
+        "f0_mean": 135.6428,
+        "f0_std": 24.1493,
+        "f0_range": 97.7886,
+        "voiced_fraction": 0.5936,
+        "rms_mean": 0.1872,
+        "intensity_mean": 75.2672,
+        "intensity_std": 7.2557,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.9683,
+        "shimmer": 6.7738,
+        "hnr": 11.9559,
+        "word_count": 26,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2728,
+        "word_count_estimated": true,
+        "segments_spliced": 5
+      }
+    }
+  ]
+}

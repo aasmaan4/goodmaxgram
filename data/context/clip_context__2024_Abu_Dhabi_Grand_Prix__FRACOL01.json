@@ -1,0 +1,143 @@
+{
+  "meta": {
+    "race_id": "2024_Abu_Dhabi_Grand_Prix",
+    "driver_id": "FRACOL01",
+    "driver_number": 43,
+    "session_key": 9662,
+    "meeting_key": 1252,
+    "gmt_offset": "04:00:00",
+    "location": "Yas Island",
+    "meeting_name": "Abu Dhabi Grand Prix",
+    "driver_full_name": "Franco COLAPINTO",
+    "driver_acronym": "COL",
+    "team_name": "Williams",
+    "headshot_url": null,
+    "source": "OpenF1 api.openf1.org/v1 (unofficial, not F1-affiliated)",
+    "track_outline": [
+      [
+        2528,
+        2172
+      ]
+    ]
+  },
+  "clips": [
+    {
+      "clip_id": "2024_Abu_Dhabi_Grand_Prix_FRACOL01_43_20241208_165420",
+      "driver_id": "FRACOL01",
+      "driver_number": 43,
+      "message_timestamp_utc": "2024-12-08T12:54:40.382000+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "I know it's the last race this year we left together. We talked about it. We can have a good race. We can enjoy this one. 58 laps, enjoy. It's been a pleasure, and I enjoy the other 58 laps, okay? Okay, yeah. Thank you, mate.",
+      "transcription_chars": 225,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2024_Abu_Dhabi_Grand_Prix_FRACOL01_43_20241208_065751",
+      "driver_id": "FRACOL01",
+      "driver_number": 43,
+      "message_timestamp_utc": "2024-12-08T12:58:05.841000+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "You may make your dream come true.",
+      "transcription_chars": 34,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2024_Abu_Dhabi_Grand_Prix_FRACOL01_43_20241208_065753",
+      "driver_id": "FRACOL01",
+      "driver_number": 43,
+      "message_timestamp_utc": "2024-12-08T12:58:05.841000+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "Thank you.",
+      "transcription_chars": 10,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2024_Abu_Dhabi_Grand_Prix_FRACOL01_43_20241208_170045",
+      "driver_id": "FRACOL01",
+      "driver_number": 43,
+      "message_timestamp_utc": "2024-12-08T13:00:53.190000+00:00",
+      "lap_number": null,
+      "lap_assignment_confidence": "low",
+      "transcription": "Thank you guys, thank you for these nine races. You made my dream come true.",
+      "transcription_chars": 76,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": null,
+      "context": null
+    },
+    {
+      "clip_id": "2024_Abu_Dhabi_Grand_Prix_FRACOL01_43_20241208_174509",
+      "driver_id": "FRACOL01",
+      "driver_number": 43,
+      "message_timestamp_utc": "2024-12-08T13:45:37.702000+00:00",
+      "lap_number": 27,
+      "lap_assignment_confidence": "high",
+      "transcription": "I'm sorry, Franco. This is not how I wanted you to allow for this to be. We have a PE issue. It's been a pleasure this year. Thank you.",
+      "transcription_chars": 135,
+      "is_compilation": false,
+      "race_control_nearby": null,
+      "overtake_nearby": null,
+      "track_position": {
+        "x": 2528,
+        "y": 2172
+      },
+      "context": {
+        "lap_number": 27,
+        "date_start": "2024-12-08T13:44:45.886000+00:00",
+        "lap_duration": null,
+        "sector_durations": [
+          null,
+          null,
+          null
+        ],
+        "i1_speed": null,
+        "i2_speed": null,
+        "st_speed": null,
+        "is_pit_out_lap": false,
+        "pit_duration": null,
+        "compound": null,
+        "stint_number": null,
+        "tyre_age": null,
+        "active_flag": "GREEN",
+        "is_green": true,
+        "race_control_count": 3,
+        "track_temp": 30.8,
+        "air_temp": 26.4,
+        "rainfall": false,
+        "humidity": 55.0,
+        "position": 19,
+        "gap_ahead": 19.263,
+        "gap_to_leader": null,
+        "under_pressure": false,
+        "samples": 1127,
+        "drs_open_fraction": 0.0,
+        "drs_eligible": false,
+        "brake_variance": 40.0816,
+        "throttle_variance": 41.6917,
+        "brake_applications": 2,
+        "throttle_reversals": 2,
+        "throttle_mean": 82.8394,
+        "speed_max": 80,
+        "speed_mean": 2.5821,
+        "lap_delta": null,
+        "excluded_reason": "no_lap_time"
+      }
+    }
+  ]
+}

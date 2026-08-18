@@ -1,0 +1,268 @@
+{
+  "race_id": "2023_Spanish_Grand_Prix",
+  "driver_id": "GUAZHO01",
+  "method": "global 2-means over per-segment spectral centroid",
+  "cluster_centres_hz": {
+    "engineer": 1516.4,
+    "driver": 2609.0
+  },
+  "decision_boundary_hz": 2062.7,
+  "separation_ratio": 4.777,
+  "segments_pooled": 7,
+  "caveats": [
+    "Channel separation, not diarisation \u2014 it distinguishes transmission paths, not identities. Two speakers on the same radio link are indistinguishable.",
+    "articulation_rate on segment prosody is an estimate: words are apportioned by share of speech time because no per-segment transcript exists.",
+    "Splicing segments creates joins that slightly inflate jitter and shimmer. Do not use those two as fusion inputs on segment-derived prosody."
+  ],
+  "clips": [
+    {
+      "clip_id": "2023_Spanish_Grand_Prix_GUAZHO01_24_20230604_140820",
+      "lap_number": 4,
+      "transcription": "We are clearly quicker.",
+      "segments": [
+        {
+          "start": 0.939,
+          "end": 2.592,
+          "hnr": 1.751,
+          "centroid": 2390.1,
+          "channel": "driver",
+          "duration_s": 1.653
+        }
+      ],
+      "driver_speech_s": 1.653,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.653,
+        "voiced_s": 1.547,
+        "f0_mean": 196.5324,
+        "f0_std": 5.7639,
+        "f0_range": 17.9654,
+        "voiced_fraction": 0.2326,
+        "rms_mean": 0.0996,
+        "intensity_mean": 69.772,
+        "intensity_std": 6.0316,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.3937,
+        "shimmer": 9.1482,
+        "hnr": 1.284,
+        "word_count": 4,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Spanish_Grand_Prix_GUAZHO01_24_20230604_141822",
+      "lap_number": 12,
+      "transcription": "They have so much power at the house.",
+      "segments": [
+        {
+          "start": 1.628,
+          "end": 3.348,
+          "hnr": 4.337,
+          "centroid": 2500.6,
+          "channel": "driver",
+          "duration_s": 1.72
+        }
+      ],
+      "driver_speech_s": 1.72,
+      "engineer_speech_s": 0,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 1.72,
+        "voiced_s": 1.613,
+        "f0_mean": 223.5735,
+        "f0_std": 32.3682,
+        "f0_range": 104.0087,
+        "voiced_fraction": 0.4701,
+        "rms_mean": 0.1157,
+        "intensity_mean": 72.8705,
+        "intensity_std": 5.251,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.1938,
+        "shimmer": 7.9037,
+        "hnr": 4.3366,
+        "word_count": 8,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      },
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Spanish_Grand_Prix_GUAZHO01_24_20230604_142445",
+      "lap_number": 16,
+      "transcription": "Thank you.",
+      "segments": [
+        {
+          "start": 0.056,
+          "end": 0.989,
+          "hnr": null,
+          "centroid": null,
+          "channel": "unknown",
+          "duration_s": 0.933
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    },
+    {
+      "clip_id": "2023_Spanish_Grand_Prix_GUAZHO01_24_20230604_151840",
+      "lap_number": 56,
+      "transcription": "He puts me off man! What the f***?",
+      "segments": [
+        {
+          "start": 1.773,
+          "end": 5.027,
+          "hnr": 34.497,
+          "centroid": 1532.5,
+          "channel": "engineer",
+          "duration_s": 3.254
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 3.254,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": {
+        "duration_s": 3.254,
+        "voiced_s": 3.16,
+        "f0_mean": 229.0372,
+        "f0_std": 35.1762,
+        "f0_range": 98.311,
+        "voiced_fraction": 0.4047,
+        "rms_mean": 0.1149,
+        "intensity_mean": 69.7003,
+        "intensity_std": 8.0197,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 0.6635,
+        "shimmer": 3.6484,
+        "hnr": 34.4968,
+        "word_count": 8,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": null,
+        "word_count_estimated": true,
+        "segments_spliced": 1
+      }
+    },
+    {
+      "clip_id": "2023_Spanish_Grand_Prix_GUAZHO01_24_20230604_152613",
+      "lap_number": 62,
+      "transcription": "Good pace, show just two tenths missing. Yes, on Sonora, keep pushing. Yeah, up here, we have everything, man. Up here, we have everything here.",
+      "segments": [
+        {
+          "start": 1.495,
+          "end": 2.655,
+          "hnr": 8.521,
+          "centroid": 1156.9,
+          "channel": "engineer",
+          "duration_s": 1.16
+        },
+        {
+          "start": 2.855,
+          "end": 3.255,
+          "hnr": 6.57,
+          "centroid": 2809.2,
+          "channel": "driver",
+          "duration_s": 0.4
+        },
+        {
+          "start": 3.295,
+          "end": 4.561,
+          "hnr": 9.67,
+          "centroid": 1859.9,
+          "channel": "engineer",
+          "duration_s": 1.266
+        },
+        {
+          "start": 4.588,
+          "end": 8.215,
+          "hnr": -2.224,
+          "centroid": 2736.1,
+          "channel": "driver",
+          "duration_s": 3.627
+        }
+      ],
+      "driver_speech_s": 4.027,
+      "engineer_speech_s": 2.426,
+      "has_driver_speech": true,
+      "driver_prosody": {
+        "duration_s": 4.027,
+        "voiced_s": 3.933,
+        "f0_mean": 160.4382,
+        "f0_std": 17.4157,
+        "f0_range": 22.3375,
+        "voiced_fraction": 0.1975,
+        "rms_mean": 0.1098,
+        "intensity_mean": 73.2263,
+        "intensity_std": 4.2925,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.7001,
+        "shimmer": 11.4719,
+        "hnr": -1.7468,
+        "word_count": 16,
+        "insufficient_speech": false,
+        "low_snr": true,
+        "pause_ratio_timeline": 0.2487,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      },
+      "engineer_prosody": {
+        "duration_s": 2.426,
+        "voiced_s": 2.32,
+        "f0_mean": 160.8626,
+        "f0_std": 15.225,
+        "f0_range": 32.0561,
+        "voiced_fraction": 0.5602,
+        "rms_mean": 0.0799,
+        "intensity_mean": 68.5072,
+        "intensity_std": 5.8065,
+        "pause_ratio": null,
+        "articulation_rate": null,
+        "jitter": 1.3044,
+        "shimmer": 10.535,
+        "hnr": 8.6878,
+        "word_count": 9,
+        "insufficient_speech": false,
+        "low_snr": false,
+        "pause_ratio_timeline": 0.2087,
+        "word_count_estimated": true,
+        "segments_spliced": 2
+      }
+    },
+    {
+      "clip_id": "2023_Spanish_Grand_Prix_GUAZHO01_24_20230604_154344",
+      "lap_number": 66,
+      "transcription": "Thank you.",
+      "segments": [
+        {
+          "start": 0.057,
+          "end": 0.724,
+          "hnr": null,
+          "centroid": null,
+          "channel": "unknown",
+          "duration_s": 0.667
+        }
+      ],
+      "driver_speech_s": 0,
+      "engineer_speech_s": 0,
+      "has_driver_speech": false,
+      "driver_prosody": null,
+      "engineer_prosody": null
+    }
+  ]
+}
