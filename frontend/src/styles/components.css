@@ -8,7 +8,7 @@
   /* Top padding carries the 6px kerb painted as the first background layer. */
   padding: calc(var(--s-2) + 6px) var(--s-4) var(--s-2);
   background:
-    var(--kerb) top left / 100% 6px repeat-x,
+    var(--kerb) top left / 6px 6px repeat-x,
     /* The livery bleeds in from the leading edge and dies within a third of the bar, so
        the driver on screen is legible at a glance from across a room without the colour
        ever reaching the panels below, where hue means a reading. */
@@ -32,7 +32,7 @@
   display: block;
   height: 6px;
   margin-bottom: var(--s-5);
-  background: var(--kerb);
+  background: var(--kerb) top left / 6px 6px repeat-x;
 }
 
 .sessionbar__id {
@@ -69,13 +69,6 @@
   width: 46px;
   height: 46px;
 }
-
-.shot--xl {
-  width: 96px;
-  height: 96px;
-}
-
-.shot--xl .shot__fallback { font-size: var(--t-lg); }
 
 .shot__fallback {
   font-family: var(--display);
@@ -214,19 +207,6 @@
   color: var(--ink);
 }
 
-/* A control that is present but genuinely unavailable in this environment — dimmed rather
-   than hidden, so the capability stays discoverable and its `title` says where it works. */
-.demobtn.is-off {
-  color: var(--ink-3);
-  border-color: var(--line);
-  opacity: 0.65;
-}
-
-.demobtn.is-off:hover {
-  border-color: var(--line);
-  color: var(--ink-3);
-}
-
 .demobtn.is-on {
   background: var(--papaya);
   border-color: var(--papaya);
@@ -247,11 +227,6 @@
   border: 1px solid oklch(0.85 0.17 92 / 0.32);
   font-size: var(--t-2xs);
   color: var(--ink-2);
-}
-
-.sessionbar__degraded--error {
-  background: color-mix(in oklch, var(--q-stressed) 12%, transparent);
-  border-color: color-mix(in oklch, var(--q-stressed) 40%, transparent);
 }
 
 /* --- waveform -------------------------------------------------------------- */
@@ -1355,67 +1330,205 @@
   font-size: var(--t-3xs);
 }
 
-/* --- track map ------------------------------------------------------------ */
+/* --- session picker ------------------------------------------------------
+   A native <select> cannot show a face, a livery or a flagged count, and those
+   three are the whole basis of the choice. Grouped by race, because two drivers
+   are only comparable inside one. */
 
-/* Capped, not free-scaling. The viewBox follows the circuit's own aspect ratio, and a
-   tall circuit (Hungaroring is far taller than it is wide) made this panel ~480px taller
-   than the column beside it — the dead band that was left of the scatter. Letterboxing
-   the whole lap into a fixed band keeps the row level; the full-size map is Race Mode's
-   job, not this locator's. */
-.trackmap__svg {
-  width: 100%;
-  max-height: 300px;
-  display: block;
+.racepick { position: relative; }
+
+.racepick__trigger {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  padding: var(--s-1) var(--s-3);
+  border: 1px solid var(--line-bright);
+  border-radius: var(--radius);
+  background: var(--surface);
+  font-family: var(--display);
+  font-size: var(--t-sm);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  transition: border-color var(--d-fast) var(--ease-out-expo),
+    background var(--d-fast) var(--ease-out-expo);
 }
 
-/* The outline is data, not chrome, but it is CONTEXT for the calls plotted on it — so it
-   is neutral grey (zero chroma, not the panel's faint blue tint) and sits well above the
-   background so the circuit itself reads clearly before a single call is plotted on it.
-   The calls still carry the quadrant hues and win the contrast fight on top of it. */
-/* Read as asphalt with a kerb edge, the way a circuit diagram draws it: a wide dark bed
-   under a lighter ribbon. Both neutral grey (zero chroma) so the quadrant hues on top are
-   the only colour on the panel. */
-/* Heavy on purpose. The whole SVG is scaled down to fit the panel band, so a stroke that
-   looks right in the viewBox lands at roughly half that on screen — at the previous 17/11
-   the circuit read as a wire rather than as a track. */
+.racepick__trigger:hover,
+.racepick__trigger.is-open {
+  border-color: var(--f1-red);
+  background: color-mix(in oklab, var(--f1-red) 12%, var(--surface));
+}
+
+.racepick__trigger-label {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.racepick__year { color: var(--ink-3); font-family: var(--mono); font-size: var(--t-2xs); }
+.racepick__flag { font-size: var(--t-md); line-height: 1; }
+
+.racepick__chev {
+  color: var(--ink-3);
+  transition: transform var(--d-fast) var(--ease-out-expo);
+}
+
+.racepick__trigger.is-open .racepick__chev { transform: rotate(180deg); }
+
+.racepick__menu {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  min-width: 340px;
+  max-height: min(68vh, 560px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  z-index: var(--z-overlay);
+  background: var(--surface);
+  border: 1px solid var(--f1-red);
+  border-radius: var(--radius);
+  box-shadow: 0 18px 44px oklch(0.08 0.01 250 / 0.72);
+  animation: racepick-in var(--d-fast) var(--ease-out-expo);
+  text-align: left;
+}
+
+@keyframes racepick-in {
+  from { opacity: 0; transform: translateY(-6px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .racepick__menu { animation: none; }
+}
+
+.racepick__grouphead {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  padding: var(--s-2) var(--s-3);
+  position: sticky;
+  top: 0;
+  background: var(--surface-2);
+  border-bottom: 1px solid var(--line);
+  font-size: var(--t-2xs);
+}
+
+.racepick__group + .racepick__group .racepick__grouphead { border-top: 1px solid var(--line); }
+
+.racepick__gp {
+  font-family: var(--display);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.racepick__drivers {
+  margin-left: auto;
+  font-size: var(--t-3xs);
+  color: var(--ink-3);
+}
+
+.racepick__row {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  width: 100%;
+  padding: var(--s-2) var(--s-3);
+  text-align: left;
+  border: 1px solid transparent;
+  transition: background var(--d-fast) var(--ease-out-expo),
+    border-color var(--d-fast) var(--ease-out-expo);
+}
+
+/* The livery reads from the row fill and from the acronym, which is already in `--team`.
+   A stripe was a third statement of the same fact, in the one place nobody was looking. */
+.racepick__row:hover,
+.racepick__row:focus-visible {
+  background: color-mix(in oklch, var(--team) 16%, transparent);
+}
+
+.racepick__row.is-selected {
+  background: color-mix(in oklch, var(--team) 22%, transparent);
+  border-color: color-mix(in oklch, var(--team) 60%, transparent);
+}
+
+.racepick__who {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  line-height: 1.25;
+}
+
+.racepick__acr {
+  font-family: var(--display);
+  font-size: var(--t-md);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--team);
+}
+
+.racepick__team {
+  font-size: var(--t-3xs);
+  letter-spacing: 0.01em;
+  color: var(--ink-3);
+}
+
+.racepick__counts {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+  margin-left: auto;
+  font-size: var(--t-3xs);
+  white-space: nowrap;
+}
+
+/* The one reason to switch driver-weekend, so it carries the alert hue rather than
+   the livery — this is a reading, not identity. */
+.racepick__flagged {
+  padding: 1px var(--s-2);
+  border: 1px solid color-mix(in oklch, var(--q-stressed) 55%, transparent);
+  background: color-mix(in oklch, var(--q-stressed) 18%, transparent);
+  color: var(--q-stressed);
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+/* Replaces the flagged count on the row already loaded: what is on screen is not a
+   reason to switch, and leaving both would read as two competing calls to action. */
+.racepick__viewing {
+  padding: 1px var(--s-2);
+  border-radius: 999px;
+  background: var(--team);
+  color: oklch(0.16 0.01 250);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+@media (max-width: 560px) {
+  .racepick__menu { min-width: min(88vw, 340px); }
+}
+
+/* --- track map ------------------------------------------------------------ */
+
+.trackmap__svg { width: 100%; height: auto; display: block; }
+
+/* The outline is data, not chrome, but it is CONTEXT for the calls plotted on it —
+   so it sits at the muted floor and the calls carry the quadrant hues. */
 .trackmap__bed {
-  stroke: oklch(0.34 0 0);
-  stroke-width: 26;
+  stroke: var(--surface-2);
+  stroke-width: 11;
 }
 
 .trackmap__track {
-  stroke: oklch(0.72 0 0);
-  stroke-width: 17;
+  stroke: var(--line-bright);
+  stroke-width: 5;
 }
-
-.trackmap__startline { fill: var(--ink); }
-
-.trackmap__startlabel {
-  fill: var(--ink-2);
-  font-family: var(--display);
-  font-size: 15px;
-  font-weight: 700;
-  letter-spacing: 0.16em;
-}
-
-.trackmap__call { cursor: pointer; }
-.trackmap__call:focus-visible { outline: 2px solid var(--papaya); outline-offset: 2px; }
 
 .trackmap__dot {
+  cursor: pointer;
   stroke: var(--bg);
-  stroke-width: 2;
-  filter: drop-shadow(0 0 4px color-mix(in oklch, currentColor 70%, transparent));
+  stroke-width: 1.5;
   transition: r var(--d-fast) var(--ease-out-expo);
-}
-
-/* The call's order in the session, sitting inside its marker. Dark ink because every
-   quadrant hue is light enough to need it — measured, not assumed. */
-.trackmap__ord {
-  fill: oklch(0.16 0.01 250);
-  font-family: var(--mono);
-  font-size: 14px;
-  font-weight: 700;
-  pointer-events: none;
 }
 
 .trackmap__dot:hover { stroke: var(--ink); }
@@ -1424,21 +1537,8 @@
 .trackmap__halo {
   fill: none;
   stroke: var(--papaya);
-  stroke-width: 2;
+  stroke-width: 1.5;
   opacity: 0.9;
-  /* Replay Mode moves `selectedId` from call to call as the clock passes each one — this
-     glides the ring there instead of snapping, which is what actually reads as "playing"
-     on a panel with no continuous car-position telemetry to animate against. */
-  transition: cx 0.4s var(--ease-out-expo), cy 0.4s var(--ease-out-expo);
-}
-
-.trackmap__halo.is-live {
-  animation: trackmap-pulse 1.1s ease-in-out infinite;
-}
-
-@keyframes trackmap-pulse {
-  0%, 100% { stroke-width: 2; opacity: 0.9; }
-  50% { stroke-width: 3.5; opacity: 0.5; }
 }
 
 .trackmap__note,
@@ -1836,7 +1936,7 @@
   /* Same kerb as the dashboard's session bar — the two routes are one instrument. */
   padding: calc(var(--s-3) + 6px) var(--s-4) var(--s-3);
   background:
-    var(--kerb) top left / 100% 6px repeat-x,
+    var(--kerb) top left / 6px 6px repeat-x,
     var(--surface-2);
   border-bottom: 2px solid var(--f1-red);
 }
@@ -2554,7 +2654,7 @@
    would rank it alongside the readings it is there to qualify. */
 .evidence {
   display: flex;
-  align-items: center;
+  align-items: stretch;
   gap: var(--s-3);
   flex-wrap: wrap;
   padding: var(--s-2) var(--s-3);
@@ -2564,9 +2664,9 @@
 
 .evidence__row {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(11rem, 13rem));
+  grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
   gap: 0;
-  flex: 0 1 52rem;
+  flex: 1 1 32rem;
   min-width: 0;
   padding: 0;
   list-style: none;
@@ -2629,246 +2729,10 @@
   font-weight: 500;
 }
 
-/* --- driver select (character-select overlay) ------------------------------ */
-
-.driverselect {
-  position: fixed;
-  inset: 0;
-  z-index: var(--z-modal);
-  display: grid;
-  place-items: center;
-  padding: var(--s-6);
-  background: oklch(0.08 0.01 250 / 0.78);
-  backdrop-filter: blur(6px);
-  animation: driverselect-backdrop-in var(--d-mid) var(--ease-out-expo);
-}
-
-@keyframes driverselect-backdrop-in {
-  from { opacity: 0; }
-}
-
-.driverselect__panel {
-  width: min(1080px, 100%);
-  max-height: min(88vh, 900px);
-  overflow-y: auto;
-  overscroll-behavior: contain;
-  background: var(--surface);
-  border: 1px solid var(--line-bright);
-  border-radius: var(--radius);
-  box-shadow: 0 32px 80px oklch(0.05 0.01 250 / 0.6);
-  padding: var(--s-5) var(--s-6) var(--s-6);
-  animation: driverselect-panel-in var(--d-mid) var(--ease-out-expo);
-}
-
-@keyframes driverselect-panel-in {
-  from { opacity: 0; transform: translateY(18px) scale(0.98); }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .driverselect, .driverselect__panel { animation: none; }
-}
-
-.driverselect__head {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: var(--s-4);
-  margin-bottom: var(--s-5);
-}
-
-.driverselect__eyebrow {
-  margin: 0 0 var(--s-1);
-  font-size: var(--t-2xs);
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-}
-
-.driverselect__title {
-  margin: 0;
-  font-size: var(--t-2xl);
-  display: flex;
-  align-items: baseline;
-  gap: var(--s-2);
-}
-
-.driverselect__year {
-  font-size: var(--t-sm);
-  color: var(--ink-3);
-  font-weight: 400;
-}
-
-.driverselect__close {
-  display: grid;
-  place-items: center;
-  width: 34px;
-  height: 34px;
-  border-radius: 50%;
-  background: var(--surface-2);
-  border: 1px solid var(--line);
-  color: var(--ink-2);
-  cursor: pointer;
-  transition: background var(--d-fast) var(--ease-out-expo), color var(--d-fast) var(--ease-out-expo);
-}
-
-.driverselect__close:hover, .driverselect__close:focus-visible {
-  background: var(--f1-red);
-  color: var(--ink);
-}
-
-.driverselect__races {
-  display: flex;
-  gap: var(--s-2);
-  overflow-x: auto;
-  padding-bottom: var(--s-3);
-  margin-bottom: var(--s-4);
-  border-bottom: 1px solid var(--line);
-}
-
-.driverselect__racechip {
-  flex: none;
-  display: flex;
-  align-items: center;
-  gap: var(--s-1);
-  padding: var(--s-1) var(--s-3);
-  border-radius: 999px;
-  background: var(--surface-2);
-  border: 1px solid var(--line);
-  color: var(--ink-2);
-  font-size: var(--t-2xs);
-  cursor: pointer;
-  transition: border-color var(--d-fast) var(--ease-out-expo), color var(--d-fast) var(--ease-out-expo),
-    background var(--d-fast) var(--ease-out-expo);
-}
-
-.driverselect__racechip:hover { color: var(--ink); }
-
-.driverselect__racechip.is-active {
-  color: var(--ink);
-  border-color: var(--race);
-  background: color-mix(in oklch, var(--race) 18%, var(--surface-2));
-  box-shadow: 0 0 0 1px color-mix(in oklch, var(--race) 40%, transparent);
-}
-
-.driverselect__racechip-count {
-  color: var(--ink-3);
-  font-size: var(--t-3xs);
-}
-
-.driverselect__grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
-  gap: var(--s-4);
-  /* Room for the hover lift so a card's own glow does not clip against the row above. */
-  padding: var(--s-3) var(--s-1) var(--s-2);
-}
-
-/* The mac-dock read: the hovered card lifts and glows, its neighbours ease back and
-   dim slightly rather than sitting still — the same "one thing gets big, the rest make
-   room" gesture, done in CSS via :has() instead of tracking cursor position across every
-   card. Browsers without :has() just skip the sibling half; the hovered card still lifts. */
-.driverselect__card {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: var(--s-2);
-  padding: var(--s-4) var(--s-3);
-  background: var(--surface-2);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  cursor: pointer;
-  text-align: center;
-  transform: translateY(0) scale(1);
-  opacity: 1;
-  transition: transform var(--d-mid) var(--ease-out-expo), box-shadow var(--d-mid) var(--ease-out-expo),
-    border-color var(--d-fast) var(--ease-out-expo), opacity var(--d-mid) var(--ease-out-expo);
-}
-
-.driverselect__card:hover, .driverselect__card:focus-visible {
-  transform: translateY(-10px) scale(1.08);
-  border-color: var(--team);
-  box-shadow: 0 18px 36px oklch(0.05 0.01 250 / 0.5),
-    0 0 0 1px color-mix(in oklch, var(--team) 55%, transparent),
-    0 0 32px color-mix(in oklch, var(--team) 35%, transparent);
-  z-index: 1;
-}
-
-.driverselect__grid:has(.driverselect__card:hover) .driverselect__card:not(:hover) {
-  transform: translateY(0) scale(0.96);
-  opacity: 0.72;
-}
-
-.driverselect__card.is-current {
-  border-color: var(--team);
-  box-shadow: inset 0 0 0 1px color-mix(in oklch, var(--team) 60%, transparent);
-}
-
-.driverselect__card.is-selecting {
-  transform: translateY(-14px) scale(1.16);
-  border-color: var(--team);
-  box-shadow: 0 24px 48px oklch(0.05 0.01 250 / 0.6),
-    0 0 0 2px var(--team), 0 0 44px color-mix(in oklch, var(--team) 55%, transparent);
-  z-index: 2;
-}
-
-.driverselect__card.is-fading {
-  opacity: 0.25;
-  transform: translateY(0) scale(0.94);
-}
-
-.driverselect__flagged {
-  position: absolute;
-  top: 8px;
-  right: 8px;
-  min-width: 1.4em;
-  padding: 0.1em 0.35em;
-  border-radius: 999px;
-  background: var(--q-stressed);
-  color: oklch(0.15 0.01 250);
-  font-size: var(--t-3xs);
-  font-weight: 700;
-}
-
-.driverselect__acr {
-  font-family: var(--display);
-  font-weight: 700;
-  letter-spacing: 0.02em;
-  color: var(--team);
-}
-
-.driverselect__name {
-  font-size: var(--t-2xs);
-  color: var(--ink-2);
-  line-height: 1.3;
-}
-
-.driverselect__team {
-  font-size: var(--t-3xs);
-  color: var(--ink-3);
-}
-
-.driverselect__count {
-  font-size: var(--t-3xs);
-}
-
-.sessionbar__id.is-pickable {
-  cursor: pointer;
-  background: none;
-  border-top: none;
-  border-right: none;
-  border-bottom: none;
-  transition: opacity var(--d-fast) var(--ease-out-expo);
-}
-
-.sessionbar__id.is-pickable:hover, .sessionbar__id.is-pickable:focus-visible {
-  opacity: 0.8;
-}
-
 .evidence__more {
   font-weight: 500;
   display: flex;
   align-items: center;
-  margin-left: auto;
   padding: 0 var(--s-3);
   font-size: var(--t-3xs);
   letter-spacing: 0.01em;
@@ -2889,272 +2753,6 @@
 
 .evidence--compact .evidence__value {
   font-size: var(--t-md);
-}
-
-/* --- app shell with the rail ----------------------------------------------- */
-
-.app { display: flex; min-height: 100vh; }
-.app__main { flex: 1; display: flex; flex-direction: column; min-width: 0; }
-
-/* --- left rail -------------------------------------------------------------
-   Routes, attention and shortcuts in one fixed column, so the main area carries
-   content and not chrome. */
-
-.rail {
-  width: 196px;
-  flex: none;
-  background: var(--well);
-  border-right: 1px solid var(--line);
-  display: flex;
-  flex-direction: column;
-  gap: var(--s-3);
-  padding: var(--s-3) 0;
-  position: sticky;
-  top: 0;
-  /* A fixed viewport height, not `align-self: flex-start` + max-height: the rail is a
-     flex CHILD, and letting it size to its content left it ending halfway down the page
-     with bare background below — it read as a panel that had failed to load rather than
-     as a column. Sticky needs a resolved height to scroll its own overflow anyway. */
-  height: 100vh;
-  overflow-y: auto;
-}
-
-/* The driver nameplate. Livery down the leading edge, number and portrait on one line,
-   then the code at display weight — a timing-tower plate rather than a list row. */
-.rail__plate {
-  display: flex;
-  flex-direction: column;
-  gap: 1px;
-  width: 100%;
-  padding: var(--s-2) var(--s-3) var(--s-3);
-  border-bottom: 1px solid var(--line);
-  border-left: 3px solid var(--team, var(--papaya));
-  background: linear-gradient(
-    170deg,
-    color-mix(in oklch, var(--team, var(--papaya)) 20%, transparent) 0%,
-    transparent 62%
-  );
-  cursor: pointer;
-  text-align: left;
-}
-
-.rail__platetop {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--s-2);
-  margin-bottom: var(--s-1);
-}
-
-.rail__num {
-  display: inline-grid;
-  place-items: center;
-  min-width: 2em;
-  padding: 0.08em 0.34em;
-  background: var(--team, var(--papaya));
-  color: oklch(0.15 0.01 250);
-  font-size: var(--t-sm);
-  font-weight: 700;
-  border-radius: var(--radius);
-}
-
-.rail__acr {
-  font-family: var(--display);
-  font-size: var(--t-xl);
-  font-weight: 700;
-  letter-spacing: -0.02em;
-  line-height: 1;
-  color: var(--ink);
-}
-
-.rail__name { font-size: var(--t-3xs); color: var(--ink-2); line-height: 1.25; }
-.rail__team { font-size: var(--t-3xs); color: var(--ink-3); }
-
-.rail__swap {
-  margin-top: var(--s-1);
-  font-size: var(--t-3xs);
-  color: var(--ink-3);
-  opacity: 0;
-  transition: opacity var(--d-fast) var(--ease-out-expo);
-}
-
-.rail__plate:hover .rail__swap,
-.rail__plate:focus-visible .rail__swap { opacity: 1; color: var(--papaya); }
-
-.rail__nav { display: flex; flex-direction: column; gap: 2px; }
-
-.rail__link {
-  display: flex;
-  flex-direction: column;
-  gap: 1px;
-  padding: var(--s-1) var(--s-3);
-  border-left: 2px solid transparent;
-  text-decoration: none;
-}
-
-.rail__link b { font-size: var(--t-xs); font-weight: 600; color: var(--ink-2); }
-.rail__link .muted { font-size: var(--t-3xs); }
-.rail__link:hover b { color: var(--ink); }
-
-.rail__link.is-on {
-  border-left-color: var(--f1-red);
-  background: var(--surface);
-}
-.rail__link.is-on b { color: var(--ink); }
-
-.rail__section { display: flex; flex-direction: column; gap: var(--s-1); padding: 0 var(--s-2); }
-
-.rail__head {
-  display: flex;
-  justify-content: space-between;
-  margin: 0;
-  padding: 0 var(--s-1);
-  font-family: var(--display);
-  font-size: var(--t-3xs);
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--ink-3);
-}
-
-.rail__alerts { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 1px; }
-
-.rail__alert {
-  width: 100%;
-  display: grid;
-  grid-template-columns: 26px 1fr auto;
-  gap: var(--s-2);
-  align-items: center;
-  padding: 3px var(--s-1);
-  border-radius: var(--radius);
-  background: transparent;
-  cursor: pointer;
-  text-align: left;
-}
-
-.rail__alert:hover { background: var(--surface); }
-.rail__alert.is-selected { background: var(--surface-2); }
-.rail__lap { font-size: var(--t-3xs); color: var(--ink-3); }
-.rail__label { font-size: var(--t-3xs); font-weight: 700; }
-.rail__z { font-size: var(--t-3xs); color: var(--ink-2); }
-
-.rail__tools {
-  margin-top: auto;
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-  padding: var(--s-3) var(--s-3) 0;
-  border-top: 1px solid var(--line);
-}
-
-.rail__tool { display: flex; align-items: center; gap: var(--s-2); font-size: var(--t-3xs); color: var(--ink-2); }
-
-@media (max-width: 900px) {
-  .app { flex-direction: column; }
-  .rail { width: auto; height: auto; position: static; flex-direction: row; flex-wrap: wrap; align-items: center; }
-  .rail__section, .rail__tools { display: none; }
-  .rail__nav { flex-direction: row; }
-  .rail__plate { width: auto; border-bottom: none; padding-bottom: var(--s-1); }
-  .rail__name, .rail__team, .rail__swap { display: none; }
-}
-
-/* --- transport bar ---------------------------------------------------------- */
-
-.transport {
-  display: flex;
-  align-items: center;
-  gap: var(--s-3);
-  padding: var(--s-2) var(--s-4);
-  background: var(--surface-2);
-  border-bottom: 1px solid var(--line);
-}
-
-.transport__play {
-  width: 28px;
-  height: 28px;
-  flex: none;
-  display: grid;
-  place-items: center;
-  border: 1px solid var(--line-bright);
-  border-radius: var(--radius);
-  background: var(--surface);
-  color: var(--ink);
-  cursor: pointer;
-}
-
-.transport__play:hover:not(:disabled) { border-color: var(--papaya); color: var(--papaya); }
-.transport__play:disabled { opacity: 0.4; cursor: not-allowed; }
-
-.transport__clock { font-size: var(--t-md); font-weight: 700; }
-.transport__lap { font-size: var(--t-3xs); color: var(--ink-3); }
-.transport__count { margin-left: auto; font-size: var(--t-3xs); color: var(--ink-3); white-space: nowrap; }
-
-.transport__scrub { flex: 1; position: relative; min-width: 120px; display: flex; align-items: center; }
-.transport__scrub input { width: 100%; accent-color: var(--papaya); }
-
-/* Radio arrivals along the scrub. pointer-events off so they never block a drag. */
-.transport__tick {
-  position: absolute;
-  top: 2px;
-  width: 1px;
-  height: 9px;
-  background: var(--line-bright);
-  pointer-events: none;
-}
-
-.transport__speeds { display: flex; gap: 2px; }
-
-.transport__speed {
-  padding: 2px var(--s-2);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  background: var(--surface);
-  color: var(--ink-3);
-  font-family: var(--mono);
-  font-size: var(--t-3xs);
-  cursor: pointer;
-}
-
-.transport__speed.is-on { border-color: var(--papaya); color: var(--papaya); }
-
-/* --- race mode -------------------------------------------------------------- */
-
-.race { flex: 1; display: grid; grid-template-columns: 1fr 264px; min-height: 0; }
-
-@media (max-width: 1100px) {
-  .race { grid-template-columns: 1fr; }
-}
-
-/* Race Mode is a cockpit, not a document: it fills the viewport exactly and never
-   scrolls the page, so the map is always whole. */
-.app--race { height: 100vh; overflow: hidden; }
-
-.race__map {
-  position: relative;
-  min-width: 0;
-  min-height: 0;
-  padding: var(--s-3);
-  display: flex;
-  flex-direction: column;
-}
-
-/* `height: auto` on a tall circuit made the SVG resolve to its own aspect ratio and
-   overflow the column — Hungaroring is taller than it is wide, so all but one car ended
-   up below the fold. A definite height plus the default `xMidYMid meet` scales the whole
-   track down to fit instead, letterboxing rather than clipping. */
-.race__svg { width: 100%; height: 100%; min-height: 0; flex: 1; }
-
-.race__bed { stroke: oklch(0.30 0 0); stroke-width: 15; }
-.race__track { stroke: oklch(0.64 0 0); stroke-width: 5; }
-
-.race__dot { stroke: var(--bg); stroke-width: 1.5; }
-.race__dot.is-active { stroke: var(--ink); stroke-width: 2; }
-
-.race__acr {
-  font-family: var(--mono);
-  font-size: 10px;
-  fill: var(--ink-2);
-  pointer-events: none;
 }
 
 /* --- race simulation -------------------------------------------------------- */
@@ -3226,51 +2824,6 @@
   pointer-events: none;
 }
 
-.race__caption, .race__note {
-  margin: var(--s-2) 0 0;
-  font-size: var(--t-3xs);
-  line-height: 1.6;
-  max-width: 92ch;
-}
-
-.race__feed {
-  border-left: 1px solid var(--line);
-  background: var(--well);
-  display: flex;
-  flex-direction: column;
-  min-height: 0;
-}
-
-.race__feedhead {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--s-2);
-  padding: var(--s-2) var(--s-3);
-  background: var(--surface-2);
-  border-bottom: 1px solid var(--line);
-}
-
-.race__feedlist { list-style: none; margin: 0; padding: 0; overflow-y: auto; }
-
-.race__feedrow {
-  width: 100%;
-  display: grid;
-  grid-template-columns: 34px 1fr auto;
-  gap: var(--s-2);
-  align-items: center;
-  padding: var(--s-2) var(--s-3);
-  border-bottom: 1px solid var(--line);
-  border-left: 2px solid var(--team);
-  background: transparent;
-  cursor: pointer;
-  text-align: left;
-}
-
-.race__feedrow:hover { background: var(--surface); }
-.race__feedacr { font-size: var(--t-3xs); font-weight: 700; color: var(--team); }
-.race__feedstate { font-size: var(--t-3xs); }
-.race__feedconf { font-size: var(--t-3xs); }
 .racesim__calls {
   list-style: none;
   margin: 0;
@@ -3315,381 +2868,3 @@
   .racesim__ring { animation: none; opacity: 0.9; }
   .racesim__dot { transition: none; }
 }
-
-/* --- Adversarial Mode (C5) -------------------------------------------------
-   The sliders are the only controls in the product that change a reading, so they are
-   deliberately plain: no gradient fills, no value bubbles. The thing worth looking at is
-   the confidence ring collapsing, not the widget doing it. */
-
-.adv__sliders {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
-  gap: var(--s-4) var(--s-5);
-  margin: 0 0 var(--s-4);
-  padding: 0;
-  list-style: none;
-}
-
-.adv__slider { display: grid; gap: var(--s-1); }
-
-.adv__label {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: var(--s-2);
-  font-size: var(--t-2xs);
-}
-
-/* The stop reads as data, because it is: "0 dB" and "10%" are the actual settings the
-   grid was scored at, not labels for a feeling. */
-.adv__stop { font-family: var(--data); color: var(--ink-2); }
-
-.adv__slider input[type='range'] {
-  width: 100%;
-  height: 1.5rem;
-  margin: 0;
-  background: transparent;
-  cursor: pointer;
-  -webkit-appearance: none;
-  appearance: none;
-}
-
-.adv__slider input[type='range']::-webkit-slider-runnable-track {
-  height: 2px;
-  background: var(--line-bright);
-}
-
-.adv__slider input[type='range']::-webkit-slider-thumb {
-  -webkit-appearance: none;
-  appearance: none;
-  width: 0.75rem;
-  height: 0.75rem;
-  margin-top: -0.3125rem;
-  border-radius: 50%;
-  background: var(--papaya);
-}
-
-.adv__slider input[type='range']::-moz-range-track {
-  height: 2px;
-  background: var(--line-bright);
-}
-
-.adv__slider input[type='range']::-moz-range-thumb {
-  width: 0.75rem;
-  height: 0.75rem;
-  border: none;
-  border-radius: 50%;
-  background: var(--papaya);
-}
-
-.adv__slider input[type='range']:focus-visible { outline: 2px solid var(--papaya); outline-offset: 4px; }
-
-.adv__why { font-size: var(--t-3xs); line-height: 1.4; }
-
-.adv__protocol,
-.adv__note,
-.adv__channels {
-  font-size: var(--t-3xs);
-  line-height: 1.5;
-  margin: var(--s-3) 0 0;
-}
-
-.adv__protocol {
-  margin: 0 0 var(--s-4);
-  padding-top: var(--s-3);
-  border-top: 1px solid var(--line);
-}
-
-.adv__reading { display: grid; gap: var(--s-4); }
-
-.adv__audio {
-  display: flex;
-  align-items: center;
-  gap: var(--s-3);
-  margin-top: var(--s-4);
-  font-size: var(--t-3xs);
-}
-
-.adv__play {
-  flex: none;
-  padding: var(--s-2) var(--s-3);
-  border: 1px solid var(--line-bright);
-  border-radius: 2px;
-  background: var(--surface-2);
-  color: var(--ink);
-  font-family: var(--ui);
-  font-size: var(--t-2xs);
-  cursor: pointer;
-}
-
-.adv__play:hover:not(:disabled) { border-color: var(--papaya); color: var(--papaya); }
-.adv__play:disabled { opacity: 0.45; cursor: default; }
-
-/* The channel-difference note is an admission, so it gets the muted treatment rather than
-   a warning colour — it is not a fault, and dressing it as one would be its own distortion. */
-.adv__channels {
-  padding: var(--s-3);
-  border-left: 2px solid var(--line-bright);
-  background: var(--well);
-}
-
-/* --- Add a session (C1) ----------------------------------------------------
-   Sits at the foot of the picker, below a rule, because it is a different KIND of action
-   from choosing a row: everything above reads what exists, this one makes something new. */
-
-/* Restored. These rules were removed when the dropdown was replaced by the
-   character-select overlay (DriverSelect.jsx), but the component came back in the
-   reconciliation without them — so it rendered as an unstyled list of every race and
-   driver in the corpus, which is what production has been showing. The picker is not
-   dead code: it also carries the add-a-race ingest below. */
-/* --- session picker ------------------------------------------------------
-   A native <select> cannot show a face, a livery or a flagged count, and those
-   three are the whole basis of the choice. Grouped by race, because two drivers
-   are only comparable inside one. */
-
-.racepick { position: relative; }
-
-.racepick__trigger {
-  display: flex;
-  align-items: center;
-  gap: var(--s-2);
-  padding: var(--s-1) var(--s-3);
-  border: 1px solid var(--line-bright);
-  border-radius: var(--radius);
-  background: var(--surface);
-  font-family: var(--display);
-  font-size: var(--t-sm);
-  font-weight: 700;
-  letter-spacing: -0.01em;
-  color: var(--ink);
-  transition: border-color var(--d-fast) var(--ease-out-expo),
-    background var(--d-fast) var(--ease-out-expo);
-}
-
-.racepick__trigger:hover,
-.racepick__trigger.is-open {
-  border-color: var(--f1-red);
-  background: color-mix(in oklab, var(--f1-red) 12%, var(--surface));
-}
-
-.racepick__trigger-label {
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
-.racepick__year { color: var(--ink-3); font-family: var(--mono); font-size: var(--t-2xs); }
-.racepick__flag { font-size: var(--t-md); line-height: 1; }
-
-.racepick__chev {
-  color: var(--ink-3);
-  transition: transform var(--d-fast) var(--ease-out-expo);
-}
-
-.racepick__trigger.is-open .racepick__chev { transform: rotate(180deg); }
-
-.racepick__menu {
-  position: absolute;
-  top: calc(100% + 6px);
-  right: 0;
-  min-width: 340px;
-  max-height: min(68vh, 560px);
-  overflow-y: auto;
-  overscroll-behavior: contain;
-  z-index: var(--z-overlay);
-  background: var(--surface);
-  border: 1px solid var(--f1-red);
-  border-radius: var(--radius);
-  box-shadow: 0 18px 44px oklch(0.08 0.01 250 / 0.72);
-  animation: racepick-in var(--d-fast) var(--ease-out-expo);
-  text-align: left;
-}
-
-@keyframes racepick-in {
-  from { opacity: 0; transform: translateY(-6px); }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .racepick__menu { animation: none; }
-}
-
-.racepick__grouphead {
-  display: flex;
-  align-items: center;
-  gap: var(--s-2);
-  padding: var(--s-2) var(--s-3);
-  position: sticky;
-  top: 0;
-  background: var(--surface-2);
-  border-bottom: 1px solid var(--line);
-  font-size: var(--t-2xs);
-}
-
-.racepick__group + .racepick__group .racepick__grouphead { border-top: 1px solid var(--line); }
-
-.racepick__gp {
-  font-family: var(--display);
-  font-weight: 700;
-  letter-spacing: -0.01em;
-}
-
-.racepick__drivers {
-  margin-left: auto;
-  font-size: var(--t-3xs);
-  color: var(--ink-3);
-}
-
-.racepick__row {
-  display: flex;
-  align-items: center;
-  gap: var(--s-3);
-  width: 100%;
-  padding: var(--s-2) var(--s-3);
-  text-align: left;
-  border: 1px solid transparent;
-  transition: background var(--d-fast) var(--ease-out-expo),
-    border-color var(--d-fast) var(--ease-out-expo);
-}
-
-/* The livery reads from the row fill and from the acronym, which is already in `--team`.
-   A stripe was a third statement of the same fact, in the one place nobody was looking. */
-.racepick__row:hover,
-.racepick__row:focus-visible {
-  background: color-mix(in oklch, var(--team) 16%, transparent);
-}
-
-.racepick__row.is-selected {
-  background: color-mix(in oklch, var(--team) 22%, transparent);
-  border-color: color-mix(in oklch, var(--team) 60%, transparent);
-}
-
-.racepick__who {
-  display: flex;
-  flex-direction: column;
-  min-width: 0;
-  line-height: 1.25;
-}
-
-.racepick__acr {
-  font-family: var(--display);
-  font-size: var(--t-md);
-  font-weight: 700;
-  letter-spacing: -0.02em;
-  color: var(--team);
-}
-
-.racepick__team {
-  font-size: var(--t-3xs);
-  letter-spacing: 0.01em;
-  color: var(--ink-3);
-}
-
-.racepick__counts {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  gap: 2px;
-  margin-left: auto;
-  font-size: var(--t-3xs);
-  white-space: nowrap;
-}
-
-/* The one reason to switch driver-weekend, so it carries the alert hue rather than
-   the livery — this is a reading, not identity. */
-.racepick__flagged {
-  padding: 1px var(--s-2);
-  border: 1px solid color-mix(in oklch, var(--q-stressed) 55%, transparent);
-  background: color-mix(in oklch, var(--q-stressed) 18%, transparent);
-  color: var(--q-stressed);
-  border-radius: 999px;
-  font-weight: 700;
-}
-
-/* Replaces the flagged count on the row already loaded: what is on screen is not a
-   reason to switch, and leaving both would read as two competing calls to action. */
-.racepick__viewing {
-  padding: 1px var(--s-2);
-  border-radius: 999px;
-  background: var(--team);
-  color: oklch(0.16 0.01 250);
-  font-weight: 700;
-  letter-spacing: 0.01em;
-}
-
-@media (max-width: 560px) {
-  .racepick__menu { min-width: min(88vw, 340px); }
-}
-
-.racepick__add {
-  padding: var(--s-3) var(--s-4) var(--s-4);
-  border-top: 1px solid var(--line);
-  background: var(--well);
-}
-
-.racepick__addhead {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: var(--s-3);
-  margin-bottom: var(--s-2);
-}
-
-.racepick__addtitle { font-size: var(--t-2xs); font-weight: 600; }
-
-/* The disabled state is labelled, not merely greyed: "why is this off" is answered on the
-   chip rather than left to a hover or a guess. */
-.racepick__addbadge {
-  font-size: var(--t-3xs);
-  color: var(--ink-3);
-  border: 1px solid var(--line);
-  border-radius: 2px;
-  padding: 1px var(--s-2);
-}
-
-.racepick__add p { font-size: var(--t-3xs); line-height: 1.5; margin: 0; }
-
-.racepick__addform { display: flex; gap: var(--s-2); flex-wrap: wrap; }
-
-.racepick__addform input {
-  flex: 1 1 9rem;
-  min-width: 0;
-  padding: var(--s-2);
-  border: 1px solid var(--line);
-  border-radius: 2px;
-  background: var(--surface);
-  color: var(--ink);
-  font-family: var(--data);
-  font-size: var(--t-3xs);
-}
-
-.racepick__addform input:focus-visible { outline: 2px solid var(--papaya); outline-offset: 1px; }
-
-.racepick__addform button {
-  flex: none;
-  padding: var(--s-2) var(--s-3);
-  border: 1px solid var(--line-bright);
-  border-radius: 2px;
-  background: var(--surface-2);
-  color: var(--ink);
-  font-family: var(--ui);
-  font-size: var(--t-3xs);
-  cursor: pointer;
-}
-
-.racepick__addform button:disabled { opacity: 0.45; cursor: default; }
-
-.racepick__addjob { margin-top: var(--s-3); font-size: var(--t-3xs); }
-.racepick__addstate { text-transform: uppercase; letter-spacing: 0.04em; font-weight: 600; }
-.racepick__addstate--running { color: var(--papaya); }
-.racepick__addstate--done { color: var(--sector-green); }
-.racepick__addstate--failed { color: var(--f1-red-ink); }
-
-.racepick__addlog {
-  margin: var(--s-2) 0 0;
-  padding-left: var(--s-4);
-  color: var(--ink-3);
-  font-size: var(--t-3xs);
-  line-height: 1.45;
-}
-
-.racepick__adderror { margin-top: var(--s-2); color: var(--f1-red-ink); }
