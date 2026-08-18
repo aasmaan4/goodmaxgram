@@ -108,17 +108,47 @@ class FixtureStore:
     def session(self, session_key: int, driver_number: int) -> dict | None:
         return self.sessions.get(self._key(session_key, driver_number))
 
+    # Keep in step with the catalog builder in frontend/scripts/sync-fixtures.mjs. These
+    # are the same listing seen through two doors: `/clips` when a backend is configured,
+    # `catalog.json` when it is not, and api.js swaps one for the other without telling
+    # anything downstream. They must therefore agree on SHAPE, not merely on content.
+    INDEX_IDENTITY = (
+        "clip_id", "driver_id", "driver_number", "driver_acronym", "driver_full_name",
+        "team_name", "headshot_url", "grand_prix", "race_id", "session_key",
+        "session_date", "message_timestamp_utc", "lap_number",
+    )
+
     def index(self) -> list[dict]:
-        """The /clips listing. Deliberately thin — the UI paginates on this."""
+        """The /clips listing: one clip-shaped summary per clip.
+
+        Thin on purpose — no waveform, no contributions, no per-lap arrays; those arrive
+        with the one session on screen. But CLIP-SHAPED, with the real `identity` /
+        `fusion` / `context` paths, because that is what every corpus-wide view reads.
+
+        It used to return flat rows (`clip_id`, `label`, `duration_s`, ...). That was fine
+        while the client fetched every full fixture up front and only used this to know
+        what existed. Once the corpus reached 977 clips that fan-out died with
+        ERR_INSUFFICIENT_RESOURCES, and the client switched to reading summaries directly
+        — at which point a flat row meant `c.identity` was undefined, `sessionKeyOf` threw
+        on the first one, and the dashboard showed its error state for every visitor with
+        a backend configured. The offline path survived only because `catalog.json` had
+        been built clip-shaped from the start.
+        """
         rows = []
         for payload in self.clips.values():
-            ident, fusion = payload["identity"], payload["fusion"]
+            ident = payload["identity"]
+            fusion = payload["fusion"]
             rows.append({
-                "clip_id": ident["clip_id"],
-                "driver_id": ident["driver_id"],
-                "lap_number": ident["lap_number"],
-                "label": fusion["label"],
-                "confidence": fusion["confidence"],
-                "duration_s": ident["duration_s"],
+                "identity": {k: ident.get(k) for k in self.INDEX_IDENTITY},
+                "fusion": {
+                    "label": fusion.get("label"),
+                    "arousal": fusion.get("arousal"),
+                    "valence": fusion.get("valence"),
+                    "confidence": fusion.get("confidence"),
+                },
+                "context": {"track_position": (payload.get("context") or {}).get("track_position")},
             })
-        return sorted(rows, key=lambda r: (r["lap_number"] is None, r["lap_number"]))
+        return sorted(
+            rows,
+            key=lambda r: (r["identity"]["lap_number"] is None, r["identity"]["lap_number"] or 0),
+        )

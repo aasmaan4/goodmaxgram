@@ -37,6 +37,13 @@ jobs:
       - name: advisor unit tests
         run: python eval/test_advisor.py
 
+      # The live index and the offline catalog are the same listing through two doors.
+      # api.js swaps one for the other silently, so a shape drift between them breaks the
+      # dashboard for exactly the visitors who have a backend configured — and leaves the
+      # demo path, the one that gets looked at, working fine.
+      - name: /clips and catalog.json agree on shape
+        run: python eval/test_index_shape.py
+
       - name: schema validation (mocks)
         run: python scripts/03_validate_schema.py
 
@@ -83,5 +90,8 @@ jobs:
       - name: build
         run: npm --prefix frontend run build
 
-      - name: replay transport tests
+      # A green build is not a rendering app: an undefined identifier inside JSX compiles
+      # to a plain reference, so a missing import ships a blank page. test-jsx-refs.mjs
+      # runs first inside `npm test` for that reason.
+      - name: frontend tests (jsx refs, replay transport, field)
         run: npm --prefix frontend test

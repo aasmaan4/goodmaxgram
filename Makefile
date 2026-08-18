@@ -25,7 +25,7 @@ help:
 	@echo "make sweep     re-ingest and re-score the whole corpus (slow, hits OpenF1)"
 	@echo "make audio     transcode the scored clips for in-app playback"
 	@echo "make field     fetch + pack every driver's positions for Race Simulation (slow first run)"
-	@echo "make test      fusion unit tests — the four fixes must stay fixed"
+	@echo "make test      unit tests — fusion, correlation, comms, index shape"
 	@echo "make survey    re-run the dataset survey (cached; delete the parquet to refetch)"
 	@echo "make join      re-run the dataset<->OpenF1 join verification"
 	@echo "make join RACE=2023_Monaco_Grand_Prix DRIVER=CARSAI01"
@@ -151,6 +151,7 @@ test:
 	$(PY) eval/test_fusion.py
 	$(PY) eval/test_correlate.py
 	$(PY) eval/test_advisor.py
+	$(PY) eval/test_index_shape.py
 
 survey:
 	$(PY) scripts/00_survey_dataset.py
