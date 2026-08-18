@@ -56,7 +56,8 @@ LABELS = {
     "2": "STRESSED",
     "3": "FATIGUED",
     "4": "ENERGISED",
-    "5": "UNCERTAIN",
+    "5": "SPLIT",
+    "6": "NO_SIGNAL",
 }
 
 HELP = """
@@ -64,7 +65,8 @@ HELP = """
   2 STRESSED    activated + negative: fast, sharp, loud, clipped
   3 FATIGUED    depleted + negative: slow, flat, quiet, gappy   <- our differentiator
   4 ENERGISED   activated + positive: fast but upbeat
-  5 UNCERTAIN   genuinely cannot tell, or not enough speech
+  5 SPLIT       genuinely cannot tell — the cues point different ways
+  6 NO_SIGNAL   not enough driver speech to judge at all
 
   r replay      t show transcript (recorded)     b back      s skip
   q save & quit
@@ -274,7 +276,7 @@ def report(race_id: str, driver_id: str) -> None:
         confident = [e for e in labels.values() if e["confidence"] >= 4]
         peeked = [e for e in labels.values() if e.get("saw_transcript")]
         print(f"\n{store['labeller']}: {len(labels)} labels")
-        for label in ("CALM", "STRESSED", "FATIGUED", "ENERGISED", "UNCERTAIN"):
+        for label in ("CALM", "STRESSED", "FATIGUED", "ENERGISED", "SPLIT", "NO_SIGNAL"):
             if counts.get(label):
                 print(f"    {label:<10} {counts[label]:>3}")
         print(f"  high confidence (>=4): {len(confident)}/{len(labels)}")

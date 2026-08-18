@@ -1,3 +1,4 @@
+import { isReadable, labelText } from '../lib/format'
 /**
  * How many independent channels support this moment.
  *
@@ -22,8 +23,8 @@ const CHANNELS = [
     label: 'Voice',
     detail: 'the reading itself',
     // Present whenever the pipeline was willing to commit to a label at all.
-    test: (clip) => clip.fusion.label !== 'UNCERTAIN' && clip.fusion.confidence > 0,
-    describe: (clip) => `${clip.fusion.label} at ${clip.fusion.confidence.toFixed(2)} confidence`,
+    test: (clip) => isReadable(clip.fusion.label) && clip.fusion.confidence > 0,
+    describe: (clip) => `${labelText(clip.fusion.label)} at ${clip.fusion.confidence.toFixed(2)} confidence`,
   },
   {
     key: 'car',

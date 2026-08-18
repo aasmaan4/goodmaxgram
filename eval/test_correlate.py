@@ -187,8 +187,8 @@ check("a confounded lap never reaches the top severity",
 
 # The important negative: a clip the fusion layer could not read must not assert anything.
 unread = correlate.build_alerts(
-    [clip(10, 2.0, valence=-0.9, label="UNCERTAIN", confidence=0.0)], alert_laps)
-check("an UNCERTAIN clip produces no alert", unread == [], f"got {unread}")
+    [clip(10, 2.0, valence=-0.9, label="SPLIT", confidence=0.0)], alert_laps)
+check("an unreadable clip produces no alert", unread == [], f"got {unread}")
 
 zero_conf = correlate.build_alerts(
     [clip(10, 2.0, valence=-0.9, label="STRESSED", confidence=0.0)], alert_laps)
@@ -226,14 +226,14 @@ check("monotonically rising arousal ends with a rising trend",
 check("monotonically rising arousal starts with a falling trend",
       trends[0]["trend"] == "falling", f"got {trends[0]['trend']}")
 
-# UNCERTAIN clips should have trend=None
+# Unreadable clips should have trend=None
 uncertain_clips = [
     clip(1, 1.0),
-    {"arousal": None, "label": "UNCERTAIN", "confidence": 0.0, "lap_number": 5},
+    {"arousal": None, "label": "SPLIT", "confidence": 0.0, "lap_number": 5},
     clip(10, 1.5),
 ]
 uncertain_trends = correlate.session_trend(uncertain_clips)
-check("UNCERTAIN clip gets trend=None",
+check("unreadable clip gets trend=None",
       uncertain_trends[1]["trend"] is None, f"got {uncertain_trends[1]['trend']}")
 
 # Smoothing blends: second value should not be exactly the raw arousal

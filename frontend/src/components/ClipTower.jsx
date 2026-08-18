@@ -1,4 +1,4 @@
-import { QUADRANT, clockUTC, num } from '../lib/format'
+import { clockUTC, num, quadrantOf, labelText } from '../lib/format'
 
 /**
  * The timing tower: every scored clip, ranked, always visible.
@@ -13,7 +13,7 @@ export default function ClipTower({ clips = [], selectedId, onSelect }) {
   return (
     <ol className="tower" role="listbox" aria-label="Scored clips, ranked by deviation">
       {ranked.map((clip, i) => {
-        const quadrant = QUADRANT[clip.label] ?? QUADRANT.UNCERTAIN
+        const quadrant = quadrantOf(clip.label)
         const selected = clip.clip_id === selectedId
         return (
           <li key={clip.clip_id}>
@@ -29,7 +29,7 @@ export default function ClipTower({ clips = [], selectedId, onSelect }) {
               <span className="tower__lap num">
                 {clip.lap_number == null ? '—' : `L${clip.lap_number}`}
               </span>
-              <span className="tower__label">{clip.label}</span>
+              <span className="tower__label">{labelText(clip.label)}</span>
               <span className="tower__bar" aria-hidden="true">
                 <span
                   className="tower__bar-fill"

@@ -1188,7 +1188,7 @@
       "clip_id": "2024_Belgian_Grand_Prix_LANSTR01_18_20240728_151403",
       "message_timestamp_utc": "2024-07-28T13:14:24.222000+00:00",
       "lap_number": 6,
-      "label": "UNCERTAIN",
+      "label": "SPLIT",
       "arousal": 2.1369,
       "valence": 0.5849,
       "confidence": 0.151,
@@ -1260,7 +1260,7 @@
       "clip_id": "2024_Belgian_Grand_Prix_LANSTR01_18_20240728_160906",
       "message_timestamp_utc": "2024-07-28T14:09:31.703000+00:00",
       "lap_number": 36,
-      "label": "UNCERTAIN",
+      "label": "SPLIT",
       "arousal": 1.0626,
       "valence": 0.7865,
       "confidence": 0.0,
@@ -1789,12 +1789,12 @@
       }
     ],
     "method": "Pearson r on within-stint tyre-age-adjusted lap residuals (41 comparable laps; out-laps, pit laps and non-green laps excluded), paired at lap offsets -3..3. Two-sided permutation test, 10,000 shuffles, seed 20240721. Offsets with fewer than 3 pairs are omitted rather than reported.",
-    "caveat": "r=-1.0 at +1 laps, permutation p=0.1664, n=3 \u2014 suggestive, not significant. Co-occurrence, not causation. That row is the largest |r| of 4 offsets tested; no correction for multiple comparisons is applied, so its p is optimistic by roughly that factor. With n this small the permutation null is also coarse \u2014 p cannot go much below 1/n! \u2014 so treat every row here as a direction to investigate rather than a result."
+    "caveat": "r=-1.0 at +1 laps, permutation p=0.1664, n=3 — suggestive, not significant. Co-occurrence, not causation. That row is the largest |r| of 4 offsets tested; no correction for multiple comparisons is applied, so its p is optimistic by roughly that factor. With n this small the permutation null is also coarse — p cannot go much below 1/n! — so treat every row here as a direction to investigate rather than a result."
   },
   "cross_check": {
     "r": -0.56,
     "n": 3,
-    "note": "Voice arousal vs per-lap brake variance: r=-0.56, n=3, permutation p=0.6821. Pre-specified channel; throttle variance gives r=0.636 on the same laps. These are independent channels \u2014 one is a microphone, the other is the car \u2014 which is what makes agreement between them non-circular. At this n it is a direction to investigate, not evidence."
+    "note": "Voice arousal vs per-lap brake variance: r=-0.56, n=3, permutation p=0.6821. Pre-specified channel; throttle variance gives r=0.636 on the same laps. These are independent channels — one is a microphone, the other is the car — which is what makes agreement between them non-circular. At this n it is a direction to investigate, not evidence."
   },
   "alerts": [],
   "invisible_to_pace": {

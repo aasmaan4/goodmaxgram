@@ -1,4 +1,4 @@
-import { QUADRANT } from '../lib/format'
+import { isReadable, quadrantOf, labelText } from '../lib/format'
 
 /**
  * The per-driver baseline, demonstrated rather than asserted.
@@ -23,7 +23,7 @@ const MAX_HZ_GAP = 5
 export function findPair(clips) {
   const usable = clips
     .filter((c) => c.prosody?.f0_mean?.raw != null && c.prosody?.f0_mean?.z != null)
-    .filter((c) => c.fusion.label !== 'UNCERTAIN')
+    .filter((c) => isReadable(c.fusion.label))
     // C33: never demonstrate the baseline on a clip whose segment may not be the driver.
     // The whole argument is "this is the same person's normal", so a contaminated segment
     // would be showcasing the pipeline's worst open bug as if it were its best feature.
@@ -63,7 +63,7 @@ export default function SameVoice({ clips = [] }) {
     <div className="samevoice">
       <div className="samevoice__pair">
         {[a, b].map((clip) => {
-          const quadrant = QUADRANT[clip.fusion.label] ?? QUADRANT.UNCERTAIN
+          const quadrant = quadrantOf(clip.fusion.label)
           return (
             <div className="samevoice__side" key={clip.identity.clip_id}>
               <span className="samevoice__driver num">
@@ -85,7 +85,7 @@ export default function SameVoice({ clips = [] }) {
               </dl>
 
               <span className="samevoice__label" style={{ color: quadrant.color }}>
-                {clip.fusion.label}
+                {labelText(clip.fusion.label)}
               </span>
             </div>
           )

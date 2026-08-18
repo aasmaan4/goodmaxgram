@@ -221,7 +221,7 @@ The session is **2024 Hungarian GP · Lando Norris · 32 radio clips · 70 laps*
 |---|---|---|
 | **1. The dispute opens** | 1 | A position is contested; the driver reads **STRESSED** — high arousal, negative valence, against *his own baseline*. |
 | **2. Something else saw it too** | 2 | Race control logged `TURN 1 INCIDENT INVOLVING CAR 1 (VER)` **9.6 seconds before** this call. Corroboration from a channel that never heard the audio. **This is the strongest evidence in the demo — do not rush it.** |
-| **3. It declines to answer** | 56 | Confidence **0.00**, label **UNCERTAIN**. Not enough usable driver speech, so it refuses rather than guessing. This state is *designed*, and `eval/perturbation.py` tests that it holds on pure noise. |
+| **3. It declines to answer** | 56 | Confidence **0.00**, label **NO SIGNAL**. Not enough usable driver speech, so it refuses rather than guessing. This state is *designed*, and `eval/perturbation.py` tests that it holds on pure noise. |
 | **4. The peak** | 61 | Highest arousal of the session. Point at the contribution bars: "these are the exact `weight × z` values used to produce the number." |
 | **5. Listen to the last one** | 70 | **The payoff.** The words are *"well done, good load of points, congrats"* — and the voice reads **FATIGUED**. Press `P` and let them hear it. |
 
@@ -246,7 +246,7 @@ map. Then, deliberately, show a weakness. **Volunteering a limitation before a j
 worth more than any additional feature.** Good candidates:
 
 - A clip carrying `speaker_suspect` — including one that is in the guided tour.
-- The `UNCERTAIN` state from beat 3.
+- The `NO SIGNAL` state from beat 3.
 - The methodology page, and the line: *"there is no accuracy number for this product."*
 
 ### 11:00 – 12:30 — How we validated it without labels
@@ -315,7 +315,7 @@ effect is known in advance, and the output must move as predicted:
 
 ### Refusal tests
 
-Seven kinds of junk must each come back `UNCERTAIN` **with the correct reason** (`no_speech`), not
+Seven kinds of junk must each come back `NO SIGNAL` **with the correct reason** (`no_speech`), not
 merely uncertain: silence, white noise, a one-sample click, a DC offset, 0.3s of real speech,
 low-frequency engine rumble, and more. Refusing for the wrong reason does not count.
 

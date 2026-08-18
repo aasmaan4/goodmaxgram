@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import NavRail from './NavRail'
 import { teamColor } from '../lib/f1'
-import { QUADRANT } from '../lib/format'
+import { isReadable, quadrantOf, labelText } from '../lib/format'
 import { elapsed, sessionWindow, SPEEDS, toEpoch } from '../lib/replay'
 import { positionsAt } from '../lib/useGrid'
 
@@ -283,7 +283,7 @@ export default function RaceMode({
                 {placedCalls.map((call) => (
                   <g key={call.clip_id} className="race__car">
                     <circle cx={px(call.track_position.x)} cy={py(call.track_position.y)} r={CAR_R + 1}
-                            fill={(QUADRANT[call.label] ?? QUADRANT.UNCERTAIN).color}
+                            fill={(quadrantOf(call.label)).color}
                             className="race__dot" />
                     <text x={px(call.track_position.x) + 9} y={py(call.track_position.y) + 3.5}
                           className="race__acr">{call.acronym}</text>
@@ -323,7 +323,7 @@ export default function RaceMode({
                 </>
               )}
               {raceClips.length} radio calls in this race,{' '}
-              {raceClips.filter((c) => c.label !== 'UNCERTAIN').length} of them carrying a
+              {raceClips.filter((c) => isReadable(c.label)).length} of them carrying a
               reading.
             </p>
           </div>
@@ -335,7 +335,7 @@ export default function RaceMode({
             </div>
             <ul className="race__feedlist">
               {arrived.map((c) => {
-                const quadrant = QUADRANT[c.label] ?? QUADRANT.UNCERTAIN
+                const quadrant = quadrantOf(c.label)
                 return (
                   <li key={c.clip_id}>
                     <button type="button" className="race__feedrow"
@@ -343,7 +343,7 @@ export default function RaceMode({
                             onClick={() => onChoose(c.sessionKey)}>
                       <span className="race__feedacr num">{c.acronym}</span>
                       <span className="race__feedstate num" style={{ color: quadrant.color }}>
-                        {c.label}
+                        {labelText(c.label)}
                       </span>
                       <span className="race__feedconf num muted">
                         {c.confidence != null ? `${Math.round(c.confidence * 100)}%` : ''}

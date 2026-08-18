@@ -74,19 +74,59 @@
     "model_name": "vaderSentiment"
   },
   "fusion": {
-    "arousal": 0,
+    "arousal": 2.7798,
     "valence": 0.0844,
-    "label": "UNCERTAIN",
+    "label": "NO_SIGNAL",
     "confidence": 0.0,
     "uncertain_reason": "no_speech",
-    "contributions": [],
-    "strain": 0,
-    "strain_contributions": [],
+    "contributions": [
+      {
+        "feature": "f0_mean",
+        "weight": 0.375,
+        "z": 1.9799,
+        "signed_contribution": 0.7425
+      },
+      {
+        "feature": "f0_std",
+        "weight": 0.375,
+        "z": 2.415,
+        "signed_contribution": 0.9056
+      },
+      {
+        "feature": "rms_mean",
+        "weight": 0.25,
+        "z": 4.5268,
+        "signed_contribution": 1.1317
+      }
+    ],
+    "strain": -0.6057,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.3452,
+        "z": -0.343,
+        "signed_contribution": -0.1184
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.3095,
+        "z": -2.222,
+        "signed_contribution": -0.6877
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.3452,
+        "z": -0.5804,
+        "signed_contribution": 0.2004
+      }
+    ],
     "channel_mismatch": false,
     "effort_quality": null,
     "trend_arousal": 0.0,
     "trend_valence": -0.058,
-    "arousal_ci": null
+    "arousal_ci": null,
+    "baseline_source": "population",
+    "single_channel": true
   },
   "context": {
     "lap_duration": 103.454,

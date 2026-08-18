@@ -76,7 +76,7 @@
   "fusion": {
     "arousal": 1.0044,
     "valence": 0.3684,
-    "label": "UNCERTAIN",
+    "label": "SPLIT",
     "confidence": 0.237,
     "uncertain_reason": "low_confidence",
     "contributions": [
@@ -134,7 +134,9 @@
       "low": 0.5911,
       "high": 1.7905,
       "draws": 1000
-    }
+    },
+    "baseline_source": "driver",
+    "single_channel": false
   },
   "context": {
     "lap_duration": null,

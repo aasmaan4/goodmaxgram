@@ -74,19 +74,59 @@
     "model_name": "vaderSentiment"
   },
   "fusion": {
-    "arousal": 0,
+    "arousal": -0.5143,
     "valence": 0.3633,
     "label": "CALM",
-    "confidence": 0.4,
+    "confidence": 0.578,
     "uncertain_reason": null,
-    "contributions": [],
-    "strain": 0,
-    "strain_contributions": [],
+    "contributions": [
+      {
+        "feature": "f0_mean",
+        "weight": 0.375,
+        "z": -0.8313,
+        "signed_contribution": -0.3117
+      },
+      {
+        "feature": "f0_std",
+        "weight": 0.375,
+        "z": -0.1175,
+        "signed_contribution": -0.0441
+      },
+      {
+        "feature": "rms_mean",
+        "weight": 0.25,
+        "z": -0.6339,
+        "signed_contribution": -0.1585
+      }
+    ],
+    "strain": -0.0624,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.3452,
+        "z": -0.6147,
+        "signed_contribution": -0.2122
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.3095,
+        "z": -0.027,
+        "signed_contribution": -0.0084
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.3452,
+        "z": -0.4584,
+        "signed_contribution": 0.1582
+      }
+    ],
     "channel_mismatch": false,
     "effort_quality": null,
     "trend_arousal": 0.0,
     "trend_valence": 0.3709,
-    "arousal_ci": null
+    "arousal_ci": null,
+    "baseline_source": "population",
+    "single_channel": true
   },
   "context": {
     "lap_duration": 2014.652,

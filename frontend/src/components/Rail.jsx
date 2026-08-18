@@ -1,3 +1,4 @@
+import { isReadable } from '../lib/format'
 import ClipTower from './ClipTower'
 import { ROUTE, go } from '../lib/route'
 
@@ -33,7 +34,7 @@ export default function Rail({
   replay,
   onOpenPalette,
 }) {
-  const flagged = clips.filter((c) => c.label !== 'CALM' && c.label !== 'UNCERTAIN').length
+  const flagged = clips.filter((c) => c.label !== 'CALM' && isReadable(c.label)).length
 
   return (
     <aside className="rail" aria-label="Navigation and attention queue">

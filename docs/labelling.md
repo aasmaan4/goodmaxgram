@@ -48,7 +48,8 @@ Those two axes give four quadrants, plus an honest escape hatch:
 | `2` | **STRESSED** | activated **and** negative. Fast, sharp, loud, clipped, tight |
 | `3` | **FATIGUED** | depleted **and** negative. Slow, flat, quiet, gappy |
 | `4` | **ENERGISED** | activated **and** positive. Fast but upbeat, buoyant |
-| `5` | **UNCERTAIN** | genuinely cannot tell, or not enough speech to judge |
+| `5` | **SPLIT** | genuinely cannot tell — the cues point different ways |
+| `6` | **NO_SIGNAL** | not enough driver speech to judge at all |
 
 **`3 FATIGUED` is why this project exists.** Categorical emotion models have no class for
 it — they offer angry/happy/neutral/sad and nothing that captures *depleted*. It is
@@ -132,8 +133,10 @@ python scripts/05_label_clips.py --report
    covariate we must report. Words tell you *what* was said; you are rating *how*. Reserve
    it for audio you genuinely cannot make out.
 
-3. **Use `5 UNCERTAIN` freely.** A forced guess is worse than an honest abstention —
-   it poisons the set. Roughly a fifth landing on UNCERTAIN is normal and healthy.
+3. **Use `5 SPLIT` and `6 NO_SIGNAL` freely.** A forced guess is worse than an honest
+   abstention — it poisons the set. Roughly a fifth landing on one of the two is normal
+   and healthy. Keep them apart: `6` is about the recording, `5` is about the voice in it,
+   and the model is scored on the same distinction.
 
 4. **Confidence is about you.** "How sure am I of the label I just gave." Low-confidence
    labels get down-weighted, not discarded, so be honest. A `2` is useful information.

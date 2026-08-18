@@ -37,7 +37,7 @@ const laps = [
 const clips = [
   { clip_id: 'grid', message_timestamp_utc: iso(500), label: 'CALM', arousal: -0.2 },
   { clip_id: 'l1', message_timestamp_utc: iso(1050), label: 'STRESSED', arousal: 1.4 },
-  { clip_id: 'l3', message_timestamp_utc: iso(1200), label: 'UNCERTAIN', arousal: -2.0 },
+  { clip_id: 'l3', message_timestamp_utc: iso(1200), label: 'SPLIT', arousal: -2.0 },
 ]
 
 console.log('\nsession window')
@@ -112,7 +112,7 @@ check('CALM does not stop it', () => {
   assert.equal(isAlerting(clips[0]), false)
 })
 
-check('UNCERTAIN never stops it, however extreme the number', () => {
+check('a refusal never stops it, however extreme the number', () => {
   // -2.0 arousal would pass the magnitude test. The fusion layer could not read this
   // clip, so stopping the demo on it would be stopping on nothing.
   assert.equal(isAlerting(clips[2]), false)

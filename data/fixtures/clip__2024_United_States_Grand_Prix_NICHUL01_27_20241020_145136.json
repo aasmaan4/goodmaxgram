@@ -74,19 +74,71 @@
     "model_name": "vaderSentiment"
   },
   "fusion": {
-    "arousal": 0,
+    "arousal": -1.0772,
     "valence": -0.0147,
-    "label": "UNCERTAIN",
-    "confidence": 0.299,
-    "uncertain_reason": "low_confidence",
-    "contributions": [],
-    "strain": 0,
-    "strain_contributions": [],
+    "label": "FATIGUED",
+    "confidence": 0.431,
+    "uncertain_reason": null,
+    "contributions": [
+      {
+        "feature": "f0_mean",
+        "weight": 0.3,
+        "z": -0.7809,
+        "signed_contribution": -0.2343
+      },
+      {
+        "feature": "f0_std",
+        "weight": 0.3,
+        "z": -1.2701,
+        "signed_contribution": -0.381
+      },
+      {
+        "feature": "rms_mean",
+        "weight": 0.2,
+        "z": -1.381,
+        "signed_contribution": -0.2762
+      },
+      {
+        "feature": "pause_ratio",
+        "weight": -0.2,
+        "z": 0.9287,
+        "signed_contribution": -0.1857
+      }
+    ],
+    "strain": -0.0931,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.29,
+        "z": -0.9954,
+        "signed_contribution": -0.2887
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.26,
+        "z": 0.4907,
+        "signed_contribution": 0.1276
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.29,
+        "z": 0.2778,
+        "signed_contribution": -0.0806
+      },
+      {
+        "feature": "pause_ratio",
+        "weight": 0.16,
+        "z": 0.9287,
+        "signed_contribution": 0.1486
+      }
+    ],
     "channel_mismatch": false,
     "effort_quality": null,
     "trend_arousal": 0.0,
     "trend_valence": 0.2429,
-    "arousal_ci": null
+    "arousal_ci": null,
+    "baseline_source": "population",
+    "single_channel": true
   },
   "context": {
     "lap_duration": 122.271,
@@ -610,7 +662,7 @@
   },
   "advisory": {
     "radio_window": "OPEN",
-    "window_reason": "No restriction from this reading: the state reading was refused, not produced; confidence 0.299 is below the 0.35 floor; this driver's baseline is provisional, so the deviation is not reliable. Comms stay open deliberately \u2014 restricting a call on a reading this project has already called weak is the one failure that could do harm.",
+    "window_reason": "No restriction from this reading: this driver's baseline is provisional, so the deviation is not reliable. Comms stay open deliberately \u2014 restricting a call on a reading this project has already called weak is the one failure that could do harm.",
     "word_budget": 26,
     "intent": "information_request",
     "hazard_terms": [],

@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { loadSession, loadSessionDetail, loadSessionDetailLive, SOURCE, API_BASE, LIVE_API_BASE, hasLiveHost, sessionKeyOf } from './api'
-import { QUADRANT, clockUTC, num } from './lib/format'
+import { clockUTC, num, isReadable, quadrantOf } from './lib/format'
 import Panel from './components/Panel'
 import Playback from './components/Playback'
 import StatePanel from './components/StatePanel'
@@ -226,7 +226,7 @@ export default function App() {
       }
       const entry = seen.get(key)
       entry.count += 1
-      if (clip.fusion.label !== 'CALM' && clip.fusion.label !== 'UNCERTAIN') entry.flagged += 1
+      if (clip.fusion.label !== 'CALM' && isReadable(clip.fusion.label)) entry.flagged += 1
     }
     return [...seen.values()].sort((a, b) => b.count - a.count)
   }, [allClips])
@@ -461,7 +461,7 @@ export default function App() {
   if (!selected) return <LoadingShell />
 
   const identity = selected.identity
-  const quadrant = QUADRANT[selected.fusion.label] ?? QUADRANT.UNCERTAIN
+  const quadrant = quadrantOf(selected.fusion.label)
   // Replay has started but no radio has arrived yet.
   const awaiting = replay.active && !visibleSummaries.length
 
@@ -592,7 +592,7 @@ export default function App() {
             id="alerts"
             title="Alerts"
             tier="1"
-            meta={`${visibleSummaries.filter((c) => c.label !== 'CALM' && c.label !== 'UNCERTAIN').length} flagged of ${visibleSummaries.length} · ↑↓ to move`}
+            meta={`${visibleSummaries.filter((c) => c.label !== 'CALM' && isReadable(c.label)).length} flagged of ${visibleSummaries.length} · ↑↓ to move`}
           >
             <ClipTower clips={visibleSummaries} selectedId={selectedId} onSelect={select} />
           </Panel>

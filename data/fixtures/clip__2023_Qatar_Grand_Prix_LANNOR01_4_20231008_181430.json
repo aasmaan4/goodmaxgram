@@ -74,19 +74,59 @@
     "model_name": "vaderSentiment"
   },
   "fusion": {
-    "arousal": 0,
+    "arousal": -0.0164,
     "valence": 0.192,
-    "label": "UNCERTAIN",
-    "confidence": 0.224,
+    "label": "SPLIT",
+    "confidence": 0.323,
     "uncertain_reason": "low_confidence",
-    "contributions": [],
-    "strain": 0,
-    "strain_contributions": [],
+    "contributions": [
+      {
+        "feature": "f0_mean",
+        "weight": 0.375,
+        "z": 0.1359,
+        "signed_contribution": 0.051
+      },
+      {
+        "feature": "f0_std",
+        "weight": 0.375,
+        "z": 0.221,
+        "signed_contribution": 0.0829
+      },
+      {
+        "feature": "rms_mean",
+        "weight": 0.25,
+        "z": -0.6012,
+        "signed_contribution": -0.1503
+      }
+    ],
+    "strain": 1.1034,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.3452,
+        "z": 0.7707,
+        "signed_contribution": 0.266
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.3095,
+        "z": 1.5563,
+        "signed_contribution": 0.4817
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.3452,
+        "z": -1.0304,
+        "signed_contribution": 0.3557
+      }
+    ],
     "channel_mismatch": false,
     "effort_quality": null,
     "trend_arousal": 0,
     "trend_valence": 0.192,
-    "arousal_ci": null
+    "arousal_ci": null,
+    "baseline_source": "population",
+    "single_channel": true
   },
   "context": {
     "lap_duration": 91.099,
@@ -605,7 +645,7 @@
   },
   "advisory": {
     "radio_window": "OPEN",
-    "window_reason": "No restriction from this reading: the state reading was refused, not produced; confidence 0.224 is below the 0.35 floor; this driver's baseline is provisional, so the deviation is not reliable. Comms stay open deliberately \u2014 restricting a call on a reading this project has already called weak is the one failure that could do harm.",
+    "window_reason": "No restriction from this reading: the state reading was refused, not produced; confidence 0.323 is below the 0.35 floor; this driver's baseline is provisional, so the deviation is not reliable. Comms stay open deliberately \u2014 restricting a call on a reading this project has already called weak is the one failure that could do harm.",
     "word_budget": 26,
     "intent": "physical_strain",
     "hazard_terms": [],

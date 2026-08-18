@@ -2964,7 +2964,7 @@
       "clip_id": "2024_Austrian_Grand_Prix_MAXVER01_1_20240630_151622",
       "message_timestamp_utc": "2024-06-30T13:16:50.775000+00:00",
       "lap_number": 12,
-      "label": "UNCERTAIN",
+      "label": "SPLIT",
       "arousal": 2.7187,
       "valence": 0.3709,
       "confidence": 0.09,
@@ -3000,7 +3000,7 @@
       "clip_id": "2024_Austrian_Grand_Prix_MAXVER01_1_20240630_155908",
       "message_timestamp_utc": "2024-06-30T13:59:23.356000+00:00",
       "lap_number": 48,
-      "label": "UNCERTAIN",
+      "label": "SPLIT",
       "arousal": -0.3026,
       "valence": 0.0281,
       "confidence": 0.16,
@@ -3090,7 +3090,7 @@
       "clip_id": "2024_Austrian_Grand_Prix_MAXVER01_1_20240630_161721",
       "message_timestamp_utc": "2024-06-30T14:17:53.014000+00:00",
       "lap_number": 64,
-      "label": "UNCERTAIN",
+      "label": "SPLIT",
       "arousal": 2.6529,
       "valence": 0.0705,
       "confidence": 0.072,
@@ -3952,12 +3952,12 @@
       }
     ],
     "method": "Pearson r on within-stint tyre-age-adjusted lap residuals (63 comparable laps; out-laps, pit laps and non-green laps excluded), paired at lap offsets -3..3. Two-sided permutation test, 10,000 shuffles, seed 20240721. Offsets with fewer than 3 pairs are omitted rather than reported.",
-    "caveat": "r=0.855 at +3 laps, permutation p=0.215, n=4 \u2014 suggestive, not significant. Co-occurrence, not causation. That row is the largest |r| of 7 offsets tested; no correction for multiple comparisons is applied, so its p is optimistic by roughly that factor. With n this small the permutation null is also coarse \u2014 p cannot go much below 1/n! \u2014 so treat every row here as a direction to investigate rather than a result."
+    "caveat": "r=0.855 at +3 laps, permutation p=0.215, n=4 — suggestive, not significant. Co-occurrence, not causation. That row is the largest |r| of 7 offsets tested; no correction for multiple comparisons is applied, so its p is optimistic by roughly that factor. With n this small the permutation null is also coarse — p cannot go much below 1/n! — so treat every row here as a direction to investigate rather than a result."
   },
   "cross_check": {
     "r": 0.241,
     "n": 6,
-    "note": "Voice arousal vs per-lap brake variance: r=0.241, n=6, permutation p=0.6878. Pre-specified channel; throttle variance gives r=-0.193 on the same laps. These are independent channels \u2014 one is a microphone, the other is the car \u2014 which is what makes agreement between them non-circular. Leave-one-out r ranges -0.091 to 0.527: deleting one lap reverses the sign, so the direction of this result is decided by which lap you keep. Treat it as no result. Arousal also tracks lap number on its own (r=0.609), so part of this is a time confound: voice was sampled at the start and the end of the race, where fuel, tyres and traffic all differ. At this n it is a direction to investigate, not evidence."
+    "note": "Voice arousal vs per-lap brake variance: r=0.241, n=6, permutation p=0.6878. Pre-specified channel; throttle variance gives r=-0.193 on the same laps. These are independent channels — one is a microphone, the other is the car — which is what makes agreement between them non-circular. Leave-one-out r ranges -0.091 to 0.527: deleting one lap reverses the sign, so the direction of this result is decided by which lap you keep. Treat it as no result. Arousal also tracks lap number on its own (r=0.609), so part of this is a time confound: voice was sampled at the start and the end of the race, where fuel, tyres and traffic all differ. At this n it is a direction to investigate, not evidence."
   },
   "alerts": [],
   "invisible_to_pace": {

@@ -382,7 +382,7 @@
         "audio": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_150346__noise__4.mp3",
         "arousal": 1.4777,
         "valence": 0.0402,
-        "label": "UNCERTAIN",
+        "label": "NO_SIGNAL",
         "confidence": 0.0,
         "uncertain_reason": "no_speech",
         "contributions": [
@@ -670,7 +670,7 @@
         "audio": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_150346__clipping__4.mp3",
         "arousal": 3.8658,
         "valence": -0.0842,
-        "label": "UNCERTAIN",
+        "label": "SPLIT",
         "confidence": 0.095,
         "uncertain_reason": "low_confidence",
         "contributions": [
@@ -1108,7 +1108,7 @@
         "audio": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_150346__truncation__1.mp3",
         "arousal": 1.3169,
         "valence": -0.0547,
-        "label": "UNCERTAIN",
+        "label": "NO_SIGNAL",
         "confidence": 0.0,
         "uncertain_reason": "no_speech",
         "contributions": [
@@ -1170,7 +1170,7 @@
         "audio": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_150346__truncation__2.mp3",
         "arousal": 1.6258,
         "valence": -0.3608,
-        "label": "UNCERTAIN",
+        "label": "NO_SIGNAL",
         "confidence": 0.0,
         "uncertain_reason": "no_speech",
         "contributions": [
@@ -1232,7 +1232,7 @@
         "audio": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_150346__truncation__3.mp3",
         "arousal": 0.6152,
         "valence": -0.048,
-        "label": "UNCERTAIN",
+        "label": "NO_SIGNAL",
         "confidence": 0.0,
         "uncertain_reason": "no_speech",
         "contributions": [
@@ -1270,7 +1270,7 @@
         "audio": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_150346__truncation__4.mp3",
         "arousal": 0.4033,
         "valence": -0.1238,
-        "label": "UNCERTAIN",
+        "label": "NO_SIGNAL",
         "confidence": 0.0,
         "uncertain_reason": "no_speech",
         "contributions": [
@@ -1304,5 +1304,5 @@
     ]
   },
   "ser": true,
-  "source": "scripts/20_perturbation_grid.py \u2014 perturbations applied to the spliced driver audio and re-scored through backend/fusion.py against the session's own untouched baseline. Precomputed: no inference at demo time."
+  "source": "scripts/20_perturbation_grid.py — perturbations applied to the spliced driver audio and re-scored through backend/fusion.py against the session's own untouched baseline. Precomputed: no inference at demo time."
 }

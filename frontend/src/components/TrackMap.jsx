@@ -1,5 +1,5 @@
 import { useMemo } from 'react'
-import { QUADRANT } from '../lib/format'
+import { quadrantOf, labelText } from '../lib/format'
 import { makeProjection } from '../lib/track'
 
 /**
@@ -55,8 +55,8 @@ export function traceOutline(outline) {
   return ordered.map((p, i) => ({ ...p, breakBefore: gapAt.has(i) }))
 }
 
-const colorByQuadrant = (clip) => (QUADRANT[clip.label] ?? QUADRANT.UNCERTAIN).color
-const titleByQuadrant = (clip) => `Lap ${clip.lap_number ?? '—'} · ${clip.label}`
+const colorByQuadrant = (clip) => (quadrantOf(clip.label)).color
+const titleByQuadrant = (clip) => `Lap ${clip.lap_number ?? '—'} · ${labelText(clip.label)}`
 
 export default function TrackMap({
   outline = [], circuit = null, clips = [], selectedId, onSelect, live = false,

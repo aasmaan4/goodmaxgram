@@ -39,7 +39,7 @@ Russell and Piastri — switchable from the session picker. The demo follows the
    uncertainty stay visible rather than being polished away.
 5. **Try to break it.** The **Break it** panel under *Why* gives you four sliders — added noise,
    clipping, codec bitrate, truncation — and the reading degrades as you drag. Cut a transmission
-   to a tenth of its length and it goes `UNCERTAIN` rather than guessing. Twenty scored variants
+   to a tenth of its length and it goes `NO SIGNAL` rather than guessing. Twenty scored variants
    per clip, precomputed offline; the button plays the exact spliced audio the scorer measured.
 6. **See the whole grid.** **Race** mode puts all twenty cars on the traced circuit on real
    position data, with the radio arriving when it actually did. A scored call rings its car in the
@@ -83,7 +83,7 @@ rate-limited motorsport API.
 | Treating every loud driver alike | Normalises against that driver's own session baseline — and **shows it**: two clips 0.1 Hz apart on raw pitch, from different drivers, read CALM and ENERGISED. |
 | A mysterious alert | Displays the linear model's exact `weight × z` contribution for each signal — on both axes. |
 | Ignoring race conditions | Places each alert beside tyre age, lap timing, weather, and track-status context. |
-| Hiding uncertainty | Marks insufficient speech, mixed channels, boundary joins, provisional baselines and recording-condition mismatches explicitly. |
+| Hiding uncertainty | Marks insufficient speech, mixed channels, boundary joins, provisional baselines, single-channel readings and recording-condition mismatches explicitly. Declining comes in two named kinds — `NO SIGNAL` (no readable voice in the transmission) and `SPLIT` (there was, and the channels disagreed) — because only the second is a statement about the driver. |
 | Stopping at a label | Makes exactly **one** call, about the radio channel rather than the driver: how much traffic they can absorb right now, and the message cut to fit. |
 
 ## How it works
@@ -140,8 +140,8 @@ Two rules keep it honest, and both are tested rather than asserted:
   (see [the report](eval/report.md)). Run it yourself with `make perturb`.
 - **It refuses seven different kinds of junk, and says which.** Silence, white noise, a
   one-sample click, a DC offset, a third of a second of real speech, low-frequency engine
-  rumble — each has to come back `UNCERTAIN` *with the reason* `no_speech`, not merely
-  uncertain. Refusing static because two channels happened to disagree is the right answer
+  rumble — each has to come back `NO SIGNAL` *with the reason* `no_speech`, not merely
+  refused. Refusing static because two channels happened to disagree is the right answer
   by luck, and it does not count. **Adding the engine-rumble row found the gate open
   again**: the speech floor had been set against white noise, which scores exactly zero, so
   any floor passed. Against aperiodic low-frequency energy — an open mic on a car — **21 of
@@ -185,7 +185,7 @@ Two rules keep it honest, and both are tested rather than asserted:
 - **You can break it yourself, on stage.** The known-answer tests above are ours; **Break it** is
   yours. Four sliders damage the audio — noise down to 0 dB SNR, clipping, a real MP3 round trip
   down to ~12 kbps, truncation to a tenth of the transmission — and the reading, the confidence and
-  the contribution bars move with them, arriving at `UNCERTAIN` rather than at a confident wrong
+  the contribution bars move with them, arriving at a refusal rather than at a confident wrong
   answer. It is a **lookup, not inference**: 20 variants per clip are scored offline by
   `make grid`, because a model load on conference wifi is exactly the kind of thing that fails in
   front of an audience. Each perturbation was swept **alone** and the panel says so — the

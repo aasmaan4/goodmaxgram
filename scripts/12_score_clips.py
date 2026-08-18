@@ -495,6 +495,11 @@ def score_session(race: str, driver: str, no_ser: bool = False, quiet: bool = Fa
             # was actually being scored against 7 — the flag would have been reassuring
             # about exactly the thing it exists to warn us about.
             baseline_n=len(driver_records) - 1,
+            # The raw values behind the same features, so fusion can fall back to the
+            # corpus prior for any z the driver has no baseline to produce. Without this a
+            # thin driver-session yields z=None on every feature, arousal collapses to a
+            # clean 0.0 and the clip is labelled CALM on no evidence.
+            raw_by_feature={name: values[index] for name, values in populations.items()},
         )
         flags["baseline_unstable"] = fused.pop("baseline_unstable")
         fused.pop("baseline_n")

@@ -76,9 +76,9 @@
   "fusion": {
     "arousal": 1.1091,
     "valence": 0.0,
-    "label": "UNCERTAIN",
-    "confidence": 0.324,
-    "uncertain_reason": "low_confidence",
+    "label": "ENERGISED",
+    "confidence": 0.446,
+    "uncertain_reason": null,
     "contributions": [
       {
         "feature": "f0_mean",
@@ -133,14 +133,16 @@
       }
     ],
     "channel_mismatch": false,
-    "effort_quality": null,
+    "effort_quality": "strained",
     "trend_arousal": 0.0968,
     "trend_valence": 0.0,
     "arousal_ci": {
       "low": 0.7334,
       "high": 2.3679,
       "draws": 1000
-    }
+    },
+    "baseline_source": "driver",
+    "single_channel": true
   },
   "context": {
     "lap_duration": 88.648,
@@ -233,18 +235,16 @@
     "waveform": null
   },
   "advisory": {
-    "radio_window": "OPEN",
-    "window_reason": "No restriction from this reading: the state reading was refused, not produced; confidence 0.324 is below the 0.35 floor. Comms stay open deliberately \u2014 restricting a call on a reading this project has already called weak is the one failure that could do harm.",
-    "word_budget": 26,
+    "radio_window": "CLOSED",
+    "window_reason": "High effort and the voice quality is degrading with it. The effort is being paid for, even though the driver does not sound unhappy about it.",
+    "word_budget": 6,
     "intent": "information_request",
     "hazard_terms": [],
     "downplay_terms": [],
-    "overrides": [
-      "degraded"
-    ],
+    "overrides": [],
     "action": {
-      "headline": "No reading to act on. If you need to know, ask \u2014 one closed question.",
-      "rationale": "The tool surfaced this moment and declined to draw a conclusion from it, which is the honest outcome and not a failure. But \"no reading\" is not the same as \"nothing to do\": the cheapest way to find out is a question the driver can answer in one word while driving \u2014 \"tyres okay?\", \"happy with balance?\" \u2014 and then listen to the answer rather than the words. The audio and the transcript are on screen for that."
+      "headline": "Answer with the number. No context around it.",
+      "rationale": "They asked, so answer \u2014 but at this effort level give data, not conversation."
     },
     "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }

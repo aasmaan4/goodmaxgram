@@ -1187,7 +1187,7 @@
       "clip_id": "2023_Spanish_Grand_Prix_CHALEC01_16_20230604_140602",
       "message_timestamp_utc": "2023-06-04T13:06:28.731000+00:00",
       "lap_number": 3,
-      "label": "UNCERTAIN",
+      "label": "NO_SIGNAL",
       "arousal": -0.9635,
       "valence": 0.5109,
       "confidence": 0.0,
@@ -1241,7 +1241,7 @@
       "clip_id": "2023_Spanish_Grand_Prix_CHALEC01_16_20230604_150047",
       "message_timestamp_utc": "2023-06-04T14:01:21.484000+00:00",
       "lap_number": 43,
-      "label": "UNCERTAIN",
+      "label": "SPLIT",
       "arousal": 1.0284,
       "valence": 0.149,
       "confidence": 0.278,
@@ -1259,7 +1259,7 @@
       "clip_id": "2023_Spanish_Grand_Prix_CHALEC01_16_20230604_150050",
       "message_timestamp_utc": "2023-06-04T14:01:21.906000+00:00",
       "lap_number": 43,
-      "label": "UNCERTAIN",
+      "label": "NO_SIGNAL",
       "arousal": -0.1091,
       "valence": 0.0252,
       "confidence": 0.0,
@@ -2043,12 +2043,12 @@
       }
     ],
     "method": "Pearson r on within-stint tyre-age-adjusted lap residuals (60 comparable laps; out-laps, pit laps and non-green laps excluded), paired at lap offsets -3..3. Two-sided permutation test, 10,000 shuffles, seed 20240721. Offsets with fewer than 3 pairs are omitted rather than reported.",
-    "caveat": "r=-0.843 at -3 laps, permutation p=0.4969, n=3 \u2014 suggestive, not significant. Co-occurrence, not causation. That row is the largest |r| of 5 offsets tested; no correction for multiple comparisons is applied, so its p is optimistic by roughly that factor. With n this small the permutation null is also coarse \u2014 p cannot go much below 1/n! \u2014 so treat every row here as a direction to investigate rather than a result."
+    "caveat": "r=-0.843 at -3 laps, permutation p=0.4969, n=3 — suggestive, not significant. Co-occurrence, not causation. That row is the largest |r| of 5 offsets tested; no correction for multiple comparisons is applied, so its p is optimistic by roughly that factor. With n this small the permutation null is also coarse — p cannot go much below 1/n! — so treat every row here as a direction to investigate rather than a result."
   },
   "cross_check": {
     "r": -0.401,
     "n": 3,
-    "note": "Voice arousal vs per-lap brake variance: r=-0.401, n=3, permutation p=0.8273. Pre-specified channel; throttle variance gives r=0.891 on the same laps. These are independent channels \u2014 one is a microphone, the other is the car \u2014 which is what makes agreement between them non-circular. Arousal also tracks lap number on its own (r=0.522), so part of this is a time confound: voice was sampled at the start and the end of the race, where fuel, tyres and traffic all differ. At this n it is a direction to investigate, not evidence."
+    "note": "Voice arousal vs per-lap brake variance: r=-0.401, n=3, permutation p=0.8273. Pre-specified channel; throttle variance gives r=0.891 on the same laps. These are independent channels — one is a microphone, the other is the car — which is what makes agreement between them non-circular. Arousal also tracks lap number on its own (r=0.522), so part of this is a time confound: voice was sampled at the start and the end of the race, where fuel, tyres and traffic all differ. At this n it is a direction to investigate, not evidence."
   },
   "alerts": [
     {
@@ -2095,7 +2095,7 @@
         "pace_residual_s": -0.187
       }
     ],
-    "note": "Of 1 flagged moments, lap time could only be compared on 1: the other 0 fell on out-laps, pit laps or non-green laps that pace analysis excludes. Of those 1, 1 sat within 0.24s of this session's median tyre-age-adjusted pace \u2014 inside its own noise band, so the timing screen gave no reason to look. This says what lap time did not surface; it does not say the voice reading was right."
+    "note": "Of 1 flagged moments, lap time could only be compared on 1: the other 0 fell on out-laps, pit laps or non-green laps that pace analysis excludes. Of those 1, 1 sat within 0.24s of this session's median tyre-age-adjusted pace — inside its own noise band, so the timing screen gave no reason to look. This says what lap time did not surface; it does not say the voice reading was right."
   },
   "meta": {
     "schema_version": "1.0.0",

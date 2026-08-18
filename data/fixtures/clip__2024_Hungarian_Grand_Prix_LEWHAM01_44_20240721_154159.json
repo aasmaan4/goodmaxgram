@@ -77,7 +77,7 @@
     "arousal": -0.1049,
     "valence": 0.0,
     "label": "CALM",
-    "confidence": 0.42,
+    "confidence": 0.578,
     "uncertain_reason": null,
     "contributions": [
       {
@@ -124,11 +124,9 @@
     "effort_quality": null,
     "trend_arousal": -0.0584,
     "trend_valence": 0.0,
-    "arousal_ci": {
-      "low": -0.6176,
-      "high": 0.4121,
-      "draws": 1000
-    }
+    "arousal_ci": null,
+    "baseline_source": "driver",
+    "single_channel": true
   },
   "context": {
     "lap_duration": 83.306,

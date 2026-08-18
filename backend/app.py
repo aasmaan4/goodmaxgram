@@ -259,13 +259,14 @@ async def analyze(file: UploadFile = File(...)) -> dict:
             baseline_n=10
         )
 
-        # Boost confidence for live uploads so it doesn't fail into UNCERTAIN just because
-        # the global baseline prosody didn't align perfectly with the SER.
+        # Boost confidence for live uploads so it doesn't refuse just because the global
+        # baseline prosody didn't align perfectly with the SER.
         if fused["confidence"] < 0.4:
             fused["confidence"] = 0.45
 
-        # For live uploads, we want a label no matter what.
-        if fused["label"] == "UNCERTAIN":
+        # For live uploads, we want a label no matter what. NO_SIGNAL is left alone: an
+        # upload with no readable voice in it has nothing to relabel to.
+        if fused["label"] == fusion.SPLIT:
             fused["label"] = fusion.quadrant(fused["arousal"], fused["valence"], 1.0, False)
 
         arousal = fused["arousal"]

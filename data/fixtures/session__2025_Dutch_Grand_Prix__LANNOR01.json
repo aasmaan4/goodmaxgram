@@ -1470,7 +1470,7 @@
       "clip_id": "2025_Dutch_Grand_Prix_LANNOR01_4_20250831_152858",
       "message_timestamp_utc": "2025-08-31T13:29:05.629000+00:00",
       "lap_number": 21,
-      "label": "UNCERTAIN",
+      "label": "NO_SIGNAL",
       "arousal": 0.8594,
       "valence": 0.4085,
       "confidence": 0.0,
@@ -1488,7 +1488,7 @@
       "clip_id": "2025_Dutch_Grand_Prix_LANNOR01_4_20250831_153447",
       "message_timestamp_utc": "2025-08-31T13:35:15.030000+00:00",
       "lap_number": 25,
-      "label": "UNCERTAIN",
+      "label": "SPLIT",
       "arousal": 2.5083,
       "valence": 0.8331,
       "confidence": 0.185,
@@ -1506,7 +1506,7 @@
       "clip_id": "2025_Dutch_Grand_Prix_LANNOR01_4_20250831_153649",
       "message_timestamp_utc": "2025-08-31T13:37:17.009000+00:00",
       "lap_number": 26,
-      "label": "UNCERTAIN",
+      "label": "SPLIT",
       "arousal": -1.1633,
       "valence": 0.1743,
       "confidence": 0.0,
@@ -1524,7 +1524,7 @@
       "clip_id": "2025_Dutch_Grand_Prix_LANNOR01_4_20250831_154510",
       "message_timestamp_utc": "2025-08-31T13:45:28.487000+00:00",
       "lap_number": 32,
-      "label": "UNCERTAIN",
+      "label": "NO_SIGNAL",
       "arousal": 0.0524,
       "valence": 0.0032,
       "confidence": 0.0,
@@ -2343,7 +2343,7 @@
         "pace_residual_s": 0.726
       }
     ],
-    "note": "Of 1 flagged moments, lap time could only be compared on 1: the other 0 fell on out-laps, pit laps or non-green laps that pace analysis excludes. Of those 1, 1 sat within 2.59s of this session's median tyre-age-adjusted pace \u2014 inside its own noise band, so the timing screen gave no reason to look. This says what lap time did not surface; it does not say the voice reading was right."
+    "note": "Of 1 flagged moments, lap time could only be compared on 1: the other 0 fell on out-laps, pit laps or non-green laps that pace analysis excludes. Of those 1, 1 sat within 2.59s of this session's median tyre-age-adjusted pace — inside its own noise band, so the timing screen gave no reason to look. This says what lap time did not surface; it does not say the voice reading was right."
   },
   "meta": {
     "schema_version": "1.0.0",

@@ -74,19 +74,59 @@
     "model_name": "vaderSentiment"
   },
   "fusion": {
-    "arousal": 0,
+    "arousal": 1.5909,
     "valence": 0.1339,
-    "label": "UNCERTAIN",
-    "confidence": 0.323,
-    "uncertain_reason": "low_confidence",
-    "contributions": [],
-    "strain": 0,
-    "strain_contributions": [],
+    "label": "ENERGISED",
+    "confidence": 0.359,
+    "uncertain_reason": null,
+    "contributions": [
+      {
+        "feature": "f0_mean",
+        "weight": 0.375,
+        "z": 1.9854,
+        "signed_contribution": 0.7445
+      },
+      {
+        "feature": "f0_std",
+        "weight": 0.375,
+        "z": -0.2689,
+        "signed_contribution": -0.1008
+      },
+      {
+        "feature": "rms_mean",
+        "weight": 0.25,
+        "z": 3.7887,
+        "signed_contribution": 0.9472
+      }
+    ],
+    "strain": -1.6604,
+    "strain_contributions": [
+      {
+        "feature": "jitter",
+        "weight": 0.3452,
+        "z": -0.4093,
+        "signed_contribution": -0.1413
+      },
+      {
+        "feature": "shimmer",
+        "weight": 0.3095,
+        "z": -1.654,
+        "signed_contribution": -0.5119
+      },
+      {
+        "feature": "hnr",
+        "weight": -0.3452,
+        "z": 2.9176,
+        "signed_contribution": -1.0072
+      }
+    ],
     "channel_mismatch": false,
-    "effort_quality": null,
+    "effort_quality": "clean",
     "trend_arousal": 0.0,
     "trend_valence": 0.2429,
-    "arousal_ci": null
+    "arousal_ci": null,
+    "baseline_source": "population",
+    "single_channel": true
   },
   "context": {
     "lap_duration": 122.122,
@@ -590,7 +630,7 @@
   },
   "advisory": {
     "radio_window": "OPEN",
-    "window_reason": "No restriction from this reading: the state reading was refused, not produced; confidence 0.323 is below the 0.35 floor; this driver's baseline is provisional, so the deviation is not reliable. Comms stay open deliberately \u2014 restricting a call on a reading this project has already called weak is the one failure that could do harm.",
+    "window_reason": "No restriction from this reading: this driver's baseline is provisional, so the deviation is not reliable. Comms stay open deliberately \u2014 restricting a call on a reading this project has already called weak is the one failure that could do harm.",
     "word_budget": 26,
     "intent": "car_problem",
     "hazard_terms": [],

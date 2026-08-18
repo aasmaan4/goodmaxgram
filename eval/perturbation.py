@@ -220,7 +220,7 @@ def scale_gain(factor: float):
 def pure_noise(audio: np.ndarray, sr: int) -> np.ndarray:
     """Broadband noise at the clip's own length. Contains no speech, by construction.
 
-    The pipeline's only correct answer here is UNCERTAIN. This is the single most important
+    The pipeline's only correct answer here is a refusal. This is the single most important
     row in the table: it is the case a judge will try on stage, and a system that confidently
     labels static has no business labelling a person.
     """
@@ -673,7 +673,7 @@ def run_session(race: str, driver: str, args) -> tuple[dict, dict, int]:
                 "label_control": control["fused"]["label"],
                 "label_variant": variant["fused"]["label"],
                 "reason_variant": variant["fused"].get("uncertain_reason"),
-                "insufficient": variant["fused"]["label"] == "UNCERTAIN",
+                "insufficient": not fusion.is_readable(variant["fused"]["label"]),
             })
 
         print(f"  [{len([r for r in targets if records.index(r) <= index])}/{len(targets)}] "
@@ -861,7 +861,7 @@ def _spec(name: str) -> dict:
 def _passes(name: str, row: dict) -> bool:
     spec = _spec(name)
     if spec["expect_arousal"] == "uncertain":
-        if row["label_variant"] != "UNCERTAIN":
+        if fusion.is_readable(row["label_variant"]):
             return False
         # Refusing for the stated reason is part of the prediction — see the note beside
         # `expect_reason` in the matrix.

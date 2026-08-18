@@ -1,4 +1,4 @@
-import { QUADRANT } from '../lib/format'
+import { isReadable, quadrantOf, labelText } from '../lib/format'
 
 /**
  * Every driver in this race, ranked by how much attention each is asking for.
@@ -16,7 +16,7 @@ import { QUADRANT } from '../lib/format'
  * is an answer, and hiding the quiet rows would turn a triage list into a highlight reel.
  */
 
-const isFlagged = (label) => label !== 'CALM' && label !== 'UNCERTAIN'
+const isFlagged = (label) => label !== 'CALM' && isReadable(label)
 
 export default function Garage({ clips = [], activeKey, onChoose, sessionKeyOf }) {
   const active = clips.find((c) => sessionKeyOf(c.identity) === activeKey)
@@ -78,8 +78,8 @@ export default function Garage({ clips = [], activeKey, onChoose, sessionKeyOf }
                       <i
                         key={clip.identity.clip_id}
                         className="garage__cell"
-                        style={{ background: (QUADRANT[clip.fusion.label] ?? QUADRANT.UNCERTAIN).color }}
-                        title={`Lap ${clip.identity.lap_number ?? '—'} · ${clip.fusion.label}`}
+                        style={{ background: (quadrantOf(clip.fusion.label)).color }}
+                        title={`Lap ${clip.identity.lap_number ?? '—'} · ${labelText(clip.fusion.label)}`}
                       />
                     ))}
                 </span>

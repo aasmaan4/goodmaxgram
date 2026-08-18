@@ -130,11 +130,9 @@
     "effort_quality": "strained",
     "trend_arousal": -0.2713,
     "trend_valence": 0.6253,
-    "arousal_ci": {
-      "low": 2.4992,
-      "high": 3.8143,
-      "draws": 1000
-    }
+    "arousal_ci": null,
+    "baseline_source": "driver",
+    "single_channel": false
   },
   "context": {
     "lap_duration": 161.322,

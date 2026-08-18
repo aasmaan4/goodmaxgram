@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { loadMethodology } from '../api'
-import { FEATURE_COPY, FEATURE_DIRECTION, QUADRANT, FLAG_COPY } from '../lib/format'
+import { FEATURE_COPY, FEATURE_DIRECTION, QUADRANT, FLAG_COPY, isReadable, visibleFlags, labelText } from '../lib/format'
 import { go, ROUTE } from '../lib/route'
 import Evidence from './Evidence'
 
@@ -218,10 +218,13 @@ function Claim() {
         <div>
           <h3>Allowed to say nothing</h3>
           <p>
-            <span className="num">UNCERTAIN</span> is a designed outcome with its own
-            colour and its own reason code, not a failure path. A system that confidently
-            labels 0.4 seconds of static is the easiest thing in this project to break on
-            stage.
+            Declining is a designed outcome with its own colour and its own reason code,
+            not a failure path — and it comes in two kinds, reported apart.{' '}
+            <span className="num">NO SIGNAL</span> means the transmission carried no readable
+            voice; <span className="num">SPLIT</span> means it did, and the channels pointed
+            different ways. Only the second is a statement about the driver. A system that
+            confidently labels 0.4 seconds of static is the easiest thing in this project to
+            break on stage.
           </p>
         </div>
       </div>
@@ -425,9 +428,14 @@ function Refusal({ fusion }) {
   const { thresholds, gate } = fusion
   const ladder = [
     {
-      test: <>insufficient speech <b>or</b> confidence &lt; <span className="num">{thresholds.confidence_floor}</span></>,
-      label: 'UNCERTAIN',
-      note: 'two ways to get here, and the payload says which',
+      test: <>insufficient voiced speech</>,
+      label: 'NO_SIGNAL',
+      note: 'nothing was read — a fact about the recording, not about the driver',
+    },
+    {
+      test: <>confidence &lt; <span className="num">{thresholds.confidence_floor}</span></>,
+      label: 'SPLIT',
+      note: 'it was read, and the channels did not agree',
     },
     {
       test: <>arousal &lt; <span className="num">−{thresholds.arousal}</span> and valence &lt; 0</>,
@@ -485,7 +493,7 @@ function Refusal({ fusion }) {
               <span className="ladder__test num">{step.test}</span>
               <span className="ladder__arrow" aria-hidden="true">→</span>
               <span className="ladder__label">
-                <b>{step.label}</b>
+                <b>{labelText(step.label)}</b>
                 <em className="muted">{step.note ?? quadrant.gloss}</em>
               </span>
             </li>
@@ -682,16 +690,18 @@ function Corpus({ clips, card }) {
     const weekends = new Set()
     for (const clip of clips) {
       labels[clip.fusion.label] = (labels[clip.fusion.label] ?? 0) + 1
-      if (clip.fusion.label === 'UNCERTAIN') refused += 1
+      if (!isReadable(clip.fusion.label)) refused += 1
       weekends.add(`${clip.identity.race_id}__${clip.identity.driver_id}`)
-      for (const [flag, raised] of Object.entries(clip.flags ?? {})) {
-        if (raised) flags[flag] = (flags[flag] ?? 0) + 1
+      // visibleFlags, not a truthiness scan: `flags` also carries raw numeric diagnostics
+      // which are always truthy and would otherwise be counted on every clip in the corpus.
+      for (const flag of visibleFlags(clip.flags, clip.fusion)) {
+        flags[flag] = (flags[flag] ?? 0) + 1
       }
     }
     return { labels, flags, refused, weekends: weekends.size, total: clips.length }
   }, [clips])
 
-  const order = ['STRESSED', 'ENERGISED', 'CALM', 'FATIGUED', 'UNCERTAIN']
+  const order = ['STRESSED', 'ENERGISED', 'CALM', 'FATIGUED', 'SPLIT', 'NO_SIGNAL']
 
   return (
     <Section
@@ -719,7 +729,7 @@ function Corpus({ clips, card }) {
           <ul className="dist">
             {order.filter((label) => stats.labels[label]).map((label) => (
               <li key={label} className="dist__row" style={{ '--q': QUADRANT[label].color }}>
-                <span className="dist__label">{label}</span>
+                <span className="dist__label">{labelText(label)}</span>
                 <span className="dist__track">
                   <span
                     className="dist__bar"

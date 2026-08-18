@@ -3442,7 +3442,7 @@
       "clip_id": "2023_Monaco_Grand_Prix_GEORUS01_63_20230528_142531",
       "message_timestamp_utc": "2023-05-28T13:26:09.371000+00:00",
       "lap_number": 18,
-      "label": "UNCERTAIN",
+      "label": "SPLIT",
       "arousal": -0.676,
       "valence": 0.2275,
       "confidence": 0.218,
@@ -3478,7 +3478,7 @@
       "clip_id": "2023_Monaco_Grand_Prix_GEORUS01_63_20230528_145847",
       "message_timestamp_utc": "2023-05-28T13:59:17.491000+00:00",
       "lap_number": 44,
-      "label": "UNCERTAIN",
+      "label": "SPLIT",
       "arousal": 0.924,
       "valence": 0.4046,
       "confidence": 0.277,
@@ -3496,7 +3496,7 @@
       "clip_id": "2023_Monaco_Grand_Prix_GEORUS01_63_20230528_152241",
       "message_timestamp_utc": "2023-05-28T14:23:25.184000+00:00",
       "lap_number": 60,
-      "label": "UNCERTAIN",
+      "label": "SPLIT",
       "arousal": 0.9108,
       "valence": 0.563,
       "confidence": 0.0,
@@ -3550,7 +3550,7 @@
       "clip_id": "2023_Monaco_Grand_Prix_GEORUS01_63_20230528_153050",
       "message_timestamp_utc": "2023-05-28T14:31:16.426000+00:00",
       "lap_number": 64,
-      "label": "UNCERTAIN",
+      "label": "SPLIT",
       "arousal": -0.3799,
       "valence": 0.3936,
       "confidence": 0.314,
@@ -3568,7 +3568,7 @@
       "clip_id": "2023_Monaco_Grand_Prix_GEORUS01_63_20230528_153724",
       "message_timestamp_utc": "2023-05-28T14:37:58.528000+00:00",
       "lap_number": 68,
-      "label": "UNCERTAIN",
+      "label": "NO_SIGNAL",
       "arousal": -0.5494,
       "valence": 0.3708,
       "confidence": 0.0,
@@ -4507,12 +4507,12 @@
       }
     ],
     "method": "Pearson r on within-stint tyre-age-adjusted lap residuals (76 comparable laps; out-laps, pit laps and non-green laps excluded), paired at lap offsets -3..3. Two-sided permutation test, 10,000 shuffles, seed 20240721. Offsets with fewer than 3 pairs are omitted rather than reported.",
-    "caveat": "r=-0.853 at +2 laps, permutation p=0.213, n=4 \u2014 suggestive, not significant. Co-occurrence, not causation. That row is the largest |r| of 7 offsets tested; no correction for multiple comparisons is applied, so its p is optimistic by roughly that factor. With n this small the permutation null is also coarse \u2014 p cannot go much below 1/n! \u2014 so treat every row here as a direction to investigate rather than a result."
+    "caveat": "r=-0.853 at +2 laps, permutation p=0.213, n=4 — suggestive, not significant. Co-occurrence, not causation. That row is the largest |r| of 7 offsets tested; no correction for multiple comparisons is applied, so its p is optimistic by roughly that factor. With n this small the permutation null is also coarse — p cannot go much below 1/n! — so treat every row here as a direction to investigate rather than a result."
   },
   "cross_check": {
     "r": -0.072,
     "n": 5,
-    "note": "Voice arousal vs per-lap brake variance: r=-0.072, n=5, permutation p=0.8625. Pre-specified channel; throttle variance gives r=0.916 on the same laps. These are independent channels \u2014 one is a microphone, the other is the car \u2014 which is what makes agreement between them non-circular. Leave-one-out r ranges -0.893 to 0.42: deleting one lap reverses the sign, so the direction of this result is decided by which lap you keep. Treat it as no result. Arousal also tracks lap number on its own (r=-0.687), so part of this is a time confound: voice was sampled at the start and the end of the race, where fuel, tyres and traffic all differ. At this n it is a direction to investigate, not evidence."
+    "note": "Voice arousal vs per-lap brake variance: r=-0.072, n=5, permutation p=0.8625. Pre-specified channel; throttle variance gives r=0.916 on the same laps. These are independent channels — one is a microphone, the other is the car — which is what makes agreement between them non-circular. Leave-one-out r ranges -0.893 to 0.42: deleting one lap reverses the sign, so the direction of this result is decided by which lap you keep. Treat it as no result. Arousal also tracks lap number on its own (r=-0.687), so part of this is a time confound: voice was sampled at the start and the end of the race, where fuel, tyres and traffic all differ. At this n it is a direction to investigate, not evidence."
   },
   "alerts": [
     {
@@ -4594,7 +4594,7 @@
         "pace_residual_s": -1.164
       }
     ],
-    "note": "Of 2 flagged moments, lap time could only be compared on 2: the other 0 fell on out-laps, pit laps or non-green laps that pace analysis excludes. Of those 2, 2 sat within 2.04s of this session's median tyre-age-adjusted pace \u2014 inside its own noise band, so the timing screen gave no reason to look. This says what lap time did not surface; it does not say the voice reading was right."
+    "note": "Of 2 flagged moments, lap time could only be compared on 2: the other 0 fell on out-laps, pit laps or non-green laps that pace analysis excludes. Of those 2, 2 sat within 2.04s of this session's median tyre-age-adjusted pace — inside its own noise band, so the timing screen gave no reason to look. This says what lap time did not surface; it does not say the voice reading was right."
   },
   "meta": {
     "schema_version": "1.0.0",

@@ -1,4 +1,4 @@
-import { QUADRANT, FLAG_COPY } from '../lib/format'
+import { FLAG_COPY, quadrantOf, labelText, visibleFlags } from '../lib/format'
 
 /**
  * The verdict, its confidence, and its flags — always together.
@@ -40,14 +40,14 @@ export default function StatePanel({ clip }) {
   const fusion = clip?.fusion
   if (!fusion) return null
 
-  const quadrant = QUADRANT[fusion.label] ?? QUADRANT.UNCERTAIN
-  const flags = Object.entries(clip.flags ?? {}).filter(([, on]) => on)
+  const quadrant = quadrantOf(fusion.label)
+  const flags = visibleFlags(clip.flags, fusion)
 
   return (
     <div className="state" style={{ '--q': quadrant.color }}>
       <div className="state__main">
         <div className="state__verdict">
-          <strong className="state__label">{fusion.label}</strong>
+          <strong className="state__label">{labelText(fusion.label)}</strong>
           <span className="state__gloss muted">{quadrant.gloss}</span>
         </div>
         <div className="state__ring">
@@ -67,7 +67,13 @@ export default function StatePanel({ clip }) {
                 {fusion.trend_arousal > 0 ? '↗' : '↘'}
               </span>
             )}
-            <em className="muted"> z vs own baseline</em>
+            {/* The panel must not claim a personal baseline for a number that was scored
+                against the field. Same axis, weaker claim, said out loud. */}
+            <em className="muted">
+              {fusion.baseline_source === 'population'
+                ? ' z vs the field'
+                : ' z vs own baseline'}
+            </em>
             {/* The point estimate comes off a baseline of seven other clips. Printing it
                 alone is the false precision PRODUCT.md calls a toy. */}
             {fusion.arousal_ci && (
@@ -123,7 +129,7 @@ export default function StatePanel({ clip }) {
 
       {flags.length > 0 && (
         <ul className="flags" aria-label="Caveats on this reading">
-          {flags.map(([name]) => (
+          {flags.map((name) => (
             <li key={name} className={`flag flag--${name}`}>
               <span className="flag__name">{FLAG_COPY[name]?.short ?? name}</span>
               <span className="flag__why">{FLAG_COPY[name]?.why ?? ''}</span>

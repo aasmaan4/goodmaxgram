@@ -136,9 +136,9 @@ button {
      through 300 and lands at 288, so the ENERGISED header rendered violet — FATIGUED's
      hue, on the panel whose entire job is to say which state this is. oklab has no angle
      to take the wrong way round. */
-  --q-tint: color-mix(in oklab, var(--q, var(--q-uncertain)) 12%, var(--surface));
-  --q-tint-2: color-mix(in oklab, var(--q, var(--q-uncertain)) 22%, var(--surface-2));
-  --q-edge: color-mix(in oklab, var(--q, var(--q-uncertain)) 62%, var(--line));
+  --q-tint: color-mix(in oklab, var(--q, var(--q-split)) 12%, var(--surface));
+  --q-tint-2: color-mix(in oklab, var(--q, var(--q-split)) 22%, var(--surface-2));
+  --q-edge: color-mix(in oklab, var(--q, var(--q-split)) 62%, var(--line));
 }
 
 .span-12 { grid-column: span 12; }
@@ -215,7 +215,7 @@ button {
      it has to be visible from the back of the room, and this is the same gesture a timing
      graphic uses to say "this block is about that reading". Top, never left: a coloured
      leading stripe is the decorative habit this project does not need twice. */
-  border-top: 3px solid var(--q, var(--q-uncertain));
+  border-top: 3px solid var(--q, var(--q-split));
 }
 
 .panel[data-tier='1'] .panel__head {

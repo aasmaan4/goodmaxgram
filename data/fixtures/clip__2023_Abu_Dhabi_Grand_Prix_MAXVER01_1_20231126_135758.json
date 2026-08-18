@@ -74,19 +74,35 @@
     "model_name": "vaderSentiment"
   },
   "fusion": {
-    "arousal": 0,
+    "arousal": -0.8958,
     "valence": 0.1161,
-    "label": "UNCERTAIN",
+    "label": "NO_SIGNAL",
     "confidence": 0.0,
     "uncertain_reason": "no_speech",
-    "contributions": [],
-    "strain": 0,
-    "strain_contributions": [],
+    "contributions": [
+      {
+        "feature": "rms_mean",
+        "weight": 1.0,
+        "z": -0.8958,
+        "signed_contribution": -0.8958
+      }
+    ],
+    "strain": 0.9515,
+    "strain_contributions": [
+      {
+        "feature": "hnr",
+        "weight": -1.0,
+        "z": -0.9515,
+        "signed_contribution": 0.9515
+      }
+    ],
     "channel_mismatch": false,
     "effort_quality": null,
     "trend_arousal": 0.0,
     "trend_valence": 0.1825,
-    "arousal_ci": null
+    "arousal_ci": null,
+    "baseline_source": "population",
+    "single_channel": true
   },
   "context": {
     "lap_duration": 88.91,

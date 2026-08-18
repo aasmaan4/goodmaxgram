@@ -632,7 +632,7 @@
         "audio": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_162801__clipping__3.mp3",
         "arousal": 2.6342,
         "valence": 0.2949,
-        "label": "UNCERTAIN",
+        "label": "SPLIT",
         "confidence": 0.264,
         "uncertain_reason": "low_confidence",
         "contributions": [
@@ -694,7 +694,7 @@
         "audio": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_162801__clipping__4.mp3",
         "arousal": 4.678,
         "valence": 0.1456,
-        "label": "UNCERTAIN",
+        "label": "SPLIT",
         "confidence": 0.055,
         "uncertain_reason": "low_confidence",
         "contributions": [
@@ -1194,7 +1194,7 @@
         "audio": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_162801__truncation__2.mp3",
         "arousal": 1.8676,
         "valence": 0.1888,
-        "label": "UNCERTAIN",
+        "label": "NO_SIGNAL",
         "confidence": 0.0,
         "uncertain_reason": "no_speech",
         "contributions": [
@@ -1256,7 +1256,7 @@
         "audio": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_162801__truncation__3.mp3",
         "arousal": 1.6968,
         "valence": 0.1386,
-        "label": "UNCERTAIN",
+        "label": "NO_SIGNAL",
         "confidence": 0.0,
         "uncertain_reason": "no_speech",
         "contributions": [
@@ -1318,7 +1318,7 @@
         "audio": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_162801__truncation__4.mp3",
         "arousal": 1.0246,
         "valence": 0.4222,
-        "label": "UNCERTAIN",
+        "label": "NO_SIGNAL",
         "confidence": 0.0,
         "uncertain_reason": "no_speech",
         "contributions": [
@@ -1376,5 +1376,5 @@
     ]
   },
   "ser": true,
-  "source": "scripts/20_perturbation_grid.py \u2014 perturbations applied to the spliced driver audio and re-scored through backend/fusion.py against the session's own untouched baseline. Precomputed: no inference at demo time."
+  "source": "scripts/20_perturbation_grid.py — perturbations applied to the spliced driver audio and re-scored through backend/fusion.py against the session's own untouched baseline. Precomputed: no inference at demo time."
 }

@@ -60,8 +60,8 @@ for name, flag in DEGRADERS.items():
           out["radio_window"] == "OPEN" and "degraded" in out["overrides"],
           out["radio_window"])
 
-out = advisor.advise(clip(label="UNCERTAIN"))
-check("an UNCERTAIN label forces OPEN", out["radio_window"] == "OPEN", out["radio_window"])
+out = advisor.advise(clip(label="SPLIT"))
+check("a SPLIT label forces OPEN", out["radio_window"] == "OPEN", out["radio_window"])
 
 out = advisor.advise(clip(confidence=0.2))
 check("confidence below the floor forces OPEN", out["radio_window"] == "OPEN",
@@ -70,7 +70,7 @@ check("confidence below the floor forces OPEN", out["radio_window"] == "OPEN",
 # The combinatorial version. Any subset of degraders, in any combination with any label,
 # must never restrict — this is what catches a future branch added above the guard.
 worst = []
-for label in ("STRESSED", "ENERGISED", "FATIGUED", "CALM", "UNCERTAIN"):
+for label in ("STRESSED", "ENERGISED", "FATIGUED", "CALM", "SPLIT", "NO_SIGNAL"):
     for r in range(1, len(DEGRADERS) + 1):
         for combo in itertools.combinations(DEGRADERS.values(), r):
             merged = {k: v for flag in combo for k, v in flag.items()}

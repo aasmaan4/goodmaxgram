@@ -21,12 +21,38 @@ export const QUADRANT = {
     gloss: 'depleted · negative',
     hint: 'slow, flat, quiet, gappy',
   },
-  UNCERTAIN: {
-    color: 'var(--q-uncertain)',
-    gloss: 'declined to label',
-    hint: 'not enough signal to judge',
+  // The two refusals are separate outcomes, not one grey shrug. NO_SIGNAL is about the
+  // recording, SPLIT is about the evidence — only the second is a statement about the
+  // driver at all, and showing them apart is what stops half the board reading as failure.
+  SPLIT: {
+    color: 'var(--q-split)',
+    gloss: 'channels disagree',
+    hint: 'tone and prosody point different ways',
+  },
+  NO_SIGNAL: {
+    color: 'var(--q-no-signal)',
+    gloss: 'no driver speech',
+    hint: 'nothing voiced in this transmission',
   },
 }
+
+/** The two labels that are not a reading. Mirrors `fusion.UNREADABLE` on the backend. */
+export const UNREADABLE = new Set(['NO_SIGNAL', 'SPLIT'])
+
+/**
+ * Did this clip get placed on the axes at all.
+ *
+ * Every filter, count and colour lookup goes through here rather than comparing label
+ * strings, so a third refusal path cannot leave one chart quietly counting it as a reading.
+ */
+export const isReadable = (label) => label != null && !UNREADABLE.has(label)
+
+/** How a label is written on screen. NO_SIGNAL is stored with the underscore and shown
+ *  without it — the payload key stays greppable, the reader never sees a schema token. */
+export const labelText = (label) => String(label ?? '').replace(/_/g, ' ')
+
+/** Colour + copy for any label, including one this build does not know about. */
+export const quadrantOf = (label) => QUADRANT[label] ?? QUADRANT.SPLIT
 
 /**
  * Flags are shown, never hidden. PRODUCT.md: an instrument that hides its error bars is
@@ -39,7 +65,7 @@ export const FLAG_COPY = {
   },
   insufficient_speech: {
     short: 'Insufficient speech',
-    why: 'under ~1.5s of voiced audio — forced to UNCERTAIN',
+    why: 'under ~1.5s of voiced audio — read as NO SIGNAL',
   },
   low_snr: {
     short: 'Low SNR',
@@ -55,6 +81,14 @@ export const FLAG_COPY = {
   },
   // C33. The loudest flag in the set, because it undermines the segment itself rather
   // than qualifying the reading taken from it.
+  population_baseline: {
+    short: 'Scored against the field',
+    why: 'too few clips from this driver-session for a personal baseline',
+  },
+  single_channel: {
+    short: 'One channel only',
+    why: 'tone or prosody was unavailable — read from the other, confidence capped',
+  },
   speaker_suspect: {
     short: 'Speaker suspect',
     why: 'pitch sits in the minority cluster of this driver — the segment may not be them',
@@ -120,4 +154,24 @@ export function clockUTC(iso) {
   // Timestamps are UTC with an explicit offset (schema rule 5). Render the wall clock,
   // not a locale-shifted one — the whole join depends on this being unambiguous.
   return `${iso.slice(11, 19)}Z`
+}
+
+
+/**
+ * The caveats belonging on screen, from a `flags` object.
+ *
+ * `flags` is not purely boolean: the scorer also parks raw diagnostics in it
+ * (`speaker_probability: 0.997`, `voiced_s: 2.773`). Both are numbers, both are always
+ * truthy, and a plain truthiness filter rendered them on EVERY clip as caveats named
+ * `speaker_probability` and `voiced_s` with no explanation under them. Only what
+ * FLAG_COPY can actually explain is a caveat; anything else is telemetry.
+ */
+export const visibleFlags = (flags, fusion) => {
+  const shown = Object.entries(flags ?? {})
+    .filter(([name, on]) => on === true && name in FLAG_COPY)
+    .map(([name]) => name)
+  // Lives on `fusion`, not `flags`, but reads as the same kind of caveat to a viewer.
+  if (fusion?.single_channel) shown.push('single_channel')
+  if (fusion?.baseline_source === 'population') shown.push('population_baseline')
+  return shown
 }

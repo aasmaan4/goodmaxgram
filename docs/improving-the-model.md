@@ -21,7 +21,8 @@ Stage 2: Linear fusion
       valence = 0.85 × SER + 0.15 × text sentiment
 
 Stage 3: Quadrant labelling
-  └── arousal × valence → ENERGISED / STRESSED / FATIGUED / CALM / UNCERTAIN
+  └── arousal × valence → ENERGISED / STRESSED / FATIGUED / CALM
+      (or a refusal: NO_SIGNAL = no readable voice, SPLIT = channels disagree)
 ```
 
 ### What is already "AI"

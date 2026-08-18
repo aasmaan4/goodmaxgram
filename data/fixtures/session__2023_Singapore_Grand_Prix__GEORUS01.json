@@ -1668,7 +1668,7 @@
       "clip_id": "2023_Singapore_Grand_Prix_GEORUS01_63_20230917_130449",
       "message_timestamp_utc": "2023-09-17T12:04:59.985000+00:00",
       "lap_number": 1,
-      "label": "UNCERTAIN",
+      "label": "SPLIT",
       "arousal": -0.2309,
       "valence": 0.2517,
       "confidence": 0.214,
@@ -1758,7 +1758,7 @@
       "clip_id": "2023_Singapore_Grand_Prix_GEORUS01_63_20230917_140935",
       "message_timestamp_utc": "2023-09-17T13:09:49.066214+00:00",
       "lap_number": 39,
-      "label": "UNCERTAIN",
+      "label": "NO_SIGNAL",
       "arousal": -2.1107,
       "valence": 0.363,
       "confidence": 0.0,
@@ -1776,7 +1776,7 @@
       "clip_id": "2023_Singapore_Grand_Prix_GEORUS01_63_20230917_141635",
       "message_timestamp_utc": "2023-09-17T13:17:04.201000+00:00",
       "lap_number": 43,
-      "label": "UNCERTAIN",
+      "label": "SPLIT",
       "arousal": -1.8272,
       "valence": 0.1684,
       "confidence": 0.334,
@@ -1812,7 +1812,7 @@
       "clip_id": "2023_Singapore_Grand_Prix_GEORUS01_63_20230917_145729",
       "message_timestamp_utc": "2023-09-17T13:58:01.642000+00:00",
       "lap_number": 62,
-      "label": "UNCERTAIN",
+      "label": "SPLIT",
       "arousal": 1.4982,
       "valence": 0.49,
       "confidence": 0.0,
@@ -2554,12 +2554,12 @@
       }
     ],
     "method": "Pearson r on within-stint tyre-age-adjusted lap residuals (56 comparable laps; out-laps, pit laps and non-green laps excluded), paired at lap offsets -3..3. Two-sided permutation test, 10,000 shuffles, seed 20240721. Offsets with fewer than 3 pairs are omitted rather than reported.",
-    "caveat": "r=0.939 at +2 laps, permutation p=0.3366, n=4 \u2014 suggestive, not significant. Co-occurrence, not causation. That row is the largest |r| of 7 offsets tested; no correction for multiple comparisons is applied, so its p is optimistic by roughly that factor. With n this small the permutation null is also coarse \u2014 p cannot go much below 1/n! \u2014 so treat every row here as a direction to investigate rather than a result."
+    "caveat": "r=0.939 at +2 laps, permutation p=0.3366, n=4 — suggestive, not significant. Co-occurrence, not causation. That row is the largest |r| of 7 offsets tested; no correction for multiple comparisons is applied, so its p is optimistic by roughly that factor. With n this small the permutation null is also coarse — p cannot go much below 1/n! — so treat every row here as a direction to investigate rather than a result."
   },
   "cross_check": {
     "r": -0.244,
     "n": 5,
-    "note": "Voice arousal vs per-lap brake variance: r=-0.244, n=5, permutation p=0.9582. Pre-specified channel; throttle variance gives r=-0.45 on the same laps. These are independent channels \u2014 one is a microphone, the other is the car \u2014 which is what makes agreement between them non-circular. Leave-one-out r ranges -0.452 to 0.94: deleting one lap reverses the sign, so the direction of this result is decided by which lap you keep. Treat it as no result. At this n it is a direction to investigate, not evidence."
+    "note": "Voice arousal vs per-lap brake variance: r=-0.244, n=5, permutation p=0.9582. Pre-specified channel; throttle variance gives r=-0.45 on the same laps. These are independent channels — one is a microphone, the other is the car — which is what makes agreement between them non-circular. Leave-one-out r ranges -0.452 to 0.94: deleting one lap reverses the sign, so the direction of this result is decided by which lap you keep. Treat it as no result. At this n it is a direction to investigate, not evidence."
   },
   "alerts": [],
   "invisible_to_pace": {

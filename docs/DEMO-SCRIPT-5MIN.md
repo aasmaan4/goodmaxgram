@@ -111,7 +111,7 @@ this beat is much stronger performed by the skeptic than by you.]**
 **[Drag truncation to the last stop.]**
 
 > That's a tenth of the transmission left. Watch the confidence — and watch the label go
-> **UNCERTAIN**. It stopped answering before it started guessing.
+> **NO SIGNAL**. It stopped answering before it started guessing.
 >
 > These readings are precomputed, not live: twenty scored variants per clip, built offline, because
 > a model load on conference wifi is exactly the kind of thing that fails on stage. And the audio
@@ -199,7 +199,7 @@ Cut in this order:
 3. The "one at a time" paragraph in Break it.
 
 **Never cut:** the boundary statement at 0:00, beat 5 with the audio, the blind pit wall, and the
-`UNCERTAIN` on the truncation slider.
+`NO SIGNAL` on the truncation slider.
 
 ## If you're running short
 

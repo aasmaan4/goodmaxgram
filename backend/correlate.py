@@ -37,7 +37,7 @@ import statistics
 
 # One definition of the MAD->sigma constant, imported rather than repeated. fusion imports
 # nothing from this module, so the dependency runs one way only.
-from .fusion import MAD_TO_SIGMA
+from .fusion import MAD_TO_SIGMA, is_readable
 
 # Deterministic shuffling. A fixture that changes its p-value between runs is a fixture
 # nobody can review, and `make score` is expected to be reproducible.
@@ -239,14 +239,14 @@ def pace_residuals(laps: list[dict]) -> dict[int, float]:
 def arousal_by_lap(clips: list[dict]) -> dict[int, float]:
     """Mean arousal per lap, over clips that actually carry a usable reading.
 
-    UNCERTAIN clips are excluded: the fusion layer emits them with zero confidence
+    Unreadable clips are excluded: the fusion layer emits them with zero confidence
     precisely because it could not read them, and averaging an unread clip into a lap
     would be inventing data.
     """
     buckets: dict[int, list[float]] = {}
     for clip in clips:
         lap = clip.get("lap_number")
-        if lap is None or clip.get("label") == "UNCERTAIN":
+        if lap is None or not is_readable(clip.get("label")):
             continue
         arousal = clip.get("arousal")
         if arousal is None:
@@ -453,7 +453,7 @@ def build_alerts(clips: list[dict], laps: list[dict]) -> list[dict]:
     their job; a driver equally aroused in clear air is the case worth routing to a human,
     and it is the case a categorical emotion label cannot distinguish at all.
 
-    Clips the fusion layer could not read (UNCERTAIN, zero confidence) produce no alert.
+    Clips the fusion layer could not read (NO_SIGNAL or SPLIT, zero confidence) produce no alert.
     An alert asserts something; those clips assert nothing.
     """
     by_number = {l["lap_number"]: l for l in laps}
@@ -461,7 +461,7 @@ def build_alerts(clips: list[dict], laps: list[dict]) -> list[dict]:
 
     for clip in clips:
         label = clip.get("label")
-        if label == "UNCERTAIN":
+        if not is_readable(label):
             continue
         confidence = float(clip.get("confidence") or 0.0)
         if confidence <= 0.0:
@@ -561,7 +561,7 @@ def session_trend(clips: list[dict]) -> list[dict]:
       smoothed_arousal — the EMA value at this point in the session
       trend            — "rising", "stable", or "falling" vs the session median
 
-    Clips with no usable arousal (UNCERTAIN, None) carry forward the previous
+    Clips with no usable arousal (NO_SIGNAL or SPLIT, None) carry forward the previous
     smoothed value unchanged and are marked trend=None — a gap in the data
     should not manufacture a reading, nor should it reset the accumulated state.
     """
@@ -579,7 +579,7 @@ def session_trend(clips: list[dict]) -> list[dict]:
         # Skip clips the fusion layer could not read — they carry no information.
         usable = (
             arousal is not None
-            and label != "UNCERTAIN"
+            and is_readable(label)
             and confidence > 0.0
         )
 
@@ -613,7 +613,7 @@ def session_trend(clips: list[dict]) -> list[dict]:
                 continue
             # Only label trend for clips that had usable arousal.
             clip_label = clips[i].get("label")
-            if clip_label == "UNCERTAIN" or float(clips[i].get("confidence") or 0) <= 0:
+            if not is_readable(clip_label) or float(clips[i].get("confidence") or 0) <= 0:
                 continue
             delta = r["smoothed_arousal"] - median_smoothed
             if delta > threshold:

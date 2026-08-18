@@ -76,8 +76,8 @@
   "fusion": {
     "arousal": 0.9814,
     "valence": 0.0,
-    "label": "UNCERTAIN",
-    "confidence": 0.213,
+    "label": "SPLIT",
+    "confidence": 0.294,
     "uncertain_reason": "low_confidence",
     "contributions": [
       {
@@ -128,7 +128,9 @@
       "low": 0.5138,
       "high": 1.4821,
       "draws": 1000
-    }
+    },
+    "baseline_source": "driver",
+    "single_channel": true
   },
   "context": {
     "lap_duration": 83.1,
@@ -217,7 +219,7 @@
   },
   "advisory": {
     "radio_window": "OPEN",
-    "window_reason": "No restriction from this reading: the state reading was refused, not produced; confidence 0.213 is below the 0.35 floor; this driver's baseline is provisional, so the deviation is not reliable. Comms stay open deliberately \u2014 restricting a call on a reading this project has already called weak is the one failure that could do harm.",
+    "window_reason": "No restriction from this reading: the state reading was refused, not produced; confidence 0.294 is below the 0.35 floor; this driver's baseline is provisional, so the deviation is not reliable. Comms stay open deliberately \u2014 restricting a call on a reading this project has already called weak is the one failure that could do harm.",
     "word_budget": 26,
     "intent": "unknown",
     "hazard_terms": [],

@@ -1,4 +1,4 @@
-import { QUADRANT, clockUTC } from '../lib/format'
+import { clockUTC, isReadable, labelText } from '../lib/format'
 
 /**
  * The thing that leaves the engineer's hands at the end of the session.
@@ -19,8 +19,10 @@ const rank = (a, b) => Math.abs(b.arousal) - Math.abs(a.arousal)
 export default function Brief({ identity, clips = [], session, clipsById = {} }) {
   if (!clips.length) return null
 
-  const readable = clips.filter((c) => c.label !== 'UNCERTAIN')
-  const declined = clips.filter((c) => c.label === 'UNCERTAIN')
+  const readable = clips.filter((c) => isReadable(c.label))
+  const declined = clips.filter((c) => !isReadable(c.label))
+  const noSignal = declined.filter((c) => c.label === 'NO_SIGNAL')
+  const split = declined.filter((c) => c.label === 'SPLIT')
   const flagged = readable.filter((c) => c.label !== 'CALM').sort(rank)
 
   const detail = (clip) => clipsById[clip.clip_id] ?? null
@@ -69,7 +71,7 @@ export default function Brief({ identity, clips = [], session, clipsById = {} })
                   <li key={clip.clip_id}>
                     <p className="brief__moment">
                       <strong className="num">
-                        Lap {clip.lap_number ?? '—'} · {clip.label}
+                        Lap {clip.lap_number ?? '—'} · {labelText(clip.label)}
                       </strong>{' '}
                       <span className="num muted">
                         arousal {clip.arousal >= 0 ? '+' : ''}{clip.arousal.toFixed(2)}
@@ -100,10 +102,11 @@ export default function Brief({ identity, clips = [], session, clipsById = {} })
         <section>
           <h3>What could not be read</h3>
           <p>
-            {declined.length} of {clips.length} calls returned UNCERTAIN — the pipeline
-            declined rather than guessing. Causes are insufficient voiced speech, a noisy
-            channel, or agreement between the tone model and the prosody falling below the
-            confidence floor.
+            {declined.length} of {clips.length} calls were not placed on the axes — the
+            pipeline declined rather than guessing, and the two reasons are different.{' '}
+            {noSignal.length} carried no readable driver speech at all (NO SIGNAL): a fact
+            about the transmission, not about the driver. {split.length} were read, but the
+            tone model and the prosody disagreed past the confidence floor (SPLIT).
             {confounded.length > 0 &&
               ` A further ${confounded.length} readable call${confounded.length === 1 ? ' sits' : 's sit'} on a confounded lap.`}
           </p>

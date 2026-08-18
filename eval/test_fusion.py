@@ -141,14 +141,20 @@ check("confidence stays within [0,1]",
           for n in (True, False) for r in (None, 0.1, 1.0)))
 
 
-# --- UNCERTAIN ------------------------------------------------------------------
+# --- the two refusals -----------------------------------------------------------
 
-print("\nUNCERTAIN — declining to label junk")
+print("\nNO_SIGNAL / SPLIT — declining to label junk, and saying which kind")
 
-check("insufficient speech forces UNCERTAIN",
-      fusion.quadrant(2.0, -1.0, 0.9, True) == "UNCERTAIN")
-check("low confidence forces UNCERTAIN",
-      fusion.quadrant(2.0, -1.0, 0.1, False) == "UNCERTAIN")
+check("insufficient speech forces NO_SIGNAL",
+      fusion.quadrant(2.0, -1.0, 0.9, True) == "NO_SIGNAL")
+check("low confidence forces SPLIT",
+      fusion.quadrant(2.0, -1.0, 0.1, False) == "SPLIT")
+check("the two refusals are distinct labels",
+      fusion.quadrant(2.0, -1.0, 0.1, True) != fusion.quadrant(2.0, -1.0, 0.1, False))
+check("neither refusal counts as readable",
+      not fusion.is_readable("NO_SIGNAL") and not fusion.is_readable("SPLIT"))
+check("every real quadrant counts as readable",
+      all(fusion.is_readable(q) for q in ("CALM", "STRESSED", "FATIGUED", "ENERGISED")))
 check("high arousal + negative valence is STRESSED",
       fusion.quadrant(1.5, -0.5, 0.9, False) == "STRESSED")
 check("low arousal + negative valence is FATIGUED",
@@ -163,8 +169,8 @@ junk = fusion.fuse(
     ser_max_prob=None, flags={"insufficient_speech": True, "low_snr": True},
     asr_agreement=0.1, baseline_n=3,
 )
-check("a junk clip yields UNCERTAIN with zero confidence",
-      junk["label"] == "UNCERTAIN" and junk["confidence"] == 0.0)
+check("a junk clip yields NO_SIGNAL with zero confidence",
+      junk["label"] == "NO_SIGNAL" and junk["confidence"] == 0.0)
 check("a junk clip reports its baseline as unstable", junk["baseline_unstable"])
 
 
@@ -302,10 +308,97 @@ hedged = fusion.fuse(
     baseline_n=10,
 )
 check("a hedged reading refuses with reason low_confidence",
-      hedged["label"] == "UNCERTAIN" and hedged["uncertain_reason"] == "low_confidence",
+      hedged["label"] == "SPLIT" and hedged["uncertain_reason"] == "low_confidence",
       f"{hedged['label']}/{hedged['uncertain_reason']} conf={hedged['confidence']}")
 check("a clip that got a real label carries no reason",
       strained["uncertain_reason"] is None)
+
+
+# --- single channel -------------------------------------------------------------
+#
+# The regression this guards: the old flat 0.4 for "one channel missing" sat 0.05 above
+# CONFIDENCE_FLOOR, so any one further penalty silently refused a clip whose surviving
+# channel read perfectly well. That was the single largest cause of refusal in the corpus.
+
+print("\nsingle channel — capped, not refused")
+
+one_channel = fusion.fuse(
+    feature_z={"f0_mean": 1.2, "f0_std": 0.8, "rms_mean": 0.5}, ser_valence=0.2,
+    valence_baseline=0.0, text_score=None, ser_max_prob=None,
+    flags={"low_snr": True, "voiced_s": 2.0},
+    asr_agreement=1.0, baseline_n=10,
+)
+# The contract the cap is chosen for: one channel survives ONE ordinary penalty and no
+# more. 0.55 says "one channel is worth about as much as two channels a sigma apart" —
+# below that pair's best case, above the floor with room for a single doubt. A
+# single-channel clip that is ALSO noisy AND from a suspect speaker still refuses, which
+# is correct; the old flat 0.4 could not survive even the first penalty, and that is what
+# made this the largest single cause of refusal in the corpus.
+check("one channel plus one penalty still gets a real label",
+      fusion.is_readable(one_channel["label"]), one_channel)
+check("a single-channel clip says so on the payload",
+      one_channel["single_channel"] is True)
+check("a single-channel reading cannot outscore the cap",
+      one_channel["confidence"] <= fusion.SINGLE_CHANNEL_CAP, one_channel["confidence"])
+
+both_channels = fusion.fuse(
+    feature_z={"ser_arousal": 1.0, "f0_mean": 1.0, "f0_std": 1.0, "rms_mean": 1.0},
+    ser_valence=0.2, valence_baseline=0.0, text_score=None, ser_max_prob=None,
+    flags={}, asr_agreement=1.0, baseline_n=10,
+)
+check("two agreeing channels are not marked single_channel",
+      both_channels["single_channel"] is False)
+check("two agreeing channels outscore a single channel",
+      both_channels["confidence"] > fusion.SINGLE_CHANNEL_CAP, both_channels["confidence"])
+
+no_channel = fusion.fuse(
+    feature_z={}, ser_valence=None, valence_baseline=None, text_score=None,
+    ser_max_prob=None, flags={}, asr_agreement=1.0, baseline_n=10,
+)
+check("no channel at all is a refusal, not a confident CALM",
+      not fusion.is_readable(no_channel["label"]) and no_channel["confidence"] == 0.0,
+      no_channel)
+
+
+# --- population fallback --------------------------------------------------------
+#
+# The regression this guards is the worst one in the corpus: 146 clips were labelled CALM
+# with no arousal evidence at all. A driver-session too thin for a baseline produced z=None
+# on every feature, arousal fell out of the weighted sum as exactly 0.0, and 0.0 sits inside
+# the CALM box. Silence read as calm.
+
+print("\npopulation fallback — no baseline is not the same as average")
+
+no_baseline = {"f0_mean": None, "f0_std": None, "rms_mean": None, "pause_ratio": None}
+raws = {"f0_mean": 200.0, "f0_std": 40.0, "rms_mean": 0.18, "pause_ratio": 0.2}
+
+before = fusion.fuse(
+    feature_z=dict(no_baseline), ser_valence=0.3, valence_baseline=0.0, text_score=None,
+    ser_max_prob=None, flags={}, asr_agreement=1.0, baseline_n=2,
+)
+check("with no baseline and no raws, arousal is 0.0 and the clip is NOT called CALM",
+      before["arousal"] == 0.0 and not fusion.is_readable(before["label"]), before)
+
+after = fusion.fuse(
+    feature_z=dict(no_baseline), ser_valence=0.3, valence_baseline=0.0, text_score=None,
+    ser_max_prob=None, flags={}, asr_agreement=1.0, baseline_n=2, raw_by_feature=raws,
+)
+check("the population fallback produces a real arousal instead of 0.0",
+      after["arousal"] != 0.0, after["arousal"])
+check("a clip read against the field says so",
+      after["baseline_source"] == "population", after["baseline_source"])
+check("a loud, fast clip read against the field is not CALM",
+      after["label"] != "CALM", after["label"])
+
+personal = fusion.fuse(
+    feature_z={"ser_arousal": 1.0, "f0_mean": 1.0, "f0_std": 1.0, "rms_mean": 1.0},
+    ser_valence=0.3, valence_baseline=0.0, text_score=None, ser_max_prob=None,
+    flags={}, asr_agreement=1.0, baseline_n=10, raw_by_feature=raws,
+)
+check("a driver with a real baseline is never overwritten by the field",
+      personal["baseline_source"] == "driver", personal["baseline_source"])
+check("ser_arousal is never invented from the population",
+      fusion.population_z("ser_arousal", 0.5) is None)
 
 
 # --- summary --------------------------------------------------------------------

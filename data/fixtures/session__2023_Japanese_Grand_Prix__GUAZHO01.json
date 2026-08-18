@@ -1124,7 +1124,7 @@
       "clip_id": "2023_Japanese_Grand_Prix_GUAZHO01_24_20230924_051128",
       "message_timestamp_utc": "2023-09-24T04:11:36.777000+00:00",
       "lap_number": null,
-      "label": "UNCERTAIN",
+      "label": "SPLIT",
       "arousal": 0.1373,
       "valence": 0.2334,
       "confidence": 0.342,
@@ -1154,7 +1154,7 @@
       "clip_id": "2023_Japanese_Grand_Prix_GUAZHO01_24_20230924_060434",
       "message_timestamp_utc": "2023-09-24T05:05:08.720000+00:00",
       "lap_number": 1,
-      "label": "UNCERTAIN",
+      "label": "SPLIT",
       "arousal": 1.4294,
       "valence": 0.065,
       "confidence": 0.161,
@@ -1805,7 +1805,7 @@
   "cross_check": {
     "r": -0.378,
     "n": 3,
-    "note": "Voice arousal vs per-lap brake variance: r=-0.378, n=3, permutation p=1.0. Pre-specified channel; throttle variance gives r=0.765 on the same laps. These are independent channels \u2014 one is a microphone, the other is the car \u2014 which is what makes agreement between them non-circular. Arousal also tracks lap number on its own (r=-0.504), so part of this is a time confound: voice was sampled at the start and the end of the race, where fuel, tyres and traffic all differ. At this n it is a direction to investigate, not evidence."
+    "note": "Voice arousal vs per-lap brake variance: r=-0.378, n=3, permutation p=1.0. Pre-specified channel; throttle variance gives r=0.765 on the same laps. These are independent channels — one is a microphone, the other is the car — which is what makes agreement between them non-circular. Arousal also tracks lap number on its own (r=-0.504), so part of this is a time confound: voice was sampled at the start and the end of the race, where fuel, tyres and traffic all differ. At this n it is a direction to investigate, not evidence."
   },
   "alerts": [
     {
@@ -1852,7 +1852,7 @@
         "pace_residual_s": null
       }
     ],
-    "note": "Of 1 flagged moments, lap time could only be compared on 0: the other 1 fell on out-laps, pit laps or non-green laps that pace analysis excludes. Of those 0, 0 sat within 0.42s of this session's median tyre-age-adjusted pace \u2014 inside its own noise band, so the timing screen gave no reason to look. This says what lap time did not surface; it does not say the voice reading was right."
+    "note": "Of 1 flagged moments, lap time could only be compared on 0: the other 1 fell on out-laps, pit laps or non-green laps that pace analysis excludes. Of those 0, 0 sat within 0.42s of this session's median tyre-age-adjusted pace — inside its own noise band, so the timing screen gave no reason to look. This says what lap time did not surface; it does not say the voice reading was right."
   },
   "meta": {
     "schema_version": "1.0.0",

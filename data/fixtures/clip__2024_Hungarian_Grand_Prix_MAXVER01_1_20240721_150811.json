@@ -76,9 +76,9 @@
   "fusion": {
     "arousal": 0.2473,
     "valence": 0.0,
-    "label": "UNCERTAIN",
-    "confidence": 0.344,
-    "uncertain_reason": "low_confidence",
+    "label": "CALM",
+    "confidence": 0.473,
+    "uncertain_reason": null,
     "contributions": [
       {
         "feature": "f0_mean",
@@ -140,7 +140,9 @@
       "low": -0.1123,
       "high": 1.1237,
       "draws": 1000
-    }
+    },
+    "baseline_source": "driver",
+    "single_channel": true
   },
   "context": {
     "lap_duration": 86.075,
@@ -229,18 +231,18 @@
     "waveform": null
   },
   "advisory": {
-    "radio_window": "OPEN",
-    "window_reason": "No restriction from this reading: the state reading was refused, not produced; confidence 0.344 is below the 0.35 floor. Comms stay open deliberately \u2014 restricting a call on a reading this project has already called weak is the one failure that could do harm.",
-    "word_budget": 26,
+    "radio_window": "CAUTION",
+    "window_reason": "The voice reads composed, but voice quality is well above this driver's own normal. Drivers downplay load; the larynx does not.",
+    "word_budget": 12,
     "intent": "unknown",
     "hazard_terms": [],
     "downplay_terms": [],
     "overrides": [
-      "degraded"
+      "strain_without_arousal"
     ],
     "action": {
-      "headline": "No reading to act on. If you need to know, ask \u2014 one closed question.",
-      "rationale": "The tool surfaced this moment and declined to draw a conclusion from it, which is the honest outcome and not a failure. But \"no reading\" is not the same as \"nothing to do\": the cheapest way to find out is a question the driver can answer in one word while driving \u2014 \"tyres okay?\", \"happy with balance?\" \u2014 and then listen to the answer rather than the words. The audio and the transcript are on screen for that."
+      "headline": "Normal comms.",
+      "rationale": "Nothing in this transmission changes how you would already be working."
     },
     "disclaimer": "A comms-capacity call, not a driver assessment. The engineer decides."
   }

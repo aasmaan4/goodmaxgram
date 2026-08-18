@@ -68,7 +68,8 @@ position on the scatter, so colour is never the only channel.
 | ENERGISED | `--q-energised` | `oklch(0.76 0.19 62)` | papaya — activated, positive |
 | CALM | `--q-calm` | `oklch(0.74 0.14 190)` | cyan — settled |
 | FATIGUED | `--q-fatigued` | `oklch(0.58 0.19 295)` | violet — depleted, negative |
-| UNCERTAIN | `--q-uncertain` | `oklch(0.62 0.02 250)` | neutral grey — deliberately styled, not absent |
+| SPLIT | `--q-split` | `oklch(0.62 0.02 250)` | neutral grey — deliberately styled, not absent |
+| NO_SIGNAL | `--q-no-signal` | `oklch(0.52 0.01 250)` | dimmer still: nothing was read, so it must not carry a reading's weight |
 
 FATIGUED gets violet rather than a blue-grey on purpose: it is the state the project exists
 to surface, and it must not read as "nothing happening".
@@ -93,7 +94,7 @@ the CSS:
 1. **They are declared on `.shell`, not on `:root`.** A custom property's `var()` references
    are substituted on the element that *declares* it, not on the element that uses it. `--q`
    is an inline style on `.shell`, so a `:root` declaration froze on its fallback and every
-   panel wore the UNCERTAIN grey permanently — silently, because it still rendered.
+   panel wore the neutral refusal grey permanently — silently, because it still rendered.
 2. **They mix in `oklab`, not `oklch`.** oklch interpolates the hue *angle* along the shorter
    arc. The surfaces sit at hue 250; mixing 22% papaya (hue 62) into that travels backwards
    through 300 and lands at 288 — violet. The ENERGISED header rendered in FATIGUED's hue, on

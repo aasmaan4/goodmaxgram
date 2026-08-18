@@ -1,3 +1,4 @@
+import { labelText } from '../lib/format'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { ROUTE, go } from '../lib/route'
 
@@ -42,7 +43,7 @@ export default function Palette({
       })),
       ...clips.map((c) => ({
         kind: 'Moment',
-        label: `Lap ${c.lap_number ?? '—'} · ${c.label}`,
+        label: `Lap ${c.lap_number ?? '—'} · ${labelText(c.label)}`,
         meta: c.arousal == null ? '—' : c.arousal.toFixed(2),
         run: () => onSelect(c.clip_id),
       })),

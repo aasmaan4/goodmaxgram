@@ -19,7 +19,9 @@ import sys
 
 REPO = pathlib.Path(__file__).resolve().parent.parent
 
-LABELS = {"CALM", "STRESSED", "FATIGUED", "ENERGISED", "UNCERTAIN"}
+# NO_SIGNAL and SPLIT are the two refusals; UNREADABLE mirrors backend/fusion.py.
+UNREADABLE = {"NO_SIGNAL", "SPLIT"}
+LABELS = {"CALM", "STRESSED", "FATIGUED", "ENERGISED"} | UNREADABLE
 LAP_CONFIDENCE = {"high", "medium", "low"}
 SER_KINDS = {"categorical", "dimensional"}
 ALERT_KINDS = {
@@ -201,6 +203,21 @@ def validate_clip(payload: dict, where: str = "clip") -> list[str]:
     fusion = payload["fusion"]
     _require_keys(fusion, ["arousal", "valence", "label", "confidence", "contributions"], f"{where}.fusion")
     _require(fusion["label"] in LABELS, f"{where}.fusion.label must be one of {LABELS}")
+    _require(
+        fusion.get("baseline_source") in ("driver", "population"),
+        f"{where}.fusion.baseline_source must be 'driver' or 'population'",
+    )
+    _require(
+        isinstance(fusion.get("single_channel"), bool),
+        f"{where}.fusion.single_channel must be a bool",
+    )
+    # A population-scored clip is running on prosody alone: `population_z` never invents a
+    # centre for ser_arousal, so the two keys cannot contradict each other.
+    if fusion.get("baseline_source") == "population" and not fusion.get("single_channel"):
+        warnings.append(
+            f"{where}.fusion: scored against the population but not marked single_channel "
+            "— ser_arousal has no population centre, so this combination cannot arise"
+        )
     _require(0.0 <= fusion["confidence"] <= 1.0, f"{where}.fusion.confidence out of [0,1]")
     total = _check_contributions(fusion["contributions"], f"{where}.fusion.contributions")
     if abs(total - fusion["arousal"]) > 1e-2:
@@ -211,7 +228,7 @@ def validate_clip(payload: dict, where: str = "clip") -> list[str]:
 
     # Label must agree with the quadrant its own numbers put it in.
     a, v = fusion["arousal"], fusion["valence"]
-    if fusion["label"] != "UNCERTAIN":
+    if fusion["label"] not in UNREADABLE:
         if a < -0.5 and v < 0:
             implied = "FATIGUED"
         elif a > 0.5 and v < 0:
@@ -236,9 +253,9 @@ def validate_clip(payload: dict, where: str = "clip") -> list[str]:
     for flag in FLAG_FIELDS:
         _require(isinstance(payload["flags"][flag], bool), f"{where}.flags.{flag} must be a bool")
 
-    if payload["flags"]["insufficient_speech"] and fusion["label"] != "UNCERTAIN":
+    if payload["flags"]["insufficient_speech"] and fusion["label"] != "NO_SIGNAL":
         warnings.append(
-            f"{where}: insufficient_speech is set but label is {fusion['label']} — should be UNCERTAIN"
+            f"{where}: insufficient_speech is set but label is {fusion['label']} — should be NO_SIGNAL"
         )
 
     _require_keys(payload["meta"], ["schema_version", "model_versions", "data_sources"], f"{where}.meta")
@@ -415,10 +432,10 @@ def _validate_perturb_reading(reading: dict, where: str, warnings: list[str]) ->
         and 0.0 <= reading["confidence"] <= 1.0,
         f"{where}.confidence out of [0,1]",
     )
-    if reading["uncertain_reason"] is not None and reading["label"] != "UNCERTAIN":
+    if reading["uncertain_reason"] is not None and reading["label"] not in UNREADABLE:
         warnings.append(
             f"{where}: uncertain_reason is set but the label is {reading['label']} "
-            "— the reason is non-null only on UNCERTAIN"
+            "— the reason is non-null only on NO_SIGNAL or SPLIT"
         )
     total = _check_contributions(reading["contributions"], f"{where}.contributions")
     if reading["arousal"] is not None and reading["contributions"]:

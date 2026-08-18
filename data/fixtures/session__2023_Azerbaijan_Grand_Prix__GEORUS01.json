@@ -572,7 +572,7 @@
       "clip_id": "2023_Azerbaijan_Grand_Prix_GEORUS01_63_20230430_111314",
       "message_timestamp_utc": "2023-04-30T10:13:46.559140+00:00",
       "lap_number": null,
-      "label": "UNCERTAIN",
+      "label": "SPLIT",
       "arousal": -1.5953,
       "valence": 0.499,
       "confidence": 0.061,
@@ -623,7 +623,7 @@
       "clip_id": "2023_Azerbaijan_Grand_Prix_GEORUS01_63_20230430_134612",
       "message_timestamp_utc": "2023-04-30T12:40:45.232000+00:00",
       "lap_number": 51,
-      "label": "UNCERTAIN",
+      "label": "NO_SIGNAL",
       "arousal": 1.5653,
       "valence": 0.3125,
       "confidence": 0.0,
@@ -641,7 +641,7 @@
       "clip_id": "2023_Azerbaijan_Grand_Prix_GEORUS01_63_20230430_134710",
       "message_timestamp_utc": "2023-04-30T12:46:47.725000+00:00",
       "lap_number": 51,
-      "label": "UNCERTAIN",
+      "label": "NO_SIGNAL",
       "arousal": -0.8889,
       "valence": 0.4011,
       "confidence": 0.0,
@@ -1267,7 +1267,7 @@
         "pace_residual_s": null
       }
     ],
-    "note": "Of 1 flagged moments, lap time could only be compared on 0: the other 1 fell on out-laps, pit laps or non-green laps that pace analysis excludes. Of those 0, 0 sat within 0.47s of this session's median tyre-age-adjusted pace \u2014 inside its own noise band, so the timing screen gave no reason to look. This says what lap time did not surface; it does not say the voice reading was right."
+    "note": "Of 1 flagged moments, lap time could only be compared on 0: the other 1 fell on out-laps, pit laps or non-green laps that pace analysis excludes. Of those 0, 0 sat within 0.47s of this session's median tyre-age-adjusted pace — inside its own noise band, so the timing screen gave no reason to look. This says what lap time did not surface; it does not say the voice reading was right."
   },
   "meta": {
     "schema_version": "1.0.0",

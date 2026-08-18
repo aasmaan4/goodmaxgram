@@ -76,7 +76,7 @@
   "fusion": {
     "arousal": 2.0814,
     "valence": 0.498,
-    "label": "UNCERTAIN",
+    "label": "SPLIT",
     "confidence": 0.113,
     "uncertain_reason": "low_confidence",
     "contributions": [
@@ -130,11 +130,9 @@
     "effort_quality": null,
     "trend_arousal": 2.0814,
     "trend_valence": 0.498,
-    "arousal_ci": {
-      "low": 0.0423,
-      "high": 3.0839,
-      "draws": 1000
-    }
+    "arousal_ci": null,
+    "baseline_source": "driver",
+    "single_channel": false
   },
   "context": {
     "lap_duration": null,

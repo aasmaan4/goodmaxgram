@@ -1,4 +1,4 @@
-import { COMPOUND, lapTime } from '../lib/format'
+import { COMPOUND, lapTime, quadrantOf } from '../lib/format'
 import { QUADRANT } from '../lib/format'
 
 /**
@@ -106,7 +106,7 @@ export default function LapChart({ laps = [], clips = [], selectedId, onSelect }
         {clips.map((clip) => {
           if (clip.lap_number == null) return null
           const lap = laps.find((l) => l.lap_number === clip.lap_number)
-          const quadrant = QUADRANT[clip.label] ?? QUADRANT.UNCERTAIN
+          const quadrant = quadrantOf(clip.label)
           const cy = lap?.lap_duration != null ? y(lap.lap_duration) : PAD_T + 14
           const selected = clip.clip_id === selectedId
           return (

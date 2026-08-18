@@ -77,7 +77,7 @@
     "arousal": 0.454,
     "valence": 0.6015,
     "label": "CALM",
-    "confidence": 0.633,
+    "confidence": 0.634,
     "uncertain_reason": null,
     "contributions": [
       {
@@ -134,7 +134,9 @@
       "low": 0.1082,
       "high": 1.3518,
       "draws": 1000
-    }
+    },
+    "baseline_source": "driver",
+    "single_channel": false
   },
   "context": {
     "lap_duration": null,

@@ -320,7 +320,7 @@
         "audio": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_164251__noise__3.mp3",
         "arousal": -1.1613,
         "valence": -0.15,
-        "label": "UNCERTAIN",
+        "label": "NO_SIGNAL",
         "confidence": 0.0,
         "uncertain_reason": "no_speech",
         "contributions": [
@@ -382,7 +382,7 @@
         "audio": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_164251__noise__4.mp3",
         "arousal": -0.888,
         "valence": -0.0111,
-        "label": "UNCERTAIN",
+        "label": "NO_SIGNAL",
         "confidence": 0.0,
         "uncertain_reason": "no_speech",
         "contributions": [
@@ -694,7 +694,7 @@
         "audio": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_164251__clipping__4.mp3",
         "arousal": 1.0751,
         "valence": 0.0375,
-        "label": "UNCERTAIN",
+        "label": "NO_SIGNAL",
         "confidence": 0.0,
         "uncertain_reason": "no_speech",
         "contributions": [
@@ -882,7 +882,7 @@
         "audio": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_164251__bitrate__2.mp3",
         "arousal": -1.465,
         "valence": -0.3338,
-        "label": "UNCERTAIN",
+        "label": "NO_SIGNAL",
         "confidence": 0.0,
         "uncertain_reason": "no_speech",
         "contributions": [
@@ -944,7 +944,7 @@
         "audio": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_164251__bitrate__3.mp3",
         "arousal": -1.4508,
         "valence": -0.2876,
-        "label": "UNCERTAIN",
+        "label": "NO_SIGNAL",
         "confidence": 0.0,
         "uncertain_reason": "no_speech",
         "contributions": [
@@ -1132,7 +1132,7 @@
         "audio": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_164251__truncation__1.mp3",
         "arousal": -1.4086,
         "valence": -0.266,
-        "label": "UNCERTAIN",
+        "label": "NO_SIGNAL",
         "confidence": 0.0,
         "uncertain_reason": "no_speech",
         "contributions": [
@@ -1194,7 +1194,7 @@
         "audio": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_164251__truncation__2.mp3",
         "arousal": -0.7833,
         "valence": -0.1177,
-        "label": "UNCERTAIN",
+        "label": "NO_SIGNAL",
         "confidence": 0.0,
         "uncertain_reason": "no_speech",
         "contributions": [
@@ -1232,7 +1232,7 @@
         "audio": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_164251__truncation__3.mp3",
         "arousal": -0.7526,
         "valence": -0.1354,
-        "label": "UNCERTAIN",
+        "label": "NO_SIGNAL",
         "confidence": 0.0,
         "uncertain_reason": "no_speech",
         "contributions": [
@@ -1270,7 +1270,7 @@
         "audio": "2024_Hungarian_Grand_Prix_LANNOR01_4_20240721_164251__truncation__4.mp3",
         "arousal": -0.7096,
         "valence": -0.0972,
-        "label": "UNCERTAIN",
+        "label": "NO_SIGNAL",
         "confidence": 0.0,
         "uncertain_reason": "no_speech",
         "contributions": [
@@ -1304,5 +1304,5 @@
     ]
   },
   "ser": true,
-  "source": "scripts/20_perturbation_grid.py \u2014 perturbations applied to the spliced driver audio and re-scored through backend/fusion.py against the session's own untouched baseline. Precomputed: no inference at demo time."
+  "source": "scripts/20_perturbation_grid.py — perturbations applied to the spliced driver audio and re-scored through backend/fusion.py against the session's own untouched baseline. Precomputed: no inference at demo time."
 }

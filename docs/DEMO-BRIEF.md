@@ -87,7 +87,7 @@ not the desktop. Press `D` if the room is big. Have `#/methodology` open in a se
 | **0:00–1:30** | The problem. State the boundary immediately: *triage tool, not an emotion classifier, never a driver score.* |
 | **1:30–7:00** | **Story mode (`S`, then `→`)** — 2024 Hungarian GP · Norris · 32 clips · 70 laps. Five beats below. |
 | **7:00–8:30** | **Blind pit wall (`B`)** — voice panels off. *"2 of 5 flagged moments are not visible here."* Then `B` again. |
-| **8:30–11:00** | Walk one clip's evidence. Then **volunteer a weakness** — a `speaker_suspect` clip, or the UNCERTAIN state. Worth more than any extra feature. |
+| **8:30–11:00** | Walk one clip's evidence. Then **volunteer a weakness** — a `speaker_suspect` clip, or the NO SIGNAL state. Worth more than any extra feature. |
 | **11:00–12:30** | Validation. Quote **three** numbers, not all of them (below). |
 | **12:30–13:30** | What we won't claim. Say it out loud; it's a strength. |
 | **13:30–15:00** | Close + buffer. Something runs long. |
@@ -98,7 +98,7 @@ not the desktop. Press `D` if the room is big. Have `#/methodology` open in a se
 |---|---|---|
 | 1 | 1 | Position dispute. Reads **STRESSED** against his own baseline. |
 | 2 | 2 | Race control logged `TURN 1 INCIDENT INVOLVING CAR 1 (VER)` **9.6s before** this call. Corroboration from a channel that never heard the audio. **Don't rush this one.** |
-| 3 | 56 | Confidence **0.00**, **UNCERTAIN**. Not enough driver speech, so it refuses. Designed state, tested on pure noise. |
+| 3 | 56 | Confidence **0.00**, **NO SIGNAL**. Not enough driver speech, so it refuses. Designed state, tested on pure noise. |
 | 4 | 61 | Session's arousal peak. Point at the bars: exact `weight × z`. |
 | 5 | 70 | **The payoff.** Words: *"well done, good load of points, congrats"*. Voice reads **FATIGUED**. Press `P`. Text sentiment calls it positive; a categorical model has no fatigue class; lap time couldn't surface it. |
 

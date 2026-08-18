@@ -91,14 +91,16 @@ Weighted low. Race radio is short, profane, jargon-dense and ASR-corrupted.
 |---|---|---|
 | `arousal` | float | z-scored against the driver's own baseline. The **centre** is always personal; the **spread** is floored at half the corpus-wide spread for that feature (`data/population_priors.json`), so a baseline whose clips happen to land together cannot claim a precision it does not have and emit a z of ±12 |
 | `valence` | float | **near-absolute scale, NOT z-scored the same way** — see note below |
-| `label` | `"CALM"` \| `"STRESSED"` \| `"FATIGUED"` \| `"ENERGISED"` \| `"UNCERTAIN"` | |
+| `label` | `"CALM"` \| `"STRESSED"` \| `"FATIGUED"` \| `"ENERGISED"` \| `"SPLIT"` \| `"NO_SIGNAL"` | The last two are the refusals. `NO_SIGNAL` = no readable voice in the transmission; `SPLIT` = there was, and the channels disagreed past the confidence floor. They replaced a single `UNCERTAIN`, which collapsed a recording problem and an analysis result into one word |
 | `confidence` | float | 0–1 |
 | `arousal_ci` | object \| null | **added 1.0.0+, additive.** `{low, high, draws}` — a 5th–95th percentile interval on `arousal`, from 1,000 bootstrap resamples of the leave-one-out baseline at a fixed seed. **Only the baseline CENTRE is resampled; the scale is held at its point estimate.** Resampling both explodes at n=7 (a resample of near-identical values collapses the MAD, and z divides by almost nothing), which produced intervals of width 13–41 on arousals of ~1.7. So this is a FLOOR on the uncertainty, not the whole of it, and must not be quoted as a full confidence interval |
 | `contributions` | array | `{feature, weight, z, signed_contribution}` |
-| `uncertain_reason` | `"no_speech"` \| `"low_confidence"` \| null | **added 1.0.0+, additive.** Non-null only when `label == "UNCERTAIN"`. `no_speech` = the audio never carried a readable voice; `low_confidence` = it did, and the channels disagreed. Two different things to tell an engineer, and `eval/perturbation.py` scores the adversarial rows on the reason, not just the label |
+| `single_channel` | bool | **added 1.0.0+, additive.** True when exactly one of the two arousal channels (SER, prosody) was available. Such a clip has no corroboration to measure, so its confidence is capped at `SINGLE_CHANNEL_CAP` (0.55) — below the best a pair of agreeing channels reaches, above the floor with room for one penalty |
+| `baseline_source` | `"driver"` \| `"population"` | **added 1.0.0+, additive.** `driver` = z-scored against this driver-session's own other clips, the default claim. `population` = against the corpus prior, used **only** when the personal baseline collapsed on every arousal feature at once. A partial baseline is not backfilled: `axis_from_z` renormalises over the features that survived. The panel changes its wording to match, because a number scored against the field must never be labelled "vs own baseline" |
+| `uncertain_reason` | `"no_speech"` \| `"low_confidence"` \| null | **added 1.0.0+, additive.** Non-null only when the label is a refusal (`NO_SIGNAL` or `SPLIT`), and redundant with it since the two split apart — kept because the adversarial rows score the reason. `no_speech` = the audio never carried a readable voice; `low_confidence` = it did, and the channels disagreed. Two different things to tell an engineer, and `eval/perturbation.py` scores the adversarial rows on the reason, not just the label |
 | `strain` | float | **added 1.0.0+, additive.** The second axis: voice quality, z-scored against the driver's own baseline like `arousal`. Rises with jitter and shimmer, falls with harmonics-to-noise, rises with pause structure. Independent of `valence` — a driver can be strained without sounding unhappy, which is the normal case for a professional |
 | `strain_contributions` | array | `{feature, weight, z, signed_contribution}` — same exact-sum property as `contributions`, over `fusion.STRAIN_WEIGHTS` |
-| `effort_quality` | `"clean"` \| `"strained"` \| null | **added 1.0.0+, additive.** Null below `AROUSAL_THRESHOLD` and on `UNCERTAIN`: at rest, clean and strained both just mean resting |
+| `effort_quality` | `"clean"` \| `"strained"` \| null | **added 1.0.0+, additive.** Null below `AROUSAL_THRESHOLD` and on either refusal: at rest, clean and strained both just mean resting |
 | `channel_mismatch` | bool | **added 1.0.0+, additive.** True when this clip's harmonics-to-noise sits more than 2.5σ from the driver's own. Measured cause: HNR spread *within one driver* runs to 14.4 dB on this corpus, because broadcast radio is mixed per transmission. A large deviation is either a strained voice or a worse recording and the audio cannot distinguish them, so confidence is reduced by 0.85 and the caveat is shown rather than the clip dropped |
 
 > **Why valence is treated differently.** Z-scoring *arousal* against the driver's own session is the
@@ -183,7 +185,7 @@ All booleans, all default `false`.
 | `whisper_hallucination_suspected` | ASR output length implausible vs duration, or high `no_speech_prob`, or low `asr_agreement` | mark the transcript as unreliable |
 | `low_snr` | estimated SNR below threshold | reduce confidence display |
 | `baseline_unstable` | fewer than 8 clips for this driver | show "baseline provisional" |
-| `insufficient_speech` | voiced duration below ~1.5s | force `label = UNCERTAIN` |
+| `insufficient_speech` | voiced duration below ~1.5s | force `label = NO_SIGNAL` |
 | `confounded` | SC/VSC/red, rain, or pit on this lap | badge the alert: lap delta not attributable |
 
 ### `meta`
@@ -242,7 +244,7 @@ Each grid point is a `fusion` reading plus `{level, step, stop, audio}`. `audio`
 under `/audio/perturbed/` of the exact input the scorer measured, and is `null` only at step 0.
 
 > **Step 0 is the baseline, not a re-reading.** The panel opens on it and calls it the clip's real
-> value, so `grid[slider][0]` must equal `baseline` field for field. Only `UNCERTAIN` points may
+> value, so `grid[slider][0]` must equal `baseline` field for field. Only refused points may
 > carry a null `arousal`/`valence` — that is a refusal with a reason, which is an answer; a gap
 > in the grid is not.
 

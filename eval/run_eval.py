@@ -30,7 +30,7 @@ REPO = pathlib.Path(__file__).resolve().parent.parent
 FIXTURES_DIR = REPO / "data" / "fixtures"
 LABELS_DIR = REPO / "data" / "labels"
 
-QUADRANTS = ["CALM", "STRESSED", "FATIGUED", "ENERGISED", "UNCERTAIN"]
+QUADRANTS = ["CALM", "STRESSED", "FATIGUED", "ENERGISED", "SPLIT", "NO_SIGNAL"]
 
 
 def load_fixtures() -> list[dict]:
@@ -121,7 +121,7 @@ def ablation(fixtures: list[dict]) -> None:
         arousal = fusion.ser_to_signed(ser.get("arousal"))
         valence = fusion.ser_to_signed(ser.get("valence"))
         if arousal is None or valence is None:
-            labels_1.append("UNCERTAIN")
+            labels_1.append("SPLIT")
             continue
         labels_1.append(fusion.quadrant(arousal * 2.0, valence, 0.9, False))
     rows.append(("SER only (no baseline)", labels_1))
@@ -139,7 +139,7 @@ def ablation(fixtures: list[dict]) -> None:
     rows.append(("SER + prosody", labels_2))
 
     # Rung 3 — the shipped system: leave-one-out personal baseline, real confidence,
-    # UNCERTAIN where the evidence is thin.
+    # a refusal where the evidence is thin.
     rows.append(("+ personal baseline (shipped)",
                  [p["fusion"]["label"] for p in fixtures]))
 
@@ -156,8 +156,8 @@ def ablation(fixtures: list[dict]) -> None:
     shipped = rows[-1][1]
     changed = sum(1 for a, b in zip(rows[0][1], shipped) if a != b)
     print(f"\n  personal baseline + prosody changed {changed}/{len(shipped)} labels vs SER alone.")
-    uncertain = shipped.count("UNCERTAIN")
-    print(f"  the shipped system declines to label {uncertain}/{len(shipped)} clips (UNCERTAIN).")
+    uncertain = sum(1 for x in shipped if x in ("SPLIT", "NO_SIGNAL"))
+    print(f"  the shipped system declines to label {uncertain}/{len(shipped)} clips (SPLIT or NO_SIGNAL).")
 
 
 # --- baseline health -------------------------------------------------------------

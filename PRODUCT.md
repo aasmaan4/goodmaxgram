@@ -100,7 +100,7 @@ approximation. The UI's job is to make that exactness visible.
    flags. `docs/schema.md` rule 4 is a UI requirement, not a data note.
 2. **Null renders as "—", never as 0.** Prosody legitimately fails on 0.4s of static. A
    missing value that renders as zero is a lie.
-3. **Uncertainty is styled, not hidden.** `UNCERTAIN` gets a real visual treatment — as
+3. **Uncertainty is styled, not hidden.** `SPLIT` and `NO_SIGNAL` each get a real visual treatment — as
    considered as the other four, so declining to answer reads as maturity rather than failure.
 4. **Evidence is adjacent to every claim.** Contribution bars sit beside the label they
    explain. Confound badges sit on the alert they undermine.

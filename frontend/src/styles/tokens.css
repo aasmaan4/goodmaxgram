@@ -35,7 +35,11 @@
      row background, under the 4.5 floor. FATIGUED is the label this project exists
      to surface — it cannot be the one that fails contrast. */
   --q-fatigued: oklch(0.68 0.17 295);
-  --q-uncertain: oklch(0.62 0.02 250);
+  /* The two refusals. SPLIT keeps the neutral grey — it is a real finding about the
+     evidence. NO_SIGNAL sits dimmer and lower-chroma still: nothing was read, so it should
+     not carry the same visual weight as a reading that came back divided. */
+  --q-split: oklch(0.62 0.02 250);
+  --q-no-signal: oklch(0.52 0.01 250);
 
   /* --- quadrant, carried into chrome. No new hue: this is the same protocol colour at low
      saturation, doing the job a grey panel header used to do badly — saying which reading
@@ -46,10 +50,10 @@
      cannot be written once here with a `var(--q, …)` fallback: a custom property's `var()`
      references are substituted on the element that DECLARES it, not on the element that
      uses it, so a `:root` declaration would freeze on the fallback and every panel would
-     wear the uncertain grey forever. --- */
-  --q-tint: color-mix(in oklab, var(--q-uncertain) 12%, var(--surface));
-  --q-tint-2: color-mix(in oklab, var(--q-uncertain) 22%, var(--surface-2));
-  --q-edge: color-mix(in oklab, var(--q-uncertain) 62%, var(--line));
+     wear the neutral grey forever. --- */
+  --q-tint: color-mix(in oklab, var(--q-split) 12%, var(--surface));
+  --q-tint-2: color-mix(in oklab, var(--q-split) 22%, var(--surface-2));
+  --q-edge: color-mix(in oklab, var(--q-split) 62%, var(--line));
 
   /* --- brand + protocol --- */
   --f1-red: oklch(0.58 0.235 27);

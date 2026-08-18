@@ -1,4 +1,4 @@
-import { QUADRANT } from '../lib/format'
+import { quadrantOf, labelText } from '../lib/format'
 
 /**
  * Arousal x valence plane. The two-axis model IS the differentiator, so it gets a real
@@ -55,7 +55,7 @@ export default function Scatter({ clips = [], selectedId, onSelect }) {
 
         {clips.map((clip, i) => {
           const selected = clip.clip_id === selectedId
-          const quadrant = QUADRANT[clip.label] ?? QUADRANT.UNCERTAIN
+          const quadrant = quadrantOf(clip.label)
           return (
             <g key={clip.clip_id}>
               {/* Uncertainty on the arousal axis only. Valence is not z-scored against a
@@ -84,7 +84,7 @@ export default function Scatter({ clips = [], selectedId, onSelect }) {
                 style={{ '--delay': `${i * 45}ms` }}
                 tabIndex={0}
                 role="button"
-                aria-label={`Lap ${clip.lap_number ?? 'unknown'}, ${clip.label}`}
+                aria-label={`Lap ${clip.lap_number ?? 'unknown'}, ${labelText(clip.label)}`}
                 onClick={() => onSelect?.(clip.clip_id)}
                 onKeyDown={(e) => {
                   if (e.key === 'Enter' || e.key === ' ') {

@@ -52,7 +52,7 @@ export const STORY = [
     focus: 'state',
     title: 'It declines to answer',
     caption:
-      'Lap 56. Confidence 0.00, label UNCERTAIN. There is not enough usable driver speech ' +
+      'Lap 56. Confidence 0.00, label NO SIGNAL. There is not enough usable driver speech ' +
       'in the clip, so the system refuses rather than guessing. This state is designed, ' +
       'not a failure — and eval/perturbation.py tests that it holds on pure noise.',
   },

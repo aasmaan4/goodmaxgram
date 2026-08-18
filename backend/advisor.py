@@ -139,7 +139,7 @@ def _degrade_reasons(fused: dict, flags: dict) -> list[str]:
     reasons = []
     if flags.get("insufficient_speech"):
         reasons.append("there was not enough readable speech in this transmission")
-    if fused.get("label") == "UNCERTAIN":
+    if not fusion.is_readable(fused.get("label")):
         reasons.append("the state reading was refused, not produced")
     if (fused.get("confidence") or 0.0) < fusion.CONFIDENCE_FLOOR:
         reasons.append(

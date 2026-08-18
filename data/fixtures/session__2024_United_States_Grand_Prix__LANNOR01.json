@@ -2795,7 +2795,7 @@
       "clip_id": "2024_United_States_Grand_Prix_LANNOR01_4_20241020_144058",
       "message_timestamp_utc": "2024-10-20T19:41:11.611000+00:00",
       "lap_number": 21,
-      "label": "UNCERTAIN",
+      "label": "NO_SIGNAL",
       "arousal": -1.2344,
       "valence": -0.1414,
       "confidence": 0.0,
@@ -2903,7 +2903,7 @@
       "clip_id": "2024_United_States_Grand_Prix_LANNOR01_4_20241020_151136",
       "message_timestamp_utc": "2024-10-20T20:11:47.123000+00:00",
       "lap_number": 40,
-      "label": "UNCERTAIN",
+      "label": "NO_SIGNAL",
       "arousal": 0.2149,
       "valence": 0.5667,
       "confidence": 0.0,
@@ -3636,12 +3636,12 @@
       }
     ],
     "method": "Pearson r on within-stint tyre-age-adjusted lap residuals (51 comparable laps; out-laps, pit laps and non-green laps excluded), paired at lap offsets -3..3. Two-sided permutation test, 10,000 shuffles, seed 20240721. Offsets with fewer than 3 pairs are omitted rather than reported.",
-    "caveat": "r=0.489 at +3 laps, permutation p=0.358, n=6 \u2014 suggestive, not significant. Co-occurrence, not causation. That row is the largest |r| of 7 offsets tested; no correction for multiple comparisons is applied, so its p is optimistic by roughly that factor. With n this small the permutation null is also coarse \u2014 p cannot go much below 1/n! \u2014 so treat every row here as a direction to investigate rather than a result."
+    "caveat": "r=0.489 at +3 laps, permutation p=0.358, n=6 — suggestive, not significant. Co-occurrence, not causation. That row is the largest |r| of 7 offsets tested; no correction for multiple comparisons is applied, so its p is optimistic by roughly that factor. With n this small the permutation null is also coarse — p cannot go much below 1/n! — so treat every row here as a direction to investigate rather than a result."
   },
   "cross_check": {
     "r": 0.133,
     "n": 9,
-    "note": "Voice arousal vs per-lap brake variance: r=0.133, n=9, permutation p=0.8265. Pre-specified channel; throttle variance gives r=0.275 on the same laps. These are independent channels \u2014 one is a microphone, the other is the car \u2014 which is what makes agreement between them non-circular. Leave-one-out r ranges 0.02 to 0.4: a single lap carries the result, so it is an artefact of leverage rather than a relationship. Arousal also tracks lap number on its own (r=0.451), so part of this is a time confound: voice was sampled at the start and the end of the race, where fuel, tyres and traffic all differ. At this n it is a direction to investigate, not evidence."
+    "note": "Voice arousal vs per-lap brake variance: r=0.133, n=9, permutation p=0.8265. Pre-specified channel; throttle variance gives r=0.275 on the same laps. These are independent channels — one is a microphone, the other is the car — which is what makes agreement between them non-circular. Leave-one-out r ranges 0.02 to 0.4: a single lap carries the result, so it is an artefact of leverage rather than a relationship. Arousal also tracks lap number on its own (r=0.451), so part of this is a time confound: voice was sampled at the start and the end of the race, where fuel, tyres and traffic all differ. At this n it is a direction to investigate, not evidence."
   },
   "alerts": [
     {
@@ -3822,7 +3822,7 @@
         "pace_residual_s": null
       }
     ],
-    "note": "Of 5 flagged moments, lap time could only be compared on 4: the other 1 fell on out-laps, pit laps or non-green laps that pace analysis excludes. Of those 4, 3 sat within 1.44s of this session's median tyre-age-adjusted pace \u2014 inside its own noise band, so the timing screen gave no reason to look. This says what lap time did not surface; it does not say the voice reading was right."
+    "note": "Of 5 flagged moments, lap time could only be compared on 4: the other 1 fell on out-laps, pit laps or non-green laps that pace analysis excludes. Of those 4, 3 sat within 1.44s of this session's median tyre-age-adjusted pace — inside its own noise band, so the timing screen gave no reason to look. This says what lap time did not surface; it does not say the voice reading was right."
   },
   "meta": {
     "schema_version": "1.0.0",

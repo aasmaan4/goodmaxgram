@@ -343,7 +343,9 @@ def build(race: str, driver: str, wanted: list[str], args) -> int:
                         variant = {"fused": {
                             "arousal": None,
                             "valence": None,
-                            "label": "UNCERTAIN",
+                            # NO_SIGNAL, not SPLIT: nothing was read, so there were no
+                            # channels to disagree with each other.
+                            "label": "NO_SIGNAL",
                             "confidence": 0.0,
                             "uncertain_reason": "the analyser could not read this input at all",
                             "contributions": [],

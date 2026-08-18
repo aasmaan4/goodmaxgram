@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { loadField, loadRadio, positionsAt, activeRadio } from '../lib/field'
 import { makeProjection, outlinePath } from '../lib/track'
 import { teamColor } from '../lib/f1'
-import { QUADRANT } from '../lib/format'
+import { quadrantOf, labelText } from '../lib/format'
 import { toEpoch, elapsed } from '../lib/replay'
 
 /**
@@ -209,7 +209,7 @@ export default function RaceSim({
           if (!car.visible) return null
 
           const event = litByDriver.get(car.driver_number)
-          const quadrant = event?.clip ? QUADRANT[event.clip.label] ?? QUADRANT.UNCERTAIN : null
+          const quadrant = event?.clip ? quadrantOf(event.clip.label) : null
           const selected = event?.clip && event.clip.clip_id === selectedId
 
           return (
@@ -226,7 +226,7 @@ export default function RaceSim({
               aria-label={
                 `${car.acronym}` +
                 (event
-                  ? `, on the radio${event.clip ? `, ${event.clip.label}` : ', not analysed'}`
+                  ? `, on the radio${event.clip ? `, ${labelText(event.clip.label)}` : ', not analysed'}`
                   : '')
               }
               onKeyDown={(e) => {
@@ -262,7 +262,7 @@ export default function RaceSim({
           .reverse()
           .map((event) => {
             const car = cars.find((c) => c.driver_number === event.driver_number)
-            const quadrant = event.clip ? QUADRANT[event.clip.label] ?? QUADRANT.UNCERTAIN : null
+            const quadrant = event.clip ? quadrantOf(event.clip.label) : null
             return (
               <li
                 key={event.key}
@@ -275,7 +275,7 @@ export default function RaceSim({
                 </span>
                 {event.clip ? (
                   <>
-                    <span className="racesim__call-label">{event.clip.label}</span>
+                    <span className="racesim__call-label">{labelText(event.clip.label)}</span>
                     <span className="racesim__call-conf num">
                       {event.clip.confidence == null
                         ? '—'

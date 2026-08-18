@@ -100,6 +100,16 @@ MIN_BASELINE_N = 8
 AROUSAL_THRESHOLD = 0.5
 CONFIDENCE_FLOOR = 0.35
 
+# One channel present, the other missing. There is no agreement to measure, so such a clip
+# can never earn a high score — but a clean single reading is evidence, not noise, and the
+# old flat 0.4 sat five points above CONFIDENCE_FLOOR: any one penalty below pushed it under
+# and the clip was refused for a reason nobody could see. Capped and surfaced instead, via
+# the `single_channel` key on the fused payload.
+SINGLE_CHANNEL_CAP = 0.55
+
+# Neither arousal channel survived. Nothing to read from, and nothing to disagree about.
+NO_CHANNEL_CONFIDENCE = 0.0
+
 # Above this much voiced driver speech, duration stops being a reason to doubt a reading.
 # Below it, confidence tapers (see compute_confidence). This is the old hard veto in
 # scripts/07_extract_features.py, converted from a refusal into a penalty; the refusal
@@ -161,6 +171,56 @@ def population_priors() -> dict[str, dict]:
         except (OSError, KeyError, ValueError):
             _PRIORS = {}
     return _PRIORS
+
+
+def population_z(feature: str, raw: float | None) -> float | None:
+    """Z-score one raw feature against the corpus instead of against the driver.
+
+    Used only when the driver has no personal baseline for that feature yet. A
+    leave-one-out z needs other clips from the same driver-session to exist; when they do
+    not, `leave_one_out_z` returns None for EVERY feature, arousal falls out of the
+    weighted sum as a clean 0.0, and 0.0 sits inside the CALM box. That is how 146 clips
+    in this corpus came to be labelled CALM on no arousal evidence at all - a confident
+    wrong answer, which is the one failure this project is not allowed to have.
+
+    Comparing to the field is weaker than comparing to the driver, and it is a different
+    claim, so it is never silent: `baseline_source` on the payload says which was used and
+    the panel changes its wording to match.
+
+    `backend/app.py` already does this for live uploads, where a personal baseline can
+    never exist. This is that path, shared rather than copied.
+    """
+    prior = population_priors().get(feature)
+    if not prior or raw is None:
+        return None
+    spread = prior.get("spread")
+    if not spread:
+        return None
+    return (raw - prior["centre"]) / spread
+
+
+def fill_from_population(
+    feature_z: dict[str, float | None],
+    raw_by_feature: dict[str, float | None],
+) -> tuple[dict[str, float | None], bool]:
+    """Backfill missing personal z-scores from the population. Returns (z, used_fallback).
+
+    Only fills what is actually missing, so a driver with a partial baseline keeps every
+    personal z they earned. `ser_arousal` is deliberately never filled: the priors file
+    carries no centre for it, and inventing one would be exactly the false precision the
+    rest of this module exists to avoid. A clip rescued here therefore runs on prosody
+    alone and is capped as `single_channel`.
+    """
+    filled = dict(feature_z)
+    used = False
+    for feature, value in feature_z.items():
+        if value is not None:
+            continue
+        fallback = population_z(feature, raw_by_feature.get(feature))
+        if fallback is not None:
+            filled[feature] = fallback
+            used = True
+    return filled, used
 
 
 # A2. A single driver's baseline may not claim to be more precise than this fraction of the
@@ -270,8 +330,17 @@ def compute_confidence(
     if ser_arousal_z is not None and prosody_arousal_z is not None:
         gap = abs(ser_arousal_z - prosody_arousal_z)
         agreement = math.exp(-gap / 2.0)  # 1.0 when identical, ~0.6 one sigma apart
+    elif ser_arousal_z is not None or prosody_arousal_z is not None:
+        # One channel. Corroboration is unavailable, not failed — so this is capped well
+        # below what two agreeing channels can reach, but it is not a refusal. The flat 0.4
+        # this replaces sat 0.05 above CONFIDENCE_FLOOR, so a single further penalty (a
+        # quiet channel, a short call) silently refused the clip while the surviving
+        # channel read perfectly well. `single_channel` on the payload says which clips
+        # these are, so the cap is visible rather than inferred from a number.
+        agreement = SINGLE_CHANNEL_CAP
     else:
-        agreement = 0.4  # one channel missing: not zero, but not trusted either
+        # Neither channel. Nothing was read, so there is nothing to be confident about.
+        return NO_CHANNEL_CONFIDENCE
 
     # Text is a weak third opinion — it can nudge confidence, never dominate it.
     if text_score is not None and prosody_arousal_z is not None:
@@ -308,13 +377,32 @@ def compute_confidence(
 # --- quadrant -------------------------------------------------------------------
 
 
-def uncertain_reason(confidence: float, insufficient_speech: bool) -> str | None:
-    """Which of the two refusal paths fired, for a clip that came back UNCERTAIN.
+# The two ways the pipeline declines to place a clip on the axes. They are separate labels
+# because they are separate facts: NO_SIGNAL is a statement about the recording (there was
+# no readable voice in it), SPLIT is a statement about the evidence (there was, and the
+# channels did not agree). Collapsing both into one word made the recording problem look
+# like an analysis failure, and made 44% of the corpus read as a shrug.
+NO_SIGNAL = "NO_SIGNAL"
+SPLIT = "SPLIT"
+UNREADABLE = frozenset({NO_SIGNAL, SPLIT})
 
-    There are exactly two ways to reach UNCERTAIN and they mean different things to an
-    engineer: `no_speech` says the audio never contained a readable voice, `low_confidence`
-    says it did but the channels disagreed. A refusal that does not say which is a shrug,
-    and the adversarial rows in `eval/perturbation.py` check the reason, not just the label.
+
+def is_readable(label: str | None) -> bool:
+    """Did the clip get placed on the axes at all.
+
+    Every caller that used to compare against the single "UNCERTAIN" string routes through
+    here, so adding a third refusal path later cannot leave a correlation, an alert or a
+    trend quietly treating it as a real reading.
+    """
+    return label is not None and label not in UNREADABLE
+
+
+def uncertain_reason(confidence: float, insufficient_speech: bool) -> str | None:
+    """Machine-readable reason behind a NO_SIGNAL or SPLIT label.
+
+    Redundant with the label since the two refusals split apart, but kept because
+    `docs/schema.md` documents it and the adversarial rows in `eval/perturbation.py` score
+    the reason rather than the label.
     """
     if insufficient_speech:
         return "no_speech"
@@ -324,14 +412,17 @@ def uncertain_reason(confidence: float, insufficient_speech: bool) -> str | None
 
 
 def quadrant(arousal: float, valence: float, confidence: float, insufficient_speech: bool) -> str:
-    """Two axes into five outcomes.
+    """Two axes into four readings, plus the two ways of declining to read.
 
-    UNCERTAIN is the fifth on purpose. A system that declines to label junk reads as
-    mature, and the alternative — confidently labelling 0.4 seconds of static — is the
-    single easiest thing for a judge to break on stage.
+    Declining is designed, not a failure — confidently labelling 0.4 seconds of static is
+    the single easiest thing for a judge to break on stage. But the two refusals are
+    reported apart, because "there was no voice here" and "the channels disagreed" are
+    different findings and only the second is about the driver.
     """
-    if insufficient_speech or confidence < CONFIDENCE_FLOOR:
-        return "UNCERTAIN"
+    if insufficient_speech:
+        return NO_SIGNAL
+    if confidence < CONFIDENCE_FLOOR:
+        return SPLIT
     if arousal < -AROUSAL_THRESHOLD and valence < 0:
         return "FATIGUED"
     if arousal > AROUSAL_THRESHOLD and valence < 0:
@@ -483,6 +574,7 @@ def fuse(
     flags: dict[str, bool],
     asr_agreement: float | None,
     baseline_n: int,
+    raw_by_feature: dict[str, float | None] | None = None,
 ) -> dict:
     """Combine one clip's z-scored features into arousal, valence, label, confidence.
 
@@ -490,6 +582,24 @@ def fuse(
     `valence_baseline` is the driver's median SER valence — a SEPARATE baseline from the
     arousal ones (Fix 1), used only as a mild offset (Fix 2).
     """
+    # Where a personal z is missing, fall back to the field before anything is computed
+    # from it — otherwise the missing feature silently contributes 0.0, which is not
+    # "average", it is "unmeasured", and the two must never look the same on the axes.
+    #
+    # Only when the personal baseline collapsed ENTIRELY. A driver missing one feature is
+    # already handled correctly upstream: `axis_from_z` renormalises the weights over the
+    # features that survived, so a missing pause_ratio costs precision, not correctness.
+    # Backfilling that one feature from the field would mix two different comparisons into
+    # one weighted sum and would mark 149 clips as field-scored when the driver's own
+    # baseline in fact carried the reading. The fallback exists for the case where
+    # renormalising has nothing left to renormalise over.
+    baseline_source = "driver"
+    collapsed = all(feature_z.get(name) is None for name in AROUSAL_WEIGHTS)
+    if raw_by_feature and collapsed:
+        feature_z, used_population = fill_from_population(feature_z, raw_by_feature)
+        if used_population:
+            baseline_source = "population"
+
     arousal, contributions = arousal_from_z(feature_z)
     strain, strain_contributions = axis_from_z(STRAIN_WEIGHTS, feature_z)
 
@@ -526,6 +636,12 @@ def fuse(
     insufficient = flags.get("insufficient_speech", False)
     label = quadrant(arousal, valence, confidence, insufficient)
 
+    # Which clips are running on one channel, so the cap in compute_confidence is visible
+    # on the payload rather than being something you infer from a suspiciously round number.
+    single_channel = (
+        (feature_z.get("ser_arousal") is None) != (_prosody_only_arousal(feature_z) is None)
+    )
+
     return {
         "arousal": round(arousal, 4),
         "valence": round(valence, 4),
@@ -533,7 +649,13 @@ def fuse(
         "confidence": confidence,
         # Additive. None on every clip that got a real label; the UI renders it only when
         # the answer is a refusal, because "we don't know" is more useful with the because.
-        "uncertain_reason": uncertain_reason(confidence, insufficient) if label == "UNCERTAIN" else None,
+        "uncertain_reason": uncertain_reason(confidence, insufficient) if not is_readable(label) else None,
+        "single_channel": single_channel,
+        # "driver" = z-scored against this driver's own other clips, the claim the panel
+        # makes by default. "population" = against the field, because no personal baseline
+        # existed. The panel reads the two differently; it must never say "own baseline"
+        # about a number that was not computed against one.
+        "baseline_source": baseline_source,
         "contributions": contributions,
         # C35, additive. `label` is deliberately unchanged: strain is reported beside the
         # quadrant, not folded into it. Folding it in would need thresholds nobody has
@@ -549,7 +671,7 @@ def fuse(
             feature_z.get("hnr") is not None and abs(feature_z["hnr"]) > HNR_MISMATCH_Z
         ),
         "effort_quality": (
-            None if label == "UNCERTAIN" or arousal <= AROUSAL_THRESHOLD
+            None if not is_readable(label) or arousal <= AROUSAL_THRESHOLD
             else ("strained" if strain > STRAIN_THRESHOLD else "clean")
         ),
         "baseline_n": baseline_n,

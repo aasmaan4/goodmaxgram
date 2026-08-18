@@ -1,5 +1,5 @@
 import { Headshot } from './SessionPicker'
-import { QUADRANT } from '../lib/format'
+import { isReadable, quadrantOf, labelText } from '../lib/format'
 import { teamColor } from '../lib/f1'
 import { go, ROUTE } from '../lib/route'
 
@@ -27,7 +27,7 @@ export default function NavRail({ identity, active, clips = [], selectedId, onSe
   const ranked = [...clips]
     .sort((a, b) => Math.abs(b.arousal ?? 0) - Math.abs(a.arousal ?? 0))
     .slice(0, 6)
-  const flagged = clips.filter((c) => c.label !== 'CALM' && c.label !== 'UNCERTAIN').length
+  const flagged = clips.filter((c) => c.label !== 'CALM' && isReadable(c.label)).length
 
   return (
     <aside className="rail" style={{ '--team': teamColor(identity?.team_name) }}>
@@ -59,7 +59,7 @@ export default function NavRail({ identity, active, clips = [], selectedId, onSe
           </p>
           <ul className="rail__alerts">
             {ranked.map((clip) => {
-              const quadrant = QUADRANT[clip.label] ?? QUADRANT.UNCERTAIN
+              const quadrant = quadrantOf(clip.label)
               return (
                 <li key={clip.clip_id}>
                   <button
@@ -68,7 +68,7 @@ export default function NavRail({ identity, active, clips = [], selectedId, onSe
                     onClick={() => onSelect?.(clip.clip_id)}
                   >
                     <span className="rail__lap num">{clip.lap_number ? `L${clip.lap_number}` : '—'}</span>
-                    <span className="rail__label num" style={{ color: quadrant.color }}>{clip.label}</span>
+                    <span className="rail__label num" style={{ color: quadrant.color }}>{labelText(clip.label)}</span>
                     <span className="rail__z num">{(clip.arousal ?? 0) >= 0 ? '+' : ''}{Number(clip.arousal ?? 0).toFixed(2)}</span>
                   </button>
                 </li>

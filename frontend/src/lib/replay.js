@@ -14,6 +14,8 @@
  * against clip timestamps that do not drift at all.
  */
 
+import { isReadable } from './format.js'
+
 /** Parse a UTC ISO string to epoch ms. Returns null rather than NaN, per schema rule 3. */
 export function toEpoch(value) {
   if (!value) return null
@@ -84,7 +86,7 @@ export function arrivalsBetween(clips = [], from, to) {
 /** Does this clip deserve to stop the replay? CALM and unreadable clips do not. */
 export function isAlerting(clip) {
   if (!clip) return false
-  if (clip.label === 'CALM' || clip.label === 'UNCERTAIN') return false
+  if (clip.label === 'CALM' || !isReadable(clip.label)) return false
   return Math.abs(Number(clip.arousal) || 0) >= 1.0
 }
 

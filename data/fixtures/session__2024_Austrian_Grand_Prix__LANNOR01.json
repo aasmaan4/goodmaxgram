@@ -1774,7 +1774,7 @@
       "clip_id": "2024_Austrian_Grand_Prix_LANNOR01_4_20240630_161703",
       "message_timestamp_utc": "2024-06-30T14:17:18.764000+00:00",
       "lap_number": 63,
-      "label": "UNCERTAIN",
+      "label": "SPLIT",
       "arousal": 1.5902,
       "valence": 0.7283,
       "confidence": 0.115,
@@ -2552,12 +2552,12 @@
       }
     ],
     "method": "Pearson r on within-stint tyre-age-adjusted lap residuals (60 comparable laps; out-laps, pit laps and non-green laps excluded), paired at lap offsets -3..3. Two-sided permutation test, 10,000 shuffles, seed 20240721. Offsets with fewer than 3 pairs are omitted rather than reported.",
-    "caveat": "r=-0.871 at +0 laps, permutation p=0.0558, n=5 \u2014 suggestive, not significant. Co-occurrence, not causation. That row is the largest |r| of 7 offsets tested; no correction for multiple comparisons is applied, so its p is optimistic by roughly that factor. With n this small the permutation null is also coarse \u2014 p cannot go much below 1/n! \u2014 so treat every row here as a direction to investigate rather than a result."
+    "caveat": "r=-0.871 at +0 laps, permutation p=0.0558, n=5 — suggestive, not significant. Co-occurrence, not causation. That row is the largest |r| of 7 offsets tested; no correction for multiple comparisons is applied, so its p is optimistic by roughly that factor. With n this small the permutation null is also coarse — p cannot go much below 1/n! — so treat every row here as a direction to investigate rather than a result."
   },
   "cross_check": {
     "r": -0.041,
     "n": 6,
-    "note": "Voice arousal vs per-lap brake variance: r=-0.041, n=6, permutation p=0.9424. Pre-specified channel; throttle variance gives r=0.534 on the same laps. These are independent channels \u2014 one is a microphone, the other is the car \u2014 which is what makes agreement between them non-circular. Leave-one-out r ranges -0.188 to 0.042: deleting one lap reverses the sign, so the direction of this result is decided by which lap you keep. Treat it as no result. Arousal also tracks lap number on its own (r=0.337), so part of this is a time confound: voice was sampled at the start and the end of the race, where fuel, tyres and traffic all differ. At this n it is a direction to investigate, not evidence."
+    "note": "Voice arousal vs per-lap brake variance: r=-0.041, n=6, permutation p=0.9424. Pre-specified channel; throttle variance gives r=0.534 on the same laps. These are independent channels — one is a microphone, the other is the car — which is what makes agreement between them non-circular. Leave-one-out r ranges -0.188 to 0.042: deleting one lap reverses the sign, so the direction of this result is decided by which lap you keep. Treat it as no result. Arousal also tracks lap number on its own (r=0.337), so part of this is a time confound: voice was sampled at the start and the end of the race, where fuel, tyres and traffic all differ. At this n it is a direction to investigate, not evidence."
   },
   "alerts": [
     {
@@ -2597,7 +2597,7 @@
     "comparable": 1,
     "band_s": 0.354,
     "laps": [],
-    "note": "Of 1 flagged moments, lap time could only be compared on 1: the other 0 fell on out-laps, pit laps or non-green laps that pace analysis excludes. Of those 1, 0 sat within 0.35s of this session's median tyre-age-adjusted pace \u2014 inside its own noise band, so the timing screen gave no reason to look. This says what lap time did not surface; it does not say the voice reading was right."
+    "note": "Of 1 flagged moments, lap time could only be compared on 1: the other 0 fell on out-laps, pit laps or non-green laps that pace analysis excludes. Of those 1, 0 sat within 0.35s of this session's median tyre-age-adjusted pace — inside its own noise band, so the timing screen gave no reason to look. This says what lap time did not surface; it does not say the voice reading was right."
   },
   "meta": {
     "schema_version": "1.0.0",
